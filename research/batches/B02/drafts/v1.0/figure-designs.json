@@ -1,0 +1,866 @@
+[
+  {
+    "id": "F-B02-001",
+    "q_ids": [
+      "Q06-01"
+    ],
+    "purpose": "上翼状骨と下顎骨の有無に関する旧説と直接観察の位置関係を示す",
+    "type": "模式",
+    "source_ids": [
+      "S-B02-001"
+    ],
+    "claim_ids": [
+      "C-B02-001",
+      "C-B02-002",
+      "C-B02-003"
+    ],
+    "panels": [
+      "雄頭骨の方位図",
+      "脳腹側の上翼状骨位置を拡大",
+      "下顎の角骨/関節骨境界"
+    ],
+    "labels": [
+      "上翼状骨",
+      "脳",
+      "翼状骨",
+      "角骨",
+      "関節骨",
+      "雄1・雌1"
+    ],
+    "taxa": [
+      "Chamaeleo calyptratus"
+    ],
+    "quantities_units": "模式図は実寸・角度を計測図として表示しない",
+    "uncertainty": "他種での有無は未判定。可動関節の矢印は描かない。",
+    "rights_notes": "原図の転載ではなく自作。原図/PDFは公開成果物に同梱しない。形態は資料の方位を確認して描く。画像生成で解剖構造を補完しない。",
+    "data_ready": false,
+    "remaining": [
+      "Leavey原図を照合して独自線画作成",
+      "rootの視神経図と相互参照"
+    ],
+    "original_alias": "F-AN-001",
+    "work_unit": "anatomy",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "F-B02-002",
+    "q_ids": [
+      "Q06-01"
+    ],
+    "purpose": "歯座追加・交換・植立・接着組織を別軸で示す",
+    "type": "模式",
+    "source_ids": [
+      "S-B02-002",
+      "S-B02-004",
+      "S-B02-005",
+      "S-B02-020"
+    ],
+    "claim_ids": [
+      "C-B02-007",
+      "C-B02-008",
+      "C-B02-009",
+      "C-B02-011",
+      "C-B02-012",
+      "C-B02-013",
+      "C-B02-014"
+    ],
+    "panels": [
+      "成長に伴う後端の歯座追加",
+      "顎縁上配置とPogona前方歯の比較",
+      "2013/2026の組織解釈を並置"
+    ],
+    "labels": [
+      "既存歯座",
+      "新しい後方歯座",
+      "顎縁",
+      "石灰化接続",
+      "細胞表現型",
+      "成体組織解釈"
+    ],
+    "taxa": [
+      "Chamaeleo calyptratus",
+      "Pogona vitticeps",
+      "Chamaeleo sp.",
+      "Trioceros sp."
+    ],
+    "quantities_units": "模式図は実寸・角度を計測図として表示しない",
+    "uncertainty": "組織を同一種の連続実証として接続しない。幼体→成体の未検証部は破線。",
+    "rights_notes": "原図の転載ではなく自作。原図/PDFは公開成果物に同梱しない。形態は資料の方位を確認して描く。画像生成で解剖構造を補完しない。",
+    "data_ready": false,
+    "remaining": [
+      "T. sp.を種名で補完しない",
+      "組織同定に関する査読確認"
+    ],
+    "original_alias": "F-AN-002",
+    "work_unit": "anatomy",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "F-B02-003",
+    "q_ids": [
+      "Q06-01"
+    ],
+    "purpose": "肋骨の有無と形態領域の分化が別の指標であることを示す",
+    "type": "模式",
+    "source_ids": [
+      "S-B02-006",
+      "S-B02-007"
+    ],
+    "claim_ids": [
+      "C-B02-015",
+      "C-B02-017",
+      "C-B02-018",
+      "C-B02-019",
+      "C-B02-020"
+    ],
+    "panels": [
+      "首と体幹の境界定義",
+      "28種の領域数の分布",
+      "2領域/5領域の例外"
+    ],
+    "labels": [
+      "胸骨に達する最初の肋骨",
+      "形態領域",
+      "Brookesia perarmata",
+      "Kinyongia carpenteri"
+    ],
+    "taxa": [
+      "原著28種"
+    ],
+    "quantities_units": "模式図は実寸・角度を計測図として表示しない",
+    "uncertainty": "領域色を哺乳類の腰椎相同としない。各種1標本。",
+    "rights_notes": "原図の転載ではなく自作。原図/PDFは公開成果物に同梱しない。形態は資料の方位を確認して描く。画像生成で解剖構造を補完しない。",
+    "data_ready": false,
+    "remaining": [
+      "カテゴリ19/9対20/8の不整合を図注",
+      "原データから座標抽出が必要"
+    ],
+    "original_alias": "F-AN-003",
+    "work_unit": "anatomy",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "F-B02-004",
+    "q_ids": [
+      "Q06-01"
+    ],
+    "purpose": "肺憩室・喉の袋・左右非対称を混同しない",
+    "type": "模式",
+    "source_ids": [
+      "S-B02-009",
+      "S-B02-010",
+      "S-B02-011",
+      "S-B02-012"
+    ],
+    "claim_ids": [
+      "C-B02-022",
+      "C-B02-023",
+      "C-B02-024",
+      "C-B02-025",
+      "C-B02-026",
+      "C-B02-027"
+    ],
+    "panels": [
+      "C. calyptratusの肺/気管",
+      "憩室なし・少数・多い標本の比較",
+      "胚形態段階32→38"
+    ],
+    "labels": [
+      "気管",
+      "喉の袋",
+      "肺の室",
+      "憩室",
+      "左/右",
+      "形態段階"
+    ],
+    "taxa": [
+      "Chamaeleo calyptratus",
+      "旧Chamaeleo affinisほか"
+    ],
+    "quantities_units": "模式図は実寸・角度を計測図として表示しない",
+    "uncertainty": "本数は図示標本の値。鳥の気嚢との同一視を避ける。",
+    "rights_notes": "原図の転載ではなく自作。原図/PDFは公開成果物に同梱しない。形態は資料の方位を確認して描く。画像生成で解剖構造を補完しない。",
+    "data_ready": false,
+    "remaining": [
+      "旧標本を現行種へ照合",
+      "実寸や室数の一般化を避ける"
+    ],
+    "original_alias": "F-AN-004",
+    "work_unit": "anatomy",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "F-B02-005",
+    "q_ids": [
+      "Q06-01"
+    ],
+    "purpose": "内臓の所在とCTで見える条件を分ける",
+    "type": "模式",
+    "source_ids": [
+      "S-B02-008",
+      "S-B02-009",
+      "S-B02-015"
+    ],
+    "claim_ids": [
+      "C-B02-028",
+      "C-B02-029",
+      "C-B02-030",
+      "C-B02-031",
+      "C-B02-032",
+      "C-B02-033",
+      "C-B02-034"
+    ],
+    "panels": [
+      "骨盤を含む全身方位",
+      "CTで常に見えない器官の存在確認表",
+      "生殖状態による卵巣描出差"
+    ],
+    "labels": [
+      "心臓",
+      "肺",
+      "肝",
+      "胆嚢",
+      "腎",
+      "生殖腺",
+      "脾/膵/副腎",
+      "方位"
+    ],
+    "taxa": [
+      "Chamaeleo calyptratus",
+      "Furcifer pardalis"
+    ],
+    "quantities_units": "模式図は実寸・角度を計測図として表示しない",
+    "uncertainty": "胃の左右は未解決のため固定位置を断定しない。雌F. pardalis解析なし。",
+    "rights_notes": "原図の転載ではなく自作。原図/PDFは公開成果物に同梱しない。形態は資料の方位を確認して描く。画像生成で解剖構造を補完しない。",
+    "data_ready": false,
+    "remaining": [
+      "器官の輪郭を原図で照合",
+      "臓器を欠如の色で表示しない"
+    ],
+    "original_alias": "F-AN-005",
+    "work_unit": "anatomy",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "F-B02-006",
+    "q_ids": [
+      "Q06-01"
+    ],
+    "purpose": "皮膚の層と鱗間部、観察された神経の位置を示す",
+    "type": "模式",
+    "source_ids": [
+      "S-B02-013"
+    ],
+    "claim_ids": [
+      "C-B02-035",
+      "C-B02-036",
+      "C-B02-037",
+      "C-B02-038"
+    ],
+    "panels": [
+      "背面皮膚の拡大位置",
+      "鱗・鱗間部・表皮/真皮断面",
+      "毛状微細突起の拡大"
+    ],
+    "labels": [
+      "表皮",
+      "真皮",
+      "角化部分",
+      "鱗間部",
+      "軸索",
+      "尺度未統一"
+    ],
+    "taxa": [
+      "Chameleo chameleon（C. chamaeleon対応）"
+    ],
+    "quantities_units": "模式図は実寸・角度を計測図として表示しない",
+    "uncertainty": "特定の感覚名、oligodendrocyte同定、全科の鱗重複有無を図に確定表示しない。",
+    "rights_notes": "原図の転載ではなく自作。原図/PDFは公開成果物に同梱しない。形態は資料の方位を確認して描く。画像生成で解剖構造を補完しない。",
+    "data_ready": false,
+    "remaining": [
+      "2016比較全文を確認",
+      "脱皮図はGT担当の一次資料へ接続"
+    ],
+    "original_alias": "F-AN-006",
+    "work_unit": "anatomy",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "F-B02-007",
+    "q_ids": [
+      "Q06-02"
+    ],
+    "purpose": "5指と二束を混同せず前後肢の反転を示す",
+    "type": "模式",
+    "source_ids": [
+      "S-B02-021"
+    ],
+    "claim_ids": [
+      "C-B02-042",
+      "C-B02-043"
+    ],
+    "panels": [
+      "手の掌側",
+      "足の腹側"
+    ],
+    "labels": [
+      "内側／外側",
+      "I–V",
+      "手I–III/IV–V",
+      "足I–II/III–V",
+      "骨融合を表す図ではない"
+    ],
+    "taxa": [
+      "Chamaeleo calyptratusを基準"
+    ],
+    "quantities_units": [],
+    "uncertainty": "左右の鏡像を取り違えない。全種での骨数を示さない。",
+    "rights_notes": "原著画像を複写・再配布せず、読取事実から独自の線図または少数の値の図を作る。原図の構図をそのままトレースしない。生成AIによる解剖画像は使わない。",
+    "data_ready": true,
+    "remaining": "完成図で内外・前後・指番号を別人が照合",
+    "original_alias": "F-GT-001",
+    "work_unit": "grasp_tail",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "F-B02-008",
+    "q_ids": [
+      "Q06-02"
+    ],
+    "purpose": "摩擦・束による保持・爪の接触を別に見せる",
+    "type": "模式",
+    "source_ids": [
+      "S-B02-023",
+      "S-B02-024"
+    ],
+    "claim_ids": [
+      "C-B02-046",
+      "C-B02-047",
+      "C-B02-048"
+    ],
+    "panels": [
+      "棒と束の接触",
+      "微細突起の拡大枠",
+      "爪と木／ガラスの接触"
+    ],
+    "labels": [
+      "押し付ける力",
+      "滑る向き",
+      "爪の接触",
+      "模式・縮尺なし"
+    ],
+    "taxa": [
+      "Chamaeleo calyptratus"
+    ],
+    "quantities_units": [
+      "実測曲線を添える場合のみ荷重mN・摩擦係数無次元"
+    ],
+    "uncertainty": "爪の寄与は分離測定していない。接着力の矢印は描かない。",
+    "rights_notes": "原著画像を複写・再配布せず、読取事実から独自の線図または少数の値の図を作る。原図の構図をそのままトレースしない。生成AIによる解剖画像は使わない。",
+    "data_ready": true,
+    "remaining": "機械的説明と未測定の量をキャプションで区別",
+    "original_alias": "F-GT-002",
+    "work_unit": "grasp_tail",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "F-B02-009",
+    "q_ids": [
+      "Q06-02",
+      "Q06-03"
+    ],
+    "purpose": "同じ握力という語でも測定が違うことを示す",
+    "type": "模式",
+    "source_ids": [
+      "S-B02-025",
+      "S-B02-026",
+      "S-B02-027",
+      "S-B02-035"
+    ],
+    "claim_ids": [
+      "C-B02-049",
+      "C-B02-050",
+      "C-B02-051"
+    ],
+    "panels": [
+      "手を枝と平行に引く",
+      "手を枝に垂直に引く",
+      "尾を垂直に引く"
+    ],
+    "labels": [
+      "枝径mm",
+      "引く向き",
+      "N",
+      "個体最大",
+      "後足は未測定"
+    ],
+    "taxa": [
+      "研究対象Bradypodion等"
+    ],
+    "quantities_units": [
+      "力N、径mm"
+    ],
+    "uncertainty": "枝の向きと引く向きを別矢印にする。押し付け力そのものではない。",
+    "rights_notes": "原著画像を複写・再配布せず、読取事実から独自の線図または少数の値の図を作る。原図の構図をそのままトレースしない。生成AIによる解剖画像は使わない。",
+    "data_ready": true,
+    "remaining": "2024未読Methodsを補完できれば試行数注記を更新",
+    "original_alias": "F-GT-003",
+    "work_unit": "grasp_tail",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "F-B02-010",
+    "q_ids": [
+      "Q06-03"
+    ],
+    "purpose": "長い尾の基部・先端と筋配置の違いを示す",
+    "type": "模式",
+    "source_ids": [
+      "S-B02-028",
+      "S-B02-029",
+      "S-B02-032"
+    ],
+    "claim_ids": [
+      "C-B02-055",
+      "C-B02-057",
+      "C-B02-058"
+    ],
+    "panels": [
+      "基部型の椎骨",
+      "先端型の椎骨",
+      "筋が複数椎を跨ぐ接続"
+    ],
+    "labels": [
+      "椎体",
+      "横突起",
+      "背側の骨突起（神経棘）",
+      "腱",
+      "V1は相対番号"
+    ],
+    "taxa": [
+      "Chamaeleo calyptratusのモデル形を基準"
+    ],
+    "quantities_units": [],
+    "uncertainty": "モデルの筋力値・神経回路・全尾の均一反復を描かない。種差を残す。",
+    "rights_notes": "原著画像を複写・再配布せず、読取事実から独自の線図または少数の値の図を作る。原図の構図をそのままトレースしない。生成AIによる解剖画像は使わない。",
+    "data_ready": false,
+    "remaining": "確定版図の関節方向と付着位置をさらに目視照合。最低効率ラベル不一致解消まで性能順位を付けない",
+    "original_alias": "F-GT-004",
+    "work_unit": "grasp_tail",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "F-B02-011",
+    "q_ids": [
+      "Q06-03"
+    ],
+    "purpose": "尾の異なる支持行動を種とともに説明する",
+    "type": "模式",
+    "source_ids": [
+      "S-B02-030",
+      "S-B02-034"
+    ],
+    "claim_ids": [
+      "C-B02-061",
+      "C-B02-063",
+      "C-B02-064"
+    ],
+    "panels": [
+      "C.calyptratusが尾を巻いて隙間へ伸びる",
+      "B.thieliが尾先を接地して歩く"
+    ],
+    "labels": [
+      "行動観察",
+      "巻き直す順",
+      "尾先の接触点",
+      "支持範囲"
+    ],
+    "taxa": [
+      "Chamaeleo calyptratus",
+      "Brookesia thieli"
+    ],
+    "quantities_units": [
+      "倍率を入れる場合は性別平均肩–腰長と明記"
+    ],
+    "uncertainty": "前者の成功率・性差集計は保留。後者の支持範囲は推進力ではない。",
+    "rights_notes": "原著画像を複写・再配布せず、読取事実から独自の線図または少数の値の図を作る。原図の構図をそのままトレースしない。生成AIによる解剖画像は使わない。",
+    "data_ready": true,
+    "remaining": "原著の写真・描画構図を再利用せず独自の姿勢模式図にする",
+    "original_alias": "F-GT-005",
+    "work_unit": "grasp_tail",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "F-B02-012",
+    "q_ids": [
+      "Q06-03"
+    ],
+    "purpose": "原著内の数値差を読者が検査できるようにする",
+    "type": "実測",
+    "source_ids": [
+      "S-B02-030"
+    ],
+    "claim_ids": [
+      "C-B02-072"
+    ],
+    "panels": [
+      "本文の回数",
+      "補足表の該当セル",
+      "独立加算"
+    ],
+    "labels": [
+      "原著本文327",
+      "表セル加算330",
+      "訂正ではない",
+      "成功のみ"
+    ],
+    "taxa": [
+      "Chamaeleo calyptratus"
+    ],
+    "quantities_units": [
+      "回"
+    ],
+    "uncertainty": "表側のどの値が誤りか未確定。研究結果図より監査付表として使う。",
+    "rights_notes": "原著画像を複写・再配布せず、読取事実から独自の線図または少数の値の図を作る。原図の構図をそのままトレースしない。生成AIによる解剖画像は使わない。",
+    "data_ready": true,
+    "remaining": "M-B02-013の値を機械的に再計算し、原著確認待ち注記を維持",
+    "original_alias": "F-GT-006",
+    "work_unit": "grasp_tail",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "F-B02-013",
+    "q_ids": [
+      "Q06-04"
+    ],
+    "purpose": "外形が似た突起でも支持組織と位置が違うことを説明",
+    "type": "模式",
+    "source_ids": [
+      "S-B02-001",
+      "S-B02-048",
+      "S-B02-049",
+      "S-B02-058"
+    ],
+    "claim_ids": [
+      "C-B02-075",
+      "C-B02-076",
+      "C-B02-077",
+      "C-B02-078",
+      "C-B02-079"
+    ],
+    "panels": [
+      "カスクの骨性支持",
+      "Furciferの骨支持鼻突起",
+      "Calummaの柔軟な鼻突起",
+      "頭骨小突起と表皮"
+    ],
+    "labels": [
+      "頭頂骨",
+      "鱗状骨",
+      "上顎骨の前上顎突起",
+      "皮膚",
+      "鱗"
+    ],
+    "taxa": [
+      "Chamaeleo calyptratus",
+      "Furcifer monoceras",
+      "Calumma nasutum group",
+      "Calumma crypticum"
+    ],
+    "quantities_units": [],
+    "uncertainty": [
+      "組織比率や種間寸法を図の大きさで表現しない"
+    ],
+    "rights_notes": "原図・CT画像を転載しない。計測点と構造の関係を独自に模式化し、出典を付す。正確な生物図は検証済み図案から制作。",
+    "data_ready": true,
+    "remaining": [
+      "解剖担当と骨名・位置を照合",
+      "Calumma柔軟部の細胞組成は未描画"
+    ],
+    "original_alias": "F-OG-001",
+    "work_unit": "ornament_growth",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "F-B02-014",
+    "q_ids": [
+      "Q06-05"
+    ],
+    "purpose": "略号と測定点の違いを可視化",
+    "type": "模式",
+    "source_ids": [
+      "S-B02-044",
+      "S-B02-045",
+      "S-B02-048",
+      "S-B02-050"
+    ],
+    "claim_ids": [
+      "C-B02-092",
+      "C-B02-093",
+      "C-B02-094",
+      "C-B02-096"
+    ],
+    "panels": [
+      "吻端・鼻突起・総排泄孔前後縁・尾先の位置",
+      "頭長2定義の比較",
+      "曲線長と端点距離"
+    ],
+    "labels": [
+      "SVL",
+      "TaL",
+      "TL",
+      "ToL",
+      "HL",
+      "原著ごとの端点"
+    ],
+    "taxa": [
+      "Furcifer spp.",
+      "Kinyongia complex",
+      "Chamaeleo calyptratus"
+    ],
+    "quantities_units": [
+      "長さmm。模式線に実測値を付さない"
+    ],
+    "uncertainty": [
+      "姿勢による差の量は未測定"
+    ],
+    "rights_notes": "原図・CT画像を転載しない。計測点と構造の関係を独自に模式化し、出典を付す。正確な生物図は検証済み図案から制作。",
+    "data_ready": true,
+    "remaining": [
+      "安全な生体保持法を図で指示しない",
+      "曲線測定が原著で行われたと誤解させない注記"
+    ],
+    "original_alias": "F-OG-002",
+    "work_unit": "ornament_growth",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "F-B02-015",
+    "q_ids": [
+      "Q06-04"
+    ],
+    "purpose": "構造→性能→行動→繁殖→進化という証拠の範囲を混同させない",
+    "type": "模式",
+    "source_ids": [
+      "S-B02-040",
+      "S-B02-042",
+      "S-B02-043",
+      "S-B02-046",
+      "S-B02-001",
+      "S-B02-049"
+    ],
+    "claim_ids": [
+      "C-B02-083",
+      "C-B02-084",
+      "C-B02-085",
+      "C-B02-086",
+      "C-B02-088",
+      "C-B02-089"
+    ],
+    "panels": [
+      "同種の咬合力研究と争い研究を対応",
+      "物理機能/行動相関/選択起源を別欄"
+    ],
+    "labels": [
+      "実測",
+      "比較相関",
+      "モデル推定",
+      "未検証"
+    ],
+    "taxa": [
+      "Bradypodion pumilum",
+      "Furcifer labordi",
+      "Furcifer verrucosus"
+    ],
+    "quantities_units": [],
+    "uncertainty": [
+      "因果の矢印ではなく研究が測った範囲を示す"
+    ],
+    "rights_notes": "原図・CT画像を転載しない。計測点と構造の関係を独自に模式化し、出典を付す。正確な生物図は検証済み図案から制作。",
+    "data_ready": true,
+    "remaining": [
+      "本文の根拠強度と整合する図面制作"
+    ],
+    "original_alias": "F-OG-003",
+    "work_unit": "ornament_growth",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "F-B02-016",
+    "q_ids": [
+      "Q06-05"
+    ],
+    "purpose": "同一標本の実長と比の資料内不一致を示す",
+    "type": "実測",
+    "source_ids": [
+      "S-B02-047"
+    ],
+    "claim_ids": [
+      "C-B02-099",
+      "C-B02-100"
+    ],
+    "panels": [
+      "雄1・雌1のSVLと尾長を積み上げる",
+      "本文比と原表再計算を別欄"
+    ],
+    "labels": [
+      "保存標本",
+      "標本n=各1",
+      "原表値",
+      "算出値",
+      "本文値"
+    ],
+    "taxa": [
+      "Brookesia nana"
+    ],
+    "quantities_units": [
+      "mm",
+      "尾/SVLは無次元"
+    ],
+    "uncertainty": [
+      "種平均/誤差棒/最小ランキングにしない"
+    ],
+    "rights_notes": "原図・CT画像を転載しない。計測点と構造の関係を独自に模式化し、出典を付す。正確な生物図は検証済み図案から制作。",
+    "data_ready": true,
+    "remaining": [
+      "正式訂正未確認の注記"
+    ],
+    "original_alias": "F-OG-004",
+    "work_unit": "ornament_growth",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "F-B02-017",
+    "q_ids": [
+      "Q06-05"
+    ],
+    "purpose": "成熟・サイズ・成長能力・実際の成長速度を区別",
+    "type": "模式",
+    "source_ids": [
+      "S-B02-044",
+      "S-B02-047",
+      "S-B02-054",
+      "S-B02-055",
+      "S-B02-056"
+    ],
+    "claim_ids": [
+      "C-B02-101",
+      "C-B02-102",
+      "C-B02-103",
+      "C-B02-104"
+    ],
+    "panels": [
+      "既知孵化日からの追跡",
+      "成熟の証拠",
+      "軟骨の横断観察",
+      "再捕獲の長さ変化"
+    ],
+    "labels": [
+      "日齢",
+      "成熟判定",
+      "伸長可能性",
+      "mm/日"
+    ],
+    "taxa": [
+      "各研究の対象種をパネルごとに表記"
+    ],
+    "quantities_units": [],
+    "uncertainty": [
+      "一つの種の共通成長曲線に統合しない"
+    ],
+    "rights_notes": "原図・CT画像を転載しない。計測点と構造の関係を独自に模式化し、出典を付す。正確な生物図は検証済み図案から制作。",
+    "data_ready": true,
+    "remaining": [
+      "野外年齢推定と既知年齢を視覚的に区別"
+    ],
+    "original_alias": "F-OG-005",
+    "work_unit": "ornament_growth",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "F-B02-018",
+    "q_ids": [
+      "Q06-01"
+    ],
+    "purpose": "神経の全体構造と細胞・標識という観察尺度を区別する",
+    "type": "模式",
+    "source_ids": [
+      "S-B02-064",
+      "S-B02-065",
+      "S-B02-001"
+    ],
+    "claim_ids": [
+      "C-B02-110",
+      "C-B02-112",
+      "C-B02-113",
+      "C-B02-122"
+    ],
+    "panels": [
+      "C. calyptratusの脳・脊髄・主要な末梢への枝を概念配置",
+      "同種の脊髄内の支持細胞を別の拡大枠で示す"
+    ],
+    "labels": [
+      "脳",
+      "脊髄",
+      "末梢神経",
+      "神経を支える細胞",
+      "標識された範囲"
+    ],
+    "taxa": [
+      "Chamaeleo calyptratus T0103"
+    ],
+    "quantities_units": "縮尺なし。標本・胚・成体を同一の実測図へ混ぜない",
+    "uncertainty": "未読・未同定の枝は描き足さない。尾末梢の詳細は保留",
+    "rights_notes": "自作の概念図。原図をトレース・転載しない",
+    "data_ready": false,
+    "remaining": [
+      "機能図の詳細はB04/B07へ",
+      "図注に観察法と非網羅性を明記"
+    ],
+    "original_alias": "F-RT-001",
+    "work_unit": "root",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "F-B02-019",
+    "q_ids": [
+      "Q06-01",
+      "Q06-05"
+    ],
+    "purpose": "視神経の経路長と直線距離、軸索の微細構造が異なる測定であることを示す",
+    "type": "模式",
+    "source_ids": [
+      "S-B02-062",
+      "S-B02-066"
+    ],
+    "claim_ids": [
+      "C-B02-114",
+      "C-B02-117",
+      "C-B02-119",
+      "C-B02-120"
+    ],
+    "panels": [
+      "経路に沿う長さと始終点の直線距離",
+      "神経を切った断面とそこを通る線維"
+    ],
+    "labels": [
+      "経路長",
+      "直線距離",
+      "神経束",
+      "個々の神経線維"
+    ],
+    "taxa": [
+      "複数研究を方法の概念として比較"
+    ],
+    "quantities_units": "比は無次元。未解決の原著比は図中に確定数値として載せない",
+    "uncertainty": "見かけの曲がりから弾性・張力を推定値として描かない",
+    "rights_notes": "オリジナルの説明図。Collins図はCC BY-NC-ND 4.0、改変転載の許諾を別途確認",
+    "data_ready": true,
+    "remaining": [
+      "数値図はU-B02-043/003解決後"
+    ],
+    "original_alias": "F-RT-002",
+    "work_unit": "root",
+    "review_status": "初稿。独立レビュー前"
+  }
+]
