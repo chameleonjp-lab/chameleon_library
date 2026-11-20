@@ -1,0 +1,36 @@
+{
+  "revised_at": "2026-11-20T17:28:52.202298+00:00",
+  "work_unit": "root",
+  "review_refs": [
+    "R-anatomy-005",
+    "R-anatomy-006"
+  ],
+  "changed_files": [
+    "report.md",
+    "sources.json",
+    "claims.json"
+  ],
+  "changes": [
+    {
+      "finding": "R-anatomy-005",
+      "action": "年齢未記載に合わせ成体の断定を削除。研究全体nと脊髄のnを資料・主張・本文で分離。",
+      "reverification": "独立レビューのTable1、Methods、Fig13f,mの照合を採用。現在稿で年齢・部位nの断定が残らないことを確認。"
+    },
+    {
+      "finding": "R-anatomy-006",
+      "action": "細い線維に波打ちがあると誤読される文を、微細構造という観察尺度の説明へ修正。",
+      "reverification": "C-RT-011に既に保持した限定と本文の一致を確認。カメレオンの軸索の波打ちを観察したとの主張は採用していない。"
+    }
+  ],
+  "before_sha256": {
+    "report.md": "e762b080030e58bacff7cb5ad12ebd6dfe8981d4afe94805487c0c8205e78275",
+    "sources.json": "0dc41596accf18dc7c8c4f50d549c4ed9f0b85c2d39a58075f0fa75740d6935c",
+    "claims.json": "c23a434d415b371c0ac43d330d71cd9c2ef8e5093ce018222ef5131016d8a539"
+  },
+  "after_sha256": {
+    "report.md": "bb1e125c275dd12c120ab19e1c40c8b4265497630eb9c831b32cf50498d80a8f",
+    "sources.json": "0c192130f57e3151c387b077ed145df83c64320160e1f97de5eb0db5ca207946",
+    "claims.json": "cc59bf5970971d9c851efc00a1f3d3b72ee85d9886505b8392b3bae61c594ef8"
+  },
+  "initial_unchanged": true
+}

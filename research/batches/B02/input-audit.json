@@ -1,0 +1,1629 @@
+{
+  "checked_on": "2026-11-21",
+  "inputs": [
+    {
+      "path": "docs/research/00-research-plan.md",
+      "group": "plan",
+      "bytes": 25118,
+      "sha256": "d92391e495f279426e27071ce6dd8af9ac3a845387892e35da82723a7272df46",
+      "git_blob_sha": "a664940f0bcd7f3659fc53bbeb39aa2942abf628",
+      "available": true,
+      "reading_records": [
+        {
+          "reader": "root",
+          "path": "docs/research/00-research-plan.md",
+          "origin": "main 8033bb5f8c3056a0732b123055b3453fa7eda9d9",
+          "read_scope": "全文（分割して閲覧）",
+          "purpose": "調査・証拠・レビュー・締切の規約"
+        }
+      ],
+      "read_status": "記録した範囲を閲覧"
+    },
+    {
+      "path": "docs/research/01-book-outline.md",
+      "group": "plan",
+      "bytes": 33356,
+      "sha256": "416341f499a26cde6f954a2d4d9e9c4d7ad7f039b4788ccb9b8d7348584d4415",
+      "git_blob_sha": "6019b25d1235201237761bd21c8273b0ea62186e",
+      "available": true,
+      "reading_records": [
+        {
+          "reader": "root",
+          "path": "docs/research/01-book-outline.md",
+          "origin": "同上",
+          "read_scope": "CH06、前後の章とB02に関係する箇所",
+          "purpose": "Q番号・他章への範囲"
+        }
+      ],
+      "read_status": "記録した範囲を閲覧"
+    },
+    {
+      "path": "docs/research/02-research-batches.md",
+      "group": "plan",
+      "bytes": 21684,
+      "sha256": "731b573672972f10f747da7663e7c1dc1a60a6db4d8ec1d61382f95f48729623",
+      "git_blob_sha": "02e6d67b0769e9717ecfcb3de468cbb4e092bdd1",
+      "available": true,
+      "reading_records": [
+        {
+          "reader": "root",
+          "path": "docs/research/02-research-batches.md",
+          "origin": "同上",
+          "read_scope": "担当表、B00〜B09、B19、共通運用",
+          "purpose": "主担当・引継ぎ先の名称"
+        }
+      ],
+      "read_status": "記録した範囲を閲覧"
+    },
+    {
+      "path": "docs/research/03-evidence-templates.md",
+      "group": "plan",
+      "bytes": 14194,
+      "sha256": "bddeebf7798fd4639dae87f6ad3308910768ec51f4e57966ab628919c9f0d296",
+      "git_blob_sha": "b98460c2508aaab8ccef7957af4a146bb5567f81",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "docs/research/04-deep-research-prompts.md",
+      "group": "plan",
+      "bytes": 23536,
+      "sha256": "c13786c3176613d87dffa6ab121cee0135c29ce9ad9e9cf023cddbda3f720621",
+      "git_blob_sha": "b5598a651d6dd852154ed3468f6b9d0d513947c3",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "docs/research/05-source-guide.md",
+      "group": "plan",
+      "bytes": 17552,
+      "sha256": "20010e35ad9e873c29d05480c5353ce7ef471070988dab1cd4d253657d37113e",
+      "git_blob_sha": "468ffd921b97a305fb9bdaf411ddf73ebe106c6f",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "docs/research/06-review-log.md",
+      "group": "plan",
+      "bytes": 8179,
+      "sha256": "4960df5e42f8301e2b500b266fafe759b2f53b5e95c847de527f82c0ff9cb727",
+      "git_blob_sha": "45962dd24fe7cced8f7e7c24a6f3cf4d98884ccc",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "docs/research/README.md",
+      "group": "plan",
+      "bytes": 3347,
+      "sha256": "5d2fd4e6c5f5388479dc97f6bb67ae116d37d063672b3c53e74f5a79aebfe330",
+      "git_blob_sha": "5a57e13abfc60517489cef800c918ae1871dffb7",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "research/batches/B00/01-report.md",
+      "group": "B00_repository",
+      "bytes": 35832,
+      "sha256": "e52c0edc326a98f638c38b4a52cb6f388ff1b789ef2bb2ad78ff66054e0d4ffe",
+      "git_blob_sha": "078cb5e9c3277a93f246684daf85edbdd69e4073",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "research/batches/B00/02-taxa.md",
+      "group": "B00_repository",
+      "bytes": 610405,
+      "sha256": "8f7a752aac60e8708c0b3ff1647fe20fc3a94d20265bde9085c1ddafafb7bfd9",
+      "git_blob_sha": "07612efd21a5705cfebb181220e04187b60500cd",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "research/batches/B00/04-sources.md",
+      "group": "B00_repository",
+      "bytes": 455873,
+      "sha256": "1daa740f2481948273501ff87d54c88ad831cebd51fc31388dc31f712447b939",
+      "git_blob_sha": "e9c8955e0739ece325a75acb232074877fe6e32e",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "research/batches/B00/05-claims.md",
+      "group": "B00_repository",
+      "bytes": 94233,
+      "sha256": "aba1cf5f5e4e9bc93ec2842ed5c443abfd21f5d5d134eb785b7829d48c64e139",
+      "git_blob_sha": "641c6aed3d3f0f7da59255d3f2a2d2929bbd8ce6",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "research/batches/B00/06-search-log.md",
+      "group": "B00_repository",
+      "bytes": 17249,
+      "sha256": "590612e7e12f9c7367b5ce7b794b52c89c3878ffcb7a64ea12c91d4700772953",
+      "git_blob_sha": "caa7552ed98705d8e356c5adf3ad1a2969ad39fd",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "research/batches/B00/07-handoff.md",
+      "group": "B00_repository",
+      "bytes": 13853,
+      "sha256": "082e2fcd04daf4f22201b3145bf01a9549faa490f7e5583e30de88e969232732",
+      "git_blob_sha": "9f6f823f66f0919d48fe5729a97cadeacf116904",
+      "available": true,
+      "reading_records": [
+        {
+          "reader": "root",
+          "path": "research/batches/B00/07-handoff.md",
+          "origin": "main及びB00ローカル成果",
+          "read_scope": "全文",
+          "purpose": "固定分類と未解決・番号の維持"
+        }
+      ],
+      "read_status": "記録した範囲を閲覧"
+    },
+    {
+      "path": "research/batches/B00/README.md",
+      "group": "B00_repository",
+      "bytes": 3827,
+      "sha256": "f3a232d60d26aba156b6f7495b2bbe485884674da188dae93c2b07cade362101",
+      "git_blob_sha": "fb133fd9e1265237aec2740a4b6f66eefcb92ff1",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "research/batches/B00/species-index.json",
+      "group": "B00_repository",
+      "bytes": 63866,
+      "sha256": "f7303caa2b4cceaa6f246e8989cba6f7d34c89f346c435444c08f49b2f51a9e9",
+      "git_blob_sha": "ba1e24a8998af86286fb430bd8e4f924634a5fc5",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/00-README.md",
+      "group": "B01_attachment",
+      "bytes": 2995,
+      "sha256": "f2c1bd7cbe7c4456f61184cc8746b05c7b3248b620dbd227dc829e4268c6e163",
+      "git_blob_sha": "f47924b92f89f7661069eae96de729885c325f6a",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/01-report.md",
+      "group": "B01_attachment",
+      "bytes": 117613,
+      "sha256": "973d2ee8610b48fc3960fdb99aa59ccd2e5ce4eae12bbe4a38285da5096928fb",
+      "git_blob_sha": "0252fe6f221871bd5f36165ef51201cf03c8a98a",
+      "available": true,
+      "reading_records": [
+        {
+          "reader": "ornament_growth",
+          "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/01-report.md",
+          "scope": "CH05と頭飾り・成長・計測に関わる節を読了。全章の再調査ではない。"
+        },
+        {
+          "reader": "anatomy",
+          "path": "input/b01/research/batches/B01/01-report.md",
+          "scope": "骨格/形態に関連する約393–450行相当",
+          "use": "頭骨・脊柱・成長/形態の原著入口"
+        },
+        {
+          "reader": "grasp_tail",
+          "scope": "手足・尾・把握・形態比較の関連節を検索して読取。全章通読ではない。",
+          "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/01-report.md"
+        }
+      ],
+      "read_status": "記録した範囲を閲覧"
+    },
+    {
+      "path": "B01/02-sources.md",
+      "group": "B01_attachment",
+      "bytes": 111517,
+      "sha256": "f48133b62fbf8f3db191d0b84e6ac3b4d2f696e227f8750a0918d0e25b1ae441",
+      "git_blob_sha": "86c321a304cf84003c65d1957833b66df38b120b",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/03-claims.md",
+      "group": "B01_attachment",
+      "bytes": 347685,
+      "sha256": "63ddf79f4d8cddd94355322a529ddc3ae107502edd5478ad34e7341f15853751",
+      "git_blob_sha": "81fe45e270bd8becfc9db4e28c647146619a0619",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/04-figure-designs.md",
+      "group": "B01_attachment",
+      "bytes": 26055,
+      "sha256": "e9404c9e0624a8d078f485b9aa2319b30009cd0fa2ef144accf2d1038a566191",
+      "git_blob_sha": "e3e87d703982c3e32f07234cb06fb375aebf3768",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/05-search-log.md",
+      "group": "B01_attachment",
+      "bytes": 97372,
+      "sha256": "1572ae3df0eebc002ac51773097f2db5fedd1ae51be29060a583189700657632",
+      "git_blob_sha": "e8d774f6b26d166437a35120a4bdb97648e71d2d",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/06-unresolved.md",
+      "group": "B01_attachment",
+      "bytes": 44598,
+      "sha256": "f1eef611e7960c1c1bd7ef37fc3af9603125541d704caf97ffb8eb7a46d52e26",
+      "git_blob_sha": "ece337dd338adf6d62653a3e0713468382195041",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/07-handoff.md",
+      "group": "B01_attachment",
+      "bytes": 10342,
+      "sha256": "e6f9ba265b515b52255be2dacd6e37a4ad73c88fa07eaeeb97df37024af178f8",
+      "git_blob_sha": "eb8fdf92601a32e141a296c87a75ca487516bbd2",
+      "available": true,
+      "reading_records": [
+        {
+          "reader": "root",
+          "path": "B01/07-handoff.md",
+          "origin": "提供ZIP及びPR #3",
+          "read_scope": "全文",
+          "purpose": "完了範囲・未解決・担当の確認"
+        },
+        {
+          "reader": "ornament_growth",
+          "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/07-handoff.md",
+          "scope": "全文を開始時に読了。B02への引継ぎと旧名・一般化制限を確認。"
+        },
+        {
+          "reader": "anatomy",
+          "path": "input/b01/research/batches/B01/07-handoff.md",
+          "scope": "全文",
+          "use": "B02への形態・属間比較の引継ぎを確認。再読検証なしに主張を採用しない"
+        },
+        {
+          "reader": "grasp_tail",
+          "scope": "全文",
+          "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/07-handoff.md"
+        }
+      ],
+      "read_status": "記録した範囲を閲覧"
+    },
+    {
+      "path": "B01/08-review-log.md",
+      "group": "B01_attachment",
+      "bytes": 4328,
+      "sha256": "d1c5448ea9b0afbd7f6a93ef4312960133b61e33f9e7f3708b38da2786b38759",
+      "git_blob_sha": "4ff8bcb170d6d533d7a9ab5dd151d108d52b3c15",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/09-verification.md",
+      "group": "B01_attachment",
+      "bytes": 3701,
+      "sha256": "05a54e2012232ae4f8832eb81a14c0499249517646593b18b43b45c0047cfea6",
+      "git_blob_sha": "3b1d8150a5f8b267e2ffb4111d2d0057f81b58f2",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/build-counts.json",
+      "group": "B01_attachment",
+      "bytes": 218,
+      "sha256": "cea88cd4ebbcf98064e8f758605d8c119777b4ffb672145ff8cf5260daabe029",
+      "git_blob_sha": "bb419b88452fbbb2e4cddc6218dd86e55b0a2f80",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/bundle-manifest.json",
+      "group": "B01_attachment",
+      "bytes": 13800,
+      "sha256": "d0ae628b7b6f421fdf95d7b6c6b4eea53a9fdc715adb418631f45c9a35e3e277",
+      "git_blob_sha": "364cee9402f26d9f438292983a403684f74f612f",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/claims.json",
+      "group": "B01_attachment",
+      "bytes": 625848,
+      "sha256": "4753a0bec09281e5ffd47ca63e5decb88198efc6fd95275dd70c324eaca0f51c",
+      "git_blob_sha": "56539c2db1810928109cc06ea48b18b081ae5de3",
+      "available": true,
+      "reading_records": [
+        {
+          "reader": "root",
+          "path": "B01/claims.json",
+          "origin": "提供ZIP",
+          "read_scope": "CH05関連項目の構造と対象項目。各詳細は担当別記録",
+          "purpose": "Q05-01/02/03/05からの引継ぎ"
+        },
+        {
+          "reader": "ornament_growth",
+          "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/claims.json",
+          "scope": "対象文献に対応する主張と条件・留保を確認。B01の主張を無検証で採用しない。",
+          "record_ids": [
+            "C-B01-079",
+            "C-B01-084",
+            "C-B01-085",
+            "C-B01-092",
+            "C-B01-095",
+            "C-B01-096",
+            "C-B01-097",
+            "C-B01-098",
+            "C-B01-099",
+            "C-B01-100",
+            "C-B01-101",
+            "C-B01-102",
+            "C-B01-103",
+            "C-B01-104",
+            "C-B01-105",
+            "C-B01-107",
+            "C-B01-109",
+            "C-B01-111",
+            "C-B01-112",
+            "C-B01-120",
+            "C-B01-121",
+            "C-B01-123",
+            "C-B01-124",
+            "C-B01-125",
+            "C-B01-126",
+            "C-B01-127",
+            "C-B01-145"
+          ]
+        },
+        {
+          "reader": "anatomy",
+          "path": "input/b01/research/batches/B01/claims.json",
+          "scope": "担当構造に関係する主張を選択読解",
+          "use": "一般化の注意点と原著候補"
+        },
+        {
+          "reader": "grasp_tail",
+          "scope": "C-B01-090/091/092/094/127を今回読取。",
+          "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/claims.json"
+        }
+      ],
+      "read_status": "記録した範囲を閲覧"
+    },
+    {
+      "path": "B01/data/b00-fixed-taxon-index.json",
+      "group": "B01_attachment",
+      "bytes": 69629,
+      "sha256": "6e584b463636a99e861004f28c127f385470f749f6e608563a9ac8fac6a9ff89",
+      "git_blob_sha": "cc725857ea49ff51a9095d684345217fbcb7f40f",
+      "available": true,
+      "reading_records": [
+        {
+          "reader": "root",
+          "path": "B01/data/b00-fixed-taxon-index.json",
+          "origin": "提供ZIP",
+          "read_scope": "全241行をプログラムで構造・ID照合。使用種の名前を個別閲覧",
+          "purpose": "採用分類の参照索引。全種の原著再同定ではない"
+        },
+        {
+          "reader": "ornament_growth",
+          "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/data/b00-fixed-taxon-index.json",
+          "scope": "各採用T番号と受理名を照合。種数・IDを変更しない。"
+        },
+        {
+          "reader": "anatomy",
+          "path": "input/b01/research/batches/B01/data/b00-fixed-taxon-index.json",
+          "scope": "索引の説明と採用する現行種名のレコードを照合",
+          "use": "T IDを再採番せず、同名確認した種のみ対応付け"
+        },
+        {
+          "reader": "grasp_tail",
+          "scope": "担当研究の学名を照合。未確定旧概念にはT番号を付けない。",
+          "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/data/b00-fixed-taxon-index.json"
+        }
+      ],
+      "read_status": "記録した範囲を閲覧"
+    },
+    {
+      "path": "B01/data/b00-handoff-reference.json",
+      "group": "B01_attachment",
+      "bytes": 44621,
+      "sha256": "57fef905669d1b402effe4df5c64aa595006331f319441a536147e9f895e81d7",
+      "git_blob_sha": "0fb2b0e6f57dcab1155507e372327bd77f5de6c1",
+      "available": true,
+      "reading_records": [
+        {
+          "reader": "root",
+          "path": "B01/data/b00-handoff-reference.json",
+          "origin": "提供ZIP",
+          "read_scope": "分類・未解決・保存版の関連部分",
+          "purpose": "B00元成果と比較"
+        }
+      ],
+      "read_status": "記録した範囲を閲覧"
+    },
+    {
+      "path": "B01/data/distribution-cases.json",
+      "group": "B01_attachment",
+      "bytes": 27585,
+      "sha256": "fc51941c3de6e1b8f5ec22ce1e3a686199bdcc76abf5d062e2474ddb8299d0ac",
+      "git_blob_sha": "a1cbc1f24ad405a5592a22cd60c010e45559b076",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/data/fossil-records.json",
+      "group": "B01_attachment",
+      "bytes": 15441,
+      "sha256": "5cdecd12f0c6ed47b87aad12ccd5f4b165770de757d5888bd3aaf5de3fefe9f0",
+      "git_blob_sha": "1b78f6248d0f6be75aab4dcb570740f4bf2cbc1c",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/data/giles2022-additional-notes.json",
+      "group": "B01_attachment",
+      "bytes": 15222,
+      "sha256": "23fb7c63ba697e3a0d4454920d8e97f3d91373df42027aceede634ec3a9a6542",
+      "git_blob_sha": "998c000ad306985330ae72385031578fa00820cf",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/data/regional-coding.json",
+      "group": "B01_attachment",
+      "bytes": 226484,
+      "sha256": "ed5446efe0ba2ff1bd3afa54c1ec6feb92f3eed0ca549118595d319d680d7034",
+      "git_blob_sha": "9de21a55f3b22763db2c915a8f0b816a92959b3d",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/data/sdm-data-audit.json",
+      "group": "B01_attachment",
+      "bytes": 72852,
+      "sha256": "f5fb27c4cfe5bab9ddb1f28dd094748526d286bbc595813cdf2a99bf9d652ee3",
+      "git_blob_sha": "aec3627f8a52f05a6f6ea264366707180e40a922",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/data/taxon-concept-links.json",
+      "group": "B01_attachment",
+      "bytes": 7212,
+      "sha256": "eae17bab19987ffdcc7da90e471a1d307750c5b2d29af6bdd6ce3417705485c1",
+      "git_blob_sha": "d2471dc35204af4d1b23ac3b2c08c8b18f846ddc",
+      "available": true,
+      "reading_records": [
+        {
+          "reader": "root",
+          "path": "B01/data/taxon-concept-links.json",
+          "origin": "提供ZIP",
+          "read_scope": "全13レコード",
+          "purpose": "旧集団を現行名へ無条件に替えない"
+        },
+        {
+          "reader": "ornament_growth",
+          "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/data/taxon-concept-links.json",
+          "scope": "nasutum/gallusと2014 Bradypodion未記載型に関わるリンクを確認。",
+          "record_ids": [
+            "H-B01-003",
+            "H-B01-004",
+            "H-B01-005",
+            "H-B01-009",
+            "H-B01-013"
+          ]
+        },
+        {
+          "reader": "anatomy",
+          "path": "input/b01/research/batches/B01/data/taxon-concept-links.json",
+          "scope": "旧Chamaeleo名・旧種概念に関係する行を選択読解",
+          "use": "過去名の現行名への自動置換禁止を確認"
+        },
+        {
+          "reader": "grasp_tail",
+          "scope": "H-B01-001–013を読取。特にH009/H010/H011を採用。",
+          "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/data/taxon-concept-links.json"
+        }
+      ],
+      "read_status": "記録した範囲を閲覧"
+    },
+    {
+      "path": "B01/data/tolley2013-supplement-notes.json",
+      "group": "B01_attachment",
+      "bytes": 6394,
+      "sha256": "981da62e503266fcc12b2ec4b307b04631346f3678f4957fb5ace98223d39343",
+      "git_blob_sha": "16063eb7e074aa6d76ed6b9ec1b1312e8f7621b6",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/data/trait-comparisons.json",
+      "group": "B01_attachment",
+      "bytes": 26684,
+      "sha256": "3d1f752ec4ce171064755c3d3f51304d5ebd2f7faaf39bc59fc0a70af9a1a038",
+      "git_blob_sha": "26b829526378c0aa7c6415ebefe7695cf087ee49",
+      "available": true,
+      "reading_records": [
+        {
+          "reader": "root",
+          "path": "B01/data/trait-comparisons.json",
+          "origin": "提供ZIP",
+          "read_scope": "全25レコードの取得・構造照合、各内容の読解は担当別記録",
+          "purpose": "形態・機能・成長の比較候補"
+        },
+        {
+          "reader": "ornament_growth",
+          "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/data/trait-comparisons.json",
+          "scope": "対象文献の比較表を確認。",
+          "record_ids": [
+            "M-B01-003",
+            "M-B01-006",
+            "M-B01-007",
+            "M-B01-008",
+            "M-B01-009",
+            "M-B01-010",
+            "M-B01-011",
+            "M-B01-012",
+            "M-B01-013",
+            "M-B01-014",
+            "M-B01-015",
+            "M-B01-016",
+            "M-B01-017",
+            "M-B01-019",
+            "M-B01-022",
+            "M-B01-023",
+            "M-B01-024",
+            "M-B01-025"
+          ]
+        },
+        {
+          "reader": "anatomy",
+          "path": "input/b01/research/batches/B01/data/trait-comparisons.json",
+          "scope": "担当構造に関係する行を選択読解",
+          "use": "属間差の確認先。数値の直接引用には未使用"
+        },
+        {
+          "reader": "grasp_tail",
+          "scope": "M-B01-001/002/003/005を読取。",
+          "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/data/trait-comparisons.json"
+        }
+      ],
+      "read_status": "記録した範囲を閲覧"
+    },
+    {
+      "path": "B01/figure-designs.json",
+      "group": "B01_attachment",
+      "bytes": 6815,
+      "sha256": "ce1cd1d5b50e12c712aa587cc3fc9210bb560cb5575df2810b516e934e609bc6",
+      "git_blob_sha": "1b59be61e4d74f21aa3edeed2d566f8a6c4d9ab4",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/id-aliases.json",
+      "group": "B01_attachment",
+      "bytes": 11294,
+      "sha256": "8a49a8a02089aac5f3f40b35547af13a4babb498272e227dc083b74145c3917a",
+      "git_blob_sha": "e2c1042e389c74e73cf321fcb07d106716d0fae8",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/input-manifest.json",
+      "group": "B01_attachment",
+      "bytes": 8572,
+      "sha256": "7f9b6dfc3a97870c109e2937617421b4940f94e559616e4171d933264db635d8",
+      "git_blob_sha": "e9b4905576786970e97c2ae5346a43350556b4ef",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/project-state.json",
+      "group": "B01_attachment",
+      "bytes": 2682,
+      "sha256": "29534fb627411998bafc1eefaa9a6a4a2dff1939eeb2950b70e03d1d855826d7",
+      "git_blob_sha": "4515d08e01aa184b8a60f79581763f2bc9297f2b",
+      "available": true,
+      "reading_records": [
+        {
+          "reader": "root",
+          "path": "B01/project-state.json",
+          "origin": "提供ZIP",
+          "read_scope": "全文",
+          "purpose": "締切と分類、既存ID"
+        }
+      ],
+      "read_status": "記録した範囲を閲覧"
+    },
+    {
+      "path": "B01/questions.json",
+      "group": "B01_attachment",
+      "bytes": 18090,
+      "sha256": "acc9960e1b30e7cce4b6b68e0f1fded5686787ac34bc74613fb0814389150a51",
+      "git_blob_sha": "aff5cf51f05c81c57e3489578f87a01811f7c796",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/review.json",
+      "group": "B01_attachment",
+      "bytes": 405797,
+      "sha256": "053cae43c60db74ac041a672af6d6a851619b37aab2be7c708d4f7705b3fbb7a",
+      "git_blob_sha": "ad799cea2e650d9615a9049d3043f0bc3fa0d884",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/additional-review.json",
+      "group": "B01_attachment",
+      "bytes": 18497,
+      "sha256": "ab18068c1328142b85cdc642902e579610f91c26ecb0148b691e5e058fb97cb6",
+      "git_blob_sha": "df559e3d3b9cf88ce94fd580f16b3ce109ecadae",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/additional-review.md",
+      "group": "B01_attachment",
+      "bytes": 5421,
+      "sha256": "c31deedc9cae028d9bfbf5564c53ed851e2a041560ff9803e103c280549af1f7",
+      "git_blob_sha": "51c7fc2b4c8ba94655b33162bcd3c57ab1d412b1",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/b00-preservation-check.json",
+      "group": "B01_attachment",
+      "bytes": 1975,
+      "sha256": "4076c94510231513577be6de598b0a52aaf9da7577e8c180820c2d58538d888b",
+      "git_blob_sha": "af2ef32f332a8edaae5be5b0a27345cd07716e86",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/ch03-review.json",
+      "group": "B01_attachment",
+      "bytes": 121443,
+      "sha256": "f919b33d1f490e55256da20ebcf710692a955c025527a9c8f6c7e0d23ff1ca90",
+      "git_blob_sha": "6bce4e54032abecf954266be098679389ab86e81",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/ch03-review.md",
+      "group": "B01_attachment",
+      "bytes": 33922,
+      "sha256": "99d7fc5f33bfd8a63a92eb054e4d0676d87debb9e65000ce068bcb0ee52ec205",
+      "git_blob_sha": "3bafebfbbf737449f1935242508c01168e403e79",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/ch03-revisions.json",
+      "group": "B01_attachment",
+      "bytes": 45517,
+      "sha256": "5d7d415703a73eb04e2a383ba3fb0bec49f745023b2c6da5398224d13dbb7275",
+      "git_blob_sha": "29c47c5ef6b88f483dfd667870568fc091cc2cb7",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/ch04-root-recount.json",
+      "group": "B01_attachment",
+      "bytes": 2971,
+      "sha256": "993db6bd6b701f8a6417903f8041875635a790ccf1792c64ab9ad405f9d68863",
+      "git_blob_sha": "7a3a05797c7602d975b2336bdaef9b315778a457",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/ch04-root-review.json",
+      "group": "B01_attachment",
+      "bytes": 154252,
+      "sha256": "c9df5c4da54f8a9ca92a804a1aeee92cdaa8edde423f872e7f30426dfee58894",
+      "git_blob_sha": "998d0b5ac583d1bdb1cc7d9ecacad404cbf93c86",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/ch04-root-review.md",
+      "group": "B01_attachment",
+      "bytes": 26855,
+      "sha256": "13ab7c10f182b924f9cffffa00024778de79effa1c75ddbb9b99ce0a2f2163f0",
+      "git_blob_sha": "d8bd615ef672a310136d4d5c0288c0a307ce4d87",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/ch04-root-revisions.json",
+      "group": "B01_attachment",
+      "bytes": 16654,
+      "sha256": "e236e9f0917ee482efe68230736fa07e31f92733049eeabd2e72a2cde2ccf765",
+      "git_blob_sha": "9737e6452c7782cac54afe9a99e22b6c063e2364",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/ch05-review.json",
+      "group": "B01_attachment",
+      "bytes": 62940,
+      "sha256": "f13e53194ae00be14c354ce21e431bc35b88c121beb3b39a352fdf63760d6141",
+      "git_blob_sha": "652b5d4581191cb2778010612a52a63f22438383",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/ch05-review.md",
+      "group": "B01_attachment",
+      "bytes": 20500,
+      "sha256": "b7d64127eb6f4e182da2a3261d81b9ad950713d7a4afbff8762f539764541c6d",
+      "git_blob_sha": "ee3580c111c58074ccd8807354136929c2aab07d",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/ch05-revisions.json",
+      "group": "B01_attachment",
+      "bytes": 48708,
+      "sha256": "bd3b3663a0f6609f2f709c613285f0aecafdf29ebb42f5d51bf4bcf8f3318f8d",
+      "git_blob_sha": "efd7d910d0b39c2a18c8f678bfab7582b258cfdd",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/giles-review.json",
+      "group": "B01_attachment",
+      "bytes": 3143,
+      "sha256": "cb924700c5379ac533b151429f6ac1a565f53677fbfe728d2677fa2ad75d0cf7",
+      "git_blob_sha": "720de10d9cd1fa453fd85ee898f88d7db7791035",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/giles-review.md",
+      "group": "B01_attachment",
+      "bytes": 687,
+      "sha256": "739e3b2a16f8ffe6d4bd45bd58cab865b7de6e15371912a81361b62715b4d3f8",
+      "git_blob_sha": "a85df6c1b6425c9c9ce758a76a55c39b556a5ec4",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/distribution/claims.json",
+      "group": "B01_attachment",
+      "bytes": 59653,
+      "sha256": "6c0e2b47ae2f37f23fef62414ee6db48c9c0f8d965cc4fa82a22dd8e039ce79b",
+      "git_blob_sha": "7dfd475b584993afe384d17d79430d0c740f9e24",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/distribution/distribution-cases.json",
+      "group": "B01_attachment",
+      "bytes": 26756,
+      "sha256": "8a0def4393d1a8e9233ef97cd3fcb06690fcb74c19e0cc3fbc34931a5c7f3abc",
+      "git_blob_sha": "920fc3d9eedebf71064c398994b1182c9d87630a",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/distribution/figure-designs.md",
+      "group": "B01_attachment",
+      "bytes": 7432,
+      "sha256": "25a795f5565e20882caaf9576fea4e92dea02983c964f3f877bc6f1fc24e70eb",
+      "git_blob_sha": "3f65f3ec88b3440efd8e30c363a1b74b32f87698",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/distribution/report.md",
+      "group": "B01_attachment",
+      "bytes": 21409,
+      "sha256": "c5103e3948cc825d4ed0c81b869f365dc9f8f467fb6d4b7e0a3a37fd0ff4854d",
+      "git_blob_sha": "b953743213c7ae2dfe506cc4b6f7b44641c601e0",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/distribution/revision-notes.md",
+      "group": "B01_attachment",
+      "bytes": 4783,
+      "sha256": "8306bed55590bafcd6b4f715262606a01e9b9f46a33dcfcc6131b4c9a350ea73",
+      "git_blob_sha": "17e85a506c3d4e0e27ddb63fa8656ea3d7c4ddc7",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/distribution/search_log.json",
+      "group": "B01_attachment",
+      "bytes": 122183,
+      "sha256": "fb9030b3269069fa249520e0c9fe92e86d385fd93095ca2f75ba4477f0baa3d9",
+      "git_blob_sha": "6a1881e4bde5f3b7197742b85f12ddc254cc0be5",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/distribution/sources.json",
+      "group": "B01_attachment",
+      "bytes": 48114,
+      "sha256": "a5313eebf28fcc21b8eecaf0ed861bad7813f2997dbf028e3faadf9de40f1124",
+      "git_blob_sha": "036c4799716616765c0ba74b93bfe6693dbbfa59",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/distribution/unresolved.json",
+      "group": "B01_attachment",
+      "bytes": 9013,
+      "sha256": "2847f8f3c0030eb8888fc9ceb643b2f6aa3b411c2d927e027b716c18f638d320",
+      "git_blob_sha": "d4c83812b5bf56f90e1232f84584531e20853939",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/diversity/claims.json",
+      "group": "B01_attachment",
+      "bytes": 51226,
+      "sha256": "4c4b0d64416357148b89fea26030cbb6b1a49875d624d5324aff3ed7036195d0",
+      "git_blob_sha": "d230f9884ea48b00f16d7965040c1c6db3ee5ee2",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/diversity/figure-designs.md",
+      "group": "B01_attachment",
+      "bytes": 8644,
+      "sha256": "d16c24f40822d77bc2433eed5c6747be037519f7efca1ff8c83789f0b6dede07",
+      "git_blob_sha": "85a59a513546b6d98567949586e8ccf4ded4567f",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/diversity/report.md",
+      "group": "B01_attachment",
+      "bytes": 41670,
+      "sha256": "1900a88e1c3c20a7054bbf33db35cd3789be1c57d4e1a25c9ceef4a1c52f4bcc",
+      "git_blob_sha": "eb928af28e19352f5b2cbc41b961f7f74a74c85c",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/diversity/search_log.json",
+      "group": "B01_attachment",
+      "bytes": 9395,
+      "sha256": "291e04cc9203218215ed663bae9199e5e084c546d339f0ab5dfaed2c6f1b8b2e",
+      "git_blob_sha": "dd06d13eb6a491731316ff19e0b478607371cf37",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/diversity/sources.json",
+      "group": "B01_attachment",
+      "bytes": 37106,
+      "sha256": "acea675782b26262ffb1fff26105c216282d9b48d114a0f338fd2333e33d4a04",
+      "git_blob_sha": "1a293c7d4d1023e6c1759d4e3bcb9832767d827c",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/diversity/trait-comparisons.json",
+      "group": "B01_attachment",
+      "bytes": 24226,
+      "sha256": "11b0e93fce2c8da2c8580e60443a1edb22e7347a1f03bdf3f4a700fbb4b59d64",
+      "git_blob_sha": "2d6d5386f9e48006cf8bf322e278603613a7766b",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/diversity/unresolved.json",
+      "group": "B01_attachment",
+      "bytes": 6246,
+      "sha256": "5eccbd97dce427f8fe44e975725f1d8460533f6f1085c9939bbd9f515b2b42ad",
+      "git_blob_sha": "0869b05b0a423042c4913d14b1c973eac98c88b0",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/evolution/claims.json",
+      "group": "B01_attachment",
+      "bytes": 42319,
+      "sha256": "d62da21dce76665a705aa5cb4fee1156d30108a9a6a041f2e0b07b1b97cd3cd4",
+      "git_blob_sha": "8a33d6f355938f262e45f371b327e1fac612e1df",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/evolution/figure-designs.md",
+      "group": "B01_attachment",
+      "bytes": 4352,
+      "sha256": "3ecaf89c358ebfc3cc23ff83102f1c91bf782c36f07c12616926c18d10eeed9a",
+      "git_blob_sha": "a7ac4e7eaa4fca6197aceb5e1fea64364284bd21",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/evolution/fossil-records.json",
+      "group": "B01_attachment",
+      "bytes": 10857,
+      "sha256": "a28ab6d56b826d4d0ea9b9e81a6b7e9659b5d2f8240830f6ec9337105bfccde6",
+      "git_blob_sha": "87bc9e2fabe4219cba5d352a329643663504b597",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/evolution/report.md",
+      "group": "B01_attachment",
+      "bytes": 21722,
+      "sha256": "d653c317a4a1834e64cce88024fe85efeffe17a955190e5880682dcd73317f17",
+      "git_blob_sha": "2d93d992c5fee8627a6d105800662b665bb43c85",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/evolution/search_log.json",
+      "group": "B01_attachment",
+      "bytes": 15121,
+      "sha256": "4b15d39c342919079559857cff7cb35bb9866bcbf2797140589909f4d95e02ba",
+      "git_blob_sha": "512d63d49222f5e45f49b6e8c858876485b77c7d",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/evolution/sources.json",
+      "group": "B01_attachment",
+      "bytes": 44439,
+      "sha256": "4608ec8bea6ce3183004b5ce386231938fd0452ff1b519a688635715bcd0b261",
+      "git_blob_sha": "765ee914f8293eedf2221874e95c2c51298e8386",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/evolution/unresolved.json",
+      "group": "B01_attachment",
+      "bytes": 6887,
+      "sha256": "f27e6a71e8e3fbd4f30a8bed168a95c2135fad628aee4d61c57f9fe97b7f7342",
+      "git_blob_sha": "2845e81cb70113da6d40e2753213bbe3858cc55b",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/root/claims.json",
+      "group": "B01_attachment",
+      "bytes": 13819,
+      "sha256": "60c16ca7cfc037c868bc3282c9985325a96f02ec36d86c625da45aadc268b5d1",
+      "git_blob_sha": "77e034435ee214b7477111be7e559071acf3b5d6",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/root/figure-designs.md",
+      "group": "B01_attachment",
+      "bytes": 2042,
+      "sha256": "8d7f1a4efbc6b4df8d894f79e76c1d9091eeeab999da67640ba3caf63ebacbf7",
+      "git_blob_sha": "ddade0d1f071cdaa0f3e30f841ca59ea9ba2c06e",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/root/regional-coding.json",
+      "group": "B01_attachment",
+      "bytes": 226484,
+      "sha256": "ed5446efe0ba2ff1bd3afa54c1ec6feb92f3eed0ca549118595d319d680d7034",
+      "git_blob_sha": "9de21a55f3b22763db2c915a8f0b816a92959b3d",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/root/report.md",
+      "group": "B01_attachment",
+      "bytes": 11075,
+      "sha256": "a592532dbffd8581a8f669888770421ae3d071ab1ec65ec38c3811d2add2dbe6",
+      "git_blob_sha": "4e97620ab1e80304e79324c15f0503a7dcc965f7",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/root/sdm-data-audit.json",
+      "group": "B01_attachment",
+      "bytes": 71856,
+      "sha256": "ceb81340394eb0d96a93105ec75ca216eac8e3bbfa326fbdf5a0fef2afb85d1b",
+      "git_blob_sha": "1d1bd5565b565d8d7b640ad57c653378ee07a1e0",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/root/search_log.json",
+      "group": "B01_attachment",
+      "bytes": 5123,
+      "sha256": "1196f5b01c066c53452b86bfbf580f4d240ebb945182ef95c3b48bbda6ffa1ff",
+      "git_blob_sha": "d2ca9081d852d70e6b398a2f26915eb4e2a3018c",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/root/sources.json",
+      "group": "B01_attachment",
+      "bytes": 11069,
+      "sha256": "1a8c2ab454fb6c0ecd4d692140de8a0895bfca8d6d0e13a37665c2562d52f062",
+      "git_blob_sha": "476e91765cdbdc16180231b33e08b13744397407",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial/root/unresolved.json",
+      "group": "B01_attachment",
+      "bytes": 2438,
+      "sha256": "d1296f6fd98c4e2ddf7d956ba78a9c30bda50088c71aefbcb62dc138ba970d4b",
+      "git_blob_sha": "439e931d13d51a09ba66e768edd5adec5021f234",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial-id-aliases.json",
+      "group": "B01_attachment",
+      "bytes": 8628,
+      "sha256": "a6d6ba05068f2e312084ec50938038b3b3095b4cd084048bc6465d221b094ee9",
+      "git_blob_sha": "5c32e230f04ab5a8ec230356d14b21a4de8c41b7",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial-manifest.json",
+      "group": "B01_attachment",
+      "bytes": 5304,
+      "sha256": "d96fe77025d318da3abe0665f9510440a1fdc3d80b58f4c1b5150d9b7d34afc9",
+      "git_blob_sha": "ccf35bfe17f505db5b335e653776dad5283a8b5e",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/initial-report.md",
+      "group": "B01_attachment",
+      "bytes": 96120,
+      "sha256": "ac46349a00e3970678d80cb68dffe9dc4631dcabeb9fb65af532954a3bc8d42d",
+      "git_blob_sha": "d41cb2e7edd79bc9c8760d526f75d47593d56d1e",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/reviews/integration-edits.json",
+      "group": "B01_attachment",
+      "bytes": 679,
+      "sha256": "d24f3259011888930d7082ce6981f43b264bbdce5afc9d18f2ff20366cab719a",
+      "git_blob_sha": "0d641864e425e645177e434d4af0a3279cbc2d9b",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/search-log.json",
+      "group": "B01_attachment",
+      "bytes": 118095,
+      "sha256": "7b3c7cf495863e4a09997a7f487e960f1e68ffa7a7b67a174b237f224398da11",
+      "git_blob_sha": "fe1a7895765c3dc740ac06e1b93bef5e92bf9ed4",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/sources.json",
+      "group": "B01_attachment",
+      "bytes": 310613,
+      "sha256": "7d1a8946b1af08f714e4581ea0838257c48e53dc9b9a02bce47f51e1e63a973e",
+      "git_blob_sha": "a5745106bb406a0bfb268ba2107651b076a541be",
+      "available": true,
+      "reading_records": [
+        {
+          "reader": "root",
+          "path": "B01/sources.json",
+          "origin": "提供ZIP",
+          "read_scope": "CH05関連と同一DOI照合。全76資料を原著再読した意味ではない",
+          "purpose": "原著候補・既存S番号"
+        },
+        {
+          "reader": "ornament_growth",
+          "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/sources.json",
+          "scope": "指定再開対象と関係文献のレコードを読了。原著URLを再開して閲覧状態を更新。",
+          "record_ids": [
+            "S-B01-045",
+            "S-B01-049",
+            "S-B01-050",
+            "S-B01-051",
+            "S-B01-052",
+            "S-B01-053",
+            "S-B01-054",
+            "S-B01-055",
+            "S-B01-056",
+            "S-B01-060",
+            "S-B01-074"
+          ]
+        },
+        {
+          "reader": "anatomy",
+          "path": "input/b01/research/batches/B01/sources.json",
+          "scope": "頭骨・歯・骨格関連レコードを選択読解（S-B01-003,049,051,059等）",
+          "use": "引用と重複の発見のみ。B01既読表示を継承しない"
+        },
+        {
+          "reader": "grasp_tail",
+          "scope": "S-B01-050/058/059/062/063/064を選択読取。",
+          "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/sources.json"
+        }
+      ],
+      "read_status": "記録した範囲を閲覧"
+    },
+    {
+      "path": "B01/unresolved.json",
+      "group": "B01_attachment",
+      "bytes": 61986,
+      "sha256": "e9d4c9f97e30ea7b3c593caf9a6df4a6d8a8ada79a018d40a9bcce30f2b64b7c",
+      "git_blob_sha": "1f62d9163fddd02c1317ed0984b077646c36772a",
+      "available": true,
+      "reading_records": [
+        {
+          "reader": "root",
+          "path": "B01/unresolved.json",
+          "origin": "提供ZIP",
+          "read_scope": "Q05関連の全項目",
+          "purpose": "B02で引き受ける未処理"
+        },
+        {
+          "reader": "ornament_growth",
+          "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/unresolved.json",
+          "scope": "頭飾り、成長、SVL、nana、Parcher、Type A/Bに関わる未解決を検索・該当レコード参照。全47件の新規解決はしていない。"
+        },
+        {
+          "reader": "anatomy",
+          "path": "input/b01/research/batches/B01/unresolved.json",
+          "scope": "担当形態・比較に関係する未解決項目を選択読解",
+          "use": "不足領域と次回への課題"
+        },
+        {
+          "reader": "grasp_tail",
+          "scope": "U-B01-029/033を今回読取。他項目は出力された一部を閲覧したが担当外の検証はしない。",
+          "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/unresolved.json"
+        }
+      ],
+      "read_status": "記録した範囲を閲覧"
+    },
+    {
+      "path": "B01/verification.json",
+      "group": "B01_attachment",
+      "bytes": 5222,
+      "sha256": "a3f750cefff9a46b78067c18b0f91d3221481349e911d6c0e120a5728d772fa2",
+      "git_blob_sha": "8724d00f86d03d1b3e36e9eba2c6077220726022",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    },
+    {
+      "path": "B01/verify_records.py",
+      "group": "B01_attachment",
+      "bytes": 11757,
+      "sha256": "05b740078b2fa660803c8ea2bc6e13648bd921c08ea0c972acc6eb3430412dab",
+      "git_blob_sha": "d85318090451cee0a850f3b5fb1dc8b5d394762f",
+      "available": true,
+      "reading_records": [],
+      "read_status": "取得・hash照合のみ。内容は未読または今回の読解記録なし"
+    }
+  ],
+  "additional_reading_records": [
+    {
+      "reader": "root",
+      "path": "docs/research/00-research-plan.md",
+      "origin": "main 8033bb5f8c3056a0732b123055b3453fa7eda9d9",
+      "read_scope": "全文（分割して閲覧）",
+      "purpose": "調査・証拠・レビュー・締切の規約"
+    },
+    {
+      "reader": "root",
+      "path": "docs/research/01-book-outline.md",
+      "origin": "同上",
+      "read_scope": "CH06、前後の章とB02に関係する箇所",
+      "purpose": "Q番号・他章への範囲"
+    },
+    {
+      "reader": "root",
+      "path": "docs/research/02-research-batches.md",
+      "origin": "同上",
+      "read_scope": "担当表、B00〜B09、B19、共通運用",
+      "purpose": "主担当・引継ぎ先の名称"
+    },
+    {
+      "reader": "root",
+      "path": "research/batches/B00/07-handoff.md",
+      "origin": "main及びB00ローカル成果",
+      "read_scope": "全文",
+      "purpose": "固定分類と未解決・番号の維持"
+    },
+    {
+      "reader": "root",
+      "path": "B00/project-state.json",
+      "origin": "ローカル元成果",
+      "read_scope": "全文",
+      "purpose": "保存版と次番号（B02では消費しない）"
+    },
+    {
+      "reader": "root",
+      "path": "B01/07-handoff.md",
+      "origin": "提供ZIP及びPR #3",
+      "read_scope": "全文",
+      "purpose": "完了範囲・未解決・担当の確認"
+    },
+    {
+      "reader": "root",
+      "path": "B01/project-state.json",
+      "origin": "提供ZIP",
+      "read_scope": "全文",
+      "purpose": "締切と分類、既存ID"
+    },
+    {
+      "reader": "root",
+      "path": "B01/sources.json",
+      "origin": "提供ZIP",
+      "read_scope": "CH05関連と同一DOI照合。全76資料を原著再読した意味ではない",
+      "purpose": "原著候補・既存S番号"
+    },
+    {
+      "reader": "root",
+      "path": "B01/claims.json",
+      "origin": "提供ZIP",
+      "read_scope": "CH05関連項目の構造と対象項目。各詳細は担当別記録",
+      "purpose": "Q05-01/02/03/05からの引継ぎ"
+    },
+    {
+      "reader": "root",
+      "path": "B01/unresolved.json",
+      "origin": "提供ZIP",
+      "read_scope": "Q05関連の全項目",
+      "purpose": "B02で引き受ける未処理"
+    },
+    {
+      "reader": "root",
+      "path": "B01/data/trait-comparisons.json",
+      "origin": "提供ZIP",
+      "read_scope": "全25レコードの取得・構造照合、各内容の読解は担当別記録",
+      "purpose": "形態・機能・成長の比較候補"
+    },
+    {
+      "reader": "root",
+      "path": "B01/data/taxon-concept-links.json",
+      "origin": "提供ZIP",
+      "read_scope": "全13レコード",
+      "purpose": "旧集団を現行名へ無条件に替えない"
+    },
+    {
+      "reader": "root",
+      "path": "B01/data/b00-fixed-taxon-index.json",
+      "origin": "提供ZIP",
+      "read_scope": "全241行をプログラムで構造・ID照合。使用種の名前を個別閲覧",
+      "purpose": "採用分類の参照索引。全種の原著再同定ではない"
+    },
+    {
+      "reader": "root",
+      "path": "B01/data/b00-handoff-reference.json",
+      "origin": "提供ZIP",
+      "read_scope": "分類・未解決・保存版の関連部分",
+      "purpose": "B00元成果と比較"
+    },
+    {
+      "reader": "root",
+      "path": "B00/sources.json",
+      "origin": "ローカル元成果",
+      "read_scope": "S-B00-022/023等、B02と同一DOIの資料カード",
+      "purpose": "今回の原著再確認と過去の閲覧を区別"
+    },
+    {
+      "reader": "ornament_growth",
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/07-handoff.md",
+      "scope": "全文を開始時に読了。B02への引継ぎと旧名・一般化制限を確認。"
+    },
+    {
+      "reader": "ornament_growth",
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/01-report.md",
+      "scope": "CH05と頭飾り・成長・計測に関わる節を読了。全章の再調査ではない。"
+    },
+    {
+      "reader": "ornament_growth",
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/sources.json",
+      "scope": "指定再開対象と関係文献のレコードを読了。原著URLを再開して閲覧状態を更新。",
+      "record_ids": [
+        "S-B01-045",
+        "S-B01-049",
+        "S-B01-050",
+        "S-B01-051",
+        "S-B01-052",
+        "S-B01-053",
+        "S-B01-054",
+        "S-B01-055",
+        "S-B01-056",
+        "S-B01-060",
+        "S-B01-074"
+      ]
+    },
+    {
+      "reader": "ornament_growth",
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/claims.json",
+      "scope": "対象文献に対応する主張と条件・留保を確認。B01の主張を無検証で採用しない。",
+      "record_ids": [
+        "C-B01-079",
+        "C-B01-084",
+        "C-B01-085",
+        "C-B01-092",
+        "C-B01-095",
+        "C-B01-096",
+        "C-B01-097",
+        "C-B01-098",
+        "C-B01-099",
+        "C-B01-100",
+        "C-B01-101",
+        "C-B01-102",
+        "C-B01-103",
+        "C-B01-104",
+        "C-B01-105",
+        "C-B01-107",
+        "C-B01-109",
+        "C-B01-111",
+        "C-B01-112",
+        "C-B01-120",
+        "C-B01-121",
+        "C-B01-123",
+        "C-B01-124",
+        "C-B01-125",
+        "C-B01-126",
+        "C-B01-127",
+        "C-B01-145"
+      ]
+    },
+    {
+      "reader": "ornament_growth",
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/unresolved.json",
+      "scope": "頭飾り、成長、SVL、nana、Parcher、Type A/Bに関わる未解決を検索・該当レコード参照。全47件の新規解決はしていない。"
+    },
+    {
+      "reader": "ornament_growth",
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/data/trait-comparisons.json",
+      "scope": "対象文献の比較表を確認。",
+      "record_ids": [
+        "M-B01-003",
+        "M-B01-006",
+        "M-B01-007",
+        "M-B01-008",
+        "M-B01-009",
+        "M-B01-010",
+        "M-B01-011",
+        "M-B01-012",
+        "M-B01-013",
+        "M-B01-014",
+        "M-B01-015",
+        "M-B01-016",
+        "M-B01-017",
+        "M-B01-019",
+        "M-B01-022",
+        "M-B01-023",
+        "M-B01-024",
+        "M-B01-025"
+      ]
+    },
+    {
+      "reader": "ornament_growth",
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/data/taxon-concept-links.json",
+      "scope": "nasutum/gallusと2014 Bradypodion未記載型に関わるリンクを確認。",
+      "record_ids": [
+        "H-B01-003",
+        "H-B01-004",
+        "H-B01-005",
+        "H-B01-009",
+        "H-B01-013"
+      ]
+    },
+    {
+      "reader": "ornament_growth",
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/data/b00-fixed-taxon-index.json",
+      "scope": "各採用T番号と受理名を照合。種数・IDを変更しない。"
+    },
+    {
+      "reader": "ornament_growth",
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/reviews/grasp_tail/review.json",
+      "scope": "35主張・11指摘を全文読解し、該当原著と照合した。修正と保留はrevision-log.jsonに記録。"
+    },
+    {
+      "reader": "ornament_growth",
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/reviews/grasp_tail/cache/sagi2025.xml",
+      "scope": "原著Study site、MARKモデルの夜間単位の段落を直接再読。1–3日間隔と解析のconsecutive略記を区別。"
+    },
+    {
+      "reader": "ornament_growth",
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/research/ornament_growth/cache/frydlova2019-chamaeleonidae-table1.json",
+      "scope": "原著Table1から抽出した46行を再集計。M23/F23、A区分全46、+40/±2/−4を確認。"
+    },
+    {
+      "reader": "anatomy",
+      "path": "b02_work/RESEARCH-INSTRUCTIONS.md",
+      "scope": "全文",
+      "use": "担当範囲・ID・台帳スキーマ・一次資料/旧名/図の制約を確認"
+    },
+    {
+      "reader": "anatomy",
+      "path": "input/b01/research/batches/B01/07-handoff.md",
+      "scope": "全文",
+      "use": "B02への形態・属間比較の引継ぎを確認。再読検証なしに主張を採用しない"
+    },
+    {
+      "reader": "anatomy",
+      "path": "input/b01/research/batches/B01/01-report.md",
+      "scope": "骨格/形態に関連する約393–450行相当",
+      "use": "頭骨・脊柱・成長/形態の原著入口"
+    },
+    {
+      "reader": "anatomy",
+      "path": "input/b01/research/batches/B01/sources.json",
+      "scope": "頭骨・歯・骨格関連レコードを選択読解（S-B01-003,049,051,059等）",
+      "use": "引用と重複の発見のみ。B01既読表示を継承しない"
+    },
+    {
+      "reader": "anatomy",
+      "path": "input/b01/research/batches/B01/claims.json",
+      "scope": "担当構造に関係する主張を選択読解",
+      "use": "一般化の注意点と原著候補"
+    },
+    {
+      "reader": "anatomy",
+      "path": "input/b01/research/batches/B01/unresolved.json",
+      "scope": "担当形態・比較に関係する未解決項目を選択読解",
+      "use": "不足領域と次回への課題"
+    },
+    {
+      "reader": "anatomy",
+      "path": "input/b01/research/batches/B01/data/trait-comparisons.json",
+      "scope": "担当構造に関係する行を選択読解",
+      "use": "属間差の確認先。数値の直接引用には未使用"
+    },
+    {
+      "reader": "anatomy",
+      "path": "input/b01/research/batches/B01/data/taxon-concept-links.json",
+      "scope": "旧Chamaeleo名・旧種概念に関係する行を選択読解",
+      "use": "過去名の現行名への自動置換禁止を確認"
+    },
+    {
+      "reader": "anatomy",
+      "path": "input/b01/research/batches/B01/data/b00-fixed-taxon-index.json",
+      "scope": "索引の説明と採用する現行種名のレコードを照合",
+      "use": "T IDを再採番せず、同名確認した種のみ対応付け"
+    },
+    {
+      "reader": "grasp_tail",
+      "scope": "全文",
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/07-handoff.md"
+    },
+    {
+      "reader": "grasp_tail",
+      "scope": "手足・尾・把握・形態比較の関連節を検索して読取。全章通読ではない。",
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/01-report.md"
+    },
+    {
+      "reader": "grasp_tail",
+      "scope": "S-B01-050/058/059/062/063/064を選択読取。",
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/sources.json"
+    },
+    {
+      "reader": "grasp_tail",
+      "scope": "C-B01-090/091/092/094/127を今回読取。",
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/claims.json"
+    },
+    {
+      "reader": "grasp_tail",
+      "scope": "U-B01-029/033を今回読取。他項目は出力された一部を閲覧したが担当外の検証はしない。",
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/unresolved.json"
+    },
+    {
+      "reader": "grasp_tail",
+      "scope": "M-B01-001/002/003/005を読取。",
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/data/trait-comparisons.json"
+    },
+    {
+      "reader": "grasp_tail",
+      "scope": "H-B01-001–013を読取。特にH009/H010/H011を採用。",
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/data/taxon-concept-links.json"
+    },
+    {
+      "reader": "grasp_tail",
+      "scope": "担当研究の学名を照合。未確定旧概念にはT番号を付けない。",
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/data/b00-fixed-taxon-index.json"
+    }
+  ],
+  "limitations": [
+    "B01は調査開始時点でmainに未統合。PR #3は一部ファイルのみのため、機械台帳・形態比較等は提供ZIPから読んだ。",
+    "B00提供ZIP本体は今回再取得していない。mainのB00文書、既存ローカルB00成果とB01に保持された固定索引を利用した。",
+    "取得した83ファイル全てを内容まで精読した意味ではない。原著PDFの閲覧状況はsources.jsonを正とする。"
+  ],
+  "b01_zip_sha256": "f1333fda48dbc5906c30eb5acf0dc7e2ac7b13c219fc73a47581810add4d3a0b",
+  "source_of_truth": "固定分類はB00取得版。B02の科学的採用は今回の原資料確認と各資料カードによる。"
+}

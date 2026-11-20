@@ -1,0 +1,85 @@
+{
+  "project": "odoleon",
+  "batch": "B02",
+  "title": "骨格、手足、尾が支える体",
+  "version": "1.1",
+  "research_date": "2026-11-21",
+  "timezone": "Asia/Tokyo",
+  "edition_cutoff": "2026-11-20",
+  "cutoff_changes": [],
+  "plan": {
+    "version": "1.0",
+    "created_on": "2026-11-20",
+    "path": "docs/research/00-research-plan.md",
+    "commit": "8033bb5f8c3056a0732b123055b3453fa7eda9d9"
+  },
+  "classification": {
+    "source": "The Reptile Database",
+    "edition": "B00 2026-11-20取得オンライン版、2026-10-01配布チェックリストと名称集合照合済み",
+    "accepted_species": 241,
+    "genera": 12,
+    "taxon_id_range": [
+      "T0001",
+      "T0241"
+    ],
+    "new_taxon_ids_allocated": false,
+    "note": "今回の再集計や最新版への変更ではない。B00の固定版を維持。"
+  },
+  "inputs": {
+    "main_commit": "8033bb5f8c3056a0732b123055b3453fa7eda9d9",
+    "b00_pr": 2,
+    "b00_merged": true,
+    "b01_pr": 3,
+    "b01_merged_at_start": false,
+    "b01_head_commit": "a8d85c0520c0e473349550dba51d2e6378d395a3",
+    "b01_zip": "odoleon_B01_20261120_v1.1(1).zip",
+    "b01_zip_sha256": "f1333fda48dbc5906c30eb5acf0dc7e2ac7b13c219fc73a47581810add4d3a0b",
+    "b01_zip_files": 83
+  },
+  "counts": {
+    "sources": 69,
+    "claims": 123,
+    "searches": 88,
+    "unresolved": 52,
+    "figures": 19,
+    "comparisons": 26
+  },
+  "next_ids": {
+    "S": "S-B02-070",
+    "C": "C-B02-124",
+    "L": "L-B02-089",
+    "U": "U-B02-053",
+    "F": "F-B02-020",
+    "M": "M-B02-027"
+  },
+  "question_status_counts": {
+    "限定的回答": 5
+  },
+  "handoff_ready": true,
+  "all_questions_final": false,
+  "unstarted_questions": [],
+  "post_cutoff_sources": [],
+  "original_fulltexts_redistributed": false,
+  "scope_note": "回答と台帳・図設計・未解決・レビューを渡せる状態。書籍本文・全科の完成解剖図ではない。",
+  "github": {
+    "branch": "research/B02-anatomy-20261121",
+    "base": "main",
+    "auto_merge": false
+  },
+  "review": {
+    "initial_claims": 122,
+    "additional_claims": 1,
+    "current_claims_reviewed": 123,
+    "primary_findings": 32,
+    "secondary_findings": 6,
+    "reading_scope_is_not_fulltext_guarantee": true
+  },
+  "unresolved_status_counts": {
+    "限定的回答": 12,
+    "確認待ち": 34,
+    "調査中": 4,
+    "調べても不明": 1,
+    "未着手": 1
+  },
+  "next_ids_note": "この版の値。再開時にはリポジトリ現行台帳の最大番号を再確認してから採番する。"
+}

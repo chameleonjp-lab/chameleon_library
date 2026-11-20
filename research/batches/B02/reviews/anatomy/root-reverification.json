@@ -1,0 +1,113 @@
+{
+  "reviewer": "anatomy",
+  "work_unit_checked": "root",
+  "verified_at": "2026-11-20T17:42:31.342988+00:00",
+  "scope": "指摘修正箇所だけの独立再確認。初回の46主張レビューを置き換えない。",
+  "review_file": "review.json",
+  "target_sha256": {
+    "report.md": "bb1e125c275dd12c120ab19e1c40c8b4265497630eb9c831b32cf50498d80a8f",
+    "sources.json": "0c192130f57e3151c387b077ed145df83c64320160e1f97de5eb0db5ca207946",
+    "claims.json": "cc59bf5970971d9c851efc00a1f3d3b72ee85d9886505b8392b3bae61c594ef8",
+    "revision-log.json": "ecae98b44c7087d00324452d92d63d09a78f4ebbaa30a9e634551f63e168d339"
+  },
+  "initial_manifest": "../../initial/draft-manifest.json",
+  "initial_files_unchanged": true,
+  "initial_sha256_checks": {
+    "01-report.md": true,
+    "claims.json": true,
+    "data/anatomy-coverage.json": true,
+    "data/anatomy-input-reading.json": true,
+    "data/b00-fixed-taxon-index.json": true,
+    "data/b01-taxon-concept-links.json": true,
+    "data/grasp_tail-input-reading.json": true,
+    "data/optic-data-audit.json": true,
+    "data/ornament_growth-input-reading.json": true,
+    "data/prior-source-crosswalk.json": true,
+    "data/root-input-reading.json": true,
+    "figure-designs.json": true,
+    "id-aliases.json": true,
+    "search-log.json": true,
+    "sources.json": true,
+    "study-comparisons.json": true,
+    "unresolved.json": true
+  },
+  "files_modified_in_other_work_units": [],
+  "checks": [
+    {
+      "finding_id": "R-anatomy-005",
+      "claim_ids_initial": [
+        "C-B02-112",
+        "C-B02-113"
+      ],
+      "claim_ids_current": [
+        "C-RT-003",
+        "C-RT-004"
+      ],
+      "source_ids_current": [
+        "S-RT-003"
+      ],
+      "status": "修正反映を原著と独立照合、適合",
+      "original_sources_checked": [
+        {
+          "doi": "10.3389/fnana.2020.00049",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7457009/fullTextXML",
+          "cache": "../../cache/lorincz2020.xml",
+          "locations": "Table1、Animals/Fixation and Sectioning、Results Medulla and Spinal Cord、Fig.13f,m図注",
+          "read_scope": "公式保存XMLの該当本文・表・図注を再読。細胞像の再計数は未実施"
+        }
+      ],
+      "verified_changes": [
+        "本文から「成体側」を削除し、方法・Table1で確認できない成長段階を補っていない",
+        "C. calyptratus研究全体3個体と脊髄像の個体別n未記載をS-RT-003、C-RT-003/004、本文で分離",
+        "Fig.13fの主に放射状のグリアとmの放射状グリア・星状細胞という図注が定性所見と対応"
+      ],
+      "remaining_limits": [
+        "3個体すべてで同じ脊髄所見を観察したとの主張にはしない",
+        "性・成長段階・部位別個体数の不明は残る",
+        "GFAPの標識範囲を全支持細胞の分布と同一視しない"
+      ],
+      "additional_action_required": false
+    },
+    {
+      "finding_id": "R-anatomy-006",
+      "claim_ids_initial": [
+        "C-B02-120"
+      ],
+      "claim_ids_current": [
+        "C-RT-011"
+      ],
+      "source_ids_current": [
+        "S-RT-001",
+        "S-RT-005"
+      ],
+      "status": "修正反映を原著と独立照合、適合",
+      "original_sources_checked": [
+        {
+          "doi": "10.1038/s41598-025-20357-3",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12603110/fullTextXML",
+          "cache": "../../cache/collins2025.xml",
+          "locations": "Introductionのwavy fibers段落、Discussionのwavy fibers/Bennis2001参照",
+          "read_scope": "公式原著XMLの該当本文を再読。元3D画像の再解析なし"
+        },
+        {
+          "doi": "10.1159/000047261",
+          "url": "https://www.academia.edu/88069140/A_Quantitative_Ultrastructural_Study_of_the_Optic_Nerve_of_the_Chameleon",
+          "evidence_ref": "turn809930823view2",
+          "locations": "pp.49–50 Materials and Methods、Normal Material、Immunocytochemical Procedures、周辺Results",
+          "read_scope": "著者公開リプリントの本文抽出を再読。数値表の組版・原図画像は未照合"
+        }
+      ],
+      "verified_changes": [
+        "本文を「神経内の個々の線維の微細構造」に直し、カメレオンで波打つ線維を観察したという意味を除いた",
+        "C-RT-011の電子顕微鏡による線維微細構造とmicroCTによる神経全体の経路の区別に本文が一致",
+        "Collinsは他動物の波打つ線維とカメレオンでの非検出を区別する。Bennisの電子顕微鏡の観察尺度とも整合"
+      ],
+      "remaining_limits": [
+        "Bennisの原表数値・断面単位を今回新たに確定していない",
+        "神経の曲がりの機能・全科分布・力の実測を追加実証したものではない"
+      ],
+      "additional_action_required": false
+    }
+  ],
+  "conclusion": "対象2指摘の修正は適合。原著の性・齢・部位別nおよび数値の保留は維持する。"
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "path": "docs/research/00-research-plan.md",
+    "origin": "main 8033bb5f8c3056a0732b123055b3453fa7eda9d9",
+    "read_scope": "全文（分割して閲覧）",
+    "purpose": "調査・証拠・レビュー・締切の規約"
+  },
+  {
+    "path": "docs/research/01-book-outline.md",
+    "origin": "同上",
+    "read_scope": "CH06、前後の章とB02に関係する箇所",
+    "purpose": "Q番号・他章への範囲"
+  },
+  {
+    "path": "docs/research/02-research-batches.md",
+    "origin": "同上",
+    "read_scope": "担当表、B00〜B09、B19、共通運用",
+    "purpose": "主担当・引継ぎ先の名称"
+  },
+  {
+    "path": "research/batches/B00/07-handoff.md",
+    "origin": "main及びB00ローカル成果",
+    "read_scope": "全文",
+    "purpose": "固定分類と未解決・番号の維持"
+  },
+  {
+    "path": "B00/project-state.json",
+    "origin": "ローカル元成果",
+    "read_scope": "全文",
+    "purpose": "保存版と次番号（B02では消費しない）"
+  },
+  {
+    "path": "B01/07-handoff.md",
+    "origin": "提供ZIP及びPR #3",
+    "read_scope": "全文",
+    "purpose": "完了範囲・未解決・担当の確認"
+  },
+  {
+    "path": "B01/project-state.json",
+    "origin": "提供ZIP",
+    "read_scope": "全文",
+    "purpose": "締切と分類、既存ID"
+  },
+  {
+    "path": "B01/sources.json",
+    "origin": "提供ZIP",
+    "read_scope": "CH05関連と同一DOI照合。全76資料を原著再読した意味ではない",
+    "purpose": "原著候補・既存S番号"
+  },
+  {
+    "path": "B01/claims.json",
+    "origin": "提供ZIP",
+    "read_scope": "CH05関連項目の構造と対象項目。各詳細は担当別記録",
+    "purpose": "Q05-01/02/03/05からの引継ぎ"
+  },
+  {
+    "path": "B01/unresolved.json",
+    "origin": "提供ZIP",
+    "read_scope": "Q05関連の全項目",
+    "purpose": "B02で引き受ける未処理"
+  },
+  {
+    "path": "B01/data/trait-comparisons.json",
+    "origin": "提供ZIP",
+    "read_scope": "全25レコードの取得・構造照合、各内容の読解は担当別記録",
+    "purpose": "形態・機能・成長の比較候補"
+  },
+  {
+    "path": "B01/data/taxon-concept-links.json",
+    "origin": "提供ZIP",
+    "read_scope": "全13レコード",
+    "purpose": "旧集団を現行名へ無条件に替えない"
+  },
+  {
+    "path": "B01/data/b00-fixed-taxon-index.json",
+    "origin": "提供ZIP",
+    "read_scope": "全241行をプログラムで構造・ID照合。使用種の名前を個別閲覧",
+    "purpose": "採用分類の参照索引。全種の原著再同定ではない"
+  },
+  {
+    "path": "B01/data/b00-handoff-reference.json",
+    "origin": "提供ZIP",
+    "read_scope": "分類・未解決・保存版の関連部分",
+    "purpose": "B00元成果と比較"
+  },
+  {
+    "path": "B00/sources.json",
+    "origin": "ローカル元成果",
+    "read_scope": "S-B00-022/023等、B02と同一DOIの資料カード",
+    "purpose": "今回の原著再確認と過去の閲覧を区別"
+  }
+]

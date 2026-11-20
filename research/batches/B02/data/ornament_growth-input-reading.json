@@ -1,0 +1,119 @@
+{
+  "read_at": "2026-11-21 Asia/Tokyo",
+  "records": [
+    {
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/07-handoff.md",
+      "scope": "全文を開始時に読了。B02への引継ぎと旧名・一般化制限を確認。"
+    },
+    {
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/01-report.md",
+      "scope": "CH05と頭飾り・成長・計測に関わる節を読了。全章の再調査ではない。"
+    },
+    {
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/sources.json",
+      "scope": "指定再開対象と関係文献のレコードを読了。原著URLを再開して閲覧状態を更新。",
+      "record_ids": [
+        "S-B01-045",
+        "S-B01-049",
+        "S-B01-050",
+        "S-B01-051",
+        "S-B01-052",
+        "S-B01-053",
+        "S-B01-054",
+        "S-B01-055",
+        "S-B01-056",
+        "S-B01-060",
+        "S-B01-074"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/claims.json",
+      "scope": "対象文献に対応する主張と条件・留保を確認。B01の主張を無検証で採用しない。",
+      "record_ids": [
+        "C-B01-079",
+        "C-B01-084",
+        "C-B01-085",
+        "C-B01-092",
+        "C-B01-095",
+        "C-B01-096",
+        "C-B01-097",
+        "C-B01-098",
+        "C-B01-099",
+        "C-B01-100",
+        "C-B01-101",
+        "C-B01-102",
+        "C-B01-103",
+        "C-B01-104",
+        "C-B01-105",
+        "C-B01-107",
+        "C-B01-109",
+        "C-B01-111",
+        "C-B01-112",
+        "C-B01-120",
+        "C-B01-121",
+        "C-B01-123",
+        "C-B01-124",
+        "C-B01-125",
+        "C-B01-126",
+        "C-B01-127",
+        "C-B01-145"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/unresolved.json",
+      "scope": "頭飾り、成長、SVL、nana、Parcher、Type A/Bに関わる未解決を検索・該当レコード参照。全47件の新規解決はしていない。"
+    },
+    {
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/data/trait-comparisons.json",
+      "scope": "対象文献の比較表を確認。",
+      "record_ids": [
+        "M-B01-003",
+        "M-B01-006",
+        "M-B01-007",
+        "M-B01-008",
+        "M-B01-009",
+        "M-B01-010",
+        "M-B01-011",
+        "M-B01-012",
+        "M-B01-013",
+        "M-B01-014",
+        "M-B01-015",
+        "M-B01-016",
+        "M-B01-017",
+        "M-B01-019",
+        "M-B01-022",
+        "M-B01-023",
+        "M-B01-024",
+        "M-B01-025"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/data/taxon-concept-links.json",
+      "scope": "nasutum/gallusと2014 Bradypodion未記載型に関わるリンクを確認。",
+      "record_ids": [
+        "H-B01-003",
+        "H-B01-004",
+        "H-B01-005",
+        "H-B01-009",
+        "H-B01-013"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/input/b01/research/batches/B01/data/b00-fixed-taxon-index.json",
+      "scope": "各採用T番号と受理名を照合。種数・IDを変更しない。"
+    },
+    {
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/reviews/grasp_tail/review.json",
+      "scope": "35主張・11指摘を全文読解し、該当原著と照合した。修正と保留はrevision-log.jsonに記録。"
+    },
+    {
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/reviews/grasp_tail/cache/sagi2025.xml",
+      "scope": "原著Study site、MARKモデルの夜間単位の段落を直接再読。1–3日間隔と解析のconsecutive略記を区別。"
+    },
+    {
+      "path": "/workspace/scratch/6b091d4109fb/b02_work/research/ornament_growth/cache/frydlova2019-chamaeleonidae-table1.json",
+      "scope": "原著Table1から抽出した46行を再集計。M23/F23、A区分全46、+40/±2/−4を確認。"
+    }
+  ],
+  "note": "B01は調査の手掛かり。新規原著閲覧はsources.jsonに別記。"
+}

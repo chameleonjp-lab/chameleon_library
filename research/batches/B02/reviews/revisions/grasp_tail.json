@@ -1,0 +1,700 @@
+{
+  "work_unit": "grasp_tail",
+  "revised_at": "2026-11-20T17:33:26+00:00",
+  "review_source": "reviews/anatomy/review.json",
+  "findings_addressed": [
+    "R-anatomy-002",
+    "R-anatomy-003",
+    "R-anatomy-004"
+  ],
+  "findings_reserved_for_root": [
+    "R-anatomy-001",
+    "R-anatomy-005",
+    "R-anatomy-006"
+  ],
+  "status": "担当箇所の修正を保存。独立再確認待ち。",
+  "original_rechecks": [
+    {
+      "source_id": "S-GT-009",
+      "formal_id": "S-B02-029",
+      "locations": "査読受理後著者稿の冒頭版注記、Abstract、Methods、Results/Discussion、主図1–2説明。正式版は出版社公開Synopsis・書誌のみ。",
+      "evidence_refs": [
+        "turn801442971view1",
+        "turn952718698view0"
+      ],
+      "unresolved": "正式版本文・図頁・補足入力は未照合。組合せ順位を保留維持。"
+    },
+    {
+      "source_id": "S-GT-004",
+      "formal_id": "S-B02-024",
+      "locations": "原著PDF Methods pp.7–8。ページをPNGへ変換して目視。",
+      "values": {
+        "shedding": "生体摩擦・登坂は脱皮後1週間以内",
+        "friction_temperature_C": [
+          20,
+          24
+        ],
+        "friction_relative_humidity_percent": [
+          45,
+          55
+        ]
+      },
+      "limit": "温湿度は摩擦測定節。登坂や全実験へ一般化しない。"
+    },
+    {
+      "source_id": "S-GT-017",
+      "formal_id": "S-B02-037",
+      "locations": "出版社About this article：Received 09 September 1947、Issue date November 1948。",
+      "evidence_refs": [
+        "turn276787126view0"
+      ],
+      "limit": "原稿受領日を採択日と訳さない。後続資料の1947表記の原因は断定しない。C-GT-018/C-B02-059の科学的本文は変更しない。"
+    }
+  ],
+  "changed_files": [
+    "sources.json",
+    "claims.json",
+    "study-comparisons.json",
+    "unresolved.json",
+    "search-log.json",
+    "report.md"
+  ],
+  "ledger_changes": [
+    {
+      "path": "sources.json/S-GT-004/evidence_refs",
+      "before": [
+        "turn254719032view2",
+        "turn326888205view0",
+        "local cache/spinner2014.pdf"
+      ],
+      "after": [
+        "turn254719032view2",
+        "turn326888205view0",
+        "local cache/spinner2014.pdf",
+        "L-GT-028"
+      ]
+    },
+    {
+      "path": "sources.json/S-GT-004/experimental_conditions",
+      "before": null,
+      "after": {
+        "live_friction_and_climbing": {
+          "shedding": "脱皮完了後1週間以内"
+        },
+        "friction_measurements": {
+          "temperature_C": [
+            20,
+            24
+          ],
+          "relative_humidity_percent": [
+            45,
+            55
+          ]
+        },
+        "climbing_temperature_and_humidity": "当該記載からは確認できない。摩擦測定の値を転用しない。"
+      }
+    },
+    {
+      "path": "sources.json/S-GT-004/methods",
+      "before": [
+        "体重74/80/58 g、足幅31/29/25 mm。麻酔下の手足と径15 mm円筒の摩擦。589/981 mNの全荷重、5基質、1.5 m/hで移動。",
+        "木／ガラス棒6–22 mmを10°刻みで傾け滑る角度を記録。腹・尾接触は除外して再試行。"
+      ],
+      "after": [
+        "体重74/80/58 g、足幅31/29/25 mm。麻酔下の手足と径15 mm円筒の摩擦。589/981 mNの全荷重、5基質、1.5 m/hで移動。",
+        "木／ガラス棒6–22 mmを10°刻みで傾け滑る角度を記録。腹・尾接触は除外して再試行。",
+        "生体の摩擦試験と登坂試験は、脱皮を終えてから1週間以内に行った（Methods p.7）。",
+        "摩擦測定節の室内条件は20–24°C、相対湿度45–55%（p.8）。登坂や全実験に共通の条件とは記さない。"
+      ]
+    },
+    {
+      "path": "sources.json/S-GT-004/read_locations",
+      "before": [
+        "Methods、Tables1–2、Figs4–6、Discussion"
+      ],
+      "after": [
+        "Methods、Tables1–2、Figs4–6、Discussion",
+        "Methods pp.7–8：脱皮後の実施時期、摩擦測定の温湿度。改訂時にPDFページを画像化して目視。"
+      ]
+    },
+    {
+      "path": "sources.json/S-GT-004/scope/shedding_condition",
+      "before": null,
+      "after": "生体摩擦・登坂試験：脱皮完了後1週間以内。"
+    },
+    {
+      "path": "sources.json/S-GT-009/evidence_refs",
+      "before": [
+        "turn759447790view1",
+        "turn442874602view0",
+        "turn442874602view1",
+        "local cache/web_batch_02.txt"
+      ],
+      "after": [
+        "turn759447790view1",
+        "turn442874602view0",
+        "turn442874602view1",
+        "local cache/web_batch_02.txt",
+        "turn801442971view1",
+        "turn952718698view0",
+        "L-GT-028"
+      ]
+    },
+    {
+      "path": "sources.json/S-GT-009/limitations",
+      "before": [
+        "生体の尾全体の発揮力予測を目的とせず、実測の活性化データもない。",
+        "ilio-caudalis背側部の最も非効率な組合せが要旨（基部骨＋先端筋）とResults/Discussion（先端骨＋基部筋）で食い違うため固有組合せの優劣は保留。"
+      ],
+      "after": [
+        "生体の尾全体の発揮力予測を目的とせず、実測の活性化データもない。",
+        "査読受理後著者稿で、ilio-caudalis背側部の最も非効率な組合せはAbstract（基部骨＋先端筋）とResults/Discussion（先端骨＋基部筋）で逆。正式版公開Synopsisも著者稿Abstractと同じだが、正式版本文は未照合。固有組合せの優劣は保留。"
+      ]
+    },
+    {
+      "path": "sources.json/S-GT-009/publication_version",
+      "before": null,
+      "after": "正式版：Integrative and Comparative Biology 61(2):455–463、2021。巻頁は書誌情報。"
+    },
+    {
+      "path": "sources.json/S-GT-009/read_locations",
+      "before": [
+        "pp.455–462、Methods/Results/Discussion、Figs1–5、筋付着節"
+      ],
+      "after": [
+        "査読受理後著者稿の版注記、Abstract、Methods、Results（筋付着・効率）、Discussion、主図1–2の説明。正式版pp.455–463の本文・図番号は未照合。",
+        "出版社の正式版公開Synopsis・巻号頁・公開日。正式要旨の最低効率組合せは著者稿要旨と同じ。"
+      ]
+    },
+    {
+      "path": "sources.json/S-GT-009/read_version",
+      "before": null,
+      "after": "査読受理後・組版と編集前の著者稿（Academia掲載）。正式版は公開Synopsisと書誌を確認し、本文・図の頁は未照合。"
+    },
+    {
+      "path": "sources.json/S-GT-017/evidence_refs",
+      "before": [
+        "turn736725749view0"
+      ],
+      "after": [
+        "turn736725749view0",
+        "turn276787126view0",
+        "L-GT-028"
+      ]
+    },
+    {
+      "path": "sources.json/S-GT-017/limitations",
+      "before": [
+        "全文未取得のため神経走行・標本数を断定しない。",
+        "1947-09-09は受理日、出版は1948-11。後続論文の1947を採用しない。"
+      ],
+      "after": [
+        "全文未取得のため神経走行・標本数を断定しない。",
+        "1947年9月9日は原稿受領日（Received）、出版は1948年11月。後続資料の1947表記は受領日の年と一致するが、その由来は断定しない。"
+      ]
+    },
+    {
+      "path": "sources.json/S-GT-017/publication_dates",
+      "before": null,
+      "after": {
+        "received": "1947-09-09",
+        "issue_date": "1948-11",
+        "accepted": "未確認（出版社の当該欄はReceivedでありAcceptedではない）"
+      }
+    },
+    {
+      "path": "claims.json/C-GT-005/caveats",
+      "before": [
+        "各試験の生体nは2と3。ヤモリ型の接着性能を直接証明したものではない。",
+        "摩擦係数は荷重・基質・接触状態で変わる。"
+      ],
+      "after": [
+        "各試験の生体nは2と3。ヤモリ型の接着性能を直接証明したものではない。",
+        "摩擦係数は荷重・基質・接触状態で変わる。",
+        "S-GT-004の生体試験は脱皮後1週間以内であり、脱皮中や脱皮後の全期間の性能を示すものではない。"
+      ]
+    },
+    {
+      "path": "claims.json/C-GT-005/conditions/environment_by_experiment",
+      "before": null,
+      "after": {
+        "source_id": "S-GT-004",
+        "friction_measurements": {
+          "temperature_C": [
+            20,
+            24
+          ],
+          "relative_humidity_percent": [
+            45,
+            55
+          ]
+        },
+        "climbing_temperature_and_humidity": "確認できない。摩擦測定の値をそのまま当てはめない。"
+      }
+    },
+    {
+      "path": "claims.json/C-GT-005/conditions/shedding_condition",
+      "before": null,
+      "after": "S-GT-004：生体摩擦・登坂試験は脱皮完了後1週間以内。S-GT-003の脱皮段階1とは資料別に扱う。"
+    },
+    {
+      "path": "claims.json/C-GT-005/source_locations",
+      "before": [
+        {
+          "source_id": "S-GT-003",
+          "location": "§2(c),§3(c),Fig4"
+        },
+        {
+          "source_id": "S-GT-004",
+          "location": "Methods; Tables1–2; Figs4–5"
+        }
+      ],
+      "after": [
+        {
+          "source_id": "S-GT-003",
+          "location": "§2(c),§3(c),Fig4"
+        },
+        {
+          "source_id": "S-GT-004",
+          "location": "Methods; Tables1–2; Figs4–5; Methods pp.7–8（脱皮時期・摩擦温湿度）"
+        }
+      ]
+    },
+    {
+      "path": "claims.json/C-GT-006/caveats",
+      "before": [
+        "試験した5基質の範囲。粒子径と表面粗さを区別する。",
+        "麻酔下の滑り摩擦を自由行動時の握力へそのまま換算しない。"
+      ],
+      "after": [
+        "試験した5基質の範囲。粒子径と表面粗さを区別する。",
+        "麻酔下の滑り摩擦を自由行動時の握力へそのまま換算しない。",
+        "S-GT-004の生体試験は脱皮後1週間以内であり、脱皮中や脱皮後の全期間の性能を示すものではない。"
+      ]
+    },
+    {
+      "path": "claims.json/C-GT-006/conditions/environment_by_experiment",
+      "before": null,
+      "after": {
+        "source_id": "S-GT-004",
+        "friction_measurements": {
+          "temperature_C": [
+            20,
+            24
+          ],
+          "relative_humidity_percent": [
+            45,
+            55
+          ]
+        },
+        "climbing_temperature_and_humidity": "確認できない。摩擦測定の値をそのまま当てはめない。"
+      }
+    },
+    {
+      "path": "claims.json/C-GT-006/conditions/shedding_condition",
+      "before": null,
+      "after": "S-GT-004：生体摩擦・登坂試験は脱皮完了後1週間以内。"
+    },
+    {
+      "path": "claims.json/C-GT-006/source_locations",
+      "before": [
+        {
+          "source_id": "S-GT-004",
+          "location": "Results; Table2; Fig4"
+        }
+      ],
+      "after": [
+        {
+          "source_id": "S-GT-004",
+          "location": "Results; Table2; Fig4; Methods pp.7–8（脱皮時期・摩擦温湿度）"
+        }
+      ]
+    },
+    {
+      "path": "claims.json/C-GT-007/caveats",
+      "before": [
+        "登坂の違いは実測。爪の寄与は無爪操作で分離した結果ではない。",
+        "尾・腹の接触試行を除いた条件。全身の野外移動能力とは違う。"
+      ],
+      "after": [
+        "登坂の違いは実測。爪の寄与は無爪操作で分離した結果ではない。",
+        "尾・腹の接触試行を除いた条件。全身の野外移動能力とは違う。",
+        "S-GT-004の生体試験は脱皮後1週間以内であり、脱皮中や脱皮後の全期間の性能を示すものではない。"
+      ]
+    },
+    {
+      "path": "claims.json/C-GT-007/conditions/environment_by_experiment",
+      "before": null,
+      "after": {
+        "source_id": "S-GT-004",
+        "friction_measurements": {
+          "temperature_C": [
+            20,
+            24
+          ],
+          "relative_humidity_percent": [
+            45,
+            55
+          ]
+        },
+        "climbing_temperature_and_humidity": "確認できない。摩擦測定の値をそのまま当てはめない。"
+      }
+    },
+    {
+      "path": "claims.json/C-GT-007/conditions/shedding_condition",
+      "before": null,
+      "after": "S-GT-004：生体摩擦・登坂試験は脱皮完了後1週間以内。"
+    },
+    {
+      "path": "claims.json/C-GT-007/source_locations",
+      "before": [
+        {
+          "source_id": "S-GT-004",
+          "location": "Methods climbing; Fig6; Discussion"
+        }
+      ],
+      "after": [
+        {
+          "source_id": "S-GT-004",
+          "location": "Methods climbing; Fig6; Discussion; Methods pp.7–8（脱皮時期・摩擦温湿度）"
+        }
+      ]
+    },
+    {
+      "path": "claims.json/C-GT-016/conditions/source_version",
+      "before": null,
+      "after": "S-GT-009：査読受理後の著者稿。正式版公開要旨を別照合。正式版の本文・図頁は未照合。"
+    },
+    {
+      "path": "claims.json/C-GT-016/source_locations",
+      "before": [
+        {
+          "source_id": "S-GT-009",
+          "location": "Methods muscular reconstructions; Results muscle descriptions; Figs1–3"
+        }
+      ],
+      "after": [
+        {
+          "source_id": "S-GT-009",
+          "location": "査読受理後著者稿：Methods muscular reconstructions; Results muscle descriptions; 主図1–2説明。正式版図頁は未照合。"
+        }
+      ]
+    },
+    {
+      "path": "claims.json/C-GT-017/caveats",
+      "before": [
+        "仮定応力30 N/cm²、仮定関節剛性、筋1群ずつ。生きた尾全体の握力の予測ではない。",
+        "要旨と本文で最低効率の組合せが食い違うため、その細部は保留。"
+      ],
+      "after": [
+        "仮定応力30 N/cm²、仮定関節剛性、筋1群ずつ。生きた尾全体の握力の予測ではない。",
+        "査読受理後著者稿の要旨と本文で最低効率の組合せが逆。正式版公開要旨は著者稿要旨と一致するが、正式版本文は未照合のため細部を保留。"
+      ]
+    },
+    {
+      "path": "claims.json/C-GT-017/conditions/source_version",
+      "before": null,
+      "after": "S-GT-009：査読受理後の著者稿。正式版公開要旨を別照合。正式版の本文・図頁は未照合。"
+    },
+    {
+      "path": "claims.json/C-GT-017/source_locations",
+      "before": [
+        {
+          "source_id": "S-GT-009",
+          "location": "Methods model construction; Results; Discussion"
+        }
+      ],
+      "after": [
+        {
+          "source_id": "S-GT-009",
+          "location": "査読受理後著者稿：Methods model construction; Results; Discussion; 主図1–2説明。正式版図頁は未照合。"
+        }
+      ]
+    },
+    {
+      "path": "claims.json/C-GT-018/conditions/source_version",
+      "before": null,
+      "after": "S-GT-009：査読受理後の著者稿。正式版公開要旨を別照合。正式版の本文・図頁は未照合。"
+    },
+    {
+      "path": "claims.json/C-GT-018/source_locations",
+      "before": [
+        {
+          "source_id": "S-GT-008",
+          "location": "§2.3 landmark20"
+        },
+        {
+          "source_id": "S-GT-009",
+          "location": "Methods/Discussion model limitations"
+        },
+        {
+          "source_id": "S-GT-013",
+          "location": "Abstractのみ"
+        },
+        {
+          "source_id": "S-GT-017",
+          "location": "Summaryのみ"
+        }
+      ],
+      "after": [
+        {
+          "source_id": "S-GT-008",
+          "location": "§2.3 landmark20"
+        },
+        {
+          "source_id": "S-GT-009",
+          "location": "査読受理後著者稿：Methods/Discussion model limitations。正式版本文は未照合。"
+        },
+        {
+          "source_id": "S-GT-013",
+          "location": "Abstractのみ"
+        },
+        {
+          "source_id": "S-GT-017",
+          "location": "Summaryのみ"
+        }
+      ]
+    },
+    {
+      "path": "claims.json/C-GT-032/caveats",
+      "before": [
+        "モデル全体の定性的結論を否定するものではない。原入力・訂正文確認が必要。"
+      ],
+      "after": [
+        "モデル全体の定性的結論を否定するものではない。原入力・訂正文確認が必要。",
+        "確認できた不一致は著者稿内の記載。正式版本文にも同じ不一致があると断定しない。"
+      ]
+    },
+    {
+      "path": "claims.json/C-GT-032/conditions/source_version",
+      "before": null,
+      "after": "S-GT-009：査読受理後の著者稿。正式版公開要旨を別照合。正式版の本文・図頁は未照合。"
+    },
+    {
+      "path": "claims.json/C-GT-032/source_locations",
+      "before": [
+        {
+          "source_id": "S-GT-009",
+          "location": "Abstract; Results; Discussion"
+        }
+      ],
+      "after": [
+        {
+          "source_id": "S-GT-009",
+          "location": "査読受理後著者稿：Abstract; Results; Discussion。別に正式版公開Synopsisを確認。正式版本文は未照合。"
+        }
+      ]
+    },
+    {
+      "path": "claims.json/C-GT-032/text",
+      "before": "Luger2021モデルの要旨とResults/Discussionは、ilio-caudalis背側部の最も非効率な骨・筋の組合せを逆に記載している。",
+      "after": "Luger2021の査読受理後著者稿では、ilio-caudalis背側部の最も非効率な骨・筋の組合せをAbstractとResults/Discussionで逆に記載している。正式版の公開Synopsisは著者稿Abstractと同じだが、正式版本文は未確認である。"
+    },
+    {
+      "path": "study-comparisons.json/M-GT-002/cautions",
+      "before": [
+        "Khannoonの7鱗とdf7の整合未確認。",
+        "Spinnerの死体nはMethods3とFig4 2で不一致。",
+        "反復接触点を独立個体として加算しない。"
+      ],
+      "after": [
+        "Khannoonの7鱗とdf7の整合未確認。",
+        "Spinnerの死体nはMethods3とFig4 2で不一致。",
+        "反復接触点を独立個体として加算しない。",
+        "Spinnerの生体摩擦・登坂は脱皮完了後1週間以内。20–24°C・相対湿度45–55%は摩擦測定節の条件で、登坂や全実験へ広げない。Khannoonの脱皮段階1と混同しない。"
+      ]
+    },
+    {
+      "path": "study-comparisons.json/M-GT-002/population",
+      "before": [
+        {
+          "source_id": "S-GT-003",
+          "taxa": [
+            "Chamaeleo africanus",
+            "Chamaeleo calyptratus",
+            "Calumma parsonii",
+            "Furcifer verrucosus",
+            "Furcifer oustaleti"
+          ],
+          "sex": "未記載",
+          "stage": "未記載。生体摩擦は脱皮段階1",
+          "individual_n": "生体摩擦C.calyptratus2；剥離試験1の生体2との重複不明。形態5種の個体数不明",
+          "trial_n": "生体各条件3反復、剥離各条件2反復平均。全試行数未記載",
+          "locality": "実験室。産地未確認",
+          "wild_captive": "生体・保存皮膚"
+        },
+        {
+          "source_id": "S-GT-004",
+          "taxa": [
+            "Chamaeleo calyptratus"
+          ],
+          "sex": "雄1雌2",
+          "stage": "幼体で入手。測定時の成長段階は明示せず",
+          "individual_n": "生体3。死体3とのMethods記載とFig4 N=2が不一致",
+          "trial_n": "摩擦条件毎5反復。登坂の総反復数不明",
+          "locality": "ドイツ繁殖者由来、実験室",
+          "wild_captive": "飼育"
+        }
+      ],
+      "after": [
+        {
+          "source_id": "S-GT-003",
+          "taxa": [
+            "Chamaeleo africanus",
+            "Chamaeleo calyptratus",
+            "Calumma parsonii",
+            "Furcifer verrucosus",
+            "Furcifer oustaleti"
+          ],
+          "sex": "未記載",
+          "stage": "未記載。生体摩擦は脱皮段階1",
+          "individual_n": "生体摩擦C.calyptratus2；剥離試験1の生体2との重複不明。形態5種の個体数不明",
+          "trial_n": "生体各条件3反復、剥離各条件2反復平均。全試行数未記載",
+          "locality": "実験室。産地未確認",
+          "wild_captive": "生体・保存皮膚"
+        },
+        {
+          "source_id": "S-GT-004",
+          "taxa": [
+            "Chamaeleo calyptratus"
+          ],
+          "sex": "雄1雌2",
+          "stage": "幼体で入手。測定時の成長段階は明示せず",
+          "individual_n": "生体3。死体3とのMethods記載とFig4 N=2が不一致",
+          "trial_n": "摩擦条件毎5反復。登坂の総反復数不明",
+          "locality": "ドイツ繁殖者由来、実験室",
+          "wild_captive": "飼育",
+          "shedding_condition": "生体摩擦・登坂試験は脱皮完了後1週間以内。"
+        }
+      ]
+    },
+    {
+      "path": "study-comparisons.json/M-GT-002/results/spinner/friction_environment",
+      "before": null,
+      "after": {
+        "temperature_C": [
+          20,
+          24
+        ],
+        "relative_humidity_percent": [
+          45,
+          55
+        ]
+      }
+    },
+    {
+      "path": "study-comparisons.json/M-GT-006/cautions",
+      "before": [
+        "V1等は各筋区間の相対番号で、尾全体の第1椎ではない。",
+        "筋を1群ずつ動かす仮定、断面積からの力推定、関節剛性の仮定。",
+        "要旨と本文の配置ラベル不一致はU-GT-003。"
+      ],
+      "after": [
+        "V1等は各筋区間の相対番号で、尾全体の第1椎ではない。",
+        "筋を1群ずつ動かす仮定、断面積からの力推定、関節剛性の仮定。",
+        "著者稿のAbstractとResults/Discussionの配置ラベル不一致はU-GT-003。正式版公開Synopsisは著者稿Abstractと一致するが、正式版本文は未照合。"
+      ]
+    },
+    {
+      "path": "study-comparisons.json/M-GT-006/read_version",
+      "before": null,
+      "after": "査読受理後・組版と編集前の著者稿（Academia掲載）。正式版は公開Synopsisと書誌を確認し、本文・図の頁は未照合。"
+    },
+    {
+      "path": "study-comparisons.json/M-GT-006/source_locations",
+      "before": null,
+      "after": [
+        {
+          "source_id": "S-GT-009",
+          "location": "査読受理後著者稿 Methods/Results/Discussion、主図1–2説明。正式版図頁未照合。"
+        }
+      ]
+    },
+    {
+      "path": "unresolved.json/U-GT-003/attempts",
+      "before": [
+        "L-GT-005",
+        "L-GT-008",
+        "L-GT-018"
+      ],
+      "after": [
+        "L-GT-005",
+        "L-GT-008",
+        "L-GT-018",
+        "L-GT-028"
+      ]
+    },
+    {
+      "path": "unresolved.json/U-GT-003/description",
+      "before": "モデルのilio-caudalis背側部の最低効率組合せが要旨と本文で逆。",
+      "after": "査読受理後著者稿のilio-caudalis背側部の最低効率組合せがAbstractとResults/Discussionで逆。正式版公開Synopsisは著者稿Abstractと一致するが、正式版本文を未照合。"
+    },
+    {
+      "path": "unresolved.json/U-GT-003/next_actions",
+      "before": [
+        "出版社確定版・訂正文・補足入力とFig2ラベルを照合し、本文の誤り位置を特定。"
+      ],
+      "after": [
+        "正式版本文・訂正文・補足入力と主図ラベルを照合し、著者稿の記載との差および組合せの対応を確認する。"
+      ]
+    },
+    {
+      "path": "unresolved.json/U-GT-003/required_material",
+      "before": "確定版PDF、補足モデル設定。訂正の有無の網羅確認は未実施。",
+      "after": "正式版PDFと補足モデル設定。著者稿の本文を正式版本文として扱わない。訂正の有無の網羅確認は未実施。"
+    },
+    {
+      "path": "unresolved.json/U-GT-013/known_scope",
+      "before": null,
+      "after": "Spinner2014の生体摩擦・登坂は脱皮後1週間以内。摩擦測定は室内20–24°C、相対湿度45–55%。脱皮中や濡れた自然枝への適用を直接検証していない。"
+    },
+    {
+      "path": "search-log.json/L-GT-028",
+      "before": null,
+      "after": {
+        "id": "L-GT-028",
+        "searched_at": "2026-11-20T17:33:26+00:00",
+        "q_ids": [
+          "Q06-02",
+          "Q06-03"
+        ],
+        "search_engine_or_site": "原著PDFの再読・目視、Academia著者稿、出版社公開書誌・要旨",
+        "query_or_url": [
+          "https://www.nature.com/articles/srep05481.pdf",
+          "https://www.academia.edu/129969150/Regional_Patterning_in_Tail_Vertebral_Form_and_Function_in_Chameleons_Chamaeleo_calyptratus_",
+          "https://academic.oup.com/icb/article-abstract/61/2/455/6296421",
+          "https://link.springer.com/article/10.1007/BF03049956"
+        ],
+        "reason": "R-anatomy-002/003/004の原資料再確認",
+        "results": "Spinner PDF pp.7–8を画像化して目視し脱皮時期と摩擦温湿度を確認。Luger著者稿版注記と要旨・本文の逆転を再読し、正式公開Synopsisを別照合。Ali ReceivedとIssue dateを再確認。",
+        "selected_source_ids": [
+          "S-GT-004",
+          "S-GT-009",
+          "S-GT-017"
+        ],
+        "excluded_or_missing": "Luger正式版本文の図頁・補足入力・訂正の網羅確認は未実施。Ali全文は未取得。",
+        "followup": "版・実験条件・原稿受領日の訳を報告/台帳へ反映。モデル組合せ順位の保留は維持。",
+        "evidence_refs": [
+          "turn801442971view1",
+          "turn952718698view0",
+          "turn276787126view0"
+        ],
+        "local_verification_images": [
+          "reviews/grasp_tail/cache/spinner-revision-7.png",
+          "reviews/grasp_tail/cache/spinner-revision-8.png"
+        ]
+      }
+    }
+  ],
+  "report_changes": [
+    "版表示を改訂稿へ変更",
+    "摩擦研究比較へ脱皮時期・摩擦温湿度の範囲を追記",
+    "尾筋・モデル節に実読した版を明記し、正式公開Synopsisとの照合と正式本文未読を分けた",
+    "Aliの日付を原稿受領日へ修正",
+    "検索・再照合ログ数を28へ更新"
+  ],
+  "protected_files_unchanged": true,
+  "protected_file_count": 26,
+  "frozen_manifest_sha256_verified": true,
+  "frozen_manifest_entry_count": 17
+}
