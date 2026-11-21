@@ -1,0 +1,77 @@
+{
+  "reviewer": "B04追補担当（B05初稿と別のAI）",
+  "date": "2026-11-21",
+  "frozen_commit": "eb9d39540cfafe97426a806717b4e4c85c72c759",
+  "revision_commit": "a680ccb1448601a586dc2a4478bda90c02326f97",
+  "frozen_file_sha256_and_length_check": 6,
+  "claim_reviews": [
+    {
+      "id": "C-B05-035",
+      "scope": "de Groot・van Leeuwen 2004 §§2–3、Fig.5",
+      "result": "種別1個体の13・25記録と同一個体のX線撮影。解剖標本と運動の撮影を区別する。",
+      "url": "https://umdberg.pbworks.com/f/deGroot2004.pdf"
+    },
+    {
+      "id": "C-B05-036",
+      "scope": "同原著§4d・Fig.6",
+      "result": "質量、加速度、骨の速度と相対滑り速度で分ける式を確認。力と弾性歪みの直接測定ではない。",
+      "url": "https://doi.org/10.1098/rspb.2003.2637"
+    },
+    {
+      "id": "C-B05-037",
+      "scope": "2004年§4dとZengほか2025の一次要旨、出版社が索引へ提供したIntroduction、データ案内",
+      "result": "2004年に滑り、2025年に先細りの棒状骨格と弾性への言及がある。2025年全方法・補足ファイル・係数は未確認。両群の値をカメレオン単独に帰属させない。",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0960982225010309"
+    },
+    {
+      "id": "C-B05-038",
+      "scope": "Anderson・Deban 2010早期公開版再掲のResultsとTable 2",
+      "result": "15℃引戻しで本文34.4 W/kg、表69±12 W/kg。誌面1–2頁だが第三者再掲PDFの表紙を含めると2–3枚目。原因不明で採用値を確定しない。",
+      "url": "https://scispace.com/pdf/ballistic-tongue-projection-in-chameleons-maintains-high-1y9fdnrkig.pdf"
+    },
+    {
+      "id": "C-B05-039",
+      "scope": "Butler 2005 研究地、Results・Table 1",
+      "result": "24個体を観察し、発射した7個体の15試行は全て成功。発射を見送った場面の母数と混ぜず、単一地点の観察に限定する。",
+      "url": "https://www2.hawaii.edu/~mbutler/PDFs/Butler05.pdf"
+    },
+    {
+      "id": "C-B05-040",
+      "scope": "Soほか1992 Methods、Results、Table II",
+      "result": "ナイロビ産成体3個体、選択した15周期。事前の選別条件を結果から分けた修正版をMethodsの選択記載へ再照合。嚥下がこの15周期に含まれるとは読まない。",
+      "url": "https://fishlab.ucdavis.edu/wp-content/uploads/sites/397/2020/06/So-et-al-1992.pdf"
+    },
+    {
+      "id": "C-B05-041",
+      "scope": "Herrelほか2000 pp.3255–3256、Mariauxほか2008の原著要旨・原著本文冒頭の公開表示",
+      "result": "旧名で5個体を撮影。2008年の改訂は東アフリカの二本角の種を区別するが、今回の照合では旧実験個体を現行種へ割り当てられない。",
+      "url": "https://doi.org/10.1111/j.1096-3642.2007.00332.x"
+    }
+  ],
+  "issue_check": {
+    "baseline": 14,
+    "updated": 6,
+    "inherited": 8,
+    "closed": 0,
+    "union_matches_baseline": true
+  },
+  "findings": [
+    {
+      "id": "R-B05-20261121-01",
+      "kind": "科学的範囲",
+      "claim_id": "C-B05-040",
+      "finding": "15周期の選別に使った目印を結果の独立した特徴と混同する余地。",
+      "resolution": "各個体・行動で明瞭な2〜3周期、1採食から各行動最多1周期を選んだことを追記。選別基準と結果の解釈を分けた。",
+      "rechecked": true
+    },
+    {
+      "id": "R-B05-20261121-02",
+      "kind": "所在表記",
+      "claim_id": "C-B05-038",
+      "finding": "再掲PDFのシート番号と誌面番号が1枚ずれる。",
+      "resolution": "印刷1–2、表紙を含むPDF 2–3枚目と明記し、34.4と69±12が所在するシートを照合。",
+      "rechecked": true
+    }
+  ],
+  "unresolved_scientific_questions": true
+}
