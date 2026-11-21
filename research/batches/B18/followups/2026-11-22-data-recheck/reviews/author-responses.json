@@ -1,0 +1,63 @@
+{
+  "created_at_jst": "2026-11-22T02:26:33.879877+09:00",
+  "author_agent": "root",
+  "reviewer_agent": "research_b14",
+  "responses": [
+    {
+      "finding_id": "DR001",
+      "decision": "採用",
+      "change": "本文004を列見出し・保存値の確認へ限定し、paragraph-mapも同時修正。"
+    },
+    {
+      "finding_id": "DR002",
+      "decision": "採用",
+      "change": "C029にS-B18-006とPerformance of the ATACS節を追加。本文004の資料対応にも追加。"
+    },
+    {
+      "finding_id": "DR003",
+      "decision": "採用",
+      "change": "25.5/28/36°Cの出所が低温追加試験であること、Fig.2aへの仮の適用、青の末尾約40°C、目標同一性未確認をC029/report/data-check/実行コード/U013へ明記。探索的計算値は変更しない。"
+    }
+  ],
+  "files": [
+    {
+      "path": "records.json",
+      "before_sha256": "531d1fb7ac37ddc07f783c3dae9b593b1905ef3f98fd5793fd9fb7463f1854dc",
+      "after_sha256": "5b4ef57d7fff631eaebb2a20355d22fabe7de1ab1d94412e39d2298079310e28"
+    },
+    {
+      "path": "report.md",
+      "before_sha256": "9f2b37dfb78654ee8c3ef220169d07a00d1f718acdfbbcfa181a8f84d2ae3d5a",
+      "after_sha256": "f82499060a18c97eea1415a2969c4e65b5ceedcef7c4566712ee2c325ac89265"
+    },
+    {
+      "path": "CH30-manuscript-candidate.md",
+      "before_sha256": "531d9d9b535ab2d97488abbff29ef98aba441f6c299611b7c8dcc40a94055574",
+      "after_sha256": "43239e7e0370ac4ec0d4ac2363472f37e937bf416a8b6bd931845c4f959b5b22"
+    },
+    {
+      "path": "paragraph-map.json",
+      "before_sha256": "3d296e856147227a7bae7cc403ed057077f1120f0db90c8a7adf7f29a550d616",
+      "after_sha256": "ba1b20c72e6849476765be4260350d9917ff6d9aee1175b5504a2bbc240efb1c"
+    },
+    {
+      "path": "recheck_source_data.py",
+      "before_sha256": "9563e77b0644e51e2386351c25ecc3ede5e3fee2b08cb2311e3f4bc8fdbcd822",
+      "after_sha256": "9106ef4afb1e7e4f2c0d8aa5c483d0518020785bf8a180f9e101f06a4cd8451c"
+    },
+    {
+      "path": "data-check.json",
+      "before_sha256": "176344c0405b7fd7de0813ff702c1fe7bd61df4bb5c0aa8fcc05b3c80dd9b570",
+      "after_sha256": "eb388e4f255d3b8b79ba95e95c70e9167cef559e3db1a91db4db3d553bca4951"
+    },
+    {
+      "path": "verification.json",
+      "before_sha256": "fec9d6a66efe7b9e4ba2c52e6f760c230f22d007da4452677371ff45e93a1526",
+      "after_sha256": "21f4260e52d7f3c752ed567533411d16816efa969bea467ffa9839975c4ae682"
+    }
+  ],
+  "body_characters_excluding_whitespace": 1465,
+  "numerical_outputs_changed": false,
+  "frozen_initial_changed": false,
+  "recheck_status": "別担当による再確認待ち"
+}

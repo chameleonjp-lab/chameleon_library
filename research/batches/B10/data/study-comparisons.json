@@ -1,0 +1,81 @@
+{
+  "records": [
+    {
+      "topic": "小ささ",
+      "source_ids": [
+        "S-B10-004",
+        "S-B10-005"
+      ],
+      "contrast": "2012年の保存タイプ2標本 vs 2024年の生体7個体",
+      "same_metric": false,
+      "reason": "性別/成長段階と集計量が違い、2026雄表は統計量未定義。",
+      "allowed": "各行を条件付きで読む",
+      "blocked": "最小記録更新・平均サイズの時系列変化"
+    },
+    {
+      "topic": "寿命",
+      "source_ids": [
+        "S-B10-009",
+        "S-B10-010"
+      ],
+      "contrast": "野外の最終発見 vs 囲い内生存 vs 野外から途中で飼育",
+      "same_metric": false,
+      "reason": "死亡確認・出生時点・飼育条件・打切りが違う。",
+      "allowed": "環境依存と観察期間の違い",
+      "blocked": "単一の固定寿命"
+    },
+    {
+      "topic": "保全",
+      "source_ids": [
+        "S-B10-021",
+        "S-B10-024"
+      ],
+      "contrast": "Namuli森林10.8→0.67km² vs Malawi森林196→約40ha",
+      "same_metric": false,
+      "reason": "地域・年代・面積単位・方法が違う。動物数は未測定。",
+      "allowed": "それぞれの対象森林減少の原著記録",
+      "blocked": "動物個体数の減少率・直接順位"
+    },
+    {
+      "topic": "観察のn",
+      "source_ids": [
+        "S-B10-008",
+        "S-B10-018",
+        "S-B10-027",
+        "S-B10-028"
+      ],
+      "contrast": "観察回数、糞試料、採食試行、捕獲個体、餌項目",
+      "same_metric": false,
+      "reason": "同じnという表記でも数えている対象が異なる。",
+      "allowed": "個体/観察/試料/試行/餌を分離",
+      "blocked": "全てを独立個体数として合算"
+    },
+    {
+      "topic": "旧名",
+      "source_ids": [
+        "S-B10-007",
+        "S-B10-020",
+        "S-B10-036",
+        "S-B10-037"
+      ],
+      "contrast": "属名の変更と広義種の分割",
+      "same_metric": false,
+      "reason": "属名変更は対応し得るが、分割前の記録は地点/標本なしに割り当てられない。",
+      "allowed": "採用名・旧名・当時の範囲を同時記録",
+      "blocked": "文字列の一括置換"
+    },
+    {
+      "topic": "地上に近い休息",
+      "source_ids": [
+        "S-B10-003",
+        "S-B10-005",
+        "S-B10-034"
+      ],
+      "contrast": "micra約5–10cm、nana平均約7cm、kerstenii約20cm",
+      "same_metric": false,
+      "reason": "定量測定の平均と概括記述、n、場所・季節・調査設計が異なる。",
+      "allowed": "原記録の条件付き紹介",
+      "blocked": "種間の休息高の厳密ランキング"
+    }
+  ]
+}

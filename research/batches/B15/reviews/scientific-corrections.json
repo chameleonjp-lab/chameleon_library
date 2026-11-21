@@ -1,0 +1,97 @@
+[
+  {
+    "id": "B15-REVIEW-FIX-001",
+    "date": "2026-11-22",
+    "reviewer": "/root/research_b10",
+    "finding": "perpendicular distance from the transect line を「垂直距離」とした訳では、直後の height of the roost perch と区別しにくい。",
+    "claim_ids": [
+      "C-B15-005"
+    ],
+    "paragraph_ids": [
+      "P26-09"
+    ],
+    "source_id": "S-B15-003",
+    "location": "Methods / Chameleon surveys: perpendicular distance from the transect line; height of the roost perch",
+    "action": "調査線に直角に測った距離と明記。止まり木の高さが別測定であることを本文に補記。",
+    "changed_files": [
+      {
+        "file": "claims.json",
+        "before_sha256": "f83675967f312f5543e5b06998c6c27cdcf0eadc00deed077e9844893b14b279",
+        "after_sha256": "b4403360ef9bd4f629fe8efe967c68f8343a4d8f33eaa956629e6fda21ce08f1"
+      },
+      {
+        "file": "evidence.md",
+        "before_sha256": "4cd3d558516cabfe5ef4ea2775ae0adca6beb336400ddf0b87ade8e4cf88edb4",
+        "after_sha256": "7ff3031a39fe6de6a11d7d45ae8c7b2c02a7d72bf25adf166c7d5ff62d903259"
+      },
+      {
+        "file": "observation-record-template.md",
+        "before_sha256": "7468b3b687ddf84e36d26d70c30a20b0784d434dd08569529df415357d64ea5a",
+        "after_sha256": "4feaf131cd01dca0de36ee05719f332cde7ad994665044c33f3c2d60769122f1"
+      },
+      {
+        "file": "manuscript-candidate/CH26.md",
+        "before_sha256": "f8c91abc1f883b4afb2b91d39b8b804f4fd9e4d6a0721186a337266936f82296",
+        "after_sha256": "143cc9e5d299231e8f7d31b30462df7da5f420c97216fae9b1cf79695131b013"
+      }
+    ],
+    "initial_snapshot_unchanged": true,
+    "scientific_acceptance": false,
+    "status": "著者修正と独立再確認済み",
+    "finding_id": "R-B15-IND-B10-001",
+    "independent_recheck": "independent-b10-recheck.json"
+  },
+  {
+    "id": "B15-REVIEW-FIX-002",
+    "finding_id": "R-B15-IND-B10-002",
+    "date": "2026-11-22",
+    "reviewer": "/root/research_b10",
+    "claim_ids": [
+      "C-B15-024"
+    ],
+    "source_id": "S-B15-009",
+    "finding": "再現日の光が弱いことによる過小評価はResultsにあり、exact_locationsへ明記が必要。",
+    "source_url": "https://www.researchgate.net/publication/24247253_Panther_Chameleons_Furcifer_pardalis_Behaviorally_Regulate_Optimal_Exposure_to_UV_Depending_on_Dietary_Vitamin_D-3_Status",
+    "location": "Results: maximum amount of available UVB on model-retrace days の段落",
+    "author_recheck": "著者公開本文でmodel-retrace daysとfocal daysの比較、過小評価の記述を再取得して確認。",
+    "action": "C-B15-024のexact_locations、evidence.md、当該主張を使う段落の資料箇所へResultsを追記。本文結論は不変。",
+    "changed_files": {
+      "claims.json": {
+        "before_sha256": "b4403360ef9bd4f629fe8efe967c68f8343a4d8f33eaa956629e6fda21ce08f1",
+        "after_sha256": "36316d8868922dfe3c0a653b40d6693131397bdf62bdc456ea95aaf65785100b"
+      },
+      "manuscript-candidate/paragraph-source-map.json": {
+        "before_sha256": "fe0ca938e3b7d2f1cdf88e336bc1bf7e5f0e503a378d2343cc40f48b7701155c",
+        "after_sha256": "24506d38afdf691ad3567c78e0693127c3ccabffdabd2abe23b86b1730fe5ac8"
+      },
+      "evidence.md": {
+        "before_sha256": "7ff3031a39fe6de6a11d7d45ae8c7b2c02a7d72bf25adf166c7d5ff62d903259",
+        "after_sha256": "1774688470ec2ceb7b4e48f008d6e23102276cdf94922df59bb20b4fcc3fd926"
+      },
+      "handoff.json": {
+        "before_sha256": "e7bc4b05d57c18cdf708adbdc16954053af62284fdecf457fcf3a28b62293b5e",
+        "after_sha256": "ce02e62a209fba6bb032b2ebe38abef9c243e30b681eb5b7b1b065c86aad05f3"
+      },
+      "project-state.json": {
+        "before_sha256": "8440e77d1eb4c54c7c96d1d247ac905a37c4d39d09854ad07b75f013a49f409f",
+        "after_sha256": "551e968b78050f192642699518383c19bb72861bb0319ec204df17c5a7074e5e"
+      },
+      "verification.json": {
+        "before_sha256": "4ce28f49e78c935e5e1fa96a882e76199fdde129509d9c518c848529a8f20dd2",
+        "after_sha256": "e72a3c7b3d99d5d5d6bfffa9ec2620ec6ed93d2324bed9dceac45fe7bce9a6d7"
+      },
+      "handoff.md": {
+        "before_sha256": "e7919b6bc71cf89326ce1791184f48614183443d3f6d3890c240497aff29b10e",
+        "after_sha256": "f0b2f5c6aefb13c226354f8f663facc0e3f4c7a939f01fb1a517a33d89083d9e"
+      },
+      "manuscript-candidate/CH26.md": {
+        "before_sha256": "143cc9e5d299231e8f7d31b30462df7da5f420c97216fae9b1cf79695131b013",
+        "after_sha256": "6f1e8060636d88be1d26531e9af638bfe044da244e3c83cb94820e63a25ad42a"
+      }
+    },
+    "initial_snapshot_unchanged": true,
+    "scientific_acceptance": false,
+    "status": "著者修正と独立再確認済み",
+    "independent_recheck": "independent-b10-recheck.json"
+  }
+]

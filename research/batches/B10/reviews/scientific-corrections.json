@@ -1,0 +1,127 @@
+{
+  "date": "2026-11-22",
+  "timezone": "Asia/Tokyo",
+  "initial_snapshot_unchanged": true,
+  "initial_manifest_sha256": "a5b2ab010ec255fde0bded821ab31be0ab3707a1e3682d9d4b2e677b71146f6f",
+  "corrections": [
+    {
+      "id": "B10-REVIEW-FIX-001",
+      "date": "2026-11-22",
+      "reviewer": "/root/research_b15",
+      "finding": "Gerlach 2008の公表年を調査年のように記した。",
+      "claim_ids": [
+        "C-B10-004"
+      ],
+      "source_ids": [
+        "S-B10-013"
+      ],
+      "manuscript_paragraphs": [
+        "Archaius tigris 段落4",
+        "Archaius tigris 段落5"
+      ],
+      "decision": "採用して修正",
+      "author_recheck": "同セッションで原配布元から取得したPDFのp.32、pp.34–36、pp.43–44を再読。46島の2000–2005年と定期線調査の1995–2005年を区別して記録。レビュー時のWeb再取得は確認画面だったため、新規取得成功とは記さない。",
+      "primary_url": "https://islandbiodiversity.com/Phelsuma%2016-3.pdf",
+      "action": "公表2008年と調査期間を分離し、台帳・種別記録・質問×種表・本文・文字数を同期。",
+      "status": "著者修正済み・独立再確認待ち"
+    },
+    {
+      "id": "B10-REVIEW-FIX-002",
+      "date": "2026-11-22",
+      "reviewer": "/root/research_b15",
+      "finding": "コモロ論文の島別分布一覧をTable 2と誤記した。正しくはTable 1、Table 2は土地被覆。",
+      "claim_ids": [
+        "C-B10-034",
+        "C-B10-035",
+        "C-B10-036"
+      ],
+      "source_ids": [
+        "S-B10-011"
+      ],
+      "decision": "採用して修正",
+      "author_recheck": "同セッションで原著から取得した本文を再読。島別一覧がTable 1、土地被覆がTable 2であり、Mt. Benara/Mt. Choungui節とのcephalolepis名の不整合は残ることを確認。PubMed Centralの新規openは確認画面だったので、新規取得成功とは記さない。",
+      "primary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3233692/",
+      "action": "誤ったTable 2を台帳・報告・種別表・未解決表の該当箇所でTable 1に修正。B. nana 2026の別論文にあるTable 2は保持。2011年も公表年と明記。",
+      "status": "著者修正済み・独立再確認待ち"
+    }
+  ],
+  "changed_files": [
+    {
+      "file": "06-unresolved.md",
+      "before_sha256": "d539d7f70cbc4453d5508c4a4ec0baf28bc54a599bb76307c725fa15691b03cf",
+      "after_sha256": "d80c69fc15385fe26c63a58d6583e0c876bf3990dd0ef7e3392e71a86fb44a66"
+    },
+    {
+      "file": "claims.json",
+      "before_sha256": "b51e58aee4bf22f38df764318f52404426789edd1c8695e66cdf03113a4bf115",
+      "after_sha256": "f5dc0be4ed4e357167c85eacf429f4b3de460e3d8148dd738f8635f88cff4349"
+    },
+    {
+      "file": "species-dossiers.md",
+      "before_sha256": "fabe382b3ad5e22377737b54e646916517df2d30a4be8f91b506a26231d82a14",
+      "after_sha256": "4c47b8577809913c855981a68e89f8ee78d29631a1d6ca36c481bf79a86f8e0a"
+    },
+    {
+      "file": "report.md",
+      "before_sha256": "308cbe1bc1f5908d221cfa01e0fa6bf452cb2a3e37ed6ee3ce6543dee665c578",
+      "after_sha256": "681e5af64f51ed2d947865779eacfe6cef24a32518a02fdbc9cdd3d56127d72f"
+    },
+    {
+      "file": "unresolved.json",
+      "before_sha256": "74bfdbdeb9f9fcf5259c1a7b5bf29b310859ee7623016cea4b20a97d66509b6e",
+      "after_sha256": "8b0c141b29ee441dd9fc4dda9cbd022f6c815b3d1302e42a812fea4979e6f099"
+    },
+    {
+      "file": "sources.json",
+      "before_sha256": "1750143fd6e94177a6e13b8139eac1113f222f30de508b886cdf77bac9adbdc9",
+      "after_sha256": "8b98a374671c26bff6869fbc9812c305a987390b94530635420bc560944925a5"
+    },
+    {
+      "file": "02-sources.md",
+      "before_sha256": "39eb2ece01e4789496cec56349ef32be60e30804ed957189714ffd5b74019ee5",
+      "after_sha256": "995d07ed84b0eac8737aeea25c41833b812533a0d072d0db5083d34cb189c163"
+    },
+    {
+      "file": "data/question-target-coverage.json",
+      "before_sha256": "6c61d87fb9236f25c860c1adc476a4960d4801097d80174eae17470955f04b0b",
+      "after_sha256": "ab8cde6ddf1b4b49e6df187be1d7642ad40a4f23135ec406ef014d40b33d2aa1"
+    },
+    {
+      "file": "data/representative-candidates.json",
+      "before_sha256": "3ea1373d1f7037a7a2521725b0d33ff120963f3aefefc2fe3b39d4d3e4a7d7d0",
+      "after_sha256": "1f8a2ce31502c04ba43239c6540c842af41a8a2041d1db09f8658d8c320ce663"
+    },
+    {
+      "file": "data/species-records.json",
+      "before_sha256": "2e2ef42dee0a1decc18ec54b692ac9717da6c4d2462cb85925a945d75a3ab901",
+      "after_sha256": "1c9ee574012d49565416841ea99de83f3ef03ad4e5fbc9393925984e16399398"
+    },
+    {
+      "file": "evidence.md",
+      "before_sha256": "4703ad5a1359121d9647b56536b74982ffbd67878bdad3fa352dcfc0f03a2b61",
+      "after_sha256": "a3ee3111ebb0a3f0a16eeb73518b1967c9a44907155756cfa4ab22c202b7e643"
+    },
+    {
+      "file": "manuscript-candidates/archaius-tigris.md",
+      "before_sha256": "28e2b57dd4cd82f584c9202b358b73917c95b96bea345fe47501431e0e20688b",
+      "after_sha256": "a1933292b3f05babfa2621eea40e3f1e95df1e5662022a26a81f2cf379f8dc67"
+    },
+    {
+      "file": "manuscript-candidates/README.md",
+      "before_sha256": "7e56eeccfd127f2287cbfafed2ae67ff10dbe1b7f4d15ed6687ae268c15b5913",
+      "after_sha256": "9745dabb02b3d376baf0061168fb556c0bbc8d382903bf3ae542308f23d52e36"
+    },
+    {
+      "file": "manuscript-candidates/paragraph-evidence.json",
+      "before_sha256": "db23db217eafb7767ebc01d53295b2e09c0eaa78893049ca1a047c050a994bea",
+      "after_sha256": "856d605b012816e55099f4aad6cccac312d7117db000e4829e9c7a235406d922"
+    },
+    {
+      "file": "project-state.json",
+      "before_sha256": "a894e9a5c3de2e717d7b9e76465515b3c389e3bef6b884347fcd738dbe5f8127",
+      "after_sha256": "e24f42aff4dbafb84f713a0f04fb010013800217f018d5c5fc58cab9a8420638"
+    }
+  ],
+  "manuscript_tigris_characters": 1032,
+  "scientific_acceptance": false
+}

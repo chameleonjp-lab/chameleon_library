@@ -1,0 +1,210 @@
+{
+  "draft": "v0.1-initial",
+  "frozen_at_jst": "2026-11-22",
+  "base_commit": "9f92f2a04164e15e2e5f9cf560a61f847c736db0",
+  "files": [
+    {
+      "path": "02-sources.md",
+      "sha256": "39eb2ece01e4789496cec56349ef32be60e30804ed957189714ffd5b74019ee5",
+      "bytes": 29006
+    },
+    {
+      "path": "03-claims.md",
+      "sha256": "e43a65b49de557eeba85e79691050c9461628c89dc8a4a64a9ea33af7e974996",
+      "bytes": 203
+    },
+    {
+      "path": "04-search-log.md",
+      "sha256": "97db035b6503bf774840c52fc259b09ea6d82920342932b7c8002f85252fe593",
+      "bytes": 4983
+    },
+    {
+      "path": "06-unresolved.md",
+      "sha256": "d539d7f70cbc4453d5508c4a4ec0baf28bc54a599bb76307c725fa15691b03cf",
+      "bytes": 8943
+    },
+    {
+      "path": "07-figures.md",
+      "sha256": "68b019a36d8714c63ce28d4107b23b8920d332dd3353f68adb5e85f5efe25c78",
+      "bytes": 1097
+    },
+    {
+      "path": "08-handoff.md",
+      "sha256": "fc5387690eec1436690681b652124dbb3654d9ad5106b2bc46074165e9431e8a",
+      "bytes": 1619
+    },
+    {
+      "path": "09-verification.md",
+      "sha256": "ebfa20c11062e2cd7b4938e309589f96c895242d796b7b9a1ae5ffa13ebd2de7",
+      "bytes": 560
+    },
+    {
+      "path": "README.md",
+      "sha256": "1b8efe5c7949a396ce787215594dfdcfa3374b57b22f8fa2381d31ac3c550ed2",
+      "bytes": 1152
+    },
+    {
+      "path": "claims.json",
+      "sha256": "b51e58aee4bf22f38df764318f52404426789edd1c8695e66cdf03113a4bf115",
+      "bytes": 95746
+    },
+    {
+      "path": "data/genus-coverage.json",
+      "sha256": "bea73e192555d0e621f6af65a95581c8a5cdea3cf53aea01a53b9dea9b1cc7bd",
+      "bytes": 3998
+    },
+    {
+      "path": "data/measurement-comparisons.json",
+      "sha256": "f02d5ca0a15fecc73745c424a8aa8592d0100723219f29eabfa02d8026871dfd",
+      "bytes": 3251
+    },
+    {
+      "path": "data/name-crosswalk.json",
+      "sha256": "39c70401b22c0c57b087aa9d7fc0e5e9089f0e7cd21be57ec5a0a3df160b8f93",
+      "bytes": 3417
+    },
+    {
+      "path": "data/question-target-coverage.json",
+      "sha256": "6c61d87fb9236f25c860c1adc476a4960d4801097d80174eae17470955f04b0b",
+      "bytes": 125459
+    },
+    {
+      "path": "data/representative-candidates.json",
+      "sha256": "3ea1373d1f7037a7a2521725b0d33ff120963f3aefefc2fe3b39d4d3e4a7d7d0",
+      "bytes": 60939
+    },
+    {
+      "path": "data/research-bias.json",
+      "sha256": "616fedee59abc740a7a49de0ff611e8d632bbb536d2229deb0f939bf2f66e558",
+      "bytes": 1697
+    },
+    {
+      "path": "data/species-records.json",
+      "sha256": "2e2ef42dee0a1decc18ec54b692ac9717da6c4d2462cb85925a945d75a3ab901",
+      "bytes": 60937
+    },
+    {
+      "path": "data/study-comparisons.json",
+      "sha256": "9e2bb4a98365fe2a5de7485ba95ac7cc0893e3c96deceb05a1fa1de93040474b",
+      "bytes": 2750
+    },
+    {
+      "path": "data/study-overlap.json",
+      "sha256": "91a567a15fdfcb03e3c01fad89ae1c7c442e952c921f8a0c88d337b33a591e59",
+      "bytes": 4690
+    },
+    {
+      "path": "evidence.md",
+      "sha256": "4703ad5a1359121d9647b56536b74982ffbd67878bdad3fa352dcfc0f03a2b61",
+      "bytes": 43790
+    },
+    {
+      "path": "figure-designs.json",
+      "sha256": "a5142f2753bbcdfe65db824d5fedb65db9d01a6c9f7ded9b1ddc00a9c7af3196",
+      "bytes": 2402
+    },
+    {
+      "path": "figures/genus-coverage.svg",
+      "sha256": "34b2e04ab12c32fd1e80ef153e8e127b0450f4b908bc7f32347f874d1eddfe7d",
+      "bytes": 3741
+    },
+    {
+      "path": "input-audit.json",
+      "sha256": "2e7a89c541ae6f2ff712073b05a8256ac6e66ec039d59dabe4ebde9ffc2ba14c",
+      "bytes": 1420
+    },
+    {
+      "path": "manuscript-candidates/README.md",
+      "sha256": "7e56eeccfd127f2287cbfafed2ae67ff10dbe1b7f4d15ed6687ae268c15b5913",
+      "bytes": 794
+    },
+    {
+      "path": "manuscript-candidates/archaius-tigris.md",
+      "sha256": "28e2b57dd4cd82f584c9202b358b73917c95b96bea345fe47501431e0e20688b",
+      "bytes": 3287
+    },
+    {
+      "path": "manuscript-candidates/brookesia-nana.md",
+      "sha256": "1d04e12fc2c98946c538b9fa7912ebf3da40c61d51e2b6b481068ce4f06c0107",
+      "bytes": 3244
+    },
+    {
+      "path": "manuscript-candidates/furcifer-labordi.md",
+      "sha256": "c970831f0194f8bdbdedc51557c8a5617f314cbdfc74c7baf67bc6250d9b5ccc",
+      "bytes": 3280
+    },
+    {
+      "path": "manuscript-candidates/nadzikambia-franklinae.md",
+      "sha256": "37d3ae3c31f7b1dd051f4ed728c3e4cef199cb2d4e4c3c93544d5f1971100053",
+      "bytes": 3282
+    },
+    {
+      "path": "manuscript-candidates/paragraph-evidence.json",
+      "sha256": "db23db217eafb7767ebc01d53295b2e09c0eaa78893049ca1a047c050a994bea",
+      "bytes": 7824
+    },
+    {
+      "path": "manuscript-candidates/rhampholeon-chapmanorum.md",
+      "sha256": "1daa7fc61e053162d03347a4fe4f7cd461833a121bc058a21a1170431cdd2146",
+      "bytes": 3248
+    },
+    {
+      "path": "manuscript-candidates/trioceros-jacksonii.md",
+      "sha256": "30e7581a47a4fa2f830fd74a941225a61c5432baca9af1fdb335db9a61a55727",
+      "bytes": 3194
+    },
+    {
+      "path": "project-state.json",
+      "sha256": "a894e9a5c3de2e717d7b9e76465515b3c389e3bef6b884347fcd738dbe5f8127",
+      "bytes": 574
+    },
+    {
+      "path": "question-target-matrix.md",
+      "sha256": "08872bf3fae9113aa5c36fd01260529d048a5da58d36febc74d37d2a12d2a48c",
+      "bytes": 3601
+    },
+    {
+      "path": "questions.json",
+      "sha256": "5486c5e5bb07e8edc8085ee577154e8aca15f1b5bd8be72f7da434d477d77518",
+      "bytes": 12353
+    },
+    {
+      "path": "report.md",
+      "sha256": "308cbe1bc1f5908d221cfa01e0fa6bf452cb2a3e37ed6ee3ce6543dee665c578",
+      "bytes": 6859
+    },
+    {
+      "path": "reviews/review-request.md",
+      "sha256": "999c90a0899695fc4842613fc7198ad46df7974fa3f3cf2804b9d1a5aadd3e80",
+      "bytes": 898
+    },
+    {
+      "path": "search-log.json",
+      "sha256": "5426799391c9290beb6df38b30af21ce7c6ad4a1fd7ef51b66026b97e1dc8725",
+      "bytes": 21829
+    },
+    {
+      "path": "sources.json",
+      "sha256": "1750143fd6e94177a6e13b8139eac1113f222f30de508b886cdf77bac9adbdc9",
+      "bytes": 61300
+    },
+    {
+      "path": "species-dossiers.md",
+      "sha256": "fabe382b3ad5e22377737b54e646916517df2d30a4be8f91b506a26231d82a14",
+      "bytes": 27190
+    },
+    {
+      "path": "unresolved.json",
+      "sha256": "74bfdbdeb9f9fcf5259c1a7b5bf29b310859ee7623016cea4b20a97d66509b6e",
+      "bytes": 18862
+    },
+    {
+      "path": "verification.json",
+      "sha256": "6944372aef94d6d98d9d35b0b21ca65f41f79bf2abf67f590e89afe62b06db65",
+      "bytes": 1761
+    }
+  ],
+  "file_count": 40,
+  "source_pdf_xml_images_included": false,
+  "review_state": "独立AIレビュー前。固定初稿は以後変更しない。"
+}

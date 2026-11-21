@@ -1,0 +1,1125 @@
+[
+  {
+    "id": "C-B15-001",
+    "q": "Q26-01",
+    "q_ids": [
+      "Q26-01",
+      "Q26-02"
+    ],
+    "sources": [
+      "S-B15-001"
+    ],
+    "claim": "スペインのC. chamaeleon探索では、通常昼間・低速昼間・低速夜間の各日の平均発見効率が、それぞれ0.10、1.45、5.48個体/時と報告された。これは6人で探索した日の時間当たり値で、人数当たり値ではない。",
+    "taxa_original": [
+      "Chamaeleo chamaeleon"
+    ],
+    "taxon_ids": [
+      "T0104"
+    ],
+    "unresolved_taxon_labels": [],
+    "conditions": "2008年7月、通常昼間5日・低速昼間3日・夜間3日、異なる11区間。捕獲記録は4・26・24件。",
+    "evidence_type": "野外で測定した探索結果",
+    "exact_locations": [
+      "S-B15-001 Table I、Results pp.140–141"
+    ],
+    "limitations": "報告値は日別効率の平均。総個体数/総時間との混同、正式な発見確率や全国の密度への変換をしない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-002",
+    "q": "Q26-02",
+    "q_ids": [
+      "Q26-02"
+    ],
+    "sources": [
+      "S-B15-001"
+    ],
+    "claim": "同研究の昼夜差には、時刻に加えて区間・日・探索速度などの差がある。夜だから何倍見つかると、同じ個体群の純粋な時刻効果として読むことはできない。",
+    "taxa_original": [
+      "Chamaeleo chamaeleon"
+    ],
+    "taxon_ids": [
+      "T0104"
+    ],
+    "unresolved_taxon_labels": [],
+    "conditions": "日ごとに別の区間を探索し、夜間の標本日は3日。",
+    "evidence_type": "研究設計に基づく解釈の制限",
+    "exact_locations": [
+      "S-B15-001 Methods、Discussion pp.140–142"
+    ],
+    "limitations": "著者も個体の集中分布と少数日を注意点に挙げる。他地域や季節へ倍率を移さない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-003",
+    "q": "Q26-02",
+    "q_ids": [
+      "Q26-02"
+    ],
+    "sources": [
+      "S-B15-002"
+    ],
+    "claim": "マダガスカルの道沿い調査では、道から30mまでの範囲で、F. oustaletiとF. rhinoceratusの発見数が道から離れるほど少なくなる傾向を示した。道の記録を森林全体の代表と置く場合には、この偏りを確かめる必要がある。",
+    "taxa_original": [
+      "Furcifer oustaleti",
+      "Furcifer rhinoceratus"
+    ],
+    "taxon_ids": [
+      "T0126",
+      "T0130"
+    ],
+    "unresolved_taxon_labels": [],
+    "conditions": "Ampijoroa、1998年7–8月、58件と53件。幅1–3mの道から直交する30mの調査。",
+    "evidence_type": "野外観察と方法上の推論",
+    "exact_locations": [
+      "S-B15-002 Results、Discussion pp.101–102"
+    ],
+    "limitations": "餌・日射・捕食などの原因は仮説。生息密度の勾配と発見しやすさを完全分離した実験ではない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-004",
+    "q": "Q26-02",
+    "q_ids": [
+      "Q26-02",
+      "Q26-03"
+    ],
+    "sources": [
+      "S-B15-002"
+    ],
+    "claim": "同じ調査では、疲労により後半の発見数が下がって人工的な勾配を作らないよう、道に向かう向きと道から離れる向きを交互にした。観察者と探索順序を記録する理由になる。",
+    "taxa_original": [
+      "Furcifer oustaleti",
+      "Furcifer rhinoceratus"
+    ],
+    "taxon_ids": [
+      "T0126",
+      "T0130"
+    ],
+    "unresolved_taxon_labels": [],
+    "conditions": "2観察者が照明を用いて夜間に調査。",
+    "evidence_type": "原著の方法と記録項目への編集上の提案",
+    "exact_locations": [
+      "S-B15-002 調査方法 p.100"
+    ],
+    "limitations": "疲労効果の大きさを実測した結果ではない。総調査本数の記載関係はU-B15-002に保持。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-005",
+    "q": "Q26-01",
+    "q_ids": [
+      "Q26-01",
+      "Q26-02",
+      "Q26-03"
+    ],
+    "sources": [
+      "S-B15-003"
+    ],
+    "claim": "Bemarahaの調査は、調査線から個体の位置まで、調査線に直角に測った距離と休息位置を記録し、距離データから密度を推定した。758観察記録という実測と、モデルが出した単位面積当たりの推定値を分けて読む。",
+    "taxa_original": [
+      "Brookesia brygooi",
+      "Brookesia perarmata",
+      "Brookesia exarmata",
+      "Furcifer nicosiai",
+      "Furcifer cf. petteri"
+    ],
+    "taxon_ids": [
+      "T0027",
+      "T0042",
+      "T0033",
+      "T0125"
+    ],
+    "unresolved_taxon_labels": [
+      "Furcifer cf. petteri"
+    ],
+    "conditions": "5森林、夜間の50m線、観察734件がBrookesia、24件がFurcifer。",
+    "evidence_type": "実測距離とモデル推定の区別",
+    "exact_locations": [
+      "S-B15-003 Methods: chameleon surveys / statistical analysis、Results"
+    ],
+    "limitations": "F. cf. petteriの2件は未確定同定。T番号を強制対応しない。モデルの前提と対象範囲を省略して密度を一般化しない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-006",
+    "q": "Q26-01",
+    "q_ids": [
+      "Q26-01",
+      "Q26-02",
+      "Q27-04",
+      "Q26-03"
+    ],
+    "sources": [
+      "S-B15-003",
+      "S-B15-004"
+    ],
+    "claim": "夜に休んでいる場所を記録した研究から、昼間の活動場所や一日全体の環境利用をそのまま決めることはできない。記録には休息中か活動中かを残す。",
+    "taxa_original": [],
+    "taxon_ids": [],
+    "unresolved_taxon_labels": [],
+    "conditions": "夜間中心の野外調査。",
+    "evidence_type": "研究対象の範囲に基づく編集上の制限",
+    "exact_locations": [
+      "S-B15-003 Methods、Discussion",
+      "S-B15-004 Methods、Discussion"
+    ],
+    "limitations": "夜の記録に価値がないという意味ではない。昼夜差の直接比較が別途必要。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-007",
+    "q": "Q26-01",
+    "q_ids": [
+      "Q26-01",
+      "Q26-02",
+      "Q26-03"
+    ],
+    "sources": [
+      "S-B15-004"
+    ],
+    "claim": "Vohimana調査の577は観察記録として扱う。195調査日・約350kmで得られた記録であり、個体標識によって577匹すべてが別個体だと確定した数ではない。",
+    "taxa_original": [],
+    "taxon_ids": [],
+    "unresolved_taxon_labels": [],
+    "conditions": "2023–2024年、少なくとも12種と同定群。調査の約80%が夜間。",
+    "evidence_type": "観察記録の単位の確認",
+    "exact_locations": [
+      "S-B15-004 Methods、Results冒頭"
+    ],
+    "limitations": "要旨のindividualsという表現だけで固有個体数に変換しない。個体の重複を定量補正したという確認は得ていない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-008",
+    "q": "Q26-02",
+    "q_ids": [
+      "Q26-02",
+      "Q26-03",
+      "Q26-01"
+    ],
+    "sources": [
+      "S-B15-004"
+    ],
+    "claim": "Vohimanaの季節比較は夏158日・冬37日の努力量を区別し、日数を統計モデルに組み込んだ。ただし観察率の季節差を、生息数そのものの差や検出確率の独立推定と同一視しない。",
+    "taxa_original": [],
+    "taxon_ids": [],
+    "unresolved_taxon_labels": [],
+    "conditions": "2023–2024年の既存経路、夏92+66日、冬12+25日。",
+    "evidence_type": "努力量を考慮した観察数解析",
+    "exact_locations": [
+      "S-B15-004 Methods: survey effort / statistical analyses、Discussion"
+    ],
+    "limitations": "冬に見つからない個体がどこへ移ったかは直接確認されていない。道が森林全体を代表するという仮定も残る。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-009",
+    "q": "Q26-01",
+    "q_ids": [
+      "Q26-01",
+      "Q27-02",
+      "Q27-05",
+      "Q26-02"
+    ],
+    "sources": [
+      "S-B15-004"
+    ],
+    "claim": "動物がいた位置の空気温度・湿度・紫外線を測った値は、その場で経験していた環境を示す。選べた別の場所との比較がなければ、好む値や飼育で必要な値とは決められない。",
+    "taxa_original": [],
+    "taxon_ids": [],
+    "unresolved_taxon_labels": [],
+    "conditions": "温湿度はKestrel 5000、昼間の紫外線指標はSolarmeter 6.5で観察位置を測定。",
+    "evidence_type": "野外での環境実測と解釈の制限",
+    "exact_locations": [
+      "S-B15-004 Methods、Discussion pp.111–112"
+    ],
+    "limitations": "空気温度を体温とせず、瞬間の紫外線指数を一日の総照射量としない。全種の飼育設定へ変換しない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-010",
+    "q": "Q26-01",
+    "q_ids": [
+      "Q26-01",
+      "Q26-03",
+      "Q26-05"
+    ],
+    "sources": [
+      "S-B15-004"
+    ],
+    "claim": "同調査は側面写真を同定の手掛かりとして使う一方、Calumma nasutum群などは同定の不確かさを残した。写真があることと種名が確定することは別に扱う。",
+    "taxa_original": [
+      "Calumma nasutum group"
+    ],
+    "taxon_ids": [],
+    "unresolved_taxon_labels": [
+      "Calumma nasutum group"
+    ],
+    "conditions": "捕獲や取り扱いを行わない観察。年齢区分は外見から推定。",
+    "evidence_type": "野外の同定手順",
+    "exact_locations": [
+      "S-B15-004 Methods: identification / observations"
+    ],
+    "limitations": "種群をC. nasutum一種のT番号へ割り当てない。写真だけで確認できる特徴には限界がある。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-011",
+    "q": "Q26-01",
+    "q_ids": [
+      "Q26-01",
+      "Q26-04",
+      "Q27-03"
+    ],
+    "sources": [
+      "S-B15-011"
+    ],
+    "claim": "若齢C. calyptratusの実験では、観察者が近づくと体色がすぐ変わるため、安静時の色を測れなかったと著者らは記した。撮影された色を無干渉時の状態として読むことには注意が要る。",
+    "taxa_original": [
+      "Chamaeleo calyptratus"
+    ],
+    "taxon_ids": [
+      "T0103"
+    ],
+    "unresolved_taxon_labels": [],
+    "conditions": "約2か月齢、単独または4個体群で育成した実験個体。",
+    "evidence_type": "実験方法中の観察者影響の報告",
+    "exact_locations": [
+      "S-B15-011 p.2 Methods: Social interactions"
+    ],
+    "limitations": "この報告から閃光や夜間照明の具体的な害、ストレスの大きさ、全種の反応は決められない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-012",
+    "q": "Q26-04",
+    "q_ids": [
+      "Q26-04",
+      "Q27-03"
+    ],
+    "sources": [
+      "S-B15-009"
+    ],
+    "claim": "屋外囲いのUV研究では観察者から逃げる反応は見られなかったとされるが、それだけで生理的な負担がなかったと実証したことにはならない。",
+    "taxa_original": [
+      "Furcifer pardalis"
+    ],
+    "taxon_ids": [
+      "T0127"
+    ],
+    "unresolved_taxon_labels": [],
+    "conditions": "6若齢個体、位置追跡中の行動。",
+    "evidence_type": "観察結果と編集上の限界",
+    "exact_locations": [
+      "S-B15-009 Methods: behavioral observations"
+    ],
+    "limitations": "観察時のホルモン等を使った負担の検証ではない。逃走がないことを撮影の安全証明に使わない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-013",
+    "q": "Q26-04",
+    "q_ids": [
+      "Q26-04"
+    ],
+    "sources": [
+      "S-B15-005"
+    ],
+    "claim": "2004年の研究指針は、観察や操作が行動に影響し得ることを踏まえ、苦痛や負担を必要な範囲に抑え、種と研究目的に応じて方法を選ぶよう求める。",
+    "taxa_original": [],
+    "taxon_ids": [],
+    "unresolved_taxon_labels": [],
+    "conditions": "爬虫類・両生類の研究の公式指針。",
+    "evidence_type": "公式方法指針",
+    "exact_locations": [
+      "S-B15-005 Introduction pp.2–3、II p.4"
+    ],
+    "limitations": "カメレオンの照明時間・距離の安全閾値はこの資料からは得られない。現地許可や現行地域指針は別確認。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-014",
+    "q": "Q26-03",
+    "q_ids": [
+      "Q26-03"
+    ],
+    "sources": [
+      "S-B15-001",
+      "S-B15-002",
+      "S-B15-003",
+      "S-B15-004",
+      "S-B15-005"
+    ],
+    "claim": "再現可能性のため、観察日時と時差、経路と実探索時間、人数、探索速度、天候、機器、動物の状態、同定根拠、位置精度、捕獲や接近の有無を原記録に残す。本バッチの記録票は各原著の偏りを点検するために編集したもので、効果検証済みの共通規格ではない。",
+    "taxa_original": [],
+    "taxon_ids": [],
+    "unresolved_taxon_labels": [],
+    "conditions": "野外・飼育・写真の記録を混同しないように、努力量と観察結果を分ける。",
+    "evidence_type": "複数の方法資料を踏まえた編集上の提案",
+    "exact_locations": [
+      "S-B15-001 Methods",
+      "S-B15-002 Methods",
+      "S-B15-003 Methods",
+      "S-B15-004 Methods",
+      "S-B15-005 IV.1.c p.9"
+    ],
+    "limitations": "観察しなかった時間を不在データとして埋めない。未知の値は空欄の理由とともに保持する。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-015",
+    "q": "Q26-03",
+    "q_ids": [
+      "Q26-03",
+      "Q26-05"
+    ],
+    "sources": [
+      "S-B15-016"
+    ],
+    "claim": "生物の記録を共有するDarwin Coreは、出来事、場所、出現記録、同定、分類などの情報を分けて扱い、権利に関する項目も持つ。共通項目へそろえる作業と、同定の正しさを確かめる作業は分ける。",
+    "taxa_original": [],
+    "taxon_ids": [],
+    "unresolved_taxon_labels": [],
+    "conditions": "2012年の規格解説に基づく。",
+    "evidence_type": "規格解説原著と編集上の制限",
+    "exact_locations": [
+      "S-B15-016 Methods: Defining Darwin Core、Table 1周辺"
+    ],
+    "limitations": "2012年の語彙を2026年の最新全仕様としない。規格への適合は科学的正確さの保証ではない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-016",
+    "q": "Q26-05",
+    "q_ids": [
+      "Q26-05",
+      "Q26-03"
+    ],
+    "sources": [
+      "S-B15-006"
+    ],
+    "claim": "危険な採集につながり得る位置情報を公開するときは、原記録を保ったまま公開用の精度を下げ、その理由と実際の精度を記録する。偽の正確な地点へ移す方法ではなく、格子や地域の範囲として示す考え方が推奨される。",
+    "taxa_original": [],
+    "taxon_ids": [],
+    "unresolved_taxon_labels": [],
+    "conditions": "GBIFの2020年文書、2023-05-01表示版。",
+    "evidence_type": "公式公開方法指針",
+    "exact_locations": [
+      "S-B15-006 1 Principles、4.1–4.2、5"
+    ],
+    "limitations": "全希少種に同一の距離を適用する処方ではない。地域や種の危険を個別に評価し、再検討日も記録する。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-017",
+    "q": "Q26-05",
+    "q_ids": [
+      "Q26-05"
+    ],
+    "sources": [
+      "S-B15-006",
+      "S-B15-016"
+    ],
+    "claim": "市民記録や博物館資料を利用する際は、元の識別子・原種名・同定者と根拠・取得版・権利表示を保持し、訂正した名前を別欄へ置く。公開位置を粗くした場合もその事実を明示する。",
+    "taxa_original": [],
+    "taxon_ids": [],
+    "unresolved_taxon_labels": [],
+    "conditions": "本書の編集上の採用規則。",
+    "evidence_type": "規格・公開指針に基づく編集上の提案",
+    "exact_locations": [
+      "S-B15-006 Principles、Documentation",
+      "S-B15-016 Methods: Defining Darwin Core"
+    ],
+    "limitations": "実在の全博物館や投稿サイトの利用条件を確認したという主張ではない。写真の公開と自由な再利用を同一視しない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-018",
+    "q": "Q27-01",
+    "q_ids": [
+      "Q27-01",
+      "Q27-02"
+    ],
+    "sources": [
+      "S-B15-007"
+    ],
+    "claim": "HobyらはC. calyptratusの孵化個体56（雄29、雌27）を6群に分け、UVの有無と食餌補足3段階を最長6か月比較した。これは種と成長段階を指定した飼育実験である。",
+    "taxa_original": [
+      "Chamaeleo calyptratus"
+    ],
+    "taxon_ids": [
+      "T0103"
+    ],
+    "unresolved_taxon_labels": [],
+    "conditions": "2クラッチ、6群各9–10、個別容器、食餌と照明を管理。",
+    "evidence_type": "飼育実験の設計",
+    "exact_locations": [
+      "S-B15-007 Materials and Methods: animals / experimental design"
+    ],
+    "limitations": "2クラッチという血縁範囲がある。多種・成体・繁殖雌の全条件を代表しない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-019",
+    "q": "Q27-02",
+    "q_ids": [
+      "Q27-02",
+      "Q27-05"
+    ],
+    "sources": [
+      "S-B15-007"
+    ],
+    "claim": "この実験のカルシウムとビタミンAを組み合わせた補足群では対象の栄養性骨疾患が発生しなかったが、両成分を同時に変えているため、片方だけの必要量や寄与は確定できない。UV追加の差が出なかった条件を「UVは不要」と一般化しない。",
+    "taxa_original": [
+      "Chamaeleo calyptratus"
+    ],
+    "taxon_ids": [
+      "T0103"
+    ],
+    "unresolved_taxon_labels": [],
+    "conditions": "補足とUV有無の2×3設計、特定の餌と成長期。",
+    "evidence_type": "飼育実験の結果と因果解釈の制限",
+    "exact_locations": [
+      "S-B15-007 Results、Discussion"
+    ],
+    "limitations": "全種への投与量・製品・治療法を導かない。補足や過剰の影響、長期・繁殖の評価は別問題。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-020",
+    "q": "Q27-03",
+    "q_ids": [
+      "Q27-03",
+      "Q27-04"
+    ],
+    "sources": [
+      "S-B15-007"
+    ],
+    "claim": "補足なしのNo群10個体とUV群の6/10個体は、事前に設けた臨床上の終了条件に達して早期に安楽死された。これを全個体が6か月自然に生存した試験や、通常の飼育下死亡率として扱わない。",
+    "taxa_original": [
+      "Chamaeleo calyptratus"
+    ],
+    "taxon_ids": [
+      "T0103"
+    ],
+    "unresolved_taxon_labels": [],
+    "conditions": "6か月予定の実験における早期終了。",
+    "evidence_type": "原著の福祉上の終了条件と結果",
+    "exact_locations": [
+      "S-B15-007 Materials and Methods: clinical monitoring、Results"
+    ],
+    "limitations": "自然死亡と人道的終了を分ける。終了時期が異なる群の単純な最終値比較にも注意が要る。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-021",
+    "q": "Q27-03",
+    "q_ids": [
+      "Q27-03",
+      "Q26-01"
+    ],
+    "sources": [
+      "S-B15-007"
+    ],
+    "claim": "同実験は一般状態と行動、体重、骨の検査、血液や組織の指標を組み合わせた。体色一つで骨の健康や栄養状態を判定する研究ではない。",
+    "taxa_original": [
+      "Chamaeleo calyptratus"
+    ],
+    "taxon_ids": [
+      "T0103"
+    ],
+    "unresolved_taxon_labels": [],
+    "conditions": "日々の状態確認、約3週ごとの体重、骨組織・骨密度、血中指標など。",
+    "evidence_type": "実験で実際に使用した評価項目",
+    "exact_locations": [
+      "S-B15-007 Materials and Methods: clinical examination / laboratory analyses、Results"
+    ],
+    "limitations": "家庭で同じ検査が可能という提案ではない。肝臓試料の群内混合など測定単位の制約がある。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-022",
+    "q": "Q27-02",
+    "q_ids": [
+      "Q27-02",
+      "Q27-05"
+    ],
+    "sources": [
+      "S-B15-007",
+      "S-B15-008"
+    ],
+    "claim": "Hobyらの消化試験の要旨は19個体を扱い、大規模な骨疾患実験を機会に実施したと説明する。2010年の実験と独立した19個体の追試が増えたものとして数えない。",
+    "taxa_original": [
+      "Chamaeleo calyptratus"
+    ],
+    "taxon_ids": [
+      "T0103"
+    ],
+    "unresolved_taxon_labels": [],
+    "conditions": "消化試験は体重6–49gの19個体。2012巻年、2011初回公開。",
+    "evidence_type": "研究系列と重複可能性の監査",
+    "exact_locations": [
+      "S-B15-008 Abstract",
+      "S-B15-007 Methods"
+    ],
+    "limitations": "各個体IDの一致は未確認。同一個体であると断定もせず、独立性未確定として保守的に1系列へ置く。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-023",
+    "q": "Q27-02",
+    "q_ids": [
+      "Q27-02"
+    ],
+    "sources": [
+      "S-B15-009"
+    ],
+    "claim": "F. pardalisの6若齢個体を用いた屋外囲い実験では、食餌中のビタミンDが少ない群ほどUVへの曝露を表す指標が高かった。食餌条件と光に当たる行動が関係することを示す小規模な実験である。",
+    "taxa_original": [
+      "Furcifer pardalis"
+    ],
+    "taxon_ids": [
+      "T0127"
+    ],
+    "unresolved_taxon_labels": [],
+    "conditions": "各食餌群3個体。2か月の処置後、1999年7月に3日間・9月に2日間の追跡。",
+    "evidence_type": "飼育個体の行動実験",
+    "exact_locations": [
+      "S-B15-009 Methods、Results、Figure 1説明"
+    ],
+    "limitations": "小標本かつ性比が群間で同一でない。野外の全種、任意の光源、栄養状態への一般化はしない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-024",
+    "q": "Q26-01",
+    "q_ids": [
+      "Q26-01",
+      "Q27-02",
+      "Q27-03"
+    ],
+    "sources": [
+      "S-B15-009"
+    ],
+    "claim": "UVの指標は、20分ごとに追った個体の位置を後日ビタミンD前駆物質入りの容器でたどり、光反応を測って作られた。血中のビタミンD量を直接測った値ではなく、再現日の光が弱いことによる過小評価も論文は認める。",
+    "taxa_original": [
+      "Furcifer pardalis"
+    ],
+    "taxon_ids": [
+      "T0127"
+    ],
+    "unresolved_taxon_labels": [],
+    "conditions": "位置と滞在時間を再現した光反応測定。",
+    "evidence_type": "代理指標の測定法と限界",
+    "exact_locations": [
+      "S-B15-009 Methods: UV exposure / ampoule models",
+      "S-B15-009 Results: maximum amount of available UVB on model-retrace days と focal days の比較段落",
+      "S-B15-009 Discussion"
+    ],
+    "limitations": "論文のoptimalの基準は先行する繁殖研究に依拠。6個体の健康上の最適値を直接決定したものではない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-025",
+    "q": "Q27-02",
+    "q_ids": [
+      "Q27-02",
+      "Q27-05"
+    ],
+    "sources": [
+      "S-B15-010"
+    ],
+    "claim": "2021年のF. pardalis研究の要旨では、同程度の総UV量でも、成長などに差が出ない一方、高い照射強度の群で卵のビタミンDと孵化率の平均が高かったと報告する。どの結果を評価するかで結論が変わり得る。",
+    "taxa_original": [
+      "Furcifer pardalis"
+    ],
+    "taxon_ids": [
+      "T0127"
+    ],
+    "unresolved_taxon_labels": [],
+    "conditions": "強度と時間を変えた3群。全文とnは未取得。",
+    "evidence_type": "要旨で確認した限定的な実験結果",
+    "exact_locations": [
+      "S-B15-010 Abstract"
+    ],
+    "limitations": "個体数・卵の反復単位が未確認のため強い推奨には採用しない。要旨の数値や特定UV区分を全種共通の設定にしない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-026",
+    "q": "Q27-03",
+    "q_ids": [
+      "Q27-03",
+      "Q27-04"
+    ],
+    "sources": [
+      "S-B15-011"
+    ],
+    "claim": "孵化後の単独または群飼育を比べた若齢C. calyptratusでは、単独群の対面時の行動と体色、餌への反応が群飼育群と異なった。飼育初期の経験が測定結果に関わり得る。",
+    "taxa_original": [
+      "Chamaeleo calyptratus"
+    ],
+    "taxon_ids": [
+      "T0103"
+    ],
+    "unresolved_taxon_labels": [],
+    "conditions": "約2か月齢、対面35個体（雄22、雌13）、摂餌は別の769動画。",
+    "evidence_type": "飼育実験",
+    "exact_locations": [
+      "S-B15-011 Methods、Results pp.2–4"
+    ],
+    "limitations": "769を個体数にしない。潜時の終点表記（試み/捕獲）の差があり、秒数の精密比較は保留。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-027",
+    "q": "Q27-02",
+    "q_ids": [
+      "Q27-02",
+      "Q27-03",
+      "Q27-05",
+      "Q27-04"
+    ],
+    "sources": [
+      "S-B15-011"
+    ],
+    "claim": "この若齢実験を、成体の同居が安全である証拠や、単独飼育が常に有害である証拠にはできない。観察期間、個体の年齢、容器の形状、争い時の分離基準を併記する。",
+    "taxa_original": [
+      "Chamaeleo calyptratus"
+    ],
+    "taxon_ids": [
+      "T0103"
+    ],
+    "unresolved_taxon_labels": [],
+    "conditions": "単独容器と群容器は一個体当たりの空間を意図して調整するが形状・高さは異なる。",
+    "evidence_type": "実験範囲に基づく編集上の制限",
+    "exact_locations": [
+      "S-B15-011 Methods: rearing / ethical note、Discussion"
+    ],
+    "limitations": "傷が記録されなかったこともこの管理条件の範囲。慢性負担の医学的診断基準を検証した研究ではない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-028",
+    "q": "Q27-01",
+    "q_ids": [
+      "Q27-01",
+      "Q27-03"
+    ],
+    "sources": [
+      "S-B15-012"
+    ],
+    "claim": "2024年の動物園調査は245園に照会し、参加した65園から得た14種412個体の死亡・病理記録を扱う。一般家庭や野生での病気の割合を直接示す資料ではない。",
+    "taxa_original": [],
+    "taxon_ids": [],
+    "unresolved_taxon_labels": [],
+    "conditions": "2011–2022年を扱う後ろ向き調査。要旨のみ。",
+    "evidence_type": "要旨で確認した診療・死亡記録の集計",
+    "exact_locations": [
+      "S-B15-012 Abstract"
+    ],
+    "limitations": "回答と記録が得られた施設への偏りがある。各種の性齢、診断の統一性、症例選定の本文確認が必要。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-029",
+    "q": "Q27-02",
+    "q_ids": [
+      "Q27-02",
+      "Q27-03"
+    ],
+    "sources": [
+      "S-B15-012"
+    ],
+    "claim": "この要旨の腎病変41.7%は、組織検査が行われた個体を分母にした値である。412全体へ掛けて患者数を作れない。また地域の平均湿度との関連を、囲いの適正湿度の因果的根拠にはできない。",
+    "taxa_original": [],
+    "taxon_ids": [],
+    "unresolved_taxon_labels": [],
+    "conditions": "腎病変と環境の関連を探索した死亡記録研究。",
+    "evidence_type": "要旨の分母と相関の制限",
+    "exact_locations": [
+      "S-B15-012 Abstract"
+    ],
+    "limitations": "組織検査実施数と調整方法は全文未取得。地域の気候と実際の囲い内湿度を同一視しない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-030",
+    "q": "Q27-01",
+    "q_ids": [
+      "Q27-01",
+      "Q27-04"
+    ],
+    "sources": [
+      "S-B15-013"
+    ],
+    "claim": "ZIMS記録に基づく2026年論文の975個体・203園・36種は、2021年7月17–18日の保有状況である。2026年現在の世界の全飼育個体数を示す値ではない。",
+    "taxa_original": [],
+    "taxon_ids": [],
+    "unresolved_taxon_labels": [],
+    "conditions": "保有状況の時点抽出。固定分類B00の241種とは別の論文内分類。",
+    "evidence_type": "施設記録の時点集計",
+    "exact_locations": [
+      "S-B15-013 Methods、Results: species distribution"
+    ],
+    "limitations": "論文の世界種数分母202を本書へ採用しない。この保有数を寿命解析のnに流用しない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-031",
+    "q": "Q27-01",
+    "q_ids": [
+      "Q27-01",
+      "Q27-04"
+    ],
+    "sources": [
+      "S-B15-013"
+    ],
+    "claim": "同論文が報告する2020年7月から2021年7月の出生304件・8種は、出生記録である。すべてが成体まで生きた数、繁殖成功率、野外採取の代替量ではない。",
+    "taxa_original": [],
+    "taxon_ids": [],
+    "unresolved_taxon_labels": [],
+    "conditions": "ZIMSの対象期間の出生記録。",
+    "evidence_type": "出生記録と推論範囲の区別",
+    "exact_locations": [
+      "S-B15-013 Results: breeding、該当表"
+    ],
+    "limitations": "出生後の追跡や取引由来の分析を伴わず、出生数から取引削減の因果関係を作らない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-032",
+    "q": "Q27-04",
+    "q_ids": [
+      "Q27-04",
+      "Q27-05"
+    ],
+    "sources": [
+      "S-B15-013"
+    ],
+    "claim": "飼育下の寿命を読むときは、出生時刻の確かさ、飼育下生まれへの限定、最初の日の死亡の除外、極端な年齢の除外、追跡終了時に生存している個体の扱いを確認する。平均的な生存期間と最長記録は別の量である。",
+    "taxa_original": [],
+    "taxon_ids": [],
+    "unresolved_taxon_labels": [],
+    "conditions": "1980–2024年の記録を使う生存解析。合計11種、性別解析7種。",
+    "evidence_type": "生存解析の方法に基づく注意",
+    "exact_locations": [
+      "S-B15-013 Methods: life expectancy、Tables 5–6"
+    ],
+    "limitations": "99百分位による除外と10年超12個体の除外の関係が未解決。数値の精密な再計算は未実施。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-033",
+    "q": "Q27-02",
+    "q_ids": [
+      "Q27-02",
+      "Q27-04"
+    ],
+    "sources": [
+      "S-B15-014"
+    ],
+    "claim": "F. labordiの研究では、約2か月齢で採集した雄20・雌20を屋外で個別飼育し、野外での経過と比較した。捕食、餌、水、繁殖機会などが同時に変わるため、飼育群の長い生存を一つの条件だけの効果に割り当てられない。",
+    "taxa_original": [
+      "Furcifer labordi"
+    ],
+    "taxon_ids": [
+      "T0120"
+    ],
+    "unresolved_taxon_labels": [],
+    "conditions": "Kirindy、個別の網囲い、外気、定期給餌と水。",
+    "evidence_type": "野外比較と飼育記録",
+    "exact_locations": [
+      "S-B15-014 Methods: captive study、Results、Discussion"
+    ],
+    "limitations": "採集時の齢は推定を含む。この一種の寿命を他種の期待寿命としない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-034",
+    "q": "Q27-03",
+    "q_ids": [
+      "Q27-03",
+      "Q27-04"
+    ],
+    "sources": [
+      "S-B15-014"
+    ],
+    "claim": "同研究の飼育生存曲線では、逃げた雄2・雌2と卵詰まりで死亡した雌3を打ち切りとして扱った。打ち切り後まで生きたことが確認されたという意味ではない。また約16か月の雌の記録は野外と飼育の期間を含む。",
+    "taxa_original": [
+      "Furcifer labordi"
+    ],
+    "taxon_ids": [
+      "T0120"
+    ],
+    "unresolved_taxon_labels": [],
+    "conditions": "Figure 2と長期生存雌の経過。",
+    "evidence_type": "生存解析の扱いと個体史",
+    "exact_locations": [
+      "S-B15-014 Figure 2説明、Results: female surviving a second season、Methods"
+    ],
+    "limitations": "卵詰まりによる死亡の除外は、全死因の飼育寿命を読む場合に結果を変え得る。16か月すべて野外で確認した記録にしない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-035",
+    "q": "Q27-03",
+    "q_ids": [
+      "Q27-03",
+      "Q27-05"
+    ],
+    "sources": [
+      "S-B15-015"
+    ],
+    "claim": "C. chamaeleonの爪からステロイドを測る方法が報告され、体重との相関の標本数は45だった。測れる指標があることと、その値で個体の健康や撮影の負担を診断できることは別である。",
+    "taxa_original": [
+      "Chamaeleo chamaeleon"
+    ],
+    "taxon_ids": [
+      "T0104"
+    ],
+    "unresolved_taxon_labels": [],
+    "conditions": "要旨と索引の本文断片。野外個体由来の爪、酵素免疫測定。",
+    "evidence_type": "測定法原著の限定的な確認",
+    "exact_locations": [
+      "S-B15-015 Abstract、検索経由のMethods/Results断片"
+    ],
+    "limitations": "全体n、齢、成長期間、医学的検証は未確認。爪の採取を一般観察者へ勧めず、急性の負担や疾病の診断閾値を作らない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-036",
+    "q": "Q27-03",
+    "q_ids": [
+      "Q27-03",
+      "Q27-05"
+    ],
+    "sources": [
+      "S-B15-005",
+      "S-B15-007",
+      "S-B15-012"
+    ],
+    "claim": "健康評価では、観察できる変化を記録する段階と、検査を伴う診断・治療の判断を分ける。本章は研究で使われた評価項目を説明し、個体を診断したり、薬剤や補足剤の用量を指示したりしない。",
+    "taxa_original": [],
+    "taxon_ids": [],
+    "unresolved_taxon_labels": [],
+    "conditions": "研究指針の獣医療項目と、臨床・病理研究の評価方法を踏まえた編集方針。",
+    "evidence_type": "公式指針に基づく編集上の範囲設定",
+    "exact_locations": [
+      "S-B15-005 VI",
+      "S-B15-007 Methods",
+      "S-B15-012 Abstract"
+    ],
+    "limitations": "症状だけによる自己診断や緊急性の判断基準は作成していない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-037",
+    "q": "Q27-01",
+    "q_ids": [
+      "Q27-01",
+      "Q27-05"
+    ],
+    "sources": [
+      "S-B15-017"
+    ],
+    "claim": "1996年にはF. pardalisの食餌中ビタミンと紫外線を変え、病理や生活史の指標を比べる飼育実験が公表されていた。飼育説明には、こうした研究の時点・対象・測定した結果を添えることができる。",
+    "taxa_original": [
+      "Furcifer pardalis"
+    ],
+    "taxon_ids": [
+      "T0127"
+    ],
+    "unresolved_taxon_labels": [],
+    "conditions": "原著名Chamaeleo [Furcifer] pardalis。孵化後約1年、要旨のみ。",
+    "evidence_type": "歴史的な実験論文の書誌・要旨",
+    "exact_locations": [
+      "S-B15-017 publisher Abstract / bibliographic record"
+    ],
+    "limitations": "飼育研究の起源・最初の成功・流通への影響を証明する資料ではない。原著本文の取得が残る。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  },
+  {
+    "id": "C-B15-038",
+    "q": "Q27-02",
+    "q_ids": [
+      "Q27-02",
+      "Q27-05"
+    ],
+    "sources": [
+      "S-B15-004",
+      "S-B15-007",
+      "S-B15-009",
+      "S-B15-011",
+      "S-B15-014"
+    ],
+    "claim": "温度・水・光・空間・餌の条件は、対象種、齢と性、測った位置と時間、選べる範囲、食餌、研究期間、評価した結果を一組で比較する。各実験の設定値だけを抜き出して全種共通の推奨表にしない。",
+    "taxa_original": [],
+    "taxon_ids": [],
+    "unresolved_taxon_labels": [],
+    "conditions": "野外実測、成長期の栄養実験、行動実験、寿命比較を並べた本バッチの編集規則。",
+    "evidence_type": "複数原著の設計に基づく編集上の提案",
+    "exact_locations": [
+      "S-B15-004 Methods/Discussion",
+      "S-B15-007 Methods",
+      "S-B15-009 Methods",
+      "S-B15-011 Methods",
+      "S-B15-014 Methods"
+    ],
+    "limitations": "望ましい条件を実証していない変数は不明とする。標準飼育法、診療表、全241種の設定値は作成しない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "本文化候補。原著の対象と測定範囲を明示し、独立AIレビューを経て統合する。",
+    "date_checked": "2026-11-22",
+    "review_status": "独立AIが38重要主張をレビューし、指摘2件の現行修正を再確認済み。条件付き採用を維持し、科学的受入済みではない。"
+  }
+]

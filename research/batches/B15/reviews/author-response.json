@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-22",
+  "review": "independent-b10-review.json",
+  "responses": [
+    {
+      "finding_id": "R-B15-IND-B10-001",
+      "decision": "採用",
+      "reason": "原著該当箇所を再確認して指摘に整合したため。",
+      "status": "著者修正と独立再確認済み"
+    },
+    {
+      "finding_id": "R-B15-IND-B10-002",
+      "decision": "採用",
+      "reason": "原著該当箇所を再確認して指摘に整合したため。",
+      "status": "著者修正と独立再確認済み"
+    }
+  ],
+  "paragraph_hashes_match": true,
+  "paragraph_count": 28,
+  "body_characters": 6328,
+  "initial_manifest_sha256": "3b0cb2be7573f1c6c11bbbb7b32ecfef4f4d0c5477017455df71313066dc74a1",
+  "current_manuscript_sha256": "6f1e8060636d88be1d26531e9af638bfe044da244e3c83cb94820e63a25ad42a",
+  "current_paragraph_map_sha256": "24506d38afdf691ad3567c78e0693127c3ccabffdabd2abe23b86b1730fe5ac8",
+  "scientific_acceptance": false,
+  "independent_recheck": "independent-b10-recheck.json"
+}

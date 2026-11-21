@@ -1,0 +1,591 @@
+[
+  {
+    "claim_id": "C-B15-001",
+    "claim_sha256": "04fc9891bd9256ecfde89434831c5de5ae4ae390b156e6ca07930c498f2a68a4",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-001"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "日別平均と捕獲数を原表と照合。六人チームの時間を人時へ変えていない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-002",
+    "claim_sha256": "9219dc880d21476ddd22b2c112f3181c86a4e934c1eacc615d9cb8e3124fe9da",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-001"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "日・区間・速度も異なる設計と小標本への注意を確認。夜の因果効果や検出確率へ変えていない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-003",
+    "claim_sha256": "b05efa1726d1a310d2b163db3bb2b7ae6ed3f534853dcbb4647e3bd6d036de71",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-002"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "対象2種、58/53、道から直角30m、道幅と減少傾向を照合。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-004",
+    "claim_sha256": "524f805757cf8ee9aa68013bd3f6fa01270ff84145522035dad618d6e2dd0b98",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-002"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "交互の探索方向を原著で確認。努力量の記載差を未解決として保っている。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-005",
+    "claim_sha256": "9d8bdae8ee72151c46440c44018625a29508c6979c69d645681eb4eadf533f4f",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-003"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "要修正",
+    "check_note": "758=734+24、cf. petteri保持、距離モデルは一致。ただし「垂直距離」は枝高と混同しやすく修正が必要。",
+    "finding_ids": [
+      "R-B15-IND-B10-001"
+    ],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-006",
+    "claim_sha256": "4f29391c487cc3b838fc7e44ca246df05d8aa09fc5e4a707e57b310cbdd8dedd",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-003",
+      "S-B15-004"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "夜の休息地点を昼の利用場所へ拡張しない限定は、両研究の調査設計に合う。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-007",
+    "claim_sha256": "5037128d1183dc3dbf7b2a15423e83340d4dd571ed7e2649a8e842e44221a83f",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-004"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "577はResultsの観察件数。195日、約350km、夜80%と照合。個体標識を確認できないため固有個体にしない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-008",
+    "claim_sha256": "25171a58ae8bc7ee4ab7b255bd61bebf56c7db7a39698c578d8f262fcd438250",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-004"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "夏158=92+66、冬37=12+25、日数offsetを照合。豊富さと検出性の分離を過大に述べない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-009",
+    "claim_sha256": "2f566ac53c05cf14e597315eefc297bbecf381df06b6efe3e3aaea14dba5dc60",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-004"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "空気温湿度のKestrel5000と瞬間UVIのSolarmeter6.5を確認。体温や日積算量へ変えていない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-010",
+    "claim_sha256": "3ea5ef58d374e205e5ff674ccd878c715545bdbf1362feba0b44b14e79584002",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-004"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "側面写真、外見での齢区分、nasutum群・superciliaris群の保持を確認。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-011",
+    "claim_sha256": "8538a291d5f1057556df41f6e1fe278ed9e964141573d47a9155bce748546856",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-011"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "若齢calyptratusで接近により色が変わり休息色を測れなかった原著記載を確認。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-012",
+    "claim_sha256": "10b9bb059d7cd7bea1283503151c186821cd9d38e6f44846468c3b1be2adee86",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-009"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "観察者から逃げなかったことを確認。負担が無いという生理学的結論へ進めない点は適切。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-013",
+    "claim_sha256": "5d405599e7d76fc7d91f89e6848ebb9be5f9ebff5ee991c7e4b1f9aad020ce80",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-005"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "2004年指針の一般原則として限定。現行法・照明安全閾値とする記述はない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-014",
+    "claim_sha256": "0c34eee66f8a29be498d2632ab9d8c91b4d9d56d1a39f6bee1642f980c98f995",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-001",
+      "S-B15-002",
+      "S-B15-003",
+      "S-B15-004",
+      "S-B15-005"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "複数研究から編集した記録票という位置付け。検証済みの標準とする記述はない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-015",
+    "claim_sha256": "cd35fdc3f28a0506b35c17a33d2328e9ff595d488d8ea02cd17b1d496fbaccee",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-016"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "2012年の記録語彙と権利情報の説明は原著Methodsに対応。同定の保証へ変えていない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-016",
+    "claim_sha256": "6f64b945f1d0e867dd872f8a1630d00d80aae8b31503723269ee262ecf6fab34",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-006"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "GBIF本文の公開位置粗化・原記録保持・処理記録に対応。偽の精密座標を作る提案ではない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-017",
+    "claim_sha256": "d25d4ca09fc9b93b0f50eb02d35cb8a205d17770b886285f58c009f3271a054a",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-006",
+      "S-B15-016"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "原記録と編集判断を分ける編集上の提案。規格が同定を確定するとの飛躍はない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-018",
+    "claim_sha256": "58eb8a2a5c780e5f67d267fba091bb5a7e127fd7a8e98b44772aad1bc5bae3b0",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-007"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "56、雄29雌27、2クラッチ、6群9–10、UV×3栄養群の設計と最長6か月を確認。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-019",
+    "claim_sha256": "1f4dd28befca677171dc9c92421b4231adf58af3d9a16e4cd55c210cb44c7df3",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-007"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "CaとAが併用された設計を確認。単独効果とUV不要を断定していない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-020",
+    "claim_sha256": "69a7538bad702048afc6c9bdd0fece2fae776bc3fe7908988cbe8b51d404e19c",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-007"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "No10/10、UV6/10の予定前終了を確認。全例自然死亡または全例6か月とは記述していない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-021",
+    "claim_sha256": "fe2914c1a5494bc3046782a570d80d3a13400684d9ecc8aa546b7a0119f0fde4",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-007"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "毎日の状態・行動、3週ごとの体重、骨・血液・病理、プール試料を照合。色単独で診断しない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-022",
+    "claim_sha256": "d79c735b272f67d7004ad396300885c728fc71c2fd6638a50bd7d2939e93a482",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-007",
+      "S-B15-008"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所",
+      "要旨"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "2012要旨が19個体と大型栄養研究への付随を明示。独立した19匹の追試とは扱わない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-023",
+    "claim_sha256": "622f4acb4425b339f9b3d0d053e6b76992525a4bfc11b5ae838eb576378b9b7f",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-009"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "6若齢、3対3、性構成が不均等、2か月処置と1999年の観察日をMethodsで確認。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-024",
+    "claim_sha256": "9082b1245326a30abf863956131681606df0bf23fd12065c840f9ed91cb55ed2",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-009"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "出典箇所の補強を推奨",
+    "check_note": "位置再現と光反応、最適範囲の先行繁殖研究由来、再現日の低光による過小評価を確認。過小評価の所在はResultsなので参照箇所追記を勧める。",
+    "finding_ids": [
+      "R-B15-IND-B10-002"
+    ],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-025",
+    "claim_sha256": "a8567597c9147046060a79163d9b75564ade80be2e44726218fd51ec0900b97f",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-010"
+    ],
+    "reviewer_source_scopes": [
+      "要旨"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "要旨の範囲では記載を支持。n不明・全文未取得を保つ必要がある。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-026",
+    "claim_sha256": "f96b7380811520af37f3bcfc5fb35ca73c4f341d62d4f92c24d7f542be82d9fc",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-011"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "35は対面に使った22雄13雌、769は動画。摂餌終点の不一致も未解決に保たれている。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-027",
+    "claim_sha256": "fdbd200a5946ececdccbdd1d7f548a67e26e59b378a99ef7391191fa47bfea88",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-011"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "群の囲い形状と分離基準を確認。負傷なしはこの実験条件に限り、成体同居推奨へ変えていない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-028",
+    "claim_sha256": "a95181e75e08e1dd02de4837fc497b315dfda6475ffc7385f094569693c3607c",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-012"
+    ],
+    "reviewer_source_scopes": [
+      "要旨"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "要旨の245園/65園/14種/412死亡記録を照合。生存全個体の母数ではない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-029",
+    "claim_sha256": "7b09a31306fb43bacd1dc6a25ac33488794a782aab6ce7f5aa72499edf63f9de",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-012"
+    ],
+    "reviewer_source_scopes": [
+      "要旨"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "41.7%の分母限定と地域湿度の関連を要旨で確認。囲い内湿度の因果効果へ変えていない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-030",
+    "claim_sha256": "c9e465657f8f4d551f732e71093676c0f868858fa3e66c6cea4235efbbd8eaf0",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-013"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "2021年の保有抽出975/203園/36種を確認。2026年や生存解析のnへ流用していない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-031",
+    "claim_sha256": "f25ca389d69d6730cbdcc1abbb46df15197af9c35f5b455438948529cae74aba",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-013"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "前年出生304と8種をTable4で確認。成体までの生存率、野生採集の置換へ変えていない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-032",
+    "claim_sha256": "96d067bfe07aa644afd6bef55e2abd5cd3b771dffaf46391b8d0a33eade2f60e",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-013"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "出生・由来・初日死亡・極端年齢・打切りと11種/7種をMethods/Resultsで確認。除外手順の記載差は未解決。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-033",
+    "claim_sha256": "9589276bafbc1ec3f07345e1a618174964aa9267c37da61c1070241608253569",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-014"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "約2か月齢20雄20雌の屋外個別飼育を確認。複数条件が同時に変わる限定は適切。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-034",
+    "claim_sha256": "418c5e3f138e91d6c7badb88b8ec730474ee91a2287368c521e4d80488ab3a14",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-014"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "逃走2雄2雌と卵詰まり死亡3雌の打切り、推定16か月雌の途中飼育を原文で確認。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-035",
+    "claim_sha256": "0a3eff0be7a114d23790cee05df5843b6a702b3be15945e7fd29c9805f53964f",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-015"
+    ],
+    "reviewer_source_scopes": [
+      "要旨と検索経由の本文断片"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "要旨と出版社本文断片のn=45を再取得。爪指標を健康診断や急性撮影負担の閾値にしない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-036",
+    "claim_sha256": "746a2f1dbb02b5e3f8bfc4ec1ab9cb1c05facfb86f6d6171ac7db9ff53b00c3d",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-005",
+      "S-B15-007",
+      "S-B15-012"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所",
+      "要旨"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "診断・治療を観察から切り分ける編集方針。指針の診断と専門家相談、原研究の評価項目と整合。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-037",
+    "claim_sha256": "c8c49f706a673a588ff36b7508eda1e98a6c6bd99276caaf47c84b33cde31ace",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-017"
+    ],
+    "reviewer_source_scopes": [
+      "要旨"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "1996年原著要旨で1年の孵化個体追跡を確認。最初の研究という主張はしていない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  },
+  {
+    "claim_id": "C-B15-038",
+    "claim_sha256": "e704275bdcff41e2756328e67042d5fe5c5b92758af53fe8b99f261f660cc634",
+    "reviewed": true,
+    "source_ids": [
+      "S-B15-004",
+      "S-B15-007",
+      "S-B15-009",
+      "S-B15-011",
+      "S-B15-014"
+    ],
+    "reviewer_source_scopes": [
+      "本文の該当箇所"
+    ],
+    "assessment": "記載された限定内で整合",
+    "check_note": "対象種、齢、野外と飼育、条件と評価項目を分ける比較の提案。全種共通処方への外挿はない。",
+    "finding_ids": [],
+    "adoption_after_review": "限定条件と未解決を保持して編集候補。科学的な確定・網羅確認を意味しない。"
+  }
+]

@@ -1,0 +1,87 @@
+[
+  {
+    "id": "F-CH20-01",
+    "figure_id": "F-CH20-01",
+    "title": "12属の候補選定率",
+    "chapter_id": "CH20",
+    "question_ids": [
+      "Q20-01"
+    ],
+    "claim_ids": [
+      "C-B10-001"
+    ],
+    "source_ids": [
+      "S-B10-001",
+      "S-B10-002"
+    ],
+    "design": "属内の固定種数を分母にした自作棒図。完成率として表示しない。",
+    "data_inputs": [
+      "data/genus-coverage.json"
+    ],
+    "output_file": "figures/genus-coverage.svg",
+    "status": "自作図を作成・数値をJSONと照合。独立レビュー前。",
+    "rights": "自作。第三者画像なし。",
+    "caption_must_include": "固定分類日と、選定率≠調査完了率",
+    "release_ready": false
+  },
+  {
+    "id": "F-CH20-02",
+    "figure_id": "F-CH20-02",
+    "title": "30種×5問の対応表",
+    "chapter_id": "CH20",
+    "question_ids": [
+      "Q20-01",
+      "Q20-02",
+      "Q20-03",
+      "Q20-04",
+      "Q20-05"
+    ],
+    "claim_ids": [
+      "C-B10-001",
+      "C-B10-002"
+    ],
+    "source_ids": [
+      "S-B10-001",
+      "S-B10-002"
+    ],
+    "design": "各種を行、Q20-01〜05を列にした自作表。限定的回答と調査中を明示。根拠と未確認を行に結ぶ。",
+    "data_inputs": [
+      "data/question-target-coverage.json"
+    ],
+    "output_file": "question-target-matrix.md",
+    "status": "Markdown表を作成",
+    "rights": "自作。",
+    "caption_must_include": "150組を保持。色や限定的回答は全項目完成を意味しない。",
+    "release_ready": false
+  },
+  {
+    "id": "F-CH20-03",
+    "figure_id": "F-CH20-03",
+    "title": "測った対象を揃えて読む",
+    "chapter_id": "CH20",
+    "question_ids": [
+      "Q20-03",
+      "Q20-05"
+    ],
+    "claim_ids": [
+      "C-B10-010",
+      "C-B10-012",
+      "C-B10-041",
+      "C-B10-057"
+    ],
+    "source_ids": [
+      "S-B10-004",
+      "S-B10-005",
+      "S-B10-021",
+      "S-B10-027"
+    ],
+    "design": "頭胴長/尾/全長、性、成長段階、n、集計量を同じ書式で示す自作表。未定義値に保留札。",
+    "data_inputs": [
+      "data/measurement-comparisons.json"
+    ],
+    "status": "図版設計案。原表を複製しない。",
+    "rights": "構成と日本語要約は自作。",
+    "caption_must_include": "最大/最小ランキングではない",
+    "release_ready": false
+  }
+]

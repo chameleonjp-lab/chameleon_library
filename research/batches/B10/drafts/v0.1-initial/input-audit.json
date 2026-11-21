@@ -1,0 +1,40 @@
+{
+  "base_commit": "9f92f2a04164e15e2e5f9cf560a61f847c736db0",
+  "date": "2026-11-22",
+  "b00_species": 241,
+  "b00_genera": 12,
+  "candidate_count": 30,
+  "b10_prior_directory_existed": false,
+  "ids_preexisting": [],
+  "files": [
+    {
+      "path": "docs/research/00-research-plan.md",
+      "sha256": "5dddb48a9d4392219a95d2c2aebcd13a5aa055f9a0a6c3fd0d9fa687408ed6d6"
+    },
+    {
+      "path": "docs/research/01-book-outline.md",
+      "sha256": "416341f499a26cde6f954a2d4d9e9c4d7ad7f039b4788ccb9b8d7348584d4415"
+    },
+    {
+      "path": "docs/research/02-research-batches.md",
+      "sha256": "731b573672972f10f747da7663e7c1dc1a60a6db4d8ec1d61382f95f48729623"
+    },
+    {
+      "path": "docs/research/03-evidence-templates.md",
+      "sha256": "bddeebf7798fd4639dae87f6ad3308910768ec51f4e57966ab628919c9f0d296"
+    },
+    {
+      "path": "research/batches/B00/species-index.json",
+      "sha256": "f7303caa2b4cceaa6f246e8989cba6f7d34c89f346c435444c08f49b2f51a9e9"
+    },
+    {
+      "path": "research/batches/B09/README.md",
+      "sha256": "dc877971243cd25f63eaeba91d3e32f72e26443e458a59e3117e80f842a433a6"
+    },
+    {
+      "path": "research/batches/B09/data/b10-representative-candidates.json",
+      "sha256": "a943ff08eaa7fd1a87b7db793828c00344bf02e0b0c8f704877b349188ade418"
+    }
+  ],
+  "limitations": "読み取った正本のハッシュであり、原著研究の正しさの検証ではない。"
+}
