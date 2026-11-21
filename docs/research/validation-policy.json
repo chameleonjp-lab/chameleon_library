@@ -250,7 +250,9 @@
     "B00/B01の復旧元台帳はsource_id/claim_id/q_id/question_id等の独自欄を明示登録。初稿・レビュー複製を現行IDとして登録せず、原物manifestと各ファイルSHAの一致を条件に参照先として使う。",
     "B01元図表台帳のFIG-B01-001〜018は原物の番号として照合する。現在のF-B形式へ書き換えず、別の正規表現を明示する。",
     "B01元記録ではH-B01番号を旧分類の対象範囲の対応表にも使っている。現行テンプレートの文化記録Hと意味を混同せず、元concept_id欄だけを参照存在確認に使う。",
-    "依頼で承認された後続B04〜B19と既存B00〜B03追補の新規追加は、独立PRが共通方針ファイルを同時編集せずに提出できるようパスを許可する。既存ファイルの変更・削除の許可は増やさず、主張と参照等の構造検査は継続する。科学的採否は各PRの独立検証で判断する。"
+    "依頼で承認された後続B04〜B19と既存B00〜B03追補の新規追加は、独立PRが共通方針ファイルを同時編集せずに提出できるようパスを許可する。既存ファイルの変更・削除の許可は増やさず、主張と参照等の構造検査は継続する。科学的採否は各PRの独立検証で判断する。",
+    "図表は正本03のF-CH番号（例F-CH09-01）を認識し、章を担当範囲と照合する。既存F-B番号とB01元FIG-B番号も保持し、再採番しない。章ごとの次番号はchapter_figure_next_idsへ表示し、単一章ならnext_ids.Fにも表示する。",
+    "追補のsearch_recordsはnew_searchesと同じL記録の明示した別名。両方に記載した場合もID重複・件数・観測mainと凍結稿の区別を検査する。numbering.next_search_candidateは最大番号の次か検査し、reserved_search_idとその他の採番欄にあるIDは参照として検査する。counts.search_recordsとnext_idsのsource/claim/search/unresolved/figureも照合する。"
   ],
   "legacy_question_alias_paths": [
     "research/batches/B02/followups/2026-11-21/records.json"

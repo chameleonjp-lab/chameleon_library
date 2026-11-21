@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "chameleonjp-lab/chameleon_library",
-  "updated_at": "2026-11-21T09:16:46.104Z",
-  "observed_main": "78bf621eb552798218d3da98fbc38748a27f6f5a",
+  "updated_at": "2026-11-21T19:16:57.857881+09:00",
+  "observed_main": "47e94326bb0717c80f3c41b2845c5d215762899b",
   "edition_cutoff": "2026-11-20",
   "classification": {
     "species": 241,
@@ -80,7 +80,34 @@
         "B19"
       ],
       "next_action": "旧名・原記載・和名・自然分布の未解決19票を継続。Q01-01〜03は専門結果をB19で照合。",
-      "proposal": null,
+      "proposal": {
+        "stage": "引継ぎ可能",
+        "question_status_change": false,
+        "issue_updates": [
+          {
+            "issue": "U-B00-009",
+            "state": "部分前進・継続",
+            "owner": "B05",
+            "pr": 9
+          },
+          {
+            "issue": "U-B00-012",
+            "state": "部分前進・継続",
+            "owner": "B04",
+            "pr": 11
+          }
+        ],
+        "new_sources": 0,
+        "new_claims": 0,
+        "new_searches": 2,
+        "closed_issues": 0,
+        "search_ids": [
+          "L-B00-029",
+          "L-B00-030"
+        ],
+        "next_search_after_both": "L-B00-031",
+        "note": "各追補は独立PR。Collinsの既知補足は新規前進に数えない。mainの検索28・未解決19は維持する。"
+      },
       "counts_note": "元ZIP・main記録の表示値。293資料中241件は同一データベースの種ページ。"
     },
     {
@@ -346,12 +373,45 @@
         "B03",
         "B05"
       ],
-      "next_action": "Bowmaker2005、両眼の協調、視野、非視覚感覚を原著から調査。B02 U043とB03 U005を引継ぐ。",
+      "next_action": "未取得原著本文・補足、解析対象数、計算入力、非視覚感覚の方法を追加確認する。",
       "proposal": {
-        "stage": "調査中",
+        "stage": "引継ぎ可能",
+        "answer_status": "限定的回答",
+        "question_status_counts": {
+          "限定的回答": 5
+        },
         "branch": "research/B04-senses-20261121",
-        "pr": null,
-        "entry": null
+        "pr": 11,
+        "pr_url": "https://github.com/chameleonjp-lab/chameleon_library/pull/11",
+        "publication_state": "Draft PR・未マージ",
+        "entry": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B04-senses-20261121/research/batches/B04/README.md",
+        "record_counts": {
+          "sources": 25,
+          "claims": 40,
+          "searches": 47,
+          "unresolved": 14,
+          "figures": 6
+        },
+        "source_access_counts": {
+          "要旨": 10,
+          "一部": 5,
+          "全文の該当箇所": 9,
+          "書誌": 1
+        },
+        "important_claims_reviewed": 40,
+        "review_findings_resolved": 7,
+        "human_peer_review": false,
+        "research_complete": false,
+        "manuscript_acceptance": "未実施",
+        "deliverables": [
+          "日本語報告",
+          "資料・主張・質問・検索・未解決・図表の台帳",
+          "研究間比較・条件付き数値監査",
+          "固定初稿・独立照合・修正と再確認",
+          "引継ぎ・機械検証記録"
+        ],
+        "note": "資料総数は全文確認件数や独立研究数ではない。mainには未反映。",
+        "dependency_pr": 10
       }
     },
     {
@@ -386,12 +446,43 @@
         "B06",
         "B09"
       ],
-      "next_action": "伸長・保持・引戻しを分け、温度、体長分母、速度・加速度、失敗試行を確認。",
+      "next_action": "2025年モデルと2004年原著の本文・式・補足、2010年数値不一致、2000年統計、野外成功率を確認する。",
       "proposal": {
-        "stage": "調査中",
+        "stage": "引継ぎ可能",
+        "answer_status": "限定的回答",
+        "question_status_counts": {
+          "限定的回答": 5
+        },
         "branch": "research/B05-feeding-20261121",
-        "pr": null,
-        "note": "原著本文・方法・表の確認を開始。mainへの反映前。"
+        "pr": 9,
+        "pr_url": "https://github.com/chameleonjp-lab/chameleon_library/pull/9",
+        "publication_state": "Draft PR・未マージ",
+        "entry": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B05-feeding-20261121/research/batches/B05/README.md",
+        "record_counts": {
+          "sources": 14,
+          "claims": 34,
+          "searches": 29,
+          "unresolved": 14,
+          "figures": 4
+        },
+        "source_access_counts": {
+          "要旨のみ": 5,
+          "全文の該当箇所": 7,
+          "本文の一部": 2
+        },
+        "important_claims_reviewed": 34,
+        "review_findings_resolved": 3,
+        "human_peer_review": false,
+        "research_complete": false,
+        "manuscript_acceptance": "未実施",
+        "deliverables": [
+          "日本語報告",
+          "資料・主張・質問・検索・未解決・図表の台帳",
+          "研究間比較・条件付き数値監査",
+          "固定初稿・独立照合・修正と再確認",
+          "引継ぎ・機械検証記録"
+        ],
+        "note": "資料総数は全文確認件数や独立研究数ではない。mainには未反映。"
       }
     },
     {
