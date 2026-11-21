@@ -1,0 +1,651 @@
+{
+  "observed_main": "302260adbc433c4a853d3c30e30006c76fc6095c",
+  "count_method": "見出しと空白を除く本文のUnicode文字数。現行稿を1章につき1つ選び旧版を加算しない。",
+  "chapters": [
+    {
+      "chapter_id": "CH01",
+      "question_status_counts": {
+        "確認待ち": 3,
+        "回答あり": 2
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH02",
+      "question_status_counts": {
+        "限定的回答": 4,
+        "回答あり": 1
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH03",
+      "question_status_counts": {
+        "限定的回答": 3,
+        "回答あり": 2
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH04",
+      "question_status_counts": {
+        "回答あり": 3,
+        "限定的回答": 2
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH05",
+      "question_status_counts": {
+        "回答あり": 4,
+        "限定的回答": 1
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH06",
+      "question_status_counts": {
+        "限定的回答": 5
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH07",
+      "question_status_counts": {
+        "限定的回答": 5
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": "research/batches/B19/followups/2026-11-22-manuscript-expansion-color/CH07-manuscript.md",
+      "written": true,
+      "body_characters_excluding_whitespace": 3084,
+      "paragraphs": 15,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": true,
+      "source_version_note": "観測mainの現行部分稿。作成・検証の出自は各PRへ。",
+      "proposal": null,
+      "external_proposal": {
+        "chapter_id": "CH07",
+        "planned_title": "色はどこから生まれるのか",
+        "manuscript_path": "research/batches/B19/followups/2026-11-22-manuscript-expansion-color/CH07-manuscript.md",
+        "body_characters_excluding_whitespace": 3084,
+        "paragraphs": 15,
+        "written": true,
+        "complete_chapter_written": false,
+        "whole_chapter_accepted": false,
+        "new_in_this_execution": false,
+        "external_proposal": 35,
+        "external_head": "b600720a323388d17b5869a8db9a1e683cc0198f",
+        "paragraph_map": "research/batches/B19/followups/2026-11-22-manuscript-expansion-color/CH07-paragraph-map.json",
+        "source_review_status": "外部PR35の独立AI検証を出自付きで継承。今回は本文不変・文字数・採否記録を照合。今回の執筆字数や原著再読数へ加えない。",
+        "merged": true,
+        "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/35",
+        "created_by_this_execution": false
+      }
+    },
+    {
+      "chapter_id": "CH08",
+      "question_status_counts": {
+        "限定的回答": 5
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": "research/batches/B19/followups/2026-11-22-manuscript-expansion-color/CH08-manuscript.md",
+      "written": true,
+      "body_characters_excluding_whitespace": 2812,
+      "paragraphs": 15,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": true,
+      "source_version_note": "観測mainの現行部分稿。作成・検証の出自は各PRへ。",
+      "proposal": null,
+      "external_proposal": {
+        "chapter_id": "CH08",
+        "planned_title": "色を変える場面と、その意味",
+        "manuscript_path": "research/batches/B19/followups/2026-11-22-manuscript-expansion-color/CH08-manuscript.md",
+        "body_characters_excluding_whitespace": 2812,
+        "paragraphs": 15,
+        "written": true,
+        "complete_chapter_written": false,
+        "whole_chapter_accepted": false,
+        "new_in_this_execution": false,
+        "external_proposal": 35,
+        "external_head": "b600720a323388d17b5869a8db9a1e683cc0198f",
+        "paragraph_map": "research/batches/B19/followups/2026-11-22-manuscript-expansion-color/CH08-paragraph-map.json",
+        "source_review_status": "外部PR35の独立AI検証を出自付きで継承。今回は本文不変・文字数・採否記録を照合。今回の執筆字数や原著再読数へ加えない。",
+        "merged": true,
+        "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/35",
+        "created_by_this_execution": false
+      }
+    },
+    {
+      "chapter_id": "CH09",
+      "question_status_counts": {
+        "限定的回答": 5
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/CH09-manuscript.md",
+      "written": true,
+      "body_characters_excluding_whitespace": 2958,
+      "paragraphs": 13,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": true,
+      "source_version_note": "観測mainの現行部分稿。作成・検証の出自は各PRへ。",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH10",
+      "question_status_counts": {
+        "限定的回答": 5
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/CH10-manuscript.md",
+      "written": true,
+      "body_characters_excluding_whitespace": 2392,
+      "paragraphs": 13,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": true,
+      "source_version_note": "観測mainの現行部分稿。作成・検証の出自は各PRへ。",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH11",
+      "question_status_counts": {
+        "限定的回答": 5
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH12",
+      "question_status_counts": {
+        "限定的回答": 5
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH13",
+      "question_status_counts": {
+        "限定的回答": 5
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH14",
+      "question_status_counts": {
+        "限定的回答": 4,
+        "調査中": 1
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH15",
+      "question_status_counts": {
+        "限定的回答": 5
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH16",
+      "question_status_counts": {
+        "調査中": 5
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH17",
+      "question_status_counts": {
+        "調査中": 5
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH18",
+      "question_status_counts": {
+        "調査中": 3,
+        "限定的回答": 2
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH19",
+      "question_status_counts": {
+        "調査中": 3,
+        "限定的回答": 1,
+        "回答あり": 1
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH20",
+      "question_status_counts": {
+        "未着手": 5
+      },
+      "question_record_count": 0,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": {
+        "branch": "research/reconcile-and-expand-20261122",
+        "pull_request": 37,
+        "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/37",
+        "merged": false,
+        "base_main": "302260adbc433c4a853d3c30e30006c76fc6095c",
+        "evidence_is_in_main": false,
+        "chapter_id": "CH20",
+        "planned_title": "代表種を詳しく読む",
+        "manuscript_path": "research/batches/B19/followups/2026-11-22-research-to-book/CH20-manuscript.md",
+        "body_characters_excluding_whitespace": 5768,
+        "paragraphs": 30,
+        "written": true,
+        "complete_chapter_written": false,
+        "whole_chapter_accepted": false,
+        "new_in_this_execution": true,
+        "paragraph_map": "paragraph-map.json",
+        "source_review_status": "分野別取得範囲のレビュー・番号移行確認を継承し、統合段落と根拠の対応を独立AI確認・修正後再確認済み。章全体の受入は未完。"
+      }
+    },
+    {
+      "chapter_id": "CH21",
+      "question_status_counts": {
+        "限定的回答": 5
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH22",
+      "question_status_counts": {
+        "調査中": 1,
+        "限定的回答": 4
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH23",
+      "question_status_counts": {
+        "調査中": 5
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH24",
+      "question_status_counts": {
+        "限定的回答": 3,
+        "調査中": 2
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH25",
+      "question_status_counts": {
+        "限定的回答": 4,
+        "調査中": 1
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": {
+        "branch": "research/reconcile-and-expand-20261122",
+        "pull_request": 37,
+        "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/37",
+        "merged": false,
+        "base_main": "302260adbc433c4a853d3c30e30006c76fc6095c",
+        "evidence_is_in_main": false,
+        "chapter_id": "CH25",
+        "planned_title": "カメレオン研究と、知識の訂正",
+        "manuscript_path": "research/batches/B19/followups/2026-11-22-research-to-book/CH25-manuscript.md",
+        "body_characters_excluding_whitespace": 5909,
+        "paragraphs": 28,
+        "written": true,
+        "complete_chapter_written": false,
+        "whole_chapter_accepted": false,
+        "new_in_this_execution": true,
+        "paragraph_map": "paragraph-map.json",
+        "source_review_status": "分野別取得範囲のレビュー・番号移行確認を継承し、統合段落と根拠の対応を独立AI確認・修正後再確認済み。章全体の受入は未完。"
+      }
+    },
+    {
+      "chapter_id": "CH26",
+      "question_status_counts": {
+        "限定的回答": 4,
+        "調査中": 1
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": {
+        "branch": "research/reconcile-and-expand-20261122",
+        "pull_request": 37,
+        "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/37",
+        "merged": false,
+        "base_main": "302260adbc433c4a853d3c30e30006c76fc6095c",
+        "evidence_is_in_main": false,
+        "chapter_id": "CH26",
+        "planned_title": "観察する、記録する、研究する",
+        "manuscript_path": "research/batches/B19/followups/2026-11-22-research-to-book/CH26-manuscript.md",
+        "body_characters_excluding_whitespace": 6318,
+        "paragraphs": 28,
+        "written": true,
+        "complete_chapter_written": false,
+        "whole_chapter_accepted": false,
+        "new_in_this_execution": true,
+        "paragraph_map": "paragraph-map.json",
+        "source_review_status": "分野別取得範囲のレビュー・番号移行確認を継承し、統合段落と根拠の対応を独立AI確認・修正後再確認済み。章全体の受入は未完。"
+      }
+    },
+    {
+      "chapter_id": "CH27",
+      "question_status_counts": {
+        "調査中": 1,
+        "限定的回答": 4
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH28",
+      "question_status_counts": {
+        "限定的回答": 5
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH29",
+      "question_status_counts": {
+        "限定的回答": 5
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": null
+    },
+    {
+      "chapter_id": "CH30",
+      "question_status_counts": {
+        "調査中": 3,
+        "限定的回答": 2
+      },
+      "question_record_count": 5,
+      "current_manuscript_path": null,
+      "written": false,
+      "body_characters_excluding_whitespace": 0,
+      "paragraphs": 0,
+      "whole_chapter_accepted": false,
+      "originals_fully_confirmed": false,
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainでは本文未執筆",
+      "proposal": {
+        "branch": "research/reconcile-and-expand-20261122",
+        "pull_request": 37,
+        "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/37",
+        "merged": false,
+        "base_main": "302260adbc433c4a853d3c30e30006c76fc6095c",
+        "evidence_is_in_main": false,
+        "chapter_id": "CH30",
+        "planned_title": "わかったこと、残った謎、広がる着想",
+        "manuscript_path": "research/batches/B19/followups/2026-11-22-research-to-book/CH30-manuscript.md",
+        "body_characters_excluding_whitespace": 1465,
+        "paragraphs": 8,
+        "written": true,
+        "complete_chapter_written": false,
+        "whole_chapter_accepted": false,
+        "new_in_this_execution": true,
+        "paragraph_map": "paragraph-map.json",
+        "source_review_status": "分野別取得範囲のレビュー・番号移行確認を継承し、統合段落と根拠の対応を独立AI確認・修正後再確認済み。章全体の受入は未完。"
+      }
+    }
+  ],
+  "current_branch_summary": {
+    "written_partial_chapters": [
+      "CH07",
+      "CH08",
+      "CH09",
+      "CH10",
+      "CH20",
+      "CH25",
+      "CH26",
+      "CH30"
+    ],
+    "body_characters_excluding_whitespace": 30706,
+    "new_body_characters": 19460,
+    "complete_chapters": 0,
+    "accepted_chapters": 0,
+    "unwritten_chapters": [
+      "CH01",
+      "CH02",
+      "CH03",
+      "CH04",
+      "CH05",
+      "CH06",
+      "CH11",
+      "CH12",
+      "CH13",
+      "CH14",
+      "CH15",
+      "CH16",
+      "CH17",
+      "CH18",
+      "CH19",
+      "CH21",
+      "CH22",
+      "CH23",
+      "CH24",
+      "CH27",
+      "CH28",
+      "CH29"
+    ],
+    "count_method": "自作本文だけのUnicodeコードポイント数。全空白、見出し、段落番号、根拠注、編集注、未採用段落を除く。原稿候補が内部空白込みで報告した数とは別に再計数。旧稿・同じ文章の他フォルダ複製は加算しない。",
+    "separate_external_manuscript": 5896
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "date_jst": "2026-11-22T02:25:54.900786+09:00",
+  "author_agent": "root",
+  "reviewer_agent": "research_b14",
+  "responses": [
+    {
+      "finding_id": "MGR-20261122-001",
+      "decision": "採用",
+      "change": "元のurls配列を全件継承。urlは先頭URL、urlsは全URL、記録された実閲覧URLも別欄へ。リンクの再到達は未検査と明記。",
+      "missing_url_before": 438,
+      "missing_url_after": 0
+    },
+    {
+      "finding_id": "MGR-20261122-002",
+      "decision": "採用",
+      "change": "B00の全10問に元の範囲内完了フラグと回答要約を継承。回答あり3問を含めscope_limitationsを明記。"
+    },
+    {
+      "finding_id": "MGR-20261122-003",
+      "decision": "採用",
+      "change": "5段階集計の表示名を「根拠の確認記録を継承した回答（元台帳の範囲）」へ。元main_status=回答あり13、科学的受入0、管理監査で原著再読0は維持。"
+    }
+  ],
+  "files": [
+    {
+      "path": "docs/research/question-register.json",
+      "before_sha256": "993f3a207f6191232833f7983ab7c6b2ba9c43a7a538b3bddc3df8fc1a2f2363",
+      "after_sha256": "1ec9dbe0acb215b9ee6f25d7bece72df75af6292f5b1027920eadcc5b9571d45"
+    },
+    {
+      "path": "docs/research/progress.json",
+      "before_sha256": "e6d13c302d05d111ddcc450498dce1a138904633ae82f799e098945cfdb92b49",
+      "after_sha256": "b637b5969d0e3ad74cfa34b64f0071bafb20edf267e12725d3e49ea38983a38e"
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/reconciliation/recount.json",
+      "before_sha256": "5f07bdd1404df84bc5a53b5ac81cf0369ce50736de53134b19b26e6c134f7e42",
+      "after_sha256": "ed0683a5dd03c7f6353e72175c9f0dc734908c8d57f8602bbf11552b758faed1"
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/reconciliation/source-reading-inventory.json",
+      "before_sha256": "3a28ab88a979a38ea7bb4e0b8a8972e41d98413a4fbebaf695cba25af9dfaf23",
+      "after_sha256": "a6f0b18d6b466b77c06610c2c471e43cd85dc0c87d6d0b80c517cf6dda36a566"
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/reconciliation/report.md",
+      "before_sha256": "844eb540f84ce52864021d7548ebfab897b7da0508bc7de5690acfa39f1e43b2",
+      "after_sha256": "2ece07b0dbd61cdec956dd36ac2b9ed4768814737f7f9a36aa80584a13c224bf"
+    }
+  ],
+  "recheck_status": "別担当による再確認待ち",
+  "historical_files_modified": false
+}

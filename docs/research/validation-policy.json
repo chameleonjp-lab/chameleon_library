@@ -9,13 +9,13 @@
   "allowed_existing_changes": [
     {
       "path": "README.md",
-      "reason": "依頼者が明示した現行案内の修正。PR #1〜#19のマージをGitHubで再確認。科学的範囲・150問・固定初稿・過去レビューは変更しない。merged-reconciliation/reviewsの初稿比較と再確認を参照。",
-      "approved_sha256": "406183c3464a897d770a5d2b39f56ab84c204b9c57d670d08f5a6c10b6df84eb"
+      "reason": "依頼者が明示した現行案内の更新。観測main302260aとPR37提案の件数・原稿・科学的受入の区別を、別担当が最終管理レビューで独立再計数。固定分類・初稿・過去レビューを保護。docs/research/audits/2026-11-22/reconciliation/reviews/final-proposal-review.md",
+      "approved_sha256": "8ad8acd351b432c6ebecc5e75e98f47a4a2dce401b202025e601958e04aecadf"
     },
     {
       "path": "docs/research/README.md",
-      "reason": "依頼者が明示した現行案内の修正。PR #1〜#19のマージをGitHubで再確認。科学的範囲・150問・固定初稿・過去レビューは変更しない。merged-reconciliation/reviewsの初稿比較と再確認を参照。",
-      "approved_sha256": "8be0d290679d4c1837bcc66450a30c2e15df9f064fc2527e407b52fbbf9664ac"
+      "reason": "依頼者が明示した現行案内の更新。観測main302260aとPR37提案の件数・原稿・科学的受入の区別を、別担当が最終管理レビューで独立再計数。固定分類・初稿・過去レビューを保護。docs/research/audits/2026-11-22/reconciliation/reviews/final-proposal-review.md",
+      "approved_sha256": "8a938a0f5041acbbdb5f60bb15ff7961ec4626bb81f601b2961250d3803f2165"
     },
     {
       "path": "docs/research/00-research-plan.md",
@@ -376,5 +376,8 @@
     }
   ],
   "require_approved_change_hashes": true,
-  "approved_change_review": "docs/research/audits/2026-11-21/merged-reconciliation/reviews/management-review.md"
+  "approved_change_review": "docs/research/audits/2026-11-22/reconciliation/reviews/final-proposal-review.md",
+  "previous_approved_change_reviews": [
+    "docs/research/audits/2026-11-21/merged-reconciliation/reviews/management-review.md"
+  ]
 }

@@ -1,0 +1,24 @@
+{
+  "date_jst": "2026-11-22T03:15:16.640759+09:00",
+  "initial_report": "integration-pre-review-validation.json",
+  "final_report": "submission-validation.json",
+  "results": [
+    {
+      "id": "STRUCT-001",
+      "result": "独立最終管理レビューのREADME許可hashを登録し、自動再検査で解消。"
+    },
+    {
+      "id": "STRUCT-002",
+      "result": "独立最終管理レビューのdocs/research/README許可hashを登録し、自動再検査で解消。"
+    },
+    {
+      "id": "STRUCT-003",
+      "result": "既存許可範囲scriptsへ移設し、自動再検査で解消。"
+    }
+  ],
+  "errors": 0,
+  "warnings": 113,
+  "unit_tests_passed": 37,
+  "preserved_fixed_files_checked": 209,
+  "scientific_acceptance": false
+}
