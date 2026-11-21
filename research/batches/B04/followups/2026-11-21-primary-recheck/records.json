@@ -5,7 +5,7 @@
   "date": "2026-11-21",
   "edition_cutoff": "2026-11-20",
   "base_commit": "f186882c4a9ae2c200139d076ee5ff72f647d937",
-  "version": "v0.1-initial",
+  "version": "v0.2-revised",
   "classification": {
     "species": 241,
     "genera": 12,
@@ -167,7 +167,7 @@
         "1997 pp.621–623 Methods・Results・Fig.2A/B・Fig.3A説明"
       ],
       "claim": "2017年の計算が引用する2か所の密度は、1997年原著では神経節細胞層で数えた細胞の分布に由来する。図2Aは全細胞を、図2Bは神経節細胞とみられるものを区別する。",
-      "generalization_limit": "1997年の値を光を受ける細胞の密度とみなせない。2017年の実入力は未公開のまま。",
+      "generalization_limit": "1997年の値を光を受ける細胞の密度とみなせない。2017年本文は成体由来の密度を用いたと述べる。未丸めの入力値と補正の組合せは今回確認できなかった。",
       "importance": "重要",
       "importance_judged_by": "B04追補担当",
       "importance_judged_at": "2026-11-21",
@@ -760,7 +760,8 @@
   },
   "scientifically_complete": false,
   "review": {
-    "status": "別担当レビュー待ち",
-    "scope": "固定初稿の7主張、6票、計算、取得範囲"
+    "status": "独立レビュー指摘1件を反映、別担当による修正再確認待ち",
+    "scope": "固定初稿の7主張、6票、計算、取得範囲",
+    "reviewer": "B05追補担当（別AI）"
   }
 }
