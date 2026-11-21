@@ -1,0 +1,620 @@
+{
+  "base_commit": "6c5535ef6ec68beeba9d921969b2494223cbfc1a",
+  "checked_at": "2026-11-21T23:58:06+09:00",
+  "question_counts": {
+    "確認待ち": 3,
+    "回答あり": 12,
+    "限定的回答": 50,
+    "未着手": 85
+  },
+  "record_present_questions": 65,
+  "unstarted_questions": [
+    "Q13-01",
+    "Q13-02",
+    "Q13-03",
+    "Q13-04",
+    "Q13-05",
+    "Q14-01",
+    "Q14-02",
+    "Q14-03",
+    "Q14-04",
+    "Q14-05",
+    "Q16-01",
+    "Q16-02",
+    "Q16-03",
+    "Q16-04",
+    "Q16-05",
+    "Q17-01",
+    "Q17-02",
+    "Q17-03",
+    "Q17-04",
+    "Q17-05",
+    "Q18-01",
+    "Q18-02",
+    "Q18-03",
+    "Q18-04",
+    "Q18-05",
+    "Q19-01",
+    "Q19-02",
+    "Q19-03",
+    "Q19-04",
+    "Q19-05",
+    "Q20-01",
+    "Q20-02",
+    "Q20-03",
+    "Q20-04",
+    "Q20-05",
+    "Q21-01",
+    "Q21-02",
+    "Q21-03",
+    "Q21-04",
+    "Q21-05",
+    "Q22-01",
+    "Q22-02",
+    "Q22-03",
+    "Q22-04",
+    "Q22-05",
+    "Q23-01",
+    "Q23-02",
+    "Q23-03",
+    "Q23-04",
+    "Q23-05",
+    "Q24-01",
+    "Q24-02",
+    "Q24-03",
+    "Q24-04",
+    "Q24-05",
+    "Q25-01",
+    "Q25-02",
+    "Q25-03",
+    "Q25-04",
+    "Q25-05",
+    "Q26-01",
+    "Q26-02",
+    "Q26-03",
+    "Q26-04",
+    "Q26-05",
+    "Q27-01",
+    "Q27-02",
+    "Q27-03",
+    "Q27-04",
+    "Q27-05",
+    "Q28-01",
+    "Q28-02",
+    "Q28-03",
+    "Q28-04",
+    "Q28-05",
+    "Q29-01",
+    "Q29-02",
+    "Q29-03",
+    "Q29-04",
+    "Q29-05",
+    "Q30-01",
+    "Q30-02",
+    "Q30-03",
+    "Q30-04",
+    "Q30-05"
+  ],
+  "batches": [
+    {
+      "batch": "B00",
+      "counts": {
+        "sources": 293,
+        "claims": 522,
+        "searches": 30,
+        "unresolved": 19,
+        "figures": null
+      },
+      "question_status_counts": {
+        "確認待ち": 3,
+        "回答あり": 3,
+        "限定的回答": 4
+      },
+      "next_ids": {
+        "S": "S-B00-294",
+        "C": "C-B00-523",
+        "L": "L-B00-031",
+        "U": "U-B00-020"
+      },
+      "chapter_figure_next_ids": {},
+      "counts_note": "元台帳を再集計。293資料中241件は同一データベースの種ページ。検索は元28件＋取り込み済み追補2件。未解決19票を維持。",
+      "workflow_artifacts": {
+        "fixed_drafts": 7,
+        "reviews": 4,
+        "followups": 16,
+        "count_meaning": "ファイル数。独立研究数・レビュー実施回数ではない。",
+        "scope": "research/batches配下のファイル数。復旧原物はarchived_artifactsで別記。"
+      },
+      "archived_artifacts": {
+        "restored_files": 14,
+        "fixed_drafts": 0,
+        "reviews": 0,
+        "manifest": "research/archives/B00-original/manifest.json",
+        "note": "初稿・過去レビューの存在は復旧manifestと併せて確認。公開保管外ファイルは含めない。",
+        "initial_review_snapshot_files": 0,
+        "count_scope": "fixed_draftsはdraftsというディレクトリ名の中のファイル数。reviews/initialの固定初稿はinitial_review_snapshot_filesに別計上し、reviews総数にも含まれる。相互に加算しない。"
+      }
+    },
+    {
+      "batch": "B01",
+      "counts": {
+        "sources": 76,
+        "claims": 152,
+        "searches": 102,
+        "unresolved": 47,
+        "figures": 18
+      },
+      "question_status_counts": {
+        "限定的回答": 6,
+        "回答あり": 9
+      },
+      "next_ids": {
+        "S": "S-B01-077",
+        "C": "C-B01-153",
+        "L": "L-B01-103",
+        "U": "U-B01-048"
+      },
+      "chapter_figure_next_ids": {},
+      "counts_note": "資料76・主張152・未解決47・図18は復旧JSONから再集計。検索102は元成果の保存済み申告値で、検索台帳が公開保管対象外のため今回の個別再計数はできない。",
+      "workflow_artifacts": {
+        "fixed_drafts": 0,
+        "reviews": 2,
+        "followups": 0,
+        "count_meaning": "ファイル数。独立研究数・レビュー実施回数ではない。",
+        "scope": "research/batches配下のファイル数。復旧原物はarchived_artifactsで別記。"
+      },
+      "archived_artifacts": {
+        "restored_files": 71,
+        "fixed_drafts": 0,
+        "reviews": 47,
+        "manifest": "research/archives/B01-original/manifest.json",
+        "note": "初稿・過去レビューの存在は復旧manifestと併せて確認。公開保管外ファイルは含めない。",
+        "initial_review_snapshot_files": 28,
+        "count_scope": "fixed_draftsはdraftsというディレクトリ名の中のファイル数。reviews/initialの固定初稿はinitial_review_snapshot_filesに別計上し、reviews総数にも含まれる。相互に加算しない。"
+      }
+    },
+    {
+      "batch": "B02",
+      "counts": {
+        "sources": 72,
+        "claims": 135,
+        "searches": 101,
+        "unresolved": 52,
+        "figures": 19
+      },
+      "question_status_counts": {
+        "限定的回答": 5
+      },
+      "next_ids": {
+        "S": "S-B02-073",
+        "C": "C-B02-136",
+        "L": "L-B02-102",
+        "U": "U-B02-053",
+        "F": "F-B02-020",
+        "M": "M-B02-027"
+      },
+      "chapter_figure_next_ids": {},
+      "counts_note": "直下69/123/88に追補2/8/7と野外成長1/4/6を加算。既存52票を維持、閉票0。",
+      "workflow_artifacts": {
+        "fixed_drafts": 23,
+        "reviews": 33,
+        "followups": 21,
+        "count_meaning": "ファイル数。独立研究数・レビュー実施回数ではない。"
+      }
+    },
+    {
+      "batch": "B03",
+      "counts": {
+        "sources": 29,
+        "claims": 71,
+        "searches": 124,
+        "unresolved": 19,
+        "figures": 10
+      },
+      "question_status_counts": {
+        "限定的回答": 10
+      },
+      "next_ids": {
+        "S": "S-B03-030",
+        "C": "C-B03-072",
+        "L": "L-B03-125",
+        "U": "U-B03-020",
+        "F": "F-B03-011"
+      },
+      "chapter_figure_next_ids": {},
+      "counts_note": "直下29/67/120に蛍光追補0/4/4を加算。既存19票を維持。",
+      "workflow_artifacts": {
+        "fixed_drafts": 58,
+        "reviews": 27,
+        "followups": 14,
+        "count_meaning": "ファイル数。独立研究数・レビュー実施回数ではない。"
+      }
+    },
+    {
+      "batch": "B04",
+      "counts": {
+        "sources": 28,
+        "claims": 47,
+        "searches": 56,
+        "unresolved": 14,
+        "figures": 6
+      },
+      "question_status_counts": {
+        "限定的回答": 5
+      },
+      "next_ids": {
+        "S": "S-B04-029",
+        "C": "C-B04-048",
+        "L": "L-B04-057",
+        "U": "U-B04-015",
+        "F": "F-CH09-07"
+      },
+      "chapter_figure_next_ids": {
+        "CH09": "F-CH09-07"
+      },
+      "counts_note": "直下25/40/47に原資料追補3/7/9を加算。既存14票を維持。",
+      "workflow_artifacts": {
+        "fixed_drafts": 32,
+        "reviews": 18,
+        "followups": 13,
+        "count_meaning": "ファイル数。独立研究数・レビュー実施回数ではない。"
+      }
+    },
+    {
+      "batch": "B05",
+      "counts": {
+        "sources": 17,
+        "claims": 41,
+        "searches": 39,
+        "unresolved": 14,
+        "figures": 4
+      },
+      "question_status_counts": {
+        "限定的回答": 5
+      },
+      "next_ids": {
+        "S": "S-B05-018",
+        "C": "C-B05-042",
+        "L": "L-B05-040",
+        "U": "U-B05-015",
+        "F": "F-B05-005"
+      },
+      "chapter_figure_next_ids": {},
+      "counts_note": "直下14/34/29に原資料追補3/7/10を加算。既存14票を維持。",
+      "workflow_artifacts": {
+        "fixed_drafts": 25,
+        "reviews": 9,
+        "followups": 16,
+        "count_meaning": "ファイル数。独立研究数・レビュー実施回数ではない。"
+      }
+    },
+    {
+      "batch": "B06",
+      "counts": {
+        "sources": 17,
+        "claims": 23,
+        "searches": 17,
+        "unresolved": 11,
+        "figures": 3
+      },
+      "question_status_counts": {
+        "限定的回答": 10
+      },
+      "next_ids": {
+        "S": "S-B06-018",
+        "C": "C-B06-024",
+        "L": "L-B06-018",
+        "U": "U-B06-012"
+      },
+      "chapter_figure_next_ids": {
+        "CH11": "F-CH11-02",
+        "CH12": "F-CH12-03"
+      },
+      "counts_note": "実在する公開台帳を再計数。件数は独立研究数ではない。",
+      "workflow_artifacts": {
+        "fixed_drafts": 18,
+        "reviews": 5,
+        "followups": 0,
+        "count_meaning": "ファイル数。独立研究数・レビュー実施回数ではない。"
+      }
+    },
+    {
+      "batch": "B07",
+      "counts": {
+        "sources": 0,
+        "claims": 0,
+        "searches": 0,
+        "unresolved": 0,
+        "figures": 0
+      },
+      "question_status_counts": {
+        "未着手": 10
+      },
+      "next_ids": {
+        "S": "S-B07-001",
+        "C": "C-B07-001",
+        "L": "L-B07-001",
+        "U": "U-B07-001"
+      },
+      "chapter_figure_next_ids": {},
+      "counts_note": "実在する公開台帳を再計数。件数は独立研究数ではない。",
+      "workflow_artifacts": {}
+    },
+    {
+      "batch": "B08",
+      "counts": {
+        "sources": 15,
+        "claims": 27,
+        "searches": 21,
+        "unresolved": 15,
+        "figures": 3
+      },
+      "question_status_counts": {
+        "限定的回答": 5
+      },
+      "next_ids": {
+        "S": "S-B08-016",
+        "C": "C-B08-028",
+        "L": "L-B08-022",
+        "U": "U-B08-016",
+        "F": "F-CH15-04"
+      },
+      "chapter_figure_next_ids": {
+        "CH15": "F-CH15-04"
+      },
+      "counts_note": "実在する公開台帳を再計数。件数は独立研究数ではない。",
+      "workflow_artifacts": {
+        "fixed_drafts": 21,
+        "reviews": 8,
+        "followups": 0,
+        "count_meaning": "ファイル数。独立研究数・レビュー実施回数ではない。"
+      }
+    },
+    {
+      "batch": "B09",
+      "counts": {
+        "sources": 0,
+        "claims": 0,
+        "searches": 0,
+        "unresolved": 0,
+        "figures": 0
+      },
+      "question_status_counts": {
+        "未着手": 20
+      },
+      "next_ids": {
+        "S": "S-B09-001",
+        "C": "C-B09-001",
+        "L": "L-B09-001",
+        "U": "U-B09-001"
+      },
+      "chapter_figure_next_ids": {},
+      "counts_note": "実在する公開台帳を再計数。件数は独立研究数ではない。",
+      "workflow_artifacts": {}
+    },
+    {
+      "batch": "B10",
+      "counts": {
+        "sources": 0,
+        "claims": 0,
+        "searches": 0,
+        "unresolved": 0,
+        "figures": 0
+      },
+      "question_status_counts": {
+        "未着手": 5
+      },
+      "next_ids": {
+        "S": "S-B10-001",
+        "C": "C-B10-001",
+        "L": "L-B10-001",
+        "U": "U-B10-001"
+      },
+      "chapter_figure_next_ids": {},
+      "counts_note": "実在する公開台帳を再計数。件数は独立研究数ではない。",
+      "workflow_artifacts": {}
+    },
+    {
+      "batch": "B11",
+      "counts": {
+        "sources": 0,
+        "claims": 0,
+        "searches": 0,
+        "unresolved": 0,
+        "figures": 0
+      },
+      "question_status_counts": {
+        "未着手": 10
+      },
+      "next_ids": {
+        "S": "S-B11-001",
+        "C": "C-B11-001",
+        "L": "L-B11-001",
+        "U": "U-B11-001"
+      },
+      "chapter_figure_next_ids": {},
+      "counts_note": "実在する公開台帳を再計数。件数は独立研究数ではない。",
+      "workflow_artifacts": {}
+    },
+    {
+      "batch": "B12",
+      "counts": {
+        "sources": 0,
+        "claims": 0,
+        "searches": 0,
+        "unresolved": 0,
+        "figures": 0
+      },
+      "question_status_counts": {
+        "未着手": 5
+      },
+      "next_ids": {
+        "S": "S-B12-001",
+        "C": "C-B12-001",
+        "L": "L-B12-001",
+        "U": "U-B12-001"
+      },
+      "chapter_figure_next_ids": {},
+      "counts_note": "実在する公開台帳を再計数。件数は独立研究数ではない。",
+      "workflow_artifacts": {}
+    },
+    {
+      "batch": "B13",
+      "counts": {
+        "sources": 0,
+        "claims": 0,
+        "searches": 0,
+        "unresolved": 0,
+        "figures": 0
+      },
+      "question_status_counts": {
+        "未着手": 5
+      },
+      "next_ids": {
+        "S": "S-B13-001",
+        "C": "C-B13-001",
+        "L": "L-B13-001",
+        "U": "U-B13-001"
+      },
+      "chapter_figure_next_ids": {},
+      "counts_note": "実在する公開台帳を再計数。件数は独立研究数ではない。",
+      "workflow_artifacts": {}
+    },
+    {
+      "batch": "B14",
+      "counts": {
+        "sources": 0,
+        "claims": 0,
+        "searches": 0,
+        "unresolved": 0,
+        "figures": 0
+      },
+      "question_status_counts": {
+        "未着手": 5
+      },
+      "next_ids": {
+        "S": "S-B14-001",
+        "C": "C-B14-001",
+        "L": "L-B14-001",
+        "U": "U-B14-001"
+      },
+      "chapter_figure_next_ids": {},
+      "counts_note": "実在する公開台帳を再計数。件数は独立研究数ではない。",
+      "workflow_artifacts": {}
+    },
+    {
+      "batch": "B15",
+      "counts": {
+        "sources": 0,
+        "claims": 0,
+        "searches": 0,
+        "unresolved": 0,
+        "figures": 0
+      },
+      "question_status_counts": {
+        "未着手": 10
+      },
+      "next_ids": {
+        "S": "S-B15-001",
+        "C": "C-B15-001",
+        "L": "L-B15-001",
+        "U": "U-B15-001"
+      },
+      "chapter_figure_next_ids": {},
+      "counts_note": "実在する公開台帳を再計数。件数は独立研究数ではない。",
+      "workflow_artifacts": {}
+    },
+    {
+      "batch": "B16",
+      "counts": {
+        "sources": 0,
+        "claims": 0,
+        "searches": 0,
+        "unresolved": 0,
+        "figures": 0
+      },
+      "question_status_counts": {
+        "未着手": 5
+      },
+      "next_ids": {
+        "S": "S-B16-001",
+        "C": "C-B16-001",
+        "L": "L-B16-001",
+        "U": "U-B16-001"
+      },
+      "chapter_figure_next_ids": {},
+      "counts_note": "実在する公開台帳を再計数。件数は独立研究数ではない。",
+      "workflow_artifacts": {}
+    },
+    {
+      "batch": "B17",
+      "counts": {
+        "sources": 0,
+        "claims": 0,
+        "searches": 0,
+        "unresolved": 0,
+        "figures": 0
+      },
+      "question_status_counts": {
+        "未着手": 5
+      },
+      "next_ids": {
+        "S": "S-B17-001",
+        "C": "C-B17-001",
+        "L": "L-B17-001",
+        "U": "U-B17-001"
+      },
+      "chapter_figure_next_ids": {},
+      "counts_note": "実在する公開台帳を再計数。件数は独立研究数ではない。",
+      "workflow_artifacts": {}
+    },
+    {
+      "batch": "B18",
+      "counts": {
+        "sources": 0,
+        "claims": 0,
+        "searches": 0,
+        "unresolved": 0,
+        "figures": 0
+      },
+      "question_status_counts": {
+        "未着手": 5
+      },
+      "next_ids": {
+        "S": "S-B18-001",
+        "C": "C-B18-001",
+        "L": "L-B18-001",
+        "U": "U-B18-001"
+      },
+      "chapter_figure_next_ids": {},
+      "counts_note": "実在する公開台帳を再計数。件数は独立研究数ではない。",
+      "workflow_artifacts": {}
+    },
+    {
+      "batch": "B19",
+      "counts": {
+        "sources": 0,
+        "claims": 0,
+        "searches": 11,
+        "unresolved": 4,
+        "figures": 0
+      },
+      "question_status_counts": {},
+      "next_ids": {
+        "L": "L-B19-012",
+        "U": "U-B19-005",
+        "S": "S-B19-001",
+        "C": "C-B19-001"
+      },
+      "chapter_figure_next_ids": {},
+      "counts_note": "実在する公開台帳を再計数。件数は独立研究数ではない。",
+      "workflow_artifacts": {
+        "fixed_drafts": 15,
+        "reviews": 4,
+        "followups": 0,
+        "count_meaning": "ファイル数。独立研究数・レビュー実施回数ではない。"
+      }
+    }
+  ],
+  "method": "既存検査による有効台帳・追補・SHA照合済み復旧台帳の件数と、質問台帳を読み直して再集計。B01検索102件のみ公開保管外の申告値。科学的結論の再査読ではない。"
+}

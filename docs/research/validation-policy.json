@@ -9,23 +9,23 @@
   "allowed_existing_changes": [
     {
       "path": "README.md",
-      "reason": "依頼で指定された現在案内の更新。提出後の別AIによるv1/v2照合と取りまとめの再確認を経た版。submitted-research/management-review.mdを参照。過去記録・科学的内容は保持。",
-      "approved_sha256": "be43fb11a7067b4ade8258caf1b07362b30f7ee443a13bcc583829f9b107130a"
+      "reason": "依頼者が明示した現行案内の修正。PR #1〜#19のマージをGitHubで再確認。科学的範囲・150問・固定初稿・過去レビューは変更しない。merged-reconciliation/reviewsの初稿比較と再確認を参照。",
+      "approved_sha256": "406183c3464a897d770a5d2b39f56ab84c204b9c57d670d08f5a6c10b6df84eb"
     },
     {
       "path": "docs/research/README.md",
-      "reason": "依頼で指定された現在案内の更新。提出後の別AIによるv1/v2照合と取りまとめの再確認を経た版。submitted-research/management-review.mdを参照。過去記録・科学的内容は保持。",
-      "approved_sha256": "006ef6a25525c88f3af9cf82200f8b66b4d529262e962017a812878be99e67e4"
+      "reason": "依頼者が明示した現行案内の修正。PR #1〜#19のマージをGitHubで再確認。科学的範囲・150問・固定初稿・過去レビューは変更しない。merged-reconciliation/reviewsの初稿比較と再確認を参照。",
+      "approved_sha256": "8be0d290679d4c1837bcc66450a30c2e15df9f064fc2527e407b52fbbf9664ac"
     },
     {
       "path": "docs/research/00-research-plan.md",
-      "reason": "依頼で指定された現在の案内の修正。PR1〜11の統合を再確認し、科学台帳・固定初稿・過去監査は変更しない。reconciliationの独立AI確認と再確認を参照。",
-      "approved_sha256": "1ac8f941ab844568e4c6b6bd00e2eac0cd711e05bd25b17351f8523e3ee13051"
+      "reason": "依頼者が明示した現行案内の修正。PR #1〜#19のマージをGitHubで再確認。科学的範囲・150問・固定初稿・過去レビューは変更しない。merged-reconciliation/reviewsの初稿比較と再確認を参照。",
+      "approved_sha256": "5dddb48a9d4392219a95d2c2aebcd13a5aa055f9a0a6c3fd0d9fa687408ed6d6"
     },
     {
       "path": "docs/research/04-deep-research-prompts.md",
-      "reason": "依頼で指定された現在の案内の修正。PR1〜11の統合を再確認し、科学台帳・固定初稿・過去監査は変更しない。reconciliationの独立AI確認と再確認を参照。",
-      "approved_sha256": "0daff9992a422ef2d25885cb025af7223fcea5578c2e507c441e109ce0b1da4c"
+      "reason": "依頼者が明示した現行案内の修正。PR #1〜#19のマージをGitHubで再確認。科学的範囲・150問・固定初稿・過去レビューは変更しない。merged-reconciliation/reviewsの初稿比較と再確認を参照。",
+      "approved_sha256": "af23c19f4e11a3d4d176d5f9c74579fb53febdd26ba94a0686e176cd60dd05bb"
     },
     {
       "path": "research/batches/B03/README.md",
@@ -376,5 +376,5 @@
     }
   ],
   "require_approved_change_hashes": true,
-  "approved_change_review": "docs/research/audits/2026-11-21/submitted-research/management-review.md"
+  "approved_change_review": "docs/research/audits/2026-11-21/merged-reconciliation/reviews/management-review.md"
 }
