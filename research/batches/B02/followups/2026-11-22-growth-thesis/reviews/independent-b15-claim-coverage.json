@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "/root/b16_trade（B15担当）",
+  "reviewed_at_utc": "2026-11-21T17:39:33.646885+00:00",
+  "scope": "追加重要主張C-B02-136–140の全5件。既存B02全主張の全面再査読ではない。",
+  "all_important_claims_covered": true,
+  "expected_claim_count": 5,
+  "reviewed_claim_count": 5,
+  "supported_with_limits": 5,
+  "coverage": [
+    {
+      "claim_id": "C-B02-136",
+      "important": true,
+      "question_ids": [
+        "Q06-05"
+      ],
+      "source_ids": [
+        "S-B02-073"
+      ],
+      "decision": "supported_with_stated_limits",
+      "taxon": "Furcifer labordi",
+      "taxon_id": "T0120",
+      "claim_record_sha256": "0658ce49458b50e4eb4ceccba4beb9b5c4fb3d98a1752d9e6002ea4494d05db1",
+      "locations": [
+        "学位論文p.97 / PDF110"
+      ],
+      "checks": "夜間捕獲の翌朝に、体と尾の曲がりが見えないよう伸ばしてノギスで0.1 mmまで測定。趾先端の骨を三趾の組合せで切除し、1足につき1趾のみとする原文を確認した。",
+      "limits": "過去の方法の説明で、実施推奨ではない。原文の有害作用を観察しなかったという報告は、長期影響がない証明ではない。個体コード表は確認できない。"
+    },
+    {
+      "claim_id": "C-B02-137",
+      "important": true,
+      "question_ids": [
+        "Q06-05"
+      ],
+      "source_ids": [
+        "S-B02-073"
+      ],
+      "decision": "supported_with_stated_limits",
+      "taxon": "Furcifer labordi",
+      "taxon_id": "T0120",
+      "claim_record_sha256": "f68b019f9d003ab82ed00cdba42ccb9df4b8b0ca7b69435314b960d5bfe2ae89",
+      "locations": [
+        "学位論文p.96 / PDF109",
+        "学位論文p.115 Fig.2説明 / PDF128"
+      ],
+      "checks": "2003-02-22–03-05、2003-12-20–2004-01-30、2005-12-05–12-16、2006-11-04–12-12の4調査期を原文と照合。Fig.2の暦日は複数年を合成。",
+      "limits": "調査全体の期間と各再捕個体の測定間隔を区別している。個体別日付の表は未確認。"
+    },
+    {
+      "claim_id": "C-B02-138",
+      "important": true,
+      "question_ids": [
+        "Q06-05"
+      ],
+      "source_ids": [
+        "S-B02-073",
+        "S-B02-057"
+      ],
+      "decision": "supported_with_stated_limits",
+      "taxon": "Furcifer labordi",
+      "taxon_id": "T0120",
+      "claim_record_sha256": "f69a7b2806b1722020a7cca5235bc33573b48c7caca452ade45650081148aee6",
+      "locations": [
+        "学位論文p.99 / PDF112（画像と抽出本文）",
+        "PNAS 2008 PMC Results（再捕成長段落）",
+        "既存追補C-B02-132"
+      ],
+      "checks": "学位論文とPNAS原文の双方で雄24・1.36±0.11 mm/日、雌3・1.26±0.65 mm/日を確認。段落の平均±1標準誤差の表記を確認した。学位論文を独立した追試として足さない判断を支持。",
+      "limits": "個体IDで全対応を照合してはいない。百分率の算式や分母は未再現。Kirindyの標準偏差との直接比較をしない。"
+    },
+    {
+      "claim_id": "C-B02-139",
+      "important": true,
+      "question_ids": [
+        "Q06-05"
+      ],
+      "source_ids": [
+        "S-B02-073"
+      ],
+      "decision": "supported_with_stated_limits",
+      "taxon": "Furcifer labordi",
+      "taxon_id": "T0120",
+      "claim_record_sha256": "089ca24b5090dc21e43f7f1a9544fe030fe030cec01378eb6ef3a432a6c030f0",
+      "locations": [
+        "学位論文p.98 / PDF111",
+        "学位論文p.115 Fig.2説明 / PDF128",
+        "学位論文p.117 Fig.2A / PDF130（画像）"
+      ],
+      "checks": "方法のRanobe採集8標本（1995-03-18–28）、図説明の1995および2003–2006年を照合。図の横軸は暦日、縦軸は頭胴長で、性・段階を表す点記号のみ。個体をつなぐ成長線はない。",
+      "limits": "各標本と図の点の対応、標本番号、保存の影響は不明。同じ方法段落の分布域全体34標本をRanobeの8点へ加算していない。"
+    },
+    {
+      "claim_id": "C-B02-140",
+      "important": true,
+      "question_ids": [
+        "Q06-05"
+      ],
+      "source_ids": [
+        "S-B02-073"
+      ],
+      "decision": "supported_with_stated_limits",
+      "taxon": "Furcifer labordi",
+      "taxon_id": "T0120",
+      "claim_record_sha256": "3c02be1dca01d466698db1db7c9a782455948d7290ccb68f4b9f1f56ebde559e",
+      "locations": [
+        "学位論文p.99 / PDF112（画像と抽出本文）",
+        "PNAS 2008 PMC Results（負の成長・成体相関段落）"
+      ],
+      "checks": "再捕雄6例の−0.26±0.30 mm/日と、成体頭胴長・暦日の相関に使った雄61、雌55を区別して確認した。",
+      "limits": "群間の個体重複を不明のまま残している。負の測長値だけから組織機序や全個体の縮小を主張していない。"
+    }
+  ]
+}
