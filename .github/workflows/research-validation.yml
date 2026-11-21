@@ -1,0 +1,44 @@
+name: Research records
+
+on:
+  pull_request:
+    paths:
+      - 'README.md'
+      - 'docs/research/**'
+      - 'research/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - '.github/workflows/research-validation.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'README.md'
+      - 'docs/research/**'
+      - 'research/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - '.github/workflows/research-validation.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: research-records-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  records:
+    # Standard public-repository runners are free. Do not run after a visibility change.
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Read the proposed files and fixed baseline
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, checked 2026-11-21
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Test invalid-record detection
+        run: python3 -m unittest discover -s tests -v
+      - name: Check records without rewriting evidence
+        run: python3 scripts/validate_research.py

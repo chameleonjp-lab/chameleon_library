@@ -1,6 +1,6 @@
 # B04 入力と調査範囲
 
-基点コミット：`78bf621eb552798218d3da98fbc38748a27f6f5a`。正規repoは`chameleonjp-lab/chameleon_library`。変更は`research/batches/B04/**`に限る。
+基点コミット：`78bf621eb552798218d3da98fbc38748a27f6f5a`。正規repoは`chameleonjp-lab/chameleon_library`。当初の変更は`research/batches/B04/**`に限定。初稿固定後、rootから`research/batches/B00/followups/2026-11-21-senses/**`の追加割当を受けた。B00原ファイルは変更しない。
 
 仮情報締切は2026-11-20、実調査日は2026-11-21（UTC）。締切後の情報は本版の根拠に混ぜず、見つかれば次版候補として記録する。今回採用した刊行物は締切前である。
 
@@ -9,3 +9,13 @@ B00固定一覧の241種とT番号を維持する。原著の旧名、誤綴り�
 読んだ入力とSHA-256は`input-audit.json`に保存した。B03の他workspaceの作業、B00〜B03本体、共有進捗ファイルは編集しない。原著・補足の全体や原データは公開物に含めない。
 
 本文未取得の古典研究が残るため、5問はすべて限定的回答とする。原文を読めなかった資料を、後続論文の引用だけで全文確認済みにしない。
+
+## 初稿固定後の補正
+
+rootの指摘により、B02追補だけからB02全体の取得状態を判断した誤りを確認した。B02直下の台帳・optic-data-audit.jsonを追加で読み、同じ補足と不一致が既知であることを保存した。追加確認した入力のSHAはinput-audit.jsonに記す。
+
+## main統合後の入力記録の検証
+
+管理整備を含むmain `47e94326bb0717c80f3c41b2845c5d215762899b`を追加マージした。初期読解の19入力は、引き続き基点`78bf621eb552798218d3da98fbc38748a27f6f5a`のGit内の内容と照合する。`input-audit.json`の元ハッシュは変更していない。現在の計画、調査依頼文、B03引継ぎにある正規更新3件は、初期記録の誤りと扱わず履歴へ分けた。
+
+現行ファイルの保護は共通の`scripts/validate_research.py`と`docs/research/validation-policy.json`が担う。B04の17検査は、その保護を置き換えない。修正前の失敗、修正後の確認、誤った初期ハッシュを拒否する負例は[入力検証の修正記録](reviews/input-snapshot-integration.md)に保存した。

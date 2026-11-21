@@ -1,0 +1,398 @@
+[
+  {
+    "key": "RT-C001",
+    "q_ids": [
+      "Q04-04"
+    ],
+    "claim": "B00固定表の広域索引はマダガスカルと周辺島101、アフリカ大陸と沿岸島133、コモロ2、セーシェル1、アラビア本土3、ソコトラ1、南アジア1、西アジア1、欧州側由来保留2。重複する地域があり合計しない。",
+    "source_keys": [
+      "RT009"
+    ],
+    "source_locations": [
+      {
+        "source_key": "RT009",
+        "locator": "taxa.json全241行、Distributionと留保; B01 regional-coding.json全行"
+      }
+    ],
+    "conditions": {
+      "basis": "241種・12属の固定分類",
+      "limit": "独立に確認された自然分布種数・固有率ではない。国別の詳細集計は未実施。"
+    },
+    "importance": "重要",
+    "importance_reason": "章の中心、方法・数値・分布の説明に関わる",
+    "evidence_status": "条件付き",
+    "decision": "条件を明記して採用",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "key": "RT-C002",
+    "q_ids": [
+      "Q04-04",
+      "Q04-05"
+    ],
+    "claim": "2024年の分布予測は最終134種・6,915記録の資料と、マダガスカル56種の将来予測を扱う。今回補足データの行数と名称集合を再集計した。",
+    "source_keys": [
+      "RT001",
+      "RT002"
+    ],
+    "source_locations": [
+      {
+        "source_key": "RT001",
+        "locator": "Methods: Chamaeleonidae occurrences / Species distribution models"
+      },
+      {
+        "source_key": "RT002",
+        "locator": "Data1末端名、Data2 occurrences A1:E6916、Data3 mild/severe A15:K71"
+      }
+    ],
+    "conditions": {
+      "initial": "原著の初期絞込17,170記録・151種と区別",
+      "recount": "134末端名と134観察ラベル一致、mild/severe各56種。現行B00と字面は一致するが旧概念の対応未完。"
+    },
+    "importance": "重要",
+    "importance_reason": "章の中心、方法・数値・分布の説明に関わる",
+    "evidence_status": "裏付けあり",
+    "decision": "条件を明記して採用",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "key": "RT-C003",
+    "q_ids": [
+      "Q04-02",
+      "Q04-05"
+    ],
+    "claim": "この研究の地図は環境条件から推定した生息適地であり、将来の全地点にカメレオンが到達することを確認した地図ではない。",
+    "source_keys": [
+      "RT001",
+      "RT003"
+    ],
+    "source_locations": [
+      {
+        "source_key": "RT001",
+        "locator": "Methods: Environmental variables / SDMs; Discussion（分散とconnectivity）"
+      },
+      {
+        "source_key": "RT003",
+        "locator": "PDF pp4–8査読者2と著者回答"
+      }
+    ],
+    "conditions": {
+      "time": "現在基準1981–2010、将来2071–2100",
+      "space": "約1km格子、気候2シナリオ×3気候モデルと土地利用",
+      "limit": "約1km/年の分散上限や連結性を単純化。モデルを今回再実行していない。"
+    },
+    "importance": "重要",
+    "importance_reason": "章の中心、方法・数値・分布の説明に関わる",
+    "evidence_status": "条件付き",
+    "decision": "条件を明記して採用",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "key": "RT-C004",
+    "q_ids": [
+      "Q04-05"
+    ],
+    "claim": "観察の少ない種を含める工夫には、近縁種の環境情報からの補完と疑似在地点の追加が含まれる。疑似在地点を野外観察点として公開図へ混ぜてはいけない。",
+    "source_keys": [
+      "RT001",
+      "RT003"
+    ],
+    "source_locations": [
+      {
+        "source_key": "RT001",
+        "locator": "Methods: SDMs、Discussionのrare species部分"
+      },
+      {
+        "source_key": "RT003",
+        "locator": "PDF pp5–8の少数データ・自己相関・モデル評価への応答"
+      }
+    ],
+    "conditions": {
+      "n": "5点未満の種を5潜在地点へ補う。単一セルのみの種等は除外。",
+      "inference": "扱いの提言はB01の編集判断。"
+    },
+    "importance": "重要",
+    "importance_reason": "章の中心、方法・数値・分布の説明に関わる",
+    "evidence_status": "裏付けあり",
+    "decision": "条件を明記して採用",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "key": "RT-C005",
+    "q_ids": [
+      "Q04-05"
+    ],
+    "claim": "小数点以下の桁数は地点の真の正確さを保証しない。元の産地表記、座標系、誤差の見積りを別に保持する。",
+    "source_keys": [
+      "RT006",
+      "RT001"
+    ],
+    "source_locations": [
+      {
+        "source_key": "RT006",
+        "locator": "§1.6、§3.4.3–4"
+      },
+      {
+        "source_key": "RT001",
+        "locator": "Methods: Chamaeleonidae occurrences"
+      }
+    ],
+    "conditions": {
+      "comparison": "RT001は少なくとも小数点以下2桁で絞る。B01はそれだけで全地点の位置検証が完了したと解釈しない。"
+    },
+    "importance": "重要",
+    "importance_reason": "章の中心、方法・数値・分布の説明に関わる",
+    "evidence_status": "裏付けあり",
+    "decision": "条件を明記して採用",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "key": "RT-C006",
+    "q_ids": [
+      "Q04-03",
+      "Q04-05",
+      "Q05-01"
+    ],
+    "claim": "2025年の中央高地調査の利用場所は夜の休息場所の記録であり、日中の採食・移動場所を直接示さない。",
+    "source_keys": [
+      "RT004"
+    ],
+    "source_locations": [
+      {
+        "source_key": "RT004",
+        "locator": "Methods: Sampling approach; Conclusion最終段落"
+      }
+    ],
+    "conditions": {
+      "area": "中央高地3地域、2022–2023、乾期・雨期",
+      "taxa": "C. crypticum / gastrotaenia / globifer / nasutum group、雌雄・複数成長段階",
+      "limit": "研究者自身が昼夜併用の後続調査を求める。"
+    },
+    "importance": "重要",
+    "importance_reason": "章の中心、方法・数値・分布の説明に関わる",
+    "evidence_status": "裏付けあり",
+    "decision": "条件を明記して採用",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "key": "RT-C007",
+    "q_ids": [
+      "Q04-05",
+      "Q05-04"
+    ],
+    "claim": "同論文のC. nasutum groupは、図でC. nasutumと短縮されても、現在の受理種C. nasutumだけに対応しない。",
+    "source_keys": [
+      "RT004",
+      "RT009"
+    ],
+    "source_locations": [
+      {
+        "source_key": "RT004",
+        "locator": "Methods: Sampling approach; Figs4–6注"
+      },
+      {
+        "source_key": "RT009",
+        "locator": "name_changes.json X-B00-008/009、unresolved.json U-B00-001"
+      }
+    ],
+    "conditions": {
+      "taxon_id": "T0082への一括転記不可",
+      "concept": "真のnasutumと近い候補種を含む可能性を原著が明記。2025の再定義と標本照合が必要。"
+    },
+    "importance": "重要",
+    "importance_reason": "章の中心、方法・数値・分布の説明に関わる",
+    "evidence_status": "裏付けあり",
+    "decision": "条件を明記して採用",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "key": "RT-C008",
+    "q_ids": [
+      "Q04-03",
+      "Q04-04"
+    ],
+    "claim": "中央高地調査で一部の林の密度が高いことは、森林の改変が全種に無害であることや、島全域で生息数が回復したことの証拠にはならない。",
+    "source_keys": [
+      "RT004"
+    ],
+    "source_locations": [
+      {
+        "source_key": "RT004",
+        "locator": "Results: Population structure and density; Discussion: Drivers of community structure; Conclusion"
+      }
+    ],
+    "conditions": {
+      "scope": "同所的4対象群、3地域、夜間調査。C. brevicorne 7観察は解析除外。密度推定は雨期の観察が十分な組合せ。",
+      "limit": "異なる植生、調査地点、検出率、季節に依存する。"
+    },
+    "importance": "重要",
+    "importance_reason": "章の中心、方法・数値・分布の説明に関わる",
+    "evidence_status": "条件付き",
+    "decision": "条件を明記して採用",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "key": "RT-C009",
+    "q_ids": [
+      "Q04-04",
+      "Q04-05"
+    ],
+    "claim": "Vohimanaの2026報告は2023–2024の195調査日で577観察を報告するが、個体標識をしていないため577別個体とは断定できない。",
+    "source_keys": [
+      "RT005"
+    ],
+    "source_locations": [
+      {
+        "source_key": "RT005",
+        "locator": "pp104–105 Methods、p107 Table1、pp107–108 Discussion冒頭"
+      }
+    ],
+    "conditions": {
+      "effort": "夏158日／冬37日。探索の80%は夜。道ごとの利用頻度は均等でない。",
+      "unit": "観察件数",
+      "age": "新生・幼体・成体を目視。主に成体。"
+    },
+    "importance": "重要",
+    "importance_reason": "章の中心、方法・数値・分布の説明に関わる",
+    "evidence_status": "裏付けあり",
+    "decision": "条件を明記して採用",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "key": "RT-C010",
+    "q_ids": [
+      "Q04-05",
+      "Q05-04"
+    ],
+    "claim": "Vohimana調査はC. nasutum groupとB. superciliaris groupをまとめて扱い、種までの同定を留保する。",
+    "source_keys": [
+      "RT005"
+    ],
+    "source_locations": [
+      {
+        "source_key": "RT005",
+        "locator": "p104 Study species and identification; pp105–108 Results/Discussion; Table1注2–3"
+      }
+    ],
+    "conditions": {
+      "possible_ids": [
+        "T0046",
+        "T0048",
+        "T0062",
+        "T0063",
+        "T0074",
+        "T0088"
+      ],
+      "limit": "候補を列挙してもすべてが同所に存在すると確認した意味ではない。群に単一T番号を与えない。"
+    },
+    "importance": "重要",
+    "importance_reason": "章の中心、方法・数値・分布の説明に関わる",
+    "evidence_status": "裏付けあり",
+    "decision": "条件を明記して採用",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "key": "RT-C011",
+    "q_ids": [
+      "Q04-01",
+      "Q04-05"
+    ],
+    "claim": "同調査のF. pardalisは保護区での初確認であり、初確認という言葉だけから新たな移入を判断できない。",
+    "source_keys": [
+      "RT005"
+    ],
+    "source_locations": [
+      {
+        "source_key": "RT005",
+        "locator": "p105 Results; p107 Table1注4"
+      }
+    ],
+    "conditions": {
+      "taxon_id": "T0127",
+      "n": "4観察、夏成体3・冬新生1",
+      "region": "Vohimana、Madagascar",
+      "interpretation": "新規の分布記録と移入の由来判定は別の問い。"
+    },
+    "importance": "重要",
+    "importance_reason": "章の中心、方法・数値・分布の説明に関わる",
+    "evidence_status": "裏付けあり",
+    "decision": "条件を明記して採用",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "key": "RT-C012",
+    "q_ids": [
+      "Q04-05"
+    ],
+    "claim": "Vohimanaの旧gastrotaenia記録は、今回多数みつかったfurciferとの誤同定だった可能性が提起されるが、古い標本の再同定が済んだという結論ではない。",
+    "source_keys": [
+      "RT005"
+    ],
+    "source_locations": [
+      {
+        "source_key": "RT005",
+        "locator": "p105 Resultsの旧目録との比較"
+      }
+    ],
+    "conditions": {
+      "names": "旧C. gastrotaenia(T0066)と現調査C. furcifer(T0064)",
+      "status": "著者の再解釈・仮説、旧観察全件の再同定未完"
+    },
+    "importance": "重要",
+    "importance_reason": "章の中心、方法・数値・分布の説明に関わる",
+    "evidence_status": "条件付き",
+    "decision": "条件を明記して採用",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "key": "RT-C013",
+    "q_ids": [
+      "Q04-03",
+      "Q05-05"
+    ],
+    "claim": "観察場所で測った温湿度や紫外線は、その種が最も好む条件や飼育に必要な設定値を直接決めるものではない。",
+    "source_keys": [
+      "RT005"
+    ],
+    "source_locations": [
+      {
+        "source_key": "RT005",
+        "locator": "pp111–112 Discussion: Temperature, relative humidity, and ultraviolet B exposure"
+      }
+    ],
+    "conditions": {
+      "study": "動物の近くの環境測定。本文は環境内の利用可能条件との比較が必要と認める。",
+      "limit": "体温、選好の実験、耐性限界、飼育処方とは分ける。"
+    },
+    "importance": "重要",
+    "importance_reason": "章の中心、方法・数値・分布の説明に関わる",
+    "evidence_status": "裏付けあり",
+    "decision": "条件を明記して採用",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "key": "RT-C014",
+    "q_ids": [
+      "Q04-04",
+      "Q04-05"
+    ],
+    "claim": "補足観察表6915行はHUMAN_OBSERVATION6757、MACHINE_OBSERVATION152、MATERIAL_CITATION6である。すべてを博物館の保存標本の分布記録と呼べない。",
+    "source_keys": [
+      "RT002"
+    ],
+    "source_locations": [
+      {
+        "source_key": "RT002",
+        "locator": "Data2 occurrences E2:E6916を再集計"
+      }
+    ],
+    "conditions": {
+      "scope": "著者が配布した加工後の表。GBIF原記録の全メタデータや品質を復元していない。"
+    },
+    "importance": "重要",
+    "importance_reason": "章の中心、方法・数値・分布の説明に関わる",
+    "evidence_status": "裏付けあり",
+    "decision": "条件を明記して採用",
+    "date_checked": "2026-11-20"
+  }
+]

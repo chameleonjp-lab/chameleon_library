@@ -1,0 +1,48 @@
+{
+  "repository": "chameleonjp-lab/chameleon_library",
+  "observed_at": "2026-11-21T10:11:22.050Z",
+  "observed_main": "47e94326bb0717c80f3c41b2845c5d215762899b",
+  "pull_requests": [
+    {
+      "number": 8,
+      "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/8",
+      "head": "maintenance/research-management-20261121",
+      "head_sha": "4081f65af332ef01fe591998e3659c1249a362ee",
+      "base": "main",
+      "base_sha": "78bf621eb552798218d3da98fbc38748a27f6f5a",
+      "state": "closed",
+      "draft": false,
+      "merged": true,
+      "merged_at": "2026-11-21T09:59:36Z",
+      "merge_commit_sha": "47e94326bb0717c80f3c41b2845c5d215762899b"
+    },
+    {
+      "number": 9,
+      "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/9",
+      "head": "research/B05-feeding-20261121",
+      "head_sha": "d368b67c934572a05dd50e9e7eec81e33ab24f8d",
+      "base": "main",
+      "base_sha": "47e94326bb0717c80f3c41b2845c5d215762899b",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "merged_at": null,
+      "merge_commit_sha": null
+    }
+  ],
+  "workflow_observations": [
+    {
+      "pr": 8,
+      "head_sha": "4081f65af332ef01fe591998e3659c1249a362ee",
+      "run_id": 44891682743,
+      "conclusion": "success"
+    },
+    {
+      "pr": 9,
+      "head_sha": "9852b865dc98dbd7bce8dbe16ea7b21edc66eae6",
+      "run_id": 44892680267,
+      "conclusion": "success"
+    }
+  ],
+  "note": "取得時点の観測。PRのマージと科学的調査完了を区別する。PR #1〜#7の初回照合はgithub-observed.jsonに保持。"
+}

@@ -1,0 +1,489 @@
+{
+  "checked_at_utc": "2026-11-21T10:00:36.896339+00:00",
+  "scope": "独立再確認の後の状態表示と履歴メタデータ反映。科学的な再レビューではない。",
+  "passed": true,
+  "scientific_claim_fields_unchanged": 40,
+  "all_40_review_statuses_match_reviewer": true,
+  "main_report_only_title_and_review_stage_paragraphs_changed": true,
+  "other_reviewed_files_unchanged": 19,
+  "B00_only_review_metadata_changed_in_records": true,
+  "B00_report_unchanged": true,
+  "reviewed_current_manifest": [
+    {
+      "path": "00-input-audit.md",
+      "reviewed_sha256": "87a9ffc7a987cb1117a329f6acedb6803303913e62b4e4eb7cd45d5a71511d86",
+      "final_sha256": "87a9ffc7a987cb1117a329f6acedb6803303913e62b4e4eb7cd45d5a71511d86",
+      "changed_after_recheck": false
+    },
+    {
+      "path": "01-report.md",
+      "reviewed_sha256": "46b61b017a8072475a5e49e8f586bd2b3c64ad9c525baef2953987d28453272d",
+      "final_sha256": "7f8c3f843e7f023eaa90a0aa7773065954993066e6802f685d441b6c96f56dd4",
+      "changed_after_recheck": true
+    },
+    {
+      "path": "02-sources.md",
+      "reviewed_sha256": "bade5757cd88cabf632af7dbf74fbd659a9b72eeddd0984ad4ba83e9e6f4e5bf",
+      "final_sha256": "bade5757cd88cabf632af7dbf74fbd659a9b72eeddd0984ad4ba83e9e6f4e5bf",
+      "changed_after_recheck": false
+    },
+    {
+      "path": "03-claims.md",
+      "reviewed_sha256": "d494a7122810ded5990d839119c1ec5bc96d2dc373a9ae4da6c176149a137601",
+      "final_sha256": "605769f7ed74148d735023b3f3954ef8c1ccdb0971b98189f9fd0876b4d85af0",
+      "changed_after_recheck": true
+    },
+    {
+      "path": "04-search-log.md",
+      "reviewed_sha256": "721c79d256a9fdb33cb9d3d816056911f23b3410729a4cfdb58d416e7e371014",
+      "final_sha256": "721c79d256a9fdb33cb9d3d816056911f23b3410729a4cfdb58d416e7e371014",
+      "changed_after_recheck": false
+    },
+    {
+      "path": "05-unresolved.md",
+      "reviewed_sha256": "701d9627ca82d979916b9c5dc21ed62fc935fed023099f0af860ca548add6627",
+      "final_sha256": "701d9627ca82d979916b9c5dc21ed62fc935fed023099f0af860ca548add6627",
+      "changed_after_recheck": false
+    },
+    {
+      "path": "06-figure-designs.md",
+      "reviewed_sha256": "be5a0845ad7283114db9cda8f76e089bfc2f628b99879e316ef7ef7ca6dad333",
+      "final_sha256": "be5a0845ad7283114db9cda8f76e089bfc2f628b99879e316ef7ef7ca6dad333",
+      "changed_after_recheck": false
+    },
+    {
+      "path": "07-review-log.md",
+      "reviewed_sha256": "abe202ab95faf25ec75ec1afb05fd30656076b5a8ee57dd256d290d1ee6831a2",
+      "final_sha256": "7d46f50913ceaa683610ff8afb42b2141b789fd4e34d83e22d95163cc9fc037a",
+      "changed_after_recheck": true
+    },
+    {
+      "path": "08-handoff.md",
+      "reviewed_sha256": "ebbe6ce471b75653113f02685d5c18ed17e6a2f9290227e9dc53f0f0d4b1052e",
+      "final_sha256": "d92b6acbd7e306887f83be33652bb6f4b2b280ce226f36ce204c0e19c591e712",
+      "changed_after_recheck": true
+    },
+    {
+      "path": "09-verification.md",
+      "reviewed_sha256": "f17b3b5998a14d516a0b6bfac1a76734c5a9b463a448ce03bd1ff9757564f5e5",
+      "final_sha256": "02e12cb5cdf072f882ad9e3acd955b84ca76f909d6d0570a678b5e8e6472bf23",
+      "changed_after_recheck": true
+    },
+    {
+      "path": "10-questions.md",
+      "reviewed_sha256": "099785761d3da70b7b2596499c59d588af25d34a9799fc5dcd64e044519e68ea",
+      "final_sha256": "099785761d3da70b7b2596499c59d588af25d34a9799fc5dcd64e044519e68ea",
+      "changed_after_recheck": false
+    },
+    {
+      "path": "README.md",
+      "reviewed_sha256": "9e474559bbe518ae431fcc6fb9c17bcfa9dde110198f5ed3829ae3ceabe64d43",
+      "final_sha256": "1e8770fdbfaf8ffe76c0306e0920953ff94df8d178dff052dcb4641d3efe99ba",
+      "changed_after_recheck": true
+    },
+    {
+      "path": "claims.json",
+      "reviewed_sha256": "747237cf40210fa9d18ea05a4c821fd85286ee6574b6dd013441473cb1972180",
+      "final_sha256": "7526a00466c4f21a226f00f32cd2fb42664819eaf43d1cd76a70f5feba9486c6",
+      "changed_after_recheck": true
+    },
+    {
+      "path": "data/quantitative-audit.json",
+      "reviewed_sha256": "e5ae499df46b10d5b6b9ad98e68f7500ba2f1060f9755b252e54bb06d71c5995",
+      "final_sha256": "e5ae499df46b10d5b6b9ad98e68f7500ba2f1060f9755b252e54bb06d71c5995",
+      "changed_after_recheck": false
+    },
+    {
+      "path": "data/source-crosswalk.json",
+      "reviewed_sha256": "b153acd5c9e9ec785086cfd1e51e5674e9cd79e8b9cc3dcc3ddfad8f8457fda2",
+      "final_sha256": "b153acd5c9e9ec785086cfd1e51e5674e9cd79e8b9cc3dcc3ddfad8f8457fda2",
+      "changed_after_recheck": false
+    },
+    {
+      "path": "details/collins-2025-audit.md",
+      "reviewed_sha256": "15b4df6cf9e7f59958e7c8dbf8369583d92ac8724409b003161f7c987cc0a168",
+      "final_sha256": "15b4df6cf9e7f59958e7c8dbf8369583d92ac8724409b003161f7c987cc0a168",
+      "changed_after_recheck": false
+    },
+    {
+      "path": "details/comparisons.md",
+      "reviewed_sha256": "341647b349f18d1853ce9c9adbda8768639d1ef2c7bcc771b0cd46422c995a1e",
+      "final_sha256": "341647b349f18d1853ce9c9adbda8768639d1ef2c7bcc771b0cd46422c995a1e",
+      "changed_after_recheck": false
+    },
+    {
+      "path": "details/ketter-katz-2015-audit.md",
+      "reviewed_sha256": "85dc278f6fb51308bd3d85c065e1c7ee076787ffc13b2aaf6ccb8cb0a297bc02",
+      "final_sha256": "85dc278f6fb51308bd3d85c065e1c7ee076787ffc13b2aaf6ccb8cb0a297bc02",
+      "changed_after_recheck": false
+    },
+    {
+      "path": "details/lev-ari-2017-audit.md",
+      "reviewed_sha256": "8da8628a4b9947e71068ead8217d51b68698dade91a7497fb35862447cf9f3ac",
+      "final_sha256": "8da8628a4b9947e71068ead8217d51b68698dade91a7497fb35862447cf9f3ac",
+      "changed_after_recheck": false
+    },
+    {
+      "path": "figure-designs.json",
+      "reviewed_sha256": "926adcb2b33ccd3e7e6f81db012c8a0296b8015409c4ebcd71e0ccc77e0a30fc",
+      "final_sha256": "926adcb2b33ccd3e7e6f81db012c8a0296b8015409c4ebcd71e0ccc77e0a30fc",
+      "changed_after_recheck": false
+    },
+    {
+      "path": "input-audit.json",
+      "reviewed_sha256": "1c3da361f8bc884a2631fdb72393250737692c75ec1bbfa7c19c94cebad956a8",
+      "final_sha256": "1c3da361f8bc884a2631fdb72393250737692c75ec1bbfa7c19c94cebad956a8",
+      "changed_after_recheck": false
+    },
+    {
+      "path": "project-state.json",
+      "reviewed_sha256": "638332fdfb4b1b8fce81759103b65504947890f14d948582a688a1588669025c",
+      "final_sha256": "84436b9906696dd485435c87a1c3608c6c9f8d69edc647cba01eba306f2ee9ec",
+      "changed_after_recheck": true
+    },
+    {
+      "path": "questions.json",
+      "reviewed_sha256": "d8d5154495c67cb6faee6e89bd7108884c7e241b44973da33b20668abcb48525",
+      "final_sha256": "d8d5154495c67cb6faee6e89bd7108884c7e241b44973da33b20668abcb48525",
+      "changed_after_recheck": false
+    },
+    {
+      "path": "search-log.json",
+      "reviewed_sha256": "7625b08aee620549d5c06e805fedc6763d7d2de5c660ea0af895a67f53622472",
+      "final_sha256": "7625b08aee620549d5c06e805fedc6763d7d2de5c660ea0af895a67f53622472",
+      "changed_after_recheck": false
+    },
+    {
+      "path": "sources.json",
+      "reviewed_sha256": "a686e41522290fb31dd48de2e4abbe266bb412185a97314e676adb086c197a4e",
+      "final_sha256": "a686e41522290fb31dd48de2e4abbe266bb412185a97314e676adb086c197a4e",
+      "changed_after_recheck": false
+    },
+    {
+      "path": "unresolved.json",
+      "reviewed_sha256": "155ece47483bf7a594a6dec72a3048371b8d818a748bee3d279135d4d6e4ac7c",
+      "final_sha256": "155ece47483bf7a594a6dec72a3048371b8d818a748bee3d279135d4d6e4ac7c",
+      "changed_after_recheck": false
+    },
+    {
+      "path": "validate_records.py",
+      "reviewed_sha256": "1a60c2b951063270e7a5a1410d1c62344688f50f5bfe521bbd22acf711dad8a9",
+      "final_sha256": "1a60c2b951063270e7a5a1410d1c62344688f50f5bfe521bbd22acf711dad8a9",
+      "changed_after_recheck": false
+    },
+    {
+      "path": "verification.json",
+      "reviewed_sha256": "5ed9d20995311493043fa594f7f272c5818d5b69d1e7401785f70ee9ca6a8a4b",
+      "final_sha256": "974a2937234818aba1a34e844656e3208155a4bccbb3809856caeda6f5b90ddd",
+      "changed_after_recheck": true
+    }
+  ],
+  "claim_status_updates": [
+    {
+      "claim_id": "C-B04-001",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "682cc8704990d9212741f4d7becffaccb25c32c30051d2efce5ed80060a78ee0",
+      "final_object_sha256": "da4acc766cfab242ad9d16044bde66ad76b6e0dd5dd4eef787ec26980c3ad2a2"
+    },
+    {
+      "claim_id": "C-B04-002",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "7d9c7f3e17a0aaaed88f1014d824d30ffd1024b155a0a7b645d4267cd90cd2a8",
+      "final_object_sha256": "a4ca5afb599d66ac773eab6b01551a799077ba5e2ec7c9e370c9b1f2a76a75b7"
+    },
+    {
+      "claim_id": "C-B04-003",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "af99cf8b401cef776a73f5c2776d0b7f95828b1d32b8e225bad549ece9350c89",
+      "final_object_sha256": "44d952fe7a7015f77065a76490c63bc1ddd00826c1905375729fa7c2a8fb3526"
+    },
+    {
+      "claim_id": "C-B04-004",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "03e638b2e9a61f12e99bb366ecec7711562915b8467090c44daf7ce3b1ab701a",
+      "final_object_sha256": "e28ad0a4e580b1496722d1bb7426586e84df31776698ed7b32516a6821cec6a0"
+    },
+    {
+      "claim_id": "C-B04-005",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "e0d3643b9a038d3a4f234b4d000af5bbbde7e3eef9a0638f255898b787686dc7",
+      "final_object_sha256": "c6d0b0d5634fefffc685b0cb1248c3486edf7c1357ade0603c7e8739a3b37c84"
+    },
+    {
+      "claim_id": "C-B04-006",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "4bc67a1261b0b6c91f317857bfeade16334235c8717de7f67b330c0ed79f8cb6",
+      "final_object_sha256": "a36263e37f29a5c60e62d8306bd8c1081764d15d5ce23186bd2d4358599a987a"
+    },
+    {
+      "claim_id": "C-B04-007",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "25bc4bce5e963fe43770336eadacbcccb71ab9154fb049a130cb414b4d191921",
+      "final_object_sha256": "61576ef740084722958106cef5110080aa775a7ba1a8da263fbbf1d431cc9af4"
+    },
+    {
+      "claim_id": "C-B04-008",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "f60d3bddc8b4d2911fb4de050b07664c06ee52fcb39f76881371c1fd5e749e2a",
+      "final_object_sha256": "d52e9bd17574e7b99c6f9048c8d6dd77bb2ef8df4684a9db7e4c7798398adccc"
+    },
+    {
+      "claim_id": "C-B04-009",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "c077922d80f00d66b2df98b3ebd773605ee65916a1fe37382c91ac25ff109ca6",
+      "final_object_sha256": "4a1af6328f54f8bec1d3625ca98638c29e95c0722340bb9febc91dfd3dc6352f"
+    },
+    {
+      "claim_id": "C-B04-010",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "1c19f6a380b97342f3817a7ea094a36b71e8c02e5c7f08cf51fe14b7da6348fd",
+      "final_object_sha256": "0f277286536425ddb9a2e9e6aa50c35001dc1b69fd233db3077bf8e8f936c256"
+    },
+    {
+      "claim_id": "C-B04-011",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "820ff09d547b97592eb4c1d365c7a0193c1b70f12b10da01ee7036627b5b228e",
+      "final_object_sha256": "2da202133c8399324968548f8e2b485e5631f7f4e7726ddc69d33cca9aa2184d"
+    },
+    {
+      "claim_id": "C-B04-012",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "d80e6649b692587a600a07d348fad45e7c269a6e21b4f79df0d56712e25db669",
+      "final_object_sha256": "f5687d1241ebe5d46eec7a772090d50d48387b0bb15feab99c05c07eecee27eb"
+    },
+    {
+      "claim_id": "C-B04-013",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "8cb6a3f771f20780b5a9f0ac1ff1309e37ebdac7f426e4dcb46a0e7c0a9c4718",
+      "final_object_sha256": "ce74fd08fac9ce246ac565ea050e487608d8382919b9958265b0cd0e34eae28e"
+    },
+    {
+      "claim_id": "C-B04-014",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "d6c2ef79ef76510d350faf0c2843cf512ed763be94a4e376764f95afc29a4293",
+      "final_object_sha256": "e1112dda9184796d653235419e10f55a5e67672e1e60cb47c3aa4774bc4032b9"
+    },
+    {
+      "claim_id": "C-B04-015",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "c87d5563fb70c2393f4fe7168549da3a5b4650c7ace5116ced1fc87cadda08fc",
+      "final_object_sha256": "dabd7b40e15e9e0fdbeadf63be83b039a31a45c7e2dd4c9ea04a5388e791fe2b"
+    },
+    {
+      "claim_id": "C-B04-016",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "872e1713b04a5d4721d3b744a352533b53b2fe4b09df631737deac2c8cf4704a",
+      "final_object_sha256": "ccbfab961d3e042a62bd080a8db7968f219784d76453eb8b4908d1369aac304f"
+    },
+    {
+      "claim_id": "C-B04-017",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "284417e71c99488eda0dcc51779b4eaf0b1d56ff538628417840e0ade8dfd6a0",
+      "final_object_sha256": "a73387ebfecb291a6e0953914d681adb84b5f39dda1494a73ff94dfafa17e82d"
+    },
+    {
+      "claim_id": "C-B04-018",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "a72e23acc6c437309e2d92e26d83ba0382a693f24476116ecf66936f5b3f6a79",
+      "final_object_sha256": "6f3c35d4e39cc6b9014f63c704af06cb2ba6c73ab1539f354d039a759d4e4af1"
+    },
+    {
+      "claim_id": "C-B04-019",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "eb83d02e54ca8d9603f3476183747254cce75c4d226ccb0d05c8239bf68c7f59",
+      "final_object_sha256": "8fb248787e28925d8477029a18a05cb8f7c8bc02ce4dc56f3676cee810b24edd"
+    },
+    {
+      "claim_id": "C-B04-020",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "e40ff5f75b279b8a21df44c048c9f2c5e191e42819f0217fcf0d439ae290808e",
+      "final_object_sha256": "251439af0adee02071c3f78371d30368f18f7bc249efedbfc776a9fc425d718a"
+    },
+    {
+      "claim_id": "C-B04-021",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "66f4eb88806f4616ce686aaf664674fb24e54a3bc2c4a58f8e8de7a043f16d49",
+      "final_object_sha256": "41a6458cd3e6d08454ccd208a0680eff0bae8592bb0f889a302b4b5c26b2b996"
+    },
+    {
+      "claim_id": "C-B04-022",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "c38001efe2f914adc1fc36ab76fe743ebf681342f3338111551e97f5af6ce4e8",
+      "final_object_sha256": "20637dbb47355e0c9e72e28a2d93af3c05eb8e1f614f4bb878d445cc1f6938b2"
+    },
+    {
+      "claim_id": "C-B04-023",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "18b7766aed154d40298ef6b2e20cab302a513dfd45112e9acce8ef13290d589a",
+      "final_object_sha256": "6d89bd89b6565cb151560bbfb3f20d9c9218898064a974f2a8448ddf86677f5e"
+    },
+    {
+      "claim_id": "C-B04-024",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "ccc5467c9edc551913533bb2e550a11dd87d3532f8050c6ee0b5cd2a722757e2",
+      "final_object_sha256": "c9a80840c963246d372731f57173022a7a55a50fb6e3b344e3f638f37b43f132"
+    },
+    {
+      "claim_id": "C-B04-025",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "7a3e5acfbdfa7457f2033f32126637de80a95b31b9c400842691428342e6f0cd",
+      "final_object_sha256": "2d29db8e181ac81c08c68ef7aa09da09821e3a42b608841d9aea4aae3db813e1"
+    },
+    {
+      "claim_id": "C-B04-026",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "244cb47660855c6406e148d53757063d804100eb1d5af66ead4818e4c4cf9b36",
+      "final_object_sha256": "774c32359341e8b11f00bf9050a14637efb26fdccfb78fe53848aec1fdb24ecf"
+    },
+    {
+      "claim_id": "C-B04-027",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "3160e2075a64a78756f56bd5207a677574ef47908016de481794c5df884cb546",
+      "final_object_sha256": "6008fe32ceb02c4c49d6b0a6c4fda356cdf3e1ff7dc2ade30f08012373628c13"
+    },
+    {
+      "claim_id": "C-B04-028",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "cde4cfc19546335f71b225ab7ad2ede4de27252f88467f6fe5caad4ac03b12ae",
+      "final_object_sha256": "13c8569eb485680a32dd3186e486416ec80424488f28f529773fe10de8f2f02a"
+    },
+    {
+      "claim_id": "C-B04-029",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "dd1c6f575c28dcb5ab6b4f2dc0ad14d8fee65a81a54cf8fe620960e63e5b88f1",
+      "final_object_sha256": "4acb5f4876681cf8e8f9ec39a5f5e79f3c14ad3cae74850d6d5a323cb1296618"
+    },
+    {
+      "claim_id": "C-B04-030",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "1fd5248a4d7ca7a528cf95a2a57823fef1d8aa27cee0da5ebb4464c8835a3e53",
+      "final_object_sha256": "df7fe6ac15b12b6d4d2cf1eab1f9d5351bfeb41b7cf46ea71bd16a6724bb5d16"
+    },
+    {
+      "claim_id": "C-B04-031",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "850c1e783acae40d6a771a6239d06c5d72eb06a940bfe8e3432fa8b1689c2d6e",
+      "final_object_sha256": "90cf550ed856f54102944a9f0beb5f6d1ee323f3842c4d8d2ecd322aa910cdf0"
+    },
+    {
+      "claim_id": "C-B04-032",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "ffa9c2721b9eb888a3aaa7b58f18e00039224c4de862ff28b000e14e0e71584b",
+      "final_object_sha256": "5f17d79d4fd052d047e15e6b769fa742a5501c66b47aa6e992e4c8fcfd766426"
+    },
+    {
+      "claim_id": "C-B04-033",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "c7e5e611e27a4a9e2e9301feb0b5915a62fcb0dba3f739743745d590817ac657",
+      "final_object_sha256": "9b7a3435c023d6f52601a9cfa80c5c479c880e79267656480f3edf6cd8b7e10b"
+    },
+    {
+      "claim_id": "C-B04-034",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "883310d317e1a07f4b1c72ee3245221547445a1821132ed6e8539a1f4d578236",
+      "final_object_sha256": "19917103e6c9565d76bc4ef633715371e547cd7575f9eedc183ef0fb6148c197"
+    },
+    {
+      "claim_id": "C-B04-035",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "539fd3ce46da771d05d2b9fccc0aaadde250c954f65f56da694de23581d9cd1c",
+      "final_object_sha256": "2ea018a898bd183e99a9d8b0b4f2848570396b54ed8ffaa04114827eee7eecfa"
+    },
+    {
+      "claim_id": "C-B04-036",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "9285bf8f4e249951752d18161e8dbebd6d51d4b2c7cefb0f27e0eb78b46bbc33",
+      "final_object_sha256": "94ee2ed8c1f7c24cda9cabca66a3c4a0c17126fdb0d90e67247401305707965d"
+    },
+    {
+      "claim_id": "C-B04-037",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "4daafcb5d263d2e3767c974515de1f084090611f40443825f2157803d8d77f10",
+      "final_object_sha256": "87d3c90c888bfe00f3eb2508ee00851d1611c7732322d4538b8178df2fa10a97"
+    },
+    {
+      "claim_id": "C-B04-038",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "408bd3446d1001132f8434503154a1fcea2d4e0b250d7780e310e7169814b78e",
+      "final_object_sha256": "2b27365fc6c8a54b6ad213b004cc0adba29ebaada13143f5c4986b44c05bc783"
+    },
+    {
+      "claim_id": "C-B04-039",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "89c2b363aad64ef598d7454f843aef393636984cf34714c90dd0fc140fab8127",
+      "final_object_sha256": "21601cc6a2f107290229a52bd7c9aa238802574b5aeed1230402ba5951ca79f5"
+    },
+    {
+      "claim_id": "C-B04-040",
+      "scientific_fields_match_reviewed_object": true,
+      "only_changed_field": "independent_review",
+      "reviewed_object_sha256": "ee456f1b657b7957811ddefe9a729a47a1da6b376ba4ea39265581725ec01f3c",
+      "final_object_sha256": "e14ee72b3d43d820cdb950e88f75f25aae605ff5b3834e89291eab7403838b05"
+    }
+  ],
+  "review_files": [
+    {
+      "path": "reviews/review-findings.json",
+      "sha256": "d995c456ad1446a3a22ed92eb53019016f58126f19450a7a588d0cfdd68c4d1c"
+    },
+    {
+      "path": "reviews/claim-review-coverage.json",
+      "sha256": "76c7068252f0feb17d3edf364635076ef559694e5c5cd9261580fea44e227244"
+    },
+    {
+      "path": "reviews/independent-review.md",
+      "sha256": "2cd2c3d3148bcf183eeec7f5d9b623da25101286e3f2b71eb22e5ad30e1837e2"
+    }
+  ],
+  "local_and_github_initial_commits": {
+    "local": "a1adaddd26d7760e84a6c88c086fb69f630f98fc",
+    "github": "f2b92408a88635fbdcd77304e69a81d3d3132050",
+    "same_tree_confirmed_by": "root",
+    "note": "GitHub転送時にcommit IDは変わるが、初稿のtreeは同一。凍結初稿ファイルは変更しない。"
+  },
+  "mechanical_validation": {
+    "B04": 17,
+    "B00_followup": 9
+  },
+  "remaining_scientific_issues_closed": 0,
+  "additional_metadata_update": "親担当の指定によりREADMEの実調査日表示を2026-11-21（日本時間）に統一。生の取得日時UTCは保持。"
+}

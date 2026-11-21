@@ -64,7 +64,8 @@
     "draft_required": true,
     "reason": "原著方法・補足・重要なデータ不一致の確認待ちが残る",
     "auto_merge": false,
-    "main_direct_write": false
+    "main_direct_write": false,
+    "scope": "v1.0の提出時方針。実際のPR状態はpublicationを参照。依頼者によるマージ後も研究完了に変更しない。"
   },
   "change_counts": {
     "sources_added": 18,
@@ -103,17 +104,30 @@
     "確認待ち": 6
   },
   "publication": {
-    "state": "後続下書きPRを作成・GitHubの実ファイル照合済み",
+    "state": "PR #7はマージ済み。研究は未完了。",
     "pr_number": 7,
-    "pr_url": "https://github.com/chameleonjp-lab/odoleon/pull/7",
-    "draft": true,
-    "merged": false,
+    "pr_url": "https://github.com/chameleonjp-lab/chameleon_library/pull/7",
+    "draft": false,
+    "merged": true,
     "content_commit": "8b405541501f2a20039bc9fd6bd9b052687bf308",
     "content_tree": "589a50db6f4b904d090e047ace2c8bdf2a091615",
     "mergeable_at_check": true,
     "mergeable_state_at_check": "clean",
     "verification_record": "github-verification.json",
-    "prior_pr": 6
+    "prior_pr": 6,
+    "merged_at": "2026-11-21T07:07:29Z",
+    "merge_commit_sha": "78bf621eb552798218d3da98fbc38748a27f6f5a",
+    "status_checked_at": "2026-11-21T09:16:46.104Z",
+    "status_evidence": "../../../docs/research/audits/2026-11-21/github-observed.json",
+    "submission_snapshot": "github-verification.json",
+    "submission_metadata_note": "content_commit/content_tree/mergeable_at_checkは提出時の履歴。現在のmainや現在の検査状態を表さない。"
   },
-  "completed_at_utc": "2026-11-21T06:05:55.290670+00:00"
+  "completed_at_utc": "2026-11-21T06:05:55.290670+00:00",
+  "project_display_name": "カメレオンライブラリー",
+  "repository": "chameleonjp-lab/chameleon_library",
+  "work_branch_scope": "v1.0提出時のブランチ。現在の作業開始点はmainの最新状態を確認する。",
+  "management_update": {
+    "date": "2026-11-21",
+    "reason": "リポジトリ移転とPR実状態の照合。研究内容・質問状態・is_complete・原資料IDは変更しない。"
+  }
 }

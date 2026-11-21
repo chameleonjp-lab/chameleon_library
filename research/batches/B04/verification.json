@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-11-21",
-  "scope": "ID・参照・件数・入力固定・算術・公開物の機械確認。科学的な独立検証とは別。",
+  "scope": "ID・参照・件数・初期読解時点の入力・算術・公開物の機械確認。現行ファイルの保護は共通validator/policyが担う。科学的な独立検証とは別。",
   "checks": [
     {
       "name": "sources unique IDs",
@@ -20,7 +20,7 @@
     {
       "name": "search-log unique IDs",
       "passed": true,
-      "detail": "44 records, 44 distinct IDs"
+      "detail": "47 records, 47 distinct IDs"
     },
     {
       "name": "unresolved unique IDs",
@@ -35,7 +35,7 @@
     {
       "name": "cross-record references",
       "passed": true,
-      "detail": "378 referenced fields checked"
+      "detail": "383 referenced fields checked"
     },
     {
       "name": "state counts",
@@ -45,7 +45,7 @@
         "claims": 40,
         "important_claims": 40,
         "questions": 5,
-        "search_records": 44,
+        "search_records": 47,
         "unresolved": 14,
         "figures": 6
       }
@@ -92,9 +92,31 @@
       }
     },
     {
-      "name": "read input hashes unchanged",
+      "name": "read input snapshot matches base commit",
       "passed": true,
-      "detail": []
+      "detail": {
+        "base_commit": "78bf621eb552798218d3da98fbc38748a27f6f5a",
+        "files_checked": 19,
+        "snapshot_mismatches": [],
+        "current_differences": [
+          {
+            "path": "docs/research/00-research-plan.md",
+            "base_commit_sha256": "d92391e495f279426e27071ce6dd8af9ac3a845387892e35da82723a7272df46",
+            "current_sha256": "12cf64cd9e89f642d93d18c78849be2bab9d4dc012952bf82633d46a59a66a5a"
+          },
+          {
+            "path": "docs/research/04-deep-research-prompts.md",
+            "base_commit_sha256": "c13786c3176613d87dffa6ab121cee0135c29ce9ad9e9cf023cddbda3f720621",
+            "current_sha256": "853d406824174573a7aeb3f0dede7ef8105e9dc1af0bc91a340543fa68b243b3"
+          },
+          {
+            "path": "research/batches/B03/08-handoff.md",
+            "base_commit_sha256": "a3141b5734f3c528138ce0a23af39e53c7b43a409242c0c957551db6ed7ce46c",
+            "current_sha256": "d02bf72eaf6df9d363b4831f606355c78cd7520dd72f74dd8041b3b2f3c7fefc"
+          }
+        ],
+        "current_file_protection": "scripts/validate_research.py and docs/research/validation-policy.json"
+      }
     },
     {
       "name": "Collins audit arithmetic",
@@ -120,7 +142,7 @@
   "passed": true,
   "passed_count": 17,
   "failed_count": 0,
-  "independent_review_status": "未実施",
+  "independent_review_status": "実施済み（読めた範囲と制限付き）",
   "scientific_completion": false,
   "limits": [
     "未取得原著・未解決の矛盾は残る",

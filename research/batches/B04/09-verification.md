@@ -2,7 +2,7 @@
 
 確認日：2026-11-21。機械確認 17項目成功、0項目失敗。
 
-ID・参照・件数・入力固定・算術・公開物の機械確認。科学的な独立検証とは別。
+ID・参照・件数・初期読解時点の入力・算術・公開物の機械確認。現行ファイルの保護は共通validator/policyが担う。科学的な独立検証とは別。
 
 | 確認 | 結果 |
 |---|---|
@@ -18,12 +18,14 @@ ID・参照・件数・入力固定・算術・公開物の機械確認。科学
 | access and limitations explicit | 成功 |
 | important claims carry scope and review state | 成功 |
 | fixed taxonomy | 成功 |
-| read input hashes unchanged | 成功 |
+| read input snapshot matches base commit | 成功 |
 | Collins audit arithmetic | 成功 |
 | no original article files in deliverable | 成功 |
 | frozen draft intact | 成功 |
 | local markdown links | 成功 |
 
-独立した原著照合の状態：**未実施**。番号検証の成功は、科学的な結論の確定や調査完了を意味しない。
+独立した原著照合の状態：**実施済み（読めた範囲と制限付き）**。番号検証の成功は、科学的な結論の確定や調査完了を意味しない。
+
+初期入力は記録した基点 `78bf621eb552798218d3da98fbc38748a27f6f5a` のGit内の内容と照合する。現在との差 3件は`verification.json`へ履歴として記録し、初期ハッシュを上書きしない。基点のGit履歴が取得できない場合は、この検査を成功としない。
 
 再実行：`python research/batches/B04/validate_records.py --write`。詳細は`verification.json`。

@@ -1,0 +1,54 @@
+{
+  "checked_at": "2026-11-21",
+  "scope": "参照・番号・原ファイル・初稿の整合。科学的レビューとは別。",
+  "checks": [
+    {
+      "name": "No new B00 S/C IDs",
+      "passed": true,
+      "detail": "B04既存S/Cを参照する。"
+    },
+    {
+      "name": "Question and issue remain open",
+      "passed": true,
+      "detail": "Q01-02確認待ち、U012継続。"
+    },
+    {
+      "name": "Fixed taxonomy retained",
+      "passed": true,
+      "detail": "T番号・分類の追加なし。"
+    },
+    {
+      "name": "Reserved search ID",
+      "passed": true,
+      "detail": "L029は別担当、次候補031。"
+    },
+    {
+      "name": "References resolve",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Collins repeat excluded from new progress",
+      "passed": true,
+      "detail": "B02既知資料の再確認を新規解消にしない。"
+    },
+    {
+      "name": "Original B00 files unchanged",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Frozen initial draft intact",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Local document links",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "passed": true,
+  "passed_count": 9,
+  "independent_review_status": "実施済み（追加読解の範囲と制限付き）"
+}

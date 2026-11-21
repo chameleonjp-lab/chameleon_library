@@ -35,9 +35,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "要旨の負の屈折力という報告を確認した。",
+      "remaining_limits": "実験個体数・種別・光学測定の全条件は不明。全科の同じ数値へ広げない。",
+      "independence_check": "S003の出版社・索引は同一論文。別研究の再現性は判定しない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-003",
+          "read_scope": "一次要旨中心",
+          "not_verified": "本文全3頁の実験条件は未確認。隣接論文を含む最終頁の入手を全文読了とはしない。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -76,9 +89,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "原論文要旨の焦点合わせ情報による距離判断を確認した。",
+      "remaining_limits": "全方法・個体数・対象範囲は未確認。全種の唯一の距離手掛かりとはしない。",
+      "independence_check": "S002一研究の報告。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-002",
+          "read_scope": "一次要旨",
+          "not_verified": "対象種・個体数・全方法は未確認。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -117,9 +143,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "要旨の舌出し直前の両眼の焦点調節の協調を確認した。",
+      "remaining_limits": "C.calyptratus/C.dilepisの課題条件に限定。全試行・個体数は未確認。",
+      "independence_check": "C004と同一研究を別の独立証拠としない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-004",
+          "read_scope": "一次要旨",
+          "not_verified": "全試行・個体数・統計の詳細は未確認。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -158,9 +197,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "要旨が両眼の向きの変動を立体視による距離判断に否定的な根拠として解釈していることを確認した。",
+      "remaining_limits": "研究者の解釈であり、カメレオン全体の立体視の不存在を証明しない。",
+      "independence_check": "S004のみ。別の動物の両眼研究を直接反証に混ぜない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-004",
+          "read_scope": "一次要旨",
+          "not_verified": "全試行・個体数・統計の詳細は未確認。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -200,9 +252,27 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "編集上の区別として確認",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "眼球の回転・眼位と、一度に見える範囲を分ける編集判断を確認した。",
+      "remaining_limits": "360度の視野を原著で測定したという主張は採用していない。実際の種別視野値は未確定。",
+      "independence_check": "S005/S010は測定量が異なる。書誌数で視野測定の裏付けを増やさない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-005",
+          "read_scope": "一次要旨",
+          "not_verified": "対象種・個体数・原図と時系列は未確認。"
+        },
+        {
+          "source_id": "S-B04-010",
+          "read_scope": "一次要旨",
+          "not_verified": "全方法と眼位から実際の視野への変換は未確認。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -241,16 +311,29 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "要旨は追跡中の左右の素早い動きの時点がそろい、振幅は異なると報告する。",
+      "remaining_limits": "タイミングの同期を、全方向・全場面の同一運動にしない。",
+      "independence_check": "C006/C007は同一のS005。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-005",
+          "read_scope": "一次要旨",
+          "not_verified": "対象種・個体数・原図と時系列は未確認。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
     "id": "C-B04-007",
     "q": "Q09-02",
     "chapter": "CH09",
-    "claim": "Ott2001の要旨では、探索時の両眼運動には交互の動きが記録された。",
+    "claim": "Ott2001の要旨では、標的を注視していないとき、両眼で一致しない素早い動きが記録された。",
     "sources": [
       "S-B04-005"
     ],
@@ -262,7 +345,7 @@
     "reason": "章の中心説明・能力の範囲・数量または推論限界を左右する。",
     "importance_judged_by": "B04調査担当AI",
     "importance_judged_at": "2026-11-21",
-    "original_summary": "Ott2001の要旨では、探索時の両眼運動には交互の動きが記録された。",
+    "original_summary": "Ott2001の要旨では、標的を注視していないとき、両眼で一致しない素早い動きが記録された。",
     "conditions": "一次要旨から対象種を確定できず。",
     "sample": "n、性齢、試行数未確認。",
     "method": "コイルによる眼・頭の運動測定。探索と獲物追跡での時間的協調を報告。",
@@ -270,8 +353,8 @@
     "setting": "一次要旨から対象種を確定できず。",
     "numerical_details": null,
     "status": "条件付き",
-    "counter_or_narrowing": "探索と追跡を混ぜて常に完全独立と記述しない。n・種は一次本文未確認。",
-    "generalization_limit": "対象種・標本・刺激条件を越えて科全体の能力に一般化しない。 探索と追跡を混ぜて常に完全独立と記述しない。n・種は一次本文未確認。",
+    "counter_or_narrowing": "両眼で一致しないことと、左右が時間的に交互に動くことは別。n・種は一次本文未確認。",
+    "generalization_limit": "対象種・標本・刺激条件を越えて科全体の能力に一般化しない。探索と追跡を混ぜず、動きの順序を要旨以上に具体化しない。",
     "adoption": "制限を明記して採用",
     "source_recheck": {
       "date": "2026-11-21",
@@ -282,9 +365,24 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "表現・区分の修正を再確認",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "要旨が述べるのは注視していないときの不一致な素早い両眼運動であり、交互という順序ではない。現行はこの範囲へ修正済み。",
+      "remaining_limits": "種・n・時系列の詳細は未確認。時間的交代を加えない。",
+      "independence_check": "S005一研究。Ott1998の注意切替の記述と混同しない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-005",
+          "read_scope": "一次要旨",
+          "not_verified": "対象種・個体数・原図と時系列は未確認。"
+        }
+      ],
+      "finding_ids": [
+        "B04-REV-003"
+      ],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -323,9 +421,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "本文の二つの画面標的の同時追跡と、その課題・眼位の推定方法を確認した。",
+      "remaining_limits": "C.chamaeleonの飼育実験。25fpsから2フレームごとの解析で、神経活動・野外の捕獲成功を測ったものではない。",
+      "independence_check": "C008〜011/039は同一研究。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-006",
+          "read_scope": "一次本文の該当節・補足表の抽出文字",
+          "not_verified": "本レビューでは補足画像を独立表示できず、文字抽出で照合した。作成者による画像再確認とは区別する。全動画・生時系列の再解析なし。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -364,9 +475,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "二標的追跡から一標的への切替を両眼の調整の根拠とする著者の解釈を確認した。",
+      "remaining_limits": "神経回路や主観的な二画面を直接測定していない。",
+      "independence_check": "S006の複数結果を独立した研究へ分割しない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-006",
+          "read_scope": "一次本文の該当節・補足表の抽出文字",
+          "not_verified": "本レビューでは補足画像を独立表示できず、文字抽出で照合した。作成者による画像再確認とは区別する。全動画・生時系列の再解析なし。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -414,9 +538,24 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "補足S1の抽出文字を集計し、個体13、試行171/63、解析欄合計11/28を確認した。",
+      "remaining_limits": "本文のN=7・解析23との対応は未確定。補足画像は本レビューでは独立表示できず、作成者の画像再確認と区別。S4の27件という周辺誤記は削除された。",
+      "independence_check": "試行171/63を個体数や独立標本数としない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-006",
+          "read_scope": "一次本文の該当節・補足表の抽出文字",
+          "not_verified": "本レビューでは補足画像を独立表示できず、文字抽出で照合した。作成者による画像再確認とは区別する。全動画・生時系列の再解析なし。"
+        }
+      ],
+      "finding_ids": [
+        "B04-REV-007"
+      ],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -455,9 +594,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "本文統計節で同一個体の反復測定の依存を無視すると明示する箇所を確認した。",
+      "remaining_limits": "生時系列の再解析は行っていない。観察された運動と検定の強さを分ける。",
+      "independence_check": "同一個体の反復を独立とする根拠は得られていない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-006",
+          "read_scope": "一次本文の該当節・補足表の抽出文字",
+          "not_verified": "本レビューでは補足画像を独立表示できず、文字抽出で照合した。作成者による画像再確認とは区別する。全動画・生時系列の再解析なし。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -496,9 +648,24 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "要旨の左右差と両眼/片眼・眼の役割の区別、Methodsの実験別n=6〜26を確認した。",
+      "remaining_limits": "飼育親4雄10雌を実験母数としない。全結果表の有効nは未照合。",
+      "independence_check": "S006/S008/S009と研究者が重なる。別研究室の独立追試と数えない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-007",
+          "read_scope": "一次要旨・著者公開本文の一部",
+          "not_verified": "全結果表の原画像と条件ごとの有効個体数を完全には照合していない。"
+        }
+      ],
+      "finding_ids": [
+        "B04-REV-002"
+      ],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -537,9 +704,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "孵化直後のC.chamaeleonが移動脅威に体の回転と眼を組み合わせるという一次要旨を確認した。",
+      "remaining_limits": "nと全条件は未確認。刺激速度を能力の最大値にしない。",
+      "independence_check": "同研究室の別課題。独立再現とは判定していない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-008",
+          "read_scope": "一次要旨",
+          "not_verified": "個体数、詳細な方法・全解析は未確認。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -578,9 +758,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "要旨の4種、4型の単錐体と複錐体を確認した。",
+      "remaining_limits": "4は種数であり個体数ではない。全4種の対応表・全方法は未取得。",
+      "independence_check": "C014〜016は主に同一のS001。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-001",
+          "read_scope": "一次要旨",
+          "not_verified": "4種の種別対応、個体数、細胞数、全方法・補足は未確認。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -611,7 +804,7 @@
         385
       ],
       "unit": "nm",
-      "quantity": "UV視物質の吸収極大（種間範囲）"
+      "quantity": "要旨に記載されたUV視物質の吸収極大の範囲（種別の対応は未確認）"
     },
     "status": "条件付き",
     "counter_or_narrowing": "視物質の吸収極大。全眼の感度最大値、見える下限、紫外線の弁別閾値ではない。",
@@ -626,9 +819,24 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "表現・区分の修正を再確認",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "要旨の375–385 nmを確認。種間範囲という分類は原文だけでは確定できず、現行の数量説明は限定済み。",
+      "remaining_limits": "吸収極大を視覚の波長下限や行動弁別の閾値へ変えない。",
+      "independence_check": "S001の一要旨に基づく。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-001",
+          "read_scope": "一次要旨",
+          "not_verified": "4種の種別対応、個体数、細胞数、全方法・補足は未確認。"
+        }
+      ],
+      "finding_ids": [
+        "B04-REV-004"
+      ],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -668,9 +876,27 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "編集上の区別として確認",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "受容体の測定・モデル入力と行動弁別を分ける編集上の区別を確認した。",
+      "remaining_limits": "色覚モデルの存在から当該行動試験の実施を推定しない。",
+      "independence_check": "モデル論文が同じ生理測定を引用する場合、独立測定を加算しない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-001",
+          "read_scope": "一次要旨",
+          "not_verified": "4種の種別対応、個体数、細胞数、全方法・補足は未確認。"
+        },
+        {
+          "source_id": "S-B04-020",
+          "read_scope": "一次PDFの該当本文",
+          "not_verified": "未公表の視覚測定の生データ・種間への外挿条件は未検証。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -709,9 +935,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "Stuart-Fox2007の方法と謝辞でB.pumilumの未公表入力を確認した。",
+      "remaining_limits": "21集団の全個体で視細胞を測定したとはいえない。入力の生データは未確認。",
+      "independence_check": "S020の色対比結果と未公表入力を別の追試として数えない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-020",
+          "read_scope": "一次PDFの該当本文",
+          "not_verified": "未公表の視覚測定の生データ・種間への外挿条件は未検証。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -755,9 +994,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "PDFの行動から評価した成熟約9・幼体約5 cycles/degreeを確認した。",
+      "remaining_limits": "Methods成熟12/幼体10、Fig.5各10、Table1全22/片眼8は比較単位が違う。確定閾値や種間順位にしない。",
+      "independence_check": "S009の同じ実験系列の図表を独立結果として足さない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-009",
+          "read_scope": "原著PDFの該当本文・図表画像",
+          "not_verified": "生データ、未丸め入力、全動画、独立追試は未確認。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -786,11 +1038,11 @@
       "mature": 7.4,
       "juvenile": 2.5,
       "unit": "cycles/degree",
-      "statistic": "形態等に基づく著者計算"
+      "statistic": "著者が形態等から計算したと報告する値。幼体の式・係数対応は未解決。"
     },
     "status": "条件付き",
-    "counter_or_narrowing": "幼体にも成体の細胞密度を使い、水晶体による15%増大を仮定した計算。新たな幼体網膜測定ではない。",
-    "generalization_limit": "対象種・標本・刺激条件を越えて科全体の能力に一般化しない。 幼体にも成体の細胞密度を使い、水晶体による15%増大を仮定した計算。新たな幼体網膜測定ではない。",
+    "counter_or_narrowing": "7.4/2.5は著者報告の計算値。幼体にも成体密度を用い15%増大を加えると記すが、公表式・丸め値との対応を本調査では再現できない。幼体側の係数・入力値は未解決。",
+    "generalization_limit": "新たな幼体網膜の実測ではない。公表式を一貫して適用した値として保証せず、著者報告値として採用する。",
     "adoption": "制限を明記して採用",
     "source_recheck": {
       "date": "2026-11-21",
@@ -801,9 +1053,24 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "表現・区分の修正を再確認",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "著者報告7.4/2.5と式を区別した。公表丸め値での計算は幼体2.5を一貫して再現せず、現行は著者報告値と未解決の係数対応を明記。",
+      "remaining_limits": "PND・不等号付き密度は著者の未丸め入力ではない。15%省略が真の計算手順だったとは推測しない。",
+      "independence_check": "形態からの計算は行動実測の独立追試ではない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-009",
+          "read_scope": "原著PDFの該当本文・図表画像",
+          "not_verified": "生データ、未丸め入力、全動画、独立追試は未確認。"
+        }
+      ],
+      "finding_ids": [
+        "B04-REV-005"
+      ],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -842,9 +1109,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "PDF Fig.5とResultsの高周波での反応再増加を確認した。",
+      "remaining_limits": "幼体側の増加は有意でないと原著に記載。錯視という説明は未検証で、測定失敗の原因を確定しない。",
+      "independence_check": "C018/C019/C020は同一論文・関連標本。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-009",
+          "read_scope": "原著PDFの該当本文・図表画像",
+          "not_verified": "生データ、未丸め入力、全動画、独立追試は未確認。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -883,9 +1163,24 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "本文XMLと補足表の対象3種・成体各1標本と視神経経路の形を確認した。",
+      "remaining_limits": "胚・他の解剖標本と全個体の重なりは未確定。各種1を種平均や全科へ一般化しない。",
+      "independence_check": "B00/B02の同一原著・補足。新規独立研究ではない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-011",
+          "read_scope": "一次本文XML・補足DOCXの表文字",
+          "not_verified": "全補足画像・未丸め値・解析コード・全標本の同定は未確認。"
+        }
+      ],
+      "finding_ids": [
+        "B04-REV-001"
+      ],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -924,9 +1219,24 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "形の余裕が眼回転を助ける説明はDiscussionの機能仮説であると確認した。",
+      "remaining_limits": "張力・弾性・生体内での神経の動きを実測したとはいわない。",
+      "independence_check": "形態と同一論文の機能解釈を別証拠にしない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-011",
+          "read_scope": "一次本文XML・補足DOCXの表文字",
+          "not_verified": "全補足画像・未丸め値・解析コード・全標本の同定は未確認。"
+        }
+      ],
+      "finding_ids": [
+        "B04-REV-001"
+      ],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -971,9 +1281,24 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "DOCX表の10.94/5.78を再計算し1.892733…、本文1.89、表左比1.84・平均1.76を確認。",
+      "remaining_limits": "未丸め値・統計コードなし。Methodsの直線距離とResults検定文の脳長の分母差は未解決。元表の正規値を決めない。",
+      "independence_check": "同一SHAの補足をB02が既に監査済み。新発見・U043解消にしない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-011",
+          "read_scope": "一次本文XML・補足DOCXの表文字",
+          "not_verified": "全補足画像・未丸め値・解析コード・全標本の同定は未確認。"
+        }
+      ],
+      "finding_ids": [
+        "B04-REV-001"
+      ],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -1012,9 +1337,24 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "訂正全文XMLでHTML Fig.4の表示修正とPDF影響なしを確認した。",
+      "remaining_limits": "数値・母数・解析の訂正と解釈しない。訂正後画像を全て比較したわけではない。",
+      "independence_check": "S-B02-063/071/S-B00-023/S-B04-012は同一訂正文。新実験ではない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-012",
+          "read_scope": "訂正文全体のXML",
+          "not_verified": "訂正後の図の全表示を画像で比較していない。新しい実験の証拠ではない。"
+        }
+      ],
+      "finding_ids": [
+        "B04-REV-001"
+      ],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -1053,9 +1393,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "本文の解剖・CT・押して動きを確かめた観察を確認した。",
+      "remaining_limits": "要旨12種4属に対し方法には曖昧同定を含む16名称とCT3名称。Appendixを読めず全標本数を確定しない。新しい聴覚閾値ではない。",
+      "independence_check": "Wever由来の生理情報をOlroydの新たな測定として数えない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-013",
+          "read_scope": "一次本文の該当節",
+          "not_verified": "Appendix S1/S3、個体ごとの標本対応・全画像は未確認。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -1094,9 +1447,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "調査範囲・研究存在の記録を確認",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "書誌確認にとどまり原著の方法・閾値が未確認、という調査記録と実際の取得範囲が一致した。",
+      "remaining_limits": "聴覚能力の肯定・否定の直接根拠にはしない。",
+      "independence_check": "後続論文による引用は原著への独立実験の追加ではない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-019",
+          "read_scope": "書誌のみ",
+          "not_verified": "原著の方法・聴覚閾値は未確認。今回のPubMed再取得も確認画面で停止した。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -1135,9 +1501,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "原論文要旨の植物上の加速度計による振動記録を確認した。",
+      "remaining_limits": "nは未確認。発信の記録から受信・意味の理解・通信機能を確定しない。",
+      "independence_check": "原著と同じ要旨の別索引を増し数えない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-014",
+          "read_scope": "一次要旨",
+          "not_verified": "個体数・全方法・信号の意味と受け手の検証は未確認。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -1188,9 +1567,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "一次索引本文とTable1の実験1/2を照合。刺激に応じた動きの減少を確認した。",
+      "remaining_limits": "Table1は15個体、実験1成体5/幼体6、実験2成体7/幼体5。Resultsの成体8/5表記が未整合。無反応の周波数を可聴域外としない。",
+      "independence_check": "反復刺激・複数信号を個体数としない。S016との個体重複を考慮。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-015",
+          "read_scope": "一次本文索引の該当箇所・出版社Table1",
+          "not_verified": "連続した全本文・全補足・原データを読了していない。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -1229,9 +1621,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "一次資料の11個体・82試行・398信号の単位と社会場面の記録を照合した。",
+      "remaining_limits": "398は信号数。主に一部の雄に偏る。信号内容の解読や再生実験による受信機能の確定ではない。全本文未取得。",
+      "independence_check": "S015と共通個体名・体重があり独立した二追試ではない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-016",
+          "read_scope": "一次本文索引の該当箇所・取得済みPDF冒頭",
+          "not_verified": "連続した全本文・全補足・原信号を読了していない。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -1271,9 +1676,27 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "Part I/IIの共通個体識別名・体重と著者系列を照合した。",
+      "remaining_limits": "全飼育履歴まで確定していない。同名だから全条件が同一とも推定しない。",
+      "independence_check": "独立追試数を増やさない扱いは妥当。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-015",
+          "read_scope": "一次本文索引の該当箇所・出版社Table1",
+          "not_verified": "連続した全本文・全補足・原データを読了していない。"
+        },
+        {
+          "source_id": "S-B04-016",
+          "read_scope": "一次本文索引の該当箇所・取得済みPDF冒頭",
+          "not_verified": "連続した全本文・全補足・原信号を読了していない。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -1312,9 +1735,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "Herrel2001のT.melleri相当の舌表面の味蕾とMethodsの走査電子顕微鏡用1標本を確認した。",
+      "remaining_limits": "器官の観察は味の好み・弁別能力の行動試験ではない。別の組織化学用標本数を混ぜない。",
+      "independence_check": "同一標本の部位・画像を独立個体に数えない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-017",
+          "read_scope": "原著PDFの該当本文・画像",
+          "not_verified": "全組織標本と全図の再観察、味の行動実験はない。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -1353,9 +1789,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "著者公開本文の幼体表示とFig.2D説明にある舌先の味蕾を確認した。",
+      "remaining_limits": "37種はトカゲ全体の範囲。カメレオン個体数と原図の記号位置は未確定。",
+      "independence_check": "S017とは対象種・手法が異なり、同じ行動能力の再現と扱わない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-023",
+          "read_scope": "著者公開本文の該当抽出文字",
+          "not_verified": "表記号の位置が崩れるため密度表・不存在の判断を採用しない。原図画像未照合。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -1394,9 +1843,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "読めた原文の範囲で照合",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "本文にある雌1個体への反復的な蝶の提示・採食/拒否の観察を確認した。",
+      "remaining_limits": "提示回数を個体数へ変えない。味・匂い・視覚の因果的な分離はできない。",
+      "independence_check": "一個体内の多数提示は独立個体の追試ではない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-018",
+          "read_scope": "原論文の取得済み抽出本文",
+          "not_verified": "今回の公式URL再取得は失敗。原誌の全画像照合はしていない。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -1435,9 +1897,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "調査範囲・研究存在の記録を確認",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "公式大学プログラムに該当する研究発表要旨があることを確認した。",
+      "remaining_limits": "n・全方法・査読論文が未確認。陰性結果を非視覚感覚の不存在としない。",
+      "independence_check": "研究存在の記録であり、原著と同じ証拠の強さに置かない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-024",
+          "read_scope": "大学発表の要旨",
+          "not_verified": "個体数、原データ、後続の査読論文は未確認。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -1476,9 +1951,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "調査範囲・研究存在の記録を確認",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "研究室自身の記事が雌1個体の植物運動・風への反応を紹介することを確認した。",
+      "remaining_limits": "査読論文でなく全手順が不明。触覚や風受容の経路は確定できない。",
+      "independence_check": "記事を独立した複数実験に分割しない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-025",
+          "read_scope": "研究室記事の全文",
+          "not_verified": "査読原著・全方法・因果経路・一般化可能性は未確認。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -1517,9 +2005,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "編集上の区別として確認",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "一次要旨の蛍光観察と社会的機能の提案を区別する編集判断を確認した。",
+      "remaining_limits": "B03の全標本集計とU005/U018は本レビューで再検証済みとはしない。自然条件での受け手の利用を確定しない。",
+      "independence_check": "S021とB03の同一原著を追加の独立証拠にしない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-021",
+          "read_scope": "一次要旨中心",
+          "not_verified": "B03の全標本表・補足・未解決票を独立再集計していない。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -1533,7 +2034,7 @@
     "exact_locations": [
       "Abstract"
     ],
-    "nature": "実験結果",
+    "nature": "観察に基づく比較結果",
     "importance": "重要",
     "reason": "章の中心説明・能力の範囲・数量または推論限界を左右する。",
     "importance_judged_by": "B04調査担当AI",
@@ -1558,9 +2059,24 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "表現・区分の修正を再確認",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "一次要旨の大きさ等を調整した比較結果を確認し、現行の種類が観察に基づく比較結果へ修正されたことを確認した。",
+      "remaining_limits": "Bradypodion5種の比較。全種で蛍光機能なしという因果的結論へ広げない。有効n未確認。",
+      "independence_check": "S-B03-024と同一研究。受け手の行動実験の再現ではない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-022",
+          "read_scope": "一次要旨",
+          "not_verified": "有効個体数、全モデル、補足表、受け手の行動は未検証。"
+        }
+      ],
+      "finding_ids": [
+        "B04-REV-006"
+      ],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -1600,9 +2116,27 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "編集上の区別として確認",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "振動刺激と音の聴覚閾値を混同しない編集判断を原著の測定内容と照合した。",
+      "remaining_limits": "枝を通る振動への反応から空気中の可聴域を定めない。",
+      "independence_check": "形態・行動・過去原著の引用を別に数える。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-013",
+          "read_scope": "一次本文の該当節",
+          "not_verified": "Appendix S1/S3、個体ごとの標本対応・全画像は未確認。"
+        },
+        {
+          "source_id": "S-B04-015",
+          "read_scope": "一次本文索引の該当箇所・出版社Table1",
+          "not_verified": "連続した全本文・全補足・原データを読了していない。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -1641,9 +2175,22 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "編集上の区別として確認",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "二標的を眼で追う記録と、独立した主観映像という説明を分ける判断を確認した。",
+      "remaining_limits": "原著には意識体験を直接測定する実験はない。",
+      "independence_check": "S006一研究の観察から認知内容への証拠を増やさない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-006",
+          "read_scope": "一次本文の該当節・補足表の抽出文字",
+          "not_verified": "本レビューでは補足画像を独立表示できず、文字抽出で照合した。作成者による画像再確認とは区別する。全動画・生時系列の再解析なし。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   },
   {
@@ -1685,9 +2232,37 @@
       "result": "初稿作成者による該当箇所照合。独立検証は未実施。"
     },
     "independent_review": {
-      "status": "未実施",
-      "reviewer": null,
-      "result": null
+      "status": "編集上の区別として確認",
+      "reviewer": "archive_audit（初稿作成者とは別のAI担当）",
+      "completed_at_utc": "2026-11-21T09:56:41.709673+00:00",
+      "result": "原著の刺激と測定単位の違いを踏まえ、無反応と感覚不存在を区別する編集判断を確認した。",
+      "remaining_limits": "これは新しい実験結果ではない。未読部分や測定限界を解消したことにもならない。",
+      "independence_check": "複数研究を同じ刺激・同じ能力の独立追試として合算しない。",
+      "source_read_scopes": [
+        {
+          "source_id": "S-B04-006",
+          "read_scope": "一次本文の該当節・補足表の抽出文字",
+          "not_verified": "本レビューでは補足画像を独立表示できず、文字抽出で照合した。作成者による画像再確認とは区別する。全動画・生時系列の再解析なし。"
+        },
+        {
+          "source_id": "S-B04-009",
+          "read_scope": "原著PDFの該当本文・図表画像",
+          "not_verified": "生データ、未丸め入力、全動画、独立追試は未確認。"
+        },
+        {
+          "source_id": "S-B04-015",
+          "read_scope": "一次本文索引の該当箇所・出版社Table1",
+          "not_verified": "連続した全本文・全補足・原データを読了していない。"
+        },
+        {
+          "source_id": "S-B04-024",
+          "read_scope": "大学発表の要旨",
+          "not_verified": "個体数、原データ、後続の査読論文は未確認。"
+        }
+      ],
+      "finding_ids": [],
+      "record": "reviews/claim-review-coverage.json",
+      "full_paper_and_raw_data_reanalysis_complete": false
     }
   }
 ]

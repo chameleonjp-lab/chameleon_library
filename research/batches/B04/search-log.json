@@ -462,7 +462,7 @@
       "S-B04-011"
     ],
     "result": "58,615,634byteのDOCX取得。34種行、比の欄、旧綴り、標本番号を確認。C.calyptratus左比を再計算。",
-    "next": "U-B02-043へ新証拠を返す。原データをrepoに同梱しない。",
+    "next": "B02直下の既存記録と再確認結果を対応させる。既知の不一致で未解決票を進めない。",
     "cutoff": "2026-11-20"
   },
   {
@@ -930,6 +930,72 @@
     "sources": [],
     "result": "Herrelの感覚概説を原著探索の起点に使用。本文再取得timeout、視覚総説は403。総説を独立実験に数えず。",
     "next": "Wever/Schwenk/Harknessへ接続。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-045",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-01",
+      "Q09-05"
+    ],
+    "purpose": "B02直下の元資料・検算を再照合",
+    "platform": "ローカルrepo・root独立レビュー指摘",
+    "queries": [],
+    "urls": [
+      "research/batches/B02/sources.json",
+      "research/batches/B02/claims.json",
+      "research/batches/B02/unresolved.json",
+      "research/batches/B02/data/optic-data-audit.json"
+    ],
+    "sources": [
+      "S-B04-011",
+      "S-B04-012"
+    ],
+    "result": "同一SHA補足、34行、左比の不一致、標本旧綴はB02本体で確認済みだった。初稿の新規前進という説明を修正。S063/071が同じ訂正であることも保持。",
+    "next": "原著の未解決は継続。B02追補の説明と本体記録の食い違いをrootへ返す。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-046",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-05"
+    ],
+    "purpose": "独立指摘による2015 TableS4画像再確認",
+    "platform": "出版社補足PDF・画像",
+    "queries": [],
+    "urls": [
+      "https://journals.biologists.com/jeb/article-supplement/13789/pdf/jeb113084supp/"
+    ],
+    "sources": [
+      "S-B04-006"
+    ],
+    "result": "p.4/TableS4は方向別の割合と収束時間。初稿の27件は本調査の誤記と確認して削除し、原著の不一致として残さない。S1の171/63・11/28は独立集計とも一致。",
+    "next": "S1と本文の解析対象数の対応は未解決として維持。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-047",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-03",
+      "Q09-05"
+    ],
+    "purpose": "独立指摘による2017形態計算の検算",
+    "platform": "取得済み出版社PDF pp.149–150・Python計算",
+    "queries": [],
+    "urls": [
+      "https://ecronicon.net/assets/ecop/pdf/ECOP-06-00181.pdf"
+    ],
+    "sources": [
+      "S-B04-009"
+    ],
+    "result": "公表PND・密度参照値・15%補正で別に計算。著者報告7.4/2.5と式の対応、特に幼体側が未解決。報告値を訂正せず、未丸め入力を推測しない。",
+    "next": "U006へ計算入力・係数の確認を追加。",
     "cutoff": "2026-11-20"
   }
 ]

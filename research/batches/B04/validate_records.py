@@ -10,6 +10,7 @@ import collections
 import hashlib
 import json
 import re
+import subprocess
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
@@ -17,6 +18,38 @@ REPO = HERE.parents[2]
 
 def read(name):
     return json.loads((HERE / name).read_text())
+
+
+def verify_input_snapshot(audit):
+    """Check what was read at the recorded commit; report later edits separately."""
+    base = audit['base_commit']
+    result = {'base_commit': base, 'files_checked': len(audit['read_files']),
+              'snapshot_mismatches': [], 'current_differences': [],
+              'current_file_protection': 'scripts/validate_research.py and docs/research/validation-policy.json'}
+    if not re.fullmatch(r'[0-9a-f]{40}', base):
+        result['snapshot_mismatches'].append({'error': 'Invalid recorded base commit'})
+        return result
+    for entry in audit['read_files']:
+        path = entry['path']
+        try:
+            original = subprocess.check_output(
+                ['git', 'show', f'{base}:{path}'], cwd=REPO, stderr=subprocess.PIPE)
+        except subprocess.CalledProcessError:
+            result['snapshot_mismatches'].append(
+                {'path': path, 'error': 'Recorded input unavailable at base commit'})
+            continue
+        original_sha = hashlib.sha256(original).hexdigest()
+        if original_sha != entry['sha256']:
+            result['snapshot_mismatches'].append(
+                {'path': path, 'recorded_sha256': entry['sha256'],
+                 'base_commit_sha256': original_sha})
+        current = REPO / path
+        current_sha = hashlib.sha256(current.read_bytes()).hexdigest() if current.is_file() else None
+        if current_sha != original_sha:
+            result['current_differences'].append(
+                {'path': path, 'base_commit_sha256': original_sha,
+                 'current_sha256': current_sha})
+    return result
 
 
 def run(write=False):
@@ -67,12 +100,8 @@ def run(write=False):
     check('fixed taxonomy',len(taxa['records'])==241 and used<=taxon_ids,
           {'used':sorted(used),'unknown':sorted(used-taxon_ids),'fixed_species':len(taxa['records'])})
     audit=read('input-audit.json')
-    altered=[]
-    for f in audit['read_files']:
-        p=REPO/f['path']
-        if not p.exists() or hashlib.sha256(p.read_bytes()).hexdigest()!=f['sha256']:
-            altered.append(f['path'])
-    check('read input hashes unchanged',not altered,altered)
+    snapshot=verify_input_snapshot(audit)
+    check('read input snapshot matches base commit',not snapshot['snapshot_mismatches'],snapshot)
     quantitative=read('data/quantitative-audit.json')
     collins=quantitative['collins_2025']
     check('Collins audit arithmetic',collins['table_species_rows']==collins['non_chameleon_rows']+collins['chameleon_rows']
@@ -100,7 +129,7 @@ def run(write=False):
             target=link.split('#',1)[0]
             if target and not (p.parent/target).exists():broken.append([str(p.relative_to(HERE)),link])
     check('local markdown links',not broken,broken)
-    result={'checked_at':'2026-11-21','scope':'ID・参照・件数・入力固定・算術・公開物の機械確認。科学的な独立検証とは別。',
+    result={'checked_at':'2026-11-21','scope':'ID・参照・件数・初期読解時点の入力・算術・公開物の機械確認。現行ファイルの保護は共通validator/policyが担う。科学的な独立検証とは別。',
             'checks':checks,'passed':all(c['passed'] for c in checks),
             'passed_count':sum(c['passed'] for c in checks),'failed_count':sum(not c['passed'] for c in checks),
             'independent_review_status':state['independent_review_status'],
@@ -111,6 +140,7 @@ def run(write=False):
             '| 確認 | 結果 |','|---|---|']
         md += [f"| {c['name']} | {'成功' if c['passed'] else '失敗'} |" for c in checks]
         md += ['',f"独立した原著照合の状態：**{state['independent_review_status']}**。番号検証の成功は、科学的な結論の確定や調査完了を意味しない。",'',
+               f"初期入力は記録した基点 `{snapshot['base_commit']}` のGit内の内容と照合する。現在との差 {len(snapshot['current_differences'])}件は`verification.json`へ履歴として記録し、初期ハッシュを上書きしない。基点のGit履歴が取得できない場合は、この検査を成功としない。",'',
                '再実行：`python research/batches/B04/validate_records.py --write`。詳細は`verification.json`。']
         (HERE/'09-verification.md').write_text('\n'.join(md)+'\n')
     print(json.dumps({'passed':result['passed'],'passed_count':result['passed_count'],'failed_count':result['failed_count'],
