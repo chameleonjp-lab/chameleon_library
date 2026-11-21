@@ -1,0 +1,74 @@
+[
+  {
+    "key": "RT-U001",
+    "q_ids": [
+      "Q04-04"
+    ],
+    "subject": "全241種の自然分布と国・島別固有性の原著照合",
+    "status": "確認待ち",
+    "source_keys": [
+      "RT009"
+    ],
+    "next_action": "regional-coding.jsonのT番号から分布原著・標本・現代の導入記録へ進み、確定・条件付き・不明を分けた国別表を作る。",
+    "owner": "B09（B01の地域索引を引継ぎ）",
+    "b00_ids": [
+      "U-B00-015",
+      "U-B00-016"
+    ],
+    "blocking_scope": "完成分布図・正確な国別固有率"
+  },
+  {
+    "key": "RT-U002",
+    "q_ids": [
+      "Q04-05",
+      "Q05-04"
+    ],
+    "subject": "2024予測データの古いCalummaの集団範囲",
+    "status": "確認待ち",
+    "source_keys": [
+      "RT001",
+      "RT002"
+    ],
+    "next_action": "GBIF保存ダウンロード10.15468/dl.86bqswへ戻り、occurrenceID・同定日・標本番号・写真を新しい原記載と照合。特にnasutum/gallus/maltheを保留。",
+    "owner": "B09・B10、予測の再計算はB17",
+    "b00_ids": [
+      "U-B00-001",
+      "U-B00-007",
+      "U-B00-017"
+    ],
+    "blocking_scope": "古い予測を現在の各受理種の保全値へ転記"
+  },
+  {
+    "key": "RT-U003",
+    "q_ids": [
+      "Q04-03",
+      "Q04-05"
+    ],
+    "subject": "2025中央高地調査の生データと調査線数の不整合",
+    "status": "確認待ち",
+    "source_keys": [
+      "RT004"
+    ],
+    "next_action": "Methods各地14本/全42本とResults全域14本、除外後12+10+10本の関係をデータで復元する。Data availabilityのNo datasets…の記述を原著公開データ・訂正と再照合。",
+    "owner": "B06・B09、必要なら別途許可後に著者へ照会",
+    "b00_ids": [],
+    "blocking_scope": "努力量をそろえた密度の再計算・全記録の追跡"
+  },
+  {
+    "key": "RT-U004",
+    "q_ids": [
+      "Q04-05"
+    ],
+    "subject": "2026Vohimanaの群単位同定と旧目録の修正",
+    "status": "確認待ち",
+    "source_keys": [
+      "RT005"
+    ],
+    "next_action": "公開補足写真を確認し、旧gastrotaenia記録とnasutum群各候補の標本・写真を個別照合。写真のみで同定できない場合は群として保持。",
+    "owner": "B09・B10",
+    "b00_ids": [
+      "U-B00-001"
+    ],
+    "blocking_scope": "群を単一T番号の分布・生理値へ転記"
+  }
+]

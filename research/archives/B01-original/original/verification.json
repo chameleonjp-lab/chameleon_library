@@ -1,0 +1,254 @@
+{
+  "checked_at_jst": "2026-11-21T00:09:40.171673+09:00",
+  "scope": "ファイル・参照・分類固定・保存済み事実の件数・レビュー網羅性を確認。科学的結論の全再現ではない。",
+  "passed": true,
+  "checks": [
+    {
+      "check": "all JSON parse",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "S-B01- unique",
+      "passed": true,
+      "details": 76
+    },
+    {
+      "check": "S-B01- consecutive",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "C-B01- unique",
+      "passed": true,
+      "details": 152
+    },
+    {
+      "check": "C-B01- consecutive",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "U-B01- unique",
+      "passed": true,
+      "details": 47
+    },
+    {
+      "check": "U-B01- consecutive",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "L-B01- unique",
+      "passed": true,
+      "details": 102
+    },
+    {
+      "check": "L-B01- consecutive",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "exact 15 questions",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "valid question states",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "every Q linked to claims",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "every Q source refs valid",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "every Q unresolved refs valid",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "each claim has a Q",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "claim source refs valid",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "claim states valid",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "claim importance and conditions present",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "sources bibliographic minimum",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "sources access level explicit",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "issues have Q owner action",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "B00 fixed 241 T IDs",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "B00 fixed 12 genera",
+      "passed": true,
+      "details": {
+        "Archaius": 1,
+        "Bradypodion": 20,
+        "Brookesia": 32,
+        "Calumma": 45,
+        "Chamaeleo": 14,
+        "Furcifer": 24,
+        "Kinyongia": 23,
+        "Nadzikambia": 6,
+        "Palleon": 2,
+        "Rhampholeon": 30,
+        "Rieppeleon": 3,
+        "Trioceros": 41
+      }
+    },
+    {
+      "check": "claim taxon refs valid",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "historical concepts preserve T IDs",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "regional coding 241 records",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "regional set counts",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "no invented endemic counts",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "SDM 6915 rows / 134 labels / tree tips",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "SDM observation categories sum",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "SDM crosswalk valid",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "fossils not counted as extant",
+      "passed": true,
+      "details": 14
+    },
+    {
+      "check": "fossil IDs unique",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "initial snapshot unchanged",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "initial report unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "first-draft S/C identifiers preserved",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "all claims independently cross-reviewed",
+      "passed": true,
+      "details": {
+        "matched": 152,
+        "claims": 152
+      }
+    },
+    {
+      "check": "review does not imply all original analyses reproduced",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "cutoff and taxonomy preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "counts match state",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "resume IDs correct",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "report contains all Qs",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "report source refs resolve",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "report claim refs resolve",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "report provisional source aliases resolved",
+      "passed": true,
+      "details": []
+    },
+    {
+      "check": "local Markdown links resolve",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "failures": []
+}

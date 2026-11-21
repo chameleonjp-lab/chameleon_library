@@ -1,0 +1,60 @@
+{
+  "reviewer": "root（追加調査担当と別）",
+  "review_created_at_jst": "2026-11-21T00:06:29.591315+09:00",
+  "stage": "初稿後の追加候補を原著で再確認し、統合修正版へ反映する前のレビュー",
+  "input_sha256": "b4699451818a06e091fd8fd8b10da2f43ea7232ca032f718aac5ebbc346ed17b",
+  "source": "S-B01-076",
+  "claim_checks": [
+    {
+      "claim_key": "C-B01-150",
+      "status": "原著の該当箇所を独立再確認、条件付き採用を維持",
+      "evidence_checked": "Materials and methods, PDF内部p.5、Fig.2説明。本文174/222（78%）、global sampling proportion80%。",
+      "limitations": "同じ基礎樹を使う3手法の一致であり3つの独立系統標本ではない。補足図、入力、解析再実行は未確認。",
+      "issue": [],
+      "fix": [],
+      "date_checked": "2026-11-21"
+    },
+    {
+      "claim_key": "C-B01-151",
+      "status": "原著の該当箇所を独立再確認、条件付き採用を維持",
+      "evidence_checked": "Results, PDF内部pp.6–8、Figs3–6説明。0.53/0.43、MEDUSAの3除外末端と推定量の相違。",
+      "limitations": "同じ基礎樹を使う3手法の一致であり3つの独立系統標本ではない。補足図、入力、解析再実行は未確認。",
+      "issue": [],
+      "fix": [],
+      "date_checked": "2026-11-21"
+    },
+    {
+      "claim_key": "C-B01-152",
+      "status": "原著の該当箇所を独立再確認、条件付き採用を維持",
+      "evidence_checked": "Introductionの1〜3事象・関連検定の制約、Hypothesis3の二分区分、Results、Discussion内部pp.8–10。",
+      "limitations": "同じ基礎樹を使う3手法の一致であり3つの独立系統標本ではない。補足図、入力、解析再実行は未確認。",
+      "issue": [],
+      "fix": [],
+      "date_checked": "2026-11-21"
+    }
+  ],
+  "primary_access_urls": [
+    "https://zslpublications.onlinelibrary.wiley.com/doi/10.1111/jzo.13019",
+    "https://cronfa.swansea.ac.uk/Record/cronfa61016/Download/61016__25232__e9492415e710441d969c5bbc6319c9f5.pdf"
+  ],
+  "actual_web_refs": [
+    "turn605317665view0",
+    "turn605317665view1",
+    "turn485150194view1",
+    "turn485150194view2",
+    "turn855173282view2"
+  ],
+  "key_limits": [
+    "「全種が速く分化した」としない。",
+    "島への到達と、その後の速度上昇の有無を区別。",
+    "東アフリカ起源はDiscussionの推測で新たな祖先地域解析ではない。",
+    "BAMM種分化率とMEDUSA純多様化率を一つの倍率にしない。"
+  ],
+  "other_reopened_primary_source": {
+    "source_key": "S-B01-005",
+    "date_checked": "2026-11-21",
+    "url": "https://discovery.ucl.ac.uk/id/eprint/10114312/1/2020%20Enigmatic%20amphibians%20in%20Mid-Cretaceous%20amber%20were%20chameleon-like%20and%20had%20ballistic%20feeding.pdf",
+    "locator": "本文のParatype/Locality and horizon、旧stem-chameleon説明、補足S2.3",
+    "result": "JZC Bu154の旧同定とYaksha幼体への再同定を独立再確認。標本の再同定・CT解析の再実行ではない。"
+  }
+}

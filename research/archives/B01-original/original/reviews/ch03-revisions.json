@@ -1,0 +1,1140 @@
+{
+  "chapter": "CH03",
+  "book_cutoff_date_jst": "2026-11-20",
+  "revised_at_utc": "2026-11-20T14:54:33.792519+00:00",
+  "authorization": "rootから、レビュー後に作業版6ファイルを修正し初稿snapshotを保持する指示を受けた。",
+  "review_files": [
+    "review/ch03-review.md",
+    "review/ch03-review.json"
+  ],
+  "new_source_records_added": 0,
+  "source_count": 24,
+  "claim_count": 42,
+  "taxon_ids_changed": false,
+  "additional_evidence_mapping": {
+    "EV001": "S-B01-073 = additional/tolley2013-supplement-notes.json（同一研究の補足、独立研究として数えない）"
+  },
+  "changes": [
+    {
+      "file": "sources.json",
+      "record": "S-B01-001",
+      "field": "urls",
+      "before": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3619509/",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3619509/"
+      ],
+      "after": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3619509/",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3619509/",
+        "https://www.researchgate.net/publication/236088052_Large_scale_phylogeny_of_chameleons_suggests_African_origins_and_rapid_Eocene_radiation"
+      ],
+      "reason": "レビューで実際に読めた公開経路を追記",
+      "review_refs": [
+        "CH03-review"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-001",
+      "field": "actual_access_urls",
+      "before": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3619509/",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3619509/"
+      ],
+      "after": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3619509/",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3619509/",
+        "https://www.researchgate.net/publication/236088052_Large_scale_phylogeny_of_chameleons_suggests_African_origins_and_rapid_Eocene_radiation"
+      ],
+      "reason": "レビューで実際に読めた公開経路を追記",
+      "review_refs": [
+        "CH03-review"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-001",
+      "field": "web_refs",
+      "before": [
+        "turn302993752view0",
+        "turn169759055view0",
+        "turn661981445view1",
+        "turn169759055view1"
+      ],
+      "after": [
+        "turn302993752view0",
+        "turn169759055view0",
+        "turn661981445view1",
+        "turn169759055view1",
+        "turn790152044view1",
+        "turn381627344view3",
+        "turn994502266view0",
+        "turn381627344view4",
+        "turn887477558view0"
+      ],
+      "reason": "独立照合の参照を追記",
+      "review_refs": [
+        "CH03-review"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-001",
+      "field": "locator",
+      "before": "Abstract; §2(a–d); §3(a,b); §4; Figs1–2説明",
+      "after": "Abstract; §2(a–d); §3(a,b); §4; Fig.1説明；追加確認：著者公開補足 Calibrations for Bayesian divergence-dating analyses の番号1–8、Table S3、Table S4、Table S6bと脚注",
+      "reason": "初稿後に読めた補足範囲を反映。未確認の画像・入力は保留。",
+      "review_refs": [
+        "CH03-I004",
+        "CH03-I005",
+        "CH03-I009"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-001",
+      "field": "verified_scope",
+      "before": "主本文の系統、年代、祖先分布の方法・結果・留保を直接確認。13領域14,089bp・25カメレオン分類単位、6領域5,054bp・174分類単位を区別。要旨Oligoceneと本文47Ma/Middle Eoceneの不一致を確認。",
+      "after": "主本文の系統、年代、祖先分布の方法・結果・留保を直接確認。13領域14,089bp・25カメレオン分類単位、6領域5,054bp・174分類単位を区別。要旨Oligoceneと本文47Ma/Middle Eoceneの不一致を確認。 初稿固定後に著者公開補足テキストの8較正項目・S3の全8行、S4 node1、S6bの方法/外群別支持を独立照合。追加記録S-B01-073と同一論文の補足である。",
+      "reason": "初稿後に読めた補足範囲を反映。未確認の画像・入力は保留。",
+      "review_refs": [
+        "CH03-I004",
+        "CH03-I005",
+        "CH03-I009"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-001",
+      "field": "limitations",
+      "before": "補足表S3の8較正点の個別化石名・全事前分布パラメータ、全標本表、入力ファイル、全生息環境コードは未確認。90Maの区間未採録。174は2026年の全種数ではない。現在のPalleonを当時のBrookesiaに含む。",
+      "after": "補足の原PDF画像、出版社版との全行同一性、全標本表、入力ファイル、各較正化石の現代的再評価と原測年論文は未検証。S3の中央値・区間は事前分布で、事後分岐年代ではない。抽出の18 nodesと列挙8の差は原著誤記と断定しない。S6bの図S10との対応画像は未照合。90Maの区間未採録。174は2026年全種数ではなく現在のPalleonを旧Brookesiaに含む。",
+      "reason": "初稿後に読めた補足範囲を反映。未確認の画像・入力は保留。",
+      "review_refs": [
+        "CH03-I004",
+        "CH03-I005",
+        "CH03-I009"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-001",
+      "field": "additional_note_keys",
+      "before": null,
+      "after": [
+        "S-B01-073"
+      ],
+      "reason": "初稿後に読めた補足範囲を反映。未確認の画像・入力は保留。",
+      "review_refs": [
+        "CH03-I004",
+        "CH03-I005",
+        "CH03-I009"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-001",
+      "field": "additional_note_paths",
+      "before": null,
+      "after": [
+        "b01_work/additional/tolley2013-supplement-notes.json"
+      ],
+      "reason": "初稿後に読めた補足範囲を反映。未確認の画像・入力は保留。",
+      "review_refs": [
+        "CH03-I004",
+        "CH03-I005",
+        "CH03-I009"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-004",
+      "field": "urls",
+      "before": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4783129/"
+      ],
+      "after": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4783129/",
+        "https://www.researchgate.net/publication/296706990_Mid-Cretaceous_amber_fossils_illuminate_the_past_diversity_of_tropical_lizards"
+      ],
+      "reason": "レビューで実際に読めた公開経路を追記",
+      "review_refs": [
+        "CH03-review"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-004",
+      "field": "actual_access_urls",
+      "before": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4783129/"
+      ],
+      "after": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4783129/",
+        "https://www.researchgate.net/publication/296706990_Mid-Cretaceous_amber_fossils_illuminate_the_past_diversity_of_tropical_lizards"
+      ],
+      "reason": "レビューで実際に読めた公開経路を追記",
+      "review_refs": [
+        "CH03-review"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-004",
+      "field": "web_refs",
+      "before": [
+        "turn301570999view0",
+        "turn661981445search1"
+      ],
+      "after": [
+        "turn301570999view0",
+        "turn661981445search1",
+        "turn167436253view1",
+        "turn834072870view0"
+      ],
+      "reason": "独立照合の参照を追記",
+      "review_refs": [
+        "CH03-review"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-004",
+      "field": "locator",
+      "before": "書誌・Abstract・Introduction冒頭。方法の一部は検索索引のみ。",
+      "after": "書誌・Abstract・Introduction冒頭；初稿後追加：著者公開版 Fig.2K、Fig.3説明（p.3）",
+      "reason": "標本番号がない要旨だけでなく、番号のある原著図説明へ参照を追加。",
+      "review_refs": [
+        "CH03-I010"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-004",
+      "field": "verified_scope",
+      "before": "約99Maのミャンマー琥珀12標本の研究で、当時幹カメレオンとした解釈を要旨で確認。",
+      "after": "約99Maのミャンマー琥珀12標本の研究で、当時幹カメレオンとした解釈を要旨で確認。 初稿固定後にFig.2KとFig.3説明でJZC Bu154と旧幹カメレオン解釈を直接対応できた。",
+      "reason": "標本番号がない要旨だけでなく、番号のある原著図説明へ参照を追加。",
+      "review_refs": [
+        "CH03-I010"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-004",
+      "field": "limitations",
+      "before": "標本JZC Bu154の詳細な旧診断箇所は今回全文で再確認できていない。後続S-B01-005が同標本を再同定する。現在のカメレオン化石として採用しない。",
+      "after": "旧標本の診断全体・図版画像・全形態行列は未精読。本文の読めた一部と2020年の再同定を区別する。現在のカメレオン化石として採用しない。",
+      "reason": "標本番号がない要旨だけでなく、番号のある原著図説明へ参照を追加。",
+      "review_refs": [
+        "CH03-I010"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-008",
+      "field": "locator",
+      "before": "原著pp9–14、タイプ・地質・比較・結論",
+      "after": "原著pp.9–14。p.9 Abstract、p.10保存・年代説明、p.11 Type specimen / Locality、pp.13–14現生との比較",
+      "reason": "標本番号と採集年の所在を明示。",
+      "review_refs": [
+        "CH03-I002"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-010",
+      "field": "locator",
+      "before": "Introduction; Data Assembly; Phylogenetic Analysis; Divergence Time Estimation; Table1",
+      "after": "Introduction; Taxon Sampling; Phylogenomic Divergence Time Analyses; Table1; Supermatrix Tree and Timetree",
+      "reason": "公開原文の実際の節名へ修正。",
+      "review_refs": [
+        "CH03-I003"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-011",
+      "field": "urls",
+      "before": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4892496/"
+      ],
+      "after": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4892496/",
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0154144"
+      ],
+      "reason": "レビューで実際に読めた公開経路を追記",
+      "review_refs": [
+        "CH03-review"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-011",
+      "field": "actual_access_urls",
+      "before": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4892496/"
+      ],
+      "after": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4892496/",
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0154144"
+      ],
+      "reason": "レビューで実際に読めた公開経路を追記",
+      "review_refs": [
+        "CH03-review"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-011",
+      "field": "web_refs",
+      "before": [
+        "turn647010227view2",
+        "turn947091992view1",
+        "turn964603496view1",
+        "turn315277978view3"
+      ],
+      "after": [
+        "turn647010227view2",
+        "turn947091992view1",
+        "turn964603496view1",
+        "turn315277978view3",
+        "turn790152044view0",
+        "turn205251013view0",
+        "turn811354454view1"
+      ],
+      "reason": "独立照合の参照を追記",
+      "review_refs": [
+        "CH03-review"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-011",
+      "field": "locator",
+      "before": "Sample collection; Molecular data; Divergence time estimates; Table2; Discussionの年代比較",
+      "after": "Focal species sampling; Phylogeographic analyses; Methods: Species tree reconstruction and divergence dating; Results: Phylogenetic and phylogeographic analysis / Species tree analysis and divergence dating; Fig.2A（化石）; S3Fig.（ND2速度）; Discussion。Table2はプライマー表であり年代の根拠には用いない。",
+      "reason": "年代の誤った表参照と、最小・平均・実装の説明を修正。",
+      "review_refs": [
+        "CH03-I001",
+        "CH03-I003",
+        "CH03-I006"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-011",
+      "field": "limitations",
+      "before": "原著の種群と内部クレードをB00現生採用名だけに置換しない。性・齢別の遺伝標本構成は全表照合していない。本文がminimum18Maと呼ぶ化石設定について、入力ファイルのhard/soft境界は未確認。原著の区間表記を勝手に通常の標準誤差に変えない。",
+      "after": "原著の種群・内部クレードをB00現生採用名だけへ置換しない。129は対象2種群の個体数で、外群を含む解析全体の総数とは別。性・齢別の遺伝標本構成と全表は未照合。較正方法にminimum18Maとmean18Ma・SD0.13の両記述がある。入力XMLのoffset・分布実装は未確認で、厳密な下限を破る計算と断定しない。原著区間を標準誤差へ変換しない。",
+      "reason": "年代の誤った表参照と、最小・平均・実装の説明を修正。",
+      "review_refs": [
+        "CH03-I001",
+        "CH03-I003",
+        "CH03-I006"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-013",
+      "field": "publication",
+      "before": "The Science of Nature 102(1–2); 論文番号の最終確認待ち",
+      "after": "The Science of Nature 102(1–2):2 (2015)",
+      "reason": "機関書誌が示す論文番号2を補完。本文未読は保持。",
+      "review_refs": [
+        "CH03-I008"
+      ]
+    },
+    {
+      "file": "sources.json",
+      "record": "S-B01-013",
+      "field": "locator",
+      "before": "Ghent大学公式記録、Abstract",
+      "after": "Ghent University機関登録Abstract、Article number、BibTeX、DOI書誌",
+      "reason": "機関書誌が示す論文番号2を補完。本文未読は保持。",
+      "review_refs": [
+        "CH03-I008"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-007",
+      "field": "evidence",
+      "before": [
+        {
+          "source_key": "S-B01-010",
+          "locator": "Data Assembly; Divergence Time Estimation"
+        }
+      ],
+      "after": [
+        {
+          "source_key": "S-B01-010",
+          "locator": "Taxon Sampling（5種）；Supermatrix Tree and Timetree（205種）；Phylogenomic Divergence Time Analyses（較正法）"
+        }
+      ],
+      "reason": "原文の節名と対応させる。",
+      "review_refs": [
+        "CH03-I003"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-011",
+      "field": "evidence",
+      "before": [
+        {
+          "source_key": "S-B01-008",
+          "locator": "pp9–10, type/locality/geology"
+        }
+      ],
+      "after": [
+        {
+          "source_key": "S-B01-008",
+          "locator": "pp.9–10（年代・保存）；p.11 Type specimen / Locality（番号・1968年地表採集）"
+        }
+      ],
+      "reason": "番号・採集年はp.11。",
+      "review_refs": [
+        "CH03-I002"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-016",
+      "field": "claim",
+      "before": "Haritalyangarの約9Maの2種の骨片はカメレオン候補で、著者自身が帰属を暫定としている。",
+      "after": "Haritalyangarの約9Maの左鱗状骨片と、頭頂骨の後背側突起と解釈された骨片はカメレオン候補で、著者自身が帰属を暫定としている。",
+      "reason": "2種を生物種と取り違えない。",
+      "review_refs": [
+        "CH03-I007"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-018",
+      "field": "evidence",
+      "before": [
+        {
+          "source_key": "S-B01-004",
+          "locator": "Abstract"
+        },
+        {
+          "source_key": "S-B01-005",
+          "locator": "Systematic Palaeontology;SupplementaryS2.3,S3"
+        }
+      ],
+      "after": [
+        {
+          "source_key": "S-B01-004",
+          "locator": "Abstract；追加確認：Fig.2K、Fig.3説明（p.3）"
+        },
+        {
+          "source_key": "S-B01-005",
+          "locator": "Systematic Palaeontology;SupplementaryS2.3,S3"
+        }
+      ],
+      "reason": "旧原著でも番号と旧解釈を追えるようにする。",
+      "review_refs": [
+        "CH03-I010"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-024",
+      "field": "claim",
+      "before": "C. benovskyiは前期中新世アフリカにCalumma系統がいた証拠だが、全Calummaの直接祖先とする結果ではない。",
+      "after": "2020年研究の形態によるCalummaへの帰属を前提にすると、C. benovskyiは前期中新世アフリカに同系統がいた化石記録になるが、全Calummaの直接祖先とする結果ではない。",
+      "reason": "標本の存在と形態による属帰属の推定を明示。",
+      "review_refs": [
+        "C-B01-024 review check"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-024",
+      "field": "support",
+      "before": "裏付けあり",
+      "after": "条件付き",
+      "reason": "標本の存在と形態による属帰属の推定を明示。",
+      "review_refs": [
+        "C-B01-024 review check"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-024",
+      "field": "editorial_decision",
+      "before": "過去のアフリカ分布は採用、直接祖先は不採用。",
+      "after": "原著の属帰属を前提に過去のアフリカ分布を採用。全Calummaの直接祖先とはしない。",
+      "reason": "標本の存在と形態による属帰属の推定を明示。",
+      "review_refs": [
+        "C-B01-024 review check"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-027",
+      "field": "uncertainty",
+      "before": "90Maの事後区間と8較正全項目未照合。",
+      "after": "90Maの事後区間は未採録。8較正は著者公開補足テキストで追加照合済み（S-B01-073）。原PDF画像・入力の実装・較正化石の独立再評価は未確認。",
+      "reason": "初稿後のS3閲覧を反映。",
+      "review_refs": [
+        "CH03-I004"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-027",
+      "field": "additional_note_keys",
+      "before": null,
+      "after": [
+        "S-B01-073"
+      ],
+      "reason": "初稿後のS3閲覧を反映。",
+      "review_refs": [
+        "CH03-I004"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-028",
+      "field": "evidence",
+      "before": [
+        {
+          "source_key": "S-B01-001",
+          "locator": "§2(c)"
+        }
+      ],
+      "after": [
+        {
+          "source_key": "S-B01-001",
+          "locator": "§2(c)；追加確認：著者公開補足 Calibrations for Bayesian divergence-dating analyses 番号1–8、Table S3（S-B01-073と対応）"
+        }
+      ],
+      "reason": "未取得のままにせず実読範囲と残る限界を記録。",
+      "review_refs": [
+        "CH03-I004",
+        "CH03-I009"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-028",
+      "field": "editorial_decision",
+      "before": "主本文の条件を採用し、個別8化石リストは未確認にする。",
+      "after": "主本文の条件を採用。追加で読めた8較正行はS-B01-073に記録し、同一研究の補足として扱う。",
+      "reason": "未取得のままにせず実読範囲と残る限界を記録。",
+      "review_refs": [
+        "CH03-I004",
+        "CH03-I009"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-028",
+      "field": "uncertainty",
+      "before": "S3未取得。化石の95%HPD若い側を約1%若く置く説明があるが全設定は未確認。",
+      "after": "著者公開補足テキストの8項目・S3全行を照合済み。原PDF画像・入力実装は未確認。S3の中央値と区間は事前分布。抽出の18 nodesを原著の誤記や18較正と断定しない。",
+      "reason": "未取得のままにせず実読範囲と残る限界を記録。",
+      "review_refs": [
+        "CH03-I004",
+        "CH03-I009"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-028",
+      "field": "additional_note_keys",
+      "before": null,
+      "after": [
+        "S-B01-073"
+      ],
+      "reason": "未取得のままにせず実読範囲と残る限界を記録。",
+      "review_refs": [
+        "CH03-I004",
+        "CH03-I009"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-029",
+      "field": "evidence",
+      "before": [
+        {
+          "source_key": "S-B01-011",
+          "locator": "Sample collection;Moleculardata"
+        }
+      ],
+      "after": [
+        {
+          "source_key": "S-B01-011",
+          "locator": "Focal species sampling；Results: Phylogenetic and phylogeographic analysis（全129個体・4領域）"
+        }
+      ],
+      "reason": "個体数と領域数の実際の所在へ。",
+      "review_refs": [
+        "CH03-I003"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-030",
+      "field": "evidence",
+      "before": [
+        {
+          "source_key": "S-B01-011",
+          "locator": "Divergencetimeestimates;Table2"
+        }
+      ],
+      "after": [
+        {
+          "source_key": "S-B01-011",
+          "locator": "Results: Species tree analysis and divergence dating；Fig.2A（化石基準）；S3Fig.（ND2速度基準）"
+        }
+      ],
+      "reason": "誤ったTable2参照を訂正し、対象個体と外群を区別。",
+      "review_refs": [
+        "CH03-I001"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-030",
+      "field": "sample_size",
+      "before": 129,
+      "after": "対象2種群129個体（89＋40）。外群・較正用種は別途含まれる。",
+      "reason": "誤ったTable2参照を訂正し、対象個体と外群を区別。",
+      "review_refs": [
+        "CH03-I001"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-031",
+      "field": "claim",
+      "before": "Florio2016は化石minimum18Maと記述する一方、Chamaeleo推定区間12.8–20.8Maを報告するため、厳密な下限の実装は入力で確認が必要である。",
+      "after": "Florio2016は較正をminimum18Maと書く一方、同じ方法節で対数正規分布のmean18Ma・SD0.13と説明し、Chamaeleoの結果を16.7Ma（12.8–20.8）とする。厳密な下限の実装は入力で確認が必要である。",
+      "reason": "正しい参照先と同じ方法節のmean説明を併記。",
+      "review_refs": [
+        "CH03-I001",
+        "CH03-I006"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-031",
+      "field": "evidence",
+      "before": [
+        {
+          "source_key": "S-B01-011",
+          "locator": "Methods;Table2"
+        }
+      ],
+      "after": [
+        {
+          "source_key": "S-B01-011",
+          "locator": "Methods: Species tree reconstruction and divergence dating；Results: Species tree analysis and divergence dating；Fig.2A"
+        }
+      ],
+      "reason": "正しい参照先と同じ方法節のmean説明を併記。",
+      "review_refs": [
+        "CH03-I001",
+        "CH03-I006"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-031",
+      "field": "editorial_decision",
+      "before": "不整合候補として保留し、入力ファイル確認を課題にする。",
+      "after": "記述と実装の対応を未確認として保留し、入力ファイル確認を課題にする。計算誤りとは断定しない。",
+      "reason": "正しい参照先と同じ方法節のmean説明を併記。",
+      "review_refs": [
+        "CH03-I001",
+        "CH03-I006"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-031",
+      "field": "uncertainty",
+      "before": "概念説明か設定誤記かを本文だけで決めない。",
+      "after": "入力XMLのoffset・平均の尺度・分布指定を未読。minimumとmeanの両記述を残し、18Maを切れない境界だったと決めない。",
+      "reason": "正しい参照先と同じ方法節のmean説明を併記。",
+      "review_refs": [
+        "CH03-I001",
+        "CH03-I006"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-036",
+      "field": "evidence",
+      "before": [
+        {
+          "source_key": "S-B01-001",
+          "locator": "§2(d);§3(b)"
+        }
+      ],
+      "after": [
+        {
+          "source_key": "S-B01-001",
+          "locator": "§2(d); §3(b)；追加確認：著者公開補足Table S6bと脚注（S-B01-073と対応）"
+        }
+      ],
+      "reason": "条件付き採用を保ち、直接読めた支持差を明記。",
+      "review_refs": [
+        "CH03-I005"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-036",
+      "field": "uncertainty",
+      "before": "海域・範囲分割・外群分布をモデル化。",
+      "after": "海域・地域区分・外群分布をモデル化。S6b抽出のnode1はDEC1.0、尤度0.86、BBMのAfrica1.0/Asia0.21/Africa+Asia0.96/Laurasia0.10/widespread0.78/null0.92で、全設定が0.95超ではない。各指標を同じ確率として平均しない。原PDF画像・図S10との対応は未照合。",
+      "reason": "条件付き採用を保ち、直接読めた支持差を明記。",
+      "review_refs": [
+        "CH03-I005"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-036",
+      "field": "additional_note_keys",
+      "before": null,
+      "after": [
+        "S-B01-073"
+      ],
+      "reason": "条件付き採用を保ち、直接読めた支持差を明記。",
+      "review_refs": [
+        "CH03-I005"
+      ]
+    },
+    {
+      "file": "claims.json",
+      "record": "C-B01-038",
+      "field": "editorial_decision",
+      "before": "過去分布は直接証拠、方向は著者の推定として紹介。",
+      "after": "形態解析によるCalummaへの帰属を前提に、過去のアフリカ分布を示す化石記録として採用。移動方向は著者の推定として紹介。",
+      "reason": "直接見つかった標本と属帰属・方向の解釈を区別。",
+      "review_refs": [
+        "C-B01-038 review check"
+      ]
+    },
+    {
+      "file": "fossil-records.json",
+      "record": "FOS-B01-002",
+      "field": "identification_basis",
+      "before": "天然方解石型の頭部・胴前部、形態比較。",
+      "after": "方解石と推定される天然の型の頭部・胴前部、形態比較。",
+      "reason": "probably calciteの留保を維持。",
+      "review_refs": [
+        "CH03-I011"
+      ]
+    },
+    {
+      "file": "fossil-records.json",
+      "record": "FOS-B01-002",
+      "field": "evidence",
+      "before": [
+        {
+          "source_key": "S-B01-008",
+          "locator": "pp9–14"
+        }
+      ],
+      "after": [
+        {
+          "source_key": "S-B01-008",
+          "locator": "pp.9–14。年代・保存はpp.9–10、タイプ番号・採集年はp.11、祖先との比較はpp.13–14。"
+        }
+      ],
+      "reason": "タイプ番号の所在を明示。",
+      "review_refs": [
+        "CH03-I002"
+      ]
+    },
+    {
+      "file": "fossil-records.json",
+      "record": "FOS-B01-008",
+      "field": "identification_basis",
+      "before": "成人頭骨を含む新標本とCT比較、幼体の歯・頭骨・指・脊椎。",
+      "after": "成体頭骨を含む新標本とCT比較、幼体の歯・頭骨・指・脊椎。",
+      "reason": "成人を成体へ訂正。",
+      "review_refs": [
+        "CH03-I007"
+      ]
+    },
+    {
+      "file": "unresolved.json",
+      "record": "U-B01-001",
+      "field": "title",
+      "before": "Tolley2013の8較正点・補足S3未照合",
+      "after": "Tolley2013の8較正は著者公開テキストを照合済み、原画像・入力実装は未確認",
+      "reason": "補足入手後の状態へ更新。",
+      "review_refs": [
+        "CH03-I004",
+        "CH03-I009"
+      ]
+    },
+    {
+      "file": "unresolved.json",
+      "record": "U-B01-001",
+      "field": "why_it_matters",
+      "before": "主本文から個別化石・節点・min/max・全パラメータを確定できない。",
+      "after": "8項目とS3の事前分布値は初稿後に確認できたが、原PDF画像、現代の化石配置再評価、入力の実装は別の確認として残る。",
+      "reason": "補足入手後の状態へ更新。",
+      "review_refs": [
+        "CH03-I004",
+        "CH03-I009"
+      ]
+    },
+    {
+      "file": "unresolved.json",
+      "record": "U-B01-001",
+      "field": "next_action",
+      "before": "出版社補足の取得または公開保存版を確認し、化石名・標本ID・年代根拠・priorを1行ずつ記録。配列/樹のDryadと補足S3を混同しない。",
+      "after": "S-B01-073の8行を使い、出版社補足PDF画像と入力設定を照合する。抽出18 nodesと列挙8の差は原著誤記と断定しない。配列/樹のDryadとS3を混同しない。",
+      "reason": "補足入手後の状態へ更新。",
+      "review_refs": [
+        "CH03-I004",
+        "CH03-I009"
+      ]
+    },
+    {
+      "file": "unresolved.json",
+      "record": "U-B01-001",
+      "field": "status",
+      "before": "未解決",
+      "after": "一部解決（本文抽出照合済み）",
+      "reason": "補足入手後の状態へ更新。",
+      "review_refs": [
+        "CH03-I004",
+        "CH03-I009"
+      ]
+    },
+    {
+      "file": "unresolved.json",
+      "record": "U-B01-001",
+      "field": "additional_note_keys",
+      "before": null,
+      "after": [
+        "S-B01-073"
+      ],
+      "reason": "補足入手後の状態へ更新。",
+      "review_refs": [
+        "CH03-I004",
+        "CH03-I009"
+      ]
+    },
+    {
+      "file": "unresolved.json",
+      "record": "U-B01-004",
+      "field": "title",
+      "before": "Florio2016のminimum18Ma説明と若い事後区間の関係",
+      "after": "Florio2016のminimum18Ma・mean18Ma説明と較正実装の対応",
+      "reason": "方法節の両記述を保持。",
+      "review_refs": [
+        "CH03-I006"
+      ]
+    },
+    {
+      "file": "unresolved.json",
+      "record": "U-B01-004",
+      "field": "why_it_matters",
+      "before": "hardminimumを使ったと読者が誤解する可能性。",
+      "after": "minimum18Maの文に続きmean18Ma・SD0.13と説明される。結果16.7Ma（12.8–20.8）との対応を、入力未読のままhard minimumの破れと断定できない。",
+      "reason": "未解決の内容を正確にする。",
+      "review_refs": [
+        "CH03-I006"
+      ]
+    },
+    {
+      "file": "unresolved.json",
+      "record": "U-B01-004",
+      "field": "confirmed_scope",
+      "before": null,
+      "after": "Methods: Species tree reconstruction and divergence dating と Results: Species tree analysis and divergence datingを独立確認。Table2はプライマー表。",
+      "reason": "確認済み部分と未解決の入力を分離。",
+      "review_refs": [
+        "CH03-I001",
+        "CH03-I006"
+      ]
+    },
+    {
+      "file": "report.md",
+      "record": "本文/図仕様",
+      "field": "text",
+      "before": "[S-B01-010: Data Assembly, Divergence Time Estimation]",
+      "after": "[S-B01-010: Taxon Sampling; Supermatrix Tree and Timetree]",
+      "reason": "公開原文の節名へ修正",
+      "review_refs": [
+        "CH03-I003"
+      ]
+    },
+    {
+      "file": "report.md",
+      "record": "本文/図仕様",
+      "field": "text",
+      "before": "S-B01-011: Divergence time estimates]",
+      "after": "S-B01-011: Methods, Species tree reconstruction and divergence dating]",
+      "reason": "年代法の実際の節へ修正",
+      "review_refs": [
+        "CH03-I001",
+        "CH03-I003"
+      ]
+    },
+    {
+      "file": "report.md",
+      "record": "本文/図仕様",
+      "field": "text",
+      "before": "8基準の全名称・全パラメータは補足S3未取得",
+      "after": "初稿後に著者公開補足の8基準・S3の事前分布欄を照合した（追加ノートS-B01-073）。原PDF画像・入力実装は未確認",
+      "reason": "追加閲覧を反映",
+      "review_refs": [
+        "CH03-I004"
+      ]
+    },
+    {
+      "file": "report.md",
+      "record": "本文/図仕様",
+      "field": "text",
+      "before": "[S-B01-011: Table2]",
+      "after": "[S-B01-011: Results, Species tree analysis and divergence dating; Fig.2A; S3Fig.]",
+      "reason": "プライマー表への誤参照を訂正",
+      "review_refs": [
+        "CH03-I001"
+      ]
+    },
+    {
+      "file": "report.md",
+      "record": "本文/図仕様",
+      "field": "text",
+      "before": "化石を基準にしたケースの文中ではChamaeleo andrusoviを「最小18Ma」と説明するが、報告されたChamaeleoの事後区間は18Maより若い値を含む。最低年代を厳密に切った実装なのか、入力ファイルの確認なしには断定しない。[S-B01-011: Methods, Table2, Discussion]",
+      "after": "化石を基準にしたケースではChamaeleo andrusoviを「最小18Ma」と説明する一方、同じ方法節で対数正規分布の平均を18Ma、標準偏差を0.13と記す。結果のChamaeleoは16.7Ma（12.8–20.8）である。この記述と入力の対応は未確認なので、18Maを厳密に下回れない設定だったとも、計算が誤っていたとも断定しない。[S-B01-011: Methods, Species tree reconstruction and divergence dating; Results, Species tree analysis and divergence dating; Fig.2A]",
+      "reason": "参照とminimum/meanの条件を明確にする",
+      "review_refs": [
+        "CH03-I001",
+        "CH03-I006"
+      ]
+    },
+    {
+      "file": "report.md",
+      "record": "本文/図仕様",
+      "field": "text",
+      "before": "**残る不明点。** 8較正点を載せる2013年の補足表、各入力ファイル、2026年研究の化石番号不一致への正式訂正の有無、各化石年代の測年原著までは完全に検証できていない。年代の一桁単位の細かさを増やす前に解くべき不明点である。",
+      "after": "**残る不明点。** 2013年の8較正点と補足S3は、初稿後に著者公開テキストを照合できた。表の中央値・区間は解析に与えた事前条件であり、カメレオンの分岐年代の結果とは別である。ただし原PDF画像、各入力ファイル、較正化石の現在の評価、2026年研究の標本番号不一致への正式訂正、各年代の測年原著は未検証として残る。補足導入の抽出には18 nodesと読める箇所があるが、列挙と表は8項目であり、画像未確認のまま原著誤記とは断定しない。[S-B01-001; 追加ノートS-B01-073]",
+      "reason": "未取得の範囲を最新の実読範囲へ更新",
+      "review_refs": [
+        "CH03-I004",
+        "CH03-I009"
+      ]
+    },
+    {
+      "file": "report.md",
+      "record": "本文/図仕様",
+      "field": "text",
+      "before": "アフリカ起源は、この研究の多くの条件で支持された説明として紹介する。[S-B01-001: §2(d), §3(b)]",
+      "after": "アフリカ起源は、この研究の多くの条件で支持された説明として紹介する。初稿後に読めた補足S6bでは、方法や外群設定によって支持が変わり、すべてが0.95を超えるわけではない。たとえばnode1のアフリカの値は、尤度法で0.86、外群を全地域に置くベイズ解析で0.78と記録される。各方法の指標を同じ確率として平均しない。これらは著者公開テキストでの照合で、原PDF画像と図S10の対応は未確認である。[S-B01-001: §2(d), §3(b), Table S6b; 追加ノートS-B01-073]",
+      "reason": "条件付き結論を保ち方法別支持差を追記",
+      "review_refs": [
+        "CH03-I005"
+      ]
+    },
+    {
+      "file": "report.md",
+      "record": "本文/図仕様",
+      "field": "text",
+      "before": "2020年論文のCalumma化石は、アフリカ側にその系統がいたという直接の証拠である。",
+      "after": "2020年研究によるCalummaへの形態的な帰属を前提にすると、この化石はアフリカ側にその系統がいた記録になる。",
+      "reason": "標本存在と属帰属の推定を区別",
+      "review_refs": [
+        "C-B01-024 review check",
+        "C-B01-038 review check"
+      ]
+    },
+    {
+      "file": "report.md",
+      "record": "本文/図仕様",
+      "field": "text",
+      "before": "Daza2016は冒頭・要旨と一部の本文までで、旧解釈の細部は2020年の再検討と分けて扱う。",
+      "after": "Daza2016は冒頭・要旨と一部の本文に加え、初稿後にFig.2K・Fig.3の説明で旧標本番号と幹カメレオン解釈を対応できた。旧診断全体の再評価とは区別する。Tolley2013の補足較正1–8、S3、S4 node1、S6bは著者公開テキストで追加照合したが、原PDF画像・入力は未確認である。",
+      "reason": "追加で読めた箇所と未読部分を分離",
+      "review_refs": [
+        "CH03-I004",
+        "CH03-I010"
+      ]
+    },
+    {
+      "file": "report.md",
+      "record": "本文/図仕様",
+      "field": "text",
+      "before": "優先して埋める穴は、2013年較正表S3、2026年較正行の標本不一致、ヨーロッパの化石名の再検討本文である。",
+      "after": "優先して埋める穴は、2013年補足の原PDF画像と解析入力、2026年較正行の標本不一致が実装へ及ぶか、ヨーロッパの化石名の再検討本文である。",
+      "reason": "S3テキスト確認後の未解決範囲へ更新",
+      "review_refs": [
+        "CH03-I004"
+      ]
+    },
+    {
+      "file": "report.md",
+      "record": "本文/図仕様",
+      "field": "text",
+      "before": "[S-B01-004: Abstract; S-B01-005: Systematic Palaeontology, Supplementary S2–S3]",
+      "after": "[S-B01-004: Abstract, Fig.2K, Fig.3説明; S-B01-005: main pp.3–7, Supplementary S2–S3]",
+      "reason": "標本番号に直接届く参照を追加",
+      "review_refs": [
+        "CH03-I010"
+      ]
+    },
+    {
+      "file": "report.md",
+      "record": "修正履歴",
+      "field": "append",
+      "before": null,
+      "after": "初稿後の修正記録節",
+      "reason": "固定初稿と修正版を区別",
+      "review_refs": [
+        "CH03-review"
+      ]
+    },
+    {
+      "file": "figure-designs.md",
+      "record": "本文/図仕様",
+      "field": "text",
+      "before": "全図の最終描画は補足S3照合後が望ましい。",
+      "after": "補足S3の8較正は著者公開テキストで照合済み（追加ノートS-B01-073）。最終描画では原PDF図の節点対応と入力を確認する。S3の事前分布区間を、結果の分岐年代区間として描かない。",
+      "reason": "追加閲覧を図仕様へ反映",
+      "review_refs": [
+        "CH03-I004"
+      ]
+    },
+    {
+      "file": "figure-designs.md",
+      "record": "本文/図仕様",
+      "field": "text",
+      "before": "Florio & Raxworthy2016 Table2のF. oustaleti群—F. verrucosus群分岐だけを使う",
+      "after": "Florio & Raxworthy2016のResults「Species tree analysis and divergence dating」、Fig.2AとS3Fig.に記録されたF. oustaleti群とF. verrucosus群の分岐だけを使う",
+      "reason": "Table2はプライマー表のため年代根拠から外す",
+      "review_refs": [
+        "CH03-I001"
+      ]
+    },
+    {
+      "file": "figure-designs.md",
+      "record": "本文/図仕様",
+      "field": "text",
+      "before": "図注：「同じ129個体・4領域を含む研究の別条件。区間は原著表示。異なる現在種の個体を自由に混ぜた比較ではない。B00のF. oustaleti=T0126、F. verrucosus=T0133。ただし原著の種群・クレード概念を保つ。」",
+      "after": "図注：「対象2種群の129個体・4領域を含む研究の別条件。外群・較正用種は別途含まれる。区間は原著表示。B00のF. oustaleti=T0126、F. verrucosus=T0133。ただし原著の種群・クレード概念を保つ。」",
+      "reason": "対象個体数の範囲を明確にする",
+      "review_refs": [
+        "C-B01-029 review check",
+        "C-B01-030 review check"
+      ]
+    },
+    {
+      "file": "figure-designs.md",
+      "record": "本文/図仕様",
+      "field": "text",
+      "before": "根拠：S-B01-011 Table2。",
+      "after": "根拠：S-B01-011 Results「Species tree analysis and divergence dating」、Fig.2A（化石基準）、S3Fig.（ND2速度基準）。較正設定はMethods「Species tree reconstruction and divergence dating」。",
+      "reason": "図根拠を正しい結果と条件へ修正",
+      "review_refs": [
+        "CH03-I001"
+      ]
+    },
+    {
+      "file": "figure-designs.md",
+      "record": "EV-FIG04追加注",
+      "field": "append",
+      "before": null,
+      "after": "S6bの支持差と画像未照合を図注条件に追加",
+      "reason": "本文・台帳と図仕様の条件を一致させる",
+      "review_refs": [
+        "CH03-I005"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "research/evolution/report.md",
+      "before_sha256": "d653c317a4a1834e64cce88024fe85efeffe17a955190e5880682dcd73317f17",
+      "after_sha256": "97a340e12b9b0134aa731c1344e903ec7729e8048e058dbe71ab58033431e050",
+      "bytes": 23722
+    },
+    {
+      "path": "research/evolution/sources.json",
+      "before_sha256": "4608ec8bea6ce3183004b5ce386231938fd0452ff1b519a688635715bcd0b261",
+      "after_sha256": "892d16092df2d88980513c3fb7d5d4e69c81c25ab6647624b1e474d830c480c3",
+      "bytes": 46730
+    },
+    {
+      "path": "research/evolution/claims.json",
+      "before_sha256": "d62da21dce76665a705aa5cb4fee1156d30108a9a6a041f2e0b07b1b97cd3cd4",
+      "after_sha256": "c67bddabdc42cf31c0e6a0504965b617c46338e073d218feb427b7f0ae24321b",
+      "bytes": 44263
+    },
+    {
+      "path": "research/evolution/fossil-records.json",
+      "before_sha256": "a28ab6d56b826d4d0ea9b9e81a6b7e9659b5d2f8240830f6ec9337105bfccde6",
+      "after_sha256": "333bd673156ab323b8abc568e0f0095d4832682ce11ce120bdee01ee0ba14421",
+      "bytes": 10983
+    },
+    {
+      "path": "research/evolution/unresolved.json",
+      "before_sha256": "f27e6a71e8e3fbd4f30a8bed168a95c2135fad628aee4d61c57f9fe97b7f7342",
+      "after_sha256": "1ddd551101c85fd0897af48ecfd712488f399933dc66611b03f55c6c2e785094",
+      "bytes": 7426
+    },
+    {
+      "path": "research/evolution/figure-designs.md",
+      "before_sha256": "3ecaf89c358ebfc3cc23ff83102f1c91bf782c36f07c12616926c18d10eeed9a",
+      "after_sha256": "4abc972650e568f10578d9203b678600404df9d07b303ad7d3ca2d38f385b466",
+      "bytes": 5182
+    }
+  ],
+  "initial_snapshot_integrity": [
+    {
+      "path": "evolution/figure-designs.md",
+      "sha256": "3ecaf89c358ebfc3cc23ff83102f1c91bf782c36f07c12616926c18d10eeed9a",
+      "matches_initial": true
+    },
+    {
+      "path": "evolution/search_log.json",
+      "sha256": "4b15d39c342919079559857cff7cb35bb9866bcbf2797140589909f4d95e02ba",
+      "matches_initial": true
+    },
+    {
+      "path": "evolution/fossil-records.json",
+      "sha256": "a28ab6d56b826d4d0ea9b9e81a6b7e9659b5d2f8240830f6ec9337105bfccde6",
+      "matches_initial": true
+    },
+    {
+      "path": "evolution/unresolved.json",
+      "sha256": "f27e6a71e8e3fbd4f30a8bed168a95c2135fad628aee4d61c57f9fe97b7f7342",
+      "matches_initial": true
+    },
+    {
+      "path": "evolution/sources.json",
+      "sha256": "4608ec8bea6ce3183004b5ce386231938fd0452ff1b519a688635715bcd0b261",
+      "matches_initial": true
+    },
+    {
+      "path": "evolution/claims.json",
+      "sha256": "d62da21dce76665a705aa5cb4fee1156d30108a9a6a041f2e0b07b1b97cd3cd4",
+      "matches_initial": true
+    },
+    {
+      "path": "evolution/report.md",
+      "sha256": "d653c317a4a1834e64cce88024fe85efeffe17a955190e5880682dcd73317f17",
+      "matches_initial": true
+    }
+  ],
+  "remaining_unverified": [
+    "Tolley補足の原PDF画像・S6と図S10の対応・18 nodesの印刷原文",
+    "BEAST等の全入力と再実行、較正化石の現代的再評価・原測年研究",
+    "要旨のみのS-B01-007/012/013/014/019の本文診断と全標本",
+    "S-B01-020–023原記載本文・世界の化石記録の網羅",
+    "正式訂正・撤回の不在の証明"
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "metadata": {
+    "purpose": "B01統合前のGiles & Arbuckle（2022）追加確認。既存台帳を変更せず、rootが末尾に統合する。",
+    "created_at_utc": "2026-11-20T15:03:07Z",
+    "date_checked": "2026-11-21",
+    "date_checked_timezone": "Asia/Tokyo",
+    "book_cutoff": "2026-11-20",
+    "cutoff_note": "確認は締切の翌日だが、対象論文の公開は2022年。資料締切を変更しない。",
+    "source_keys": [
+      "S-B01-076"
+    ],
+    "claim_keys": [
+      "C-B01-150",
+      "C-B01-151",
+      "C-B01-152"
+    ],
+    "issue_keys": [
+      "U-B01-047"
+    ],
+    "b00_mutated": false,
+    "existing_files_mutated": false
+  },
+  "sources": [
+    {
+      "key": "S-B01-076",
+      "authors": [
+        "S. A. W. Giles",
+        "K. Arbuckle"
+      ],
+      "title": "Diversification dynamics of chameleons (Chamaeleonidae)",
+      "year": 2022,
+      "first_published": "2022-09-26",
+      "publication": "Journal of Zoology 318(4):241–252",
+      "doi": "10.1111/jzo.13019",
+      "formal_citation": "Giles, S. A. W., & Arbuckle, K. (2022). Diversification dynamics of chameleons (Chamaeleonidae). Journal of Zoology, 318(4), 241–252. https://doi.org/10.1111/jzo.13019",
+      "urls": [
+        "https://doi.org/10.1111/jzo.13019",
+        "https://zslpublications.onlinelibrary.wiley.com/doi/full/10.1111/jzo.13019",
+        "https://cronfa.swansea.ac.uk/Record/cronfa61016",
+        "https://cronfa.swansea.ac.uk/Record/cronfa61016/Download/61016__25232__e9492415e710441d969c5bbc6319c9f5.pdf"
+      ],
+      "source_type": "査読原著・既存系統樹の再解析",
+      "b00_source_ids": [
+        "S-B00-019"
+      ],
+      "read_scope": "全文の該当箇所",
+      "locator": "出版社HTML: Abstract; Introductionの仮説と検定上の制約; Materials and methods全段落; Results全段落; Discussion全段落; Figs.2–6説明。大学公開PDFの内部頁: p.1要旨、pp.2–4仮説、p.5方法、pp.6–7結果、pp.8–10考察。PDF内部頁は雑誌の241–252頁表記と区別する。",
+      "verified_scope": "今回、出版社HTMLと大学公開PDFの抽出本文を実際に開いて照合した。B00の過去の閲覧履歴だけを引き継いだものではない。",
+      "limitations": "Supplementary Figs.S1–S2本体、解析入力・コード、図画像の全ラベルは未確認。解析の再実行、174末端とB00 TIDの全照合はしていない。",
+      "date_checked": "2026-11-21",
+      "access_history": [
+        {
+          "route": "web検索→出版社の公開HTML",
+          "result": "本文の該当節を閲覧成功",
+          "url": "https://zslpublications.onlinelibrary.wiley.com/doi/full/10.1111/jzo.13019"
+        },
+        {
+          "route": "web検索→Swansea大学の公開PDF",
+          "result": "検索サービスによるPDF本文の抽出閲覧に成功。別途試みたurllibによるローカル取得はHTTP403で失敗し、PDFファイルは保存していない。",
+          "url": "https://cronfa.swansea.ac.uk/Record/cronfa61016/Download/61016__25232__e9492415e710441d969c5bbc6319c9f5.pdf"
+        }
+      ],
+      "decision": "採用。系統樹そのものの独立検証と、多様化の速度を調べる再解析を区別する資料。"
+    }
+  ],
+  "claims": [
+    {
+      "key": "C-B01-150",
+      "q_ids": [
+        "Q03-01",
+        "Q03-05"
+      ],
+      "claim": "Giles & Arbuckle（2022）はTolleyら（2013）の系統樹を再利用した解析であり、新しい分子系統樹による独立した起源地の検証ではない。",
+      "source_keys": [
+        "S-B01-076"
+      ],
+      "source_locations": [
+        {
+          "source_key": "S-B01-076",
+          "locator": "Materials and methods第1–2段落、Fig.2説明。大学PDF p.5、p.3。"
+        }
+      ],
+      "conditions": {
+        "taxa": [
+          "Chamaeleonidae（原著の解析範囲）"
+        ],
+        "taxon_ids": [],
+        "n": "174末端。著者は当時の222種中174種・78%と表記。B01では末端単位を現行241種と一括対応させない。",
+        "sampling": "BAMMに渡したglobal sampling proportionは80%。本文の78%と同じ数値として転記しない。",
+        "sex_stage_environment": "系統樹の再解析。新規個体調査の雌雄・成長段階・飼育温度は非該当。"
+      },
+      "importance": "重要",
+      "importance_reason": "同じ基礎データを用いた後続研究を、独立した系統の証拠として重複計上しないため。",
+      "evidence_status": "裏付けあり",
+      "decision": "採用。2026年現在の採用種数や全種を含む系統樹という表現には使用しない。",
+      "date_checked": "2026-11-21"
+    },
+    {
+      "key": "C-B01-151",
+      "q_ids": [
+        "Q03-05",
+        "Q05-03"
+      ],
+      "claim": "Bradypodionの大部分で多様化が速いという結果が3手法で得られた。ただし、種分化率と純多様化率を区別し、変化の位置と確実性も方法ごとに示す。",
+      "source_keys": [
+        "S-B01-076"
+      ],
+      "source_locations": [
+        {
+          "source_key": "S-B01-076",
+          "locator": "Materials and methodsの3手法; Results; Figs.3–6説明。大学PDF pp.5–8。"
+        }
+      ],
+      "conditions": {
+        "taxa": [
+          "Bradypodion（原著の17末端）"
+        ],
+        "taxon_ids": [],
+        "n": "科全体の樹はC-B01-150を参照。MEDUSAの変化後の群は17末端中、B. damaranum、B. pumilum、B. cafferの3末端を除く。",
+        "method": "BAMMとClaDSでは種分化率、MEDUSAでは絶滅を差し引いた純多様化率を読む。異なる量を一つの効果量にまとめない。",
+        "uncertainty": "BAMMの最多シナリオは速度変化1回で事後確率0.53、次点の変化なしは0.43。3手法で同じ確実性の検定に合格したとは書かない。"
+      },
+      "importance": "重要",
+      "importance_reason": "一つの属で速い分化が推定されたことと、科全体で一様に速く分化したことを区別する。",
+      "evidence_status": "条件付き",
+      "decision": "採用。環境変化が原因だと実験的に確定した結果にはしない。",
+      "date_checked": "2026-11-21"
+    },
+    {
+      "key": "C-B01-152",
+      "q_ids": [
+        "Q03-05",
+        "Q05-03"
+      ],
+      "claim": "この解析では、マダガスカルへの移動や短尾／長尾という大きな形態区分の変化に対応する多様化の加速は支持されなかった。",
+      "source_keys": [
+        "S-B01-076"
+      ],
+      "source_locations": [
+        {
+          "source_key": "S-B01-076",
+          "locator": "Introductionの仮説直後の制約; Hypothesis 3; Results; DiscussionのMadagascarとecomorph段落。大学PDF pp.2、4、6–9。"
+        }
+      ],
+      "conditions": {
+        "taxa": [
+          "Chamaeleonidae（原著の解析範囲）"
+        ],
+        "taxon_ids": [],
+        "method": "樹上の速度変化の位置と仮説上の出来事を比較。",
+        "uncertainty": "各仮説の出来事が1〜3回しかなく、出来事と速度変化の正式な統計的関連検定はしていない。",
+        "scale": "短尾／長尾の二分。植生の構造に対応する細かな形態差の検定とは異なる。"
+      },
+      "importance": "重要",
+      "importance_reason": "島への移動、形態の適応、種数が増える速度を自動的に結びつける説明を避ける。",
+      "evidence_status": "条件付き",
+      "decision": "否定的結果として採用。海上移動自体やCH05の機能実験を否定する結果として扱わない。",
+      "date_checked": "2026-11-21"
+    }
+  ],
+  "editorial_impact": {
+    "overall": "既存の起源・移動の説明を撤回させる結果ではない。移動や形態変化から、持続的な種分化の加速を直接導かないという補足が必要。",
+    "Q03-01": "C-B01-150を樹の依存関係の注として加える。",
+    "Q03-05": "C-B01-151–021を多様化の速度という別の問いの補足に置く。Discussion末尾の東アフリカ起源説は著者自身の推測であり、新たな祖先地域解析の結果として採用しない。",
+    "Q05-03": "環境に似た形が対応することと、その形の変化で種数の増加が速まることを分ける。",
+    "numerical_policy": "174・222・17などは原著の解析・分類の数。B00の241種・12属を変更しない。"
+  },
+  "dependency_note": {
+    "source_keys": [
+      "S-B01-076",
+      "S-B01-065"
+    ],
+    "finding": "2024年分布予測のMethodsは、Toniniらの樹とGiles & Arbuckleの樹をtree.mergerで組み合わせたと明記する。Gilesの樹をそのまま新しい独立樹として使用した、という説明にはしない。",
+    "locator": "Mondanaro et al.（2024）Methods、ENphylo説明中のcomposite, informal supertree段落。References 34・51。",
+    "url": "https://link.springer.com/article/10.1038/s42003-024-06597-5",
+    "date_checked": "2026-11-21",
+    "limit": "今回、樹の接合処理そのものは再実行していない。"
+  },
+  "search_log": [
+    {
+      "key": "RT-GILES-L01",
+      "date": "2026-11-21",
+      "route": "B00の既存書誌を読み、出版社・著者所属機関を優先して探索",
+      "local_input": "/workspace/scratch/6b091d4109fb/b01_work/input/b00/odoleon_b00_20261120/sources.json#S-B00-019",
+      "search_engine": "system2_search_query",
+      "queries": [
+        "\"10.1111/jzo.13019\" Giles diversification dynamics chameleons"
+      ],
+      "result_refs": [
+        "turn402005325search0",
+        "turn402005325search1",
+        "turn402005325search12",
+        "turn402005325search2"
+      ],
+      "outcome": "出版社全文HTML、Swansea大学の公開PDFと書誌を発見。"
+    },
+    {
+      "key": "RT-GILES-L02",
+      "date": "2026-11-21",
+      "route": "一次資料の該当節を直接開き、要旨と方法・結果を区別して確認",
+      "opened_urls": [
+        "https://zslpublications.onlinelibrary.wiley.com/doi/full/10.1111/jzo.13019",
+        "https://cronfa.swansea.ac.uk/Record/cronfa61016",
+        "https://cronfa.swansea.ac.uk/Record/cronfa61016/Download/61016__25232__e9492415e710441d969c5bbc6319c9f5.pdf"
+      ],
+      "outcome": "S-B01-076のlocatorに示す該当節を閲覧成功。ローカルPDF取得だけは403で失敗。読めた本文を要旨のみの確認として扱わず、未取得の補足を読了とも扱わない。"
+    },
+    {
+      "key": "RT-GILES-L03",
+      "date": "2026-11-21",
+      "route": "出版社と所属大学に限定して書誌を再照合",
+      "search_engine": "system1_search_query",
+      "queries": [
+        "\"Diversification dynamics of chameleons\" \"2022\" \"Giles\" \"Arbuckle\""
+      ],
+      "domains": [
+        "zslpublications.onlinelibrary.wiley.com",
+        "cronfa.swansea.ac.uk",
+        "cronfa.swan.ac.uk"
+      ],
+      "result_refs": [
+        "turn648105829search0",
+        "turn648105829search1",
+        "turn648105829search3"
+      ],
+      "outcome": "著者、巻号頁、初回公開日を照合。"
+    },
+    {
+      "key": "RT-GILES-L04",
+      "date": "2026-11-21",
+      "route": "後続研究の依存関係と、本文で参照された未読原著候補を確認",
+      "find_calls": [
+        {
+          "url": "https://link.springer.com/article/10.1038/s42003-024-06597-5",
+          "pattern": "Giles",
+          "ref": "turn547648875view2"
+        },
+        {
+          "url": "https://zslpublications.onlinelibrary.wiley.com/doi/full/10.1111/jzo.13019",
+          "pattern": "Scantlebury, D.",
+          "ref": "turn547648875view0"
+        },
+        {
+          "url": "https://zslpublications.onlinelibrary.wiley.com/doi/full/10.1111/jzo.13019",
+          "pattern": "Weil, S.",
+          "ref": "turn547648875view1"
+        }
+      ],
+      "outcome": "2024年の合成樹への再利用を確認。Scantlebury・Weilは参照文献欄だけを確認し、追加探索はしていない。"
+    }
+  ],
+  "unresolved": [
+    {
+      "key": "U-B01-047",
+      "q_ids": [
+        "Q03-01",
+        "Q03-05",
+        "Q05-03"
+      ],
+      "subject": "Giles2022の補足・入力データと、現行分類への感度は未再検証",
+      "status": "確認待ち",
+      "source_keys": [
+        "S-B01-076"
+      ],
+      "work_done": "本文の方法・結果・考察と公表書誌を照合。Supplementary Figs.S1–S2、入力樹・コードは未取得・未実行。174末端のB00対応も未完。",
+      "next_action": "必要時に補足と解析入力を入手し、末端対応・未記載種・分類変更・系統の不確かさを含む再解析を検討する。未読候補はcandidate_sourcesを参照。",
+      "owner": "B19（統合後の追加検証候補）",
+      "blocking_scope": "2026年の全採用種に同じ速度・因果説明が成立するとの断定。本文の条件付き結果の紹介は妨げない。",
+      "checked_date": "2026-11-21"
+    }
+  ],
+  "candidate_sources": [
+    {
+      "authors": [
+        "D. P. Scantlebury"
+      ],
+      "year": 2013,
+      "title": "Diversification rates have declined in the Malagasy herpetofauna",
+      "publication": "Proceedings of the Royal Society B 280:20131109",
+      "doi": null,
+      "read_scope": "書誌",
+      "actual_access": "Giles2022の参照文献欄のみ。原著未読。",
+      "locator": "S-B01-076 References、Scantlebury（2013）。web ref turn547648875view0。",
+      "next_reason": "島内系統だけの減速をどう解釈したか、大陸の比較群を含めた2022年研究との違いを原著で比較する候補。",
+      "decision": "未読候補。今回の主張の直接根拠には加えない。",
+      "candidate_id": "P-B01-001",
+      "source_status": "親資料S-B01-076の参考文献で見つけた候補。原著未読・資料S番号は未割当て。"
+    },
+    {
+      "authors": [
+        "S.-S. Weil",
+        "L. Gallien",
+        "S. Lavergne",
+        "L. Börger",
+        "G. W. Hassler",
+        "M. P. J. Nicolaï",
+        "W. L. Allen"
+      ],
+      "year": 2022,
+      "title": "Chameleon biogeographic dispersal is associated with extreme life history strategies",
+      "publication": "Ecography（Giles2022の参照時はEarly View）, e06323",
+      "doi": null,
+      "read_scope": "書誌",
+      "actual_access": "Giles2022の参照文献欄のみ。原著未読。",
+      "locator": "S-B01-076 References、Weil et al.（2022）。web ref turn547648875view1。",
+      "next_reason": "海上移動と生活史の関係を、起源・形態・生活史の章をつなぐ候補として確認する。",
+      "decision": "未読候補。今回の主張の直接根拠には加えない。",
+      "candidate_id": "P-B01-002",
+      "source_status": "親資料S-B01-076の参考文献で見つけた候補。原著未読・資料S番号は未割当て。"
+    }
+  ]
+}

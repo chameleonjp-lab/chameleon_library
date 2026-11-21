@@ -1,0 +1,388 @@
+{
+  "scope": "CH03担当が直接読解または候補検出した記録。世界の全化石を網羅するものではない。",
+  "cutoff_date": "2026-11-20",
+  "records": [
+    {
+      "record_key": "FOS-B01-001",
+      "current_or_provisional_name": "Calumma benovskyi Čerňanský et al.,2020",
+      "historical_names": [
+        "Rhampholeonに近い可能性（Rieppel etal1992をS-B01-003が再検討）"
+      ],
+      "specimen_ids": [
+        "KNM-RU18340",
+        "field RU1916'87"
+      ],
+      "location": "R107,RusingaIsland,LakeVictoria,Kenya",
+      "age": "EarlyMiocene、約18Ma",
+      "age_basis": "補足§1：R107が2層境界を露出。付着母岩からHiwegi層最下部が有力。同層の既報地質年代約18Ma。全Rusinga17–20Maと区別。",
+      "identification_basis": "43形質の系統比較とμCT。頭骨、下顎、頸椎3個。新種診断の形質組合せ。",
+      "evidence": [
+        {
+          "source_key": "S-B01-003",
+          "locator": "Systematics/Diagnosis/Methods;Supplementary§1"
+        }
+      ],
+      "record_status": "カメレオン科・属への帰属を支持する研究あり",
+      "limitations": "1標本。性・段階未確定。属内の直近姉妹は解析で変わる。測年原著未読。",
+      "old_taxon_concept": null,
+      "extant_taxon_ids": [],
+      "count_in_b00_extant_241": false,
+      "date_checked": "2026-11-20",
+      "fossil_id": "FOS-B01-001"
+    },
+    {
+      "record_key": "FOS-B01-002",
+      "current_or_provisional_name": "Chamaeleo intermedius Hillenius,1978",
+      "historical_names": [],
+      "specimen_ids": [
+        "KNM-FT3833"
+      ],
+      "location": "FortTernan,Kenya",
+      "age": "約14Ma（原著の推定）",
+      "age_basis": "1968surfacefind。約14Maのlaharから風化した可能性。",
+      "identification_basis": "方解石と推定される天然の型の頭部・胴前部、形態比較。",
+      "evidence": [
+        {
+          "source_key": "S-B01-008",
+          "locator": "pp.9–14。年代・保存はpp.9–10、タイプ番号・採集年はp.11、祖先との比較はpp.13–14。"
+        }
+      ],
+      "record_status": "原記載全文の該当箇所を確認",
+      "limitations": "正確な採集層不明。43mmは保存長。現生群の直接祖先ではない。",
+      "old_taxon_concept": "Chamaeleo sensu1978は現行Chamaeleoより広い。",
+      "extant_taxon_ids": [],
+      "count_in_b00_extant_241": false,
+      "date_checked": "2026-11-20",
+      "fossil_id": "FOS-B01-002"
+    },
+    {
+      "record_key": "FOS-B01-003",
+      "current_or_provisional_name": "Chamaeleo andrusovi Čerňanský,2010",
+      "historical_names": [],
+      "specimen_ids": [],
+      "location": "Dolnice,CzechRepublic",
+      "age": "EarlyMiocene,Ottnangian,MN4",
+      "age_basis": "2010原著要旨の層序記載。",
+      "identification_basis": "頭骨片の形質組合せ、前頭・頭頂部の特徴などを要旨で確認。",
+      "evidence": [
+        {
+          "source_key": "S-B01-007",
+          "locator": "Abstract"
+        }
+      ],
+      "record_status": "要旨で原記載を確認・詳細保留",
+      "limitations": "完模式標本番号・全診断・全層序未読。KNM-RU18340はこの種の検証済み番号ではない。",
+      "old_taxon_concept": null,
+      "extant_taxon_ids": [],
+      "count_in_b00_extant_241": false,
+      "date_checked": "2026-11-20",
+      "fossil_id": "FOS-B01-003"
+    },
+    {
+      "record_key": "FOS-B01-004",
+      "current_or_provisional_name": "Chamaeleo caroliquarti Moody & Roček,1980（種診断の妥当性に疑義）",
+      "historical_names": [],
+      "specimen_ids": [],
+      "location": "CentralEurope/Czech資料",
+      "age": "LowerMiocene（再検討範囲）",
+      "age_basis": "2010要旨による。2002本文の26Maは現行値として採用しない。",
+      "identification_basis": "タイプ歯骨が2形態。固有診断形質の不足を2010要旨で確認。",
+      "evidence": [
+        {
+          "source_key": "S-B01-007",
+          "locator": "Abstract"
+        },
+        {
+          "source_key": "S-B01-021",
+          "locator": "未読原記載書誌"
+        }
+      ],
+      "record_status": "名前の診断妥当性を再検討中として扱う",
+      "limitations": "種名の疑義と科の化石の存在を区別。現生C.calyptratusなどとの類似を同種としない。",
+      "old_taxon_concept": null,
+      "extant_taxon_ids": [],
+      "count_in_b00_extant_241": false,
+      "date_checked": "2026-11-20",
+      "fossil_id": "FOS-B01-004"
+    },
+    {
+      "record_key": "FOS-B01-005",
+      "current_or_provisional_name": "Chamaeleo cf. andrusovi / Chamaeleonidae indet.",
+      "historical_names": [],
+      "specimen_ids": [],
+      "location": "Aliveri,Evia,Greece",
+      "age": "EarlyMiocene",
+      "age_basis": "2016原著の機関登録要旨。",
+      "identification_basis": "頭骨屋根と歯のある骨を異なる精度で帰属。",
+      "evidence": [
+        {
+          "source_key": "S-B01-019",
+          "locator": "Abstract"
+        }
+      ],
+      "record_status": "暫定同定",
+      "limitations": "cf.を消さない。原著図・標本表未読。",
+      "old_taxon_concept": null,
+      "extant_taxon_ids": [],
+      "count_in_b00_extant_241": false,
+      "date_checked": "2026-11-20",
+      "fossil_id": "FOS-B01-005"
+    },
+    {
+      "record_key": "FOS-B01-006",
+      "current_or_provisional_name": "Chamaeleonidae?（命名種なし）",
+      "historical_names": [],
+      "specimen_ids": [],
+      "location": "Haritalyangar,NorthIndia,NagriFormation(MiddleSiwaliks)",
+      "age": "LateMiocene,約9Ma",
+      "age_basis": "2016原著要旨。",
+      "identification_basis": "左鱗状骨片と頭頂骨後背側突起候補。非常に断片的。",
+      "evidence": [
+        {
+          "source_key": "S-B01-014",
+          "locator": "Abstract"
+        }
+      ],
+      "record_status": "科への帰属も暫定",
+      "limitations": "これをアジア起源の直接証拠とはしない。標本番号・n・全診断未読。",
+      "old_taxon_concept": null,
+      "extant_taxon_ids": [],
+      "count_in_b00_extant_241": false,
+      "date_checked": "2026-11-20",
+      "fossil_id": "FOS-B01-006"
+    },
+    {
+      "record_key": "FOS-B01-007",
+      "current_or_provisional_name": "Chamaeleonidae fossil fragments（複数形態候補）",
+      "historical_names": [],
+      "specimen_ids": [],
+      "location": "Langebaanweg EQuarry,VarswaterFormation,SouthAfrica",
+      "age": "EarlyPliocene",
+      "age_basis": "2015原著要旨。",
+      "identification_basis": "microCT・幾何学的形態比較。",
+      "evidence": [
+        {
+          "source_key": "S-B01-013",
+          "locator": "Abstract"
+        }
+      ],
+      "record_status": "科の断片研究・属配属は慎重",
+      "limitations": "Trioceros/Kinyongia等への形の近さをその属の確定記録に変えない。本文標本一覧未読。",
+      "old_taxon_concept": null,
+      "extant_taxon_ids": [],
+      "count_in_b00_extant_241": false,
+      "date_checked": "2026-11-20",
+      "fossil_id": "FOS-B01-007"
+    },
+    {
+      "record_key": "FOS-B01-008",
+      "current_or_provisional_name": "Yaksha perettii Daza et al.,2020（Albanerpetontidae、両生類）",
+      "historical_names": [
+        "stemchameleon candidate,Dazaetal2016"
+      ],
+      "specimen_ids": [
+        "JZC Bu154",
+        "GRS-Ref-060829（2020holotype,別標本）",
+        "GRS-Ref-27746（参照標本）"
+      ],
+      "location": "Kachinamber,HukaungValley,Myanmar",
+      "age": "MidCretaceous,earlyCenomanian,約99Ma",
+      "age_basis": "原研究が琥珀層のU–Pb年代先行研究を使用。測年原著未読。",
+      "identification_basis": "成体頭骨を含む新標本とCT比較、幼体の歯・頭骨・指・脊椎。",
+      "evidence": [
+        {
+          "source_key": "S-B01-004",
+          "locator": "旧Abstract"
+        },
+        {
+          "source_key": "S-B01-005",
+          "locator": "SystematicPalaeontology;SupplementaryS2,S3"
+        }
+      ],
+      "record_status": "カメレオン化石から除外",
+      "limitations": "JZCBu154は幼体副模式、GRS-Ref-060829は別成体完模式。舌装置の類似はカメレオンへの帰属を保証しない。",
+      "old_taxon_concept": null,
+      "extant_taxon_ids": [],
+      "count_in_b00_extant_241": false,
+      "date_checked": "2026-11-20",
+      "fossil_id": "FOS-B01-008"
+    },
+    {
+      "record_key": "FOS-B01-009",
+      "current_or_provisional_name": "Anqingosaurus brevicephalus Hou,1976（Squamata incertae sedis）",
+      "historical_names": [
+        "chamaeleonid/stemchamaeleonid候補扱い"
+      ],
+      "specimen_ids": [
+        "IVPP V4452"
+      ],
+      "location": "坑71001、Wangdawu付近、Huangpu,QianshanCounty,Anhui,China",
+      "age": "EarlyPaleocene,LowerMemberWanghudunFormation",
+      "age_basis": "2016原著Table1・Systematicsection",
+      "identification_basis": "CTで歯・頭骨関節等を検討し、冠群・幹系統ともカメレオンから除外。",
+      "evidence": [
+        {
+          "source_key": "S-B01-009",
+          "locator": "pp258–261;Table1"
+        }
+      ],
+      "record_status": "カメレオン化石から除外",
+      "limitations": "別の科への確定配属ではない。Hou1976原記載未読。",
+      "old_taxon_concept": null,
+      "extant_taxon_ids": [],
+      "count_in_b00_extant_241": false,
+      "date_checked": "2026-11-20",
+      "fossil_id": "FOS-B01-009"
+    },
+    {
+      "record_key": "FOS-B01-010",
+      "current_or_provisional_name": "Chamaeleo pfeili（再検討本文待ち）",
+      "historical_names": [],
+      "specimen_ids": [],
+      "location": "Rauscheröd,Niederbayern,Germany",
+      "age": "LowerMiocene（書誌）",
+      "age_basis": "1984原記載書誌。",
+      "identification_basis": "2011再検討を検出したが本文未入手。",
+      "evidence": [
+        {
+          "source_key": "S-B01-022",
+          "locator": "書誌候補"
+        },
+        {
+          "source_key": "S-B01-023",
+          "locator": "書誌候補"
+        }
+      ],
+      "record_status": "未読候補・本書確定表に不採用",
+      "limitations": "nomen dubiumという二次引用はあるが本担当は原結論本文未確認。",
+      "old_taxon_concept": null,
+      "extant_taxon_ids": [],
+      "count_in_b00_extant_241": false,
+      "date_checked": "2026-11-20",
+      "fossil_id": "FOS-B01-010"
+    },
+    {
+      "record_key": "FOS-B01-011",
+      "current_or_provisional_name": "Chamaeleo bavaricus / C.simplex / C.sulcodentatus / Palaeochamaeleo等（候補名）",
+      "historical_names": [],
+      "specimen_ids": [],
+      "location": "Europe等、未整理",
+      "age": "未確定",
+      "age_basis": "原記載検索未完了。",
+      "identification_basis": "該当原著未読。",
+      "evidence": [],
+      "record_status": "未調査候補",
+      "limitations": "存在・有効性・年代・現在帰属を確定する一覧ではない。",
+      "old_taxon_concept": null,
+      "extant_taxon_ids": [],
+      "count_in_b00_extant_241": false,
+      "date_checked": "2026-11-20",
+      "fossil_id": "FOS-B01-011"
+    },
+    {
+      "record_key": "FOS-B01-012",
+      "current_or_provisional_name": "Chamaeleonidae?（科への帰属が暫定、種未確定）",
+      "historical_names": [],
+      "specimen_ids": [],
+      "specimen_ids_status": "本文未取得のため不明",
+      "location": {
+        "locality": "Sabuncubeli",
+        "region": "western Anatolia",
+        "country": "Turkey"
+      },
+      "age": {
+        "epoch": "Early Miocene",
+        "reported_biozone": "MN3",
+        "numeric_age_ma": null
+      },
+      "age_basis": "原著要旨。数値年代への換算・測年原著は未確認。",
+      "material": "歯のある単離骨。産地ごとの骨種内訳・標本数不明。",
+      "identification_basis": "カメレオン科への暫定帰属。診断本文・図未読。",
+      "evidence": [
+        {
+          "source_key": "S-B01-075",
+          "locator": "Abstract"
+        }
+      ],
+      "record_status": "アジア中新世カメレオン候補・要旨確認",
+      "limitations": "種内/成長変異を除外できず、産地別の別種としない。",
+      "sex": "不明",
+      "life_stage": "不明",
+      "sample_size": "不明",
+      "extant_taxon_ids": [],
+      "count_in_b00_extant_241": false,
+      "date_checked": "2026-11-20",
+      "fossil_id": "FOS-B01-012"
+    },
+    {
+      "record_key": "FOS-B01-013",
+      "current_or_provisional_name": "Chamaeleonidae?（科への帰属が暫定、種未確定）",
+      "historical_names": [],
+      "specimen_ids": [],
+      "specimen_ids_status": "本文未取得のため不明",
+      "location": {
+        "locality": "Dededağ",
+        "region": "western Anatolia",
+        "country": "Turkey"
+      },
+      "age": {
+        "epoch": "Early Miocene",
+        "reported_biozone": "MN4",
+        "numeric_age_ma": null
+      },
+      "age_basis": "原著要旨。数値年代への換算・測年原著は未確認。",
+      "material": "歯のある単離骨。産地ごとの骨種内訳・標本数不明。",
+      "identification_basis": "カメレオン科への暫定帰属。診断本文・図未読。",
+      "evidence": [
+        {
+          "source_key": "S-B01-075",
+          "locator": "Abstract"
+        }
+      ],
+      "record_status": "アジア中新世カメレオン候補・要旨確認",
+      "limitations": "種内/成長変異を除外できず、産地別の別種としない。",
+      "sex": "不明",
+      "life_stage": "不明",
+      "sample_size": "不明",
+      "extant_taxon_ids": [],
+      "count_in_b00_extant_241": false,
+      "date_checked": "2026-11-20",
+      "fossil_id": "FOS-B01-013"
+    },
+    {
+      "record_key": "FOS-B01-014",
+      "current_or_provisional_name": "Chamaeleonidae?（科への帰属が暫定、種未確定）",
+      "historical_names": [],
+      "specimen_ids": [],
+      "specimen_ids_status": "本文未取得のため不明",
+      "location": {
+        "locality": "Paşalar",
+        "region": "northwestern Anatolia",
+        "country": "Turkey"
+      },
+      "age": {
+        "epoch": "Middle Miocene",
+        "reported_biozone": "MN5",
+        "numeric_age_ma": null
+      },
+      "age_basis": "原著要旨。数値年代への換算・測年原著は未確認。",
+      "material": "歯のある単離骨。産地ごとの骨種内訳・標本数不明。",
+      "identification_basis": "カメレオン科への暫定帰属。診断本文・図未読。",
+      "evidence": [
+        {
+          "source_key": "S-B01-075",
+          "locator": "Abstract"
+        }
+      ],
+      "record_status": "アジア中新世カメレオン候補・要旨確認",
+      "limitations": "種内/成長変異を除外できず、産地別の別種としない。",
+      "sex": "不明",
+      "life_stage": "不明",
+      "sample_size": "不明",
+      "extant_taxon_ids": [],
+      "count_in_b00_extant_241": false,
+      "date_checked": "2026-11-20",
+      "fossil_id": "FOS-B01-014"
+    }
+  ]
+}

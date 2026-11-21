@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "batch": "B00",
+  "scope": "歴史的な元成果の部分復旧。現行research/batchesの内容や研究判断を更新する資料ではない。",
+  "original_filename": "odoleon_B00_20261120.zip",
+  "source_zip_sha256": "9d012c9def8d895d40747d086e14c31974fe624600516e983e3fb880b33e5305",
+  "source_zip_bytes": 359928,
+  "source_dates_as_recorded": {
+    "research_date_jst": "2026-11-20",
+    "original_verification_at_jst": "2026-11-20T20:24:38.528526+09:00",
+    "package_timestamp": "元ZIPの全体生成日時は元成果内の独立した欄では確認できない。ZIP内部の更新日時を公開日時として扱わない。"
+  },
+  "obtained_for_audit_on": "2026-11-21",
+  "acquisition": "過去の調査成果として保管されていた元ZIPを取得し、過去のファイル別照合記録と比較した。",
+  "identity_evidence": [
+    {
+      "record": "B01元ZIP input-manifest.json",
+      "path": "b00_zip_sha256",
+      "matches": true
+    },
+    {
+      "record": "B01元ZIP input-manifest.json",
+      "path": "b00_zip_files",
+      "files_matched": 24
+    },
+    {
+      "record": "元ZIPと既存展開済み成果のバイト比較",
+      "files_matched": 24
+    }
+  ],
+  "baseline_repository": "https://github.com/chameleonjp-lab/chameleon_library",
+  "baseline_commit": "78bf621eb552798218d3da98fbc38748a27f6f5a",
+  "baseline_paths_changed": false,
+  "restoration": "manifest.jsonでrestored_byte_identicalのファイルだけをoriginal/へバイト単位で同一のままコピー。既存完全一致ファイルはmain側に残す。",
+  "public_archive_is_complete_original_bundle": false,
+  "private_or_third_party_files_omitted": [
+    "taxa.json",
+    "snapshots/checklist-family-facts.json",
+    "snapshots/family-query-facts.json",
+    "snapshots/species-page-fields-facts.json"
+  ],
+  "rights_decision_basis": [
+    "docs/research/00-research-plan.md §8（公開するもの・利用条件）",
+    "docs/research/03-evidence-templates.md §4/9（取得版・公開範囲・保存できない制約）",
+    "今回の原物内の内容・取得用URL・個人の保存識別子の点検"
+  ],
+  "notes": [
+    "原文の削除・伏字・書き直しで復旧したようには扱わない。除外は原ファイル単位で記録する。",
+    "過去の調査で使われた作業パスやWeb参照番号は歴史記録であり、現在の恒久リンクや利用権限を保証しない。",
+    "科学的な主張・採番・Q状態・U状態は変更しない。"
+  ]
+}

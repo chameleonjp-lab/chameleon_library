@@ -1,0 +1,3261 @@
+{
+  "metadata": {
+    "reviewer": "b01_diversity",
+    "task": "CH04＋root補足の敵対的レビュー",
+    "project_cutoff": "2026-11-20 JST",
+    "checked_date": "2026-11-20",
+    "frozen_at_utc": "2026-11-20T14:35:22.806291+00:00",
+    "snapshot_directory": "/workspace/scratch/6b091d4109fb/b01_work/review/initial",
+    "originals_edited": false,
+    "claims_expected": 61,
+    "claims_checked": 61,
+    "severity_meaning": {
+      "重大": "誤った種割当てや地図につながるため初稿本文の修正を優先",
+      "中": "数値・確かさ・閲覧範囲の修正または重要な原資料疑義",
+      "軽微": "結論を変えない書誌・表現・出典位置の整備"
+    },
+    "claim_status_counts": {
+      "編集判断として妥当": 4,
+      "原文の該当箇所を照合": 42,
+      "修正を要する": 6,
+      "未解決の保持が妥当": 2,
+      "原著の要旨・導入のみ照合": 1,
+      "原文の一部を照合": 1,
+      "原著の要旨のみ照合": 1,
+      "固定台帳の該当箇所を照合": 1,
+      "再集計で一致": 3
+    },
+    "caveat": "照合済みは明示した箇所だけを意味する。全原著・全補足・元標本・全座標の検証を意味しない。編集上妥当な規則と経験的事実を区別。"
+  },
+  "issues": [
+    {
+      "issue_id": "DR-I001",
+      "severity": "中",
+      "claim_ids": [
+        "C-B01-077",
+        "C-B01-128"
+      ],
+      "source_ids": [
+        "S-B01-072"
+      ],
+      "locator": "distribution/report.md Q04-04の最初の段落、regional-coding.json AFR",
+      "problem": "初稿本文の「アフリカ大陸133」は沿岸島を含む索引定義と一致しない。台帳の留保とroot本文は正しい。",
+      "correction": "「アフリカ大陸と沿岸島の記載をもつ種に133種」へ。自然分布種数や固有率と呼ばない。",
+      "evidence_access": [
+        {
+          "source_id": "S-B01-072",
+          "title": "odoleon B00 基礎・分類 成果一式 B00-v1.0",
+          "authors": [
+            "odoleonプロジェクト"
+          ],
+          "year": 2026,
+          "publication": "B00添付ZIP・GitHub PR#2",
+          "doi": null,
+          "checked_date": "2026-11-20",
+          "read_scope": "全文の該当箇所",
+          "locator": "B00固定taxa.json全241行の名前・T番号・元分布文、regional-coding.json全241行と9集合。",
+          "actual_access_urls": [],
+          "bibliographic_urls": [
+            "https://github.com/chameleonjp-lab/odoleon/pull/2",
+            "https://github.com/chameleonjp-lab/odoleon/tree/8033bb5f8c3056a0732b123055b3453fa7eda9d9/research/batches/B00"
+          ],
+          "local_files": [
+            "/workspace/scratch/6b091d4109fb/b01_work/input/b00/odoleon_b00_20261120/taxa.json",
+            "/workspace/scratch/6b091d4109fb/b01_work/review/initial/root/regional-coding.json"
+          ],
+          "review_limit": "固定表と編集索引の独立一致確認。B00の293資料や全産地を原著から再読したという意味ではない。"
+        }
+      ],
+      "action": "要修正",
+      "kind": "原稿・台帳",
+      "related_revisions": [
+        "R01"
+      ]
+    },
+    {
+      "issue_id": "DR-I002",
+      "severity": "重大",
+      "claim_ids": [
+        "C-B01-086",
+        "C-B01-087"
+      ],
+      "source_ids": [
+        "S-B01-046"
+      ],
+      "locator": "distribution/report.md Q04-05の表と直後、原著p.13とp.15",
+      "problem": "本文は6地域を一律に遺伝確認された現行種分布と読める。SorataのMA3の分類上の割当ては暫定である。台帳・事例表はすでに区別している。",
+      "correction": "MA2を基にした新種記載で、MA3は比較可能な雄標本1個体のため暫定と同じ段落・図の凡例で明記。1280–1638mも暫定Sorataを含む報告幅として示す。",
+      "evidence_access": [
+        {
+          "source_id": "S-B01-046",
+          "title": "Genome-scale molecular systematics of Madagascar’s occipital-lobed chameleons reveals polyphyly and mito-nuclear discordances",
+          "authors": [
+            "Vences, M.",
+            "Rothe, L.-D.",
+            "Glaw, F.",
+            "Scherz, M. D.",
+            "Gehring, P.-S.",
+            "Hawlitschek, O.",
+            "Kuhn, A.",
+            "Multzsch, M.",
+            "Petzold, A.",
+            "Preick, M.",
+            "Rakotoarimalala, F.",
+            "Raselimanana, A. P.",
+            "Ratsoavina, F. M.",
+            "Ruane, S.",
+            "Vieites, D. R.",
+            "Hofreiter, M.",
+            "Dufresnes, C."
+          ],
+          "year": 2026,
+          "publication": "Molecular Phylogenetics and Evolution 224: 108689. オンライン公表2026-07-10、号は2026年11月。",
+          "doi": "10.1016/j.ympev.2026.108689",
+          "checked_date": "2026-11-20",
+          "read_scope": "全文の該当箇所",
+          "locator": "p.13 MA2記載とSorataMA3暫定、pp.14–15新種記載、p.15分布と亜成体。",
+          "actual_access_urls": [
+            "https://www.mvences.de/p/p1/Vences_A597.pdf"
+          ],
+          "bibliographic_urls": [
+            "https://doi.org/10.1016/j.ympev.2026.108689",
+            "https://researchprofiles.ku.dk/en/publications/genome-scale-molecular-systematics-of-madagascars-occipital-lobed/",
+            "https://pubmed.ncbi.nlm.nih.gov/42431244/",
+            "https://researchprofiles.ku.dk/files/563850706/1-s2.0-S1055790326001594-main.pdf",
+            "https://www.sciencedirect.com/science/article/pii/S1055790326001594",
+            "https://www.mvences.de/p/p1/Vences_A597.pdf"
+          ],
+          "local_files": [
+            "/workspace/scratch/6b091d4109fb/b01_work/research/distribution/_cache/vences2026.txt",
+            "/workspace/scratch/6b091d4109fb/b01_work/research/distribution/_cache/vences2026.pdf"
+          ],
+          "review_limit": "全補足・全地理標本の再同定なし。分布の6地域と高度幅には暫定MA3が含まれる。"
+        }
+      ],
+      "action": "要修正",
+      "kind": "原稿・台帳",
+      "related_revisions": [
+        "R02"
+      ]
+    },
+    {
+      "issue_id": "DR-I003",
+      "severity": "中",
+      "claim_ids": [
+        "C-B01-050"
+      ],
+      "source_ids": [
+        "S-B01-027"
+      ],
+      "locator": "distribution/report.md Q04-01、S-B01-027、C-B01-050、D-B01-010、原著pp.12–14/17–18",
+      "problem": "本文「S-B01-027本文未確認」が更新済み台帳と不一致。さらに方法の1951–2017年・18標本に対し、Appendix Table S1のCAM15は2018年、Resultsの群別5+2+10=17と表の18行にも差がある。",
+      "correction": "R03の本文追加を採用。台帳・D-B01-010には方法が1951–2017、Appendixに2018を含み、最終年・群別数が不一致と記す。Appendix群別の11を本文10の訂正値として決めつけず比率を作らない。",
+      "evidence_access": [
+        {
+          "source_id": "S-B01-027",
+          "title": "Multiple origins of the common chameleon in southern Italy",
+          "authors": [
+            "Basso, Roberto",
+            "Vannuccini, Maria Luisa",
+            "Nerva, Luca",
+            "Mazza, Giuseppe",
+            "Seno, Matteo",
+            "Mori, Emiliano"
+          ],
+          "year": 2019,
+          "publication": "Herpetozoa 32:11–19; 2019-05-13",
+          "doi": "10.3897/herpetozoa.32.e35611",
+          "checked_date": "2026-11-20",
+          "read_scope": "全文の該当箇所",
+          "locator": "pp.12–15 Methods/Results/Discussion、pp.17–18 Appendix1 Table S1全18標本行。",
+          "actual_access_urls": [],
+          "bibliographic_urls": [
+            "https://herpetozoa.pensoft.net/article/35611/",
+            "https://www.zobodat.at/pdf/HER_32_0011-0019.pdf",
+            "https://zenodo.org/records/3066534"
+          ],
+          "local_files": [
+            "/workspace/scratch/6b091d4109fb/b01_work/research/distribution/_cache/basso2019.txt"
+          ],
+          "review_limit": "群別数・最終標本年に原著内不一致がある。どちらが正しいか著者へ照会していない。"
+        }
+      ],
+      "action": "要修正",
+      "kind": "原稿・台帳",
+      "related_revisions": [
+        "R03"
+      ]
+    },
+    {
+      "issue_id": "DR-I004",
+      "severity": "中",
+      "claim_ids": [
+        "C-B01-056"
+      ],
+      "source_ids": [
+        "S-B01-032"
+      ],
+      "locator": "distribution/report.md Réunion段落、S-B01-032年版、D-B01-017 evidence_period、原PDF冒頭/末尾",
+      "problem": "未読の別歴史資料による複数回導入説が本文へ入っている。行政資料の「現在」も2026の現況に見えうる。今回末尾で2021-01-04版を新確認。",
+      "correction": "未検証の複数回導入説を削除。「2021年版のDEAL資料は」と帰属し、1830年ごろの推測を保持。S-B01-032のyear=2021、version_date=2021-01-04を追加。",
+      "evidence_access": [
+        {
+          "source_id": "S-B01-032",
+          "title": "Protocole technique de sauvetage des caméléons Furcifer pardalis présents sur une emprise de travaux, et son inscription dans la procédure de dérogation à la protection stricte de cette espèce",
+          "authors": [
+            "Direction de l’Environnement, de l’Aménagement et du Logement de La Réunion"
+          ],
+          "year": null,
+          "publication": "DEAL Réunion; 行政技術文書（本文年未確認）",
+          "doi": null,
+          "checked_date": "2026-11-20",
+          "read_scope": "全文の該当箇所",
+          "locator": "冒頭の原産・導入・島内分布、末尾Version DEAL Réunion du 04/01/2021。",
+          "actual_access_urls": [
+            "https://www.reunion.gouv.fr/contenu/telechargement/28018/210135/file/annexe02__deal_protocole_cameleon.pdf"
+          ],
+          "bibliographic_urls": [
+            "https://www.reunion.gouv.fr/contenu/telechargement/28018/210135/file/annexe02__deal_protocole_cameleon.pdf"
+          ],
+          "local_files": [],
+          "review_limit": "検索ref経由で原PDFテキスト全87行を閲覧。記述時点は2021-01-04版。2026の実態調査や1830年の原記録を確認したわけではない。",
+          "new_bibliographic_information": {
+            "year": 2021,
+            "version_date": "2021-01-04",
+            "version_date_basis": "末尾Version DEAL Réunion du 04/01/2021",
+            "historical_date_qualifier": "Sans doute / vers 1830"
+          }
+        }
+      ],
+      "action": "要修正",
+      "kind": "原稿・台帳",
+      "related_revisions": [
+        "R04"
+      ]
+    },
+    {
+      "issue_id": "DR-I005",
+      "severity": "中",
+      "claim_ids": [
+        "C-B01-066"
+      ],
+      "source_ids": [
+        "S-B01-038"
+      ],
+      "locator": "report Q04-03、S-B01-038 verified_scope、C-B01-066 claim、原著Results: Divergence times",
+      "problem": "0.22–1.84Maは3分岐それぞれの95%区間をまとめた外側の範囲で、単一分岐の95%区間ではない。現文だと一つの区間と誤解しうる。",
+      "correction": "本文は「推定された分岐は約93万〜59万年前で、各分岐の95%区間は広く重なる」。台帳はDawida–Mbololo 0.59（結果本文約0.6）[0.22,1.21]、Kasigau対D+M 0.76[0.32,1.53]、Sagalla対他0.93[0.41,1.84]Maと分ける。ND2全146、年代解析抽出19+17+15+4=55も区別。",
+      "evidence_access": [
+        {
+          "source_id": "S-B01-038",
+          "title": "Sequential Fragmentation of Pleistocene Forests in an East Africa Biodiversity Hotspot: Chameleons as a Model to Track Forest History",
+          "authors": [
+            "Measey, G. John",
+            "Tolley, Krystal A."
+          ],
+          "year": 2011,
+          "publication": "PLoS ONE 6(10):e26606; 2011-10-28",
+          "doi": "10.1371/journal.pone.0026606",
+          "checked_date": "2026-11-20",
+          "read_scope": "全文の該当箇所",
+          "locator": "Sampling / DNA isolation and sequencing / Divergence times / Discussion。3分岐の区間、ND2全146と年代抽出55の区別、根株移動の仮説。",
+          "actual_access_urls": [
+            "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026606"
+          ],
+          "bibliographic_urls": [
+            "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026606"
+          ],
+          "local_files": [],
+          "review_limit": "年代モデルの再実行なし。0.22–1.84Maは3分岐の区間の外側をまとめた幅であり単一区間ではない。"
+        }
+      ],
+      "action": "要修正",
+      "kind": "原稿・台帳",
+      "related_revisions": []
+    },
+    {
+      "issue_id": "DR-I006",
+      "severity": "中",
+      "claim_ids": [
+        "C-B01-081",
+        "C-B01-082"
+      ],
+      "source_ids": [
+        "S-B01-044"
+      ],
+      "locator": "distribution/report.md Q04-05冒頭の引用範囲",
+      "problem": "初稿の包括的な§§3.3–3.5表示は担当が申告した実読範囲より広い。",
+      "correction": "R06どおり実読節に限定。今回も列挙節のみ再照合。全章読了としない。",
+      "evidence_access": [
+        {
+          "source_id": "S-B01-044",
+          "title": "Georeferencing Best Practices",
+          "authors": [
+            "Chapman, Arthur D.",
+            "Wieczorek, John R."
+          ],
+          "year": 2020,
+          "publication": "Copenhagen: GBIF Secretariat; 動的HTMLの改訂情報は2025年更新を含む",
+          "doi": "10.15468/doc-gg7h-s853",
+          "checked_date": "2026-11-20",
+          "read_scope": "全文の該当箇所",
+          "locator": "§1.6、§§2.13–2.14・2.17、Using Date Constraints、§3.3.2、§6.3.1、Colophon。",
+          "actual_access_urls": [
+            "https://doi.org/10.15468/doc-gg7h-s853",
+            "https://docs.gbif.org/georeferencing-best-practices/1.0/en/"
+          ],
+          "bibliographic_urls": [
+            "https://doi.org/10.15468/doc-gg7h-s853",
+            "https://docs.gbif.org/georeferencing-best-practices/1.0/en/"
+          ],
+          "local_files": [
+            "/workspace/scratch/6b091d4109fb/b01_work/review/_cache/gbif.html"
+          ],
+          "review_limit": "列挙した節を再読。全章・全地理処理を検証したわけではない。見出しv1.1.2/日付未記入と管理欄v1.2.1/2025-07-10の相違を確認。"
+        }
+      ],
+      "action": "要修正",
+      "kind": "原稿・台帳",
+      "related_revisions": [
+        "R06"
+      ]
+    },
+    {
+      "issue_id": "DR-I007",
+      "severity": "中",
+      "claim_ids": [
+        "C-B01-129",
+        "C-B01-131"
+      ],
+      "source_ids": [
+        "S-B01-065",
+        "S-B01-066"
+      ],
+      "locator": "Methods: Species distribution models、Data3 mild/severe A53/I53/K53・A54/I54/K54",
+      "problem": "Data3は両シートともF.angeli=11記録/ESM、F.antimena=24記録/ENphylo。Methodsの<15=ENphylo、15–30=ESMと、そのI列を使う限り単純対応しない。原稿の原表転記・25/15/16集計は正しい。",
+      "correction": "表値を交換しない。「I列がモデル選択と同じ処理段階のnか未確認で、2行が閾値と不一致」という未解決を追加。根拠が得られるまでnから各種の手法を独自再割当てしない。",
+      "evidence_access": [
+        {
+          "source_id": "S-B01-065",
+          "title": "Modelling reveals the effect of climate and land use change on Madagascar’s chameleons fauna",
+          "authors": [
+            "Alessandro Mondanaro",
+            "Mirko Di Febbraro",
+            "Silvia Castiglione",
+            "Arianna Morena Belfiore",
+            "Giorgia Girardi",
+            "Marina Melchionna",
+            "Carmela Serio",
+            "Antonella Esposito",
+            "Pasquale Raia"
+          ],
+          "year": 2024,
+          "publication": "Communications Biology 7:889",
+          "doi": "10.1038/s42003-024-06597-5",
+          "checked_date": "2026-11-20",
+          "read_scope": "全文の該当箇所",
+          "locator": "Results、Discussion、Methodsの全モデル設計・観察の除外と件数・疑似在地点。",
+          "actual_access_urls": [
+            "https://link.springer.com/article/10.1038/s42003-024-06597-5",
+            "https://iris.unina.it/retrieve/eecbd945-5b55-411b-bfda-bffec9f94072/s42003-024-06597-5.pdf"
+          ],
+          "bibliographic_urls": [
+            "https://link.springer.com/article/10.1038/s42003-024-06597-5",
+            "https://iris.unina.it/retrieve/eecbd945-5b55-411b-bfda-bffec9f94072/s42003-024-06597-5.pdf"
+          ],
+          "local_files": [],
+          "review_limit": "Rコード・生データのモデル再実行なし。地図総数とモデル閾値に原著内の疑義を別記。"
+        },
+        {
+          "source_id": "S-B01-066",
+          "title": "Supplementary Data 1–3 for Modelling reveals the effect of climate and land use change on Madagascar’s chameleons fauna",
+          "authors": [
+            "Alessandro Mondanaro",
+            "Mirko Di Febbraro",
+            "Silvia Castiglione",
+            "Arianna Morena Belfiore",
+            "Giorgia Girardi",
+            "Marina Melchionna",
+            "Carmela Serio",
+            "Antonella Esposito",
+            "Pasquale Raia"
+          ],
+          "year": 2024,
+          "publication": "Communications Biology 7:889 supplementary files",
+          "doi": null,
+          "checked_date": "2026-11-20",
+          "read_scope": "全文の該当箇所",
+          "locator": "Data1 Newick全末端名、Data2 occurrences全6915行の名称・basisOfRecord、Data3 mild/severe各56行A/I/K。",
+          "actual_access_urls": [],
+          "bibliographic_urls": [
+            "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06597-5/MediaObjects/42003_2024_6597_MOESM4_ESM.txt",
+            "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06597-5/MediaObjects/42003_2024_6597_MOESM5_ESM.xlsx",
+            "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06597-5/MediaObjects/42003_2024_6597_MOESM6_ESM.xlsx"
+          ],
+          "local_files": [
+            "/workspace/scratch/6b091d4109fb/b01_work/raw/42003_2024_6597_MOESM4_ESM.txt",
+            "/workspace/scratch/6b091d4109fb/b01_work/raw/42003_2024_6597_MOESM5_ESM.xlsx",
+            "/workspace/scratch/6b091d4109fb/b01_work/raw/42003_2024_6597_MOESM6_ESM.xlsx"
+          ],
+          "review_limit": "rawを標準XML読取で独立再集計。座標・同定の全行検証や予測数値の再計算ではない。元ファイルは変更していない。"
+        }
+      ],
+      "action": "未解決へ追加、数値転記は維持",
+      "kind": "原資料内の疑義",
+      "related_revisions": []
+    },
+    {
+      "issue_id": "DR-I008",
+      "severity": "軽微",
+      "claim_ids": [
+        "C-B01-129"
+      ],
+      "source_ids": [
+        "S-B01-065"
+      ],
+      "locator": "Results第2段落",
+      "problem": "原著は45maps×56speciesを1620とするが、算術上は2520である。原稿は1620を採用しておらず、原稿の134/6915/56を損なう指摘ではない。",
+      "correction": "地図総数は採用せず原資料内の疑義に保存。誤植の位置や実際の生成枚数をこちらで断定しない。",
+      "evidence_access": [
+        {
+          "source_id": "S-B01-065",
+          "title": "Modelling reveals the effect of climate and land use change on Madagascar’s chameleons fauna",
+          "authors": [
+            "Alessandro Mondanaro",
+            "Mirko Di Febbraro",
+            "Silvia Castiglione",
+            "Arianna Morena Belfiore",
+            "Giorgia Girardi",
+            "Marina Melchionna",
+            "Carmela Serio",
+            "Antonella Esposito",
+            "Pasquale Raia"
+          ],
+          "year": 2024,
+          "publication": "Communications Biology 7:889",
+          "doi": "10.1038/s42003-024-06597-5",
+          "checked_date": "2026-11-20",
+          "read_scope": "全文の該当箇所",
+          "locator": "Results、Discussion、Methodsの全モデル設計・観察の除外と件数・疑似在地点。",
+          "actual_access_urls": [
+            "https://link.springer.com/article/10.1038/s42003-024-06597-5",
+            "https://iris.unina.it/retrieve/eecbd945-5b55-411b-bfda-bffec9f94072/s42003-024-06597-5.pdf"
+          ],
+          "bibliographic_urls": [
+            "https://link.springer.com/article/10.1038/s42003-024-06597-5",
+            "https://iris.unina.it/retrieve/eecbd945-5b55-411b-bfda-bffec9f94072/s42003-024-06597-5.pdf"
+          ],
+          "local_files": [],
+          "review_limit": "Rコード・生データのモデル再実行なし。地図総数とモデル閾値に原著内の疑義を別記。"
+        }
+      ],
+      "action": "未解決へ追加、本文の件数は維持",
+      "kind": "原資料内の疑義",
+      "related_revisions": []
+    },
+    {
+      "issue_id": "DR-I009",
+      "severity": "軽微",
+      "claim_ids": [
+        "C-B01-046"
+      ],
+      "source_ids": [
+        "S-B01-029"
+      ],
+      "locator": "source access情報と本文のFlorida段落",
+      "problem": "初稿のHTML直接open失敗は事実だが、今回PDF版を取得できた。PDFは8記録/3繁殖定着を明確に2022年時点とする。",
+      "correction": "PDF URLとp.1の閲覧を追記し、「2022年時点」を明記。2025レビュー版を2025/2026年の新規センサスとして扱わない。",
+      "evidence_access": [
+        {
+          "source_id": "S-B01-029",
+          "title": "Florida’s Nonnative Herpetofauna: Veiled Chameleon (Chamaeleo calyptratus), Oustalet’s Chameleon (Furcifer oustaleti), and Panther Chameleon (Furcifer pardalis)",
+          "authors": [
+            "Maddox, M.",
+            "Beloyan, K.",
+            "Claunch, N. M.",
+            "Johnson, S. A."
+          ],
+          "year": 2022,
+          "publication": "EDIS 2022(6), WEC456/UW501; published 2022-12-14; reviewed 2025-12-15",
+          "doi": "10.32473/edis-uw501-2022",
+          "checked_date": "2026-11-20",
+          "read_scope": "全文の該当箇所",
+          "locator": "公開PDF p.1 Introductionのas of 2022と8種/3種、Aboutの原刊行日と2025-12-15 review。",
+          "actual_access_urls": [
+            "https://edis.ifas.ufl.edu/publication/UW501/pdf",
+            "https://ask.ifas.ufl.edu/publication/UW501/about"
+          ],
+          "bibliographic_urls": [
+            "https://ask.ifas.ufl.edu/publication/UW501",
+            "https://ask.ifas.ufl.edu/publication/UW501/about",
+            "https://doi.org/10.32473/edis-uw501-2022"
+          ],
+          "local_files": [],
+          "review_limit": "原サイトHTMLのredirect loopに対しPDF経路で前進。7頁全体の通読とはしない。2025レビューを2025の全州調査と読み替えない。"
+        }
+      ],
+      "action": "読書履歴更新・年の明記",
+      "kind": "原稿・台帳",
+      "related_revisions": []
+    },
+    {
+      "issue_id": "DR-I010",
+      "severity": "軽微",
+      "claim_ids": [
+        "C-B01-073"
+      ],
+      "source_ids": [
+        "S-B01-042"
+      ],
+      "locator": "C-B01-073 evidence.locator、原著p.451 Abstractとpp.452–455",
+      "problem": "ミトコンドリア・マーカーの感度の留保は要旨に明記されるが、現locatorsはpp.453–455だけ。主張自体は支持される。",
+      "correction": "locatorsにp.451 Abstractとp.452 Methodsを追加し、時間差はDiscussion、マーカー感度はAbstractへ対応させる。",
+      "evidence_access": [
+        {
+          "source_id": "S-B01-042",
+          "title": "Clinging to survival: Critically Endangered Chapman’s pygmy chameleon Rhampholeon chapmanorum persists in shrinking forest patches",
+          "authors": [
+            "Tolley, Krystal A.",
+            "Tilbury, Colin R.",
+            "da Silva, Jessica M.",
+            "Brown, Gary",
+            "Chapeta, Yankho",
+            "Anderson, Christopher V."
+          ],
+          "year": 2022,
+          "publication": "Oryx 56(3):451–456; first online 2021-08-03",
+          "doi": "10.1017/S0030605320000952",
+          "checked_date": "2026-11-20",
+          "read_scope": "全文の該当箇所",
+          "locator": "p.451 Abstract/Introduction、pp.452–455 Methods/Results/Discussion、出版社の初公開日と巻号。",
+          "actual_access_urls": [
+            "https://www.cambridge.org/core/journals/oryx/article/clinging-to-survival-critically-endangered-chapmans-pygmy-chameleon-rhampholeon-chapmanorum-persists-in-shrinking-forest-patches/29F333043481BA6F54A7DEA029EDDD8A"
+          ],
+          "bibliographic_urls": [
+            "https://doi.org/10.1017/S0030605320000952"
+          ],
+          "local_files": [
+            "/workspace/scratch/6b091d4109fb/b01_work/research/distribution/_cache/chapman2021.txt"
+          ],
+          "review_limit": "単一ミトコンドリア領域の感度への留保はAbstract。野外日2016-03-13〜16、1998移植37、2016移植先21+11を確認。元の移植報告は未独立再読。"
+        }
+      ],
+      "action": "出典位置を補足",
+      "kind": "原稿・台帳",
+      "related_revisions": []
+    },
+    {
+      "issue_id": "DR-I011",
+      "severity": "軽微",
+      "claim_ids": [
+        "C-B01-088"
+      ],
+      "source_ids": [
+        "S-B01-046"
+      ],
+      "locator": "distribution/report.md、D-B01-027の幼若という表現、原著p.15",
+      "problem": "原著はsubadultであり、広い意味の幼若という訳は誤りとまではいえないが、juvenileと同じ段階に集計される余地がある。",
+      "correction": "「亜成体1個体（原文subadult）、遺伝未確認」に揃える。採集日2025-03-27と標本番号は保持。",
+      "evidence_access": [
+        {
+          "source_id": "S-B01-046",
+          "title": "Genome-scale molecular systematics of Madagascar’s occipital-lobed chameleons reveals polyphyly and mito-nuclear discordances",
+          "authors": [
+            "Vences, M.",
+            "Rothe, L.-D.",
+            "Glaw, F.",
+            "Scherz, M. D.",
+            "Gehring, P.-S.",
+            "Hawlitschek, O.",
+            "Kuhn, A.",
+            "Multzsch, M.",
+            "Petzold, A.",
+            "Preick, M.",
+            "Rakotoarimalala, F.",
+            "Raselimanana, A. P.",
+            "Ratsoavina, F. M.",
+            "Ruane, S.",
+            "Vieites, D. R.",
+            "Hofreiter, M.",
+            "Dufresnes, C."
+          ],
+          "year": 2026,
+          "publication": "Molecular Phylogenetics and Evolution 224: 108689. オンライン公表2026-07-10、号は2026年11月。",
+          "doi": "10.1016/j.ympev.2026.108689",
+          "checked_date": "2026-11-20",
+          "read_scope": "全文の該当箇所",
+          "locator": "p.13 MA2記載とSorataMA3暫定、pp.14–15新種記載、p.15分布と亜成体。",
+          "actual_access_urls": [
+            "https://www.mvences.de/p/p1/Vences_A597.pdf"
+          ],
+          "bibliographic_urls": [
+            "https://doi.org/10.1016/j.ympev.2026.108689",
+            "https://researchprofiles.ku.dk/en/publications/genome-scale-molecular-systematics-of-madagascars-occipital-lobed/",
+            "https://pubmed.ncbi.nlm.nih.gov/42431244/",
+            "https://researchprofiles.ku.dk/files/563850706/1-s2.0-S1055790326001594-main.pdf",
+            "https://www.sciencedirect.com/science/article/pii/S1055790326001594",
+            "https://www.mvences.de/p/p1/Vences_A597.pdf"
+          ],
+          "local_files": [
+            "/workspace/scratch/6b091d4109fb/b01_work/research/distribution/_cache/vences2026.txt",
+            "/workspace/scratch/6b091d4109fb/b01_work/research/distribution/_cache/vences2026.pdf"
+          ],
+          "review_limit": "全補足・全地理標本の再同定なし。分布の6地域と高度幅には暫定MA3が含まれる。"
+        }
+      ],
+      "action": "用語を揃える",
+      "kind": "原稿・台帳",
+      "related_revisions": []
+    }
+  ],
+  "revision_notes_review": [
+    {
+      "revision_id": "R01",
+      "decision": "採用",
+      "reason": "独立集計とB00原分布文の一致を確認。133は沿岸島込み。",
+      "source_ids": [
+        "S-B01-072"
+      ],
+      "locator": "regional-coding.json全241行・AFR集合",
+      "instruction": "本文の大陸を大陸と沿岸島へ。DR-I001参照。"
+    },
+    {
+      "revision_id": "R02",
+      "decision": "採用",
+      "reason": "p.13がMA3暫定を明記。p.15の6地域だけでは条件を失う。",
+      "source_ids": [
+        "S-B01-046"
+      ],
+      "locator": "pp.13–15",
+      "instruction": "表・段落・図仕様へ暫定性を同時反映。DR-I002参照。"
+    },
+    {
+      "revision_id": "R03",
+      "decision": "修正して採用",
+      "reason": "全文該当箇所は確認できたが、Appendixの2018年を含む追加不一致がある。",
+      "source_ids": [
+        "S-B01-027"
+      ],
+      "locator": "pp.12–15、17–18 Table S1",
+      "instruction": "追加文案は採用し、年代・nの不一致を台帳と事例に補う。DR-I003参照。"
+    },
+    {
+      "revision_id": "R04",
+      "decision": "修正して採用",
+      "reason": "未検証の別導入史は削除が妥当。行政資料を2021-01-04版と今回確定できた。",
+      "source_ids": [
+        "S-B01-032"
+      ],
+      "locator": "冒頭と末尾Version",
+      "instruction": "削除案を採用し、資料年・版日を追加。DR-I004参照。"
+    },
+    {
+      "revision_id": "R05",
+      "decision": "採用",
+      "reason": "4地点それぞれの判断が原文pp.460–461と一致する。",
+      "source_ids": [
+        "S-B01-045"
+      ],
+      "locator": "Distribution of C.gallus complex",
+      "instruction": "異なる確信度を保った1段落を追加。Andapaを確定誤りとしない。"
+    },
+    {
+      "revision_id": "R06",
+      "decision": "採用",
+      "reason": "申告読書範囲に合わせることが正確。実際の列挙節も今回照合した。",
+      "source_ids": [
+        "S-B01-044"
+      ],
+      "locator": "該当節のみ",
+      "instruction": "包括的な節範囲を置換。DR-I006参照。"
+    },
+    {
+      "revision_id": "R07",
+      "decision": "採用",
+      "reason": "内群31/新規18/外群2/形態46は解析の母集団が異なる。CH05原文確認とも一致。",
+      "source_ids": [
+        "S-B01-041"
+      ],
+      "locator": "Phylogenetic Dataset / Morphology",
+      "instruction": "本文に入れるなら解析名を伴う。全46を遺伝nへ変えない。"
+    },
+    {
+      "revision_id": "R08",
+      "decision": "採用",
+      "reason": "出版社の初公開日2021-08-03と原PDFの2022,56(3),451–456を確認。",
+      "source_ids": [
+        "S-B01-042"
+      ],
+      "locator": "出版社書誌、原PDFヘッダ/フッタ",
+      "instruction": "正式巻号年2022、初公開日を併記し一論文として数える。"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim_id": "C-B01-043",
+      "claim": "由来（自然／人為／不明）と存続状態（単発／繁殖示唆／定着／不明）を別欄に保存する。",
+      "check_result": "編集判断として妥当",
+      "assessment": "由来と存続の二軸は2013Floridaの未確定例とMikundi移植例を無理なく分ける。新しい生物学的事実ではなく編集規則として維持。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-030",
+          "claim_locator": "pp.206–207",
+          "review_access_id": "S-B01-030",
+          "review_scope": "全文の該当箇所"
+        },
+        {
+          "source_id": "S-B01-042",
+          "claim_locator": "pp.451–453",
+          "review_access_id": "S-B01-042",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-044",
+      "claim": "Hawaiʻi州公式ページはT. jacksoniiをHawaiʻi/Maui/Oʻahuで定着、Kauaʻi/Lānaʻiで未定着として区別する。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "公式Distributionで3島定着と2島未定着を確認。記載のない島を不在としない留保が妥当。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-028",
+          "claim_locator": "Distribution",
+          "review_access_id": "S-B01-028",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-045",
+      "claim": "2013年Florida報告のF. pardalis6個体は繁殖開始の可能性を示すが、著者は放逐との区別や定着を確定していない。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "pp.206–207の放逐群/incipient populationの代案を保持できている。6は少なくとも6の記録で住民情報も含む。定着開始年へ変換しない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-030",
+          "claim_locator": "pp.206–207、最後の段落",
+          "review_access_id": "S-B01-030",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-046",
+      "claim": "Fieldsend2021はF. pardalisを定着種として扱い、UF2022はFloridaの記録8種のうち3種の繁殖定着を整理する。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "Fieldsendの定着は導入部の既存知見。UF PDF p.1のas of 2022を新確認。2025はレビュー日である。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-031",
+          "claim_locator": "pp.257–258 Introduction",
+          "review_access_id": "S-B01-031",
+          "review_scope": "全文の該当箇所"
+        },
+        {
+          "source_id": "S-B01-029",
+          "claim_locator": "冒頭、Florida Range and Habitats",
+          "review_access_id": "S-B01-029",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [
+        "DR-I009"
+      ],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-047",
+      "claim": "Fieldsend2021の独自比較は成体雄20個体の色の写真であり、Florida個体の全由来を遺伝的に確定した研究ではない。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "20成体雄の写真、6郡、Table1の内訳5/13/2を確認。7郡全部の繁殖や全系統のDNA同定という読み替えを防いでいる。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-031",
+          "claim_locator": "pp.258–260、方法と色の分類",
+          "review_access_id": "S-B01-031",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-048",
+      "claim": "IberiaのC. chamaeleonには二つの北アフリカ系統に近い起源が示唆されるが、Paulo2002は最近の自然移入と複数年代の人為移入を区別できない。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "37個体・単一16S・未採集地・3代案をpp.5–6で確認。人為移入を有力とする著者判断と排除不能の代案の併記を維持。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-025",
+          "claim_locator": "pp.5–6 Discussion、p.6の三仮説",
+          "review_access_id": "S-B01-025",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-049",
+      "claim": "ギリシャC. africanusとエジプト個体の比較はナイル地域由来の創始個体という推論を支持するが、移入年代は定めない。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "新規africanus3/chamaeleon11、表合計5/49、Assuanの1試料を確認。Nile Delta起源は地理的に網羅した採集ではなく推論とされる。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-026",
+          "claim_locator": "pp.535–536 Abstract/Methods",
+          "review_access_id": "S-B01-026",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-050",
+      "claim": "SalentoのC. chamaeleonは複数の北アフリカ・中東系統に関係し、繁殖雌・卵・幼体の記録により当地での定着が支持される。",
+      "check_result": "修正を要する",
+      "assessment": "定着と複数由来は支持される。本文未確認表示を除き、Methods1951–2017に対するAppendix2018および18対17を記録する。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-027",
+          "claim_locator": "pp.12–14 Methods/Results/Discussion",
+          "review_access_id": "S-B01-027",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [
+        "DR-I003"
+      ],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "対応する指摘を反映後に採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-051",
+      "claim": "A. tigrisの自然分布の基本範囲はSeychellesのMahé、Praslin、Silhouetteの3島である。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "Townsend導入とGlawチェックリストの3島を確認。現代の各島全域の再調査と称していない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-018",
+          "claim_locator": "Introduction",
+          "review_access_id": "S-B01-018",
+          "review_scope": "一部"
+        },
+        {
+          "source_id": "S-B01-048",
+          "claim_locator": "Archaius tigris, Distribution",
+          "review_access_id": "S-B01-048",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-052",
+      "claim": "ZanzibarのA. tigrisは古い移入扱いの文献記録があるが、Glaw2015は近年の確認なしと注記する。",
+      "check_result": "未解決の保持が妥当",
+      "assessment": "Glaw2015がZanzibar移入扱いと近年未確認を明記。元1887/1911記録は未読で、現定着・絶滅を確定しない処理が妥当。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-048",
+          "claim_locator": "Archaius tigris, Distribution; 引用先Boulenger1887p461/Werner1911p24",
+          "review_access_id": "S-B01-048",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-053",
+      "claim": "ComorosではF. cephalolepisをGrand Comoro、F. polleniをMayotteの自然分布として基本整理できる。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "Rocha採集地とHawlitschek p.61でcephalolepis/GrandComoro、polleni/Mayotteを照合。国の範囲と島群の範囲を区別。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-035",
+          "claim_locator": "pp.39–40、採集地・Fig.1",
+          "review_access_id": "S-B01-035",
+          "review_scope": "全文の該当箇所"
+        },
+        {
+          "source_id": "S-B01-036",
+          "claim_locator": "p.61、両種別評価",
+          "review_access_id": "S-B01-036",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-054",
+      "claim": "AnjouanのHomboの庭にいるF. polleni集団はHawlitschek2011が移入として扱い、自然の占有面積計算から外す。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "Hawlitschek p.61のHombo庭の移入集団と占有面積からの除外を確認。移入年や世代数は本文から作らない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-036",
+          "claim_locator": "p.61 F. polleni",
+          "review_access_id": "S-B01-036",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-055",
+      "claim": "F. polleniのMohéli旧記録はHawlitschek2011が未確認を理由に誤りと判断した。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "著者の未確認と誤記録判断をその帰属のまま保持。旧Blanc原報の独立検証や2026全島不在とする主張ではない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-036",
+          "claim_locator": "p.61 F. polleni",
+          "review_access_id": "S-B01-036",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-056",
+      "claim": "RéunionのF. pardalisは行政原資料がMadagascar由来の移入とし、1830年ごろの導入を推測する。",
+      "check_result": "修正を要する",
+      "assessment": "原資料はMadagascar原産・Réunion移入、1830年ごろという推測を支持。版2021-01-04を追記し、未読の別導入史を削除。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-032",
+          "claim_locator": "冒頭Origine/Répartition",
+          "review_access_id": "S-B01-032",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [
+        "DR-I004"
+      ],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "対応する指摘を反映後に採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-057",
+      "claim": "F. pardalisの原標本のMauritius産という記載には、Mauritiusで入手したMadagascar由来個体を産地と取り違えた履歴がある。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "博物館OriginのMadagascar由来・Mauritius入手・Cuvier誤産地の注記に合う。原19世紀文献を新規に検証したという意味ではない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-033",
+          "claim_locator": "Origin / Verbatim locality / Determination history",
+          "review_access_id": "S-B01-033",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-058",
+      "claim": "Mauritiusの現代F. pardalisの定着は、この調査では確定できない。",
+      "check_result": "未解決の保持が妥当",
+      "assessment": "歴史標本の誤産地と現代定着を別の問いにしている。Coleの種本文は入手できておらず、現在の存否を断定しない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-033",
+          "claim_locator": "原標本産地注記",
+          "review_access_id": "S-B01-033",
+          "review_scope": "全文の該当箇所"
+        },
+        {
+          "source_id": "S-B01-034",
+          "claim_locator": "書誌のみ",
+          "review_access_id": "S-B01-034",
+          "review_scope": "書誌"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-059",
+      "claim": "Raxworthy2002は単純なゴンドワナ分裂では説明しにくい系統配置と、Madagascar起源からの海上分散を提案した。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "52は当時のchameleon taxa。形態/行動・生活史とND4等の結合解析がMadagascar起源を提案した。後年のアフリカ起源と同じ結論としない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-006",
+          "claim_locator": "pp.784–786、Fig.1/2と結論",
+          "review_access_id": "S-B01-006",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-060",
+      "claim": "Tolley2013はアフリカ起源とMadagascarへの二つの主要な海上分散を支持し、2002年の起源方向とは異なる。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "2013のアフリカ起源・主要2回のMadagascar到達という報告結論の範囲に合う。174を現行種数としない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-001",
+          "claim_locator": "Abstract / Results: Biogeography and dating / Discussion",
+          "review_access_id": "S-B01-001",
+          "review_scope": "全文の該当箇所"
+        },
+        {
+          "source_id": "S-B01-006",
+          "claim_locator": "p.786結論",
+          "review_access_id": "S-B01-006",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-061",
+      "claim": "SeychellesのA. tigrisがアフリカのRieppeleonに近いことは、大陸分裂だけでなく古いアフリカからの海上分散を支持する。",
+      "check_result": "原著の要旨・導入のみ照合",
+      "assessment": "Rieppeleonとの近縁性と古い渡海の報告結論を確認。全Methods・較正条件は独立未検証で、精密な渡海時点の確定には使わない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-018",
+          "claim_locator": "Abstract/Introduction",
+          "review_access_id": "S-B01-018",
+          "review_scope": "一部"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-062",
+      "claim": "SocotraのC. monachusでは、Tolley2013は島の隔離と系統分岐の年代が重なり、陸塊の隔離と海上分散の双方を排除できない。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "Tolley2013のSocotra節は隔離と分散を排除できないとする。島の現代の出現と地質年代を同一視していない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-001",
+          "claim_locator": "DiscussionのSocotra段落",
+          "review_access_id": "S-B01-001",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-063",
+      "claim": "Comorosの2種はRocha2005の解析で姉妹関係にならず、二つの独立した島への到達が提案された。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "10新試料、既存込み22配列14分類単位、815bpという設計と二種非姉妹の結果を確認。二到達は系統からの提案である。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-035",
+          "claim_locator": "p.41 Results/Discussion",
+          "review_access_id": "S-B01-035",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-064",
+      "claim": "系統の分岐年代が気候変動や森林縮小の時期に近いことは整合性を示すが、気候だけが原因だった直接証明にはならない。",
+      "check_result": "編集判断として妥当",
+      "assessment": "年代と気候の対応はモデルによる整合性で、他原因を実験的に排除していない。系統年代の共有依存も記録されている。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-037",
+          "claim_locator": "Abstract/Introduction/Methods",
+          "review_access_id": "S-B01-037",
+          "review_scope": "一部"
+        },
+        {
+          "source_id": "S-B01-038",
+          "claim_locator": "Divergence times/Discussion",
+          "review_access_id": "S-B01-038",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-065",
+      "claim": "東アフリカKinyongiaの研究は、古い山地間分岐と森林の残存地に古い系統が保たれた説明を支持する。",
+      "check_result": "原文の一部を照合",
+      "assessment": "53/15of17/既存33と2139bpはMethodsで照合。古い系統の保持という結論は要旨で照合。全結果・感度解析は未検証と保持する。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-037",
+          "claim_locator": "p.1748 Abstract、pp.1750–1751 Methods",
+          "review_access_id": "S-B01-037",
+          "review_scope": "一部"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-066",
+      "claim": "K. boehmeiの4山地集団は約0.93–0.59Maの分岐が推定され、広い95%区間0.22–1.84Maを伴う。",
+      "check_result": "修正を要する",
+      "assessment": "3分岐の中央値・最尤的時点と各95%区間を分ける。146全ND2と年代解析用55を同じnにしない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-038",
+          "claim_locator": "Sampling / Divergence times / Results",
+          "review_access_id": "S-B01-038",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [
+        "DR-I005"
+      ],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "対応する指摘を反映後に採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-067",
+      "claim": "K. boehmeiのDawidaの一部の型はMbololo由来の最近の移入の可能性が議論され、植物の根株と卵の移動は仮説である。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "DiscussionのMbololo型の一方向共有、植木根株と土中卵という推論を確認。輸送の観測や確定移入点には変えない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-038",
+          "claim_locator": "Discussion、Mbololo haplotypes in Dawida段落",
+          "review_access_id": "S-B01-038",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-068",
+      "claim": "Cape Floristic RegionのBradypodion138個体の研究は2つの古い主要系統と、その内部の比較的新しい分化を示す。",
+      "check_result": "原著の要旨のみ照合",
+      "assessment": "138個体/ND2+16S/二主要系統/3–6Maは要旨に合う。全文Methodsと旧個体の現行T番号対応は未検証である。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-039",
+          "claim_locator": "Abstract",
+          "review_access_id": "S-B01-039",
+          "review_scope": "要旨"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-069",
+      "claim": "MozambiqueのRhampholeon研究は4山地の4新種を記載し、年代と系統関係に未調査山地の影響を認める。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "44は外群込み、21新規と23既存。4山地の4命名と未調査系統・暫定年代を確認。現行T番号はB00と一致。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-040",
+          "claim_locator": "pp.4–6 Methods、pp.13–14 Discussion",
+          "review_access_id": "S-B01-040",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-070",
+      "claim": "Nadzikambia2026はNamuliのfranklinae、Ribáuèのgoodallae、Inagoのevanescens、Chiperoneのnubilaを記載した。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "4新種と山地の対応、31内群/18新規/2外群/46形態を確認。T番号はB00に一致。名称成立年を生物学的分化年にしていない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-041",
+          "claim_locator": "新種記載、Discussion、Methods採集地",
+          "review_access_id": "S-B01-041",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-071",
+      "claim": "Nadzikambia2026では形態の全体比較が一律に明瞭ではなく、核の型も共有される。分岐年代の説明には他属との比較が含まれる。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "雌だけの量的比較、形態の重なりと核型共有、他属からの比較年代を確認。全指標一致や直接の精密年代測定とは書いていない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-041",
+          "claim_locator": "Morphology methods/results、Discussion",
+          "review_access_id": "S-B01-041",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-072",
+      "claim": "Mozambiqueの山地比較には未調査山地、片方の属の試料しかない山、すでに失われた集団の可能性が残る。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "2014/2026のDiscussionが調査の空白を認める。全空白を不在・絶滅にしない条件が妥当。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-040",
+          "claim_locator": "pp.13–14 Discussion",
+          "review_access_id": "S-B01-040",
+          "review_scope": "全文の該当箇所"
+        },
+        {
+          "source_id": "S-B01-041",
+          "claim_locator": "Discussion",
+          "review_access_id": "S-B01-041",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-073",
+      "claim": "R. chapmanorum2016年調査は森林間の強い遺伝構造を示すが、遺伝多様性が低下済みだとは確認せず、マーカーや時間差の限界を論じる。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "強い構造と多様性が低くない結果、時間差と単一mtの感度を確認。マーカー感度はAbstractもlocatorに加える。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-042",
+          "claim_locator": "pp.453–455 Results/Discussion",
+          "review_access_id": "S-B01-042",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [
+        "DR-I010"
+      ],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-074",
+      "claim": "Mikundiへ1998年に移したR. chapmanorum37個体の後、2016年に成体21と幼体等11が観察された。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "1998の37（24雌13雄）、2016の成体21+幼体等11は原報どおり。32は一夜の観察数で総個体群推定値ではない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-042",
+          "claim_locator": "pp.451–453 Introduction/Results",
+          "review_access_id": "S-B01-042",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-075",
+      "claim": "Townsend2009の旧Brookesia群では、格子の標高差・最大標高と種数の関係が山地の森林残存説に整合的だった。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "約28種と82×63km格子、最大標高/標高差との正相関を確認。一般的な標高法則や温度適応の実験へ広げていない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-043",
+          "claim_locator": "pp.643–644方法、pp.651–653結果・議論",
+          "review_access_id": "S-B01-043",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-076",
+      "claim": "Townsend2009のBrookesiaには現Palleonも含まれ、河川・流域仮説への支持不足は、すべての小河川の影響を否定しない。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "旧Brookesiaにnasus/lolontanyを含む。p.652は小河川を含む追加採集で複雑な構造が見つかる余地を明記。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-043",
+          "claim_locator": "Methods、pp.651–653 Discussion",
+          "review_access_id": "S-B01-043",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-077",
+      "claim": "B00由来の広域種数は文献の分布欄を分類した索引であり、同じ努力で調べた自然分布種数・固有率ではない。",
+      "check_result": "修正を要する",
+      "assessment": "索引という留保は適切。AFR名を沿岸島込みに統一し、根拠欄にもS-B01-072/実データを直接つなぐと再現性が上がる。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-040",
+          "claim_locator": "Discussion",
+          "review_access_id": "S-B01-040",
+          "review_scope": "全文の該当箇所"
+        },
+        {
+          "source_id": "S-B01-041",
+          "claim_locator": "Discussion",
+          "review_access_id": "S-B01-041",
+          "review_scope": "全文の該当箇所"
+        },
+        {
+          "source_id": "S-B01-072",
+          "claim_locator": "regional-coding.json全241行",
+          "review_access_id": "S-B01-072",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [
+        "DR-I001"
+      ],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "対応する指摘を反映後に採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-078",
+      "claim": "固有性を比較する前にMadagascar本島と周辺島、Comoro島群と国家領域などの境界を定める必要がある。",
+      "check_result": "編集判断として妥当",
+      "assessment": "原資料の島別分布と人為移動を確認。集計の地域定義を先に定める規則は妥当で、国際的な行政区分の新判定ではない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-035",
+          "claim_locator": "Fig.1/採集地",
+          "review_access_id": "S-B01-035",
+          "review_scope": "全文の該当箇所"
+        },
+        {
+          "source_id": "S-B01-036",
+          "claim_locator": "地域区分と種評価",
+          "review_access_id": "S-B01-036",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-079",
+      "claim": "2025–2026年の分類変更による種数増加は、すでに存在した集団の分割・命名による場合がある。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "各新記載は以前から存在する採集集団へ名前を適用した。新記載数を短期間に生物学的に発生した種数としない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-041",
+          "claim_locator": "新種記載・Discussion",
+          "review_access_id": "S-B01-041",
+          "review_scope": "全文の該当箇所"
+        },
+        {
+          "source_id": "S-B01-045",
+          "claim_locator": "歴史標本DNA・新種記載",
+          "review_access_id": "S-B01-045",
+          "review_scope": "全文の該当箇所"
+        },
+        {
+          "source_id": "S-B01-046",
+          "claim_locator": "p.13、pp.14–15",
+          "review_access_id": "S-B01-046",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-080",
+      "claim": "未調査・調査努力の差に根拠のない補正係数を掛けて「真の地域種数」を作らない。",
+      "check_result": "編集判断として妥当",
+      "assessment": "未調査地を不在にしない規則と合う。根拠ある検出モデルまで禁じる主張ではなく、根拠のない一律補正を禁じている。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-040",
+          "claim_locator": "Discussion",
+          "review_access_id": "S-B01-040",
+          "review_scope": "全文の該当箇所"
+        },
+        {
+          "source_id": "S-B01-041",
+          "claim_locator": "Discussion",
+          "review_access_id": "S-B01-041",
+          "review_scope": "全文の該当箇所"
+        },
+        {
+          "source_id": "S-B01-044",
+          "claim_locator": "§2.14",
+          "review_access_id": "S-B01-044",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-081",
+      "claim": "古い地名の座標化には、当時の場所・採集日・参照資料・位置の不確実性を保存する。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "日付による地名変化、点と半径、元資料照合の節に合う。原稿の引用節の範囲を実読範囲へ直す。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-044",
+          "claim_locator": "Using Date Constraints、§3.3.2、§6.3.1",
+          "review_access_id": "S-B01-044",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [
+        "DR-I006"
+      ],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-082",
+      "claim": "飼育・移植など自然でない由来や、調べたが見つからなかった記録には、その由来・場所・時期・調査方法を残す。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "非自然の由来、非検出の場所/時期/方法と不確かさを記録する原指針に合う。非検出を不在全域へ広げていない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-044",
+          "claim_locator": "§§2.13–2.14、2.17",
+          "review_access_id": "S-B01-044",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [
+        "DR-I006"
+      ],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-083",
+      "claim": "B00保存版B. melanocephalumの分布は、B. kentanicum分離後の修正が済んでいないというDB自身の注記がある。",
+      "check_result": "固定台帳の該当箇所を照合",
+      "assessment": "T0011 cautionに分離後の分布未修正と明記。T0010/11の名前一致も確認。原改訂全標本の再同定とは主張していない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-047",
+          "claim_locator": "Distribution / Comment",
+          "review_access_id": "S-B01-047",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-084",
+      "claim": "Glaw2025の旧nasutum/gallus記録は、現在のnasutum/hofreiteri/gallus/pinocchioへ名前だけで一括変換できない。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "タイプDNAに伴う旧nasutum/gallusの適用変更と地域別留保を確認。4受理種のT番号一致は名称対応であり全旧試料の対応ではない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-045",
+          "claim_locator": "pp.456–461、Distribution/Discussion",
+          "review_access_id": "S-B01-045",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-085",
+      "claim": "Glaw2025は旧gallusのNosy Beを信頼できない産地、Andapaを要確認、Ambatoromaを混同疑いで解析除外、Vohibolaを誤ラベル仮説として区別する。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "NosyBe=unreliable、Andapa=要確認、Ambatoroma=混同疑いで解析除外、Vohibola=誤ラベル仮説を区別できている。R05の本文追記を採用。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-045",
+          "claim_locator": "pp.460–461 Distribution of the C. gallus complex",
+          "review_access_id": "S-B01-045",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-086",
+      "claim": "Vences2026のC. krystalaeはMA2に基づき記載され、SorataのMA3は1雄標本しかなく暫定的に同種へ割り当てられる。",
+      "check_result": "修正を要する",
+      "assessment": "台帳のMA3暫定はp.13に合う。初稿本文と図向け説明にも反映が必要。1雄は形態比較可能なvoucherで、全遺伝試料総数を意味しない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-046",
+          "claim_locator": "p.13、MA2/MA3の比較と暫定割当て",
+          "review_access_id": "S-B01-046",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [
+        "DR-I002"
+      ],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "対応する指摘を反映後に採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-087",
+      "claim": "Vences2026の分布節はC. krystalaeを遺伝情報で確認した北部6地域、1280–1638mとして記すが、Sorataの種割当ては暫定である。",
+      "check_result": "修正を要する",
+      "assessment": "6地域/1280–1638mはp.15原文どおりだが、Sorata暫定を同じ記述に付す。生理的高度限界には使わない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-046",
+          "claim_locator": "p.15 Distribution、p.13暫定割当て",
+          "review_access_id": "S-B01-046",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [
+        "DR-I002"
+      ],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "対応する指摘を反映後に採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-088",
+      "claim": "Vences2026はMarojejyの2025年の幼若個体を、遺伝未確認の観察として別に記述する。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "UADBA-FGZC7348、2025-03-27、夜間川近く、subadult、遺伝未確認を確認。成長段階は亜成体へ統一を提案。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-046",
+          "claim_locator": "p.15 Natural History",
+          "review_access_id": "S-B01-046",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [
+        "DR-I011"
+      ],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-089",
+      "claim": "R. platycepsの古いタイプ産地Shire Highlands/Chiromo/Tshiromoには、後にMulanjeへ限定された検討史がある。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "Branch2014の原産地整理に一致。19世紀原ラベルの直接再監査ではなく後年の学術整理として採用。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-040",
+          "claim_locator": "pp.13–14 DiscussionのR. platyceps産地段落",
+          "review_access_id": "S-B01-040",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-128",
+      "claim": "B00固定表の広域索引はマダガスカルと周辺島101、アフリカ大陸と沿岸島133、コモロ2、セーシェル1、アラビア本土3、ソコトラ1、南アジア1、西アジア1、欧州側由来保留2。重複する地域があり合計しない。",
+      "check_result": "再集計で一致",
+      "assessment": "全241行のT番号・採用名・元分布文と9地域の集合を独立照合。AFR133に沿岸島を含む。自然分布の原著全件検証ではない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-072",
+          "claim_locator": "taxa.json全241行、Distributionと留保; B01 regional-coding.json全行",
+          "review_access_id": "S-B01-072",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [
+        "DR-I001"
+      ],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": true,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-129",
+      "claim": "2024年の分布予測は最終134種・6,915記録の資料と、マダガスカル56種の将来予測を扱う。今回補足データの行数と名称集合を再集計した。",
+      "check_result": "再集計で一致",
+      "assessment": "134名称/6915行/樹134末端一致、mild/severe各56行、内訳25/15/16を再現。原資料内の地図総数・手法ラベル疑義は別記して採用値と分ける。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-065",
+          "claim_locator": "Methods: Chamaeleonidae occurrences / Species distribution models",
+          "review_access_id": "S-B01-065",
+          "review_scope": "全文の該当箇所"
+        },
+        {
+          "source_id": "S-B01-066",
+          "claim_locator": "Data1末端名、Data2 occurrences A1:E6916、Data3 mild/severe A15:K71",
+          "review_access_id": "S-B01-066",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [
+        "DR-I007",
+        "DR-I008"
+      ],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": true,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-130",
+      "claim": "この研究の地図は環境条件から推定した生息適地であり、将来の全地点にカメレオンが到達することを確認した地図ではない。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "1981–2010/2071–2100、1km格子、2シナリオ・3気候モデル、固定1km/年の移動仮定を確認。適地を到達・現認地点にしない処理は妥当。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-065",
+          "claim_locator": "Methods: Environmental variables / SDMs; Discussion（分散とconnectivity）",
+          "review_access_id": "S-B01-065",
+          "review_scope": "全文の該当箇所"
+        },
+        {
+          "source_id": "S-B01-067",
+          "claim_locator": "PDF pp4–8査読者2と著者回答",
+          "review_access_id": "S-B01-067",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-131",
+      "claim": "観察の少ない種を含める工夫には、近縁種の環境情報からの補完と疑似在地点の追加が含まれる。疑似在地点を野外観察点として公開図へ混ぜてはいけない。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "<5の疑似在地点と近縁情報の補完、査読の少数資料評価への質問を確認。疑似点は真の観察ではない。手法ラベル2行の不一致は別に保留。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-065",
+          "claim_locator": "Methods: SDMs、Discussionのrare species部分",
+          "review_access_id": "S-B01-065",
+          "review_scope": "全文の該当箇所"
+        },
+        {
+          "source_id": "S-B01-067",
+          "claim_locator": "PDF pp5–8の少数データ・自己相関・モデル評価への応答",
+          "review_access_id": "S-B01-067",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [
+        "DR-I007"
+      ],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-132",
+      "claim": "小数点以下の桁数は地点の真の正確さを保証しない。元の産地表記、座標系、誤差の見積りを別に保持する。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "S-B01-065の桁数条件とGBIF§1.6の偽の精度の説明を照合。座標の表示精度と原位置の正確さを分ける規則は妥当。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-044",
+          "claim_locator": "§1.6、§3.4.3–4",
+          "review_access_id": "S-B01-044",
+          "review_scope": "全文の該当箇所"
+        },
+        {
+          "source_id": "S-B01-065",
+          "claim_locator": "Methods: Chamaeleonidae occurrences",
+          "review_access_id": "S-B01-065",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-133",
+      "claim": "2025年の中央高地調査の利用場所は夜の休息場所の記録であり、日中の採食・移動場所を直接示さない。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "Methodsは夕刻後のライトによる夜間探索・休息場所を明記。3地域/2季節を昼間の行動へ一般化しない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-068",
+          "claim_locator": "Methods: Sampling approach; Conclusion最終段落",
+          "review_access_id": "S-B01-068",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-134",
+      "claim": "同論文のC. nasutum groupは、図でC. nasutumと短縮されても、現在の受理種C. nasutumだけに対応しない。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "Methodsがputatively true nasutumと未記載近縁種の可能性を明記。Figs4–6の略記注を確認。T0082単独へ結合しない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-068",
+          "claim_locator": "Methods: Sampling approach; Figs4–6注",
+          "review_access_id": "S-B01-068",
+          "review_scope": "全文の該当箇所"
+        },
+        {
+          "source_id": "S-B01-072",
+          "claim_locator": "name_changes.json X-B00-008/009、unresolved.json U-B00-001",
+          "review_access_id": "S-B01-072",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-135",
+      "claim": "中央高地調査で一部の林の密度が高いことは、森林の改変が全種に無害であることや、島全域で生息数が回復したことの証拠にはならない。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "brevicorne7除外、雨期>15観察で密度推定、伐採/火災後32線に絞った条件を確認。改変への無害性・島全体の回復としない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-068",
+          "claim_locator": "Results: Population structure and density; Discussion: Drivers of community structure; Conclusion",
+          "review_access_id": "S-B01-068",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-136",
+      "claim": "Vohimanaの2026報告は2023–2024の195調査日で577観察を報告するが、個体標識をしていないため577別個体とは断定できない。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "195日=158+37、577観察、80%夜、標識なし、努力量の違いを確認。577別個体と書かないことは重要。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-069",
+          "claim_locator": "pp104–105 Methods、p107 Table1、pp107–108 Discussion冒頭",
+          "review_access_id": "S-B01-069",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-137",
+      "claim": "Vohimana調査はC. nasutum groupとB. superciliaris groupをまとめて扱い、種までの同定を留保する。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "群名を保持し候補種を現認種へ増やさない。Table1の207/143は観察件数であり、現在の一受理種ごとの密度ではない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-069",
+          "claim_locator": "p104 Study species and identification; pp105–108 Results/Discussion; Table1注2–3",
+          "review_access_id": "S-B01-069",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-138",
+      "claim": "同調査のF. pardalisは保護区での初確認であり、初確認という言葉だけから新たな移入を判断できない。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "pardalis4観察（夏成体3/冬新生1）と保護区初確認を確認。初確認だけでは新移入と定められない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-069",
+          "claim_locator": "p105 Results; p107 Table1注4",
+          "review_access_id": "S-B01-069",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-139",
+      "claim": "Vohimanaの旧gastrotaenia記録は、今回多数みつかったfurciferとの誤同定だった可能性が提起されるが、古い標本の再同定が済んだという結論ではない。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "旧gastrotaeniaはfurciferの誤同定だった可能性という著者説明であり、全旧voucher再同定完了ではない。留保が適切。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-069",
+          "claim_locator": "p105 Resultsの旧目録との比較",
+          "review_access_id": "S-B01-069",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-140",
+      "claim": "観察場所で測った温湿度や紫外線は、その種が最も好む条件や飼育に必要な設定値を直接決めるものではない。",
+      "check_result": "原文の該当箇所を照合",
+      "assessment": "p.112が利用可能な環境との比較不足を明記。測定された曝露条件を選好・耐性・飼育設定と同一視しない。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-069",
+          "claim_locator": "pp111–112 Discussion: Temperature, relative humidity, and ultraviolet B exposure",
+          "review_access_id": "S-B01-069",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": false,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    },
+    {
+      "claim_id": "C-B01-141",
+      "claim": "補足観察表6915行はHUMAN_OBSERVATION6757、MACHINE_OBSERVATION152、MATERIAL_CITATION6である。すべてを博物館の保存標本の分布記録と呼べない。",
+      "check_result": "再集計で一致",
+      "assessment": "5列とbasisOfRecord6757/152/6を独立再計算。MATERIAL_CITATIONを保存標本6件と書いていない。原観察ID等がこの表にない制約も正しい。",
+      "evidence_checks": [
+        {
+          "source_id": "S-B01-066",
+          "claim_locator": "Data2 occurrences E2:E6916を再集計",
+          "review_access_id": "S-B01-066",
+          "review_scope": "全文の該当箇所"
+        }
+      ],
+      "issue_ids": [],
+      "checked_date": "2026-11-20",
+      "editorial_decision": "元の範囲・留保を維持して採用",
+      "independent_raw_data_reanalysis": true,
+      "taxon_mapping_check": "具体的T番号と受理名はB00固定表に照合。旧群全試料の種概念対応まで確認したわけではない。"
+    }
+  ],
+  "source_access": [
+    {
+      "source_id": "S-B01-001",
+      "title": "Large-scale phylogeny of chameleons suggests African origins and Eocene diversification",
+      "authors": [
+        "Tolley, Krystal A.",
+        "Townsend, Ted M.",
+        "Vences, Miguel"
+      ],
+      "year": 2013,
+      "publication": "Proceedings of the Royal Society B 280(1759):20130184",
+      "doi": "10.1098/rspb.2013.0184",
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "本文のBiogeography and dating / Discussion、Socotra段落。CH05調査で読んだ原著を再利用。",
+      "actual_access_urls": [
+        "https://doi.org/10.1098/rspb.2013.0184",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3619509/"
+      ],
+      "bibliographic_urls": [
+        "https://doi.org/10.1098/rspb.2013.0184",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3619509/"
+      ],
+      "local_files": [],
+      "review_limit": "本レビューで全補足を再読・再解析したわけではない。祖先形質S9/S10の閲覧は別問の確認であり、渡海を実見した証拠ではない。"
+    },
+    {
+      "source_id": "S-B01-006",
+      "title": "Chameleon radiation by oceanic dispersal",
+      "authors": [
+        "Raxworthy, Christopher J.",
+        "Forstner, Michael R. J.",
+        "Nussbaum, Ronald A."
+      ],
+      "year": 2002,
+      "publication": "Nature 415(6873):784–787",
+      "doi": "10.1038/415784a",
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "pp.784–786、52分類単位・データ構成・Madagascar起源の仮説と区域系統。",
+      "actual_access_urls": [],
+      "bibliographic_urls": [
+        "https://www.nature.com/articles/415784a",
+        "https://hdl.handle.net/2027.42/62614",
+        "https://lukejharmon.github.io/herpclass/assets/papers/415784a.pdf"
+      ],
+      "local_files": [
+        "/workspace/scratch/6b091d4109fb/b01_work/research/distribution/_cache/raxworthy2002.txt"
+      ],
+      "review_limit": "同僚が取得した公開原著PDFの抽出テキストを再読。図の全枝・全形質行列は再解析していない。"
+    },
+    {
+      "source_id": "S-B01-018",
+      "title": "Eastward from Africa: palaeocurrent-mediated chameleon dispersal to the Seychelles islands",
+      "authors": [
+        "Townsend, Ted M.",
+        "Tolley, Krystal A.",
+        "Glaw, Frank",
+        "Böhme, Wolfgang",
+        "Vences, Miguel"
+      ],
+      "year": 2011,
+      "publication": "Biology Letters 7(2):225–228; online 2010-09-08",
+      "doi": "10.1098/rsbl.2010.0701",
+      "checked_date": "2026-11-20",
+      "read_scope": "一部",
+      "locator": "Abstract / Introductionの3島とRieppeleonとの近縁性・海上分散の結論。",
+      "actual_access_urls": [
+        "https://doi.org/10.1098/rsbl.2010.0701",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3061160/",
+        "https://pubmed.ncbi.nlm.nih.gov/20826471/"
+      ],
+      "bibliographic_urls": [
+        "https://doi.org/10.1098/rsbl.2010.0701",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3061160/",
+        "https://pubmed.ncbi.nlm.nih.gov/20826471/"
+      ],
+      "local_files": [],
+      "review_limit": "独立再照合は原著の要旨と導入に限定。Methods・全較正は未検証。ローカルarchaius2011.txtは確認画面HTMLであり原著全文として数えない。"
+    },
+    {
+      "source_id": "S-B01-025",
+      "title": "The double origin of Iberian peninsular chameleons",
+      "authors": [
+        "Paulo, Octávio S.",
+        "Pinto, Isabel",
+        "Bruford, Michael W.",
+        "Jordan, William C.",
+        "Nichols, Richard A."
+      ],
+      "year": 2002,
+      "publication": "Biological Journal of the Linnean Society 75(1):1–7",
+      "doi": "10.1046/j.1095-8312.2002.00002.x",
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "pp.2–3 Methods、pp.5–6 Discussionの37試料・二系統・三つの移動仮説・未採集地域。",
+      "actual_access_urls": [],
+      "bibliographic_urls": [
+        "https://doi.org/10.1046/j.1095-8312.2002.00002.x",
+        "https://fenix.ciencias.ulisboa.pt/downloadFile/2814887206062932/Paulo%20et%20al._2002_Biological%20Journal%20of%20the%20Linnean%20Society.pdf",
+        "https://orca.cardiff.ac.uk/id/eprint/63911/"
+      ],
+      "local_files": [
+        "/workspace/scratch/6b091d4109fb/b01_work/research/distribution/_cache/paulo2002.txt"
+      ],
+      "review_limit": "旧試料の全座標と性・成長段階の再同定は未実施。"
+    },
+    {
+      "source_id": "S-B01-026",
+      "title": "Eastern Mediterranean chameleons (Chamaeleo chamaeleon, Ch. africanus) are distinct",
+      "authors": [
+        "Dimaki, Maria",
+        "Hundsdörfer, Anna K.",
+        "Fritz, Uwe"
+      ],
+      "year": 2008,
+      "publication": "Amphibia-Reptilia 29:535–540",
+      "doi": "10.1163/156853808786230415",
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "pp.535–536 Abstract/Methods/Table1、pp.537–539 Results/DiscussionのAssuan対Pylos。",
+      "actual_access_urls": [
+        "https://doi.org/10.1163/156853808786230415",
+        "https://www.senckenberg.de/wp-content/uploads/2019/08/dimaki_2008_chamaeleon.pdf"
+      ],
+      "bibliographic_urls": [
+        "https://doi.org/10.1163/156853808786230415",
+        "https://www.senckenberg.de/wp-content/uploads/2019/08/dimaki_2008_chamaeleon.pdf"
+      ],
+      "local_files": [],
+      "review_limit": "直接URLは先に404だったが、検索取得refを開くと原PDFテキストを閲覧できた。後半の全参考文献・元標本は未検証。"
+    },
+    {
+      "source_id": "S-B01-027",
+      "title": "Multiple origins of the common chameleon in southern Italy",
+      "authors": [
+        "Basso, Roberto",
+        "Vannuccini, Maria Luisa",
+        "Nerva, Luca",
+        "Mazza, Giuseppe",
+        "Seno, Matteo",
+        "Mori, Emiliano"
+      ],
+      "year": 2019,
+      "publication": "Herpetozoa 32:11–19; 2019-05-13",
+      "doi": "10.3897/herpetozoa.32.e35611",
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "pp.12–15 Methods/Results/Discussion、pp.17–18 Appendix1 Table S1全18標本行。",
+      "actual_access_urls": [],
+      "bibliographic_urls": [
+        "https://herpetozoa.pensoft.net/article/35611/",
+        "https://www.zobodat.at/pdf/HER_32_0011-0019.pdf",
+        "https://zenodo.org/records/3066534"
+      ],
+      "local_files": [
+        "/workspace/scratch/6b091d4109fb/b01_work/research/distribution/_cache/basso2019.txt"
+      ],
+      "review_limit": "群別数・最終標本年に原著内不一致がある。どちらが正しいか著者へ照会していない。"
+    },
+    {
+      "source_id": "S-B01-028",
+      "title": "Jackson’s Chameleon",
+      "authors": [
+        "Hawaiʻi Invasive Species Council"
+      ],
+      "year": null,
+      "publication": "State of Hawaiʻi, Department of Land and Natural Resources; 動的公式ページ",
+      "doi": null,
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "Distribution項。1972年の導入、定着3島、未定着2島。",
+      "actual_access_urls": [
+        "https://dlnr.hawaii.gov/hisc/info/invasive-species-profiles/jacksons-chameleon/"
+      ],
+      "bibliographic_urls": [
+        "https://dlnr.hawaii.gov/hisc/info/invasive-species-profiles/jacksons-chameleon/"
+      ],
+      "local_files": [],
+      "review_limit": "公式ページの編集判断の確認。導入当時の原記録・2026現地調査の独立確認ではない。"
+    },
+    {
+      "source_id": "S-B01-029",
+      "title": "Florida’s Nonnative Herpetofauna: Veiled Chameleon (Chamaeleo calyptratus), Oustalet’s Chameleon (Furcifer oustaleti), and Panther Chameleon (Furcifer pardalis)",
+      "authors": [
+        "Maddox, M.",
+        "Beloyan, K.",
+        "Claunch, N. M.",
+        "Johnson, S. A."
+      ],
+      "year": 2022,
+      "publication": "EDIS 2022(6), WEC456/UW501; published 2022-12-14; reviewed 2025-12-15",
+      "doi": "10.32473/edis-uw501-2022",
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "公開PDF p.1 Introductionのas of 2022と8種/3種、Aboutの原刊行日と2025-12-15 review。",
+      "actual_access_urls": [
+        "https://edis.ifas.ufl.edu/publication/UW501/pdf",
+        "https://ask.ifas.ufl.edu/publication/UW501/about"
+      ],
+      "bibliographic_urls": [
+        "https://ask.ifas.ufl.edu/publication/UW501",
+        "https://ask.ifas.ufl.edu/publication/UW501/about",
+        "https://doi.org/10.32473/edis-uw501-2022"
+      ],
+      "local_files": [],
+      "review_limit": "原サイトHTMLのredirect loopに対しPDF経路で前進。7頁全体の通読とはしない。2025レビューを2025の全州調査と読み替えない。"
+    },
+    {
+      "source_id": "S-B01-030",
+      "title": "The Panther Chameleon, Furcifer pardalis (Cuvier 1829) (Chamaeleonidae), Another Introduced Chameleon Species in Florida",
+      "authors": [
+        "Rochford, Michael R.",
+        "Edwards, Jake R.",
+        "Howell, Patricia L.",
+        "Eckles, Jennifer Ketterlin",
+        "Barraco, Liz A.",
+        "Connor, Laurence L.",
+        "Curtis, Michelle J.",
+        "Krysko, Kenneth L.",
+        "Mazzotti, Frank J."
+      ],
+      "year": 2013,
+      "publication": "Reptiles & Amphibians 20(4):205–207",
+      "doi": "10.17161/randa.v20i4.13974",
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "pp.205–207、旧DeSoto記録、新Broward記録、46.45人時、末尾のincipient population。",
+      "actual_access_urls": [],
+      "bibliographic_urls": [
+        "https://journals.ku.edu/reptilesandamphibians/article/view/13974",
+        "https://journals.ku.edu/reptilesandamphibians/article/download/13974/12903"
+      ],
+      "local_files": [
+        "/workspace/scratch/6b091d4109fb/b01_work/research/distribution/_cache/rochford2013.txt"
+      ],
+      "review_limit": "少なくとも6個体の記録には住民報告・轢死個体を含む。すべてを著者の捕獲個体としない。"
+    },
+    {
+      "source_id": "S-B01-031",
+      "title": "Extreme male color polymorphism supports the introduction of multiple native-range Panther Chameleon (Furcifer pardalis) lineages to Florida, USA",
+      "authors": [
+        "Fieldsend, Thomas W.",
+        "Claunch, Natalie M.",
+        "Fridie, Brian T.",
+        "Goodman, Colin M.",
+        "Harman, Madison E. A.",
+        "Krysko, Kenneth L.",
+        "Raxworthy, Christopher J.",
+        "Romagosa, Christina M.",
+        "Collins, Timothy M."
+      ],
+      "year": 2021,
+      "publication": "Reptiles & Amphibians 28(2):257–261; online 2021-07-15",
+      "doi": "10.17161/randa.v28i2.15599",
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "pp.258–260 Introduction、20成体雄の写真比較、Table1、分類不能なB/C2と交雑の留保。",
+      "actual_access_urls": [],
+      "bibliographic_urls": [
+        "https://journals.ku.edu/reptilesandamphibians/article/view/15599",
+        "https://journals.ku.edu/reptilesandamphibians/article/download/15599/14030"
+      ],
+      "local_files": [
+        "/workspace/scratch/6b091d4109fb/b01_work/review/_cache/fieldsend2021.pdf",
+        "/workspace/scratch/6b091d4109fb/b01_work/review/_cache/fieldsend2021.txt"
+      ],
+      "review_limit": "WebのPDF openは失敗したが、同じ出版社URLからローカルへ原PDF取得成功。独自研究は6郡の写真、7郡の分布は既存知見を含む。"
+    },
+    {
+      "source_id": "S-B01-032",
+      "title": "Protocole technique de sauvetage des caméléons Furcifer pardalis présents sur une emprise de travaux, et son inscription dans la procédure de dérogation à la protection stricte de cette espèce",
+      "authors": [
+        "Direction de l’Environnement, de l’Aménagement et du Logement de La Réunion"
+      ],
+      "year": null,
+      "publication": "DEAL Réunion; 行政技術文書（本文年未確認）",
+      "doi": null,
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "冒頭の原産・導入・島内分布、末尾Version DEAL Réunion du 04/01/2021。",
+      "actual_access_urls": [
+        "https://www.reunion.gouv.fr/contenu/telechargement/28018/210135/file/annexe02__deal_protocole_cameleon.pdf"
+      ],
+      "bibliographic_urls": [
+        "https://www.reunion.gouv.fr/contenu/telechargement/28018/210135/file/annexe02__deal_protocole_cameleon.pdf"
+      ],
+      "local_files": [],
+      "review_limit": "検索ref経由で原PDFテキスト全87行を閲覧。記述時点は2021-01-04版。2026の実態調査や1830年の原記録を確認したわけではない。",
+      "new_bibliographic_information": {
+        "year": 2021,
+        "version_date": "2021-01-04",
+        "version_date_basis": "末尾Version DEAL Réunion du 04/01/2021",
+        "historical_date_qualifier": "Sans doute / vers 1830"
+      }
+    },
+    {
+      "source_id": "S-B01-033",
+      "title": "Specimen MNHN-RA-0.6520: Furcifer pardalis (Cuvier, 1829)",
+      "authors": [
+        "Muséum national d’Histoire naturelle, Paris"
+      ],
+      "year": 2021,
+      "publication": "Collection Reptiles et Amphibiens; Lescure 2021による産地注記、動的標本記録",
+      "doi": null,
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "原標本MNHN-RA-0.6520、Origin / Verbatim locality / Determination history。",
+      "actual_access_urls": [
+        "https://science.mnhn.fr/institution/mnhn/collection/ra/item/0.6520?listIndex=156",
+        "http://coldb.mnhn.fr/catalognumber/mnhn/ra/0.6520"
+      ],
+      "bibliographic_urls": [
+        "https://science.mnhn.fr/institution/mnhn/collection/ra/item/0.6520?listIndex=156",
+        "http://coldb.mnhn.fr/catalognumber/mnhn/ra/0.6520"
+      ],
+      "local_files": [],
+      "review_limit": "原標本の保管機関注記を再読。1829年原著・Lescure2021別原著・現代Mauritius野外集団は未検証。"
+    },
+    {
+      "source_id": "S-B01-034",
+      "title": "A Field Guide to the Reptiles and Amphibians of Mauritius",
+      "authors": [
+        "Cole, Nik C."
+      ],
+      "year": 2009,
+      "publication": "Mauritian Wildlife Foundation, Vacoas, 80 pp.; ISBN 9789990331417（書誌間に2008/別ISBNの異同あり）",
+      "doi": null,
+      "checked_date": "2026-11-20",
+      "read_scope": "書誌",
+      "locator": "初稿の書誌・未入手状態を点検。該当種本文はレビューでも入手していない。",
+      "actual_access_urls": [],
+      "bibliographic_urls": [
+        "https://books.google.com/books/about/A_Field_Guide_to_the_Reptiles_and_Amphib.html?id=L24OMwEACAAJ",
+        "https://research-information.bris.ac.uk/en/publications/a-field-guide-to-the-reptiles-and-amphibians-of-mauritius/",
+        "https://www.mauritian-wildlife.org/mwf-files/files/files/MWF%20Annual%20Report%202011-2012%281%29.pdf"
+      ],
+      "local_files": [],
+      "review_limit": "生物学的分布の根拠として新規採用しない。現在の定着の未解決は維持する。"
+    },
+    {
+      "source_id": "S-B01-035",
+      "title": "Mitochondrial DNA sequence data suggests two independent colonizations of the Comoros archipelago by Chameleons of the genus Furcifer",
+      "authors": [
+        "Rocha, Sara",
+        "Carretero, Miguel A.",
+        "Harris, D. James"
+      ],
+      "year": 2005,
+      "publication": "Belgian Journal of Zoology 135(1):39–42",
+      "doi": null,
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "pp.39–42 Methods / Results / Discussion、F.polleni8・F.cephalolepis2、22配列14分類単位、815bpと未採集系統。",
+      "actual_access_urls": [],
+      "bibliographic_urls": [
+        "https://biblio.naturalsciences.be/associated_publications/bjz/135-1/volume-135-1-pp-39-42.pdf"
+      ],
+      "local_files": [
+        "/workspace/scratch/6b091d4109fb/b01_work/research/distribution/_cache/rocha2005.txt"
+      ],
+      "review_limit": "既存配列・分子時計を再解析していない。姉妹でない結果は二回到達の提案を支えるが、渡海回数の直接観測ではない。"
+    },
+    {
+      "source_id": "S-B01-036",
+      "title": "Integrating field surveys and remote sensing data to study distribution, habitat use and conservation status of the herpetofauna of the Comoro Islands",
+      "authors": [
+        "Hawlitschek, Oliver",
+        "Brückmann, Boris",
+        "Berger, Johannes",
+        "Green, Katie",
+        "Glaw, Frank"
+      ],
+      "year": 2011,
+      "publication": "ZooKeys 144:21–79; 2011-11-03",
+      "doi": "10.3897/zookeys.144.1648",
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "p.61 F.cephalolepis / F.polleni種別評価（ResearchGate公開原文）。",
+      "actual_access_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3233692/",
+        "https://zookeys.pensoft.net/article/1648/",
+        "https://www.researchgate.net/publication/51971399_Integrating_field_surveys_and_remote_sensing_data_to_study_distribution_habitat_use_and_conservation_status_of_the_herpetofauna_of_the_Comoro_Islands"
+      ],
+      "bibliographic_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3233692/",
+        "https://zookeys.pensoft.net/article/1648/",
+        "https://www.researchgate.net/publication/51971399_Integrating_field_surveys_and_remote_sensing_data_to_study_distribution_habitat_use_and_conservation_status_of_the_herpetofauna_of_the_Comoro_Islands"
+      ],
+      "local_files": [],
+      "review_limit": "旧Blanc1971/1972・Meirte2004原文は未読。hawlitschek2011.txtのローカル5KBは確認画面であり原著として数えない。"
+    },
+    {
+      "source_id": "S-B01-037",
+      "title": "Ancient forest fragmentation or recent radiation? Testing refugial speciation models in chameleons within an African biodiversity hotspot",
+      "authors": [
+        "Tolley, Krystal A.",
+        "Tilbury, Colin R.",
+        "Measey, G. John",
+        "Menegon, Michele",
+        "Branch, William R.",
+        "Matthee, Conrad A."
+      ],
+      "year": 2011,
+      "publication": "Journal of Biogeography 38(9):1748–1760",
+      "doi": "10.1111/j.1365-2699.2011.02529.x",
+      "checked_date": "2026-11-20",
+      "read_scope": "一部",
+      "locator": "p.1748 Abstract、pp.1750–1752 Phylogenetic analyses / Biogeographic analyses。53個体、15/17種、既存33、2139bp。",
+      "actual_access_urls": [
+        "https://opus.sanbi.org/sanbiserver/api/core/bitstreams/47cf0a6d-b91a-4729-a883-57a6d4f405f2/content"
+      ],
+      "bibliographic_urls": [
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1365-2699.2011.02529.x",
+        "https://www.researchgate.net/publication/229868073_Tolley_KA_Tilbury_CR_Measey_GJ_Menegon_M_Branch_WR_Matthee_CA_Ancient_forest_fragmentation_or_recent_radiation_Testing_refugial_speciation_models_in_chameleons_within_an_African_biodiversity_hotspot_J"
+      ],
+      "local_files": [],
+      "review_limit": "著者所属機関の原PDFが閲覧可能。全Results・全較正感度・補足の再読は未実施。報告結論を要旨以上に強めない。"
+    },
+    {
+      "source_id": "S-B01-038",
+      "title": "Sequential Fragmentation of Pleistocene Forests in an East Africa Biodiversity Hotspot: Chameleons as a Model to Track Forest History",
+      "authors": [
+        "Measey, G. John",
+        "Tolley, Krystal A."
+      ],
+      "year": 2011,
+      "publication": "PLoS ONE 6(10):e26606; 2011-10-28",
+      "doi": "10.1371/journal.pone.0026606",
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "Sampling / DNA isolation and sequencing / Divergence times / Discussion。3分岐の区間、ND2全146と年代抽出55の区別、根株移動の仮説。",
+      "actual_access_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026606"
+      ],
+      "bibliographic_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026606"
+      ],
+      "local_files": [],
+      "review_limit": "年代モデルの再実行なし。0.22–1.84Maは3分岐の区間の外側をまとめた幅であり単一区間ではない。"
+    },
+    {
+      "source_id": "S-B01-039",
+      "title": "Biogeographic patterns and phylogeography of dwarf chameleons (Bradypodion) in an African biodiversity hotspot",
+      "authors": [
+        "Tolley, Krystal A.",
+        "Burger, Marius",
+        "Turner, Andrew A.",
+        "Matthee, Conrad A."
+      ],
+      "year": 2006,
+      "publication": "Molecular Ecology 15(3):781–793",
+      "doi": "10.1111/j.1365-294X.2006.02836.x",
+      "checked_date": "2026-11-20",
+      "read_scope": "要旨",
+      "locator": "PubMedおよびSANBI原著要旨。138個体、ND2/16S、二主要系統、3–6Ma。",
+      "actual_access_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/16499702/",
+        "https://doi.org/10.1111/j.1365-294X.2006.02836.x",
+        "https://opus.sanbi.org/sanbiserver/api/core/bitstreams/b9e5ee11-cd58-42ad-b5d9-7feee83a8be9/content"
+      ],
+      "bibliographic_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/16499702/",
+        "https://doi.org/10.1111/j.1365-294X.2006.02836.x",
+        "https://opus.sanbi.org/sanbiserver/api/core/bitstreams/b9e5ee11-cd58-42ad-b5d9-7feee83a8be9/content"
+      ],
+      "local_files": [],
+      "review_limit": "レビューでもMethodsや全標本は未検証。SANBIのアクセス可能性は見つかったが要旨を方法の代わりにしない。"
+    },
+    {
+      "source_id": "S-B01-040",
+      "title": "Pygmy chameleons of the Rhampholeon platyceps compex (Squamata: Chamaeleonidae): Description of four new species from isolated ‘sky islands’ of northern Mozambique",
+      "authors": [
+        "Branch, William R.",
+        "Bayliss, Julian",
+        "Tolley, Krystal A."
+      ],
+      "year": 2014,
+      "publication": "Zootaxa 3814(1):1–36; 原題のcompexは原文表記",
+      "doi": "10.11646/zootaxa.3814.1.1",
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "pp.4–6 Methods、pp.13–14 Discussionと旧platyceps産地。",
+      "actual_access_urls": [],
+      "bibliographic_urls": [
+        "https://mapress.com/zt/article/view/zootaxa.3814.1.1",
+        "https://www.sanbi.org/wp-content/uploads/2018/04/branch-bayliss-tolley-2014-pygmy-chameleons-rhampholeon-platyceps-complex-squamata-chamaeleonidae-de.pdf"
+      ],
+      "local_files": [
+        "/workspace/scratch/6b091d4109fb/b01_work/research/distribution/_cache/branch2014.txt"
+      ],
+      "review_limit": "外群込み44、新規21、既存23を確認。4新種全タイプ標本の再測定・19世紀原記録の再読はしていない。"
+    },
+    {
+      "source_id": "S-B01-041",
+      "title": "Sky Islands of Mozambique harbour cryptic species of chameleons: Description of four new species of sylvan chameleons (Squamata: Chamaeleonidae: Nadzikambia Tilbury, Tolley & Branch, 2006)",
+      "authors": [
+        "Tolley, K.",
+        "Conradie, W."
+      ],
+      "year": 2026,
+      "publication": "Vertebrate Zoology 76: 207–246. 2026-04-21。",
+      "doi": "10.3897/vz.76.e178403",
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "Phylogenetic Dataset / Morphology / Results / Discussion / 新種記載の山地対応。CH05で読んだB00キャッシュXMLを再利用。",
+      "actual_access_urls": [],
+      "bibliographic_urls": [
+        "https://doi.org/10.3897/vz.76.e178403",
+        "https://vertebrate-zoology.arphahub.com/article/178403/",
+        "https://zenodo.org/records/19704774",
+        "https://zenodo.org/records/19704774/files/VZ_article_178403.xml?download=1"
+      ],
+      "local_files": [
+        "/workspace/scratch/6b091d4109fb/b00_work/nadzikambia-2026-temp.xml"
+      ],
+      "review_limit": "B00取得済みXMLの原文読書であり、このレビューで新たにWeb取得できたという意味ではない。31内群/新規18/外群2/形態46を分ける。"
+    },
+    {
+      "source_id": "S-B01-042",
+      "title": "Clinging to survival: Critically Endangered Chapman’s pygmy chameleon Rhampholeon chapmanorum persists in shrinking forest patches",
+      "authors": [
+        "Tolley, Krystal A.",
+        "Tilbury, Colin R.",
+        "da Silva, Jessica M.",
+        "Brown, Gary",
+        "Chapeta, Yankho",
+        "Anderson, Christopher V."
+      ],
+      "year": 2022,
+      "publication": "Oryx 56(3):451–456; first online 2021-08-03",
+      "doi": "10.1017/S0030605320000952",
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "p.451 Abstract/Introduction、pp.452–455 Methods/Results/Discussion、出版社の初公開日と巻号。",
+      "actual_access_urls": [
+        "https://www.cambridge.org/core/journals/oryx/article/clinging-to-survival-critically-endangered-chapmans-pygmy-chameleon-rhampholeon-chapmanorum-persists-in-shrinking-forest-patches/29F333043481BA6F54A7DEA029EDDD8A"
+      ],
+      "bibliographic_urls": [
+        "https://doi.org/10.1017/S0030605320000952"
+      ],
+      "local_files": [
+        "/workspace/scratch/6b091d4109fb/b01_work/research/distribution/_cache/chapman2021.txt"
+      ],
+      "review_limit": "単一ミトコンドリア領域の感度への留保はAbstract。野外日2016-03-13〜16、1998移植37、2016移植先21+11を確認。元の移植報告は未独立再読。"
+    },
+    {
+      "source_id": "S-B01-043",
+      "title": "Testing Species-Level Diversification Hypotheses in Madagascar: The Case of Microendemic Brookesia Leaf Chameleons",
+      "authors": [
+        "Townsend, Ted M.",
+        "Vieites, David R.",
+        "Glaw, Frank",
+        "Vences, Miguel"
+      ],
+      "year": 2009,
+      "publication": "Systematic Biology 58(6):641–656",
+      "doi": "10.1093/sysbio/syp073",
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "pp.643–644標本範囲、p.646格子設定、p.652標高・河川の結果、pp.652–653議論。",
+      "actual_access_urls": [],
+      "bibliographic_urls": [
+        "https://doi.org/10.1093/sysbio/syp073",
+        "https://mvences.de/p/p1/Vences_A169.pdf",
+        "https://academic.oup.com/sysbio/article-abstract/58/6/641/1636411"
+      ],
+      "local_files": [
+        "/workspace/scratch/6b091d4109fb/b01_work/research/distribution/_cache/brookesia2009.txt"
+      ],
+      "review_limit": "82×63km格子、未記載込み約28種、現Palleonを含む。分布モデルと配列は再解析していない。"
+    },
+    {
+      "source_id": "S-B01-044",
+      "title": "Georeferencing Best Practices",
+      "authors": [
+        "Chapman, Arthur D.",
+        "Wieczorek, John R."
+      ],
+      "year": 2020,
+      "publication": "Copenhagen: GBIF Secretariat; 動的HTMLの改訂情報は2025年更新を含む",
+      "doi": "10.15468/doc-gg7h-s853",
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "§1.6、§§2.13–2.14・2.17、Using Date Constraints、§3.3.2、§6.3.1、Colophon。",
+      "actual_access_urls": [
+        "https://doi.org/10.15468/doc-gg7h-s853",
+        "https://docs.gbif.org/georeferencing-best-practices/1.0/en/"
+      ],
+      "bibliographic_urls": [
+        "https://doi.org/10.15468/doc-gg7h-s853",
+        "https://docs.gbif.org/georeferencing-best-practices/1.0/en/"
+      ],
+      "local_files": [
+        "/workspace/scratch/6b091d4109fb/b01_work/review/_cache/gbif.html"
+      ],
+      "review_limit": "列挙した節を再読。全章・全地理処理を検証したわけではない。見出しv1.1.2/日付未記入と管理欄v1.2.1/2025-07-10の相違を確認。"
+    },
+    {
+      "source_id": "S-B01-044",
+      "title": "Georeferencing Best Practices",
+      "authors": [
+        "Arthur D. Chapman",
+        "John R. Wieczorek"
+      ],
+      "year": 2020,
+      "publication": "GBIF Secretariat（オンライン版のDocument control: v1.2.1, 2025-07-10）",
+      "doi": "10.15468/doc-gg7h-s853",
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "§1.6、§§2.13–2.14・2.17、Using Date Constraints、§3.3.2、§6.3.1、Colophon。",
+      "actual_access_urls": [
+        "https://docs.gbif.org/georeferencing-best-practices/1.0/en/"
+      ],
+      "bibliographic_urls": [
+        "https://docs.gbif.org/georeferencing-best-practices/1.0/en/"
+      ],
+      "local_files": [
+        "/workspace/scratch/6b091d4109fb/b01_work/review/_cache/gbif.html"
+      ],
+      "review_limit": "列挙した節を再読。全章・全地理処理を検証したわけではない。見出しv1.1.2/日付未記入と管理欄v1.2.1/2025-07-10の相違を確認。"
+    },
+    {
+      "source_id": "S-B01-045",
+      "title": "Towards a revision of the Malagasy chameleons of the Calumma gallus complex: Redefinition of Calumma nasutum based on a museomics approach and descriptions of two new species",
+      "authors": [
+        "Glaw, F.",
+        "Agne, S.",
+        "Prötzel, D.",
+        "Gehring, P.-S.",
+        "Köhler, J.",
+        "Preick, M.",
+        "Ratsoavina, F. M.",
+        "Straube, N.",
+        "Wollenberg Valero, K.",
+        "Crottini, A.",
+        "Vences, M."
+      ],
+      "year": 2025,
+      "publication": "Salamandra 61(4): 442–466. 2025-10-30。doi欄は論文保管版のZenodo DOI。",
+      "doi": "10.5281/zenodo.17482578",
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "pp.456–461、Distribution、旧群の対応、NosyBe/Andapa/Ambatoroma/Vohibola。",
+      "actual_access_urls": [
+        "https://www.mvences.de/p/p1/Vences_A578.pdf"
+      ],
+      "bibliographic_urls": [
+        "https://flore.unifi.it/bitstream/2158/1438867/1/Glaw_et_al_Salamandra_2025.pdf",
+        "https://doi.org/10.5281/zenodo.17482578",
+        "https://zenodo.org/records/17482578",
+        "https://zenodo.org/api/records/17482578",
+        "https://www.mvences.de/p/p1/Vences_A578.pdf"
+      ],
+      "local_files": [
+        "/workspace/scratch/6b091d4109fb/b01_work/research/distribution/_cache/glaw2025.txt",
+        "/workspace/scratch/6b091d4109fb/b01_work/research/distribution/_cache/glaw2025.pdf"
+      ],
+      "review_limit": "著者公開PDFを同僚が取得したもの。CH05でのタイプDNA・種境界読書と今回の分布段落再読。旧全標本を独立再同定していない。"
+    },
+    {
+      "source_id": "S-B01-046",
+      "title": "Genome-scale molecular systematics of Madagascar’s occipital-lobed chameleons reveals polyphyly and mito-nuclear discordances",
+      "authors": [
+        "Vences, M.",
+        "Rothe, L.-D.",
+        "Glaw, F.",
+        "Scherz, M. D.",
+        "Gehring, P.-S.",
+        "Hawlitschek, O.",
+        "Kuhn, A.",
+        "Multzsch, M.",
+        "Petzold, A.",
+        "Preick, M.",
+        "Rakotoarimalala, F.",
+        "Raselimanana, A. P.",
+        "Ratsoavina, F. M.",
+        "Ruane, S.",
+        "Vieites, D. R.",
+        "Hofreiter, M.",
+        "Dufresnes, C."
+      ],
+      "year": 2026,
+      "publication": "Molecular Phylogenetics and Evolution 224: 108689. オンライン公表2026-07-10、号は2026年11月。",
+      "doi": "10.1016/j.ympev.2026.108689",
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "p.13 MA2記載とSorataMA3暫定、pp.14–15新種記載、p.15分布と亜成体。",
+      "actual_access_urls": [
+        "https://www.mvences.de/p/p1/Vences_A597.pdf"
+      ],
+      "bibliographic_urls": [
+        "https://doi.org/10.1016/j.ympev.2026.108689",
+        "https://researchprofiles.ku.dk/en/publications/genome-scale-molecular-systematics-of-madagascars-occipital-lobed/",
+        "https://pubmed.ncbi.nlm.nih.gov/42431244/",
+        "https://researchprofiles.ku.dk/files/563850706/1-s2.0-S1055790326001594-main.pdf",
+        "https://www.sciencedirect.com/science/article/pii/S1055790326001594",
+        "https://www.mvences.de/p/p1/Vences_A597.pdf"
+      ],
+      "local_files": [
+        "/workspace/scratch/6b091d4109fb/b01_work/research/distribution/_cache/vences2026.txt",
+        "/workspace/scratch/6b091d4109fb/b01_work/research/distribution/_cache/vences2026.pdf"
+      ],
+      "review_limit": "全補足・全地理標本の再同定なし。分布の6地域と高度幅には暫定MA3が含まれる。"
+    },
+    {
+      "source_id": "S-B01-047",
+      "title": "Bradypodion melanocephalum | The Reptile Database",
+      "authors": [
+        "Uetz, P. (ed.)",
+        "Freed, P. (ed.)",
+        "Aguilar, R. (ed.)",
+        "Reyes, F. (ed.)",
+        "Kudera, J. (ed.)",
+        "Hošek, J. (ed.)"
+      ],
+      "year": null,
+      "publication": "The Reptile Database",
+      "doi": null,
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "B00固定taxa.json T0011 caution / distribution_as_indexed_broad。",
+      "actual_access_urls": [],
+      "bibliographic_urls": [
+        "https://reptile-database.reptarium.cz/Bradypodion/melanocephalum"
+      ],
+      "local_files": [
+        "/workspace/scratch/6b091d4109fb/b01_work/input/b00/odoleon_b00_20261120/taxa.json"
+      ],
+      "review_limit": "DB自己注記を確認。kentanicum原改訂の全産地は再監査していない。"
+    },
+    {
+      "source_id": "S-B01-048",
+      "title": "Taxonomic checklist of chameleons (Squamata: Chamaeleonidae)",
+      "authors": [
+        "Glaw, Frank"
+      ],
+      "year": 2015,
+      "publication": "Vertebrate Zoology 65(2):167–246",
+      "doi": "10.3897/vz.65.e31518",
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "Archaius tigris, Distribution（HTML原文行1477–1479）。",
+      "actual_access_urls": [
+        "https://doi.org/10.3897/vz.65.e31518",
+        "https://www.researchgate.net/publication/289630189_Taxonomic_checklist_of_chameleons_Squamata_Chamaeleonidae",
+        "https://inpn.mnhn.fr/docs-web/docs/download/146648"
+      ],
+      "bibliographic_urls": [
+        "https://doi.org/10.3897/vz.65.e31518",
+        "https://www.researchgate.net/publication/289630189_Taxonomic_checklist_of_chameleons_Squamata_Chamaeleonidae",
+        "https://inpn.mnhn.fr/docs-web/docs/download/146648"
+      ],
+      "local_files": [],
+      "review_limit": "2015年チェックリストの引用記述を照合。Boulenger1887/Werner1911原記録は未読。2015未再確認を2026絶滅としない。"
+    },
+    {
+      "source_id": "S-B01-065",
+      "title": "Modelling reveals the effect of climate and land use change on Madagascar’s chameleons fauna",
+      "authors": [
+        "Alessandro Mondanaro",
+        "Mirko Di Febbraro",
+        "Silvia Castiglione",
+        "Arianna Morena Belfiore",
+        "Giorgia Girardi",
+        "Marina Melchionna",
+        "Carmela Serio",
+        "Antonella Esposito",
+        "Pasquale Raia"
+      ],
+      "year": 2024,
+      "publication": "Communications Biology 7:889",
+      "doi": "10.1038/s42003-024-06597-5",
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "Results、Discussion、Methodsの全モデル設計・観察の除外と件数・疑似在地点。",
+      "actual_access_urls": [
+        "https://link.springer.com/article/10.1038/s42003-024-06597-5",
+        "https://iris.unina.it/retrieve/eecbd945-5b55-411b-bfda-bffec9f94072/s42003-024-06597-5.pdf"
+      ],
+      "bibliographic_urls": [
+        "https://link.springer.com/article/10.1038/s42003-024-06597-5",
+        "https://iris.unina.it/retrieve/eecbd945-5b55-411b-bfda-bffec9f94072/s42003-024-06597-5.pdf"
+      ],
+      "local_files": [],
+      "review_limit": "Rコード・生データのモデル再実行なし。地図総数とモデル閾値に原著内の疑義を別記。"
+    },
+    {
+      "source_id": "S-B01-066",
+      "title": "Supplementary Data 1–3 for Modelling reveals the effect of climate and land use change on Madagascar’s chameleons fauna",
+      "authors": [
+        "Alessandro Mondanaro",
+        "Mirko Di Febbraro",
+        "Silvia Castiglione",
+        "Arianna Morena Belfiore",
+        "Giorgia Girardi",
+        "Marina Melchionna",
+        "Carmela Serio",
+        "Antonella Esposito",
+        "Pasquale Raia"
+      ],
+      "year": 2024,
+      "publication": "Communications Biology 7:889 supplementary files",
+      "doi": null,
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "Data1 Newick全末端名、Data2 occurrences全6915行の名称・basisOfRecord、Data3 mild/severe各56行A/I/K。",
+      "actual_access_urls": [],
+      "bibliographic_urls": [
+        "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06597-5/MediaObjects/42003_2024_6597_MOESM4_ESM.txt",
+        "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06597-5/MediaObjects/42003_2024_6597_MOESM5_ESM.xlsx",
+        "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06597-5/MediaObjects/42003_2024_6597_MOESM6_ESM.xlsx"
+      ],
+      "local_files": [
+        "/workspace/scratch/6b091d4109fb/b01_work/raw/42003_2024_6597_MOESM4_ESM.txt",
+        "/workspace/scratch/6b091d4109fb/b01_work/raw/42003_2024_6597_MOESM5_ESM.xlsx",
+        "/workspace/scratch/6b091d4109fb/b01_work/raw/42003_2024_6597_MOESM6_ESM.xlsx"
+      ],
+      "review_limit": "rawを標準XML読取で独立再集計。座標・同定の全行検証や予測数値の再計算ではない。元ファイルは変更していない。"
+    },
+    {
+      "source_id": "S-B01-067",
+      "title": "Peer Review File for Modelling reveals the effect of climate and land use change on Madagascar’s chameleons fauna",
+      "authors": [
+        "査読者1（匿名）",
+        "査読者2（匿名）",
+        "Mondanaro et al.（著者回答）"
+      ],
+      "year": 2024,
+      "publication": "Communications Biology 7:889 peer review file",
+      "doi": null,
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "公開査読PDF pp.4–8 Reviewer2の少数記録・検証・疑似在地点・生態的特性保持の質問と回答。",
+      "actual_access_urls": [],
+      "bibliographic_urls": [
+        "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06597-5/MediaObjects/42003_2024_6597_MOESM1_ESM.pdf"
+      ],
+      "local_files": [
+        "/workspace/scratch/6b091d4109fb/b01_work/review/_cache/peerreview2024.pdf",
+        "/workspace/scratch/6b091d4109fb/b01_work/review/_cache/peerreview2024.txt"
+      ],
+      "review_limit": "出版社の公開PDFを新規取得し該当箇所を読んだ。正式訂正通知でも独立追試でもない。"
+    },
+    {
+      "source_id": "S-B01-068",
+      "title": "Habitat use, selection, and population density of chameleon communities (Calumma spp.) in the fragmented central highlands forests of Madagascar",
+      "authors": [
+        "Fandresena Rakotoarimalala",
+        "Arianna L. Kuhn",
+        "Achille P. Raselimanana",
+        "A. Tahinarivony Jacquis",
+        "Sara Ruane"
+      ],
+      "year": 2025,
+      "publication": "BMC Ecology and Evolution 25:137",
+      "doi": "10.1186/s12862-025-02479-4",
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "Methods、Results（brevicorne7、32残存調査線）、Figs4–6注、Conclusion、Data availability。",
+      "actual_access_urls": [
+        "https://link.springer.com/article/10.1186/s12862-025-02479-4",
+        "https://pubmed.ncbi.nlm.nih.gov/41366644/"
+      ],
+      "bibliographic_urls": [
+        "https://link.springer.com/article/10.1186/s12862-025-02479-4",
+        "https://pubmed.ncbi.nlm.nih.gov/41366644/"
+      ],
+      "local_files": [],
+      "review_limit": "2022–2023の3地域、夜間調査。生データ未取得。調査線14/42/32の表現とData availabilityの不整合は保持。"
+    },
+    {
+      "source_id": "S-B01-069",
+      "title": "Diversity, Distribution, and Microclimatic Conditions Experienced by the Chameleons of the Vohimana Reserve, Madagascar",
+      "authors": [
+        "Olivier Marquis",
+        "Marc Gansuana",
+        "Sébastien Métrailler"
+      ],
+      "year": 2026,
+      "publication": "Herpetological Conservation and Biology 21(1):101–119",
+      "doi": null,
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "pp.103–108 Methods/Results/Table1/Discussion、pp.112–113気候・選好・検出の議論。",
+      "actual_access_urls": [
+        "https://www.herpconbio.org/Volume_21/Issue_1/Marquis_etal_2026.pdf"
+      ],
+      "bibliographic_urls": [
+        "https://www.herpconbio.org/Volume_21/Issue_1/Marquis_etal_2026.pdf"
+      ],
+      "local_files": [],
+      "review_limit": "577は観察件数。群単位同定を保持。全補足写真・観察データの独立同定はしていない。"
+    },
+    {
+      "source_id": "S-B01-072",
+      "title": "odoleon B00 基礎・分類 成果一式 B00-v1.0",
+      "authors": [
+        "odoleonプロジェクト"
+      ],
+      "year": 2026,
+      "publication": "B00添付ZIP・GitHub PR#2",
+      "doi": null,
+      "checked_date": "2026-11-20",
+      "read_scope": "全文の該当箇所",
+      "locator": "B00固定taxa.json全241行の名前・T番号・元分布文、regional-coding.json全241行と9集合。",
+      "actual_access_urls": [],
+      "bibliographic_urls": [
+        "https://github.com/chameleonjp-lab/odoleon/pull/2",
+        "https://github.com/chameleonjp-lab/odoleon/tree/8033bb5f8c3056a0732b123055b3453fa7eda9d9/research/batches/B00"
+      ],
+      "local_files": [
+        "/workspace/scratch/6b091d4109fb/b01_work/input/b00/odoleon_b00_20261120/taxa.json",
+        "/workspace/scratch/6b091d4109fb/b01_work/review/initial/root/regional-coding.json"
+      ],
+      "review_limit": "固定表と編集索引の独立一致確認。B00の293資料や全産地を原著から再読したという意味ではない。"
+    }
+  ],
+  "suggested_edits": [
+    {
+      "target": "distribution/report.md",
+      "operation": "replace",
+      "before": "アフリカ大陸の記載をもつ種に133種",
+      "after": "アフリカ大陸と沿岸島の記載をもつ種に133種",
+      "issue_ids": [
+        "DR-I001"
+      ]
+    },
+    {
+      "target": "distribution/report.md",
+      "operation": "replace",
+      "before": "[S-B01-026, pp.535–536; S-B01-027は補助候補・本文未確認]",
+      "after": "[S-B01-026, pp.535–536]\n\nSalentoでは、Bassoら（2019）が歴史標本と遺伝情報を比較し、北アフリカと中東の複数の由来を支持した。繁殖雌・卵・幼体の記録も報告する。ただし、方法の標本年は1951–2017年とされる一方、附録には2018年の標本もあり、群別の個体数にも本文と表の不一致がある。導入年代や由来群の比率は確定しない。[S-B01-027, pp.12–15, 17–18]",
+      "issue_ids": [
+        "DR-I003"
+      ]
+    },
+    {
+      "target": "distribution/report.md",
+      "operation": "replace",
+      "before": "Réunionの *F. pardalis* は、現地の環境行政資料がMadagascar由来の移入種と明記し、現在は島の広い範囲にいると説明する。ただし導入年は「1830年ごろ」とする推測で、別の歴史資料には複数回の導入説もある。",
+      "after": "Réunionの *F. pardalis* は、現地環境行政の2021年1月4日版資料がMadagascar由来の移入種と明記し、同資料は島の広い範囲にいると説明する。導入年は「1830年ごろ」とする推測である。",
+      "issue_ids": [
+        "DR-I004"
+      ]
+    },
+    {
+      "target": "distribution/report.md",
+      "operation": "replace",
+      "before": "4山地の集団の分岐は約93万〜59万年前と推定され、推定幅は広い（95%区間約22万〜184万年前）。",
+      "after": "4山地の集団の分岐は約93万〜59万年前と推定された。それぞれの分岐の95%区間は広く、互いに重なる。",
+      "issue_ids": [
+        "DR-I005"
+      ]
+    },
+    {
+      "target": "distribution/report.md",
+      "operation": "replace",
+      "before": "[S-B01-044, §§2.13–2.17, 3.3–3.5]",
+      "after": "[S-B01-044, §§2.13–2.14・2.17、Using Date Constraints、§3.3.2、§3.4冒頭、§6.3.1]",
+      "issue_ids": [
+        "DR-I006"
+      ]
+    },
+    {
+      "target": "distribution/report.md",
+      "operation": "replace",
+      "before": "DNAで確認された6地域と1280–1638 mという本文p15の範囲を、未検証の旧記録と分ける。",
+      "after": "分布節の6地域と1280–1638 mという報告範囲を保持し、SorataのMA3は新種への割当てが暫定であると明記する。未検証の旧記録とは分ける。",
+      "issue_ids": [
+        "DR-I002"
+      ]
+    },
+    {
+      "target": "distribution/report.md",
+      "operation": "replace",
+      "before": "本文は分布を「遺伝情報で確認した記録に基づく」と限定する。さらに遺伝未確認の幼若個体の観察も別に記述している。",
+      "after": "分布節は「遺伝情報で確認した記録に基づく」とするが、記載はMA2の標本に基づき、SorataのMA3は比較できる雄標本が1個体のため新種への割当てが暫定である（p.13）。さらに、2025年3月27日のMarojejyの亜成体1個体は、遺伝未確認として別に記述している。",
+      "issue_ids": [
+        "DR-I002",
+        "DR-I011"
+      ]
+    },
+    {
+      "target": "distribution/report.md",
+      "operation": "insert_after_paragraph",
+      "anchor": "名前と系統の対応変更を扱う表の直後",
+      "after": "Glawら（2025）の旧gallus産地の再評価も、すべて同じ判断ではない。Nosy Beは信頼できない産地、Andapaは要確認、Ambatoromaは試料やDNAの混同を疑って解析から除外、Vohibolaは誤ラベルの仮説とされた。配列が得られていても、採集地のラベルまで正しいとは限らない。[S-B01-045, pp.460–461]",
+      "revision_ids": [
+        "R05"
+      ]
+    },
+    {
+      "target": "distribution/sources.json; claims.json; distribution-cases.json",
+      "operation": "instruction",
+      "instruction": "S-B01-032 yearを2021、publicationに版日2021-01-04を追記。C-B01-056の歴史的1830推測は保持。D-B01-017の発行年未確認を2021版へ。アクセス失敗の既存履歴は消さず、今回検索ref経由で閲覧成功と追加する。",
+      "issue_ids": [
+        "DR-I004"
+      ]
+    },
+    {
+      "target": "distribution/claims.json; sources.json",
+      "operation": "instruction",
+      "instruction": "C-B01-066とS-B01-038の単一95%区間表現を除く。divergence_eventsに3組のestimate_Maとinterval95_Maを保存。年代解析sample_size55、ND2_total146、multigene_tree12+外群2を分ける。",
+      "issue_ids": [
+        "DR-I005"
+      ],
+      "divergence_events": [
+        {
+          "comparison": "Dawida–Mbololo",
+          "estimate_Ma": 0.59,
+          "results_rounded_estimate_Ma": 0.6,
+          "interval95_Ma": [
+            0.22,
+            1.21
+          ]
+        },
+        {
+          "comparison": "Kasigau対Dawida+Mbololo",
+          "estimate_Ma": 0.76,
+          "interval95_Ma": [
+            0.32,
+            1.53
+          ]
+        },
+        {
+          "comparison": "Sagalla対その他",
+          "estimate_Ma": 0.93,
+          "interval95_Ma": [
+            0.41,
+            1.84
+          ]
+        }
+      ]
+    },
+    {
+      "target": "root/unresolved.json; root/report.md原資料内疑義節",
+      "operation": "instruction",
+      "instruction": "原表Data3の2種のモデルラベルが方法の閾値と単純対応しないこと、およびResults45×56=1620の算術不一致を独立の未解決として追加。134/6915/56とモデル集計25/15/16は維持。表の値を自動修正しない。",
+      "issue_ids": [
+        "DR-I007",
+        "DR-I008"
+      ]
+    },
+    {
+      "target": "distribution/sources.json; claims.json",
+      "operation": "instruction",
+      "instruction": "S-B01-029はPDF p.1の閲覧を追加、C-B01-046は2022年時点と明示。C-B01-073 locatorにp.451 Abstractとp.452 Methodsを追加。C-B01-088とD-B01-027は亜成体（subadult）へ統一。S-B01-041の解析別n、S-B01-042の2022巻号と2021初公開はR07/R08どおり保持。",
+      "issue_ids": [
+        "DR-I009",
+        "DR-I010",
+        "DR-I011"
+      ]
+    }
+  ],
+  "independent_recount": {
+    "record_rows": 6915,
+    "species_labels": 134,
+    "record_basis": {
+      "HUMAN_OBSERVATION": 6757,
+      "MACHINE_OBSERVATION": 152,
+      "MATERIAL_CITATION": 6
+    },
+    "tips": 134,
+    "same_names": true,
+    "prediction_sheets": [
+      {
+        "sheet": "mild",
+        "rows": 56,
+        "headers": {
+          "row": 15,
+          "cells": {
+            "A15": "species",
+            "B15": "loss",
+            "C15": "stable0",
+            "D15": "stable1",
+            "E15": "gain",
+            "F15": "perc_loss",
+            "G15": "perc_gain",
+            "H15": "range_change",
+            "I15": "occs",
+            "J15": "scenario",
+            "K15": "modelling approach"
+          }
+        }
+      },
+      {
+        "sheet": "severe",
+        "rows": 56,
+        "headers": {
+          "row": 15,
+          "cells": {
+            "A15": "species",
+            "B15": "loss",
+            "C15": "stable0",
+            "D15": "stable1",
+            "E15": "gain",
+            "F15": "perc_loss",
+            "G15": "perc_gain",
+            "H15": "range_change",
+            "I15": "occs",
+            "J15": "scenario",
+            "K15": "modelling approach"
+          }
+        }
+      }
+    ],
+    "regional_counts": {
+      "SEY": 1,
+      "AFR": 133,
+      "MDG": 101,
+      "EUR_ORIGIN_PENDING": 2,
+      "ARA": 3,
+      "WAS": 1,
+      "SOC": 1,
+      "SAS": 1,
+      "COM": 2
+    },
+    "regional_original_rows_match": true,
+    "limits": "行数・集合・分類元との整合の再計算。原観察の同定、座標、自然由来は未検証。",
+    "model_threshold_review": {
+      "sheet1": {
+        "count": 56,
+        "models": {
+          "ENphylo": 25,
+          "ESM": 15,
+          "SDM": 16
+        },
+        "reported_threshold_mismatches": [
+          {
+            "row": 53,
+            "species": "Furcifer_angeli",
+            "occurrences": 11,
+            "model": "ESM",
+            "expected_from_reported_n": "ENphylo"
+          },
+          {
+            "row": 54,
+            "species": "Furcifer_antimena",
+            "occurrences": 24,
+            "model": "ENphylo",
+            "expected_from_reported_n": "ESM"
+          }
+        ],
+        "note": "原著Methodsのn閾値をData3 I列に直接適用した場合。I列が同じ処理段階のnかは未確認なので理由未解決。表を独自修正しない。"
+      },
+      "sheet2": {
+        "count": 56,
+        "models": {
+          "ENphylo": 25,
+          "ESM": 15,
+          "SDM": 16
+        },
+        "reported_threshold_mismatches": [
+          {
+            "row": 53,
+            "species": "Furcifer_angeli",
+            "occurrences": 11,
+            "model": "ESM",
+            "expected_from_reported_n": "ENphylo"
+          },
+          {
+            "row": 54,
+            "species": "Furcifer_antimena",
+            "occurrences": 24,
+            "model": "ENphylo",
+            "expected_from_reported_n": "ESM"
+          }
+        ],
+        "note": "原著Methodsのn閾値をData3 I列に直接適用した場合。I列が同じ処理段階のnかは未確認なので理由未解決。表を独自修正しない。"
+      }
+    }
+  },
+  "initial_snapshot_hash_checks": [
+    {
+      "path": "distribution/figure-designs.md",
+      "sha256_matches_initial": true
+    },
+    {
+      "path": "distribution/search_log.json",
+      "sha256_matches_initial": true
+    },
+    {
+      "path": "distribution/unresolved.json",
+      "sha256_matches_initial": true
+    },
+    {
+      "path": "distribution/distribution-cases.json",
+      "sha256_matches_initial": true
+    },
+    {
+      "path": "distribution/revision-notes.md",
+      "sha256_matches_initial": true
+    },
+    {
+      "path": "distribution/sources.json",
+      "sha256_matches_initial": true
+    },
+    {
+      "path": "distribution/claims.json",
+      "sha256_matches_initial": true
+    },
+    {
+      "path": "distribution/report.md",
+      "sha256_matches_initial": true
+    },
+    {
+      "path": "root/figure-designs.md",
+      "sha256_matches_initial": true
+    },
+    {
+      "path": "root/search_log.json",
+      "sha256_matches_initial": true
+    },
+    {
+      "path": "root/sdm-data-audit.json",
+      "sha256_matches_initial": true
+    },
+    {
+      "path": "root/regional-coding.json",
+      "sha256_matches_initial": true
+    },
+    {
+      "path": "root/unresolved.json",
+      "sha256_matches_initial": true
+    },
+    {
+      "path": "root/sources.json",
+      "sha256_matches_initial": true
+    },
+    {
+      "path": "root/claims.json",
+      "sha256_matches_initial": true
+    },
+    {
+      "path": "root/report.md",
+      "sha256_matches_initial": true
+    }
+  ],
+  "not_independently_verified": [
+    "S-B01-018のMethods・全較正",
+    "S-B01-034の種本文とMauritius現代繁殖記録",
+    "S-B01-039のMethods・全標本・時計較正",
+    "S-B01-037の全Results・全補足・較正感度",
+    "Boulenger1887/Werner1911/Blanc1971・1972等の歴史原記録",
+    "全旧Calumma/Bradypodion標本の現行種概念への対応",
+    "6915レコードの個体同定・座標・自然由来の正否",
+    "分布モデル全処理の再実行",
+    "Vohimana全補足写真の独立同定",
+    "B00の293資料の全再読"
+  ],
+  "additional_source_inconsistencies_not_used_for_rejection": [
+    {
+      "source": "S-B01-042",
+      "locator": "p.452–453 MethodsとTable2",
+      "note": "Methodsの新規19、GenBankの記述が単数と二配列の両方、アクセッションMT779023–MT779042は20番号、Table2合計21という複数の数の対応は全配列を再照合していない。現稿は遺伝総nを確定値として採用していないため主張031/032の撤回理由にしない。"
+    }
+  ]
+}
