@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "chameleonjp-lab/chameleon_library",
-  "updated_at": "2026-11-21T20:37:14+09:00",
+  "updated_at": "2026-11-21T21:16:42+09:00",
   "observed_main": "f186882c4a9ae2c200139d076ee5ff72f647d937",
   "edition_cutoff": "2026-11-20",
   "classification": {
@@ -266,7 +266,39 @@
         "B08"
       ],
       "next_action": "追補を含む最大IDを確認。尾・視神経・成長の原表不一致と旧標本を継続検証。",
-      "proposal": null,
+      "proposal": {
+        "stage": "追補の修正後再確認済み",
+        "branch": "research/B02-growth-followup-20261121",
+        "pr": 18,
+        "pr_url": "https://github.com/chameleonjp-lab/chameleon_library/pull/18",
+        "publication_state": "Draft PR提出済み・main集計外",
+        "main_status_change": false,
+        "record_counts": {
+          "sources": 1,
+          "claims": 4,
+          "searches": 6,
+          "unresolved": 0,
+          "figures": 0
+        },
+        "count_scope": "この追補で新設した番号",
+        "note": "Q06-05。既存U-B02-040で地域別の野外成長の母数と測定条件を追加確認。既存52票中、閉票0。4主張を独立照合し、原著のnと個体識別の対応に関する1指摘を修正・再確認。",
+        "effective_counts_if_merged": {
+          "sources": 72,
+          "claims": 135,
+          "searches": 101,
+          "unresolved": 52
+        },
+        "draft_at_submission": true,
+        "question_status_counts": {
+          "限定的回答": 1
+        },
+        "existing_unresolved": {
+          "total": 52,
+          "advanced": 1,
+          "closed": 0
+        },
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B02-growth-followup-20261121/research/batches/B02/followups/2026-11-21-growth-comparison/records.json"
+      },
       "counts_note": "v1.1 69資料/123主張/88検索に2026-11-21追補2/8/7を加えた値。未解決52票は0件解消。"
     },
     {
@@ -354,7 +386,39 @@
         "B07"
       ],
       "next_action": "未解決19票を保持。原著未取得と数値・標本・解析の不一致を追加確認。",
-      "proposal": null
+      "proposal": {
+        "stage": "追補の修正後再確認済み",
+        "branch": "research/B03-followup-20261121",
+        "pr": 19,
+        "pr_url": "https://github.com/chameleonjp-lab/chameleon_library/pull/19",
+        "publication_state": "Draft PR提出済み・main集計外",
+        "main_status_change": false,
+        "record_counts": {
+          "sources": 0,
+          "claims": 4,
+          "searches": 4,
+          "unresolved": 0,
+          "figures": 0
+        },
+        "count_scope": "この追補で新設した番号",
+        "note": "Q07-05。既存S008・S024の2資料を追加閲覧し、既存2票に根拠を追記。U005の「部分解消」、U018の「確認待ち」を維持し、19票すべてを引き継ぐ。4主張を独立照合し、補足の2段の標本番号欄の読み取りと自然環境に関する表現を修正・再確認。",
+        "draft_at_submission": true,
+        "question_status_counts": {
+          "限定的回答": 1
+        },
+        "effective_counts_if_merged": {
+          "sources": 29,
+          "claims": 71,
+          "searches": 124,
+          "unresolved": 19
+        },
+        "existing_unresolved": {
+          "total": 19,
+          "advanced": 2,
+          "closed": 0
+        },
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B03-followup-20261121/research/batches/B03/followups/2026-11-21-fluorescence/records.json"
+      }
     },
     {
       "batch": "B04",
@@ -444,13 +508,31 @@
       ],
       "next_action": "未取得原著本文・補足、解析対象数、計算入力、非視覚感覚の方法を追加確認する。",
       "proposal": {
-        "stage": "調査中",
+        "stage": "追補の修正後再確認済み",
         "branch": "research/B04-followup-20261121",
-        "pr": null,
-        "publication_state": "ローカル作業中・未提出",
-        "question_status_change": false,
-        "record_counts": null,
-        "note": "今回の追加原資料照合。初稿・独立確認前の成果をmainへ加算しない。"
+        "pr": 13,
+        "pr_url": "https://github.com/chameleonjp-lab/chameleon_library/pull/13",
+        "publication_state": "Draft PR提出済み・main集計外",
+        "main_status_change": false,
+        "record_counts": {
+          "sources": 3,
+          "claims": 7,
+          "searches": 9,
+          "unresolved": 0,
+          "figures": 0
+        },
+        "count_scope": "この追補で新設した番号",
+        "note": "既存14票中6件に根拠を追記。7主張を独立照合し、1指摘を修正・再確認。閉票0。",
+        "draft_at_submission": true,
+        "question_status_counts": {
+          "限定的回答": 5
+        },
+        "existing_unresolved": {
+          "total": 14,
+          "advanced": 6,
+          "closed": 0
+        },
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B04-followup-20261121/research/batches/B04/followups/2026-11-21-primary-recheck/records.json"
       },
       "source_access_counts": {
         "要旨": 10,
@@ -537,13 +619,31 @@
       ],
       "next_action": "2025年モデルと2004年原著の本文・式・補足、2010年数値不一致、2000年統計、野外成功率を確認する。",
       "proposal": {
-        "stage": "調査中",
+        "stage": "追補の修正後再確認済み",
         "branch": "research/B05-followup-20261121",
-        "pr": null,
-        "publication_state": "ローカル作業中・未提出",
-        "question_status_change": false,
-        "record_counts": null,
-        "note": "今回の追加原資料照合。初稿・独立確認前の成果をmainへ加算しない。"
+        "pr": 14,
+        "pr_url": "https://github.com/chameleonjp-lab/chameleon_library/pull/14",
+        "publication_state": "Draft PR提出済み・main集計外",
+        "main_status_change": false,
+        "record_counts": {
+          "sources": 3,
+          "claims": 7,
+          "searches": 10,
+          "unresolved": 0,
+          "figures": 0
+        },
+        "count_scope": "この追補で新設した番号",
+        "note": "既存14票中6件に根拠を追記。7主張を独立照合し、2指摘を修正・再確認。閉票0。",
+        "draft_at_submission": true,
+        "question_status_counts": {
+          "限定的回答": 5
+        },
+        "existing_unresolved": {
+          "total": 14,
+          "advanced": 6,
+          "closed": 0
+        },
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B05-followup-20261121/research/batches/B05/followups/2026-11-21-primary-recheck/records.json"
       },
       "source_access_counts": {
         "要旨のみ": 5,
@@ -589,15 +689,26 @@
       ],
       "next_action": "野外と飼育の環境・食性・水分・代謝を調査。B03の熱モデルとホルモンの未取得を引継ぐ。",
       "proposal": {
-        "stage": "調査中",
+        "stage": "限定的回答・修正後再確認済み",
         "branch": "research/B06-environment-20261121",
-        "pr": null,
-        "publication_state": "ローカル作業中・未提出",
-        "question_status_counts": {
-          "調査中": 10
+        "pr": 15,
+        "pr_url": "https://github.com/chameleonjp-lab/chameleon_library/pull/15",
+        "publication_state": "Draft PR提出済み・main集計外",
+        "main_status_change": false,
+        "record_counts": {
+          "sources": 17,
+          "claims": 23,
+          "searches": 17,
+          "unresolved": 11,
+          "figures": 3
         },
-        "record_counts": null,
-        "note": "今回B06の全10問を調査開始。原著閲覧と報告作成中。mainの未着手10問は維持する。"
+        "count_scope": "この提出で新設した番号",
+        "note": "野外調査と実験の適用範囲を分けた。23主張を独立照合し、5指摘を修正・再確認。",
+        "draft_at_submission": true,
+        "question_status_counts": {
+          "限定的回答": 10
+        },
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B06-environment-20261121/research/batches/B06/questions.json"
       }
     },
     {
@@ -673,7 +784,28 @@
         "B09"
       ],
       "next_action": "卵内期間、成熟、繁殖成功、寿命の起算点を分け、成長軟骨不一致を引継ぐ。",
-      "proposal": null
+      "proposal": {
+        "stage": "限定的回答・修正後再確認済み",
+        "branch": "research/B08-life-history-20261121",
+        "pr": 16,
+        "pr_url": "https://github.com/chameleonjp-lab/chameleon_library/pull/16",
+        "publication_state": "Draft PR提出済み・main集計外",
+        "main_status_change": false,
+        "record_counts": {
+          "sources": 15,
+          "claims": 27,
+          "searches": 21,
+          "unresolved": 15,
+          "figures": 3
+        },
+        "count_scope": "この提出で新設した番号",
+        "note": "15資料のうち1件は未査読。初稿25主張と追加2主張を独立照合し、4指摘を修正・再確認。",
+        "draft_at_submission": true,
+        "question_status_counts": {
+          "限定的回答": 5
+        },
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B08-life-history-20261121/research/batches/B08/questions.json"
+      }
     },
     {
       "batch": "B09",
@@ -1098,13 +1230,64 @@
         "全章・付録"
       ],
       "next_action": "前半は章ごとの資料受入。受入後に執筆し、後半で固定原稿・出典・図表を照合。",
-      "proposal": null,
+      "proposal": {
+        "stage": "CH09限定稿の修正後再確認済み",
+        "branch": "research/B19-intake-20261121",
+        "pr": 17,
+        "pr_url": "https://github.com/chameleonjp-lab/chameleon_library/pull/17",
+        "publication_state": "Draft PR提出済み・main集計外",
+        "main_status_change": false,
+        "record_counts": {
+          "sources": 0,
+          "claims": 0,
+          "searches": 11,
+          "unresolved": 4,
+          "figures": 0
+        },
+        "count_scope": "この提出で新設した番号",
+        "note": "観測mainで150問の資料の有無を確認。CH09だけ既存40主張を判断し、22主張を用いた9段落の限定稿を作成。4指摘を修正・再確認。CH09全体・他29章・全書の受入は未完。",
+        "draft_at_submission": true,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B19-intake-20261121/research/batches/B19/CH09-intake.json",
+        "limited_manuscript": {
+          "chapter": "CH09",
+          "inventory_questions": 150,
+          "main_records_present": 50,
+          "main_unstarted": 100,
+          "decisions": {
+            "執筆可能": 3,
+            "条件付き": 19,
+            "追加調査": 9,
+            "掲載見送り": 9
+          },
+          "claims_used": 22,
+          "paragraphs": 9,
+          "characters": 2152,
+          "character_count_rule": "本文9段落のUnicode文字数。見出し・空白・改行を除く。",
+          "independently_opened_sources": {
+            "本文該当箇所": 5,
+            "一次要旨": 6
+          },
+          "whole_chapter_accepted": false,
+          "full_book_complete": false
+        }
+      },
       "integration_scope": "他バッチ所有の150問を照合する。初期質問総数へ二重加算しない。"
     }
   ],
-  "github_observation": "docs/research/audits/2026-11-21/reconciliation/github-observed.json",
+  "github_observation": "docs/research/audits/2026-11-21/submitted-research/github-observed-after-submission.json",
   "merge_observation": {
-    "open_pr_count_at_observation": 0,
+    "observed_at": "2026-11-21T12:15:51Z",
+    "open_pr_count_at_observation": 8,
+    "open_draft_prs": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
     "merged_prs": [
       1,
       2,
@@ -1118,6 +1301,41 @@
       10,
       11
     ],
-    "note": "取得時点のGitHub状態。今後のPR作業はproposalへ分離する。"
+    "note": "管理#12と研究#13〜19は提出後の観測時点でDraft。各調査の追加成果はproposal欄に記録した。"
+  },
+  "proposal_updated_at": "2026-11-21T21:16:42+09:00",
+  "proposal_observation": {
+    "observed_at": "2026-11-21T12:15:51Z",
+    "evidence_path": "docs/research/audits/2026-11-21/submitted-research/github-observed-after-submission.json",
+    "open_draft_prs": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ]
+  },
+  "previous_github_observation": {
+    "evidence_path": "docs/research/audits/2026-11-21/reconciliation/github-observed.json",
+    "merge_observation": {
+      "open_pr_count_at_observation": 0,
+      "merged_prs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "note": "取得時点のGitHub状態。今後のPR作業はproposalへ分離する。"
+    }
   }
 }

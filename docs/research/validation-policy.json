@@ -9,13 +9,13 @@
   "allowed_existing_changes": [
     {
       "path": "README.md",
-      "reason": "依頼で指定された現在の案内の修正。PR1〜11の統合を再確認し、科学台帳・固定初稿・過去監査は変更しない。reconciliationの独立AI確認と再確認を参照。",
-      "approved_sha256": "8772a15302434475f16da5a9c12f4c16faaa21e7a0d8bd7425069436ae42959c"
+      "reason": "依頼で指定された現在案内の更新。提出後の別AIによるv1/v2照合と取りまとめの再確認を経た版。submitted-research/management-review.mdを参照。過去記録・科学的内容は保持。",
+      "approved_sha256": "be43fb11a7067b4ade8258caf1b07362b30f7ee443a13bcc583829f9b107130a"
     },
     {
       "path": "docs/research/README.md",
-      "reason": "依頼で指定された現在の案内の修正。PR1〜11の統合を再確認し、科学台帳・固定初稿・過去監査は変更しない。reconciliationの独立AI確認と再確認を参照。",
-      "approved_sha256": "079ae9f67b4f8ecaecbda3ca762336413ef374c09c637486e538d65bd588da91"
+      "reason": "依頼で指定された現在案内の更新。提出後の別AIによるv1/v2照合と取りまとめの再確認を経た版。submitted-research/management-review.mdを参照。過去記録・科学的内容は保持。",
+      "approved_sha256": "006ef6a25525c88f3af9cf82200f8b66b4d529262e962017a812878be99e67e4"
     },
     {
       "path": "docs/research/00-research-plan.md",
@@ -376,5 +376,5 @@
     }
   ],
   "require_approved_change_hashes": true,
-  "approved_change_review": "docs/research/audits/2026-11-21/reconciliation/management-review.md"
+  "approved_change_review": "docs/research/audits/2026-11-21/submitted-research/management-review.md"
 }

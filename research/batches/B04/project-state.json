@@ -71,5 +71,15 @@
     "first_submitted_head": "634dd3d7d37152ad803347e5bf0f3654a6cb63c0",
     "checked_on": "2026-11-21",
     "current_state_source": "GitHubのPR画面。将来の状態は再取得する。"
+  },
+  "publication_context": "publicationは初回提出時の観測を保存したもの。現在の案内はcurrent_publication_observationを参照する。",
+  "current_publication_observation": {
+    "observed_at": "2026-11-21T12:07:53Z",
+    "number": 11,
+    "pr_url": "https://github.com/chameleonjp-lab/chameleon_library/pull/11",
+    "merged": true,
+    "merged_at": "2026-11-21T11:22:50Z",
+    "observed_main": "f186882c4a9ae2c200139d076ee5ff72f647d937",
+    "current_guidance": "docs/research/progress.json"
   }
 }
