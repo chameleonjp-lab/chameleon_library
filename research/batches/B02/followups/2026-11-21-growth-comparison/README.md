@@ -26,3 +26,5 @@ B08で参照したAdurizら（2026）は、園内出生個体の記録から生�
 初稿と独立レビューの対象は固定時の照合表（drafts/manifest.json）で特定できる。原著の値から新しい統計検定は行っていない。
 
 [独立AIレビュー](reviews/independent-review.md)では4重要主張を個別に照合し、nの表現1件を修正後に再確認した。現在の提出用支線は `research/B02-growth-followup-20261121`。既存のマージ済PR #5とは別の追補である。
+
+提出先は[Draft PR #18](https://github.com/chameleonjp-lab/chameleon_library/pull/18)。[GitHubから取得した状態](publication.json)を記録した。未マージの成果をmainに取り込まれたものとして集計しない。
