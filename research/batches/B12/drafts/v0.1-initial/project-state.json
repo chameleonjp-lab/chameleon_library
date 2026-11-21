@@ -1,0 +1,50 @@
+{
+  "batch": "B12",
+  "title": "地域文化",
+  "updated_at": "2026-11-21T16:06:45.563251+00:00",
+  "edition_cutoff": "2026-11-20",
+  "base_commit": "b5e7f348b8dff8195689290a03101d928e75143c",
+  "branch": "research/B12-culture-20261122",
+  "version": "v0.1-initial",
+  "phase": "確認した範囲の初稿・独立AIレビュー前",
+  "taxonomy": {
+    "species": 241,
+    "genera": 12,
+    "id_start": "T0001",
+    "id_end": "T0241",
+    "modified": false
+  },
+  "question_count": 5,
+  "question_status_counts": {
+    "調査中": 5
+  },
+  "source_count": 7,
+  "claim_count": 26,
+  "important_claim_count": 26,
+  "search_log_count": 14,
+  "unresolved_count": 14,
+  "history_count": 8,
+  "comparison_count": 3,
+  "figure_count": 3,
+  "question_target_count": 20,
+  "next_ids": {
+    "source": "S-B12-008",
+    "claim": "C-B12-027",
+    "search": "L-B12-015",
+    "unresolved": "U-B12-015",
+    "history": "H-B12-009",
+    "comparison": "M-B12-004",
+    "figures_by_chapter": {
+      "CH23": "F-CH23-04"
+    }
+  },
+  "scientific_scope_complete": false,
+  "all_question_answers_complete": false,
+  "normal_web_research": true,
+  "deep_research_used": false,
+  "human_peer_review": false,
+  "independent_ai_review": "初稿固定後に全26重要Cを依頼する。現時点では未実施。",
+  "shared_files_modified": false,
+  "raw_pdf_or_data_copied_to_public_repository": false,
+  "source_study_count_note": "7資料。Callaway原本と電子転記、Renelの2巻はそれぞれ同じ資料系列。8文化記録は独立研究8件を意味しない。"
+}

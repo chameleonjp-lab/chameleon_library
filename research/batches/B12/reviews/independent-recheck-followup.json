@@ -1,0 +1,22 @@
+{
+  "batch": "B12",
+  "reviewer": "/root/b16_trade",
+  "reviewed_at_utc": "2026-11-21T16:36:08.173767+00:00",
+  "subject": "B12-R01のMarkdown複製箇所",
+  "decision": "02-story-records.mdのH008限界が修正済みJSONと一致し、現行本文・台帳に旧主張の残りがないことを確認。",
+  "checks": {
+    "current_prose_matches_history_limit": true,
+    "old_assertion_residual_outside_frozen_and_reviews": [],
+    "old_term_in_revision_history_only": [
+      "06-handoff.md"
+    ],
+    "all_26_scientific_claim_contents_unchanged": true,
+    "claim_changed_fields": [
+      "recheck"
+    ],
+    "frozen_files_unchanged": 27,
+    "manifest_sha256": "2d9fba84d1dd20a6cb2b52d3371dda82ff78f2de7d33deb969405e53e97a8d17"
+  },
+  "scope_note": "初回全26C照合と再確認の続き。記録状態の更新以外に科学的主張の変更はない。06-handoff.mdの旧語は削除済み表現の説明であり、現在の主張ではない。",
+  "author_may_proceed": true
+}

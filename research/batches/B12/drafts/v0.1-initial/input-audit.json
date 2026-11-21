@@ -1,0 +1,50 @@
+{
+  "batch": "B12",
+  "base_commit": "b5e7f348b8dff8195689290a03101d928e75143c",
+  "date_utc": "2026-11-21T15:44:04.767667+00:00",
+  "edition_cutoff": "2026-11-20",
+  "fixed_taxonomy": {
+    "species": 241,
+    "genera": 12,
+    "modified": false
+  },
+  "files": [
+    {
+      "path": "docs/research/00-research-plan.md",
+      "sha256": "5dddb48a9d4392219a95d2c2aebcd13a5aa055f9a0a6c3fd0d9fa687408ed6d6",
+      "read_scope": "対象章・必要節と固定台帳の前提を確認"
+    },
+    {
+      "path": "docs/research/01-book-outline.md",
+      "sha256": "416341f499a26cde6f954a2d4d9e9c4d7ad7f039b4788ccb9b8d7348584d4415",
+      "read_scope": "対象章・必要節と固定台帳の前提を確認"
+    },
+    {
+      "path": "docs/research/02-research-batches.md",
+      "sha256": "731b573672972f10f747da7663e7c1dc1a60a6db4d8ec1d61382f95f48729623",
+      "read_scope": "対象章・必要節と固定台帳の前提を確認"
+    },
+    {
+      "path": "docs/research/03-evidence-templates.md",
+      "sha256": "bddeebf7798fd4639dae87f6ad3308910768ec51f4e57966ab628919c9f0d296",
+      "read_scope": "対象章・必要節と固定台帳の前提を確認"
+    },
+    {
+      "path": "research/batches/B00/species-index.json",
+      "sha256": "f7303caa2b4cceaa6f246e8989cba6f7d34c89f346c435444c08f49b2f51a9e9",
+      "read_scope": "対象章・必要節と固定台帳の前提を確認"
+    }
+  ],
+  "scope_changes_must_be_logged": true,
+  "normal_web_research": true,
+  "deep_research_used": false,
+  "scope_recording_note": "初期探索の段階で7地域を保存し、主張台帳作成前の範囲とした。全検索開始前の凍結だったとは主張しない。ジンポー語資料の地域追加を探索表へ記録。",
+  "external_batch_context": [
+    {
+      "batch": "B09",
+      "commit": "c414ec415650277f59061c13f0f8a6b04b2a3694",
+      "status": "別作業枝の地域整理。B12の入力mainにはまだ含まれない。",
+      "use": "地名・自然分布・史料動物語を混同しない境界だけを参照。B09の分布から物語の動物を同定しない。"
+    }
+  ]
+}
