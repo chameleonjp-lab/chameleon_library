@@ -1,0 +1,512 @@
+[
+  {
+    "id": "L-B15-029",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "ローカル入力監査",
+    "goal": "事前資料・ID監査",
+    "query": "repo: B15 / Q26 / Q27 / existing S C L U maxima",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "B15の実資料なし、既存は次番号001表示のみ。B00分類241種を確認。",
+    "sources": [],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-001",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 0,
+      "id_map": "migration/id-map.json"
+    }
+  },
+  {
+    "id": "L-B15-030",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "Web検索・本文取得",
+    "goal": "夜間探索法",
+    "query": "chameleon nocturnal survey detection daytime search Farfan",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "Farfán2011の著者公開本文と出版社書誌を取得。",
+    "sources": [
+      "S-B15-021"
+    ],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-002",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 1,
+      "id_map": "migration/id-map.json"
+    }
+  },
+  {
+    "id": "L-B15-031",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "Web検索・本文取得",
+    "goal": "道沿い偏り",
+    "query": "chameleon edge effect paths Madagascar Metcalf Bayly",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "Metcalf2005の全文と機関書誌を取得。",
+    "sources": [
+      "S-B15-022"
+    ],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-003",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 2,
+      "id_map": "migration/id-map.json"
+    }
+  },
+  {
+    "id": "L-B15-032",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "Web検索・出版社本文",
+    "goal": "距離調査",
+    "query": "Brookesia Tsingy Bemaraha distance sampling Randrianantoandro 2008",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "Oryx出版社本文取得。距離からの推定と観察件数を区別。",
+    "sources": [
+      "S-B15-023"
+    ],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-004",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 3,
+      "id_map": "migration/id-map.json"
+    }
+  },
+  {
+    "id": "L-B15-033",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "Web検索・PDF該当節",
+    "goal": "微気候・季節",
+    "query": "Vohimana chameleons Marquis 2026 microclimate",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "2026年4月公表のPDF該当節取得。B06/B09と重複。",
+    "sources": [
+      "S-B15-024"
+    ],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-005",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 4,
+      "id_map": "migration/id-map.json"
+    }
+  },
+  {
+    "id": "L-B15-034",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "Web検索・前方後方参照",
+    "goal": "観察者・光の影響",
+    "query": "chameleon handling observer stress flash photography night survey",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "Ballen本文の接近による色変化を確認。撮影閃光の安全閾値研究は今回取得せず。",
+    "sources": [
+      "S-B15-025",
+      "S-B15-029",
+      "S-B15-031"
+    ],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-006",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 5,
+      "id_map": "migration/id-map.json"
+    }
+  },
+  {
+    "id": "L-B15-035",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "公式資料の該当箇所確認",
+    "goal": "研究倫理指針",
+    "query": "ASIH guidelines live amphibians reptiles field laboratory research 2004",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "公式PDFの観察・記録・飼育・獣医療項目を取得。",
+    "sources": [
+      "S-B15-025"
+    ],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-007",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 6,
+      "id_map": "migration/id-map.json"
+    }
+  },
+  {
+    "id": "L-B15-036",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "公式資料の該当箇所確認",
+    "goal": "機微な地点",
+    "query": "GBIF sensitive species occurrence data generalization Chapman 2020",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "公式文書の原記録保持、精度、理由、レビューを確認。",
+    "sources": [
+      "S-B15-026"
+    ],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-008",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 7,
+      "id_map": "migration/id-map.json"
+    }
+  },
+  {
+    "id": "L-B15-037",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "Web検索・代替全文",
+    "goal": "栄養実験",
+    "query": "Hoby 2010 nutritional metabolic bone disease veiled chameleon prevention",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "出版社本文403、著者公開本文抽出を取得。表画像・補足は未取得。",
+    "sources": [
+      "S-B15-027"
+    ],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-009",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 8,
+      "id_map": "migration/id-map.json"
+    }
+  },
+  {
+    "id": "L-B15-038",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "要旨・書誌確認",
+    "goal": "関連消化研究",
+    "query": "Hoby dry matter calcium digestibility 2011 2012 chameleon",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "PubMed要旨。2010研究系列と重複可能性を保留。",
+    "sources": [
+      "S-B15-028"
+    ],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-010",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 9,
+      "id_map": "migration/id-map.json"
+    }
+  },
+  {
+    "id": "L-B15-039",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "Web検索・該当本文",
+    "goal": "UV行動実験",
+    "query": "Karsten Ferguson 2009 panther chameleons UV dietary vitamin D3",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "著者公開Methods/Resultsを取得、6個体と間接指標を確認。",
+    "sources": [
+      "S-B15-029"
+    ],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-011",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 10,
+      "id_map": "migration/id-map.json"
+    }
+  },
+  {
+    "id": "L-B15-040",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "出版社要旨",
+    "goal": "UV強度と総量",
+    "query": "Ferguson 2021 chameleon UV zone dose 21591",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "出版社要旨まで。nと母親/卵の対応は未取得。",
+    "sources": [
+      "S-B15-030"
+    ],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-012",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 11,
+      "id_map": "migration/id-map.json"
+    }
+  },
+  {
+    "id": "L-B15-041",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "著者公開PDFの該当本文",
+    "goal": "初期社会経験",
+    "query": "Ballen Shine Olsson 2014 early social isolation chameleon",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "研究室公開PDFのpp.1–4をメモリで読み、B07と照合。",
+    "sources": [
+      "S-B15-031"
+    ],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-013",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 12,
+      "id_map": "migration/id-map.json"
+    }
+  },
+  {
+    "id": "L-B15-042",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "PubMed要旨",
+    "goal": "飼育下死因",
+    "query": "Aduriz 2024 mortality renal lesions zoo chameleons",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "PubMed要旨取得、412と腎病変分母を区別。",
+    "sources": [
+      "S-B15-032"
+    ],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-014",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 13,
+      "id_map": "migration/id-map.json"
+    }
+  },
+  {
+    "id": "L-B15-043",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "出版社本文・XML一部",
+    "goal": "施設出生・寿命",
+    "query": "Aduriz Plard 2026 chameleons life expectancy ZIMS",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "出版社本文とXML一部取得。時点保有と寿命標本を分離。",
+    "sources": [
+      "S-B15-033"
+    ],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-015",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 14,
+      "id_map": "migration/id-map.json"
+    }
+  },
+  {
+    "id": "L-B15-044",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "著者公開本文",
+    "goal": "野外と飼育寿命",
+    "query": "Eckhardt 2017 Furcifer labordi lifespan captive censoring",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "著者公開本文取得、飼育40、打ち切り、長期生存雌を確認。",
+    "sources": [
+      "S-B15-034"
+    ],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-016",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 15,
+      "id_map": "migration/id-map.json"
+    }
+  },
+  {
+    "id": "L-B15-045",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "要旨と本文断片",
+    "goal": "負担の測定指標",
+    "query": "Matas Keren Rotem Koren 2016 wildlife claws steroids chameleon",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "PubMed要旨・出版社索引断片。全文403、診断検証は未確認。",
+    "sources": [
+      "S-B15-035"
+    ],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-017",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 16,
+      "id_map": "migration/id-map.json"
+    }
+  },
+  {
+    "id": "L-B15-046",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "出版社本文",
+    "goal": "共有記録規格",
+    "query": "Wieczorek 2012 Darwin Core biodiversity data standard rights",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "PLOS原著の規格定義・項目の該当箇所を確認。",
+    "sources": [
+      "S-B15-036"
+    ],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-018",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 17,
+      "id_map": "migration/id-map.json"
+    }
+  },
+  {
+    "id": "L-B15-047",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "出版社要旨・書誌",
+    "goal": "飼育研究史",
+    "query": "Ferguson 1996 indoor husbandry panther chameleon vitamins UV",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "出版社要旨と書誌。外部索引のDOI末尾差は出版社へ統一。",
+    "sources": [
+      "S-B15-037"
+    ],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-019",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 18,
+      "id_map": "migration/id-map.json"
+    }
+  },
+  {
+    "id": "L-B15-048",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "Web検索",
+    "goal": "日本語追加探索",
+    "query": "カメレオン 観察 影響 夜間 調査 飼育 福祉 論文",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "主として一般案内や二次説明。主要主張の一次根拠へは採用せず。",
+    "sources": [],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-020",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 19,
+      "id_map": "migration/id-map.json"
+    }
+  },
+  {
+    "id": "L-B15-049",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "限定したWeb検索",
+    "goal": "訂正・撤回の探索",
+    "query": "Farfan 2011 Hoby 2010 Ballen 2014 correction erratum retraction",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "各対象に固有の訂正・撤回を確認できなかった。網羅確認ではなく残件を保持。",
+    "sources": [
+      "S-B15-021",
+      "S-B15-027",
+      "S-B15-031"
+    ],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-021",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 20,
+      "id_map": "migration/id-map.json"
+    }
+  },
+  {
+    "id": "L-B15-050",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "method": "ローカル書誌照合",
+    "goal": "重複監査",
+    "query": "repo sources.json: exact DOI and title match",
+    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
+    "result": "5資料が既存バッチと重複。URL数・バッチ数を独立研究数にしない。",
+    "sources": [
+      "S-B15-024",
+      "S-B15-029",
+      "S-B15-031",
+      "S-B15-033",
+      "S-B15-034"
+    ],
+    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "L-B15-022",
+      "original_path": "research/batches/B15/search-log.json",
+      "original_file_sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "preserved_path": "drafts/pre-collision-current/search-log.json",
+      "preserved_row_index": 21,
+      "id_map": "migration/id-map.json"
+    }
+  }
+]

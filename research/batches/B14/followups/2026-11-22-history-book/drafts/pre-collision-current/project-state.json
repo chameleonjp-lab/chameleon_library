@@ -1,0 +1,53 @@
+{
+  "project": "カメレオンライブラリー",
+  "batch": "B14",
+  "chapter": "CH25",
+  "version": "0.2-revised",
+  "research_date": "2026-11-22",
+  "timezone": "Asia/Tokyo",
+  "edition_cutoff": "2026-11-20",
+  "base_commit": "9f92f2a04164e15e2e5f9cf560a61f847c736db0",
+  "work_branch": "research/reconcile-and-expand-20261122",
+  "is_complete": false,
+  "deliverable_stage": "初稿固定・31重要主張の独立AI確認・4指摘反映・修正後独立再確認を完了。科学的受入0。",
+  "counts": {
+    "questions": 5,
+    "sources": 9,
+    "reused_sources": 11,
+    "claims": 31,
+    "searches": 18,
+    "unresolved": 10,
+    "histories": 13,
+    "figures": 3,
+    "comparisons": 13,
+    "methods": 6,
+    "inheritance_comparisons": 7,
+    "book_adopted_claims": 29,
+    "post_cutoff_audit_claims": 2,
+    "manuscript_paragraphs": 28,
+    "manuscript_characters": 5928,
+    "manuscript_characters_excluding_whitespace": 5909
+  },
+  "next_ids": {
+    "S": "S-B14-010",
+    "C": "C-B14-032",
+    "L": "L-B14-019",
+    "U": "U-B14-011",
+    "H": "H-B14-014",
+    "F": "F-CH25-04",
+    "M": "M-B14-014"
+  },
+  "question_statuses": {
+    "Q25-01": "限定的回答",
+    "Q25-02": "限定的回答",
+    "Q25-03": "限定的回答",
+    "Q25-04": "限定的回答",
+    "Q25-05": "限定的回答"
+  },
+  "scientifically_accepted_questions": 0,
+  "human_peer_review": false,
+  "independent_recheck": "reviews/independent-recheck.json",
+  "independent_studies_added": 0,
+  "study_count_note": "新しいB14資料9件は史料の版・伝記訳・公開記事。既存11資料を再確認しており、原著の研究数を増やしていない。全資料件数20を独立研究20件とはしない。",
+  "comparison_count_note": "標準M台帳13件＝方法史6件（M001–006）＋継承・訂正比較7件（M007–013）。研究数ではない。"
+}

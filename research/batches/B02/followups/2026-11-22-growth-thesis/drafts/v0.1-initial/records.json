@@ -1,0 +1,242 @@
+{
+  "schema_version": "1.0",
+  "batch": "B02",
+  "base_commit": "9f92f2a04164e15e2e5f9cf560a61f847c736db0",
+  "version": "0.1",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-22",
+  "scope": "U-B02-040を継承した学位論文の追加照合。Q06-05の限定的回答を維持。",
+  "new_sources": [
+    {
+      "id": "S-B02-073",
+      "authors": [
+        "Kristopher Brett Karsten"
+      ],
+      "title": "Sexual selection, social behavior, and conservation of chameleons in southwestern Madagascar",
+      "year": 2008,
+      "publication": "Oklahoma State University, PhD dissertation, May 2008",
+      "identifier": "Protected Areas document 261858; 学位論文標題紙・承認頁を確認。DOIは取得資料に見当たらず。",
+      "url": "https://protectedareas.mg/content/documents/eff27a9d-bf20-41f2-b248-c568759ba5bf/ab77850f62bc4c39873ead418d6c4b97.pdf",
+      "catalogue_url": "https://protectedareas.mg/document/show/261858",
+      "accessed_at": "2026-11-22",
+      "acquisition": "公開保管PDF162枚を取得。全章を科学的に精読したとはしない。",
+      "read_locations": "標題紙/承認頁（PDF1–2）、目次・図表目次（PDF6–13）、III章の誌面pp.96–105,114–117（PDF109–118,127–130）、末尾の学位要約（PDF162）。誌面99,114,117を画像でも確認。",
+      "local_sha256": "963bb3b6cbd9d223ea334b10a0adff6bad0eb578f01c6f6319bc57e7616faab5",
+      "source_type": "著者の博士学位論文。雑誌の人間による学術査読の有無と別。",
+      "study_relationship": "III章の場所・調査期・成長値はS-B02-057の2008年PNAS論文と対応。独立研究は追加しない。厳密な全個体ID照合はできていない。",
+      "redistribution": "原PDF・抽出本文・図表画像は公開リポジトリへ複製しない。書誌、確認箇所、自作要約だけを保存。"
+    }
+  ],
+  "new_claims": [
+    {
+      "id": "C-B02-136",
+      "question_ids": [
+        "Q06-05"
+      ],
+      "sources": [
+        "S-B02-073"
+      ],
+      "claim": "学位論文III章は、個体を恒久的に区別するため、足ごとに1本以下、合計3本の趾の末端を組み合わせて標識したと記す。翌朝に体を伸ばして頭胴長と全長を0.1 mm単位で測った。",
+      "taxon": "Furcifer labordi",
+      "taxon_id": "T0120",
+      "location": "誌面p.97 / PDF110",
+      "limits": "過去の研究方法の記述であり、観察者や飼育者への実施推奨ではない。著者が有害影響を観察しなかったという記述から、長期の影響がないとは判断しない。標識の符号表・個体ごとの測定表は今回確認できない。",
+      "evidence_type": "著者学位論文の方法・結果・図表と既存採用主張の照合",
+      "status": "条件付き",
+      "important": true,
+      "independent_studies_added": 0
+    },
+    {
+      "id": "C-B02-137",
+      "question_ids": [
+        "Q06-05"
+      ],
+      "sources": [
+        "S-B02-073"
+      ],
+      "claim": "Ranobeの調査期は2003年2月22日〜3月5日、2003年12月20日〜2004年1月30日、2005年12月5〜16日、2006年11月4日〜12月12日の4期である。成長図の暦日は、単一年の連続観察日ではない。",
+      "taxon": "Furcifer labordi",
+      "taxon_id": "T0120",
+      "location": "誌面p.96およびp.115 Fig.2説明 / PDF109,128",
+      "limits": "これは調査全体の期間。各再捕個体について初測定日と再測定日を示したものではなく、個体別の増加量・測定間隔を再計算できない。",
+      "evidence_type": "著者学位論文の方法・結果・図表と既存採用主張の照合",
+      "status": "条件付き",
+      "important": true,
+      "independent_studies_added": 0
+    },
+    {
+      "id": "C-B02-138",
+      "question_ids": [
+        "Q06-05"
+      ],
+      "sources": [
+        "S-B02-073",
+        "S-B02-057"
+      ],
+      "claim": "学位論文の再捕成長値は、雄n=24、頭胴長1.36±0.11 mm/日、雌n=3、1.26±0.65 mm/日で、±は標準誤差と記す。PNAS論文を照合した既存C-B02-132と同じ値であり、追加の独立した追試とは数えない。",
+      "taxon": "Furcifer labordi",
+      "taxon_id": "T0120",
+      "location": "学位論文誌面p.99 / PDF112、および既存追補C-B02-132",
+      "limits": "nの単位を個体IDごとに確認したわけではない。標準偏差へ換算してKirindyと比べない。百分率1.86%/日の分母と算式、各個体の対応は未確定。",
+      "evidence_type": "著者学位論文の方法・結果・図表と既存採用主張の照合",
+      "status": "条件付き",
+      "important": true,
+      "independent_studies_added": 0
+    },
+    {
+      "id": "C-B02-139",
+      "question_ids": [
+        "Q06-05"
+      ],
+      "sources": [
+        "S-B02-073"
+      ],
+      "claim": "Fig.2Aの頭胴長と暦日の図は1995年および2003〜2006年を合わせた資料である。Methodsには1995年3月18〜28日にRanobeで採集されたUMMZの標本8点が記される。個体ごとの成長曲線と同じ図ではない。",
+      "taxon": "Furcifer labordi",
+      "taxon_id": "T0120",
+      "location": "誌面p.98,p.115,p.117 / PDF111,128,130",
+      "limits": "標本8点の標本番号、保存前後の測長差、図の各点との対応は未確認。Fig.2Aの全点を別々の生体個体数として合算しない。図には性別・成長段階の記号があるが、個体IDを表す線はない。",
+      "evidence_type": "著者学位論文の方法・結果・図表と既存採用主張の照合",
+      "status": "条件付き",
+      "important": true,
+      "independent_studies_added": 0
+    },
+    {
+      "id": "C-B02-140",
+      "question_ids": [
+        "Q06-05"
+      ],
+      "sources": [
+        "S-B02-073"
+      ],
+      "claim": "同じ結果節に、再捕した雄n=6で頭胴長の変化が−0.26±0.30 mm/日だったという報告がある。一方、成体の体長と暦日の相関には雄n=61・雌n=55が使われる。この二つの集計は別である。",
+      "taxon": "Furcifer labordi",
+      "taxon_id": "T0120",
+      "location": "誌面p.99 / PDF112",
+      "limits": "負の測長変化を成長軟骨の縮小や、全個体の身体が縮んだ証拠とはしない。再捕6例の個体ID・区間・姿勢・誤差は取得できず、幼体の24/3との重なりも不明。",
+      "evidence_type": "著者学位論文の方法・結果・図表と既存採用主張の照合",
+      "status": "条件付き",
+      "important": true,
+      "independent_studies_added": 0
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B02-102",
+      "date": "2026-11-22",
+      "question_ids": [
+        "Q06-05"
+      ],
+      "query": "Kevin Karsten dissertation 2009 Furcifer labordi growth Ranobe thesis appendices",
+      "result": "初回検索の著者名は不正確だった。得られた標題紙でKristopher Brett Karsten、学位年2008と確認して以後修正。所在発見だけの段階は本文確認と数えない。",
+      "urls": [
+        "https://protectedareas.mg/content/documents/eff27a9d-bf20-41f2-b248-c568759ba5bf/ab77850f62bc4c39873ead418d6c4b97.pdf"
+      ],
+      "method": "通常Web検索2系統・公開本文取得・原図目視・既存台帳照合。Deep Researchは使用していない。"
+    },
+    {
+      "id": "L-B02-103",
+      "date": "2026-11-22",
+      "question_ids": [
+        "Q06-05"
+      ],
+      "query": "Kristopher Brett Karsten dissertation; Sexual selection social behavior conservation southwestern Madagascar",
+      "result": "公開目録document261858、PDF標題紙・承認頁・末尾要約を照合。目録pp.1–146に対して末尾要約は147頁、取得PDFは前付等を含む162枚。本文ページとPDF枚数を分けて記す。",
+      "urls": [
+        "https://protectedareas.mg/document/show/261858",
+        "https://protectedareas.mg/content/documents/eff27a9d-bf20-41f2-b248-c568759ba5bf/ab77850f62bc4c39873ead418d6c4b97.pdf"
+      ],
+      "method": "通常Web検索2系統・公開本文取得・原図目視・既存台帳照合。Deep Researchは使用していない。"
+    },
+    {
+      "id": "L-B02-104",
+      "date": "2026-11-22",
+      "question_ids": [
+        "Q06-05"
+      ],
+      "query": "Karsten2008 thesis PDF acquisition",
+      "result": "最初の直接取得は403、Web閲覧はファイル容量超過。同じ公開URLを通常のUser-Agentを付けたHTTP取得で読めた。162枚、SHA256を資料票へ保存。認証・購入・外部連絡は行わない。",
+      "urls": [
+        "https://protectedareas.mg/content/documents/eff27a9d-bf20-41f2-b248-c568759ba5bf/ab77850f62bc4c39873ead418d6c4b97.pdf"
+      ],
+      "method": "通常Web検索2系統・公開本文取得・原図目視・既存台帳照合。Deep Researchは使用していない。"
+    },
+    {
+      "id": "L-B02-105",
+      "date": "2026-11-22",
+      "question_ids": [
+        "Q06-05"
+      ],
+      "query": "Eckhardt A short story senescence Labord chameleon dissertation goediss-8355",
+      "result": "引用文献からDOI候補10.53846/goediss-8355を見つけたが、大学原本文を取得できず。引用資料の2019年と検索書誌の2020年は未照合。成長原データや付録を確認したとはしない。",
+      "urls": [
+        "https://doi.org/10.53846/goediss-8355",
+        "https://www.aimspress.com/article/doi/10.3934/mbe.2024280"
+      ],
+      "method": "通常Web検索2系統・公開本文取得・原図目視・既存台帳照合。Deep Researchは使用していない。"
+    },
+    {
+      "id": "L-B02-106",
+      "date": "2026-11-22",
+      "question_ids": [
+        "Q06-05"
+      ],
+      "query": "Karsten2008 Chapter III Methods Results table figures recapture individual ID",
+      "result": "III章の誌面96–105、114–117を読み、99/114/117頁を画像でも確認。個体標識法、調査期、集計図、nと誤差表示を区別した。確認した範囲に個体IDと各測定値の一覧を見つけられなかった。",
+      "urls": [
+        "https://protectedareas.mg/content/documents/eff27a9d-bf20-41f2-b248-c568759ba5bf/ab77850f62bc4c39873ead418d6c4b97.pdf"
+      ],
+      "method": "通常Web検索2系統・公開本文取得・原図目視・既存台帳照合。Deep Researchは使用していない。"
+    },
+    {
+      "id": "L-B02-107",
+      "date": "2026-11-22",
+      "question_ids": [
+        "Q06-05"
+      ],
+      "query": "Karsten2008 dissertation growth values versus S-B02-057 and C-B02-132",
+      "result": "新取得学位論文と既存の原著照合記録で雄24/雌3、平均と標準誤差の一致を確認。同一研究の別発表として扱い独立研究数を増やさない。PNAS全表を学位論文で置き換えない。",
+      "urls": [
+        "https://protectedareas.mg/content/documents/eff27a9d-bf20-41f2-b248-c568759ba5bf/ab77850f62bc4c39873ead418d6c4b97.pdf",
+        "https://doi.org/10.1073/pnas.0802468105"
+      ],
+      "method": "通常Web検索2系統・公開本文取得・原図目視・既存台帳照合。Deep Researchは使用していない。"
+    }
+  ],
+  "new_unresolved": [],
+  "issue_updates": [
+    {
+      "issue_id": "U-B02-040",
+      "question_ids": [
+        "Q06-05"
+      ],
+      "source_ids": [
+        "S-B02-073",
+        "S-B02-057",
+        "S-B02-056"
+      ],
+      "claim_ids": [
+        "C-B02-136",
+        "C-B02-137",
+        "C-B02-138",
+        "C-B02-139",
+        "C-B02-140"
+      ],
+      "status_before": "確認待ちを継承（部分前進）",
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "progress": "著者学位論文で個体標識法、4調査期、成長値の標準誤差、複数年・博物館標本を含む図、幼体再捕群と成体相関の別集計を確認した。",
+      "remaining": "個体ID・測定日・体長・区間の一覧、成長率百分率の分母/算式、RanobeとKirindyの条件をそろえた比較、保存標本の測長補正、PNAS成体平均n344/500の単位は未確認。",
+      "next": "学位論文とは別の公開元データ、原著の追加資料、大学保管のEckhardt学位論文と付録を取得して個体単位で対応させる。"
+    }
+  ],
+  "closed_issue_ids": [],
+  "independent_studies_added": 0,
+  "next_ids": {
+    "source": "S-B02-074",
+    "claim": "C-B02-141",
+    "search": "L-B02-108",
+    "unresolved": "U-B02-053"
+  },
+  "scientific_completion": false
+}

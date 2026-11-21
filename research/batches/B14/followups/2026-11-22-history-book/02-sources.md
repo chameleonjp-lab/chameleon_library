@@ -1,0 +1,205 @@
+# B14 資料台帳（v0.2）
+
+新規9件、既存再読11件。現在表示の監査2件は本版に不採用。
+
+## S-B14-018　Pseudodoxia Epidemica, Book III, Chapter XXI: Of the Chameleon（1646年初版）
+
+[Thomas Browne; 電子転写 She-philosopher](https://www.she-philosopher.com/library/browne-chameleon_Pt2.html)、1646。
+
+確認：本文の該当章。初版 III.21, pp.157–163。空気食説、伝聞の列挙、自身の観察経験の欠如を述べる段落。
+
+限定：原刊画像未照合。1672年版との比較はこの章の転写同士。Peirescの一文がどの中間版で加わったかは未確認。
+
+採否：制限を明記して採用。
+
+## S-B14-019　World’s oldest chameleon
+
+[Florida Museum of Natural History](https://www.floridamuseum.ufl.edu/science/worlds-oldest-chameleon/)、2016。
+
+確認：記事本文と冒頭編集注。冒頭 Editor’s note、2016年記事本文、2020年記事へのリンク。
+
+限定：現在取得できた本文で訂正注を確認。2026-11-20当日の保存版は確認していない。旧本文の残存を現在の研究結論とはしない。
+
+採否：締切後の資料監査・次版候補。現在表示の比較は本版本文に不採用。。
+
+## S-B14-020　World’s oldest chameleon found in amber fossil
+
+[Stephenie Livingston / University of Florida News](https://archive.news.ufl.edu/articles/2016/03/worlds-oldest-chameleon-found-in-amber-fossil-1.html)、2016。
+
+確認：記事本文。2016-03-04の日付、見出し、本文末まで。
+
+限定：取得した記事本文では訂正注が見当たらない。サイト全体の訂正不存在、全時点の表示、全文検索の網羅性は主張しない。
+
+採否：締切後の資料監査・次版候補。現在表示の比較は本版本文に不採用。。
+
+## S-B14-021　Earliest example of a rapid-fire tongue found in ‘weird and wonderful’ extinct amphibians
+
+[Florida Museum of Natural History](https://www.floridamuseum.ufl.edu/science/earliest-rapid-fire-tongue-found-in-amphibians/)、2020。
+
+確認：記事本文。Susan Evansの指摘、再検討、Adolf Perettiによる別標本の提供と画像、2020年論文へのリンク。
+
+限定：取材で報告された研究経過を示す。技術的結論は原著を使う。最古・倫理・合法性をこの記事だけで保証しない。
+
+採否：制限を明記して採用。
+
+## S-B14-022　Les Observations de plusieurs singularitez & choses memorables（1555年版、カメレオンの章）
+
+[Pierre Belon; 電子転写 James Eason](https://penelope.uchicago.edu/oddnotes/belonchamaeleon.html)、1555。
+
+確認：該当箇所の抜粋。chap. XXXIIII, pp.104r–105v（転写サイトの表示）。カイロの生垣・ナイル岸、舌による昆虫捕獲と消化器の説明。
+
+限定：原刊画像・章全体は未照合。この抜粋だけではBrowneがBelonに帰した胃内容物の解剖を裏付けられない。現代種、個体数、観察年は不明。
+
+採否：制限を明記して採用。
+
+## S-B14-023　N. Claudii Peiresci Vita（1641）／The Mirrour of true Nobility and Gentility（1657年英訳）
+
+[Pierre Gassendi; William Rand（英訳）; 電子転写 James Eason](https://penelope.uchicago.edu/oddnotes/pereiscchameleon.html)、1657。
+
+確認：該当箇所の抜粋。Book V, pp.150–153。Peirescの飼育、8個体、冬の死亡、餌、眼、解剖。
+
+限定：Peiresc自身の日記ではなくGassendiの伝記をRandが訳した本文。年1637は抜粋の角括弧表示もある。原ラテン語・原刊画像は未照合。
+
+採否：制限を明記して採用。
+
+## S-B14-024　Exotericarum Exercitationum Liber, CXCVI §4（1607年参照版）
+
+[Julius Caesar Scaliger; 電子転写 James Eason](https://penelope.uchicago.edu/oddnotes/scaligerchamaeleon.html)、1607。
+
+確認：該当節の抜粋。CXCVI §4, pp.264v–265r。Landiusから得た情報と、他者からの情報を分ける箇所。
+
+限定：Scaliger本人の直接観察とはしない。原刊画像・初版・観察年月未確認。5個体購入の報告と1個体の採餌エピソードを分ける。
+
+採否：制限を明記して採用。
+
+## S-B14-025　【動物学】カメレオンはフォトニック結晶をカムフラージュに利用する
+
+[Nature Japan](https://www.natureasia.com/ja-jp/earth-env/research/9786)、2015。
+
+確認：記事本文。2015-03-11、原著DOI表示、冒頭の対比と末段落の色素・構造色の組合せ。
+
+限定：独立した生物実験ではない。見出しや冒頭だけで『色素は無関係』と要約しない。更新履歴は未確認。
+
+採否：制限を明記して採用。
+
+## S-B14-026　季刊「生命誌」111号 PAPER CRAFT パンサーカメレオン
+
+[JT生命誌研究館](https://www.brh.co.jp/publication/journal/111/papercraft)、2022。
+
+確認：記事の色変化説明と参考文献。111号（2022.12）、結晶間隔と黄色色素の説明、Nat. Commun. 6:6368 (2015)への参照。
+
+限定：色説明の受容を確認した事例。舌の倍率など他の説明全体を検証・承認していない。現在の頁の更新履歴は不明。
+
+採否：制限を明記して採用。
+
+## 既存資料の再読
+
+### S-B11-002　Aristotle, History of Animals II.11, D’Arcy Thompson英訳
+
+[閲覧URL](https://classics.mit.edu/Aristotle/history_anim.2.ii.html)。本文の該当章。
+
+箇所：Book II, Part 11 全節（ウェブ行116–123）
+
+対象：{"animals": null}
+
+限定：原ギリシア語と原刊画像は今回再照合していない。章内の不在確認を著作全体の不在としない。
+
+### S-B11-003　Pliny, Naturalis Historia VIII.51 §§120–122（Mayhoff校訂1909電子化）
+
+[閲覧URL](https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/8*.html)。本文の該当節。
+
+箇所：VIII.51 §122のラテン語、飲食せず空気を栄養とする箇所
+
+対象：{"animals": null}
+
+限定：現代の生物事実の根拠ではなく、著作が伝える説明の根拠。最初の考案者・正確な観察日を決めない。
+
+### S-B11-008　Browne, Pseudodoxia Epidemica III.xxi（1672年第6版）
+
+[閲覧URL](https://penelope.uchicago.edu/pseudodoxia/pseudo321.html)。本文の該当章。
+
+箇所：III.xxi pp.172–179、空気食説の引用群、直接観察経験の欠如、Peiresc/Vizzaniusの記述
+
+対象：{"animals": null}
+
+限定：電子転写。同著作1646年版との差分であって独立した動物実験ではない。中間版の変更時点は未確認。
+
+### S-B11-012　Perrault, Description anatomique d’un cameleon…（1669）
+
+[閲覧URL](https://archive.org/stream/BIUSante_05291/BIUSante_05291_djvu.txt)。文字認識本文の該当箇所。
+
+箇所：p.5（エジプトからの生体）、pp.11–12（色と反復）、p.21（死後解剖）、pp.33–34（採餌と消化管）、pp.36–38（解釈・道徳的使用）。OCRウェブ行332–349,529–562,857–860,1270–1317,1355–1435。
+
+対象：{"animals": 1, "species": "現代種未確定", "trials": null}
+
+限定：今回原刊画像は再取得できず、画像位置はB11記録を継承。古綴り・OCR誤りがあるため長い直接引用を採らない。1生体の観察と死後解剖を2個体に数えない。
+
+### S-B05-001　de Groot & van Leeuwen 2004, Evidence for an elastic projection mechanism in the chameleon tongue
+
+[閲覧URL](https://www.researchgate.net/publication/8499253_Evidence_for_elastic_projection_mechanism_in_the_chameleon_tongue)。著者公開原著の文字抽出・該当節。
+
+箇所：pp.761–770、Abstract、Introduction、§2 Morphological observations、§3 Experimental methods、Discussion、末尾受理・公開日
+
+対象：{"dissection": {"Chamaeleo pardalis": 2, "Chamaeleo jacksonii": 1, "Chamaeleo chamaeleon": 2}, "video": {"Chamaeleo pardalis": {"animals": 1, "recordings": 13, "fps": 250}, "Chamaeleo melleri": {"animals": 1, "recordings": 25, "fps": 250}}, "xray": "同じC. melleri、500 frames/s"}
+
+限定：原著の旧学名を保持。撮影回数は個体数でない。解剖群と撮影群の個体重複は未確定。画像照合は今回未実施。直接の内部ひずみ等は未測定と論文が述べる。
+
+### S-B03-001　Teyssier et al. 2015, Photonic crystals cause active colour change in chameleons
+
+[閲覧URL](https://pmc.ncbi.nlm.nih.gov/articles/PMC4366488/)。原著HTMLの該当節。
+
+箇所：Abstract、Results、Figs.1–2 captions、Discussion、Methods Animals / Histology / Osmotic pressure experiments
+
+対象：{"Furcifer pardalis": {"adult_males": 5, "adult_females": 4, "juveniles": 4}, "other_species": "Chamaeleo calyptratus, Rhampholeon spectrum, Kinyongia matschiei；層比較の個体数は当該本文で未確定"}
+
+限定：13個体は組織観察の採集構成であり各実験の同一分母ではない。全241種の同一機構、赤外線反射の体温効果の実証、色素機能の否定へ広げない。
+
+### S-B01-004　Daza et al. 2016, Mid-Cretaceous amber fossils illuminate the past diversity of tropical lizards
+
+[閲覧URL](https://www.researchgate.net/publication/296706990_Mid-Cretaceous_amber_fossils_illuminate_the_past_diversity_of_tropical_lizards)。著者公開原著の文字抽出・該当節。
+
+箇所：Science Advances 2:e1501080、Results Stem Chamaeleonidae、Figs.2K/3 caption、Methods Specimen origin、Acknowledgments（pp.1–8中の該当箇所）
+
+対象：{"amber_specimens_total": 12, "putative_stem_chameleon": 1, "specimen_id": "JZC Bu154"}
+
+限定：一部本文にJCZという綴りもあるが標本同一性は2020論文と照合。科の外に置いた2016仮説を現在の分類としない。原購入・発掘日の完全な履歴は不明。
+
+### S-B01-005　Daza et al. 2020, Enigmatic amphibians in mid-Cretaceous amber were chameleon-like ballistic feeders
+
+[閲覧URL](https://www.academia.edu/179547425/Enigmatic_amphibians_in_mid_Cretaceous_amber_were_chameleon_like_ballistic_feeders)。公開稿の文字抽出の該当箇所＋公式書誌。
+
+箇所：公開稿 pp.3–7、Systematic palaeontology、Holotype / Paratype / Referred specimen、JZC Bu154の再同定、舌器官と系統解析。UCL書誌でScience 370:687–691を照合。
+
+対象：{"specimens": 3, "holotype": "GRS-Ref-060829", "paratype": "JZC Bu154（2016年と同じ幼体）", "referred": "GRS-Ref-27746"}
+
+限定：UCL受理稿PDFの取得は失敗。別経路の稿にはSubmitted Manuscript: Confidentialのヘッダがあり最終版との逐語一致は未確認。500 m/sという速度の誤記らしき箇所は不採用。現生カメレオン科の資料数に含めない。
+
+### S-B02-047　Glaw et al. 2021, Extreme miniaturization of a new amniote vertebrate and insights into the evolution of genital size in chameleons
+
+[閲覧URL](https://pmc.ncbi.nlm.nih.gov/articles/PMC7844282/)。原著HTMLの該当節。
+
+箇所：Taxonomy / Holotype / Paratype、Fig.1 captions、Methods Sampling / Morphological measurements、Acknowledgements、Author information
+
+対象：{"Brookesia_nana_types": 2, "holotype": "ZSM 1660/2012, male, collected 2012-12-01", "paratype": "UADBA-R/FGZC 3752, female, collected 2012-11-29", "comparative_genital_dataset": "97 adult males of 52 species"}
+
+限定：新種2個体と属をまたぐ比較標本群を混同しない。細かな採集座標は本台帳に転載しない。個別協力者の全役割、未記名者の氏名はわからない。
+
+### S-B03-029　Glaw et al. 2025, Towards a revision of the Malagasy chameleons of the Calumma gallus complex: Redefinition of Calumma nasutum based on a museomics approach and descriptions of two new species
+
+[閲覧URL](https://www.researchgate.net/publication/397057380_Towards_a_revision_of_the_Malagasy_chameleons_of_the_Calumma_gallus_complex_Redefinition_of_Calumma_nasutum_based_on_a_museomics_approach_and_descriptions_of_two_new_species)。著者公開原著の文字抽出・該当節＋公式書誌。
+
+箇所：Salamandra 61(4):442–466、pp.442–444 Introduction / Museomics、p.451 Molecular and morphological identity、Table 1、Acknowledgements。Zenodo v1書誌。
+
+対象：{"historical_lectotype_sequenced": 1, "specimen": "MNHN-RA-1994.610 (= MNHN-RA-6643C)", "broader_dataset": "表全行の数値画像照合は未完了。総数を採用しない。"}
+
+限定：文字抽出で数字・固有名に欠落。核の遺伝情報などの未解決を論文自体が挙げる。1836年原記載と2020年原論文の全面再読は未了。すべての旧C. nasutum記録を一括改名しない。
+
+### S-B04-012　Collins et al. 2026, Correction: A new twist in the evolution of chameleons uncovers an extremely specialized optic nerve morphology
+
+[閲覧URL](https://pmc.ncbi.nlm.nih.gov/articles/PMC12848111/)。訂正文全文。
+
+箇所：2026-01-27訂正文、Fig.4のHTML読込み不具合、PDFには問題がなかったという説明、原記事訂正の記載
+
+対象：{"new_experiment": false}
+
+限定：表示上の訂正の対象を確認した。視神経の結論全体の撤回としない。原研究を新たに独立検証した訂正文でもない。

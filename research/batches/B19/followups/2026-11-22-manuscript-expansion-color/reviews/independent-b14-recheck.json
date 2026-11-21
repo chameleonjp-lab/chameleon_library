@@ -1,0 +1,285 @@
+{
+  "reviewer": "/root/b07_research (B14担当・B19色稿の執筆者とは別)",
+  "author": "/root",
+  "date": "2026-11-22",
+  "timezone": "Asia/Tokyo",
+  "human_peer_review": false,
+  "initial_manifest_sha256": "0f8737999f83af738824ce101f05eca0c3b2067ae045b8462e6fc7c534ed1016",
+  "stage": "初稿の独立AIレビュー後、著者修正の全差分を再確認済み",
+  "initial_review_scope": {
+    "paragraphs": 30,
+    "intake_decisions": 71,
+    "source_access_rows": 12
+  },
+  "recheck_scope": "指摘5件、全30段落の直接出典・継承出典、全71採否と採用範囲、Q別採否、文字数、取得範囲、著者一覧と基点案内の修正、初稿/入力/既存稿/既存レビューの保護。",
+  "findings": [
+    {
+      "id": "R-B19-COLOR-001",
+      "result": "解消",
+      "paragraph_ids": [
+        "CH07-P013"
+      ],
+      "reason": "励起/発光の図のC. globiferと組織切片のC. crypticumを区別し、同じC. crypticumでの別の発光測定を明記した。source-accessのFig1B/2と標本番号が原著caption/Methodsと一致する。",
+      "primary_location": "Prötzel2018 Fig1B/C p.2、Fig2 p.3、Methods Fluorescence spectroscopy p.6",
+      "doi": "10.1038/s41598-017-19070-7"
+    },
+    {
+      "id": "R-B19-COLOR-002",
+      "result": "解消",
+      "paragraph_ids": [
+        "CH08-P006"
+      ],
+      "reason": "頭の最大明度と、頭部の色が変わる速さを分けた。原著の知覚色差/時間という方法に整合し、明度上昇速度に置き換えていない。",
+      "primary_location": "Ligon & McGraw2013 Methods/Results/Discussion p.2",
+      "doi": "10.1098/rsbl.2013.0892"
+    },
+    {
+      "id": "R-B19-COLOR-003",
+      "result": "解消",
+      "paragraph_ids": "全30段落のsource_ids、全71採否を再確認",
+      "reason": "直接出典11資料と旧Cの全出典を別欄に分け、S007/009/010/018/020/023/026と今回不採用S025を直接出典から除いた。S025は取得記録のみ。C036は2025側の以前の個体測定への参照に限定、2020全文の再読としない。C047/023/064の採用部分と今回読んだ資料を明示した。C054を保留へ移し、38条件付き/33保留、Q別採否、段落対応が一致する。",
+      "primary_location": "既存一次資料照合範囲、Karger2025 Methods、Troscianko2015方法、Major2025方法、現行台帳全行",
+      "web_refs": [
+        "turn797068102view0",
+        "turn797068102view1"
+      ],
+      "new_original_results_confirmed": false
+    },
+    {
+      "id": "R-B19-COLOR-004",
+      "result": "解消",
+      "paragraph_ids": [
+        "CH08-P004",
+        "CH08-P005"
+      ],
+      "reason": "同じ視覚モデル内での刺激への色反応比較と、鳥反応/鳥視覚対ヘビ反応/ヘビ視覚の組合せを明記した。原著Fig2の細実線と太破線の比較を混同しない。",
+      "primary_location": "Stuart-Fox et al.2008 Results p.327、Fig2 p.328",
+      "doi": "10.1098/rsbl.2008.0173"
+    },
+    {
+      "id": "R-B19-COLOR-005",
+      "result": "解消",
+      "paragraph_ids": [
+        "CH08-P011"
+      ],
+      "reason": "皮膚の赤外反射の実測と、深層結晶の構造から計算した反射の形を分けた。太陽光分布の計算と実際の体温変化の違いも維持する。",
+      "primary_location": "Teyssier2015 Results Function of D-iridophores、Fig3b/c",
+      "doi": "10.1038/ncomms7368"
+    }
+  ],
+  "counts": {
+    "paragraphs": 30,
+    "claims": 71,
+    "adopted": 38,
+    "held": 33,
+    "direct_sources": 11,
+    "source_rows": 12,
+    "chapter_chars": {
+      "CH07": 3084,
+      "CH08": 2812
+    },
+    "new_body_chars": 5896,
+    "total_body_chars": 11246
+  },
+  "changed_body_paragraphs": [
+    "CH07-P013",
+    "CH08-P004",
+    "CH08-P005",
+    "CH08-P006",
+    "CH08-P011"
+  ],
+  "unchanged_body_paragraphs": [
+    "CH07-P001",
+    "CH07-P002",
+    "CH07-P003",
+    "CH07-P004",
+    "CH07-P005",
+    "CH07-P006",
+    "CH07-P007",
+    "CH07-P008",
+    "CH07-P009",
+    "CH07-P010",
+    "CH07-P011",
+    "CH07-P012",
+    "CH07-P014",
+    "CH07-P015",
+    "CH08-P001",
+    "CH08-P002",
+    "CH08-P003",
+    "CH08-P007",
+    "CH08-P008",
+    "CH08-P009",
+    "CH08-P010",
+    "CH08-P012",
+    "CH08-P013",
+    "CH08-P014",
+    "CH08-P015"
+  ],
+  "remaining_new_review_findings": 0,
+  "first_review_manifest_protected": true,
+  "input_files_protected": 45,
+  "old_manuscript_files_protected": 38,
+  "initial_files_protected": 16,
+  "initial_review_files_protected": 6,
+  "current_author_hashes": {
+    "CH07-CH08-intake.json": "665c52335d296808d06831d73ed48d91e53ccd51514432b0401fa84a5ddffe6c",
+    "CH07-manuscript.md": "09a029e91aecfa3ae2c31e03b1b45defe32526a24d55eec3aa6a23e549a0a815",
+    "CH07-paragraph-map.json": "5bfc3b6cbbef2932ebcac8939fa08aa7152b53da34cbfe66f2e65893b88044a3",
+    "CH08-manuscript.md": "789b298ad95e8961eaa42d03d606d87f68546669e7f7b35fe3cadc2b147e8bf2",
+    "CH08-paragraph-map.json": "147f660b52f0428717dea387d037b25e124c7031dc16372f6c3728547de14c87",
+    "README.md": "e9b474791a79bc00868c893bcac0114e938ab47855641f2b923410d5f9378140",
+    "chapter-overlap.md": "c2dea0eae6dd540ab86d4e0685d5169aaf8dfd1beecb8581f71ee801c9713a5e",
+    "figure-plan.md": "033734f0250974508f701ddf62d20637743c5839efcae37145a88b47b204a71e",
+    "handoff.md": "be0157716e3394e0d6c32e44e00b62519cad79205818f880845b00e06054ccff",
+    "input-audit.json": "ecc19b73bbdf3119b8de431c16b73d515c38a519bd7204da2f6d368155852768",
+    "manuscript-state.json": "83e09839bf7e637968ce48cd9582ed1e64f75d09c9c83843b22f694b8380ac74",
+    "question-status.json": "4932e03a2151770c7bf581f37b306f9daa17a180195f96f7eb7a598975a1252f",
+    "records.json": "0969badc1bdb6f13a34c67fc53efa3bff9b66f69f68f7b65df25ff69e037e272",
+    "references.md": "9c3b42e10759d369a4b887ad8044e1f5b8886cfd08cda67bd0fa66dd377deb4f",
+    "source-access.json": "86fc19c38423e8aba2c1a0db7ee63c87a53d9859e61965faab87e2d04af5891a",
+    "verification.json": "8750b4aab9be205241be5171c773a86713bdf8b38c130dfac3a0c6462e5636b8"
+  },
+  "recheck_coverage": "independent-b14-recheck-coverage.json",
+  "machine_checks": [
+    {
+      "check": "初稿16ファイル不変",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "初稿manifest不変",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "入力45ファイル不変",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "先行独立レビュー6ファイル不変",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "71件すべてを保持",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "38採用33保留",
+      "passed": true,
+      "detail": {
+        "条件を付ければ執筆可能": 38,
+        "重要な根拠が不足し、追加調査が必要": 33
+      }
+    },
+    {
+      "check": "直接出典11と取得台帳12を区別",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "直接出典のない取得済み行はS025のみ",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "7未再読出典とS025を直接出典に含めない",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "直接出典から段落の逆引きが一致",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "段落と採否の相互参照が一致",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "保留には採用段落と直接採用出典がない",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "採用には段落と取得済み直接出典がある",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C054を本文採用から外した",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "全30段落で旧出典を別欄へ保存",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "10正式Qは不変",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Q別採否と71採否が一致",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CH07の15段落・文字数とmapが一致",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CH08の15段落・文字数とmapが一致",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "本文の変更は指摘した5段落のみ",
+      "passed": true,
+      "detail": [
+        "CH07-P013",
+        "CH08-P004",
+        "CH08-P005",
+        "CH08-P006",
+        "CH08-P011"
+      ]
+    },
+    {
+      "check": "現在の文字数が一致",
+      "passed": true,
+      "detail": {
+        "CH07": 3084,
+        "CH08": 2812
+      }
+    },
+    {
+      "check": "採否と検証件数が一致",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "著者申告の全変更ファイルとhashが一致",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "checks_count": 23,
+  "checks_failed": 0,
+  "author_files_modified_by_reviewer": false,
+  "initial_files_modified_by_reviewer": false,
+  "scientific_complete": false,
+  "chapter_acceptance_complete": false,
+  "verdict": "5指摘は解消。記載した限定範囲で提出可能。全原著・全補足・原データの全面再確認、章全体の受入、30章全体の照合を完了した意味ではない。",
+  "limits": [
+    "Barends2025は要旨の解釈として保持し、Methods/Results全文を読んだ扱いにしない。",
+    "睡眠C061/062とC054を含む33件は今回の本文では保留。旧台帳の確認済み事項を削除しない。",
+    "共有個体の全ID対応、原画像・元測定値・補足全体の再解析を行っていない。",
+    "同じ論文の再読とこのレビューを独立した新しい研究数へ加えない。"
+  ]
+}

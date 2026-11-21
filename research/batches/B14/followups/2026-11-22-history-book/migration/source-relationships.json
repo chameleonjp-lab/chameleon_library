@@ -1,0 +1,118 @@
+{
+  "scope": "同じ原資料・別版・別言語を区別する出自付き対応。独立研究数の確定ではない。",
+  "records": [
+    {
+      "source_id": "S-B14-019",
+      "related_source_id": "S-B14-014",
+      "relationship": "same_web_page",
+      "related_origin": "github-pr34-d40b6240d14f13b129a2917262ab84abcac7c440",
+      "note": "2016年博物館記事。現在表示の観測は締切後監査で、本版に不採用。",
+      "adds_independent_study": false
+    },
+    {
+      "source_id": "S-B14-021",
+      "related_source_id": "S-B14-015",
+      "relationship": "same_web_page",
+      "related_origin": "github-pr34-d40b6240d14f13b129a2917262ab84abcac7c440",
+      "note": "2020年博物館記事。既存研究と同じ経緯紹介で、追加独立研究ではない。",
+      "adds_independent_study": false
+    },
+    {
+      "source_id": "S-B11-003",
+      "related_source_id": "S-B14-001",
+      "relationship": "same_consulted_edition",
+      "related_origin": "github-pr34-d40b6240d14f13b129a2917262ab84abcac7c440",
+      "note": "PlinyのMayhoff1909電子本文。",
+      "adds_independent_study": false
+    },
+    {
+      "source_id": "S-B11-008",
+      "related_source_id": "S-B14-003",
+      "relationship": "same_consulted_edition",
+      "related_origin": "github-pr34-d40b6240d14f13b129a2917262ab84abcac7c440",
+      "note": "Browne1672年第6版の同じ章。",
+      "adds_independent_study": false
+    },
+    {
+      "source_id": "S-B11-012",
+      "related_source_id": "S-B14-004",
+      "relationship": "same_publication_different_access",
+      "related_origin": "github-pr34-d40b6240d14f13b129a2917262ab84abcac7c440",
+      "note": "Perrault1669。こちらのOCRと外部の該当画像確認を区別。",
+      "adds_independent_study": false
+    },
+    {
+      "source_id": "S-B05-001",
+      "related_source_id": "S-B14-006",
+      "relationship": "same_article",
+      "related_origin": "github-pr34-d40b6240d14f13b129a2917262ab84abcac7c440",
+      "note": "舌2004。同じ原著を独立研究へ二重加算しない。",
+      "adds_independent_study": false
+    },
+    {
+      "source_id": "S-B03-001",
+      "related_source_id": "S-B14-007",
+      "relationship": "same_article",
+      "related_origin": "github-pr34-d40b6240d14f13b129a2917262ab84abcac7c440",
+      "note": "色2015。方法別の分母を保持。",
+      "adds_independent_study": false
+    },
+    {
+      "source_id": "S-B01-004",
+      "related_source_id": "S-B14-009",
+      "relationship": "same_article",
+      "related_origin": "github-pr34-d40b6240d14f13b129a2917262ab84abcac7c440",
+      "note": "Daza2016。同じBu154を2020と共有。",
+      "adds_independent_study": false
+    },
+    {
+      "source_id": "S-B01-005",
+      "related_source_id": "S-B14-010",
+      "relationship": "same_article",
+      "related_origin": "github-pr34-d40b6240d14f13b129a2917262ab84abcac7c440",
+      "note": "Daza2020。公開稿・最終版の閲覧範囲を区別。",
+      "adds_independent_study": false
+    },
+    {
+      "source_id": "S-B02-047",
+      "related_source_id": "S-B14-011",
+      "relationship": "same_article",
+      "related_origin": "github-pr34-d40b6240d14f13b129a2917262ab84abcac7c440",
+      "note": "B. nana2021。2タイプ標本と別の比較群を区別。",
+      "adds_independent_study": false
+    },
+    {
+      "source_id": "S-B04-012",
+      "related_source_id": "S-B14-013",
+      "relationship": "same_correction_notice",
+      "related_origin": "github-pr34-d40b6240d14f13b129a2917262ab84abcac7c440",
+      "note": "2026年の正式訂正。元B04の題名票は変更しない。",
+      "adds_independent_study": false
+    },
+    {
+      "source_id": "S-B11-002",
+      "related_source_id": "S-B14-002",
+      "relationship": "same_work_different_language_or_edition",
+      "related_origin": "github-pr34-d40b6240d14f13b129a2917262ab84abcac7c440",
+      "note": "Aristotleの英訳とギリシア語校訂本文。確認範囲を合算しない。",
+      "adds_independent_study": false
+    },
+    {
+      "source_id": "S-B14-018",
+      "related_source_id": "S-B14-003",
+      "relationship": "same_work_different_edition",
+      "related_origin": "github-pr34-d40b6240d14f13b129a2917262ab84abcac7c440",
+      "note": "Browne1646年初版と1672年第6版。異版比較を同一本文としない。",
+      "adds_independent_study": false
+    },
+    {
+      "source_id": "S-B14-022",
+      "related_source_id": "S-B14-016",
+      "relationship": "related_work_different_edition_and_access",
+      "related_origin": "github-pr34-d40b6240d14f13b129a2917262ab84abcac7c440",
+      "note": "Belon1555年版抜粋と1553年版の書誌。1553年本文を取得したとはしない。",
+      "adds_independent_study": false
+    }
+  ],
+  "independent_study_count": null
+}

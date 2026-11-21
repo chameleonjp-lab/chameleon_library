@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-22",
+  "scope": "共有validatorの既存の構文・番号・件数・参照・相対リンクの関数を読み取り専用で実行。入力ファイルの収集だけはGitを呼ばず実ファイルを列挙。",
+  "shared_validator_sha256": "0239586967abdbca8871ae1db51aa0c1a879cdf8577e3865ea913f5257bd186a",
+  "git_operations_performed": false,
+  "executed_methods": [
+    "read_files",
+    "check_questions",
+    "check_archives",
+    "collect_records",
+    "check_references",
+    "check_links_and_old_repository"
+  ],
+  "not_run": [
+    "check_management",
+    "check_protection",
+    "run全体"
+  ],
+  "not_run_reason": "Git操作禁止とB15範囲指定に従う。全体管理・保護検査はrootの工程。",
+  "b15": {
+    "coverage": "structured_records",
+    "baseline_counts": {
+      "S": 20,
+      "C": 43,
+      "L": 28,
+      "U": 16,
+      "F": 6,
+      "M": 8,
+      "Q": 10
+    },
+    "followups": [
+      {
+        "path": "research/batches/B15/followups/2026-11-22-observation-book/records.json",
+        "new_records": {
+          "S": 17,
+          "C": 38,
+          "L": 22,
+          "U": 12,
+          "F": 4,
+          "M": 14
+        },
+        "issue_updates": 0,
+        "closed_issue_ids": []
+      }
+    ],
+    "effective_counts": {
+      "S": 37,
+      "C": 81,
+      "L": 50,
+      "U": 28,
+      "F": 10,
+      "M": 22,
+      "Q": 10
+    },
+    "next_ids": {
+      "S": "S-B15-038",
+      "C": "C-B15-082",
+      "L": "L-B15-051",
+      "U": "U-B15-029",
+      "M": "M-B15-023"
+    },
+    "chapter_figure_next_ids": {
+      "CH26": "F-CH26-06",
+      "CH27": "F-CH27-06"
+    },
+    "archived_catalog_counts": {},
+    "effective_count_scope": "認識した現行台帳・追補の種類を集計。直下の基礎台帳が欠ける種類はSHA確認済み元台帳の件数を足す。元台帳自体を現行の新規IDとして再登録しない。",
+    "research_completion_inferred": false
+  },
+  "b15_issues": [],
+  "b15_errors": 0,
+  "b15_warnings": 0,
+  "whole_repository_status": "今回の結論範囲外。ほか担当は同時作業中。",
+  "scientific_review": false
+}

@@ -1,0 +1,459 @@
+[
+  {
+    "id": "M-B14-008",
+    "method": "生体観察と死後解剖",
+    "example": "Perrault1669",
+    "new_question": "食べた場面と消化管の内容が対応するか。",
+    "scope": "現代種未確定の1個体、回数不明",
+    "claims": [
+      "C-B14-042",
+      "C-B14-043",
+      "C-B14-044"
+    ],
+    "limits": "不一致や未解決も記す。古い全解釈が現代的に正しいとはしない。",
+    "record_kind": "method_history",
+    "comparison": "食べた場面と消化管の内容が対応するか。",
+    "sources": [
+      "S-B11-012"
+    ],
+    "claim_ids": [
+      "C-B14-042",
+      "C-B14-043",
+      "C-B14-044"
+    ],
+    "source_table": "method-history.json",
+    "origin_record": {
+      "origin": "local-research-b14-20261122",
+      "original_path": "research/batches/B14/study-comparisons.json",
+      "old_id": "M-B14-001",
+      "original_file_sha256": "e12a8d228af6a0b79b198733e835e3acc271dc22e9e97b53a13a6e00dd4313f9"
+    },
+    "canonical_record": {
+      "path": "research/batches/B14/followups/2026-11-22-history-book/records.json",
+      "array": "new_comparisons",
+      "json_pointer": "/new_comparisons/0",
+      "id": "M-B14-008"
+    }
+  },
+  {
+    "id": "M-B14-009",
+    "method": "形態観察・高速撮影・X線撮影",
+    "example": "de Groot & van Leeuwen2004",
+    "new_question": "舌を動かす速さと内部構造から力の出し方を検討できるか。",
+    "scope": "撮影2種各1個体、13/25記録。解剖別群5個体3種。",
+    "claims": [
+      "C-B14-045",
+      "C-B14-046"
+    ],
+    "limits": "繰返し記録と独立個体を分ける。ひずみ等の直接未測定が残る。",
+    "record_kind": "method_history",
+    "comparison": "舌を動かす速さと内部構造から力の出し方を検討できるか。",
+    "sources": [
+      "S-B05-001"
+    ],
+    "claim_ids": [
+      "C-B14-045",
+      "C-B14-046"
+    ],
+    "source_table": "method-history.json",
+    "origin_record": {
+      "origin": "local-research-b14-20261122",
+      "original_path": "research/batches/B14/study-comparisons.json",
+      "old_id": "M-B14-002",
+      "original_file_sha256": "e12a8d228af6a0b79b198733e835e3acc271dc22e9e97b53a13a6e00dd4313f9"
+    },
+    "canonical_record": {
+      "path": "research/batches/B14/followups/2026-11-22-history-book/records.json",
+      "array": "new_comparisons",
+      "json_pointer": "/new_comparisons/1",
+      "id": "M-B14-009"
+    }
+  },
+  {
+    "id": "M-B14-010",
+    "method": "電子顕微鏡・皮膚操作・光学計算",
+    "example": "Teyssier et al.2015",
+    "new_question": "細胞内の配置変化と見える色を結びつけられるか。",
+    "scope": "主な組織群F. pardalis成体雄5雌4若齢4。実験別分母は別。",
+    "claims": [
+      "C-B14-047",
+      "C-B14-048"
+    ],
+    "limits": "モデル一致だけに頼らず操作と観察を併用。色素も働く。",
+    "record_kind": "method_history",
+    "comparison": "細胞内の配置変化と見える色を結びつけられるか。",
+    "sources": [
+      "S-B03-001"
+    ],
+    "claim_ids": [
+      "C-B14-047",
+      "C-B14-048"
+    ],
+    "source_table": "method-history.json",
+    "origin_record": {
+      "origin": "local-research-b14-20261122",
+      "original_path": "research/batches/B14/study-comparisons.json",
+      "old_id": "M-B14-003",
+      "original_file_sha256": "e12a8d228af6a0b79b198733e835e3acc271dc22e9e97b53a13a6e00dd4313f9"
+    },
+    "canonical_record": {
+      "path": "research/batches/B14/followups/2026-11-22-history-book/records.json",
+      "array": "new_comparisons",
+      "json_pointer": "/new_comparisons/2",
+      "id": "M-B14-010"
+    }
+  },
+  {
+    "id": "M-B14-011",
+    "method": "CTによる琥珀内構造と形質比較",
+    "example": "Daza et al.2016/2020",
+    "new_question": "外から見づらい頭骨・舌器官と近縁関係を比べられるか。",
+    "scope": "2016の12点中1幼体、2020の3点中同じ幼体。",
+    "claims": [
+      "C-B14-049",
+      "C-B14-050"
+    ],
+    "limits": "新しい比較標本で解釈が変わる。画像化できたことと分類の確実性は別。",
+    "record_kind": "method_history",
+    "comparison": "外から見づらい頭骨・舌器官と近縁関係を比べられるか。",
+    "sources": [
+      "S-B01-004",
+      "S-B01-005"
+    ],
+    "claim_ids": [
+      "C-B14-049",
+      "C-B14-050"
+    ],
+    "source_table": "method-history.json",
+    "origin_record": {
+      "origin": "local-research-b14-20261122",
+      "original_path": "research/batches/B14/study-comparisons.json",
+      "old_id": "M-B14-004",
+      "original_file_sha256": "e12a8d228af6a0b79b198733e835e3acc271dc22e9e97b53a13a6e00dd4313f9"
+    },
+    "canonical_record": {
+      "path": "research/batches/B14/followups/2026-11-22-history-book/records.json",
+      "array": "new_comparisons",
+      "json_pointer": "/new_comparisons/3",
+      "id": "M-B14-011"
+    }
+  },
+  {
+    "id": "M-B14-012",
+    "method": "基準標本の保存・解剖・遺伝情報",
+    "example": "Glaw et al.2021 B. nana",
+    "new_question": "小さい個体を成熟個体として識別し、他の種と比較できるか。",
+    "scope": "新種記載2個体と、52種97成体雄の別比較。",
+    "claims": [
+      "C-B14-053",
+      "C-B14-056"
+    ],
+    "limits": "採集から出版までの時間と対象群を区別。小ささだけで幼体と決めない。",
+    "record_kind": "method_history",
+    "comparison": "小さい個体を成熟個体として識別し、他の種と比較できるか。",
+    "sources": [
+      "S-B02-047"
+    ],
+    "claim_ids": [
+      "C-B14-053",
+      "C-B14-056"
+    ],
+    "source_table": "method-history.json",
+    "origin_record": {
+      "origin": "local-research-b14-20261122",
+      "original_path": "research/batches/B14/study-comparisons.json",
+      "old_id": "M-B14-005",
+      "original_file_sha256": "e12a8d228af6a0b79b198733e835e3acc271dc22e9e97b53a13a6e00dd4313f9"
+    },
+    "canonical_record": {
+      "path": "research/batches/B14/followups/2026-11-22-history-book/records.json",
+      "array": "new_comparisons",
+      "json_pointer": "/new_comparisons/4",
+      "id": "M-B14-012"
+    }
+  },
+  {
+    "id": "M-B14-013",
+    "method": "古い博物館標本からの遺伝情報",
+    "example": "Glaw et al.2025 Calumma",
+    "new_question": "歴史的な名前の基準を現在の集団に対応させられるか。",
+    "scope": "歴史的基準標本1点と比較群。",
+    "claims": [
+      "C-B14-057",
+      "C-B14-058"
+    ],
+    "limits": "古い名前だけで過去の全観察を移し替えない。全系統関係の決着ではない。",
+    "record_kind": "method_history",
+    "comparison": "歴史的な名前の基準を現在の集団に対応させられるか。",
+    "sources": [
+      "S-B03-029"
+    ],
+    "claim_ids": [
+      "C-B14-057",
+      "C-B14-058"
+    ],
+    "source_table": "method-history.json",
+    "origin_record": {
+      "origin": "local-research-b14-20261122",
+      "original_path": "research/batches/B14/study-comparisons.json",
+      "old_id": "M-B14-006",
+      "original_file_sha256": "e12a8d228af6a0b79b198733e835e3acc271dc22e9e97b53a13a6e00dd4313f9"
+    },
+    "canonical_record": {
+      "path": "research/batches/B14/followups/2026-11-22-history-book/records.json",
+      "array": "new_comparisons",
+      "json_pointer": "/new_comparisons/5",
+      "id": "M-B14-013"
+    }
+  },
+  {
+    "topic": "空気食説",
+    "old": "Pliny VIII.51 §122",
+    "later": "Scaligerの伝聞、Belonの観察記述、Browneの検討、Perraultの採餌・解剖",
+    "relationship": "Browneは明示的にPliny・Landius・Belon等を挙げる。全員の間の直接継承は未確定。",
+    "claim_ids": [
+      "C-B14-035",
+      "C-B14-037",
+      "C-B14-038",
+      "C-B14-039",
+      "C-B14-043"
+    ],
+    "disposition": "単線の矢印と『最初の反証者』を作らない。",
+    "standard_id": "M-B14-014",
+    "legacy_comparison_id": "R-B14-001",
+    "id": "M-B14-014",
+    "record_kind": "claim_inheritance_or_correction",
+    "sources": [
+      "S-B11-003",
+      "S-B11-012",
+      "S-B14-018",
+      "S-B14-022",
+      "S-B14-024"
+    ],
+    "comparison": "Browneは明示的にPliny・Landius・Belon等を挙げる。全員の間の直接継承は未確定。",
+    "source_table": "claim-inheritance-corrections.json",
+    "origin_record": {
+      "origin": "local-research-b14-20261122",
+      "original_path": "research/batches/B14/study-comparisons.json",
+      "old_id": "M-B14-007",
+      "original_file_sha256": "e12a8d228af6a0b79b198733e835e3acc271dc22e9e97b53a13a6e00dd4313f9"
+    },
+    "canonical_record": {
+      "path": "research/batches/B14/followups/2026-11-22-history-book/records.json",
+      "array": "new_comparisons",
+      "json_pointer": "/new_comparisons/6",
+      "id": "M-B14-014"
+    }
+  },
+  {
+    "topic": "Browneの版",
+    "old": "1646初版",
+    "later": "1672第6版",
+    "relationship": "Peiresc/Vizzaniusへの言及が後版にある。",
+    "claim_ids": [
+      "C-B14-040"
+    ],
+    "disposition": "初版年と後版の文章を同じ文に混ぜない。",
+    "standard_id": "M-B14-015",
+    "legacy_comparison_id": "R-B14-002",
+    "id": "M-B14-015",
+    "record_kind": "claim_inheritance_or_correction",
+    "sources": [
+      "S-B11-008",
+      "S-B14-018"
+    ],
+    "comparison": "Peiresc/Vizzaniusへの言及が後版にある。",
+    "source_table": "claim-inheritance-corrections.json",
+    "origin_record": {
+      "origin": "local-research-b14-20261122",
+      "original_path": "research/batches/B14/study-comparisons.json",
+      "old_id": "M-B14-008",
+      "original_file_sha256": "e12a8d228af6a0b79b198733e835e3acc271dc22e9e97b53a13a6e00dd4313f9"
+    },
+    "canonical_record": {
+      "path": "research/batches/B14/followups/2026-11-22-history-book/records.json",
+      "array": "new_comparisons",
+      "json_pointer": "/new_comparisons/7",
+      "id": "M-B14-015"
+    }
+  },
+  {
+    "topic": "舌の弾性",
+    "old": "2000年の先行提案（2004原著による引用）",
+    "later": "2004年の形態・高速・X線測定",
+    "relationship": "提案から複数の測定へ。先行原著自体の再読は残る。",
+    "claim_ids": [
+      "C-B14-045",
+      "C-B14-046"
+    ],
+    "disposition": "2004年の世界初発想とはいわない。",
+    "standard_id": "M-B14-016",
+    "legacy_comparison_id": "R-B14-003",
+    "id": "M-B14-016",
+    "record_kind": "claim_inheritance_or_correction",
+    "sources": [
+      "S-B05-001"
+    ],
+    "comparison": "提案から複数の測定へ。先行原著自体の再読は残る。",
+    "source_table": "claim-inheritance-corrections.json",
+    "origin_record": {
+      "origin": "local-research-b14-20261122",
+      "original_path": "research/batches/B14/study-comparisons.json",
+      "old_id": "M-B14-009",
+      "original_file_sha256": "e12a8d228af6a0b79b198733e835e3acc271dc22e9e97b53a13a6e00dd4313f9"
+    },
+    "canonical_record": {
+      "path": "research/batches/B14/followups/2026-11-22-history-book/records.json",
+      "array": "new_comparisons",
+      "json_pointer": "/new_comparisons/8",
+      "id": "M-B14-016"
+    }
+  },
+  {
+    "topic": "色の説明",
+    "old": "色素を中心にした説明",
+    "later": "2015年の結晶間隔機構と色素の併存、2015/2022日本語紹介",
+    "relationship": "色素の否定ではなく、特定の色変化について機構を追加・実証。",
+    "claim_ids": [
+      "C-B14-047",
+      "C-B14-048",
+      "C-B14-062",
+      "C-B14-063"
+    ],
+    "disposition": "全種・全状況へ広げない。",
+    "standard_id": "M-B14-017",
+    "legacy_comparison_id": "R-B14-004",
+    "id": "M-B14-017",
+    "record_kind": "claim_inheritance_or_correction",
+    "sources": [
+      "S-B03-001",
+      "S-B14-025",
+      "S-B14-026"
+    ],
+    "comparison": "色素の否定ではなく、特定の色変化について機構を追加・実証。",
+    "source_table": "claim-inheritance-corrections.json",
+    "origin_record": {
+      "origin": "local-research-b14-20261122",
+      "original_path": "research/batches/B14/study-comparisons.json",
+      "old_id": "M-B14-010",
+      "original_file_sha256": "e12a8d228af6a0b79b198733e835e3acc271dc22e9e97b53a13a6e00dd4313f9"
+    },
+    "canonical_record": {
+      "path": "research/batches/B14/followups/2026-11-22-history-book/records.json",
+      "array": "new_comparisons",
+      "json_pointer": "/new_comparisons/9",
+      "id": "M-B14-017"
+    }
+  },
+  {
+    "topic": "琥珀JZC Bu154",
+    "old": "2016年：幹系統カメレオンの可能性",
+    "later": "2020年：Yaksha perettii（絶滅両生類）",
+    "relationship": "同一の幼体を新しい成体標本等と比較した再同定。",
+    "claim_ids": [
+      "C-B14-049",
+      "C-B14-050",
+      "C-B14-060",
+      "C-B14-061",
+      "C-B14-065"
+    ],
+    "disposition": "2016/2020の再同定は本版に採用。2026-11-22のウェブ表示比較は締切後監査・次版候補に限定。正式な論文撤回と同義にしない。",
+    "standard_id": "M-B14-018",
+    "book_claim_ids": [
+      "C-B14-049",
+      "C-B14-050",
+      "C-B14-065"
+    ],
+    "audit_claim_ids": [
+      "C-B14-060",
+      "C-B14-061"
+    ],
+    "legacy_comparison_id": "R-B14-005",
+    "id": "M-B14-018",
+    "record_kind": "claim_inheritance_or_correction",
+    "sources": [
+      "S-B01-004",
+      "S-B01-005",
+      "S-B14-019",
+      "S-B14-020",
+      "S-B14-021"
+    ],
+    "comparison": "同一の幼体を新しい成体標本等と比較した再同定。",
+    "source_table": "claim-inheritance-corrections.json",
+    "origin_record": {
+      "origin": "local-research-b14-20261122",
+      "original_path": "research/batches/B14/study-comparisons.json",
+      "old_id": "M-B14-011",
+      "original_file_sha256": "e12a8d228af6a0b79b198733e835e3acc271dc22e9e97b53a13a6e00dd4313f9"
+    },
+    "canonical_record": {
+      "path": "research/batches/B14/followups/2026-11-22-history-book/records.json",
+      "array": "new_comparisons",
+      "json_pointer": "/new_comparisons/10",
+      "id": "M-B14-018"
+    }
+  },
+  {
+    "topic": "C. nasutumの名前",
+    "old": "旧来の一部のC. nasutumという適用",
+    "later": "2025年の歴史的基準標本の遺伝情報による対応修正",
+    "relationship": "名前を固定する標本と比較集団を結ぶ。",
+    "claim_ids": [
+      "C-B14-057",
+      "C-B14-058"
+    ],
+    "disposition": "標本照合なしの一括学名置換をしない。",
+    "standard_id": "M-B14-019",
+    "legacy_comparison_id": "R-B14-006",
+    "id": "M-B14-019",
+    "record_kind": "claim_inheritance_or_correction",
+    "sources": [
+      "S-B03-029"
+    ],
+    "comparison": "名前を固定する標本と比較集団を結ぶ。",
+    "source_table": "claim-inheritance-corrections.json",
+    "origin_record": {
+      "origin": "local-research-b14-20261122",
+      "original_path": "research/batches/B14/study-comparisons.json",
+      "old_id": "M-B14-012",
+      "original_file_sha256": "e12a8d228af6a0b79b198733e835e3acc271dc22e9e97b53a13a6e00dd4313f9"
+    },
+    "canonical_record": {
+      "path": "research/batches/B14/followups/2026-11-22-history-book/records.json",
+      "array": "new_comparisons",
+      "json_pointer": "/new_comparisons/11",
+      "id": "M-B14-019"
+    }
+  },
+  {
+    "topic": "視神経研究の訂正",
+    "old": "2025原著HTML Fig.4の不完全表示",
+    "later": "2026-01-27の訂正",
+    "relationship": "PDFは影響なしと訂正文が明記。",
+    "claim_ids": [
+      "C-B14-059"
+    ],
+    "disposition": "表示訂正・再同定・仮説更新・撤回を別の種類として記す。",
+    "standard_id": "M-B14-020",
+    "legacy_comparison_id": "R-B14-007",
+    "id": "M-B14-020",
+    "record_kind": "claim_inheritance_or_correction",
+    "sources": [
+      "S-B04-012"
+    ],
+    "comparison": "PDFは影響なしと訂正文が明記。",
+    "source_table": "claim-inheritance-corrections.json",
+    "origin_record": {
+      "origin": "local-research-b14-20261122",
+      "original_path": "research/batches/B14/study-comparisons.json",
+      "old_id": "M-B14-013",
+      "original_file_sha256": "e12a8d228af6a0b79b198733e835e3acc271dc22e9e97b53a13a6e00dd4313f9"
+    },
+    "canonical_record": {
+      "path": "research/batches/B14/followups/2026-11-22-history-book/records.json",
+      "array": "new_comparisons",
+      "json_pointer": "/new_comparisons/12",
+      "id": "M-B14-020"
+    }
+  }
+]

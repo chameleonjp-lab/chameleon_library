@@ -1,0 +1,637 @@
+{
+  "batch": "B15",
+  "author": "/root/b16_trade",
+  "reviewer": "/root",
+  "review_type": "作成者と別担当のAIによる重要主張全件の敵対的検証",
+  "human_peer_review": false,
+  "reviewed_at_utc": "2026-11-21T17:25:45.123079+00:00",
+  "frozen_manifest_sha256": "7d04500a15d088f32e632f2839243435170a614bafadb0cbaa6368ec1c311490",
+  "frozen_files_verified": 29,
+  "important_claims": 43,
+  "reviewed_claims": 43,
+  "findings": [
+    {
+      "id": "B15-R01",
+      "severity": "低",
+      "targets": [
+        "C-B15-007",
+        "01-report.md",
+        "evidence.md"
+      ],
+      "problem": "「1探索時間あたり」は1時間という単位が日本語で曖昧になる。条件欄は正しくindividuals/h/各日率平均/6人分人時ではないとある。",
+      "requested_fix": "主張と本文を「探索1時間あたり（6名の班）」等に直し、日別率の方法別平均という意味を維持する。数値は変えない。",
+      "status": "修正待ち"
+    },
+    {
+      "id": "B15-R02",
+      "severity": "低",
+      "targets": [
+        "C-B15-035",
+        "01-report.md",
+        "study-comparisons.json"
+      ],
+      "problem": "Fig2横軸はage(months)、収容開始は約2か月齢。生存期間8.2/9.5か月という表現だけでは収容後の経過時間と混同できる。",
+      "requested_fix": "Fig2で月齢を横軸にした生存曲線の中央値であり、収容後8.2/9.5か月を意味しないと明記。推定孵化日・個体別記録未取得の制限を維持する。",
+      "status": "修正待ち"
+    }
+  ],
+  "claim_reviews": [
+    {
+      "claim_id": "C-B15-001",
+      "sources": [
+        "S-B15-002"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Marquis2026出版社PDFのpp.103–105 Methods/Results・同定の範囲を独立確認。577 observations、非捕獲、195日=158+37、80%夜、空気温湿度/一点UVI、2 species-groupsの保持を確認。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-002",
+      "sources": [
+        "S-B15-009"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Haxhiu2014原著XML Abstract/Experimental design/組織評価とDiscussionを独立閲覧。27雌29雄、10/10/9/9/9/9、前著Hoby参照を確認。112独立個体としない、個体ID未照合は妥当。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-003",
+      "sources": [
+        "S-B15-008",
+        "S-B15-009"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Hoby2010 PubMed原著要旨を独立閲覧。56幼体6群6mo、Ca/A同時補給、NMBDと診断項目は要旨の範囲で支持。全文・診断全表・家庭投与推奨の確定ではない。",
+        "Haxhiu2014原著XML Abstract/Experimental design/組織評価とDiscussionを独立閲覧。27雌29雄、10/10/9/9/9/9、前著Hoby参照を確認。112独立個体としない、個体ID未照合は妥当。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-004",
+      "sources": [
+        "S-B15-004"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Troscianko2015原著本文をB19で独立閲覧し、RAW・既知灰色基準・linear responseの条件を確認。未記録UVや健康/心理診断を導かない範囲を支持。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-005",
+      "sources": [
+        "S-B15-002"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Marquis2026出版社PDFのpp.103–105 Methods/Results・同定の範囲を独立確認。577 observations、非捕獲、195日=158+37、80%夜、空気温湿度/一点UVI、2 species-groupsの保持を確認。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-006",
+      "sources": [
+        "S-B15-003"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Farfán2011著者公開原著のMethodology/Results/TableIを独立確認。6名/11区間/5・3・3、違う日違う区間、0.10/1.45/5.48の日別率平均は支持。原PDF画像は未取得。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-007",
+      "sources": [
+        "S-B15-003"
+      ],
+      "result": "限定した内容を支持・表現の明確化を要求",
+      "review_scope": [
+        "Farfán2011著者公開原著のMethodology/Results/TableIを独立確認。6名/11区間/5・3・3、違う日違う区間、0.10/1.45/5.48の日別率平均は支持。原PDF画像は未取得。"
+      ],
+      "finding_ids": [
+        "B15-R01"
+      ]
+    },
+    {
+      "claim_id": "C-B15-008",
+      "sources": [
+        "S-B15-002",
+        "S-B15-010"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Marquis2026出版社PDFのpp.103–105 Methods/Results・同定の範囲を独立確認。577 observations、非捕獲、195日=158+37、80%夜、空気温湿度/一点UVI、2 species-groupsの保持を確認。",
+        "Baines2016公開PDFのAbstract/UV-Toolの組立て/照明分布/測定器の注意を独立確認。254は爬虫類・両生類の区分表、全種の必要量実験ではなく、網・反射板・枝葉と実測の注意を支持。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-009",
+      "sources": [
+        "S-B15-019"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Bennett2004著者PDFはrootがB06追補でMethods/Tablesを独立確認。測定線装着野外と室内選択温度、種ごとの対照有無、気温と体温の区別を再利用した。新しい独立研究とは数えない。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-010",
+      "sources": [
+        "S-B15-001"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "ASIH2004公式PDFの印刷p.9記録・写真とp.10General principlesを独立閲覧。必要最小限の拘束/静かな取扱いの一般指針であり、個別種の撮影安全距離や現行法令ではない。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-011",
+      "sources": [
+        "S-B15-005",
+        "S-B15-020"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "GBIF旧品質案内は公式検索収録本文のみ独立閲覧。basisOfRecord等requiredと新版の違い、座標の不確実性の意味を確認。直接全文取得や締切時版の照合ではない。",
+        "GBIF現行技術文書Table2/3と座標・努力量の説明を独立閲覧。通常/管理事業でrequired欄が違い、旧案内との差の発効日は未確定として保持。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-012",
+      "sources": [
+        "S-B15-002",
+        "S-B15-004",
+        "S-B15-013"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Marquis2026出版社PDFのpp.103–105 Methods/Results・同定の範囲を独立確認。577 observations、非捕獲、195日=158+37、80%夜、空気温湿度/一点UVI、2 species-groupsの保持を確認。",
+        "Troscianko2015原著本文をB19で独立閲覧し、RAW・既知灰色基準・linear responseの条件を確認。未記録UVや健康/心理診断を導かない範囲を支持。",
+        "Ballen2014著者公開PDF pp.2–3とFig2を独立閲覧。769映像と個体、35社会試験個体、約2か月齢/成体の区別、観察者接近でresting色取得不可、時間終点の文の差を確認。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-013",
+      "sources": [
+        "S-B15-003",
+        "S-B15-020"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Farfán2011著者公開原著のMethodology/Results/TableIを独立確認。6名/11区間/5・3・3、違う日違う区間、0.10/1.45/5.48の日別率平均は支持。原PDF画像は未取得。",
+        "GBIF現行技術文書Table2/3と座標・努力量の説明を独立閲覧。通常/管理事業でrequired欄が違い、旧案内との差の発効日は未確定として保持。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-014",
+      "sources": [
+        "S-B15-013"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Ballen2014著者公開PDF pp.2–3とFig2を独立閲覧。769映像と個体、35社会試験個体、約2か月齢/成体の区別、観察者接近でresting色取得不可、時間終点の文の差を確認。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-015",
+      "sources": [
+        "S-B15-001"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "ASIH2004公式PDFの印刷p.9記録・写真とp.10General principlesを独立閲覧。必要最小限の拘束/静かな取扱いの一般指針であり、個別種の撮影安全距離や現行法令ではない。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-016",
+      "sources": [
+        "S-B15-002"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Marquis2026出版社PDFのpp.103–105 Methods/Results・同定の範囲を独立確認。577 observations、非捕獲、195日=158+37、80%夜、空気温湿度/一点UVI、2 species-groupsの保持を確認。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-017",
+      "sources": [
+        "S-B15-002"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Marquis2026出版社PDFのpp.103–105 Methods/Results・同定の範囲を独立確認。577 observations、非捕獲、195日=158+37、80%夜、空気温湿度/一点UVI、2 species-groupsの保持を確認。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-018",
+      "sources": [
+        "S-B15-006"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Chapman2020 GBIF公式原文の原記録保持、公開範囲の一般化、記録とmetadataを独立確認。位置を改変した原本で置換せず、理由・精度を残す説明を支持。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-019",
+      "sources": [
+        "S-B15-007"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "GBIF公式2020-02-26記事Multimedia licenses not changedを独立閲覧。データと画像等のライセンス処理は別で、個別画像の許諾を与えない。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-020",
+      "sources": [
+        "S-B15-005",
+        "S-B15-020"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "GBIF旧品質案内は公式検索収録本文のみ独立閲覧。basisOfRecord等requiredと新版の違い、座標の不確実性の意味を確認。直接全文取得や締切時版の照合ではない。",
+        "GBIF現行技術文書Table2/3と座標・努力量の説明を独立閲覧。通常/管理事業でrequired欄が違い、旧案内との差の発効日は未確定として保持。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-021",
+      "sources": [
+        "S-B15-016"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Ferguson1996出版社原著要旨を独立閲覧。幼体1yr、餌ビタミンと光の条件、生存繁殖・野生雌卵比較の範囲を支持。最初の飼育やnの確定ではない。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-022",
+      "sources": [
+        "S-B15-008",
+        "S-B15-009"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Hoby2010 PubMed原著要旨を独立閲覧。56幼体6群6mo、Ca/A同時補給、NMBDと診断項目は要旨の範囲で支持。全文・診断全表・家庭投与推奨の確定ではない。",
+        "Haxhiu2014原著XML Abstract/Experimental design/組織評価とDiscussionを独立閲覧。27雌29雄、10/10/9/9/9/9、前著Hoby参照を確認。112独立個体としない、個体ID未照合は妥当。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-023",
+      "sources": [
+        "S-B15-015"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Aduriz2026原著XMLのMethods/Results/生存解析の制限を独立閲覧。2021Jul17–18取得、203/975/36、1980–2024の別履歴、出生当日死亡/99百分位/各nの選別、2020Jul–2021Jul出生を確認。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-024",
+      "sources": [
+        "S-B15-015",
+        "S-B15-016"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Aduriz2026原著XMLのMethods/Results/生存解析の制限を独立閲覧。2021Jul17–18取得、203/975/36、1980–2024の別履歴、出生当日死亡/99百分位/各nの選別、2020Jul–2021Jul出生を確認。",
+        "Ferguson1996出版社原著要旨を独立閲覧。幼体1yr、餌ビタミンと光の条件、生存繁殖・野生雌卵比較の範囲を支持。最初の飼育やnの確定ではない。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-025",
+      "sources": [
+        "S-B15-002",
+        "S-B15-019"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Marquis2026出版社PDFのpp.103–105 Methods/Results・同定の範囲を独立確認。577 observations、非捕獲、195日=158+37、80%夜、空気温湿度/一点UVI、2 species-groupsの保持を確認。",
+        "Bennett2004著者PDFはrootがB06追補でMethods/Tablesを独立確認。測定線装着野外と室内選択温度、種ごとの対照有無、気温と体温の区別を再利用した。新しい独立研究とは数えない。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-026",
+      "sources": [
+        "S-B15-011"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Merck専門家向け公式HTMLの飲水/recordkeeping/環境・空間の関連箇所を独立確認。飲めたことの確認、全種全環境へ量や頻度を一般化しない範囲を支持。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-027",
+      "sources": [
+        "S-B15-010"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Baines2016公開PDFのAbstract/UV-Toolの組立て/照明分布/測定器の注意を独立確認。254は爬虫類・両生類の区分表、全種の必要量実験ではなく、網・反射板・枝葉と実測の注意を支持。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-028",
+      "sources": [
+        "S-B15-008",
+        "S-B15-009"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Hoby2010 PubMed原著要旨を独立閲覧。56幼体6群6mo、Ca/A同時補給、NMBDと診断項目は要旨の範囲で支持。全文・診断全表・家庭投与推奨の確定ではない。",
+        "Haxhiu2014原著XML Abstract/Experimental design/組織評価とDiscussionを独立閲覧。27雌29雄、10/10/9/9/9/9、前著Hoby参照を確認。112独立個体としない、個体ID未照合は妥当。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-029",
+      "sources": [
+        "S-B15-011",
+        "S-B15-013"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Merck専門家向け公式HTMLの飲水/recordkeeping/環境・空間の関連箇所を独立確認。飲めたことの確認、全種全環境へ量や頻度を一般化しない範囲を支持。",
+        "Ballen2014著者公開PDF pp.2–3とFig2を独立閲覧。769映像と個体、35社会試験個体、約2か月齢/成体の区別、観察者接近でresting色取得不可、時間終点の文の差を確認。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-030",
+      "sources": [
+        "S-B15-017"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Ferguson2021出版社Abstract/Research Highlights/Data Availabilityを独立閲覧。3群同様dose、卵D3/孵化率の方向を確認。n/全条件/表は未取得で保持。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-031",
+      "sources": [
+        "S-B15-018"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Yeh2025出版社PDFのAbstract/4物理領域と心理領域/Limitationsを独立確認。未実地検証であり、種ごと適用・再現性・実用性の追加確認が必要。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-032",
+      "sources": [
+        "S-B15-004",
+        "S-B15-013"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Troscianko2015原著本文をB19で独立閲覧し、RAW・既知灰色基準・linear responseの条件を確認。未記録UVや健康/心理診断を導かない範囲を支持。",
+        "Ballen2014著者公開PDF pp.2–3とFig2を独立閲覧。769映像と個体、35社会試験個体、約2か月齢/成体の区別、観察者接近でresting色取得不可、時間終点の文の差を確認。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-033",
+      "sources": [
+        "S-B15-008"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Hoby2010 PubMed原著要旨を独立閲覧。56幼体6群6mo、Ca/A同時補給、NMBDと診断項目は要旨の範囲で支持。全文・診断全表・家庭投与推奨の確定ではない。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-034",
+      "sources": [
+        "S-B15-011",
+        "S-B15-012"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Merck専門家向け公式HTMLの飲水/recordkeeping/環境・空間の関連箇所を独立確認。飲めたことの確認、全種全環境へ量や頻度を一般化しない範囲を支持。",
+        "Merck Routine Health Care公式ページ、2020review/2024updateと健康時初診・経験ある獣医・補助給餌前の相談を独立閲覧。症状診断や処置レシピには採用していない。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-035",
+      "sources": [
+        "S-B15-014"
+      ],
+      "result": "限定した内容を支持・表現の明確化を要求",
+      "review_scope": [
+        "Eckhardt2017出版社検索収録本文を独立閲覧し、追加で公開原著PDF5頁を取得。pp.2–4 Results/Methods、Fig2原画像で20+20、2雄2雌逃走、3雌卵詰まり打切り、8.2/9.5を確認。Fig2横軸age(months)を年齢と明記する軽微修正を要求。原データの再解析はしていない。"
+      ],
+      "finding_ids": [
+        "B15-R02"
+      ]
+    },
+    {
+      "claim_id": "C-B15-036",
+      "sources": [
+        "S-B15-015"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Aduriz2026原著XMLのMethods/Results/生存解析の制限を独立閲覧。2021Jul17–18取得、203/975/36、1980–2024の別履歴、出生当日死亡/99百分位/各nの選別、2020Jul–2021Jul出生を確認。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-037",
+      "sources": [
+        "S-B15-014",
+        "S-B15-015"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Eckhardt2017出版社検索収録本文を独立閲覧し、追加で公開原著PDF5頁を取得。pp.2–4 Results/Methods、Fig2原画像で20+20、2雄2雌逃走、3雌卵詰まり打切り、8.2/9.5を確認。Fig2横軸age(months)を年齢と明記する軽微修正を要求。原データの再解析はしていない。",
+        "Aduriz2026原著XMLのMethods/Results/生存解析の制限を独立閲覧。2021Jul17–18取得、203/975/36、1980–2024の別履歴、出生当日死亡/99百分位/各nの選別、2020Jul–2021Jul出生を確認。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-038",
+      "sources": [
+        "S-B15-013"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Ballen2014著者公開PDF pp.2–3とFig2を独立閲覧。769映像と個体、35社会試験個体、約2か月齢/成体の区別、観察者接近でresting色取得不可、時間終点の文の差を確認。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-039",
+      "sources": [
+        "S-B15-015"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Aduriz2026原著XMLのMethods/Results/生存解析の制限を独立閲覧。2021Jul17–18取得、203/975/36、1980–2024の別履歴、出生当日死亡/99百分位/各nの選別、2020Jul–2021Jul出生を確認。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-040",
+      "sources": [
+        "S-B15-010"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Baines2016公開PDFのAbstract/UV-Toolの組立て/照明分布/測定器の注意を独立確認。254は爬虫類・両生類の区分表、全種の必要量実験ではなく、網・反射板・枝葉と実測の注意を支持。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-041",
+      "sources": [
+        "S-B15-018"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Yeh2025出版社PDFのAbstract/4物理領域と心理領域/Limitationsを独立確認。未実地検証であり、種ごと適用・再現性・実用性の追加確認が必要。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-042",
+      "sources": [
+        "S-B15-008",
+        "S-B15-009"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Hoby2010 PubMed原著要旨を独立閲覧。56幼体6群6mo、Ca/A同時補給、NMBDと診断項目は要旨の範囲で支持。全文・診断全表・家庭投与推奨の確定ではない。",
+        "Haxhiu2014原著XML Abstract/Experimental design/組織評価とDiscussionを独立閲覧。27雌29雄、10/10/9/9/9/9、前著Hoby参照を確認。112独立個体としない、個体ID未照合は妥当。"
+      ],
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B15-043",
+      "sources": [
+        "S-B15-008",
+        "S-B15-010",
+        "S-B15-011",
+        "S-B15-012",
+        "S-B15-017",
+        "S-B15-018"
+      ],
+      "result": "記載した条件と取得範囲で支持",
+      "review_scope": [
+        "Hoby2010 PubMed原著要旨を独立閲覧。56幼体6群6mo、Ca/A同時補給、NMBDと診断項目は要旨の範囲で支持。全文・診断全表・家庭投与推奨の確定ではない。",
+        "Baines2016公開PDFのAbstract/UV-Toolの組立て/照明分布/測定器の注意を独立確認。254は爬虫類・両生類の区分表、全種の必要量実験ではなく、網・反射板・枝葉と実測の注意を支持。",
+        "Merck専門家向け公式HTMLの飲水/recordkeeping/環境・空間の関連箇所を独立確認。飲めたことの確認、全種全環境へ量や頻度を一般化しない範囲を支持。",
+        "Merck Routine Health Care公式ページ、2020review/2024updateと健康時初診・経験ある獣医・補助給餌前の相談を独立閲覧。症状診断や処置レシピには採用していない。",
+        "Ferguson2021出版社Abstract/Research Highlights/Data Availabilityを独立閲覧。3群同様dose、卵D3/孵化率の方向を確認。n/全条件/表は未取得で保持。",
+        "Yeh2025出版社PDFのAbstract/4物理領域と心理領域/Limitationsを独立確認。未実地検証であり、種ごと適用・再現性・実用性の追加確認が必要。"
+      ],
+      "finding_ids": []
+    }
+  ],
+  "source_file_checks": [
+    {
+      "source_id": "S-B15-001",
+      "sha256": "a2bc11fdf30b228176e4c5dae690cd9b0d771a1fd8c14628403939063cabb9d7",
+      "matches_author_record": true
+    },
+    {
+      "source_id": "S-B15-002",
+      "sha256": "aabca7261ee95f2f573ba70496ec645783ae5e722a6eecf4018566b1bc429456",
+      "matches_author_record": true
+    },
+    {
+      "source_id": "S-B15-003",
+      "sha256": "9d7e3ace2ff8d1cc9baf1ec87fe556ea10e4c526347cce2b1a1d299a579fa460",
+      "matches_author_record": true
+    },
+    {
+      "source_id": "S-B15-004",
+      "sha256": "f8d8263b3856448ed99b256907a89859bdf58324c29b39c76ea5ed9e4dd59762",
+      "matches_author_record": true
+    },
+    {
+      "source_id": "S-B15-006",
+      "sha256": "a4570452afd8d4c3ab08162610986f6bf11a7eef1859f5de1e68a57de5b7cd68",
+      "matches_author_record": true
+    },
+    {
+      "source_id": "S-B15-009",
+      "sha256": "09aa69e77a767d69097ddb9fc7c334c2bfcaf5fcae7c6d406da1719c270744ac",
+      "matches_author_record": true
+    },
+    {
+      "source_id": "S-B15-010",
+      "sha256": "d3d72276a705d715f68c99c3b816058d27a355ce9073fdb56d8de3580964f875",
+      "matches_author_record": true
+    },
+    {
+      "source_id": "S-B15-011",
+      "sha256": "8297fc51d11b80acde4d4ae3c7c2e7209d6355ab1d3d94b62494e8c1945f5aed",
+      "matches_author_record": true
+    },
+    {
+      "source_id": "S-B15-013",
+      "sha256": "fbb138ea27f7e5feba76d9e7c8cce8c4640af07ceede59601371cdc2c5535b01",
+      "matches_author_record": true
+    },
+    {
+      "source_id": "S-B15-015",
+      "sha256": "4b9204911b6971e3ef4e0add89a98d086746ad536f8af55d80a8fd63dc773cfd",
+      "matches_author_record": true
+    },
+    {
+      "source_id": "S-B15-018",
+      "sha256": "e28a9941655cc913d09a10a5655582f7589f9209d8e65123d4f51bc767fb6195",
+      "matches_author_record": true
+    },
+    {
+      "source_id": "S-B15-019",
+      "sha256": "7761655f28ec39bc6696b7a5b2f19da22f2c5a732e0a243cc727de0343e39c2c",
+      "matches_author_record": true
+    }
+  ],
+  "additional_access": {
+    "source_id": "S-B15-014",
+    "url": "https://protectedareas.mg/content/documents/622fcab5-9961-4901-bc38-1dbe5d14ab5c/60d7ce808c0a4e38bc016c5a295d0ff7.pdf",
+    "local_file": "/workspace/scratch/b22cdf937b08/primary-b15/eckhardt2017-review.pdf",
+    "sha256": "731cba4fe46b66dacc239cc50f54dc11988368b44fc4fca40fad5073e5f5a121",
+    "pages": 5,
+    "reviewed": "pp.2–4のResults/Methods、Fig2画像。全文ファイル取得は全頁精読を意味しない。",
+    "raw_in_repo": false
+  },
+  "verdict": "軽微2点修正後の再確認を要求。根拠の不足を隠した重大な一般化は今回の照合では見つからない。",
+  "limits": [
+    "人間の学術査読、全資料全頁・全データ再解析ではない。",
+    "要旨のみのHoby/Ferguson、動的GBIFの締切時版、全個体ID・死亡記録・全種の適用は未確定。",
+    "飼育の全種推奨値や診断・投薬指示を認定しない。"
+  ],
+  "working_files_not_edited": true
+}

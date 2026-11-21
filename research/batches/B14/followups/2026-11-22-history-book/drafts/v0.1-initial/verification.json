@@ -1,0 +1,30 @@
+{
+  "batch": "B14",
+  "version": "0.1-initial",
+  "date": "2026-11-22",
+  "timezone": "Asia/Tokyo",
+  "structural_check_passed": true,
+  "errors": [],
+  "checks": [
+    "JSON構文",
+    "ID重複",
+    "主張と資料・箇所の対応",
+    "質問と主張の対応",
+    "既存S番号の存在",
+    "段落の対応と文字数",
+    "原著PDF・画像等を保存していないこと"
+  ],
+  "counts": {
+    "new_sources": 9,
+    "reused_sources": 11,
+    "claims": 31,
+    "questions": 5,
+    "manuscript_paragraphs": 29,
+    "manuscript_characters": 6121
+  },
+  "original_source_reread_scope": "sources.jsonとdata/cross-batch-reuse.jsonの明記範囲のみ。原刊画像・最終稿未照合は残る。",
+  "independent_ai_review": "未実施・rootに依頼する",
+  "scientific_acceptance": false,
+  "human_peer_review": false,
+  "limitation": "構造検査の合格は引用内容・訳・科学的結論の正しさを保証しない。"
+}

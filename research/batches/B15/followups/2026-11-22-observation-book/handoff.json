@@ -1,0 +1,141 @@
+{
+  "batch": "B15",
+  "date": "2026-11-22",
+  "stage": "移行前原稿は独立AIレビューと指摘修正後再確認済み。外部PR36を保護する追補移行後の独立確認は依頼中。条件付き編集候補。",
+  "base_commit": "9f92f2a04164e15e2e5f9cf560a61f847c736db0",
+  "allowed_paths": [
+    "research/batches/B15/followups/2026-11-22-observation-book/**"
+  ],
+  "review_scope": {
+    "important_claims": [
+      "C-B15-044",
+      "C-B15-045",
+      "C-B15-046",
+      "C-B15-047",
+      "C-B15-048",
+      "C-B15-049",
+      "C-B15-050",
+      "C-B15-051",
+      "C-B15-052",
+      "C-B15-053",
+      "C-B15-054",
+      "C-B15-055",
+      "C-B15-056",
+      "C-B15-057",
+      "C-B15-058",
+      "C-B15-059",
+      "C-B15-060",
+      "C-B15-061",
+      "C-B15-062",
+      "C-B15-063",
+      "C-B15-064",
+      "C-B15-065",
+      "C-B15-066",
+      "C-B15-067",
+      "C-B15-068",
+      "C-B15-069",
+      "C-B15-070",
+      "C-B15-071",
+      "C-B15-072",
+      "C-B15-073",
+      "C-B15-074",
+      "C-B15-075",
+      "C-B15-076",
+      "C-B15-077",
+      "C-B15-078",
+      "C-B15-079",
+      "C-B15-080",
+      "C-B15-081"
+    ],
+    "questions": [
+      "Q26-01",
+      "Q26-02",
+      "Q26-03",
+      "Q26-04",
+      "Q26-05",
+      "Q27-01",
+      "Q27-02",
+      "Q27-03",
+      "Q27-04",
+      "Q27-05"
+    ],
+    "manuscript": "manuscript-candidate/CH26.md",
+    "paragraph_map": "manuscript-candidate/paragraph-source-map.json"
+  },
+  "deliverables": [
+    "records.json",
+    "sources.json",
+    "claims.json",
+    "questions.json",
+    "report.md",
+    "evidence.md",
+    "study-comparisons.json",
+    "comparisons.md",
+    "counterevidence.md",
+    "observation-record-template.md",
+    "search-log.json",
+    "unresolved.json",
+    "figure-designs.json",
+    "data/study-overlap.json",
+    "data/derived-checks.json",
+    "manuscript-candidate/CH26.md",
+    "manuscript-candidate/paragraph-source-map.json"
+  ],
+  "priority_checks": [
+    "Farfánの日別平均・チーム時間・別区間による交絡",
+    "Metcalfの努力量記載の関係は未解決のまま",
+    "Hoby複合処置・早期安楽死・UV抽出単位",
+    "Karstenの6個体・後日の光反応指標・既報重複",
+    "Ballenの観察者による色変化・769動画と35対面個体",
+    "2024病理研究の分母と地域気候、全文未取得",
+    "ZIMS保有/出生/生存を別標本として扱うこと",
+    "Labordi卵詰まり死亡の打ち切りと16か月雌の野外/飼育混在"
+  ],
+  "integration": {
+    "B06": "S-B15-024/029と同論文。野外環境と好む条件を分離。",
+    "B07": "S-B15-031と同論文。若齢社会経験・潜時未解決を共同管理。",
+    "B08": "S-B15-033/034と同論文。寿命・除外の表記を共同管理。",
+    "B09": "S-B15-024と同論文。観察数の単位を合わせる。",
+    "B16": "取引との関係は出生数だけで因果推論せず、B16の由来/単位に接続。",
+    "B17": "S-B15-033と同論文。施設記録を保全効果へ直接転換しない。",
+    "B19": "この追補のCH26候補28段落6328字を段落対応表とともに再取り込みする。本文bytesは不変、S/C番号のみ移行。まだ章受入しない。"
+  },
+  "remaining": [
+    "U-B15-017",
+    "U-B15-018",
+    "U-B15-019",
+    "U-B15-020",
+    "U-B15-021",
+    "U-B15-022",
+    "U-B15-023",
+    "U-B15-024",
+    "U-B15-025",
+    "U-B15-026",
+    "U-B15-027",
+    "U-B15-028"
+  ],
+  "no_git_mutations": true,
+  "raw_republication": false,
+  "post_freeze_corrections": [
+    "reviews/format-corrections.json"
+  ],
+  "independent_review": {
+    "initial": "reviews/independent-b10-review.json",
+    "author_response": "reviews/author-response.json",
+    "recheck": "reviews/independent-b10-recheck.json",
+    "findings_resolved": 2,
+    "scientific_acceptance": false,
+    "scope_note": "移行前原稿の科学的記述に対するレビュー。原文はreviewsにbytes不変で保存。旧番号はmigration/id-map.jsonに対応。移行確認は別工程。"
+  },
+  "canonical_records": "records.json",
+  "migration": "migration/README.md",
+  "question_status_counts": {
+    "限定的回答": 8,
+    "調査中": 2
+  },
+  "migration_review": {
+    "status": "独立確認待ち",
+    "self_check": "migration/verification.json",
+    "scientific_re_review": false
+  }
+}

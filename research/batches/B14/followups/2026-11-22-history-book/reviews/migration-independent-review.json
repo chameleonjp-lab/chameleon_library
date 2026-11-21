@@ -1,0 +1,395 @@
+{
+  "review_id": "B14-MIGRATION-INDEPENDENT-B10-20261122",
+  "reviewer": "/root/research_b10",
+  "date": "2026-11-22",
+  "timezone": "Asia/Tokyo",
+  "scope": "ID番号と出自、移動前後のファイル、本文・参照の維持の独立検証。科学的内容の原資料再読は対象外。",
+  "author_check_not_used_as_proof": true,
+  "origin": "local-research-b14-20261122",
+  "external_origin": "github-pr34-d40b6240d14f13b129a2917262ab84abcac7c440",
+  "input_hashes_at_initial_check": [
+    {
+      "path": "/workspace/scratch/1fb5b16a06ba/b14-ours-before-collision/protection-manifest.json",
+      "sha256": "2428c4458d26851971d437c7bcbdc664502797f1acdcbcc2bfd3aa5e1bc42c4a"
+    },
+    {
+      "path": "/workspace/scratch/1fb5b16a06ba/chameleon_library/research/batches/B14/followups/2026-11-22-history-book/migration/identity-map.json",
+      "sha256": "70e6d534890ddbede613aa562cd786a13a051d88c98a643b308bc63d6d846147"
+    },
+    {
+      "path": "/workspace/scratch/1fb5b16a06ba/chameleon_library/research/batches/B14/followups/2026-11-22-history-book/migration/file-relocation-manifest.json",
+      "sha256": "64a133c37d06053f197657aae75a86fd98dcf81646929696f90e86dbec571bcf"
+    },
+    {
+      "path": "/workspace/scratch/1fb5b16a06ba/chameleon_library/research/batches/B14/followups/2026-11-22-history-book/migration/source-relationships.json",
+      "sha256": "224f9f245d53f57264d9a4f39df1f059730aa4de2daa64bc9abc57a0ff3f0d2b"
+    },
+    {
+      "path": "/workspace/scratch/1fb5b16a06ba/chameleon_library/research/batches/B14/followups/2026-11-22-history-book/migration/author-check.json",
+      "sha256": "df226e5679a04256320f27bef5dfae7673b2709caaae58a2a8c13fe2383983e6"
+    },
+    {
+      "path": "/workspace/scratch/1fb5b16a06ba/chameleon_library/research/batches/B14/followups/2026-11-22-history-book/records.json",
+      "sha256": "efd861128033f169b6d66344616b7c7147f6ca478c3bdcb3166941a16409b50e"
+    },
+    {
+      "path": "/workspace/scratch/1fb5b16a06ba/chameleon_library/research/batches/B14/followups/2026-11-22-history-book/manuscript-candidate/CH25-v0.1.md",
+      "sha256": "6fcbc7b5ae5344820ef6a778b1b05f5626fce29548d4080278cb7473fad56638"
+    },
+    {
+      "path": "/workspace/scratch/1fb5b16a06ba/chameleon_library/research/batches/B14/followups/2026-11-22-history-book/manuscript-candidate/paragraph-map.json",
+      "sha256": "2aceb6147ec0eb46761651fc3ac486d475b966b9f269499e0875a5afc18043ff"
+    }
+  ],
+  "independently_calculated_counts": {
+    "protected_source_files": 78,
+    "external_root_files": 63,
+    "historical_files": 40,
+    "current_files_snapshotted": 38,
+    "mapped_ids": 97,
+    "record_counts": {
+      "sources.json": 9,
+      "claims.json": 31,
+      "search-log.json": 18,
+      "unresolved.json": 10,
+      "figure-designs.json": 3,
+      "study-comparisons.json": 13,
+      "history-records.json": 13
+    },
+    "body_paragraphs": 28,
+    "body_chars_with_internal_spaces": 5928,
+    "body_chars_excluding_whitespace": 5909
+  },
+  "offsets": {
+    "S": 17,
+    "C": 34,
+    "L": 23,
+    "U": 14,
+    "M": 7,
+    "H": 15,
+    "F-CH25": 3
+  },
+  "checks": {
+    "protected_manifest_sha": true,
+    "protected_source_inventory_78": true,
+    "all_78_original_files_match_protection": true,
+    "external_root_63_bytes_unchanged": true,
+    "external_root_no_leftover_local_files": true,
+    "external_manifest_matches_actual": true,
+    "relocation_inventory_78": true,
+    "all_relocation_hashes_and_bytes": true,
+    "historical_40_unchanged": true,
+    "pre_collision_current_38_unchanged": true,
+    "identity_map_97_unique": true,
+    "all_97_offset_pointer_origin_view_mappings": true,
+    "mapped_record_counts": true,
+    "all_canonical_views_identical": true,
+    "no_external_id_collision_sources.json": true,
+    "no_external_id_collision_claims.json": true,
+    "no_external_id_collision_search-log.json": true,
+    "no_external_id_collision_unresolved.json": true,
+    "no_external_id_collision_study-comparisons.json": true,
+    "no_external_id_collision_history-records.json": true,
+    "no_external_id_collision_figure-designs.json": true,
+    "other_batch_11_source_ids_kept": true,
+    "other_batch_reading_records_unchanged": true,
+    "paragraph_ids_28_unchanged": true,
+    "all_28_paragraph_text_and_evidence_links": true,
+    "no_post_cutoff_audit_claim_in_manuscript": true,
+    "audit_claims_060_061_not_adopted": true,
+    "book_claims_29": true,
+    "question_ids_preserved": true,
+    "Q25_05_conservative_underway": true,
+    "fixed_cutoff_and_no_scientific_acceptance": true,
+    "14_source_relationships_origin_and_metadata": true,
+    "migration_not_new_studies": true,
+    "declared_Q25_05_answer_and_status_narrowing_reviewed": true,
+    "mapped_record_fields_except_declared_metadata_and_U_limitations": false
+  },
+  "findings": [
+    {
+      "id": "B14-MIGRATION-IND-B10-001",
+      "severity": "中",
+      "required_before_acceptance": true,
+      "status": "修正依頼済み・独立再確認待ち",
+      "files": [
+        "records.json#/new_claims/8/conditions",
+        "claims.json:C-B14-043.conditions"
+      ],
+      "old_id": "C-B14-009",
+      "new_id": "C-B14-043",
+      "issue": "条件欄の旧C-B14-008が移し替えられていない。外部PR34のC-B14-008と衝突するため、現在の参照として解決すると別の主張へつながる。",
+      "observed": "C-B14-008と同じ1個体、実験回数は不明。",
+      "expected": "C-B14-042と同じ1個体、実験回数は不明。",
+      "evidence": "旧保存版C-B14-009.conditionsとidentity-mapのC-B14-008→C-B14-042を独立照合。正本recordsとclaimsビューがともに旧参照を持つ。",
+      "requested_fix": "条件欄の参照をC-B14-042へ変更し、正本・ビュー・該当する表示・移動manifestの現行hash・著者検査を同期する。旧保存版・固定稿・過去レビューは変えない。"
+    }
+  ],
+  "accepted_declared_changes": [
+    {
+      "location": "question_updates Q25-05",
+      "change": "限定的回答→調査中と、答えの適用範囲を狭める説明",
+      "assessment": "一般書への反映過程を確認していないこと、締切前保存版不足を明示。科学的な新しい発見の追加や質問の格上げではない。"
+    },
+    {
+      "location": "U-B14-023.reason / U-B14-024.reason",
+      "change": "Q25-05を調査中へ戻す理由と、外部PR34の締切後表示を採用しない説明を追加",
+      "assessment": "保守的な質問状態と不採用の判断を説明する追記として確認。単純なID変更だけではないため明記する。"
+    },
+    {
+      "location": "31主張のreview_status等",
+      "change": "従来の科学内容レビューと今回の番号移行の検証範囲を区別する状態表示",
+      "assessment": "移行を新たな原著精読として扱っていない。"
+    }
+  ],
+  "preserved_scientific_scope": {
+    "all_31_claim_strings_unchanged": true,
+    "all_28_manuscript_paragraph_texts_unchanged": true,
+    "other_batch_source_ids_kept": 11,
+    "source_relationships_checked": 14,
+    "audit_claims_not_for_book": [
+      "C-B14-060",
+      "C-B14-061"
+    ],
+    "excluded_paragraph_not_reintroduced": "P-CH25-026",
+    "questions": "Q25-01〜04 限定的回答、Q25-05 調査中",
+    "scientific_acceptance": false
+  },
+  "paragraph_checks": [
+    {
+      "paragraph_id": "P-CH25-001",
+      "passed": true,
+      "text_sha256": "8ab53abfca2c465e2bb2c54c500e349e67183ffd9ffa20c538dddf12e747b77f"
+    },
+    {
+      "paragraph_id": "P-CH25-002",
+      "passed": true,
+      "text_sha256": "2602f368bbf5d9783fd12d134251da79feb54d146bb516e28bd5f89c8712733f"
+    },
+    {
+      "paragraph_id": "P-CH25-003",
+      "passed": true,
+      "text_sha256": "6eb645b091b400a83dabc6db346b41d5c57de7a587d68b7e1e27646bc1e3e329"
+    },
+    {
+      "paragraph_id": "P-CH25-004",
+      "passed": true,
+      "text_sha256": "62618a130fc287ed809bac11d803addf5b5457fb94e3a2e05924595b35eb1493"
+    },
+    {
+      "paragraph_id": "P-CH25-005",
+      "passed": true,
+      "text_sha256": "6b312848588f2c7e3f441b33032402b6d3ef94b9a98c81797125b03525afe901"
+    },
+    {
+      "paragraph_id": "P-CH25-006",
+      "passed": true,
+      "text_sha256": "1328d5336fc11e0f0f866f057b3935092e3aa4ba8d31459fc8cdacce4fcf903f"
+    },
+    {
+      "paragraph_id": "P-CH25-007",
+      "passed": true,
+      "text_sha256": "e9c70be73545a802d6855ef05c2ec4e69ca834a2e64478eacf3f142b222cfa6f"
+    },
+    {
+      "paragraph_id": "P-CH25-008",
+      "passed": true,
+      "text_sha256": "acd4a42381d7c211335e9d92adfbffd5f8327f9787846b69783be70621a85342"
+    },
+    {
+      "paragraph_id": "P-CH25-009",
+      "passed": true,
+      "text_sha256": "88f6c1bb5028aaac5cbda5efc746ee9f62668084be1623376701b82e960d8d9d"
+    },
+    {
+      "paragraph_id": "P-CH25-010",
+      "passed": true,
+      "text_sha256": "6d2f26de60a53560e8e547df7c77617474b37f6bafd1b3d8c77e578c23c42dfb"
+    },
+    {
+      "paragraph_id": "P-CH25-011",
+      "passed": true,
+      "text_sha256": "3389d525d63098669ec8b6d9d30b7b5628f015bd4e6e9191b4180af5786eb29c"
+    },
+    {
+      "paragraph_id": "P-CH25-012",
+      "passed": true,
+      "text_sha256": "0fa01e075af567666979f8d657c7a9b40c33b3d5df8513118b4dda0ee4a10c3f"
+    },
+    {
+      "paragraph_id": "P-CH25-013",
+      "passed": true,
+      "text_sha256": "9e4908162dd057a1777d73ef2cac98b6b69825a4af51d29b5a03e19699de5e95"
+    },
+    {
+      "paragraph_id": "P-CH25-014",
+      "passed": true,
+      "text_sha256": "5222c1fc3b11ac441adb0847cc27bfc108f97508593256b4486f19490101609d"
+    },
+    {
+      "paragraph_id": "P-CH25-015",
+      "passed": true,
+      "text_sha256": "8811b808c5e691ca76a8cac64058a673b0bd88ce0ee8674740c0079037a2687f"
+    },
+    {
+      "paragraph_id": "P-CH25-016",
+      "passed": true,
+      "text_sha256": "ef5784221ddb3aad11624cf4ed610e55dbc22840e91c689aace2f9b4b9ead8d6"
+    },
+    {
+      "paragraph_id": "P-CH25-017",
+      "passed": true,
+      "text_sha256": "25dbd2b3a8a4952e51adb9e9607f60a0d69afcf35c7e2e6a5ed6b33cc13a02b6"
+    },
+    {
+      "paragraph_id": "P-CH25-018",
+      "passed": true,
+      "text_sha256": "80d93f84fdde61b05de5d1aaac26868d083a96f44069b4028c84ad16b7456748"
+    },
+    {
+      "paragraph_id": "P-CH25-019",
+      "passed": true,
+      "text_sha256": "0dfc6287c18d47d3132974dd6685530b3fa86fad54a86d0edf4d70006f8de55c"
+    },
+    {
+      "paragraph_id": "P-CH25-020",
+      "passed": true,
+      "text_sha256": "5f4fd78d1c4cd0f1379e626477cb5b516094d07fa5e566af4b64ef96307cbf0b"
+    },
+    {
+      "paragraph_id": "P-CH25-021",
+      "passed": true,
+      "text_sha256": "366c56c4d366cacdedda62cdf868e0ba3b911972df0575f8da35645f4d5943a6"
+    },
+    {
+      "paragraph_id": "P-CH25-022",
+      "passed": true,
+      "text_sha256": "365ce9239d0bc6b90d5eba035bd7386d6f782c9403de9049d6357e0417e72d5a"
+    },
+    {
+      "paragraph_id": "P-CH25-023",
+      "passed": true,
+      "text_sha256": "48894cf012a12991717206434a1a7b3af2b81dc69accb4833e2c1baf4c654313"
+    },
+    {
+      "paragraph_id": "P-CH25-024",
+      "passed": true,
+      "text_sha256": "8e1d922bea93e3508b3f4adab9ac637efc64093f2633246ec0a81bb39d949c4c"
+    },
+    {
+      "paragraph_id": "P-CH25-025",
+      "passed": true,
+      "text_sha256": "c6fcf96aa4e70d262832aea942926e54a17bd5bf488f0b0cef3b5969cb09e130"
+    },
+    {
+      "paragraph_id": "P-CH25-027",
+      "passed": true,
+      "text_sha256": "c74474880e4b6cc0e26e91585e86227a09c88ddf7f012df3621b284b6b6a7187"
+    },
+    {
+      "paragraph_id": "P-CH25-028",
+      "passed": true,
+      "text_sha256": "b7fc406083f16c7dbf6293aa82eb5ec9b35c1d6d7b4a6c4dfc133268968fa379"
+    },
+    {
+      "paragraph_id": "P-CH25-029",
+      "passed": true,
+      "text_sha256": "5a85421ae8460d1fdb97f88d14fcac2101e12c57ba8748fad9690749e110c52e"
+    }
+  ],
+  "source_relationship_checks": [
+    {
+      "source_id": "S-B14-019",
+      "related_source_id": "S-B14-014",
+      "relationship": "same_web_page",
+      "metadata_matches": true
+    },
+    {
+      "source_id": "S-B14-021",
+      "related_source_id": "S-B14-015",
+      "relationship": "same_web_page",
+      "metadata_matches": true
+    },
+    {
+      "source_id": "S-B11-003",
+      "related_source_id": "S-B14-001",
+      "relationship": "same_consulted_edition",
+      "metadata_matches": true
+    },
+    {
+      "source_id": "S-B11-008",
+      "related_source_id": "S-B14-003",
+      "relationship": "same_consulted_edition",
+      "metadata_matches": true
+    },
+    {
+      "source_id": "S-B11-012",
+      "related_source_id": "S-B14-004",
+      "relationship": "same_publication_different_access",
+      "metadata_matches": true
+    },
+    {
+      "source_id": "S-B05-001",
+      "related_source_id": "S-B14-006",
+      "relationship": "same_article",
+      "metadata_matches": true
+    },
+    {
+      "source_id": "S-B03-001",
+      "related_source_id": "S-B14-007",
+      "relationship": "same_article",
+      "metadata_matches": true
+    },
+    {
+      "source_id": "S-B01-004",
+      "related_source_id": "S-B14-009",
+      "relationship": "same_article",
+      "metadata_matches": true
+    },
+    {
+      "source_id": "S-B01-005",
+      "related_source_id": "S-B14-010",
+      "relationship": "same_article",
+      "metadata_matches": true
+    },
+    {
+      "source_id": "S-B02-047",
+      "related_source_id": "S-B14-011",
+      "relationship": "same_article",
+      "metadata_matches": true
+    },
+    {
+      "source_id": "S-B04-012",
+      "related_source_id": "S-B14-013",
+      "relationship": "same_correction_notice",
+      "metadata_matches": true
+    },
+    {
+      "source_id": "S-B11-002",
+      "related_source_id": "S-B14-002",
+      "relationship": "same_work_different_language_or_edition",
+      "metadata_matches": true
+    },
+    {
+      "source_id": "S-B14-018",
+      "related_source_id": "S-B14-003",
+      "relationship": "same_work_different_edition",
+      "metadata_matches": true
+    },
+    {
+      "source_id": "S-B14-022",
+      "related_source_id": "S-B14-016",
+      "relationship": "related_work_different_edition_and_access",
+      "metadata_matches": true
+    }
+  ],
+  "decision": "移行受入は保留。1件の旧ID参照を修正した後、別ファイルの再確認票で判断する。本文と保存の検査は成立。",
+  "limits": [
+    "原著・ウェブ原資料はこの番号検証で再取得していない。既存の科学レビューを全面再実施したものではない。",
+    "同資料の対応は台帳の書誌・URL・DOI・版情報を照合したもので、資料全文の一致や版差の全調査ではない。",
+    "外部PR34の科学的主張の正しさや採用可否全体は評価していない。",
+    "このレビュー後に現行ファイルを変えた場合は、新しいhashと再確認の範囲を記録する。"
+  ],
+  "author_files_modified_by_reviewer": [],
+  "git_or_remote_operations": false
+}

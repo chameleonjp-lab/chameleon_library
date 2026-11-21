@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-22",
+  "author": "root",
+  "independent_review_complete": true,
+  "stage": "初稿固定→全71採否・30段落の別担当AI検証→5指摘修正→再確認済み",
+  "important_claim_intake_count": 71,
+  "used_claims": 38,
+  "held_claims": 33,
+  "paragraphs": 30,
+  "body_chars": 5896,
+  "input_hashes_checked": 45,
+  "existing_validator": {
+    "errors": 0,
+    "warnings": 79,
+    "new_batch_issues": 0
+  },
+  "source_scope": "source-access.jsonの実際の範囲。元データ全面再解析なし。",
+  "science_complete": false,
+  "independent_review_findings": 5,
+  "recheck_complete": true,
+  "direct_sources": 11,
+  "unused_source_rows": 1,
+  "review_file": "reviews/independent-b14-review.json",
+  "recheck_file": "reviews/independent-b14-recheck.json",
+  "resolved_review_findings": 5
+}

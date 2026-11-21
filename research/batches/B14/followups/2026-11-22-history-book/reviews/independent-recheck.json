@@ -1,0 +1,70 @@
+{
+  "reviewer_agent": "root",
+  "author_agent": "research_b14",
+  "created_at_jst": "2026-11-22T02:31:38.364217+09:00",
+  "stage": "修正後の独立AI再確認",
+  "checks": [
+    {
+      "finding_id": "B14-R001",
+      "result": "解決",
+      "basis": "出版社の訂正文題名との一致、元B04と固定稿の非変更、B14継承訂正票を再確認。"
+    },
+    {
+      "finding_id": "B14-R002",
+      "result": "解決",
+      "basis": "2004原著の弾性エネルギー説明に照らして修正文を再読。力とエネルギーを分け、弾性の定義を先に置いた。"
+    },
+    {
+      "finding_id": "B14-R003",
+      "result": "解決",
+      "basis": "M001–006を維持し、比較7件へM007–013を新規対応。現行13件と宣言が一致し次M014。科学研究13件と数えない。"
+    },
+    {
+      "finding_id": "B14-R004",
+      "result": "解決",
+      "basis": "締切後観測2主張を本文・質問の本版claim_ids・図表の本版claim_idsから除外。P026は別記録に保存され残るIDを詰め直していない。"
+    }
+  ],
+  "important_claims_covered_in_initial_review": 31,
+  "claims_adopted_with_limits": 29,
+  "audit_next_edition_only": 2,
+  "body_paragraphs": 28,
+  "body_characters_with_internal_spaces": 5928,
+  "body_characters_excluding_whitespace": 5909,
+  "fixed_files_hash_matches": 32,
+  "all_initial_findings_resolved": true,
+  "scientific_acceptance_completed": false,
+  "whole_chapter_accepted": false,
+  "human_peer_review": false,
+  "limitations": "原刊画像・Browne中間版・Belon解剖出所・Daza2020最終版・全分類史・日本語一般書の更新率等は未確認のまま。全資料を全文読了した再確認ではない。",
+  "checked_current_files": [
+    {
+      "path": "data/cross-batch-reuse.json",
+      "sha256": "ed8081833c6f2051ef0fcd6f0d2a462c2915759852d6d03c2edff164f9291c4a"
+    },
+    {
+      "path": "claims.json",
+      "sha256": "45a7a31e89575faf03b025258867656378ce967eeb974ba7ff5a719609de4601"
+    },
+    {
+      "path": "questions.json",
+      "sha256": "7db4bf78ad5e77cbfa2cb654f669f491decad216b37beb98d4e90de11bf1b382"
+    },
+    {
+      "path": "study-comparisons.json",
+      "sha256": "e12a8d228af6a0b79b198733e835e3acc271dc22e9e97b53a13a6e00dd4313f9"
+    },
+    {
+      "path": "figure-designs.json",
+      "sha256": "ac8ff851e47845d8833527ef2e0ab78452d7053ad47c138c86ac943648ebf11c"
+    },
+    {
+      "path": "manuscript-candidate/paragraph-map.json",
+      "sha256": "0371ed2ce528680549fa560b4f07ba87ae68f86862e902d314c102c58ea60f99"
+    },
+    {
+      "path": "manuscript-candidate/CH25-v0.1.md",
+      "sha256": "7d9723130576da3f1551a7b47b0fc9084523399b37101d8abfedbbae2cb1b6e2"
+    }
+  ]
+}

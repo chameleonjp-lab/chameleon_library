@@ -1,0 +1,38 @@
+{
+  "batch": "B14",
+  "chapters": [
+    "CH25"
+  ],
+  "version": "v0.1-ready-to-freeze",
+  "stage": "初稿固定前の参照・範囲検査済み",
+  "base_commit": "9f92f2a04164e15e2e5f9cf560a61f847c736db0",
+  "information_cutoff_jst": "2026-11-20",
+  "date_updated": "2026-11-22",
+  "counts": {
+    "S": 17,
+    "C": 34,
+    "Q": 5,
+    "L": 23,
+    "U": 14,
+    "M": 7,
+    "H": 15,
+    "F": 3
+  },
+  "question_statuses": {
+    "限定的回答": 4,
+    "調査中": 1
+  },
+  "method": "通常Web検索・原資料の関連箇所の閲覧・自作集計。Deep Research未使用。",
+  "external_input_state": "B11・B13等は9f92f2a…のmainにマージ済み。B11の採用版をcommitとレコードhashでも記録。",
+  "scientific_complete": false,
+  "next_ids": {
+    "source": "S-B14-018",
+    "claim": "C-B14-035",
+    "search": "L-B14-024",
+    "unresolved": "U-B14-015",
+    "comparison": "M-B14-008",
+    "history": "H-B14-016",
+    "figure": "F-CH25-04"
+  },
+  "initial_manifest_sha256": null
+}

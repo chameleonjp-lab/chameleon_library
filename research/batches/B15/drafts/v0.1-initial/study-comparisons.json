@@ -1,198 +1,318 @@
 [
   {
-    "source_id": "S-B15-001",
-    "study_group": "FARFAN2011",
-    "title": "Definition of a methodological search technique for the common chameleon for use in the preventive measures of infrastructure projects",
-    "setting": "野外",
-    "n_and_unit": "捕獲記録54、11日区間",
-    "sex_age": "未記載",
-    "conditions": "昼夜・速度の3方法",
-    "outcome": "発見数/探索時間",
-    "limitations": "異なる区間と日の交絡、固有個体不明",
-    "access": "本文の該当箇所",
-    "location": "著者公開全文のMethods、Results、Table I、Discussion（印刷pp.140–142）。誌面全体の画像は未照合。",
-    "url": "https://www.researchgate.net/publication/256208411_Definition_of_a_methodological_search_technique_for_the_common_chameleon_for_use_in_the_preventive_measures_of_infrastructure_projects"
+    "id": "M-B15-001",
+    "title": "方法ごとに分かること",
+    "q_ids": [
+      "Q26-01"
+    ],
+    "source_ids": [
+      "S-B15-002",
+      "S-B15-004",
+      "S-B15-008",
+      "S-B15-009"
+    ],
+    "claim_ids": [
+      "C-B15-001",
+      "C-B15-002",
+      "C-B15-003",
+      "C-B15-004"
+    ],
+    "rows": [
+      [
+        "野外観察",
+        "Vohimanaの累積577観察",
+        "時点・姿勢・発見地点の空気",
+        "重複のない個体数・密度は不明"
+      ],
+      [
+        "組織切片",
+        "幼体56・6群に由来する胃腸組織",
+        "蛋白の分布と染色",
+        "視野数は動物数でなく、生体の吸収量も直接測らない"
+      ],
+      [
+        "飼育実験",
+        "CaとAが同時に変わる群構成",
+        "指定した条件間の差",
+        "二成分の効果を完全に分離しない"
+      ],
+      [
+        "校正した写真",
+        "RAWと反射率基準を使う方法",
+        "光の条件を補正した色の比較",
+        "未記録の波長や病気の診断には使えない"
+      ]
+    ],
+    "limitations": "原著が測った対象と一般的な方法の解釈を分けた自作比較。"
   },
   {
-    "source_id": "S-B15-002",
-    "study_group": "METCALF2005",
-    "title": "Edge effect from paths on two chameleon species in Madagascar",
-    "setting": "野外",
-    "n_and_unit": "記録111（58+53）",
-    "sex_age": "未記載",
-    "conditions": "道から0–30m、夜間",
-    "outcome": "5m帯ごとの発見数",
-    "limitations": "努力量の記載関係未解決、原因未実験",
-    "access": "本文の該当箇所",
-    "location": "著者公開本文の調査法・結果・考察、pp.100–102。",
-    "url": "https://www.researchgate.net/publication/254240456_Edge_effect_from_paths_on_two_chameleon_species_in_Madagascar"
+    "id": "M-B15-002",
+    "title": "探索速度・時刻と率",
+    "q_ids": [
+      "Q26-02",
+      "Q26-03"
+    ],
+    "source_ids": [
+      "S-B15-003"
+    ],
+    "claim_ids": [
+      "C-B15-006",
+      "C-B15-007",
+      "C-B15-013"
+    ],
+    "rows": [
+      [
+        "昼・速め",
+        "5区間",
+        "日別の捕獲数/探索時間の平均 0.10 個体/時",
+        "実際0.35–1.0 km/h、提案値1.5そのものではない"
+      ],
+      [
+        "昼・遅い",
+        "3区間",
+        "同 1.45 個体/時",
+        "0.25 km/h未満"
+      ],
+      [
+        "夜・遅い",
+        "3区間",
+        "同 5.48 個体/時",
+        "0.25 km/h以下"
+      ]
+    ],
+    "limitations": "6名チーム、Málaga、2008年7月無風日。日と区間が異なり、延べ人時当たり/密度/統計的な検出確率ではない。"
   },
   {
-    "source_id": "S-B15-003",
-    "study_group": "RANDRIANANTOANDRO2008",
-    "title": "Identifying important areas for the conservation of dwarf chameleons (Brookesia spp.) in Tsingy de Bemaraha National Park, western Madagascar",
-    "setting": "野外",
-    "n_and_unit": "記録758（Brookesia734+Furcifer24）",
-    "sex_age": "今回未確認",
-    "conditions": "50m線、夜間、5森林",
-    "outcome": "距離・休息位置・密度推定",
-    "limitations": "記録/固有個体/密度を分離、同定未確定あり",
-    "access": "本文の該当箇所",
-    "location": "出版社本文のMethods、Results、Discussion。表の画像の全セルは未確認。",
-    "url": "https://www.cambridge.org/core/journals/oryx/article/identifying-important-areas-for-the-conservation-of-dwarf-chameleons-brookesia-spp-in-tsingy-de-bemaraha-national-park-western-madagascar/3FB6442BF4A40D0AFC602F9F1895F5E5"
+    "id": "M-B15-003",
+    "title": "写真・動画を読み直す条件",
+    "q_ids": [
+      "Q26-03",
+      "Q26-04",
+      "Q26-05"
+    ],
+    "source_ids": [
+      "S-B15-002",
+      "S-B15-004",
+      "S-B15-013"
+    ],
+    "claim_ids": [
+      "C-B15-012",
+      "C-B15-014",
+      "C-B15-016",
+      "C-B15-017"
+    ],
+    "rows": [
+      [
+        "同定",
+        "Marquisの側面写真",
+        "現地同定を画像で再確認",
+        "種群の境界・未撮影の形質は残る"
+      ],
+      [
+        "定量色",
+        "Trosciankoの校正",
+        "基準とRAW・設定を保存",
+        "通常画像の見た目と数値を分離"
+      ],
+      [
+        "接近影響",
+        "Ballenの幼体",
+        "近づくと色が変わる",
+        "全種の安全距離を与える実験ではない"
+      ],
+      [
+        "反復",
+        "Ballenの769映像",
+        "個体と試験場面を結びつける",
+        "映像数を個体数として扱わない"
+      ]
+    ],
+    "limitations": "無接触での観察も影響がゼロと実証したことにはならない。"
   },
   {
-    "source_id": "S-B15-004",
-    "study_group": "MARQUIS2026",
-    "title": "Diversity, Distribution, and Microclimatic Conditions Experienced by the Chameleons of the Vohimana Reserve, Madagascar",
-    "setting": "野外",
-    "n_and_unit": "記録577、195調査日",
-    "sex_age": "齢は外見推定、性別解析未確認",
-    "conditions": "既存経路、約80%夜間、夏冬不均等",
-    "outcome": "観察率・その場の空気温湿度・昼間UV指数",
-    "limitations": "選好でも体温でもない、道の代表性を仮定",
-    "access": "本文の該当箇所",
-    "location": "PDFの要旨、Methods（pp.104–105）、ResultsとDiscussionの該当箇所（pp.111–113を含む）。全表の数値転記はしていない。",
-    "url": "https://www.herpconbio.org/Volume_21/Issue_1/Marquis_etal_2026.pdf"
+    "id": "M-B15-004",
+    "title": "餌と栄養を変える実験の範囲",
+    "q_ids": [
+      "Q27-01",
+      "Q27-02",
+      "Q27-05"
+    ],
+    "source_ids": [
+      "S-B15-008",
+      "S-B15-009",
+      "S-B15-016"
+    ],
+    "claim_ids": [
+      "C-B15-021",
+      "C-B15-022",
+      "C-B15-028",
+      "C-B15-042"
+    ],
+    "rows": [
+      [
+        "Ferguson1996",
+        "F. pardalis幼体1年・要旨",
+        "餌昆虫のビタミンと光を比較",
+        "nと全条件は未取得、最初の飼育とはしない"
+      ],
+      [
+        "Hoby2010",
+        "C. calyptratus56幼体・6群6か月",
+        "複数の検査で骨疾患を調べる",
+        "要旨のみ、Ca/A併用の効果"
+      ],
+      [
+        "Haxhiu2014",
+        "56幼体6群・組織の測定",
+        "前の方法を参照し吸収に関わる仕組みを調べる",
+        "独立した112個体と足さない"
+      ]
+    ],
+    "limitations": "用量・配合・家庭向け診断手順を載せず、要旨と本文取得の違いを残す。"
   },
   {
-    "source_id": "S-B15-007",
-    "study_group": "HOBY-MBD-PROGRAMME",
-    "title": "Nutritional metabolic bone disease in juvenile veiled chameleons (Chamaeleo calyptratus) and its prevention",
-    "setting": "飼育",
-    "n_and_unit": "56、6群各9–10",
-    "sex_age": "孵化個体、雄29雌27、2クラッチ",
-    "conditions": "UV有無×補足3段階、個別、最長6か月",
-    "outcome": "一般状態・体重・骨・血液・組織",
-    "limitations": "Ca+Aを分離できず、早期終了、表・補足未照合",
-    "access": "本文の該当箇所",
-    "location": "著者公開全文のMaterials and Methods、Results、Discussion。二段組抽出テキストで読了。表・図版画像と補足資料は未取得。",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/20881081/"
+    "id": "M-B15-005",
+    "title": "光の機器案内と繁殖実験",
+    "q_ids": [
+      "Q27-02",
+      "Q27-05"
+    ],
+    "source_ids": [
+      "S-B15-010",
+      "S-B15-017"
+    ],
+    "claim_ids": [
+      "C-B15-027",
+      "C-B15-030",
+      "C-B15-040"
+    ],
+    "rows": [
+      [
+        "Baines2016",
+        "254種の区分と24製品の測定",
+        "機器応答・網/反射板/枝葉・退避場所",
+        "全254種で必要量を実験した数ではない"
+      ],
+      [
+        "Ferguson2021",
+        "F. pardalis雌の3群・要旨",
+        "強さ×時間を近づけても卵成分/孵化割合に差",
+        "成長などの非有意差と同一視せず、n/効果量は未取得"
+      ]
+    ],
+    "limitations": "光の強さと時間を単純交換する家庭向け指示にはしない。旧製品の値を現行品へ適用しない。"
   },
   {
-    "source_id": "S-B15-008",
-    "study_group": "HOBY-MBD-PROGRAMME",
-    "title": "Dry matter and calcium digestibility in captive veiled chameleons (Chamaeleo calyptratus)",
-    "setting": "飼育",
-    "n_and_unit": "19、体重6–49g",
-    "sex_age": "要旨で未確定",
-    "conditions": "餌の大きさと補足の有無",
-    "outcome": "乾物・Caの見掛け/推定消化率",
-    "limitations": "要旨のみ、同研究系列と保守的管理",
-    "access": "要旨",
-    "location": "PubMed要旨・書誌。本文未取得。初回オンライン2011-06-03、巻年2012。",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/21635572/"
+    "id": "M-B15-006",
+    "title": "空間・同居と年齢",
+    "q_ids": [
+      "Q27-02",
+      "Q27-04"
+    ],
+    "source_ids": [
+      "S-B15-011",
+      "S-B15-013"
+    ],
+    "claim_ids": [
+      "C-B15-029",
+      "C-B15-038"
+    ],
+    "rows": [
+      [
+        "Ballen2014",
+        "C. calyptratus幼体約2か月",
+        "単独と4個体群、容器形/高さが異なる",
+        "色・対面行動・餌課題の結果"
+      ],
+      [
+        "Merck2026",
+        "爬虫類一般の臨床案内",
+        "空間と資源・退避場所を考慮",
+        "種別の無作為長期試験ではない"
+      ]
+    ],
+    "limitations": "年齢・評価項目・期間が違う資料を直接の矛盾とせず、成体の長期同居や全種孤立の是非を決めない。"
   },
   {
-    "source_id": "S-B15-009",
-    "study_group": "KARSTEN-UV-1999",
-    "title": "Panther Chameleons, Furcifer pardalis, Behaviorally Regulate Optimal Exposure to UV Depending on Dietary Vitamin D3 Status",
-    "setting": "飼育・屋外囲い",
-    "n_and_unit": "6、各食餌群3",
-    "sex_age": "若齢、雄3雌3、群の性比不均等",
-    "conditions": "2か月の食餌後、日陰もある個別囲い",
-    "outcome": "位置追跡後の光反応による曝露代理指標",
-    "limitations": "血中Dの直接測定ではない、別日の光と小標本",
-    "access": "本文の該当箇所",
-    "location": "著者公開本文のMethods、Results、Figure 1の説明とDiscussion。著者版は000頁表記のため節名で特定。",
-    "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/597525"
+    "id": "M-B15-007",
+    "title": "寿命の数字に含まれる個体",
+    "q_ids": [
+      "Q27-04"
+    ],
+    "source_ids": [
+      "S-B15-014",
+      "S-B15-015"
+    ],
+    "claim_ids": [
+      "C-B15-035",
+      "C-B15-036",
+      "C-B15-037",
+      "C-B15-039"
+    ],
+    "rows": [
+      [
+        "Eckhardt2017",
+        "F. labordi雄20雌20、屋外個別囲い",
+        "中央値雄8.2/雌9.5か月",
+        "逃走4・卵詰まり死3を打切り、全死亡の野外平均ではない"
+      ],
+      [
+        "Aduriz2026",
+        "1980–2024の飼育下出生記録を選別",
+        "モデル平均寿命と長寿側5%",
+        "出生当日死・日付不確かさ・極端な記録を除外、元個票未取得"
+      ]
+    ],
+    "limitations": "最大値・中央値・平均・長寿側5%を一つの寿命ランキングに混ぜない。施設内の出生は野外回復の測定ではない。"
   },
   {
-    "source_id": "S-B15-010",
-    "study_group": "FERGUSON2021",
-    "title": "Is the natural UV zone important for successful captive propagation of the Panther Chameleon (Furcifer pardalis); are different UVB irradiance exposures that generate a similar dose equally successful?",
-    "setting": "飼育",
-    "n_and_unit": "個体数未取得、3群",
-    "sex_age": "繁殖雌を含む、詳細未取得",
-    "conditions": "UV強度×時間を変えて総量をそろえる",
-    "outcome": "成長・成熟・D指標・卵・孵化",
-    "limitations": "要旨のみ、卵/母親の反復単位未確認",
-    "access": "要旨",
-    "location": "出版社の書誌と要旨。本文・群別標本数・卵と母親の対応は未取得。",
-    "url": "https://onlinelibrary.wiley.com/doi/10.1002/zoo.21591"
-  },
-  {
-    "source_id": "S-B15-011",
-    "study_group": "BALLEN2014",
-    "title": "Effects of early social isolation on the behaviour and performance of juvenile lizards, Chamaeleo calyptratus",
-    "setting": "飼育",
-    "n_and_unit": "対面35、雄15雌11対面、摂餌769動画",
-    "sex_age": "約2か月齢、雄22雌13（対面）",
-    "conditions": "単独/4個体群、容器形状異なる",
-    "outcome": "対面時の色・行動・摂餌反応",
-    "limitations": "動画数を個体数としない、成体同居へ外挿しない",
-    "access": "本文の該当箇所",
-    "location": "著者研究室公開PDFを一時メモリで取得しpp.1–4の要旨、Methods、Resultsを読み取り。第三者PDFは保存・再公開しない。",
-    "url": "https://d47239b3-d0bf-4a74-98e0-2d377d9cb721.filesusr.com/ugd/d0a6b6_a8cff3946849442bbed63c6387a72d89.pdf"
-  },
-  {
-    "source_id": "S-B15-012",
-    "study_group": "ADURIZ2024-NECROPSY",
-    "title": "Evaluation of mortality causes and prevalence of renal lesions in zoo-housed chameleons: 2011–2022",
-    "setting": "動物園の死亡記録",
-    "n_and_unit": "14種412、65園参加/245園照会",
-    "sex_age": "全内訳未取得",
-    "conditions": "2011–2022、利用可能な記録の後ろ向き集計",
-    "outcome": "死因・腎病変・関連因子",
-    "limitations": "要旨のみ、腎検査分母不明、地域気候は囲い測定でない",
-    "access": "要旨",
-    "location": "PubMed要旨・書誌。全文の症例選定、表、病理診断基準は未取得。",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/38875194/"
-  },
-  {
-    "source_id": "S-B15-013",
-    "study_group": "ADURIZ2026-ZIMS",
-    "title": "Evaluation of the Sex and Species Distribution, Breeding, and Life Expectancy of Zoo-Housed Chameleons",
-    "setting": "動物園の保有・出生・生存記録",
-    "n_and_unit": "2021時点975/203園/36種、寿命は別標本",
-    "sex_age": "寿命は合計11種、性別7種",
-    "conditions": "ZIMS、1980–2024の寿命記録は条件付き抽出",
-    "outcome": "時点保有・出生・生存解析・長寿",
-    "limitations": "3つの集団を混同しない、除外と打ち切り、参加園偏り",
-    "access": "本文の該当箇所",
-    "location": "出版社のMethods、Results、Tables 4–6、Discussion。Europe PMC XMLも一部取得。図版画像の全照合は未実施。",
-    "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/zoo.70078"
-  },
-  {
-    "source_id": "S-B15-014",
-    "study_group": "ECKHARDT2017",
-    "title": "Highly variable lifespan in an annual reptile, Labord’s chameleon (Furcifer labordi)",
-    "setting": "野外と屋外飼育",
-    "n_and_unit": "飼育40（雄20雌20）、野外は反復を含む",
-    "sex_age": "採集時約2か月と推定",
-    "conditions": "個別網囲い、外気、餌・水・捕食等が同時に変化",
-    "outcome": "生存経過・生存曲線",
-    "limitations": "逃走4・卵詰まり死亡雌3を打ち切り、全死因と区別",
-    "access": "本文の該当箇所",
-    "location": "著者公開全文のMethods、Results、Figure 2説明。出版社直接取得は転送で失敗したため代替本文を使用。",
-    "url": "https://www.nature.com/articles/s41598-017-11701-3"
-  },
-  {
-    "source_id": "S-B15-015",
-    "study_group": "MATAS2016",
-    "title": "A method to determine integrated steroid levels in wildlife claws",
-    "setting": "野外個体由来の爪試料",
-    "n_and_unit": "体重相関n45、全体n未確定",
-    "sex_age": "断片は雄、全年齢構成不明",
-    "conditions": "酵素免疫測定",
-    "outcome": "爪のステロイド、体重との相関",
-    "limitations": "全文未取得、健康/撮影負担の診断として未検証",
-    "access": "要旨と検索経由の本文断片",
-    "location": "PubMed要旨、出版社索引に出たMethods/Resultsの断片。出版社本文は403、全文未取得。",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/26993343/"
-  },
-  {
-    "source_id": "S-B15-017",
-    "study_group": "FERGUSON1996",
-    "title": "Indoor husbandry of the panther chameleon Chamaeleo [Furcifer] pardalis: Effects of dietary vitamins A and D and ultraviolet irradiation on pathology and life-history traits",
-    "setting": "飼育",
-    "n_and_unit": "n未取得",
-    "sex_age": "孵化個体から約1年、性群内訳未取得",
-    "conditions": "食餌中A/DとUV条件",
-    "outcome": "病理・成長・生活史の指標",
-    "limitations": "要旨のみ、1996の実験例であって飼育史の起源ではない",
-    "access": "要旨",
-    "location": "出版社の書誌と要旨。本文未取得。",
-    "url": "https://onlinelibrary.wiley.com/doi/10.1002/%28SICI%291098-2361%281996%2915%3A3%3C279%3A%3AAID-ZOO7%3E3.0.CO%3B2-8"
+    "id": "M-B15-008",
+    "title": "個体の状態を見る根拠",
+    "q_ids": [
+      "Q27-03",
+      "Q27-05"
+    ],
+    "source_ids": [
+      "S-B15-008",
+      "S-B15-011",
+      "S-B15-012",
+      "S-B15-013",
+      "S-B15-018"
+    ],
+    "claim_ids": [
+      "C-B15-031",
+      "C-B15-032",
+      "C-B15-033",
+      "C-B15-034",
+      "C-B15-041",
+      "C-B15-043"
+    ],
+    "rows": [
+      [
+        "Yeh2025",
+        "環境・栄養・身体の健康・行動",
+        "設備側と個体側を分ける概念案",
+        "実地検証前、点数を診断基準にしない"
+      ],
+      [
+        "Hoby2010",
+        "幼体の栄養実験",
+        "複数の臨床・組織・血液等の評価",
+        "要旨のみ、外見で同じ診断はできない"
+      ],
+      [
+        "Ballen2014",
+        "幼体の色",
+        "相手や観察者で変わる",
+        "一色と一病名の対応は示さない"
+      ],
+      [
+        "Merck2024/2026",
+        "獣医案内",
+        "平時の記録と爬虫類に詳しい獣医への相談",
+        "記録票は診察を代わらない"
+      ]
+    ],
+    "limitations": "福祉を改善した介入試験と、評価方法の提案と、臨床案内を別にする。"
   }
 ]

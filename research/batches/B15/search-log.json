@@ -1,314 +1,347 @@
 [
   {
     "id": "L-B15-001",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "ローカル入力監査",
-    "goal": "事前資料・ID監査",
-    "query": "repo: B15 / Q26 / Q27 / existing S C L U maxima",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "B15の実資料なし、既存は次番号001表示のみ。B00分類241種を確認。",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "local-read",
+    "query": "計画00/01/02/03、B00、B02–08とB17提案の台帳・関連原著",
+    "result": "開始条件・固定分類・初回提案commitを入力監査へ。全種完了とはしない。",
     "sources": [],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
   },
   {
     "id": "L-B15-002",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "Web検索・本文取得",
-    "goal": "夜間探索法",
-    "query": "chameleon nocturnal survey detection daytime search Farfan",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "Farfán2011の著者公開本文と出版社書誌を取得。",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "web-engine1",
+    "query": "chameleon handling stress corticosterone welfare study veiled chameleon / chameleon vitamin D ultraviolet calcium experimental study veterinary husbandry / chameleon survey detection probability observer night day field methods",
+    "result": "栄養・光の原著と方法調査を候補化。検索結果だけで数値を採用しない。",
     "sources": [
-      "S-B15-001"
+      "S-B15-008",
+      "S-B15-009",
+      "S-B15-013"
     ],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
   },
   {
     "id": "L-B15-003",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "Web検索・本文取得",
-    "goal": "道沿い偏り",
-    "query": "chameleon edge effect paths Madagascar Metcalf Bayly",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "Metcalf2005の全文と機関書誌を取得。",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "web-engine2",
+    "query": "chameleon survey observer detection probability night searching methods Tolley / site:gbif.org sensitive species occurrence coordinates uncertainty data generalization / chameleon stress handling color body condition veterinary welfare zoo guideline / UV tool Baines 2016 reptiles ultraviolet measurement zoo chameleon",
+    "result": "Farfán、GBIF、UV-Tool等を抽出し原資料へ移動。",
     "sources": [
-      "S-B15-002"
+      "S-B15-003",
+      "S-B15-005",
+      "S-B15-006",
+      "S-B15-010"
     ],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
   },
   {
     "id": "L-B15-004",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "Web検索・出版社本文",
-    "goal": "距離調査",
-    "query": "Brookesia Tsingy Bemaraha distance sampling Randrianantoandro 2008",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "Oryx出版社本文取得。距離からの推定と観察件数を区別。",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "web-engine1",
+    "query": "site:msdvetmanual.com chameleons reptile illness management husbandry / site:rspca.org.uk chameleon care sheet veterinary / site:asih.org guidelines use live amphibians reptiles field research 2004 2020",
+    "result": "専門団体2004指針とMerck公式案内を採用。一般の販売記事は原著の代替にしない。",
     "sources": [
-      "S-B15-003"
+      "S-B15-001",
+      "S-B15-011",
+      "S-B15-012"
     ],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
   },
   {
     "id": "L-B15-005",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "Web検索・PDF該当節",
-    "goal": "微気候・季節",
-    "query": "Vohimana chameleons Marquis 2026 microclimate",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "2026年4月公表のPDF該当節取得。B06/B09と重複。",
-    "sources": [
-      "S-B15-004"
-    ],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "web-engine2",
+    "query": "カメレオン 飼育 福祉 獣医 紫外線 研究 / カメレオン 観察 調査 夜間 検出 方法",
+    "result": "日本語検索は販売情報等が多く、実験条件の直接根拠へ採用しなかった。",
+    "sources": [],
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
   },
   {
     "id": "L-B15-006",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "Web検索・前方後方参照",
-    "goal": "観察者・光の影響",
-    "query": "chameleon handling observer stress flash photography night survey",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "Ballen本文の接近による色変化を確認。撮影閃光の安全閾値研究は今回取得せず。",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "web+primary-read",
+    "query": "Farfán Duarte Real Vargas 2011 Definition of a methodological search technique common chameleon",
+    "result": "公式著者研究室と出版社目次で書誌確認。著者公開ページHTMLの原著本文とTable Iを読み、日別率の平均を検算。",
     "sources": [
-      "S-B15-005",
-      "S-B15-009",
-      "S-B15-011"
+      "S-B15-003"
     ],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
   },
   {
     "id": "L-B15-007",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "公式資料の該当箇所確認",
-    "goal": "研究倫理指針",
-    "query": "ASIH guidelines live amphibians reptiles field laboratory research 2004",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "公式PDFの観察・記録・飼育・獣医療項目を取得。",
-    "sources": [
-      "S-B15-005"
-    ],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
-  },
-  {
-    "id": "L-B15-008",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "公式資料の該当箇所確認",
-    "goal": "機微な地点",
-    "query": "GBIF sensitive species occurrence data generalization Chapman 2020",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "公式文書の原記録保持、精度、理由、レビューを確認。",
-    "sources": [
-      "S-B15-006"
-    ],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
-  },
-  {
-    "id": "L-B15-009",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "Web検索・代替全文",
-    "goal": "栄養実験",
-    "query": "Hoby 2010 nutritional metabolic bone disease veiled chameleon prevention",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "出版社本文403、著者公開本文抽出を取得。表画像・補足は未取得。",
-    "sources": [
-      "S-B15-007"
-    ],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
-  },
-  {
-    "id": "L-B15-010",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "要旨・書誌確認",
-    "goal": "関連消化研究",
-    "query": "Hoby dry matter calcium digestibility 2011 2012 chameleon",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "PubMed要旨。2010研究系列と重複可能性を保留。",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "web+abstract-read",
+    "query": "Hoby 2010 120998 PDF ZORA BORIS metabolic bone disease chameleon",
+    "result": "出版社403。要旨のみ採用、著者ページのAI要約を除外。2012消化研究は未採用候補。",
     "sources": [
       "S-B15-008"
     ],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
   },
   {
-    "id": "L-B15-011",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "Web検索・該当本文",
-    "goal": "UV行動実験",
-    "query": "Karsten Ferguson 2009 panther chameleons UV dietary vitamin D3",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "著者公開Methods/Resultsを取得、6個体と間接指標を確認。",
+    "id": "L-B15-008",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "web+primary-read",
+    "query": "Haxhiu jpn.12206 calcium absorption gastrointestinal tract chameleon",
+    "result": "PMC表示制限後Europe PMC XMLを取得。正式刊年2014、方法群と組織測定を確認。",
     "sources": [
       "S-B15-009"
     ],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
   },
   {
-    "id": "L-B15-012",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "出版社要旨",
-    "goal": "UV強度と総量",
-    "query": "Ferguson 2021 chameleon UV zone dose 21591",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "出版社要旨まで。nと母親/卵の対応は未取得。",
+    "id": "L-B15-009",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "official-pdf-read",
+    "query": "Baines 2016 UV-Tool jzar 150/89",
+    "result": "PDFを取得し印刷pp.42–49の機器・光の分布・表の性格を確認。",
     "sources": [
       "S-B15-010"
     ],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
   },
   {
-    "id": "L-B15-013",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "著者公開PDFの該当本文",
-    "goal": "初期社会経験",
-    "query": "Ballen Shine Olsson 2014 early social isolation chameleon",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "研究室公開PDFのpp.1–4をメモリで読み、B07と照合。",
+    "id": "L-B15-010",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "official-pdf-read",
+    "query": "ASIH research resources 2004 Guidelines",
+    "result": "公式PDF導入、記録p.9、取扱い原則p.10。手技や投薬を読者への指示にしない。",
     "sources": [
-      "S-B15-011"
+      "S-B15-001"
     ],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
   },
   {
-    "id": "L-B15-014",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "PubMed要旨",
-    "goal": "飼育下死因",
-    "query": "Aduriz 2024 mortality renal lesions zoo chameleons",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "PubMed要旨取得、412と腎病変分母を区別。",
+    "id": "L-B15-011",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "official-html-read",
+    "query": "Merck management and husbandry reptiles / routine health care reptiles",
+    "result": "2026更新と2024更新の版表示、飲水、記録、受診/補助給餌前の相談を確認。",
     "sources": [
+      "S-B15-011",
       "S-B15-012"
     ],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
   },
   {
-    "id": "L-B15-015",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "出版社本文・XML一部",
-    "goal": "施設出生・寿命",
-    "query": "Aduriz Plard 2026 chameleons life expectancy ZIMS",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "出版社本文とXML一部取得。時点保有と寿命標本を分離。",
+    "id": "L-B15-012",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "local-primary-read",
+    "query": "Ballen Shine Olsson 2014 early social isolation / B07 S008/U014",
+    "result": "原PDFpp.2–3を再読。769映像、観察者影響、容器差、餌課題終点と母数の不足を確認。",
     "sources": [
       "S-B15-013"
     ],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
+  },
+  {
+    "id": "L-B15-013",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "primary-xml-read",
+    "query": "Troscianko Stevens 2015 12439 image calibration",
+    "result": "著者PDF候補404、Europe PMC XMLは取得。RAW・灰色基準・線形化と保存条件を確認。",
+    "sources": [
+      "S-B15-004"
+    ],
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
+  },
+  {
+    "id": "L-B15-014",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "publisher-pdf-read",
+    "query": "Yeh Huang Chiang 2025 reptile welfare assessment groundwork",
+    "result": "出版社PDF取得。概念案/未検証という制限、四領域と個体側/環境側の項目を確認。",
+    "sources": [
+      "S-B15-018"
+    ],
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
+  },
+  {
+    "id": "L-B15-015",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "official-web",
+    "query": "GBIF occurrence data quality requirements / technical data quality recommendations",
+    "result": "旧ページ403で公式検索収録を読む。技術文書は直接表示。Required/Strongly recommendedの適用範囲差を発見し版不明を保留。",
+    "sources": [
+      "S-B15-005",
+      "S-B15-020"
+    ],
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
   },
   {
     "id": "L-B15-016",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "著者公開本文",
-    "goal": "野外と飼育寿命",
-    "query": "Eckhardt 2017 Furcifer labordi lifespan captive censoring",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "著者公開本文取得、飼育40、打ち切り、長期生存雌を確認。",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "official-html-read",
+    "query": "GBIF Current Best Practices Generalizing Sensitive Species Occurrence Data",
+    "result": "Version 1.0 Nov2020、HTML build2023、Principles/§4/§5を読む。元記録と公開用の写しを分ける。",
     "sources": [
-      "S-B15-014"
+      "S-B15-006"
     ],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
   },
   {
     "id": "L-B15-017",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "要旨と本文断片",
-    "goal": "負担の測定指標",
-    "query": "Matas Keren Rotem Koren 2016 wildlife claws steroids chameleon",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "PubMed要旨・出版社索引断片。全文403、診断検証は未確認。",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "official-web",
+    "query": "GBIF occurrence license processing 2020 / IPT applying license",
+    "result": "2020ブログは画像等の利用条件を分ける根拠として採用。現行IPT案内は参考探索のみで別資料数へ加えない。",
     "sources": [
-      "S-B15-015"
+      "S-B15-007"
     ],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
   },
   {
     "id": "L-B15-018",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "出版社本文",
-    "goal": "共有記録規格",
-    "query": "Wieczorek 2012 Darwin Core biodiversity data standard rights",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "PLOS原著の規格定義・項目の該当箇所を確認。",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "primary-indexed-read",
+    "query": "Eckhardt Kappeler Kraus 2017 labordi 11701-3 housing mortality censor",
+    "result": "Nature接続制限、PMC表示と公式検索収録の方法/結果/図2説明を確認。XML失敗・botページを原著取得成功に数えない。",
     "sources": [
-      "S-B15-016"
+      "S-B15-014"
     ],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
   },
   {
     "id": "L-B15-019",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "出版社要旨・書誌",
-    "goal": "飼育研究史",
-    "query": "Ferguson 1996 indoor husbandry panther chameleon vitamins UV",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "出版社要旨と書誌。外部索引のDOI末尾差は出版社へ統一。",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "primary-xml-read",
+    "query": "Aduriz Plard Vergneau-Grosset 2026 zoo.70078",
+    "result": "Europe PMC XML Methods/該当Resultsを読む。2021飼育/出生集計と1980–2024生存解析を分離。B08/B17と同じ論文。",
     "sources": [
-      "S-B15-017"
+      "S-B15-015"
     ],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
   },
   {
     "id": "L-B15-020",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "Web検索",
-    "goal": "日本語追加探索",
-    "query": "カメレオン 観察 影響 夜間 調査 飼育 福祉 論文",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "主として一般案内や二次説明。主要主張の一次根拠へは採用せず。",
-    "sources": [],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "publisher-abstract-read",
+    "query": "Ferguson 1996 indoor husbandry panther chameleon vitamins A D",
+    "result": "Detroit Zoo公式書誌から追跡し、エンコード済DOIで出版社要旨を取得。世界初・全方法・nは未確認。",
+    "sources": [
+      "S-B15-016"
+    ],
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
   },
   {
     "id": "L-B15-021",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "限定したWeb検索",
-    "goal": "訂正・撤回の探索",
-    "query": "Farfan 2011 Hoby 2010 Ballen 2014 correction erratum retraction",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "各対象に固有の訂正・撤回を確認できなかった。網羅確認ではなく残件を保持。",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "publisher-abstract-read",
+    "query": "Ferguson 2021 zoo.21591 irradiance dose propagation",
+    "result": "出版社要旨、full textリンクも要旨へ戻る。n/用量/効果量を補わず質的結果のみ。原データ照会や購入は行わない。",
     "sources": [
-      "S-B15-001",
-      "S-B15-007",
-      "S-B15-011"
+      "S-B15-017"
     ],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
   },
   {
     "id": "L-B15-022",
-    "date": "2026-11-22",
-    "timezone": "Asia/Tokyo",
-    "method": "ローカル書誌照合",
-    "goal": "重複監査",
-    "query": "repo sources.json: exact DOI and title match",
-    "query_record": "検索語と参照作業の再現用要約。全Web呼び出しの完全な送信文字列・時刻は保存していない。",
-    "result": "5資料が既存バッチと重複。URL数・バッチ数を独立研究数にしない。",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "local-primary-read",
+    "query": "Bennett2004 thermoregulation African chameleons / B06追補記録",
+    "result": "原著版PDF2–4枚目とB06追補監査を再読。野外装着と室内勾配、反復/個体、推奨値との違いを確認。",
     "sources": [
-      "S-B15-004",
-      "S-B15-009",
-      "S-B15-011",
+      "S-B15-019"
+    ],
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
+  },
+  {
+    "id": "L-B15-023",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "candidate-read",
+    "query": "Shylo2024 veiled chameleon husbandry sex methods",
+    "result": "既存B08の公開原資料を候補として読む。本B15の新規S/Cには採用せず、既存性決定の主張を重複計上しない。",
+    "sources": [],
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
+  },
+  {
+    "id": "L-B15-024",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "web-correction-search",
+    "query": "\"Hoby\" \"120998\" correction retraction / \"Ballen\" \"early social isolation\" correction retraction / \"zoo.21591\" correction erratum / \"How much UVB\" \"UV-Tool\" correction erratum",
+    "result": "返った範囲で正式な訂正/撤回通知を確認できず。通知が存在しないと断定しない。",
+    "sources": [
+      "S-B15-008",
+      "S-B15-010",
       "S-B15-013",
+      "S-B15-017"
+    ],
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
+  },
+  {
+    "id": "L-B15-025",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "web-candidate-check",
+    "query": "Ibáñez 2015 Ballen Shine Olsson social isolation chameleons comment / \"Effects of early social isolation\" \"comment\"",
+    "result": "二次索引に批評候補。一次書誌・本文未確認、接続timeout。確認済み反証として使わずU012へ。",
+    "sources": [
+      "S-B15-013"
+    ],
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
+  },
+  {
+    "id": "L-B15-026",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "web-primary-recheck",
+    "query": "https://pubmed.ncbi.nlm.nih.gov/20881081/ / https://onlinelibrary.wiley.com/doi/abs/10.1002/zoo.21591",
+    "result": "本セッションで公式要旨を直接再表示。Hobyの6群・Ca/A併用、Fergusonの評価項目の違いを再照合。秒単位の時刻は補わない。",
+    "sources": [
+      "S-B15-008",
+      "S-B15-017"
+    ],
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
+  },
+  {
+    "id": "L-B15-027",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "local-audit",
+    "query": "git fetch origin main; git rebase origin/main; ファイルhash/平均率計算/正式Q照合",
+    "result": "現在基点9f92f2a04164e15e2e5f9cf560a61f847c736db0を取得。過去の未マージ入力履歴は保存し、採用済み状態を別欄に追記。検算の入力原表はrepo外、集約と方法のみ保存。",
+    "sources": [
+      "S-B15-003"
+    ],
+    "scope": "関連する検索・閲覧・取得を目的別にまとめた記録。件数は検索回数や網羅率ではない。"
+  },
+  {
+    "id": "L-B15-028",
+    "date": "2026-11-21",
+    "timezone": "Etc/UTC",
+    "method": "independent-review-followup-primary-read",
+    "query": "Eckhardt2017 public PDF Results p2 / Fig2 age(months) p3 / Experimental housing p4; root追加取得版を著者自身で再読",
+    "result": "5頁の公開PDFの該当部とFig2画像を再読。約2か月齢から20雄20雌を収容し、中央値8.2/9.5は月齢であると確認。逃走4/卵詰まり死3の打切りを再確認。本文取得不足は部分前進、個体別記録と再解析は未実施。表紙Published欄のプレースホルダーは日付を補完しない。",
+    "sources": [
       "S-B15-014"
     ],
-    "scope": "通常Web調査。Deep Research、全データベースの系統的検索、著者照会は実施していない。"
+    "url": "https://protectedareas.mg/content/documents/622fcab5-9961-4901-bc38-1dbe5d14ab5c/60d7ce808c0a4e38bc016c5a295d0ff7.pdf",
+    "raw_sha256": "731cba4fe46b66dacc239cc50f54dc11988368b44fc4fca40fad5073e5f5a121",
+    "scope": "追加閲覧1記録。新しい論文・独立研究を追加したものではない。出版日の検索は直接の該当公式本文を得られず、新たな日付を採用していない。"
   }
 ]

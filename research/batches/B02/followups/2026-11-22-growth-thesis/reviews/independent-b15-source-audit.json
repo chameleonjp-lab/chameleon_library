@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "/root/b16_trade（B15担当）",
+  "reviewed_at_utc": "2026-11-21T17:39:33.646885+00:00",
+  "method": "通常Webによる一次資料閲覧と、著者が取得した公開PDFの独立再読。人間による査読・Deep Researchではない。",
+  "source_checks": [
+    {
+      "source_id": "S-B02-073",
+      "url": "https://protectedareas.mg/content/documents/eff27a9d-bf20-41f2-b248-c568759ba5bf/ab77850f62bc4c39873ead418d6c4b97.pdf",
+      "raw_file_outside_repository": "/workspace/scratch/b22cdf937b08/primary-b02-new/karsten-pdf-agent.pdf",
+      "sha256": "963bb3b6cbd9d223ea334b10a0adff6bad0eb578f01c6f6319bc57e7616faab5",
+      "bytes": 21978050,
+      "expected_sha256_match": true,
+      "pdf_pages": 162,
+      "independent_read_scope": [
+        "PDF1–2の標題紙・承認頁",
+        "PDF6–13の目次・図表目次",
+        "III章誌面96–105 / PDF109–118",
+        "III章誌面114–115 / PDF127–128",
+        "誌面99と117の画像",
+        "PDF162の学位要約"
+      ],
+      "full_document_read": false,
+      "bibliography": "Kristopher Brett Karsten、博士学位論文、Oklahoma State University、May 2008。",
+      "catalogue": "レビュー中の公式目録直接openはエラー。保存済みkarsten-index.htmlのdocument261858書誌部分でpp.1–146を確認。論文末尾の147pagesとPDF162枚を区別。",
+      "study_independence": "III章とS057で成長値・調査場所・年代が対応。新たな独立研究として0を支持。全個体ID照合は未実施。"
+    },
+    {
+      "source_id": "S-B02-057",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2449350/",
+      "doi": "10.1073/pnas.0802468105",
+      "independent_read_scope": "Web上の原著Results、Table1・Fig.2の説明、再捕幼体と成体の数値。",
+      "retrieval": "PMC直接open成功。原著の全章・補足を今回全面再読したとはしない。"
+    },
+    {
+      "source_id": "S-B02-056",
+      "doi": "10.1038/s41598-017-11701-3",
+      "url": "https://protectedareas.mg/content/documents/622fcab5-9961-4901-bc38-1dbe5d14ab5c/60d7ce808c0a4e38bc016c5a295d0ff7.pdf",
+      "raw_file_outside_repository": "/workspace/scratch/b22cdf937b08/primary-b15/eckhardt2017-review.pdf",
+      "sha256": "731cba4fe46b66dacc239cc50f54dc11988368b44fc4fca40fad5073e5f5a121",
+      "bytes": 1126612,
+      "independent_read_scope": "B15著者修正のために既に原PDFのpp.2–4を読了。このB02レビューではp.2 Results / Capture-mark-recapture studyとFig.1説明を再確認。n344/500の帰属指摘に使用。",
+      "retrieval": "出版社Natureへの直接openはログイン転送で取得不可。公開保管PDFを根拠にする。"
+    }
+  ],
+  "not_claimed": [
+    "全学位論文の科学的精読",
+    "未公開元データが存在しないとの証明",
+    "Eckhardt学位論文の取得",
+    "個体別成長率の再計算",
+    "資料2件を独立研究2件とすること"
+  ],
+  "raw_materials_republished": false
+}

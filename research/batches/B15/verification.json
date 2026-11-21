@@ -1,71 +1,49 @@
 {
-  "date": "2026-11-22",
-  "timezone": "Asia/Tokyo",
-  "kind": "参照整合性・限定した整数検算。科学的な独立レビューではない。",
-  "passed": true,
-  "errors": [],
+  "stage": "初稿固定・独立AI全43C照合・2点修正・再確認後の提出前検証",
+  "command": "python scripts/validate_research.py --json",
+  "checked_at_utc": "2026-11-21T17:42:17.041802+00:00",
+  "base_commit": "a1d567a0ddcf362a400bb9ed33dda9ff44e26958",
+  "validator_summary": {
+    "errors": 0,
+    "warnings": 79,
+    "information": 5,
+    "json_files": 774,
+    "outline_questions": 150,
+    "record_definitions": 2167,
+    "taxon_index_records": 241,
+    "reference_occurrences": 13277,
+    "archive_reference_occurrences": 87,
+    "relative_links": 942
+  },
+  "batch_issues": [],
   "checks": {
-    "unique_ids": true,
-    "question_scope": [
-      "Q26-01",
-      "Q26-02",
-      "Q26-03",
-      "Q26-04",
-      "Q26-05",
-      "Q27-01",
-      "Q27-02",
-      "Q27-03",
-      "Q27-04",
-      "Q27-05"
-    ],
-    "all_source_claim_question_unresolved_links": true,
-    "all_claim_source_locations_present": true,
-    "all_paragraph_source_locations_present": true,
-    "fixed_taxon_ids_valid": true,
-    "all_claims_conditional": true,
-    "all_questions_limited": true,
-    "publication_dates_before_cutoff": true,
-    "arithmetic_checks": 7,
-    "third_party_raw_files_in_batch": 0,
-    "input_hash_mismatches": [],
-    "study_comparison_ids": {
-      "count": 14,
-      "format": "M-B15-001–M-B15-014",
-      "unique": true,
-      "source_references_valid": true
-    },
-    "paragraph_text_hashes_match_current": true,
-    "current_body_characters": 6328
+    "formal_10_question_titles_match": true,
+    "important_claim_count_43": true,
+    "all_claims_referenced_by_questions": true,
+    "all_claim_sources_exist": true,
+    "all_figure_sources_exist": true,
+    "all_figure_claims_exist": true,
+    "fixed_taxon_names_match": true,
+    "fixed_taxon_scope_10": true,
+    "farfan_group_rates_round_match": true,
+    "proposal_source_claim_files_unchanged_in_main": true,
+    "raw_primary_files_not_in_repo": true,
+    "only_b15_uncommitted": true,
+    "frozen_manifest_all_hashes_and_sizes_match": true,
+    "source_files_13_hashes_match": true,
+    "search_28_next_29": true,
+    "all_claim_scientific_content_unchanged_after_recheck": true
   },
-  "counts": {
-    "questions": 10,
-    "sources": 17,
-    "claims": 38,
-    "searches": 22,
-    "unresolved": 12,
-    "figures": 4,
-    "empirical_papers": 14,
-    "technical_standard_papers": 1,
-    "guidance_documents": 2,
-    "provisional_empirical_study_families": 13,
-    "independent_studies": null,
-    "manuscript_paragraphs": 28,
-    "manuscript_characters": 6328
+  "warning_note": "79件は既存25件と固定管理初稿の履歴リンク54件。B15追加警告なし。",
+  "research_complete": false,
+  "independent_review_complete": true,
+  "limitations": "構造・参照・原資料hash・公表集約値の検算を実施。全43Cの独立AI初回照合と修正後の影響確認はreviewsに記録。未取得本文や未解決16件、全種の科学的完了を意味しない。",
+  "review_progress": {
+    "important_claims_reviewed": 43,
+    "findings": 2,
+    "corrections_applied": 2,
+    "recheck_complete": true,
+    "findings_resolved": 2
   },
-  "access_counts": {
-    "本文の該当箇所": 12,
-    "要旨": 4,
-    "要旨と検索経由の本文断片": 1
-  },
-  "scientific_acceptance": false,
-  "independent_ai_review": "38重要主張・28段落の独立AIレビューと指摘2件の修正後再確認済み。",
-  "post_freeze_corrections": [
-    "reviews/format-corrections.json",
-    "reviews/scientific-corrections.json"
-  ],
-  "review_files": [
-    "reviews/independent-b10-review.json",
-    "reviews/author-response.json",
-    "reviews/independent-b10-recheck.json"
-  ]
+  "validator_report_sha256": "1fa9ede2844974a2c77dfce2fc5093de2492daf941bb43ee5aa4fbb2412c5f4d"
 }

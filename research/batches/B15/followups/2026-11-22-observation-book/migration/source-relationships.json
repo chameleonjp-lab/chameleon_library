@@ -1,0 +1,282 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-11-22",
+  "comparison_scope": "保護済み旧稿と外部PR36の資料・主張・未解決票を比較。原著を新規に取得した科学的再レビューではない。",
+  "primary_sources_newly_retrieved": false,
+  "source_records": {
+    "external": 20,
+    "followup": 17,
+    "combined": 37
+  },
+  "same_work_pair_count": 10,
+  "distinct_bibliographic_works": 27,
+  "independent_studies": null,
+  "same_work_pairs": [
+    {
+      "followup_source_id": "S-B15-021",
+      "external_source_id": "S-B15-003",
+      "origin_old_id": "S-B15-001",
+      "origin_namespace": "b15-observation-book-before-pr36",
+      "work": "Definition of a methodological search technique for the common chameleon for use in the preventive measures of infrastructure projects",
+      "match_basis": "題名・著者・刊年・ResearchGate URLが一致",
+      "followup_doi": null,
+      "external_doi": null,
+      "followup_url": "https://www.researchgate.net/publication/256208411_Definition_of_a_methodological_search_technique_for_the_common_chameleon_for_use_in_the_preventive_measures_of_infrastructure_projects",
+      "external_url": "https://www.researchgate.net/publication/256208411_Definition_of_a_methodological_search_technique_for_the_common_chameleon_for_use_in_the_preventive_measures_of_infrastructure_projects",
+      "relationship": "同一書誌資料・追加の独立研究ではない",
+      "confidence": "書誌上の一致を確認。原著ファイル自体のbyte一致は今回未比較",
+      "followup_access_scope": "本文の該当箇所",
+      "external_access_scope": "著者公開ページに埋め込まれた原著本文",
+      "primary_sources_newly_retrieved_for_migration": false
+    },
+    {
+      "followup_source_id": "S-B15-024",
+      "external_source_id": "S-B15-002",
+      "origin_old_id": "S-B15-004",
+      "origin_namespace": "b15-observation-book-before-pr36",
+      "work": "Diversity, Distribution, and Microclimatic Conditions Experienced by the Chameleons of the Vohimana Reserve, Madagascar",
+      "match_basis": "題名・著者・刊年・出版社PDF URLが一致",
+      "followup_doi": null,
+      "external_doi": null,
+      "followup_url": "https://www.herpconbio.org/Volume_21/Issue_1/Marquis_etal_2026.pdf",
+      "external_url": "https://www.herpconbio.org/Volume_21/Issue_1/Marquis_etal_2026.pdf",
+      "relationship": "同一書誌資料・追加の独立研究ではない",
+      "confidence": "書誌上の一致を確認。原著ファイル自体のbyte一致は今回未比較",
+      "followup_access_scope": "本文の該当箇所",
+      "external_access_scope": "出版社PDFの該当箇所",
+      "primary_sources_newly_retrieved_for_migration": false
+    },
+    {
+      "followup_source_id": "S-B15-025",
+      "external_source_id": "S-B15-001",
+      "origin_old_id": "S-B15-005",
+      "origin_namespace": "b15-observation-book-before-pr36",
+      "work": "Guidelines for Use of Live Amphibians and Reptiles in Field and Laboratory Research, Second edition",
+      "match_basis": "主著者・題名・刊年・第2版が一致。公開先はSSARとASIHで異なる",
+      "followup_doi": null,
+      "external_doi": null,
+      "followup_url": "https://ssarherps.org/wp-content/uploads/2014/07/guidelinesherpsresearch2004.pdf",
+      "external_url": "https://www.asih.org/s/IACUC_GuidelinesforUseofAmphibsReptiles2004.pdf",
+      "relationship": "同一書誌資料・追加の独立研究ではない",
+      "confidence": "書誌上の一致を確認。原著ファイル自体のbyte一致は今回未比較",
+      "followup_access_scope": "本文の該当箇所",
+      "external_access_scope": "公式PDFの該当箇所",
+      "primary_sources_newly_retrieved_for_migration": false
+    },
+    {
+      "followup_source_id": "S-B15-026",
+      "external_source_id": "S-B15-006",
+      "origin_old_id": "S-B15-006",
+      "origin_namespace": "b15-observation-book-before-pr36",
+      "work": "Current Best Practices for Generalizing Sensitive Species Occurrence Data",
+      "match_basis": "DOI・書誌・公開URLが一致",
+      "followup_doi": "10.15468/doc-5jp4-5g10",
+      "external_doi": "10.15468/doc-5jp4-5g10",
+      "followup_url": "https://docs.gbif.org/sensitive-species-best-practices/en/index.en.html",
+      "external_url": "https://docs.gbif.org/sensitive-species-best-practices/en/index.en.html",
+      "relationship": "同一書誌資料・追加の独立研究ではない",
+      "confidence": "書誌上の一致を確認。原著ファイル自体のbyte一致は今回未比較",
+      "followup_access_scope": "本文の該当箇所",
+      "external_access_scope": "公式HTMLの該当箇所",
+      "primary_sources_newly_retrieved_for_migration": false
+    },
+    {
+      "followup_source_id": "S-B15-027",
+      "external_source_id": "S-B15-008",
+      "origin_old_id": "S-B15-007",
+      "origin_namespace": "b15-observation-book-before-pr36",
+      "work": "Nutritional metabolic bone disease in juvenile veiled chameleons (Chamaeleo calyptratus) and its prevention",
+      "match_basis": "DOI・書誌・PubMed URLが一致",
+      "followup_doi": "10.3945/jn.110.120998",
+      "external_doi": "10.3945/jn.110.120998",
+      "followup_url": "https://pubmed.ncbi.nlm.nih.gov/20881081/",
+      "external_url": "https://pubmed.ncbi.nlm.nih.gov/20881081/",
+      "relationship": "同一書誌資料・追加の独立研究ではない",
+      "confidence": "書誌上の一致を確認。原著ファイル自体のbyte一致は今回未比較",
+      "followup_access_scope": "本文の該当箇所",
+      "external_access_scope": "PubMedで再表示した原著要旨、出版社検索収録の方法断片",
+      "primary_sources_newly_retrieved_for_migration": false
+    },
+    {
+      "followup_source_id": "S-B15-030",
+      "external_source_id": "S-B15-017",
+      "origin_old_id": "S-B15-010",
+      "origin_namespace": "b15-observation-book-before-pr36",
+      "work": "Is the natural UV zone important for successful captive propagation of the Panther Chameleon (Furcifer pardalis); are different UVB irradiance exposures that generate a similar dose equally successful?",
+      "match_basis": "DOI・書誌が一致",
+      "followup_doi": "10.1002/zoo.21591",
+      "external_doi": "10.1002/zoo.21591",
+      "followup_url": "https://onlinelibrary.wiley.com/doi/10.1002/zoo.21591",
+      "external_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/zoo.21591",
+      "relationship": "同一書誌資料・追加の独立研究ではない",
+      "confidence": "書誌上の一致を確認。原著ファイル自体のbyte一致は今回未比較",
+      "followup_access_scope": "要旨",
+      "external_access_scope": "出版社の原著要旨",
+      "primary_sources_newly_retrieved_for_migration": false
+    },
+    {
+      "followup_source_id": "S-B15-031",
+      "external_source_id": "S-B15-013",
+      "origin_old_id": "S-B15-011",
+      "origin_namespace": "b15-observation-book-before-pr36",
+      "work": "Effects of early social isolation on the behaviour and performance of juvenile lizards, Chamaeleo calyptratus",
+      "match_basis": "DOI・書誌・研究室公開PDF URLが一致",
+      "followup_doi": "10.1016/j.anbehav.2013.11.010",
+      "external_doi": "10.1016/j.anbehav.2013.11.010",
+      "followup_url": "https://d47239b3-d0bf-4a74-98e0-2d377d9cb721.filesusr.com/ugd/d0a6b6_a8cff3946849442bbed63c6387a72d89.pdf",
+      "external_url": "https://d47239b3-d0bf-4a74-98e0-2d377d9cb721.filesusr.com/ugd/d0a6b6_a8cff3946849442bbed63c6387a72d89.pdf",
+      "relationship": "同一書誌資料・追加の独立研究ではない",
+      "confidence": "書誌上の一致を確認。原著ファイル自体のbyte一致は今回未比較",
+      "followup_access_scope": "本文の該当箇所",
+      "external_access_scope": "著者研究室公開PDFの該当箇所を再読",
+      "primary_sources_newly_retrieved_for_migration": false
+    },
+    {
+      "followup_source_id": "S-B15-033",
+      "external_source_id": "S-B15-015",
+      "origin_old_id": "S-B15-013",
+      "origin_namespace": "b15-observation-book-before-pr36",
+      "work": "Evaluation of the Sex and Species Distribution, Breeding, and Life Expectancy of Zoo-Housed Chameleons",
+      "match_basis": "DOI・書誌が一致",
+      "followup_doi": "10.1002/zoo.70078",
+      "external_doi": "10.1002/zoo.70078",
+      "followup_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/zoo.70078",
+      "external_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/zoo.70078",
+      "relationship": "同一書誌資料・追加の独立研究ではない",
+      "confidence": "書誌上の一致を確認。原著ファイル自体のbyte一致は今回未比較",
+      "followup_access_scope": "本文の該当箇所",
+      "external_access_scope": "原著XMLの該当箇所",
+      "primary_sources_newly_retrieved_for_migration": false
+    },
+    {
+      "followup_source_id": "S-B15-034",
+      "external_source_id": "S-B15-014",
+      "origin_old_id": "S-B15-014",
+      "origin_namespace": "b15-observation-book-before-pr36",
+      "work": "Highly variable lifespan in an annual reptile, Labord’s chameleon (Furcifer labordi)",
+      "match_basis": "DOI・書誌が一致",
+      "followup_doi": "10.1038/s41598-017-11701-3",
+      "external_doi": "10.1038/s41598-017-11701-3",
+      "followup_url": "https://www.nature.com/articles/s41598-017-11701-3",
+      "external_url": "https://www.nature.com/articles/s41598-017-11701-3",
+      "relationship": "同一書誌資料・追加の独立研究ではない",
+      "confidence": "書誌上の一致を確認。原著ファイル自体のbyte一致は今回未比較",
+      "followup_access_scope": "本文の該当箇所",
+      "external_access_scope": "公開PDFの該当箇所（親担当が取得した版を執筆担当が再読）",
+      "primary_sources_newly_retrieved_for_migration": false
+    },
+    {
+      "followup_source_id": "S-B15-037",
+      "external_source_id": "S-B15-016",
+      "origin_old_id": "S-B15-017",
+      "origin_namespace": "b15-observation-book-before-pr36",
+      "work": "Indoor husbandry of the panther chameleon Chamaeleo [Furcifer] pardalis: Effects of dietary vitamins A and D and ultraviolet irradiation on pathology and life-history traits",
+      "match_basis": "DOI・書誌が一致",
+      "followup_doi": "10.1002/(SICI)1098-2361(1996)15:3<279::AID-ZOO7>3.0.CO;2-8",
+      "external_doi": "10.1002/(SICI)1098-2361(1996)15:3<279::AID-ZOO7>3.0.CO;2-8",
+      "followup_url": "https://onlinelibrary.wiley.com/doi/10.1002/%28SICI%291098-2361%281996%2915%3A3%3C279%3A%3AAID-ZOO7%3E3.0.CO%3B2-8",
+      "external_url": "https://onlinelibrary.wiley.com/doi/10.1002/%28SICI%291098-2361%281996%2915%3A3%3C279%3A%3AAID-ZOO7%3E3.0.CO%3B2-8",
+      "relationship": "同一書誌資料・追加の独立研究ではない",
+      "confidence": "書誌上の一致を確認。原著ファイル自体のbyte一致は今回未比較",
+      "followup_access_scope": "要旨",
+      "external_access_scope": "出版社の原著要旨",
+      "primary_sources_newly_retrieved_for_migration": false
+    }
+  ],
+  "related_but_not_same_work": [
+    {
+      "relationship": "同じ栄養研究系列の可能性を保守的に扱う別論文",
+      "source_ids": [
+        "S-B15-027",
+        "S-B15-028",
+        "S-B15-008",
+        "S-B15-009"
+      ],
+      "works": [
+        {
+          "source_ids": [
+            "S-B15-027",
+            "S-B15-008"
+          ],
+          "year": 2010,
+          "doi": "10.3945/jn.110.120998",
+          "sample_note": "56幼体・6群"
+        },
+        {
+          "source_ids": [
+            "S-B15-028"
+          ],
+          "year": 2012,
+          "first_online_year": 2011,
+          "doi": "10.1111/j.1439-0396.2011.01170.x",
+          "sample_note": "19個体"
+        },
+        {
+          "source_ids": [
+            "S-B15-009"
+          ],
+          "year": 2014,
+          "doi": "10.1111/jpn.12206",
+          "sample_note": "56幼体・6群"
+        }
+      ],
+      "basis": "追補の旧S008は大規模MBD実験を機会とする消化試験と記録。外部S009はHoby2010の方法参照を記録。今回は保存済み台帳間の確認。",
+      "unresolved_ids": [
+        "U-B15-022",
+        "U-B15-007"
+      ],
+      "unresolved": "19個体と56個体の対応、2010・2014年の個体IDの全対応は未照合。",
+      "counting_rule": "3論文を同一原著に統合しない。56+19+56を独立個体数にせず、3件の独立追試とも数えない。"
+    },
+    {
+      "relationship": "UV研究と2003年既報のデータ重複が未確定",
+      "source_ids": [
+        "S-B15-029"
+      ],
+      "related_work": "2003年既報。両B15台帳に別資料IDなし。",
+      "basis": "保存済み資料台帳は1999年の6若齢個体の屋外位置追跡、既報との重複範囲未確認を記録。",
+      "unresolved_ids": [
+        "U-B15-023"
+      ],
+      "counting_rule": "2003年既報を追加の独立研究として加算しない。Fergusonの別年の研究を著者名だけで同一実験とも決めない。"
+    },
+    {
+      "relationship": "動物園の異なる記録解析。個体の重複は不明",
+      "source_ids": [
+        "S-B15-032",
+        "S-B15-033",
+        "S-B15-015"
+      ],
+      "works": [
+        {
+          "source_ids": [
+            "S-B15-032"
+          ],
+          "doi": "10.1638/2023-0023",
+          "sample_note": "2011–2022年、65園・14種412個体の死亡病理記録。追補では要旨。"
+        },
+        {
+          "source_ids": [
+            "S-B15-033",
+            "S-B15-015"
+          ],
+          "doi": "10.1002/zoo.70078",
+          "sample_note": "2021年時点の保有975個体・203園・36種。寿命は1980–2024年の別抽出。"
+        }
+      ],
+      "basis": "DOI、問い、対象時期、評価項目が異なる。個体IDの対応は未確認。",
+      "counting_rule": "2論文を同一原著にしない。412と975を独立個体数として足さない。"
+    }
+  ],
+  "followup_sources_without_same_work_in_external": [
+    "S-B15-022",
+    "S-B15-023",
+    "S-B15-028",
+    "S-B15-029",
+    "S-B15-032",
+    "S-B15-035",
+    "S-B15-036"
+  ],
+  "counting_rule": "37は資料登録件数、27は書誌重複を除いた資料数。追補の14実証原著を13暫定系列へ整理した値も、統合後の独立研究数ではない。",
+  "review_helper": "別AIによる保存済み台帳の読み取り比較を利用。原著の新規取得は行っていない。"
+}
