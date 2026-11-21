@@ -1,0 +1,46 @@
+{
+  "batch": "B13",
+  "date": "2026-11-22",
+  "author": "root",
+  "review": "independent-b11-review.json",
+  "revisions": [
+    {
+      "finding_id": "R-B13-B11-001",
+      "severity": "low",
+      "targets": [
+        "C-B13-001"
+      ],
+      "change": "参照個体を参照写本へ変更。",
+      "recheck": "別担当AIが修正版を確認し解消。independent-b11-recheck.json参照。"
+    },
+    {
+      "finding_id": "R-B13-B11-002",
+      "severity": "low",
+      "targets": [
+        "S-B13-010",
+        "L-B13-015"
+      ],
+      "change": "公式検索の概要、直接open保守頁、会員向け本文未取得を明記。",
+      "recheck": "別担当AIが修正版を確認し解消。independent-b11-recheck.json参照。"
+    }
+  ],
+  "additional_evidence": [
+    {
+      "targets": [
+        "S-B13-016",
+        "H-B13-012",
+        "U-B13-012",
+        "L-B13-023"
+      ],
+      "change": "公式商品情報2018-06-01発売を確認し、残る版比較を維持。"
+    },
+    {
+      "targets": [
+        "S-B13-003",
+        "L-B13-024"
+      ],
+      "change": "公式検索結果の事例・更新日時を取得範囲付きで記録。"
+    }
+  ],
+  "frozen_initial_edited": false
+}

@@ -1,0 +1,36 @@
+{
+  "stage": "初稿固定・全30重要主張の独立AIレビュー・修正・修正版再確認済み",
+  "scientific_complete": false,
+  "important_claims": 30,
+  "reviewed_claims": 30,
+  "independent_ai_review": "B11担当AI /root/b07_research",
+  "human_peer_review": false,
+  "structural_checks": {
+    "command": "python scripts/validate_research.py --json",
+    "summary": {
+      "errors": 0,
+      "warnings": 79,
+      "information": 5,
+      "json_files": 403,
+      "outline_questions": 150,
+      "record_definitions": 1241,
+      "taxon_index_records": 241,
+      "reference_occurrences": 7125,
+      "archive_reference_occurrences": 59,
+      "relative_links": 639
+    },
+    "b13_issues": [],
+    "checked_at_utc": "2026-11-21T16:30:28.265687+00:00",
+    "note": "既存警告79件。新しいB13の警告0。history-records.jsonという正規の台帳名を使用。構造検査は科学的な受入を保証しない。"
+  },
+  "blocking_findings": 0,
+  "low_findings": 2,
+  "independent_recheck": {
+    "path": "reviews/independent-b11-recheck.json",
+    "checked_at_utc": "2026-11-21T16:30:22.768723+00:00",
+    "resolved_findings": 2,
+    "new_blocking_findings": 0,
+    "frozen_files": 24,
+    "all_frozen_hashes_match": true
+  }
+}
