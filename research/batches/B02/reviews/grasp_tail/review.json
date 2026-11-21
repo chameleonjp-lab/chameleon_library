@@ -1,0 +1,1271 @@
+{
+  "reviewer": "grasp_tail",
+  "draft_manifest": "initial/draft-manifest.json",
+  "started_at": "2026-11-20T17:07:17Z",
+  "finished_at": "2026-11-20T17:21:18Z",
+  "scope": "ornament_growth Q06-04/Q06-05、凍結初稿の重要主張35件（C-B02-075〜109）",
+  "draft_integrity": "開始時と終了時にmanifestの17ファイル全てでSHA256一致を確認。初稿ファイルは変更していない。",
+  "assessment": "構造・相関と原因・測定値とモデル・成長と成熟を分ける中心的説明は支持できる。参照ID変換とda Silva2014の方法記録を修正し、一部の表現・条件欄を整えた上で採用。未取得原著の保留は維持。",
+  "claim_checks": [
+    {
+      "claim_id": "C-B02-075",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-001",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13331541/fullTextXML",
+          "locations": "§2.1, §2.3, §3.1.4, §3.4/Table4, §4.4",
+          "read_scope": "該当節の本文・表・図説明。図の画素、元CT、補足データは未照合。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/leavey2026.xml"
+        }
+      ],
+      "result": "整合。成体雄1・雌1の§3.1.4は頭頂骨・左右鱗状骨を記載。2個体差を種の平均へ広げていない。",
+      "finding_ids": [
+        "R-grasp_tail-001"
+      ]
+    },
+    {
+      "claim_id": "C-B02-076",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-048",
+          "url": "https://www.researchgate.net/publication/327846286_Rising_from_the_ashes_Resurrection_of_the_Malagasy_chameleons_Furcifer_monoceras_and_F_Voeltzkowi_Squamata_Chamaeleonidae_based_on_micro-CT_scans_and_external_morphology",
+          "locations": "pp.551–555 Specimens, Morphological terms, Micro-CT, External morphology, Osteology; Figs3–5説明",
+          "read_scope": "13外形標本・CT列挙9・成体比較・測定定義・骨名を確認。比較別標本差を保持。図画像・元CTは未照合。",
+          "method": "Web上の著者原著本文",
+          "web_refs": [
+            "turn478106713view1",
+            "turn427714201view3"
+          ]
+        },
+        {
+          "source_id": "S-B02-049",
+          "url": "https://www.mvences.de/p/p1/Vences_A578.pdf",
+          "locations": "Methodsの保存・形態・古標本DNA; pp.455–456 diagnoses; pp.461–462 Discussion",
+          "read_scope": "nasutum再定義、雌の識別制限、柔軟な皮膚主体の突起、Parcher引用、形質のまとめ方への批判を確認。全種個票・全表値・画像は未照合。",
+          "method": "保存著者原著PDFの抽出テキスト",
+          "local_original": "research/ornament_growth/cache/glaw2025.pdf"
+        }
+      ],
+      "result": "整合。Sentísの骨性支持とGlaw2025の皮膚主体の柔軟な葉状突起を区別する範囲で採用可。組織の網羅比較ではない。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-011"
+      ]
+    },
+    {
+      "claim_id": "C-B02-077",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-048",
+          "url": "https://www.researchgate.net/publication/327846286_Rising_from_the_ashes_Resurrection_of_the_Malagasy_chameleons_Furcifer_monoceras_and_F_Voeltzkowi_Squamata_Chamaeleonidae_based_on_micro-CT_scans_and_external_morphology",
+          "locations": "pp.551–555 Specimens, Morphological terms, Micro-CT, External morphology, Osteology; Figs3–5説明",
+          "read_scope": "13外形標本・CT列挙9・成体比較・測定定義・骨名を確認。比較別標本差を保持。図画像・元CTは未照合。",
+          "method": "Web上の著者原著本文",
+          "web_refs": [
+            "turn478106713view1",
+            "turn427714201view3"
+          ]
+        }
+      ],
+      "result": "整合。原著はpremaxillary process of maxilla。CT列挙は9、主要比較の内訳は別で、成体・亜成体を含む。旧同定F. “voeltzkowi”の自動現行割当てを避けている。",
+      "finding_ids": [
+        "R-grasp_tail-001"
+      ]
+    },
+    {
+      "claim_id": "C-B02-078",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-043",
+          "url": "https://www.academia.edu/24633330/Sexual_selection_on_body_size_and_secondary_sexual_characters_in_2_closely_related_sympatric_chameleons_in_Madagascar",
+          "locations": "pp.1080–1084 Methods・Results・Tables1–5、Discussionのコーン数説明",
+          "read_scope": "各種の形態、野外アリーナ、反復、除外条件、コーン計数と行動解析を確認。既存ローカルPDFは0バイトだったため使用していない。図画像未照合。",
+          "method": "Web上の著者原著本文",
+          "web_refs": [
+            "turn743294655view0",
+            "turn390589757view1",
+            "turn102640829view0"
+          ]
+        },
+        {
+          "source_id": "S-B02-048",
+          "url": "https://www.researchgate.net/publication/327846286_Rising_from_the_ashes_Resurrection_of_the_Malagasy_chameleons_Furcifer_monoceras_and_F_Voeltzkowi_Squamata_Chamaeleonidae_based_on_micro-CT_scans_and_external_morphology",
+          "locations": "pp.551–555 Specimens, Morphological terms, Micro-CT, External morphology, Osteology; Figs3–5説明",
+          "read_scope": "13外形標本・CT列挙9・成体比較・測定定義・骨名を確認。比較別標本差を保持。図画像・元CTは未照合。",
+          "method": "Web上の著者原著本文",
+          "web_refs": [
+            "turn478106713view1",
+            "turn427714201view3"
+          ]
+        }
+      ],
+      "result": "整合。原著が数えるのは外見上のcrest scales/conesであり脊椎棘数ではない。全種の非骨性へ拡張しない限定も適切。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-011"
+      ]
+    },
+    {
+      "claim_id": "C-B02-079",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-058",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5768862/fullTextXML",
+          "locations": "Results: Fluorescence of bony tubercles, Hypothesis of ecological relevance; Methods: Investigated specimens, Histology; Figs1–3説明",
+          "read_scope": "雄ZSM503/2014、279切片、20–25µm、光学観察と機能仮説を照合。本文に当該標本の成体明示を確認できず、補足PDFは取得失敗。図画像・補足個体表は未照合。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/protzel2018.xml"
+        }
+      ],
+      "result": "構造・性・N・切片数・20–25µmは整合。ただし当該標本の成体明示は独立未確認のため条件票を限定する。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-006"
+      ],
+      "status_detail": "主要構造は原著照合、当該標本のstageだけ追加確認。"
+    },
+    {
+      "claim_id": "C-B02-080",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-058",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5768862/fullTextXML",
+          "locations": "Results: Fluorescence of bony tubercles, Hypothesis of ecological relevance; Methods: Investigated specimens, Histology; Figs1–3説明",
+          "read_scope": "雄ZSM503/2014、279切片、20–25µm、光学観察と機能仮説を照合。本文に当該標本の成体明示を確認できず、補足PDFは取得失敗。図画像・補足個体表は未照合。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/protzel2018.xml"
+        }
+      ],
+      "result": "整合。骨由来蛍光の観察と生物学的機能仮説を分け、著者が今後の行動試験を求める点とも一致する。",
+      "finding_ids": [
+        "R-grasp_tail-001"
+      ]
+    },
+    {
+      "claim_id": "C-B02-081",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-044",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7021717/fullTextXML",
+          "locations": "Materials and Methods; Resultsの成長モデル・雌雄群比較; Discussion",
+          "read_scope": "処置・測定・死亡と解析標本・主要結果・限界を確認。補足の個体別成長曲線・画像は未再計算。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/bauerova2020.xml"
+        },
+        {
+          "source_id": "S-B02-048",
+          "url": "https://www.researchgate.net/publication/327846286_Rising_from_the_ashes_Resurrection_of_the_Malagasy_chameleons_Furcifer_monoceras_and_F_Voeltzkowi_Squamata_Chamaeleonidae_based_on_micro-CT_scans_and_external_morphology",
+          "locations": "pp.551–555 Specimens, Morphological terms, Micro-CT, External morphology, Osteology; Figs3–5説明",
+          "read_scope": "13外形標本・CT列挙9・成体比較・測定定義・骨名を確認。比較別標本差を保持。図画像・元CTは未照合。",
+          "method": "Web上の著者原著本文",
+          "web_refs": [
+            "turn478106713view1",
+            "turn427714201view3"
+          ]
+        },
+        {
+          "source_id": "S-B02-049",
+          "url": "https://www.mvences.de/p/p1/Vences_A578.pdf",
+          "locations": "Methodsの保存・形態・古標本DNA; pp.455–456 diagnoses; pp.461–462 Discussion",
+          "read_scope": "nasutum再定義、雌の識別制限、柔軟な皮膚主体の突起、Parcher引用、形質のまとめ方への批判を確認。全種個票・全表値・画像は未照合。",
+          "method": "保存著者原著PDFの抽出テキスト",
+          "local_original": "research/ornament_growth/cache/glaw2025.pdf"
+        },
+        {
+          "source_id": "S-B02-061",
+          "url": "https://www.researchgate.net/publication/232685260_Do_Dwarf_Chameleons_Bradypodion_Show_Developmental_Plasticity",
+          "locations": "pp.47–50 Methods, Table1, Results, Discussion; p.51末の母体効果等の留保",
+          "read_scope": "由来、48幼体、割付・同居、二条件、写真法、2週反復、亜成体、特徴維持を確認。図画像未照合。",
+          "method": "Web上の著者原著本文",
+          "web_refs": [
+            "turn734373921view1",
+            "turn162081378view0"
+          ]
+        }
+      ],
+      "result": "整合。幼体→亜成体の特徴、成体雄に限定した分類比較、雌の識別制限を確認。一律の性・年齢判定を提示していない。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-011"
+      ]
+    },
+    {
+      "claim_id": "C-B02-082",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-049",
+          "url": "https://www.mvences.de/p/p1/Vences_A578.pdf",
+          "locations": "Methodsの保存・形態・古標本DNA; pp.455–456 diagnoses; pp.461–462 Discussion",
+          "read_scope": "nasutum再定義、雌の識別制限、柔軟な皮膚主体の突起、Parcher引用、形質のまとめ方への批判を確認。全種個票・全表値・画像は未照合。",
+          "method": "保存著者原著PDFの抽出テキスト",
+          "local_original": "research/ornament_growth/cache/glaw2025.pdf"
+        }
+      ],
+      "result": "整合。古標本DNAによるnasutum再定義と雌雄外形の制限を確認。旧nasutusをT0082へ自動接続せず、hofreiteri可能性も確定していない。",
+      "finding_ids": [
+        "R-grasp_tail-001"
+      ]
+    },
+    {
+      "claim_id": "C-B02-083",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-042",
+          "url": "https://devistuartfox.com/wp-content/uploads/2013/06/stuart-fox-et-al-2006-anim-behav_-multiple-signals-in-chameleon-contests.pdf",
+          "locations": "pp.1264–1268 Methods・Table1–3・Results、p.1269の57/107記載",
+          "read_scope": "36雄・20雌、112実施→107解析、同個体再使用、残差、勝敗モデル、噛みつき57試行を確認。PDF画像未照合。",
+          "method": "保存著者原著PDFの抽出テキスト",
+          "local_original": "../b01_work/review/_cache/stuartfox2006.pdf"
+        }
+      ],
+      "result": "整合。36成体雄、112実施から5除外の107解析、相対カスク高を含む勝敗モデル。カスク操作ではない。57/107噛みつきは原著Discussionでも確認。",
+      "finding_ids": [
+        "R-grasp_tail-001"
+      ]
+    },
+    {
+      "claim_id": "C-B02-084",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-040",
+          "url": "https://www.academia.edu/9286325/Morphology_ornaments_and_performance_in_two_chameleon_ecomorphs_is_the_casque_bigger_than_the_bite",
+          "locations": "pp.219–224、Methods、Results、Fig1説明、Tables1–3",
+          "read_scope": "実験条件、性別内訳、遺伝解析との分母差、補正前後の結果、表を確認。図画像未照合。",
+          "method": "Web上の著者原著本文",
+          "web_refs": [
+            "turn734373921view0",
+            "turn772021557view1"
+          ]
+        },
+        {
+          "source_id": "S-B02-042",
+          "url": "https://devistuartfox.com/wp-content/uploads/2013/06/stuart-fox-et-al-2006-anim-behav_-multiple-signals-in-chameleon-contests.pdf",
+          "locations": "pp.1264–1268 Methods・Table1–3・Results、p.1269の57/107記載",
+          "read_scope": "36雄・20雌、112実施→107解析、同個体再使用、残差、勝敗モデル、噛みつき57試行を確認。PDF画像未照合。",
+          "method": "保存著者原著PDFの抽出テキスト",
+          "local_original": "../b01_work/review/_cache/stuartfox2006.pdf"
+        }
+      ],
+      "result": "主張は整合。MeaseyのSVL残差の咬合力とカスク高の関係なし、Stuart-Foxの勝敗との関連は異なる応答。出典箇所のTables3–4表記はFig1E/Table3へ修正。",
+      "finding_ids": [
+        "R-grasp_tail-001"
+      ]
+    },
+    {
+      "claim_id": "C-B02-085",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-040",
+          "url": "https://www.academia.edu/9286325/Morphology_ornaments_and_performance_in_two_chameleon_ecomorphs_is_the_casque_bigger_than_the_bite",
+          "locations": "pp.219–224、Methods、Results、Fig1説明、Tables1–3",
+          "read_scope": "実験条件、性別内訳、遺伝解析との分母差、補正前後の結果、表を確認。図画像未照合。",
+          "method": "Web上の著者原著本文",
+          "web_refs": [
+            "turn734373921view0",
+            "turn772021557view1"
+          ]
+        },
+        {
+          "source_id": "S-B02-041",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0086846",
+          "locations": "Methods: Study Sites and Sampling Procedure, Morphometrics, Bite Force, Statistical Analyses; Results",
+          "read_scope": "標本、5反復と最大、サイズ補正、モデル、結果を照合。補足の全モデルは再計算していない。",
+          "method": "保存出版社原著HTML/テキスト",
+          "local_original": "research/ornament_growth/cache/dasilva2014.html"
+        },
+        {
+          "source_id": "S-B02-001",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13331541/fullTextXML",
+          "locations": "§2.1, §2.3, §3.1.4, §3.4/Table4, §4.4",
+          "read_scope": "該当節の本文・表・図説明。図の画素、元CT、補足データは未照合。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/leavey2026.xml"
+        }
+      ],
+      "result": "主要結論は整合。絶対／相対、性・型・実測／モデルの区別は妥当。da Silvaの試行数・成体条件・系統補正記録は修正必要。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-002",
+        "R-grasp_tail-011"
+      ]
+    },
+    {
+      "claim_id": "C-B02-086",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-043",
+          "url": "https://www.academia.edu/24633330/Sexual_selection_on_body_size_and_secondary_sexual_characters_in_2_closely_related_sympatric_chameleons_in_Madagascar",
+          "locations": "pp.1080–1084 Methods・Results・Tables1–5、Discussionのコーン数説明",
+          "read_scope": "各種の形態、野外アリーナ、反復、除外条件、コーン計数と行動解析を確認。既存ローカルPDFは0バイトだったため使用していない。図画像未照合。",
+          "method": "Web上の著者原著本文",
+          "web_refs": [
+            "turn743294655view0",
+            "turn390589757view1",
+            "turn102640829view0"
+          ]
+        }
+      ],
+      "result": "主要結論は整合。26/7雄間試行、47/28雄雌試行→21/18解析、4雄再使用を確認。鼻突起を扱った種はlabordiのみと明記するとより正確。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-009"
+      ]
+    },
+    {
+      "claim_id": "C-B02-087",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-043",
+          "url": "https://www.academia.edu/24633330/Sexual_selection_on_body_size_and_secondary_sexual_characters_in_2_closely_related_sympatric_chameleons_in_Madagascar",
+          "locations": "pp.1080–1084 Methods・Results・Tables1–5、Discussionのコーン数説明",
+          "read_scope": "各種の形態、野外アリーナ、反復、除外条件、コーン計数と行動解析を確認。既存ローカルPDFは0バイトだったため使用していない。図画像未照合。",
+          "method": "Web上の著者原著本文",
+          "web_refs": [
+            "turn743294655view0",
+            "turn390589757view1",
+            "turn102640829view0"
+          ]
+        }
+      ],
+      "result": "整合。高いコーンのみ、尾後方の小突起を除外。2人の再計数一致は定性的報告。原著Discussionの年齢関連説明も、既知齢縦断検証と扱っていない。",
+      "finding_ids": [
+        "R-grasp_tail-001"
+      ]
+    },
+    {
+      "claim_id": "C-B02-088",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-046",
+          "url": "https://wienslab.com/Publications_files/van%20Kleeck-Hann_%26_Wiens%20Evolution_2023.pdf",
+          "locations": "pp.2279–2281 Methods、Table1と脚注、Gains and losses",
+          "read_scope": "165種・11形質、雌雄別二値、最大成体SVL、祖先状態推定手法、機能不明の脚注を確認。個別種全データ・図画像・系統再解析は未実施。",
+          "method": "保存著者原著PDFの抽出テキスト",
+          "local_original": "../b01_work/review/_cache/vankleeck2023.pdf"
+        },
+        {
+          "source_id": "S-B02-049",
+          "url": "https://www.mvences.de/p/p1/Vences_A578.pdf",
+          "locations": "Methodsの保存・形態・古標本DNA; pp.455–456 diagnoses; pp.461–462 Discussion",
+          "read_scope": "nasutum再定義、雌の識別制限、柔軟な皮膚主体の突起、Parcher引用、形質のまとめ方への批判を確認。全種個票・全表値・画像は未照合。",
+          "method": "保存著者原著PDFの抽出テキスト",
+          "local_original": "research/ornament_growth/cache/glaw2025.pdf"
+        }
+      ],
+      "result": "整合。165種11形質の二値化と祖先状態推定、Table1の推定機能・不明機能を確認。weaponという名称を全種で直接戦闘実証へ拡張しない。",
+      "finding_ids": [
+        "R-grasp_tail-001"
+      ]
+    },
+    {
+      "claim_id": "C-B02-089",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-042",
+          "url": "https://devistuartfox.com/wp-content/uploads/2013/06/stuart-fox-et-al-2006-anim-behav_-multiple-signals-in-chameleon-contests.pdf",
+          "locations": "pp.1264–1268 Methods・Table1–3・Results、p.1269の57/107記載",
+          "read_scope": "36雄・20雌、112実施→107解析、同個体再使用、残差、勝敗モデル、噛みつき57試行を確認。PDF画像未照合。",
+          "method": "保存著者原著PDFの抽出テキスト",
+          "local_original": "../b01_work/review/_cache/stuartfox2006.pdf"
+        },
+        {
+          "source_id": "S-B02-043",
+          "url": "https://www.academia.edu/24633330/Sexual_selection_on_body_size_and_secondary_sexual_characters_in_2_closely_related_sympatric_chameleons_in_Madagascar",
+          "locations": "pp.1080–1084 Methods・Results・Tables1–5、Discussionのコーン数説明",
+          "read_scope": "各種の形態、野外アリーナ、反復、除外条件、コーン計数と行動解析を確認。既存ローカルPDFは0バイトだったため使用していない。図画像未照合。",
+          "method": "Web上の著者原著本文",
+          "web_refs": [
+            "turn743294655view0",
+            "turn390589757view1",
+            "turn102640829view0"
+          ]
+        },
+        {
+          "source_id": "S-B02-046",
+          "url": "https://wienslab.com/Publications_files/van%20Kleeck-Hann_%26_Wiens%20Evolution_2023.pdf",
+          "locations": "pp.2279–2281 Methods、Table1と脚注、Gains and losses",
+          "read_scope": "165種・11形質、雌雄別二値、最大成体SVL、祖先状態推定手法、機能不明の脚注を確認。個別種全データ・図画像・系統再解析は未実施。",
+          "method": "保存著者原著PDFの抽出テキスト",
+          "local_original": "../b01_work/review/_cache/vankleeck2023.pdf"
+        },
+        {
+          "source_id": "S-B02-049",
+          "url": "https://www.mvences.de/p/p1/Vences_A578.pdf",
+          "locations": "Methodsの保存・形態・古標本DNA; pp.455–456 diagnoses; pp.461–462 Discussion",
+          "read_scope": "nasutum再定義、雌の識別制限、柔軟な皮膚主体の突起、Parcher引用、形質のまとめ方への批判を確認。全種個票・全表値・画像は未照合。",
+          "method": "保存著者原著PDFの抽出テキスト",
+          "local_original": "research/ornament_growth/cache/glaw2025.pdf"
+        }
+      ],
+      "result": "整合。複数の研究設計から導く編集上の推論規則として妥当。新たな自然史観察と誤表示していない。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-011"
+      ]
+    },
+    {
+      "claim_id": "C-B02-090",
+      "status": "原著未確認・保留判断を点検",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-049",
+          "url": "https://www.mvences.de/p/p1/Vences_A578.pdf",
+          "locations": "Methodsの保存・形態・古標本DNA; pp.455–456 diagnoses; pp.461–462 Discussion",
+          "read_scope": "nasutum再定義、雌の識別制限、柔軟な皮膚主体の突起、Parcher引用、形質のまとめ方への批判を確認。全種個票・全表値・画像は未照合。",
+          "method": "保存著者原著PDFの抽出テキスト",
+          "local_original": "research/ornament_growth/cache/glaw2025.pdf"
+        },
+        {
+          "source_id": "S-B02-052",
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1439-0310.1974.tb01818.x",
+          "locations": "公式書誌・注記・参考文献ページ",
+          "read_scope": "書誌を確認。実験本文・対照・個体数は閲覧できず。Glaw2025の引用と分けた。",
+          "method": "Web出版社ページ",
+          "web_refs": [
+            "turn836798457view0"
+          ]
+        }
+      ],
+      "result": "保留判断は妥当。Glaw2025の引用内容と1974公式書誌は確認したが、Parcher原実験の対象・対照・Nは確認できない。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-010"
+      ]
+    },
+    {
+      "claim_id": "C-B02-091",
+      "status": "原著未確認・保留判断を点検",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-001",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13331541/fullTextXML",
+          "locations": "§2.1, §2.3, §3.1.4, §3.4/Table4, §4.4",
+          "read_scope": "該当節の本文・表・図説明。図の画素、元CT、補足データは未照合。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/leavey2026.xml"
+        }
+      ],
+      "result": "保留判断は妥当。解剖から代替機能を断定せず、未発見を不存在にしない。独立レビューは一次実験の網羅的不存在を保証しない。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-010"
+      ]
+    },
+    {
+      "claim_id": "C-B02-092",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-045",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9167576/fullTextXML",
+          "locations": "Materials and Methods冒頭; Morphological measurements; Results冒頭の標本数",
+          "read_scope": "由来、雄のみ、27→26、寸法ランドマーク、器具・読み取り単位を確認。行動の全試行・原データは本レビュー対象外。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/drown2022.xml"
+        },
+        {
+          "source_id": "S-B02-048",
+          "url": "https://www.researchgate.net/publication/327846286_Rising_from_the_ashes_Resurrection_of_the_Malagasy_chameleons_Furcifer_monoceras_and_F_Voeltzkowi_Squamata_Chamaeleonidae_based_on_micro-CT_scans_and_external_morphology",
+          "locations": "pp.551–555 Specimens, Morphological terms, Micro-CT, External morphology, Osteology; Figs3–5説明",
+          "read_scope": "13外形標本・CT列挙9・成体比較・測定定義・骨名を確認。比較別標本差を保持。図画像・元CTは未照合。",
+          "method": "Web上の著者原著本文",
+          "web_refs": [
+            "turn478106713view1",
+            "turn427714201view3"
+          ]
+        },
+        {
+          "source_id": "S-B02-050",
+          "url": "https://www.researchgate.net/publication/317068367_Integrative_taxonomy_of_the_Central_African_forest_chameleon_Kinyongia_adolfifriderici_Sauria_Chamaeleonidae_reveals_underestimated_species_diversity_in_the_Albertine_Rift",
+          "locations": "pp.406–407 Morphological analyses",
+          "read_scope": "固定・保存、測定点、SVL/TL/ToL、性判別、解析から除外する寸法を確認。全標本・分類結果の再監査は対象外。",
+          "method": "Web上の著者原著本文",
+          "web_refs": [
+            "turn390589757view0"
+          ]
+        }
+      ],
+      "result": "整合。Drown、Sentís、Hughesの原測定点を確認。共通略号を定義なしに統合しない。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-011"
+      ]
+    },
+    {
+      "claim_id": "C-B02-093",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-048",
+          "url": "https://www.researchgate.net/publication/327846286_Rising_from_the_ashes_Resurrection_of_the_Malagasy_chameleons_Furcifer_monoceras_and_F_Voeltzkowi_Squamata_Chamaeleonidae_based_on_micro-CT_scans_and_external_morphology",
+          "locations": "pp.551–555 Specimens, Morphological terms, Micro-CT, External morphology, Osteology; Figs3–5説明",
+          "read_scope": "13外形標本・CT列挙9・成体比較・測定定義・骨名を確認。比較別標本差を保持。図画像・元CTは未照合。",
+          "method": "Web上の著者原著本文",
+          "web_refs": [
+            "turn478106713view1",
+            "turn427714201view3"
+          ]
+        },
+        {
+          "source_id": "S-B02-050",
+          "url": "https://www.researchgate.net/publication/317068367_Integrative_taxonomy_of_the_Central_African_forest_chameleon_Kinyongia_adolfifriderici_Sauria_Chamaeleonidae_reveals_underestimated_species_diversity_in_the_Albertine_Rift",
+          "locations": "pp.406–407 Morphological analyses",
+          "read_scope": "固定・保存、測定点、SVL/TL/ToL、性判別、解析から除外する寸法を確認。全標本・分類結果の再監査は対象外。",
+          "method": "Web上の著者原著本文",
+          "web_refs": [
+            "turn390589757view0"
+          ]
+        }
+      ],
+      "result": "整合。Sentísは鼻突起除外SVL＋TaL＝TL。HughesはSVL前縁・TL後縁、ToL全長。両者の略号・端点差を正確に記載。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-011"
+      ]
+    },
+    {
+      "claim_id": "C-B02-094",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-044",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7021717/fullTextXML",
+          "locations": "Materials and Methods; Resultsの成長モデル・雌雄群比較; Discussion",
+          "read_scope": "処置・測定・死亡と解析標本・主要結果・限界を確認。補足の個体別成長曲線・画像は未再計算。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/bauerova2020.xml"
+        },
+        {
+          "source_id": "S-B02-045",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9167576/fullTextXML",
+          "locations": "Materials and Methods冒頭; Morphological measurements; Results冒頭の標本数",
+          "read_scope": "由来、雄のみ、27→26、寸法ランドマーク、器具・読み取り単位を確認。行動の全試行・原データは本レビュー対象外。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/drown2022.xml"
+        }
+      ],
+      "result": "整合。Bauerová HLは吻端→顎関節、Drown HLは吻端→カスク背側先端。同じHLとして接続しない判断を支持。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-011"
+      ]
+    },
+    {
+      "claim_id": "C-B02-095",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-045",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9167576/fullTextXML",
+          "locations": "Materials and Methods冒頭; Morphological measurements; Results冒頭の標本数",
+          "read_scope": "由来、雄のみ、27→26、寸法ランドマーク、器具・読み取り単位を確認。行動の全試行・原データは本レビュー対象外。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/drown2022.xml"
+        }
+      ],
+      "result": "整合。27雄開始→1健康理由除外→26、SVL>150mmで巻尺へ。質量5g・60gを境に読み取りが異なる。器具分解能と姿勢誤差を区別している。",
+      "finding_ids": [
+        "R-grasp_tail-001"
+      ]
+    },
+    {
+      "claim_id": "C-B02-096",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-048",
+          "url": "https://www.researchgate.net/publication/327846286_Rising_from_the_ashes_Resurrection_of_the_Malagasy_chameleons_Furcifer_monoceras_and_F_Voeltzkowi_Squamata_Chamaeleonidae_based_on_micro-CT_scans_and_external_morphology",
+          "locations": "pp.551–555 Specimens, Morphological terms, Micro-CT, External morphology, Osteology; Figs3–5説明",
+          "read_scope": "13外形標本・CT列挙9・成体比較・測定定義・骨名を確認。比較別標本差を保持。図画像・元CTは未照合。",
+          "method": "Web上の著者原著本文",
+          "web_refs": [
+            "turn478106713view1",
+            "turn427714201view3"
+          ]
+        },
+        {
+          "source_id": "S-B02-050",
+          "url": "https://www.researchgate.net/publication/317068367_Integrative_taxonomy_of_the_Central_African_forest_chameleon_Kinyongia_adolfifriderici_Sauria_Chamaeleonidae_reveals_underestimated_species_diversity_in_the_Albertine_Rift",
+          "locations": "pp.406–407 Morphological analyses",
+          "read_scope": "固定・保存、測定点、SVL/TL/ToL、性判別、解析から除外する寸法を確認。全標本・分類結果の再監査は対象外。",
+          "method": "Web上の著者原著本文",
+          "web_refs": [
+            "turn390589757view0"
+          ]
+        },
+        {
+          "source_id": "S-B02-061",
+          "url": "https://www.researchgate.net/publication/232685260_Do_Dwarf_Chameleons_Bradypodion_Show_Developmental_Plasticity",
+          "locations": "pp.47–50 Methods, Table1, Results, Discussion; p.51末の母体効果等の留保",
+          "read_scope": "由来、48幼体、割付・同居、二条件、写真法、2週反復、亜成体、特徴維持を確認。図画像未照合。",
+          "method": "Web上の著者原著本文",
+          "web_refs": [
+            "turn734373921view1",
+            "turn162081378view0"
+          ]
+        }
+      ],
+      "result": "幾何学的区別は妥当。対象3原著の該当Methodsでは、尾の全経路・伸ばす力・測定者間誤差の検証が不足。科共通誤差率は未確認として維持。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-010",
+        "R-grasp_tail-011"
+      ]
+    },
+    {
+      "claim_id": "C-B02-097",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-061",
+          "url": "https://www.researchgate.net/publication/232685260_Do_Dwarf_Chameleons_Bradypodion_Show_Developmental_Plasticity",
+          "locations": "pp.47–50 Methods, Table1, Results, Discussion; p.51末の母体効果等の留保",
+          "read_scope": "由来、48幼体、割付・同居、二条件、写真法、2週反復、亜成体、特徴維持を確認。図画像未照合。",
+          "method": "Web上の著者原著本文",
+          "web_refs": [
+            "turn734373921view1",
+            "turn162081378view0"
+          ]
+        }
+      ],
+      "result": "整合。48幼体を2週間ごとに校正写真、長さ0.01mm、質量0.001g。出力単位を誤差保証にしていない。測定反復総回数は未確認。",
+      "finding_ids": [
+        "R-grasp_tail-001"
+      ]
+    },
+    {
+      "claim_id": "C-B02-098",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-047",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7844282/fullTextXML",
+          "locations": "Holotype; Paratype; Diagnosis; Description/Table1; Variation; Fieldwork, permits and morphological measurements; Abstractの成熟証拠",
+          "read_scope": "模式標本の実長・本文比・保存条件・成熟を支持する記載を照合。原表データから独立割算。CT画像は未照合。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/glaw2021.xml"
+        },
+        {
+          "source_id": "S-B02-050",
+          "url": "https://www.researchgate.net/publication/317068367_Integrative_taxonomy_of_the_Central_African_forest_chameleon_Kinyongia_adolfifriderici_Sauria_Chamaeleonidae_reveals_underestimated_species_diversity_in_the_Albertine_Rift",
+          "locations": "pp.406–407 Morphological analyses",
+          "read_scope": "固定・保存、測定点、SVL/TL/ToL、性判別、解析から除外する寸法を確認。全標本・分類結果の再監査は対象外。",
+          "method": "Web上の著者原著本文",
+          "web_refs": [
+            "turn390589757view0"
+          ]
+        },
+        {
+          "source_id": "S-B02-051",
+          "url": "https://www.tandfonline.com/doi/pdf/10.1080/03946975.1992.10539176",
+          "locations": "出版社PDF取得試行のみ",
+          "read_scope": "403で本文・表を取得できず。保存前後値は独立未確認。",
+          "method": "Web取得試行",
+          "web_refs": [
+            "turn836798457view1"
+          ]
+        }
+      ],
+      "result": "保存条件の記載は整合。nanaは90%固定→75%保存、Hughes採集標本は10%buffered formalin→70%ethanol。科共通補正・Tilbury表は未確認。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-010",
+        "R-grasp_tail-011"
+      ],
+      "status_detail": "S-B02-047/050の保存方法は原著、S-B02-051の表は原著未確認。"
+    },
+    {
+      "claim_id": "C-B02-099",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-047",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7844282/fullTextXML",
+          "locations": "Holotype; Paratype; Diagnosis; Description/Table1; Variation; Fieldwork, permits and morphological measurements; Abstractの成熟証拠",
+          "read_scope": "模式標本の実長・本文比・保存条件・成熟を支持する記載を照合。原表データから独立割算。CT画像は未照合。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/glaw2021.xml"
+        }
+      ],
+      "result": "整合。原表の雄13.5/8.1/21.6mm、雌19.2/9.7/28.9mmと各1標本を確認。成熟を支持する記載は要旨・タイプ指定にある。種平均ではない。",
+      "finding_ids": [
+        "R-grasp_tail-001"
+      ]
+    },
+    {
+      "claim_id": "C-B02-100",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-047",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7844282/fullTextXML",
+          "locations": "Holotype; Paratype; Diagnosis; Description/Table1; Variation; Fieldwork, permits and morphological measurements; Abstractの成熟証拠",
+          "read_scope": "模式標本の実長・本文比・保存条件・成熟を支持する記載を照合。原表データから独立割算。CT画像は未照合。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/glaw2021.xml"
+        }
+      ],
+      "result": "不一致の検出は整合。独立割算も初稿と一致。研究間の見解対立と誤読しないようevidence_statusを修正する。正式訂正は未確認。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-005"
+      ]
+    },
+    {
+      "claim_id": "C-B02-101",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-044",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7021717/fullTextXML",
+          "locations": "Materials and Methods; Resultsの成長モデル・雌雄群比較; Discussion",
+          "read_scope": "処置・測定・死亡と解析標本・主要結果・限界を確認。補足の個体別成長曲線・画像は未再計算。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/bauerova2020.xml"
+        },
+        {
+          "source_id": "S-B02-047",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7844282/fullTextXML",
+          "locations": "Holotype; Paratype; Diagnosis; Description/Table1; Variation; Fieldwork, permits and morphological measurements; Abstractの成熟証拠",
+          "read_scope": "模式標本の実長・本文比・保存条件・成熟を支持する記載を照合。原表データから独立割算。CT画像は未照合。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/glaw2021.xml"
+        },
+        {
+          "source_id": "S-B02-054",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6908584/fullTextXML",
+          "locations": "Results; Table1全カメレオン46行; Data collection; Statistical analyses; Discussionのカメレオン段落",
+          "read_scope": "原表から種・性・段階・+/±/−を独立集計。方法の二値化・疾患例を確認。元CTと補足画像未照合。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/frydlova2019.xml"
+        },
+        {
+          "source_id": "S-B02-055",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12188629/fullTextXML",
+          "locations": "Study site; Age classification; Resultsの個体数・年齢階級数",
+          "read_scope": "Wileyページの一部とPMC/Europe PMCで該当全文を照合。1549観察と3階級合計1547の差は未解消。Dryad個体履歴・モデル再実行は未実施。",
+          "method": "Web原著＋新規取得した原著XML",
+          "local_original": "reviews/grasp_tail/cache/sagi2025.xml",
+          "web_refs": [
+            "turn478106713view0",
+            "turn345793917view0",
+            "turn861169587search0"
+          ]
+        },
+        {
+          "source_id": "S-B02-056",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5595997/fullTextXML",
+          "locations": "Results: Capture-mark-recapture; Methods: Capture-mark-recapture",
+          "read_scope": "初捕獲→再捕獲の成長、性・段階判定、成長N、mm/日とSDを照合。成体平均のnの単位は独立解消できず。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/eckhardt2017.xml"
+        }
+      ],
+      "result": "整合。既知出生、再捕獲増分、成長軟骨、成熟証拠、年齢分類モデルは異なる情報。サイズから日齢・余命を断定しない。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-011"
+      ]
+    },
+    {
+      "claim_id": "C-B02-102",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-054",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6908584/fullTextXML",
+          "locations": "Results; Table1全カメレオン46行; Data collection; Statistical analyses; Discussionのカメレオン段落",
+          "read_scope": "原表から種・性・段階・+/±/−を独立集計。方法の二値化・疾患例を確認。元CTと補足画像未照合。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/frydlova2019.xml"
+        }
+      ],
+      "result": "主要結論・独立集計は整合。46個体22種、+40/±2/−4、二値化で存在42。性・成体区分はより具体的に記録可能。疾患例と直接成長速度の制限も適切。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-007"
+      ]
+    },
+    {
+      "claim_id": "C-B02-103",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-055",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12188629/fullTextXML",
+          "locations": "Study site; Age classification; Resultsの個体数・年齢階級数",
+          "read_scope": "Wileyページの一部とPMC/Europe PMCで該当全文を照合。1549観察と3階級合計1547の差は未解消。Dryad個体履歴・モデル再実行は未実施。",
+          "method": "Web原著＋新規取得した原著XML",
+          "local_original": "reviews/grasp_tail/cache/sagi2025.xml",
+          "web_refs": [
+            "turn478106713view0",
+            "turn345793917view0",
+            "turn861169587search0"
+          ]
+        }
+      ],
+      "result": "主張は整合。1081個体1549観察、713幼体履歴、3階級を反復分類する方法を確認。全ての個体が既知誕生日という結果ではない。資料台帳の夜間隔のみ軽微修正。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-008"
+      ]
+    },
+    {
+      "claim_id": "C-B02-104",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-056",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5595997/fullTextXML",
+          "locations": "Results: Capture-mark-recapture; Methods: Capture-mark-recapture",
+          "read_scope": "初捕獲→再捕獲の成長、性・段階判定、成長N、mm/日とSDを照合。成体平均のnの単位は独立解消できず。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/eckhardt2017.xml"
+        }
+      ],
+      "result": "整合。再捕獲幼体雄13・雌12、0.76±0.48/0.55±0.27mm/日、±はSD。成体平均nの単位を独立解消したとはしない。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-010"
+      ]
+    },
+    {
+      "claim_id": "C-B02-105",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-061",
+          "url": "https://www.researchgate.net/publication/232685260_Do_Dwarf_Chameleons_Bradypodion_Show_Developmental_Plasticity",
+          "locations": "pp.47–50 Methods, Table1, Results, Discussion; p.51末の母体効果等の留保",
+          "read_scope": "由来、48幼体、割付・同居、二条件、写真法、2週反復、亜成体、特徴維持を確認。図画像未照合。",
+          "method": "Web上の著者原著本文",
+          "web_refs": [
+            "turn734373921view1",
+            "turn162081378view0"
+          ]
+        }
+      ],
+      "result": "結果の方向は整合。実験は条件の途中交換ではなく二条件への割付。個体数と飼育容器の独立反復を区別する記述を追加する。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-004"
+      ]
+    },
+    {
+      "claim_id": "C-B02-106",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-044",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7021717/fullTextXML",
+          "locations": "Materials and Methods; Resultsの成長モデル・雌雄群比較; Discussion",
+          "read_scope": "処置・測定・死亡と解析標本・主要結果・限界を確認。補足の個体別成長曲線・画像は未再計算。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/bauerova2020.xml"
+        },
+        {
+          "source_id": "S-B02-059",
+          "url": "https://karger.com/sxd/article/doi/10.1159/000548930/937682/Elevated-testosterone-is-required-for-male-sexual",
+          "locations": "公式要旨と書誌",
+          "read_scope": "2025-10-20、性行動・体色のホルモン応答は要旨範囲で確認。本文のN・段階・2020との個体重複未確認。",
+          "method": "Web出版社要旨",
+          "web_refs": [
+            "turn162081378view1"
+          ]
+        }
+      ],
+      "result": "2020原著の範囲では整合。手術40–43日、投与はその約2週後、40開始→早期死亡7除外→33解析で後期死亡5を含む。2025は要旨のみ。雄形態結果を全性特徴に広げない。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-010"
+      ],
+      "status_detail": "S-B02-044は原著該当箇所、S-B02-059は要旨範囲のみ照合。"
+    },
+    {
+      "claim_id": "C-B02-107",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-044",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7021717/fullTextXML",
+          "locations": "Materials and Methods; Resultsの成長モデル・雌雄群比較; Discussion",
+          "read_scope": "処置・測定・死亡と解析標本・主要結果・限界を確認。補足の個体別成長曲線・画像は未再計算。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/bauerova2020.xml"
+        }
+      ],
+      "result": "整合。質量は投与量調整に用い、雌の産卵関連変動のため体重成長を解析から外した。長さの成長と同一視しない。",
+      "finding_ids": [
+        "R-grasp_tail-001"
+      ]
+    },
+    {
+      "claim_id": "C-B02-108",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-042",
+          "url": "https://devistuartfox.com/wp-content/uploads/2013/06/stuart-fox-et-al-2006-anim-behav_-multiple-signals-in-chameleon-contests.pdf",
+          "locations": "pp.1264–1268 Methods・Table1–3・Results、p.1269の57/107記載",
+          "read_scope": "36雄・20雌、112実施→107解析、同個体再使用、残差、勝敗モデル、噛みつき57試行を確認。PDF画像未照合。",
+          "method": "保存著者原著PDFの抽出テキスト",
+          "local_original": "../b01_work/review/_cache/stuartfox2006.pdf"
+        },
+        {
+          "source_id": "S-B02-046",
+          "url": "https://wienslab.com/Publications_files/van%20Kleeck-Hann_%26_Wiens%20Evolution_2023.pdf",
+          "locations": "pp.2279–2281 Methods、Table1と脚注、Gains and losses",
+          "read_scope": "165種・11形質、雌雄別二値、最大成体SVL、祖先状態推定手法、機能不明の脚注を確認。個別種全データ・図画像・系統再解析は未実施。",
+          "method": "保存著者原著PDFの抽出テキスト",
+          "local_original": "../b01_work/review/_cache/vankleeck2023.pdf"
+        },
+        {
+          "source_id": "S-B02-047",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7844282/fullTextXML",
+          "locations": "Holotype; Paratype; Diagnosis; Description/Table1; Variation; Fieldwork, permits and morphological measurements; Abstractの成熟証拠",
+          "read_scope": "模式標本の実長・本文比・保存条件・成熟を支持する記載を照合。原表データから独立割算。CT画像は未照合。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/glaw2021.xml"
+        },
+        {
+          "source_id": "S-B02-055",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12188629/fullTextXML",
+          "locations": "Study site; Age classification; Resultsの個体数・年齢階級数",
+          "read_scope": "Wileyページの一部とPMC/Europe PMCで該当全文を照合。1549観察と3階級合計1547の差は未解消。Dryad個体履歴・モデル再実行は未実施。",
+          "method": "Web原著＋新規取得した原著XML",
+          "local_original": "reviews/grasp_tail/cache/sagi2025.xml",
+          "web_refs": [
+            "turn478106713view0",
+            "turn345793917view0",
+            "turn861169587search0"
+          ]
+        }
+      ],
+      "result": "整合。最大成体SVL、各1模式標本、Stuart-Fox Table1の残差、Sagiの個体／観察を区別。Table1の側面斑紋は残差ではなく相対面積である点にも留意。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-011"
+      ]
+    },
+    {
+      "claim_id": "C-B02-109",
+      "status": "原資料該当箇所と照合",
+      "original_sources_checked": [
+        {
+          "source_id": "S-B02-001",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13331541/fullTextXML",
+          "locations": "§2.1, §2.3, §3.1.4, §3.4/Table4, §4.4",
+          "read_scope": "該当節の本文・表・図説明。図の画素、元CT、補足データは未照合。",
+          "method": "保存原著XML",
+          "local_original": "research/ornament_growth/cache/leavey2026.xml"
+        }
+      ],
+      "result": "モデルと無次元の結論は整合。日本語の機械効率と単純な長さ比の説明を、入力筋力に対する出力咬合力の比へ修正する。",
+      "finding_ids": [
+        "R-grasp_tail-001",
+        "R-grasp_tail-003"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "R-grasp_tail-001",
+      "severity": "重大",
+      "affected_claim_ids": [
+        "C-B02-075",
+        "C-B02-076",
+        "C-B02-077",
+        "C-B02-078",
+        "C-B02-079",
+        "C-B02-080",
+        "C-B02-081",
+        "C-B02-082",
+        "C-B02-083",
+        "C-B02-084",
+        "C-B02-085",
+        "C-B02-086",
+        "C-B02-087",
+        "C-B02-088",
+        "C-B02-089",
+        "C-B02-090",
+        "C-B02-091",
+        "C-B02-092",
+        "C-B02-093",
+        "C-B02-094",
+        "C-B02-095",
+        "C-B02-096",
+        "C-B02-097",
+        "C-B02-098",
+        "C-B02-099",
+        "C-B02-100",
+        "C-B02-101",
+        "C-B02-102",
+        "C-B02-103",
+        "C-B02-104",
+        "C-B02-105",
+        "C-B02-106",
+        "C-B02-107",
+        "C-B02-108",
+        "C-B02-109"
+      ],
+      "source_ids": [
+        "S-B02-001",
+        "S-B02-040",
+        "S-B02-041",
+        "S-B02-042",
+        "S-B02-043",
+        "S-B02-044",
+        "S-B02-045",
+        "S-B02-046",
+        "S-B02-047",
+        "S-B02-048",
+        "S-B02-049",
+        "S-B02-050",
+        "S-B02-054",
+        "S-B02-055",
+        "S-B02-056",
+        "S-B02-058",
+        "S-B02-059",
+        "S-B02-061"
+      ],
+      "issue": "統合本文に不完全な参照ID変換が多数あり、正しい出典へ戻れない。主張台帳のsource_locationsにも旧略記が残る。",
+      "evidence": "凍結01-report.mdのornament_growth冒頭はS-B02-040–004,007,009–011,014,021、C-B02-075–017。ほかC-B02-076–003、F-B02-013–005等。C-B02-091 source_locationsもL-B02-051/004/006。さらにC-B02-084はMeasey Tables3–4とするが、本レビューで根拠を確認した箇所はFig1E・Table3。",
+      "required_change": "元の仮ID略記を全て明示IDへ展開してから、id-aliasesと同一DOI統合に従って正式IDへ対応させる。本文・台帳内文字列・図案参照を一括監査し、逆順範囲と短縮末尾を残さない。C-B02-084のlocatorsはResults、Fig1E、Table3にする。凍結初稿は変更せず修正版に反映。",
+      "resolution_status": "未反映"
+    },
+    {
+      "id": "R-grasp_tail-002",
+      "severity": "要修正",
+      "affected_claim_ids": [
+        "C-B02-085"
+      ],
+      "source_ids": [
+        "S-B02-041"
+      ],
+      "issue": "da Silva2014の台帳に未確認の成体限定と、原著に見当たらない系統補正の記載があり、確認できる5反復・最大値が未記録。",
+      "evidence": "Methodsは155個体＝雄79・雌76、6地点、2010年1–2月と明記。Bite Forceは各個体5回測定し最高値を解析。Statistical Analysesはlog10、SVL残差、SEX/FORMのMANCOVA、PCA、回帰/AICであり、系統補正モデルは記載されない。本文に成体限定の明示は確認できなかった。",
+      "required_change": "S-B02-041 scope.stageを不明（成体限定未確認）にし、trial_nを各個体5回・最大値採用へ。methodsの「系統関係を考慮」を除き、サイズ補正の方法へ置換。C-B02-085と本文比較表に、実測5回最大・成体限定未確認を整合させる。28–32°Cは日陰/日向で選ばせた目標体温、実測は周囲温度と区別する。",
+      "resolution_status": "未反映"
+    },
+    {
+      "id": "R-grasp_tail-003",
+      "severity": "軽微",
+      "affected_claim_ids": [
+        "C-B02-109"
+      ],
+      "source_ids": [
+        "S-B02-001"
+      ],
+      "issue": "mechanical advantageを「機械効率」とし、本文では単純な長さの比としている。原著の定義は出力咬合力／入力筋力。",
+      "evidence": "Leavey §2.3は推定咬合力を入力筋力で割ると定義し、§3.4も同じ力の比を明示する。Table4のMA列に(N)があることと、比が無次元であることは初稿どおり。多筋の式を単一の長さ比へ省略すると原著の計算方法を正確に表さない。",
+      "required_change": "C-B02-109、本文1.3、関連図案・台帳で「入力筋力に対する出力咬合力の比（mechanical advantage）」へ統一。エネルギー効率を測ったと読める「機械効率」を避ける。無次元・モデル推定という限定は維持。",
+      "resolution_status": "未反映"
+    },
+    {
+      "id": "R-grasp_tail-004",
+      "severity": "要修正",
+      "affected_claim_ids": [
+        "C-B02-105"
+      ],
+      "source_ids": [
+        "S-B02-061"
+      ],
+      "issue": "「2複合飼育条件を交換しても」は同じ個体の条件を途中で入れ替えた実験と読める。48幼体を独立な環境処置反復とみなせる根拠も不足。",
+      "evidence": "Miller Methodsは幼体を二条件へ無作為割付し、2007年2–7月は割り当て条件のまま飼育。種・処置群を同居させている。独立飼育容器の反復数は該当記載から確定できない。S-B02-061には同居の記録があるが、C-B02-105と本文の限界に反映されていない。",
+      "required_change": "C-B02-105とS-B02-061 results_notesを「各種の幼体を二つの複合条件へ割り当てて育てても、試した範囲では種の特徴が残った」へ変更。本文2.6と限界に同居・容器反復数未確認を加え、48独立個体と48独立環境反復を分ける。",
+      "resolution_status": "未反映"
+    },
+    {
+      "id": "R-grasp_tail-005",
+      "severity": "軽微",
+      "affected_claim_ids": [
+        "C-B02-100"
+      ],
+      "source_ids": [
+        "S-B02-047"
+      ],
+      "issue": "資料内部の算術不一致をevidence_status「見解が分かれる」に置くと、研究者間の生物学的見解対立と混同する。",
+      "evidence": "Table1の雄8.1/13.5＝0.600、雌9.7/19.2＝0.505208…を独立計算。Diagnosis本文は雄0.51・雌0.60。初稿のcaveats自体も、生物学的反証ではなく原資料内部の不一致と説明している。",
+      "required_change": "C-B02-100の主張を「表と本文に不一致がある」という確認済み事項として扱い、許容語彙に応じ裏付けあり／条件付き等へ変更する。不一致種別を原資料内の数値不整合と明記。どちらが誤記か、正式訂正があるかの保留は本文・unresolvedで維持。",
+      "resolution_status": "未反映"
+    },
+    {
+      "id": "R-grasp_tail-006",
+      "severity": "要修正",
+      "affected_claim_ids": [
+        "C-B02-079"
+      ],
+      "source_ids": [
+        "S-B02-058"
+      ],
+      "issue": "C. crypticum ZSM503/2014の「成体」を本レビューで直接確認できない。",
+      "evidence": "HistologyとFig2説明は雄1標本・279切片・70%ethanolを明示するが、当該標本の発達段階は記していない。本文には別集計の126成体・25成体雄があるが、当該標本との直接対応を補足個体表で未確認。補足PDF取得は失敗。作成担当も当該行を直接読んでおらず、別集計との混同だったと回答した。",
+      "required_change": "C-B02-079 conditions.stageを「不明（本文は雄と明記）」へ修正し、核心の構造主張・N＝1は維持。本文が「成体」と断定していない現状は変更不要。将来、補足Table S4/S5のZSM503/2014該当行などで明示を確認できた時点で更新する。",
+      "resolution_status": "未反映"
+    },
+    {
+      "id": "R-grasp_tail-007",
+      "severity": "軽微",
+      "affected_claim_ids": [
+        "C-B02-102"
+      ],
+      "source_ids": [
+        "S-B02-054"
+      ],
+      "issue": "Frýdlová2019の科内標本は雌雄・成体区分まで原表で確定できるが、資料台帳では「雌雄、一部不明」としている。",
+      "evidence": "Table1のChamaeleonidae 46行を原XMLから独立集計すると、22種、雄23・雌23、全46行のAge欄はA（adult）。+40、±2、−4も一致した。",
+      "required_change": "S-B02-054 scope.sexを雄23・雌23、scope.stageを全46標本がTable1で成体区分（実年齢既知は一部）へ。C-B02-102 conditions.sex/stageもこれにそろえる。選択標本である制限と成長能力／実成長の区別は維持。",
+      "resolution_status": "未反映"
+    },
+    {
+      "id": "R-grasp_tail-008",
+      "severity": "軽微",
+      "affected_claim_ids": [
+        "C-B02-103"
+      ],
+      "source_ids": [
+        "S-B02-055"
+      ],
+      "issue": "Sagi2025の調査夜を資料台帳で一律「連続2夜」としている。",
+      "evidence": "Study siteは毎月2夜で、第一夜と第二夜の間隔を1–3日と記す。後の解析説明にconsecutive nightsという略記もあるが、実地方法を詳しく述べた箇所では常に連日ではない。",
+      "required_change": "S-B02-055 methodsを「毎月2夜、間隔1–3日、2環状経路計4 km」へ。C-B02-103の年齢階級・Nと本文の説明は整合し、変更不要。",
+      "resolution_status": "未反映"
+    },
+    {
+      "id": "R-grasp_tail-009",
+      "severity": "軽微",
+      "affected_claim_ids": [
+        "C-B02-086"
+      ],
+      "source_ids": [
+        "S-B02-043"
+      ],
+      "issue": "2種比較の説明に、鼻突起の測定はF. labordiだけという対象制限を明示すると誤読を防げる。",
+      "evidence": "Karsten p.1080はF. verrucosusが鼻突起を欠き、鼻突起の長さ・高さ・幅はF. labordiだけに適用と記す。共通8変数にF. labordiだけ3鼻変数を加えた11変数である。",
+      "required_change": "本文1.4、C-B02-086 caveats、S-B02-043 methodsに「鼻突起の比較はF. labordiのみ。F. verrucosusでは鼻突起を測っていない」を明記する。鼻突起が長いほど全種有利としない現結論は維持。",
+      "resolution_status": "未反映"
+    },
+    {
+      "id": "R-grasp_tail-010",
+      "severity": "追加確認",
+      "affected_claim_ids": [
+        "C-B02-090",
+        "C-B02-091",
+        "C-B02-096",
+        "C-B02-098",
+        "C-B02-104",
+        "C-B02-106"
+      ],
+      "source_ids": [
+        "S-B02-001",
+        "S-B02-049",
+        "S-B02-050",
+        "S-B02-051",
+        "S-B02-052",
+        "S-B02-056",
+        "S-B02-059",
+        "S-B02-061"
+      ],
+      "issue": "本文未取得・数値単位未解消の項目は、独立レビューを経ても検証済みへ引き上げられない。",
+      "evidence": "Parcherの公式ページでは書誌のみ、Tilbury1992 PDFは403、Bauerová2025は公式要旨まで。Eckhardtの成体n344/500が独立個体か捕獲記録か、尾測定経路の誤差、カスク集水等の機能は今回も解消していない。Glaw2025によるParcherの紹介は1974原実験の独立確認ではない。",
+      "required_change": "S-B02-051/052/059と対応U票の範囲・保留を維持。これらを参照するC-B02-090/091/096/098/104/106を「全て原著検証済み」と一括表示しない。S-B02-059は要旨照合、S-B02-052は書誌照合のみと記録。Rootが監査したU-B02-030/031/032/036/037/040等は未入手・未完の範囲を「確認待ち」とし、元状態と理由を保持する方針が妥当。",
+      "resolution_status": "保留維持で可"
+    },
+    {
+      "id": "R-grasp_tail-011",
+      "severity": "要修正",
+      "affected_claim_ids": [
+        "C-B02-076",
+        "C-B02-078",
+        "C-B02-081",
+        "C-B02-085",
+        "C-B02-089",
+        "C-B02-092",
+        "C-B02-093",
+        "C-B02-094",
+        "C-B02-096",
+        "C-B02-098",
+        "C-B02-101",
+        "C-B02-108"
+      ],
+      "source_ids": [
+        "S-B02-001",
+        "S-B02-040",
+        "S-B02-041",
+        "S-B02-042",
+        "S-B02-043",
+        "S-B02-044",
+        "S-B02-045",
+        "S-B02-046",
+        "S-B02-047",
+        "S-B02-048",
+        "S-B02-049",
+        "S-B02-050",
+        "S-B02-051",
+        "S-B02-052",
+        "S-B02-054",
+        "S-B02-055",
+        "S-B02-056",
+        "S-B02-061"
+      ],
+      "issue": "複数研究を比べる主張のconditionsが一律「不明」「該当しない」になり、資料で分かっている雌雄・N・反復・測定単位が隠れている。",
+      "evidence": "例えばC-B02-085は性・段階・N等が不明だが、実際はMeaseyの成体105（雄58/雌47）各5回最大、da Silvaの155（79/76）各5回最大・成体限定未確認、Leaveyの成体各性1・生体咬合反復なしである。比較主張の分母を一つにまとめることも適切でない。",
+      "required_change": "共通conditionsは「複数研究のため資料別」とし、per_source_scopeまたはsources中の具体フィールドへの参照を添える。N・性・段階・試行/測定反復・野外/飼育/保存・実測/モデルを研究別に保持し、未知と設計上該当しないを分ける。Hughesの測定定義だけを採用する主張に全論文Nを押し込まず、Prötzelの組織1標本を全体160標本へ置換しない。",
+      "resolution_status": "未反映"
+    }
+  ],
+  "review_limits": [
+    "全原著の全図画像・元CT・元データ・全補足を再解析したレビューではない。各資料の実際の閲覧箇所を記録した。",
+    "原資料本文の検索結果に含まれる他論文の引用や解釈を、その引用元の独立確認としていない。",
+    "Brown2017のTrioceros標本等の初稿凍結後の追補は35主張に含まれず、本レビューでは検証していない。",
+    "正確な現行種割当てが原著から決まらない旧種概念には新しいT番号を推測して付与していない。"
+  ],
+  "independent_recalculations": [
+    {
+      "source_id": "S-B02-047",
+      "measure": "tail/SVL",
+      "male": 0.6,
+      "female": 0.5052083333333334,
+      "units": "dimensionless",
+      "source_values_mm": {
+        "male": [
+          8.1,
+          13.5
+        ],
+        "female": [
+          9.7,
+          19.2
+        ]
+      }
+    },
+    {
+      "source_id": "S-B02-054",
+      "measure": "Table1 Chamaeleonidae",
+      "individuals": 46,
+      "species_as_named": 22,
+      "male": 23,
+      "female": 23,
+      "adult_rows": 46,
+      "plus": 40,
+      "partial": 2,
+      "minus": 4,
+      "binary_present": 42
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "created_at": "2026-11-20T17:37:33.816071+00:00",
+  "author": "anatomy",
+  "purpose": "独立レビュー後の数値照合。原著の値と再計算を分離し、訂正や原データがない限り真値は決めない",
+  "skin2017": {
+    "source_id": "S-B02-013",
+    "locations": "p.23 Table 1",
+    "original_read_ref": "turn407581649view2",
+    "method": "原PDFの抽出表を再読。表画像そのものの独立目視ではない",
+    "rows": [
+      {
+        "group": "G1",
+        "n": 5,
+        "unit_as_printed": "mm",
+        "statistic": "平均（原表は平均±標準誤差）",
+        "original_total_body_length": 10.33,
+        "original_snout_vent_length": 6.08,
+        "original_tail_length": 4.9,
+        "independent_sum_svl_tail": 10.98,
+        "independent_sum_minus_total": 0.65
+      },
+      {
+        "group": "G2",
+        "n": 5,
+        "unit_as_printed": "mm",
+        "statistic": "平均（原表は平均±標準誤差）",
+        "original_total_body_length": 13.69,
+        "original_snout_vent_length": 7.71,
+        "original_tail_length": 6.02,
+        "independent_sum_svl_tail": 13.73,
+        "independent_sum_minus_total": 0.04
+      },
+      {
+        "group": "G3",
+        "n": 5,
+        "unit_as_printed": "mm",
+        "statistic": "平均（原表は平均±標準誤差）",
+        "original_total_body_length": 17.56,
+        "original_snout_vent_length": 10.51,
+        "original_tail_length": 7.96,
+        "independent_sum_svl_tail": 18.47,
+        "independent_sum_minus_total": 0.91
+      }
+    ],
+    "interpretation": "同じ5個体で全長=頭胴長+尾長となる定義・測り方なら、3群とも平均値が加算一致しない。測定起終点や元データを未確認なので、誤りの所在は断定できない。原表のmmをcmに自動変更しても加算差は解決しない。",
+    "retained_status": "絶対長・成長速度の根拠として数値採用保留"
+  },
+  "ct2023": {
+    "source_id": "S-B02-008",
+    "locations": "Results: Gastrointestinal tract、Urinary bladder",
+    "original_cache": "private_reading/ct2023.xml",
+    "rows": [
+      {
+        "taxon": "Furcifer pardalis",
+        "organ": "膀胱",
+        "original_numerator": 4,
+        "original_denominator": 13,
+        "original_percent": 26.7,
+        "independent_formula": "4/13*100",
+        "independent_percent": 30.76923076923077,
+        "adoption": "原著内の不一致として保留。原文の割合を計算値で置換しない"
+      },
+      {
+        "taxon": "Furcifer pardalis",
+        "organ": "総排泄腔",
+        "original_numerator": 2,
+        "original_denominator": 13,
+        "original_percent": 13.3,
+        "independent_formula": "2/13*100",
+        "independent_percent": 15.384615384615385,
+        "adoption": "原著内の不一致として保留。原文の割合を計算値で置換しない"
+      }
+    ],
+    "interpretation": "登録F. pardalis15と解析13の区別を原著Methods/Resultsで確認した。原文の百分率が登録数を用いたためかは推測せず、不一致として残す。",
+    "retained_status": "描出数を保持し、正常率・器官存在率へ一般化しない"
+  }
+}

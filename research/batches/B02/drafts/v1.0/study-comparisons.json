@@ -1,0 +1,1436 @@
+[
+  {
+    "id": "M-B02-001",
+    "q_ids": [
+      "Q06-01"
+    ],
+    "topic": "歯の置換・追加・接着",
+    "source_ids": [
+      "S-B02-002",
+      "S-B02-003",
+      "S-B02-004",
+      "S-B02-020"
+    ],
+    "studies": [
+      {
+        "source_id": "S-B02-002",
+        "unit": "胚40、幼体1、成体1",
+        "condition": "発生系列、25–28°C"
+      },
+      {
+        "source_id": "S-B02-003",
+        "unit": "孵化後4＋胚段階",
+        "condition": "組織・鉱化、種明示確認待ち"
+      },
+      {
+        "source_id": "S-B02-004",
+        "unit": "蛍光標識8、CT5胚ほか",
+        "condition": "マーカーと沈着追跡"
+      },
+      {
+        "source_id": "S-B02-020",
+        "unit": "成体4標本、CT1/新組織1/旧組織1/肉眼1",
+        "condition": "未同定2標本、交差偏光"
+      }
+    ],
+    "comparable": "顎縁配置・石灰化境界・成長の異なる観察階層",
+    "not_comparable": "発生細胞の表現型と成体組織名は同じ測定ではない",
+    "decision": "接着の存在を採用、組織同一性の結論は併記保留",
+    "original_alias": "M-AN-001",
+    "work_unit": "anatomy",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-002",
+    "q_ids": [
+      "Q06-01"
+    ],
+    "topic": "頭骨/頸筋の機能",
+    "source_ids": [
+      "S-B02-001",
+      "S-B02-007"
+    ],
+    "studies": [
+      {
+        "source_id": "S-B02-001",
+        "unit": "成体雄1雌1",
+        "condition": "染色CT・力モデル"
+      },
+      {
+        "source_id": "S-B02-007",
+        "unit": "21種、種別1–11",
+        "condition": "椎骨の形態比較"
+      }
+    ],
+    "comparable": "骨の付着部・筋構成",
+    "not_comparable": "筋容積からの力推定と闘争機能仮説",
+    "decision": "形態差を採用し、実測機能と区別",
+    "original_alias": "M-AN-002",
+    "work_unit": "anatomy",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-003",
+    "q_ids": [
+      "Q06-01"
+    ],
+    "topic": "体幹の地域分化",
+    "source_ids": [
+      "S-B02-006",
+      "S-B02-007"
+    ],
+    "studies": [
+      {
+        "source_id": "S-B02-006",
+        "unit": "28種各1",
+        "condition": "7形態量、最初2頸椎除外"
+      },
+      {
+        "source_id": "S-B02-007",
+        "unit": "21種",
+        "condition": "最初2頸椎が主題"
+      }
+    ],
+    "comparable": "部位を分ければ相補的",
+    "not_comparable": "全頸椎数、全体幹剛性、個体変異を直接統合できない",
+    "decision": "機能的領域と肋骨なし腰部を別表記",
+    "original_alias": "M-AN-003",
+    "work_unit": "anatomy",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-004",
+    "q_ids": [
+      "Q06-01"
+    ],
+    "topic": "肺の室・憩室",
+    "source_ids": [
+      "S-B02-009",
+      "S-B02-010",
+      "S-B02-011",
+      "S-B02-012"
+    ],
+    "studies": [
+      {
+        "source_id": "S-B02-009",
+        "unit": "図示胚、n不明",
+        "condition": "固定液で膨張"
+      },
+      {
+        "source_id": "S-B02-010",
+        "unit": "旧17種",
+        "condition": "解剖"
+      },
+      {
+        "source_id": "S-B02-011",
+        "unit": "79標本46旧種",
+        "condition": "解剖"
+      },
+      {
+        "source_id": "S-B02-012",
+        "unit": "3代表種＋補助1種、n補足未確認",
+        "condition": "胚段階32–38、26.7°C"
+      }
+    ],
+    "comparable": "構造の有無と発生順",
+    "not_comparable": "本数・室数を全科固定値にできない；成体機能は未測定",
+    "decision": "構造変異を優先し固有性・機能の過剰一般化を除外",
+    "original_alias": "M-AN-004",
+    "work_unit": "anatomy",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-005",
+    "q_ids": [
+      "Q06-01"
+    ],
+    "topic": "内臓の存在・位置・可視性",
+    "source_ids": [
+      "S-B02-008",
+      "S-B02-009",
+      "S-B02-015",
+      "S-B02-016"
+    ],
+    "studies": [
+      {
+        "source_id": "S-B02-008",
+        "unit": "CT30、同集団死後2",
+        "condition": "8–18か月、C.cal雌雄/F.par雄"
+      },
+      {
+        "source_id": "S-B02-009",
+        "unit": "胚Fig.1 n不明",
+        "condition": "165–166日"
+      },
+      {
+        "source_id": "S-B02-015",
+        "unit": "9年齢群、nの表対応要確認",
+        "condition": "病死等を含む固定標本"
+      },
+      {
+        "source_id": "S-B02-016",
+        "unit": "7",
+        "condition": "2021年夏、Abha野外、雄7、原著1歳表記、175–190 g"
+      }
+    ],
+    "comparable": "肝左右・器官所在",
+    "not_comparable": "CTの未描出、解剖の欠如、胚の配置、正常サイズを混同しない",
+    "decision": "胃位置・腸部名の不一致は保留",
+    "original_alias": "M-AN-005",
+    "work_unit": "anatomy",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-006",
+    "q_ids": [
+      "Q06-01"
+    ],
+    "topic": "皮膚・鱗",
+    "source_ids": [
+      "S-B02-013",
+      "S-B02-014"
+    ],
+    "studies": [
+      {
+        "source_id": "S-B02-013",
+        "unit": "野外幼体15、3サイズ群",
+        "condition": "背面皮膚、組織/SEM/TEM"
+      },
+      {
+        "source_id": "S-B02-014",
+        "unit": "n不明",
+        "condition": "要旨のみ"
+      }
+    ],
+    "comparable": "原文での重複鱗/非重複鱗の記載差",
+    "not_comparable": "採材部位、齢、固定法を揃えられない",
+    "decision": "科共通の鱗配列・感覚機能を確定しない",
+    "original_alias": "M-AN-006",
+    "work_unit": "anatomy",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-007",
+    "q_ids": [
+      "Q06-02"
+    ],
+    "title": "指束・骨と筋の研究が扱ったもの",
+    "source_ids": [
+      "S-B02-021",
+      "S-B02-022"
+    ],
+    "study_group_ids": [
+      "SG-GT-001",
+      "SG-GT-002"
+    ],
+    "population": [
+      {
+        "source_id": "S-B02-021",
+        "taxa": [
+          "Chamaeleo calyptratus",
+          "Bradypodion pumilum",
+          "Brookesia stumpffi",
+          "Chamaeleo chamaeleon",
+          "Chamaeleo dilepis",
+          "Trioceros ellioti",
+          "Trioceros hohnelii",
+          "Furcifer lateralis",
+          "Furcifer pardalis",
+          "Rhampholeon boulengeri",
+          "Rieppeleon brevicaudatus",
+          "Palleon (外部3D資料)"
+        ],
+        "sex": "胚は性未記載。補足7の比較標本は雄雌混在",
+        "stage": "発生系列と成体",
+        "individual_n": "全実験の胚総数は不明。阻害実験は早期3、後期3。補足7は11標本を列記",
+        "trial_n": "各系列で標本数が異なり総試行数不明",
+        "locality": "胚は施設内繁殖。比較はCAS等の保存標本",
+        "wild_captive": "飼育胚・保存標本"
+      },
+      {
+        "source_id": "S-B02-022",
+        "taxa": [
+          "Chamaeleo calyptratus",
+          "Trioceros melleri",
+          "Aspidoscelis uniparens (外群)"
+        ],
+        "sex": "C.calyptratus雌3、T.melleri性不明1",
+        "stage": "C.calyptratus成体；T.melleriはTable1で亜成体",
+        "individual_n": "解剖カメレオン4。別のCT雌個体数と解剖との重複は本文から不明。外群3",
+        "trial_n": "解剖・CTで反復力試験なし",
+        "locality": "La Sierra施設繁殖C.calyptratus。T.melleri野生由来",
+        "wild_captive": "保存標本"
+      }
+    ],
+    "design": "胚の時系列・操作と成体の解剖を分ける。",
+    "measurement": "構造と配置。N単位の握力なし。",
+    "results": {
+      "digit_bundles": [
+        {
+          "limb": "手",
+          "medial": [
+            1,
+            2,
+            3
+          ],
+          "lateral": [
+            4,
+            5
+          ]
+        },
+        {
+          "limb": "足",
+          "medial": [
+            1,
+            2
+          ],
+          "lateral": [
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "BMP_inhibition": {
+        "concentration_uM": 15,
+        "duration_days": 4,
+        "early": {
+          "individual_n": 3,
+          "cleft_blocked": 3
+        },
+        "late": {
+          "individual_n": 3,
+          "cleft_continued": 3
+        }
+      }
+    },
+    "cautions": [
+      "比較骨格の標本11と全発生実験の標本数は別。",
+      "筋配置は機能仮説を支えるが活性化を測っていない。"
+    ],
+    "original_alias": "M-GT-001",
+    "work_unit": "grasp_tail",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-008",
+    "q_ids": [
+      "Q06-02"
+    ],
+    "title": "微細突起と摩擦：二研究の荷重・単位差",
+    "source_ids": [
+      "S-B02-023",
+      "S-B02-024"
+    ],
+    "study_group_ids": [
+      "SG-GT-003",
+      "SG-GT-004"
+    ],
+    "population": [
+      {
+        "source_id": "S-B02-023",
+        "taxa": [
+          "Chamaeleo africanus",
+          "Chamaeleo calyptratus",
+          "Calumma parsonii",
+          "Furcifer verrucosus",
+          "Furcifer oustaleti"
+        ],
+        "sex": "未記載",
+        "stage": "未記載。生体摩擦は脱皮段階1",
+        "individual_n": "生体摩擦C.calyptratus2；剥離試験1の生体2との重複不明。形態5種の個体数不明",
+        "trial_n": "生体各条件3反復、剥離各条件2反復平均。全試行数未記載",
+        "locality": "実験室。産地未確認",
+        "wild_captive": "生体・保存皮膚"
+      },
+      {
+        "source_id": "S-B02-024",
+        "taxa": [
+          "Chamaeleo calyptratus"
+        ],
+        "sex": "雄1雌2",
+        "stage": "幼体で入手。測定時の成長段階は明示せず",
+        "individual_n": "生体3。死体3とのMethods記載とFig4 N=2が不一致",
+        "trial_n": "摩擦条件毎5反復。登坂の総反復数不明",
+        "locality": "ドイツ繁殖者由来、実験室",
+        "wild_captive": "飼育"
+      }
+    ],
+    "design": "局所の球接触／大きな円筒の滑りを別々に測る。",
+    "measurement": "摩擦係数（無次元）、垂直荷重mN。握力Nと同じ尺度ではない。",
+    "results": {
+      "khannoon": {
+        "live_individual_n": 2,
+        "ball_diameter_mm": 4,
+        "normal_loads_mN": [
+          1,
+          5,
+          10,
+          20
+        ],
+        "excluded_load_mN": 1,
+        "ventral_mu": {
+          "mean": 0.21,
+          "sd": 0.06
+        },
+        "dorsal_mu": {
+          "mean": 0.1,
+          "sd": 0.08
+        },
+        "scraping": {
+          "scale_n": 7,
+          "significant_load_mN": 5,
+          "before": {
+            "mean": 0.22,
+            "sd": 0.022
+          },
+          "after": {
+            "mean": 0.19,
+            "sd": 0.038
+          },
+          "p": 0.0096
+        }
+      },
+      "spinner": {
+        "live_individual_n": 3,
+        "cylinder_diameter_mm": 15,
+        "total_load_mN": [
+          589,
+          981
+        ],
+        "repeats_per_condition": 5,
+        "median_mu_1um_grain": {
+          "load589": 0.895,
+          "load981": 0.88
+        },
+        "surface_Rq_at_1um_grain_um": {
+          "mean": 0.47,
+          "sd": 0.06
+        }
+      }
+    },
+    "cautions": [
+      "Khannoonの7鱗とdf7の整合未確認。",
+      "Spinnerの死体nはMethods3とFig4 2で不一致。",
+      "反復接触点を独立個体として加算しない。"
+    ],
+    "original_alias": "M-GT-002",
+    "work_unit": "grasp_tail",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-009",
+    "q_ids": [
+      "Q06-02"
+    ],
+    "title": "棒の太さと手・尾の把握を比較する",
+    "source_ids": [
+      "S-B02-035",
+      "S-B02-026",
+      "S-B02-025"
+    ],
+    "study_group_ids": [
+      "SG-GT-015",
+      "SG-GT-006",
+      "SG-GT-005"
+    ],
+    "population": [
+      {
+        "source_id": "S-B02-035",
+        "taxa": [
+          "Bradypodion pumilum"
+        ],
+        "sex": "形態Kogelberg雄22雌20／Stellenbosch雄27雌22",
+        "stage": "本文取得箇所で不明",
+        "individual_n": "形態91、枝利用71。各性能のnはTable1脚注で変動",
+        "trial_n": "径毎3セッション、60秒中3–4把握、最大値",
+        "locality": "南アフリカKogelberg／Stellenbosch、2008-11/2010-02",
+        "wild_captive": "野生採集後実験、放逐"
+      },
+      {
+        "source_id": "S-B02-026",
+        "taxa": [
+          "Bradypodion melanocephalum",
+          "Bradypodion thamnobates",
+          "Bradypodion Type A",
+          "Bradypodion Type B",
+          "Bradypodion Type C"
+        ],
+        "sex": "本文85雌86雄",
+        "stage": "確認箇所で明記なし",
+        "individual_n": "本文171、Table1形態169・performance165と一致しない",
+        "trial_n": "径毎3セッション、60秒中2–4把握、個体最大",
+        "locality": "南アフリカKwaZulu-Natal 7地点、2010年1–2月",
+        "wild_captive": "夜間野生採集、翌日試験、放逐"
+      },
+      {
+        "source_id": "S-B02-025",
+        "taxa": [
+          "Bradypodion occidentale",
+          "Bradypodion damaranum",
+          "Chamaeleo dilepis",
+          "Chamaeleo namaquensis"
+        ],
+        "sex": "確認箇所では記載なし",
+        "stage": "確認箇所では記載なし",
+        "individual_n": "生体21/31/7/11、計70；CT別各種1",
+        "trial_n": "径ごと3セッション、60秒中3–4把握。協力しない個体により解析nが変動",
+        "locality": "南アフリカTygerberg/Knysna/Outeniqua/KwaZulu-Natal/Limpopo；ナミビアSwakopmund、2008–12",
+        "wild_captive": "野生採集後の実験、放逐"
+      }
+    ],
+    "design": "個体に把握させてから手を水平、尾を垂直に引く。各径で反復最大。",
+    "measurement": "引き離し力N。1000 Hz。",
+    "results": [
+      {
+        "source_id": "S-B02-035",
+        "diameters_mm": [
+          5,
+          10
+        ],
+        "finding": "両集団の手は細径優位、尾は非有意",
+        "setting_temperature_C": "25±3"
+      },
+      {
+        "source_id": "S-B02-026",
+        "diameters_mm": [
+          4,
+          9.25
+        ],
+        "finding": "5形態群の雌雄とも手は細径優位。尾はType A雄のみ径差",
+        "setting_temperature_C": "28–32で自発的調節後、周囲温度"
+      },
+      {
+        "source_id": "S-B02-025",
+        "diameters_mm": [
+          5,
+          10
+        ],
+        "finding": "4種・2属で生息区分と性能の関係を比較",
+        "setting_temperature_C": "25±3"
+      }
+    ],
+    "cautions": [
+      "同じ属でも種・集団・棒径が異なる。後足の握力は測定していない。",
+      "個体総数・各性能n・1セッションの反復を別記する。"
+    ],
+    "original_alias": "M-GT-003",
+    "work_unit": "grasp_tail",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-010",
+    "q_ids": [
+      "Q06-02"
+    ],
+    "title": "Herrel2024の方向条件と未補正値",
+    "source_ids": [
+      "S-B02-027"
+    ],
+    "study_group_ids": [
+      "SG-GT-007"
+    ],
+    "population": [
+      {
+        "source_id": "S-B02-027",
+        "taxa": [
+          "Bradypodion ventrale",
+          "Bradypodion pumilum"
+        ],
+        "sex": "取得箇所では確認できず",
+        "stage": "取得箇所では確認できず",
+        "individual_n": "性能B.ventrale76、B.pumilum20。夜間枝記録のnと区別",
+        "trial_n": "60秒中3–4把握、個体最大。全セッション総数は未確認",
+        "locality": "南アフリカJeffrey's Bay／Cape Town周辺、2022年2月",
+        "wild_captive": "夜間野生採集後、翌日実験、24時間内放逐"
+      }
+    ],
+    "design": "径1.5/3/8 mm、枝に平行な水平引き／垂直引き、500 Hz。",
+    "measurement": "Table2未補正平均±標準偏差、単位N。",
+    "results": [
+      {
+        "taxon": "Bradypodion ventrale",
+        "n": 76,
+        "diameter_mm": 1.5,
+        "horizontal": {
+          "mean": 0.98,
+          "sd": 0.27
+        },
+        "vertical": {
+          "mean": 2.38,
+          "sd": 0.41
+        }
+      },
+      {
+        "taxon": "Bradypodion ventrale",
+        "n": 76,
+        "diameter_mm": 3,
+        "horizontal": {
+          "mean": 1.67,
+          "sd": 0.37
+        },
+        "vertical": {
+          "mean": 2.07,
+          "sd": 0.44
+        }
+      },
+      {
+        "taxon": "Bradypodion pumilum",
+        "n": 20,
+        "diameter_mm": 1.5,
+        "horizontal": {
+          "mean": 0.74,
+          "sd": 0.18
+        },
+        "vertical": {
+          "mean": 1.58,
+          "sd": 0.35
+        }
+      },
+      {
+        "taxon": "Bradypodion pumilum",
+        "n": 20,
+        "diameter_mm": 3,
+        "horizontal": {
+          "mean": 1.32,
+          "sd": 0.34
+        },
+        "vertical": {
+          "mean": 1.92,
+          "sd": 0.44
+        }
+      }
+    ],
+    "cautions": [
+      "表の一部だけを抽出。8 mmも実験に含む。",
+      "体長補正後の検定はこの生値の見かけの大小と別。確定した種順位表にはしない。"
+    ],
+    "original_alias": "M-GT-004",
+    "work_unit": "grasp_tail",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-011",
+    "q_ids": [
+      "Q06-03"
+    ],
+    "title": "尾椎比較の標本範囲と解析単位",
+    "source_ids": [
+      "S-B02-028"
+    ],
+    "study_group_ids": [
+      "SG-GT-008"
+    ],
+    "population": [
+      {
+        "source_id": "S-B02-028",
+        "taxa": [
+          "Brookesia therezieni",
+          "Rhampholeon spectrum",
+          "Chamaeleo namaquensis",
+          "Rieppeleon brevicaudatus",
+          "Bradypodion occidentale",
+          "Chamaeleo calyptratus",
+          "Furcifer pardalis",
+          "Kinyongia fischeri AH0133",
+          "Archaius tigris",
+          "Nadzikambia baylissi BOR21128",
+          "Trioceros melleri",
+          "Bradypodion pumilum",
+          "Calumma parsonii"
+        ],
+        "sex": "未確認",
+        "stage": "未確認",
+        "individual_n": "13種各1標本、外群Trapelus pallidus1。主比較はT.melleri/F.pardalis/K.fischeri除外",
+        "trial_n": "反復力試験なし。縮約形状比較7位置／標本",
+        "locality": "MNHN/PEM/Anthony Herrel標本、産地は未照合",
+        "wild_captive": "保存標本CT"
+      }
+    ],
+    "design": "13種各1標本から形状を抽出。外れ値・解像度により除外。",
+    "measurement": "尾椎位置を総尾椎数に対する%で揃え、26標識点を比較。",
+    "results": {
+      "initial_species_n": 13,
+      "removed_outlier": "Trioceros melleri",
+      "additional_exclusions": [
+        "Furcifer pardalis",
+        "Kinyongia fischeri AH0133"
+      ],
+      "relative_positions_percent": [
+        1,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "phylogenetic_MANOVA_overall_p": {
+        "position30": 0.009,
+        "position40": 0.042,
+        "position50": 0.034
+      }
+    },
+    "cautions": [
+      "総尾長の%ではなく尾椎数に基づく位置。本文にはtail lengthという揺れもあるためMethodsを優先。",
+      "独立標本数は椎骨の数ではなく種ごとの1個体。",
+      "BOR21128/AH0133の現行名対応は保留。"
+    ],
+    "original_alias": "M-GT-005",
+    "work_unit": "grasp_tail",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-012",
+    "q_ids": [
+      "Q06-03"
+    ],
+    "title": "尾筋モデルの付着と入力値",
+    "source_ids": [
+      "S-B02-029"
+    ],
+    "study_group_ids": [
+      "SG-GT-009"
+    ],
+    "population": [
+      {
+        "source_id": "S-B02-029",
+        "taxa": [
+          "Chamaeleo calyptratus"
+        ],
+        "sex": "雄",
+        "stage": "未記載",
+        "individual_n": "複数標本、総n未記載。筋線維長は2個体",
+        "trial_n": "6椎モデル4組合せ。筋ごとの線維12–43（平均27）は個体数ではない",
+        "locality": "標本産地未確認",
+        "wild_captive": "解剖・CTと計算モデル"
+      }
+    ],
+    "design": "6個の同形尾椎と基部／先端の筋配置を組合せ。",
+    "measurement": "形状に基づくモデル。生体力の測定なし。",
+    "results": {
+      "vertebrae_per_model": 6,
+      "model_configurations": 4,
+      "assumed_muscle_stress_N_per_cm2": 30,
+      "external_loads_N": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "muscle_increment_N": 0.1,
+      "joint_stiffness_Nmm_per_degree": [
+        3,
+        50
+      ],
+      "relative_segment_attachment_examples": [
+        {
+          "muscle": "ilio-caudalis pars dorsalis",
+          "proximal": "V1横突起の先端からV5の基部",
+          "distal": "V1横突起の先端からV3の基部"
+        },
+        {
+          "muscle": "transversospinalis",
+          "proximal": "V1神経棘から分岐してV4/V5へ",
+          "distal": "V1神経棘からV5神経棘基部へ"
+        },
+        {
+          "muscle": "longissimus",
+          "proximal": "V1前関節突起・血道弓からV5横突起基部へ",
+          "distal": "V1前関節突起・椎体腹側からV6椎体背側へ"
+        }
+      ],
+      "movement_interpretation": [
+        {
+          "muscle": "transversospinalis",
+          "direction": "背側"
+        },
+        {
+          "muscle": "longissimus片側",
+          "direction": "側方"
+        },
+        {
+          "muscle": "ilio-caudalis両部・infero-caudalis",
+          "direction": "腹側"
+        }
+      ]
+    },
+    "cautions": [
+      "V1等は各筋区間の相対番号で、尾全体の第1椎ではない。",
+      "筋を1群ずつ動かす仮定、断面積からの力推定、関節剛性の仮定。",
+      "要旨と本文の配置ラベル不一致はU-B02-017。"
+    ],
+    "original_alias": "M-GT-006",
+    "work_unit": "grasp_tail",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-013",
+    "q_ids": [
+      "Q06-03"
+    ],
+    "title": "隙間横断：本文記載と補足セルの算術を分離する",
+    "source_ids": [
+      "S-B02-030"
+    ],
+    "study_group_ids": [
+      "SG-GT-010"
+    ],
+    "population": [
+      {
+        "source_id": "S-B02-030",
+        "taxa": [
+          "Chamaeleo calyptratus"
+        ],
+        "sex": "雄5雌4",
+        "stage": "1歳以上、性成熟",
+        "individual_n": "9",
+        "trial_n": "本文成功327（木175/PVC13/紙やすり139）。失敗を含む総試行数不明。S2との合計差あり",
+        "locality": "パリ繁殖者由来、Ghent、2018-03～2019-05",
+        "wild_captive": "飼育実験"
+      }
+    ],
+    "design": "9成体の成功試行だけを集計。本文pp.33/36とSupplementary Table2 p44を照合。",
+    "measurement": "成功回数（回）と到達した設定倍率。失敗を含む成功率ではない。",
+    "results": {
+      "as_printed_main_text": {
+        "wood": {
+          "female": 75,
+          "male": 100,
+          "total": 175
+        },
+        "PVC": {
+          "female": 2,
+          "male": 11,
+          "total": 13
+        },
+        "sandpaper": {
+          "female": 64,
+          "male": 75,
+          "total": 139
+        },
+        "overall": 327
+      },
+      "as_printed_selected_supplement_cells": [
+        {
+          "material": "sandpaper",
+          "sex": "F",
+          "diameter_mm": 9,
+          "gap_sex_mean_shoulder_hip": 1.75,
+          "tail_used": 3,
+          "tail_not_used": 0,
+          "printed_tail_used_percent": 100
+        },
+        {
+          "material": "sandpaper",
+          "sex": "F",
+          "diameter_mm": 25,
+          "gap_sex_mean_shoulder_hip": 1.5,
+          "tail_used": 6,
+          "tail_not_used": 0,
+          "printed_tail_used_percent": 100
+        },
+        {
+          "material": "wood",
+          "sex": "F",
+          "diameter_mm": 9,
+          "gap_sex_mean_shoulder_hip": 1.5,
+          "tail_used": 10,
+          "tail_not_used": 0,
+          "printed_tail_used_percent": 100
+        },
+        {
+          "material": "sandpaper",
+          "sex": "M",
+          "diameter_mm": 25,
+          "gap_sex_mean_shoulder_hip": 1,
+          "tail_used": 8,
+          "tail_not_used": 5,
+          "printed_tail_used_percent": 80,
+          "printed_tail_not_used_percent": 20
+        }
+      ],
+      "independent_arithmetic_not_a_correction": {
+        "sandpaper_male_25mm_pairs": [
+          [
+            4,
+            6
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "sandpaper_male_9mm_pairs": [
+          [
+            2,
+            6
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "male_25mm_sum": 46,
+        "male_9mm_sum": 32,
+        "male_sandpaper_sum": 78,
+        "total_sandpaper_with_female64": 142,
+        "total_all_materials": 330,
+        "inconsistent_row_tail_used_percent": 61.53846153846154,
+        "inconsistent_row_tail_not_used_percent": 38.46153846153847
+      }
+    },
+    "cautions": [
+      "本文75と表セル加算78のどちらを正しいと断定しない。独立計算値は原著の訂正ではない。",
+      "表の雌の1.75倍成功と本文の距離説明が不一致。",
+      "本文の13 mm（雄1倍）は130 mmとの整合確認待ち。"
+    ],
+    "source_locations": [
+      "p.33 Methods",
+      "p.36 Results",
+      "Supplementary Table2 p44（PDF画像確認）"
+    ],
+    "data_ready": "行動模式図は可。性別成功率・成功数グラフは保留。",
+    "original_alias": "M-GT-007",
+    "work_unit": "grasp_tail",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-014",
+    "q_ids": [
+      "Q06-03"
+    ],
+    "title": "短い尾による歩行支持と長い尾の枝保持",
+    "source_ids": [
+      "S-B02-034",
+      "S-B02-035"
+    ],
+    "study_group_ids": [
+      "SG-GT-014",
+      "SG-GT-015"
+    ],
+    "population": [
+      {
+        "source_id": "S-B02-034",
+        "taxa": [
+          "Brookesia thieli",
+          "Brookesia superciliaris",
+          "Calumna tigris（本文表記・比較標本MNHN1989.2872）",
+          "Anolis carolinensis（外群）"
+        ],
+        "sex": "行動個体の性不明。CT B.thieli雌1",
+        "stage": "CT B.thieli成体、行動個体は不明",
+        "individual_n": "行動B.thieli7/B.superciliaris2。CT比較各1で行動との重複不明",
+        "trial_n": "歩行周期総数未記載",
+        "locality": "ペット流通由来、実験室",
+        "wild_captive": "飼育実験・保存CT"
+      },
+      {
+        "source_id": "S-B02-035",
+        "taxa": [
+          "Bradypodion pumilum"
+        ],
+        "sex": "形態Kogelberg雄22雌20／Stellenbosch雄27雌22",
+        "stage": "本文取得箇所で不明",
+        "individual_n": "形態91、枝利用71。各性能のnはTable1脚注で変動",
+        "trial_n": "径毎3セッション、60秒中3–4把握、最大値",
+        "locality": "南アフリカKogelberg／Stellenbosch、2008-11/2010-02",
+        "wild_captive": "野生採集後実験、放逐"
+      }
+    ],
+    "design": "前者は3D運動・支持範囲、後者は垂直引き離し力。",
+    "measurement": "支持多角形の面積比とNは異なる尺度。",
+    "results": {
+      "brookesia": {
+        "behavior_n": {
+          "thieli": 7,
+          "superciliaris": 2
+        },
+        "substrates": "平面、木棒12.40/3.84 mm、鉄線1.38 mm",
+        "finding": "尾先接触で支持範囲が約2倍という著者報告"
+      },
+      "pumilum": {
+        "diameters_mm": [
+          5,
+          10
+        ],
+        "finding": "尾長と力は多くの条件で相関するが、Kogelberg太径では非有意"
+      }
+    },
+    "cautions": [
+      "尾の長短を単一性能順位にしない。支持範囲は反力・転倒率・推進力そのものではない。"
+    ],
+    "original_alias": "M-GT-008",
+    "work_unit": "grasp_tail",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-015",
+    "q_ids": [
+      "Q06-03"
+    ],
+    "title": "尾長・成長の比較で基準を揃える",
+    "source_ids": [
+      "S-B02-031",
+      "S-B02-032"
+    ],
+    "study_group_ids": [
+      "SG-GT-011",
+      "SG-GT-012"
+    ],
+    "population": [
+      {
+        "source_id": "S-B02-031",
+        "taxa": [
+          "当時の56種（Appendix）。旧Bradypodion/Chamaeleo等を含む"
+        ],
+        "sex": "主に雄、一部雌",
+        "stage": "成体",
+        "individual_n": "56種、各1–2個体。全標本総数は今回集計せず",
+        "trial_n": "外部計測、反復力試験なし",
+        "locality": "博物館保存標本、複数地域",
+        "wild_captive": "保存標本"
+      },
+      {
+        "source_id": "S-B02-032",
+        "taxa": [
+          "Chamaeleo dilepis"
+        ],
+        "sex": "主要解析は雄26雌26幼体9",
+        "stage": "SVL32–161 mm、幼体は60 mm未満",
+        "individual_n": "調査81、標準化解析61、筋解剖8",
+        "trial_n": "外部寸法3反復／標本。縦断追跡ではない",
+        "locality": "タンザニア4地点・マラウイ3地点、1930/1948–49年採集",
+        "wild_captive": "博物館"
+      }
+    ],
+    "design": "種間外部形態比較と、1種の異なるサイズ標本系列を別扱い。",
+    "measurement": "尾長mm、SVL mm、尾椎数。",
+    "results": {
+      "bickel": {
+        "all_species_n": 56,
+        "tail_habitat_adjusted_p": 0.008,
+        "excluding_Brookesia_Rhampholeon_species_n": 43,
+        "p_after_exclusion": 0.55
+      },
+      "bergmann": {
+        "examined_n": 81,
+        "standardized_n": 61,
+        "sex_count": {
+          "male": 26,
+          "female": 26,
+          "juvenile": 9
+        },
+        "caudal_count": {
+          "min": 47,
+          "max": 61,
+          "mean": 54
+        },
+        "SVL_range_mm": [
+          32,
+          161
+        ],
+        "tail_length_regression": {
+          "coefficient": 0.659,
+          "SVL_exponent": 1.081,
+          "r_squared": 0.961
+        }
+      }
+    },
+    "cautions": [
+      "52尾椎に揃えた解析と47–61という観察範囲を混同しない。",
+      "全椎長を基準にした相対成長とSVL基準で成長型が変わる。"
+    ],
+    "original_alias": "M-GT-009",
+    "work_unit": "grasp_tail",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-016",
+    "q_ids": [
+      "Q06-03"
+    ],
+    "title": "尾先端の短期処置と保持力",
+    "source_ids": [
+      "S-B02-036"
+    ],
+    "study_group_ids": [
+      "SG-GT-016"
+    ],
+    "population": [
+      {
+        "source_id": "S-B02-036",
+        "taxa": [
+          "Bradypodion pumilum"
+        ],
+        "sex": "取得本文で明記なし",
+        "stage": "取得本文で明記なし",
+        "individual_n": "10",
+        "trial_n": "各状態・各径3セッション、60秒中3–4把握。独立nは10",
+        "locality": "南アフリカStellenbosch河畔",
+        "wild_captive": "野生採集後の室内実験"
+      }
+    ],
+    "design": "同一10個体の処置前・翌日の比較。径5/10 mm。",
+    "measurement": "平均±標準偏差、N。",
+    "results": [
+      {
+        "diameter_mm": 5,
+        "before": {
+          "mean": 1.6,
+          "sd": 0.78
+        },
+        "after": {
+          "mean": 1.23,
+          "sd": 0.2
+        },
+        "p": 0.26
+      },
+      {
+        "diameter_mm": 10,
+        "before": {
+          "mean": 1.76,
+          "sd": 0.83
+        },
+        "after": {
+          "mean": 1.46,
+          "sd": 0.56
+        },
+        "p": 0.72
+      }
+    ],
+    "cautions": [
+      "尾先端3–5 mm、約5–7%の範囲。",
+      "全尾の自切・再生・長期の生存や繁殖を評価していない。有意差なしを無影響としない。"
+    ],
+    "original_alias": "M-GT-010",
+    "work_unit": "grasp_tail",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-017",
+    "topic": "カスク・咬合・争いの比較",
+    "source_ids": [
+      "S-B02-040",
+      "S-B02-041",
+      "S-B02-042",
+      "S-B02-001"
+    ],
+    "rows": [
+      {
+        "study": "S-B02-040",
+        "individuals": 105,
+        "sex": "58雄47雌",
+        "replication": "咬合5回/個体の最大",
+        "response": "実測咬合N",
+        "finding": "補正カスク高の関係は支持されず"
+      },
+      {
+        "study": "S-B02-042",
+        "individuals": 36,
+        "sex": "雄",
+        "replication": "107争い・個体再使用",
+        "response": "争い勝敗",
+        "finding": "相対カスク高が勝敗と関連"
+      },
+      {
+        "study": "S-B02-041",
+        "individuals": 155,
+        "sex": "79雄76雌",
+        "response": "実測咬合N",
+        "finding": "絶対値と相対値、性/環境型で結果が違う"
+      },
+      {
+        "study": "S-B02-001",
+        "individuals": 2,
+        "sex": "1雄1雌",
+        "response": "推定咬合N・無次元MA",
+        "finding": "カスク差はあるが母集団性差の検定ではない"
+      }
+    ],
+    "interpretation": "応答・サイズ補正・対象が違う。結論の単純な多数決や因果連結をしない。",
+    "limitations": [
+      "地域・由来・力測定/推定法が異なる"
+    ],
+    "original_alias": "M-OG-001",
+    "work_unit": "ornament_growth",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-018",
+    "topic": "鼻突起の組織と分類",
+    "source_ids": [
+      "S-B02-048",
+      "S-B02-049",
+      "S-B02-058"
+    ],
+    "rows": [
+      {
+        "taxon": "Furcifer monoceras/rhinoceratus/voeltzkowi/labordi",
+        "evidence": "CT",
+        "structure": "上顎骨由来の骨性支持",
+        "n": "CT対象列挙9、比較ごとに異なる"
+      },
+      {
+        "taxon": "Calumma nasutum group",
+        "evidence": "分類原著の外形記載",
+        "structure": "主に皮膚からなる柔軟な葉状突起",
+        "n": "本担当で個体別総数は統合しない"
+      },
+      {
+        "taxon": "Calumma crypticum",
+        "evidence": "CT＋組織切片",
+        "structure": "頭骨由来小突起＋20–25 μm表皮",
+        "n": "組織1個体/279切片"
+      }
+    ],
+    "interpretation": "鼻先の名称、頭部小突起、背部の鱗は同一形質にまとめない。",
+    "limitations": [
+      "柔らかい外見から内部の骨がないと即断しない",
+      "全種を組織学的に検証したわけではない"
+    ],
+    "original_alias": "M-OG-002",
+    "work_unit": "ornament_growth",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-019",
+    "topic": "長さの定義",
+    "source_ids": [
+      "S-B02-044",
+      "S-B02-045",
+      "S-B02-048",
+      "S-B02-050"
+    ],
+    "rows": [
+      {
+        "source": "S-B02-048",
+        "SVL": "鼻突起除外の吻端→総排泄孔",
+        "tail": "TaL、総排泄孔→尾先",
+        "total": "TL=SVL+TaL"
+      },
+      {
+        "source": "S-B02-050",
+        "SVL": "吻端→総排泄孔前縁",
+        "tail": "TL、尾先→総排泄孔後縁",
+        "total": "ToL、吻端→尾先"
+      },
+      {
+        "source": "S-B02-044",
+        "HL": "吻端→顎関節",
+        "SVL": "困難のため測定しない"
+      },
+      {
+        "source": "S-B02-045",
+        "HL": "吻端→カスク背側先端",
+        "SVL": "伸展、吻端→総排泄孔、器具切替150 mm"
+      }
+    ],
+    "interpretation": "数値はラベルでなくランドマークごとに統合する。",
+    "limitations": [
+      "尾の姿勢や曲線経路の記載は十分でない"
+    ],
+    "original_alias": "M-OG-003",
+    "work_unit": "ornament_growth",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-020",
+    "topic": "Brookesia nana模式標本の測定",
+    "source_ids": [
+      "S-B02-047"
+    ],
+    "rows": [
+      {
+        "sex": "雄",
+        "specimen": "ZSM1660/2012 (FGZC3788)",
+        "SVL_mm": 13.5,
+        "tail_mm": 8.1,
+        "total_mm": 21.6,
+        "ratio_table_calculated": 0.6,
+        "ratio_prose": 0.51
+      },
+      {
+        "sex": "雌",
+        "specimen": "UADBA-R/FGZC3752",
+        "SVL_mm": 19.2,
+        "tail_mm": 9.7,
+        "total_mm": 28.9,
+        "ratio_table_calculated": 0.5052083333333334,
+        "ratio_prose": 0.6
+      }
+    ],
+    "interpretation": "表の生値を保持し、本文比の不一致を明記する。",
+    "limitations": [
+      "各1個体、保存標本",
+      "比の原因や訂正は未確認"
+    ],
+    "original_alias": "M-OG-004",
+    "work_unit": "ornament_growth",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-021",
+    "topic": "成長研究の標本単位",
+    "source_ids": [
+      "S-B02-044",
+      "S-B02-054",
+      "S-B02-055",
+      "S-B02-056",
+      "S-B02-061"
+    ],
+    "rows": [
+      {
+        "source": "S-B02-044",
+        "unit": "個体縦断",
+        "n": "開始40・主要解析33",
+        "age": "孵化時期が既知に近い飼育個体",
+        "measurement": "頭・四肢、SVL不使用"
+      },
+      {
+        "source": "S-B02-054",
+        "unit": "死後骨格横断",
+        "n": "科内46・22種",
+        "age": "多くは正確な年齢不明",
+        "measurement": "成長軟骨"
+      },
+      {
+        "source": "S-B02-055",
+        "unit": "標識再捕獲＋年齢モデル",
+        "n": "1081個体/1549観察",
+        "age": "年齢階級",
+        "measurement": "日付・複数寸法・性"
+      },
+      {
+        "source": "S-B02-056",
+        "unit": "再捕獲幼体",
+        "n": "成長雄13雌12",
+        "age": "野外段階推定",
+        "measurement": "SVL増分/日"
+      },
+      {
+        "source": "S-B02-061",
+        "unit": "飼育反復",
+        "n": 48,
+        "age": "野外新生と飼育出生、亜成体まで",
+        "measurement": "写真寸法と質量"
+      }
+    ],
+    "interpretation": "成熟、サイズ、伸長可能性、速度、年齢推定は互いの代用品にしない。",
+    "limitations": [
+      "数字を一つの共通成長曲線へ足せない"
+    ],
+    "original_alias": "M-OG-005",
+    "work_unit": "ornament_growth",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-022",
+    "topic": "Frýdlová2019カメレオン科再集計",
+    "source_ids": [
+      "S-B02-054"
+    ],
+    "rows": [
+      {
+        "table_state": "+",
+        "individual_n": 40
+      },
+      {
+        "table_state": "±",
+        "individual_n": 2
+      },
+      {
+        "table_state": "−",
+        "individual_n": 4
+      }
+    ],
+    "interpretation": "Table1の46行を再集計。Methods Statistical analysesで+と残存±をpresentへまとめると明記されるため、本文42と整合する。",
+    "limitations": [
+      "40/46等を科全体の割合としない",
+      "150/151とC.parsoniiの状態・性の表現は確認待ち",
+      "F.oustaleti欠失例には代謝性骨疾患の併記"
+    ],
+    "original_alias": "M-OG-006",
+    "work_unit": "ornament_growth",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-023",
+    "q_ids": [
+      "Q06-01",
+      "Q06-05"
+    ],
+    "source_ids": [
+      "S-B02-062",
+      "S-B02-066"
+    ],
+    "question": "視神経研究は互いに同じものを測るか",
+    "comparison": "2025年は保存標本内の神経全体の経路、2001年は切片内の微細線維。種・個体・位置・尺度が異なる",
+    "comparability": "両方を神経の構造として紹介できるが、同じ長さ・弾性・線維数の追試ではない",
+    "limitations": "画像・分母・採取位置の未解決を解消してから数値を比較",
+    "original_alias": "M-RT-001",
+    "work_unit": "root",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-024",
+    "q_ids": [
+      "Q06-01"
+    ],
+    "source_ids": [
+      "S-B02-062",
+      "S-B02-001"
+    ],
+    "question": "epipterygoidがないという説明を科全体へ採用できるか",
+    "comparison": "2025視神経原著の喪失前提と2025初出頭部解剖原著の存在同定が相違",
+    "comparability": "同一の骨の同定と標本を再照合する必要がある",
+    "limitations": "観察の新旧だけで同定の正否を決めない",
+    "original_alias": "M-RT-002",
+    "work_unit": "root",
+    "review_status": "初稿。独立レビュー前"
+  },
+  {
+    "id": "M-B02-025",
+    "q_ids": [
+      "Q06-01",
+      "Q06-05"
+    ],
+    "source_ids": [
+      "S-B02-064",
+      "S-B02-065",
+      "S-B02-001"
+    ],
+    "question": "見えない構造は存在しないか",
+    "comparison": "GFAP免疫陰性、HNK1の非特異性、CTで同定できない嗅球を区別",
+    "comparability": "観察法の検出範囲を記録するという方法上の共通点",
+    "limitations": "どの方法も単独で神経全体の有無・系譜・機能を確定しない",
+    "original_alias": "M-RT-003",
+    "work_unit": "root",
+    "review_status": "初稿。独立レビュー前"
+  }
+]
