@@ -1,0 +1,71 @@
+{
+  "recorded_at_utc": "2026-11-21T20:15:55Z",
+  "recorded_at_jst": "2026-11-22T05:15:55+09:00",
+  "base_commit": "6dcf4125033b68b701e249ffefe08ce70841f27a",
+  "scope": "新規追補と管理修正版の独立再確認後。コミット前の作業領域を既存CIと同じ読み取り専用コマンドで検査。",
+  "local_checks": [
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "tests": 50,
+      "result": "success",
+      "log": "reviews/local-unittest.md"
+    },
+    {
+      "command": "python scripts/validate_research.py",
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 113,
+      "json_files_at_run": 1317,
+      "stdout": "pass_with_limits: errors=0, warnings=113, JSON=1317\n対象とした機械検査で阻害エラーがないこと。研究完了・科学的正しさ・外部URL到達を意味しません。\n",
+      "result": "pass_with_limits"
+    },
+    {
+      "command": "python research/batches/B07/followups/2026-11-22-table-image-check/check_calculations.py",
+      "exit_code": 0,
+      "species_row_sum": 847,
+      "sex_rows_sum": 883,
+      "monthly_difference": [
+        0,
+        8,
+        18,
+        10,
+        0,
+        0
+      ],
+      "actual_analysis_denominator": null
+    }
+  ],
+  "auxiliary_format_check": {
+    "command": "git diff --cached --check",
+    "exit_code": 2,
+    "stdout": "research/batches/B07/followups/2026-11-22-table-image-check/README.md:14: new blank line at EOF.\nresearch/batches/B07/followups/2026-11-22-table-image-check/check_calculations.py:17: new blank line at EOF.\nresearch/batches/B07/followups/2026-11-22-table-image-check/drafts/v0.1-initial/README.md:14: new blank line at EOF.\nresearch/batches/B07/followups/2026-11-22-table-image-check/drafts/v0.1-initial/check_calculations.py:17: new blank line at EOF.\nresearch/batches/B07/followups/2026-11-22-table-image-check/drafts/v0.1-initial/records.json:231: new blank line at EOF.\nresearch/batches/B07/followups/2026-11-22-table-image-check/drafts/v0.2-revised/README.md:14: new blank line at EOF.\nresearch/batches/B07/followups/2026-11-22-table-image-check/drafts/v0.2-revised/check_calculations.py:17: new blank line at EOF.\n",
+    "classification": "末尾の空行7件のみ。固定初稿・修正版5件と、それと一致する現行2件。本文・JSON解釈・計算には影響しない。",
+    "decision": "固定記録を空行の除去だけで変更しない。必須CIの2コマンドは成功。補助確認の非0終了も履歴に残す。"
+  },
+  "earlier_output_path_attempt": {
+    "command": "python scripts/validate_research.py --output docs/research/audits/2026-11-22/post37-reconciliation/reviews/local-structural-validation.json",
+    "result": "validator_configuration: 方針に未登録のリポジトリ内出力先を拒否。ファイルは作成されず、既存証拠も変更されなかった。",
+    "resolution": "方針を広げず、既存CIと同じ標準の読み取り専用実行へ戻した。上記結果を本自己記録へ要約。"
+  },
+  "recount": "proposal-recount-final-v2.json",
+  "independent_management_recheck": "reviews/final-integration-recheck.json",
+  "independent_integrated_book_recheck": "research/batches/B19/followups/2026-11-22-integrated-book/reviews/independent-b10-recheck.json",
+  "preserved_existing_research": {
+    "files": 1878,
+    "changed_or_deleted": 0,
+    "evidence": "existing-research-preservation.json"
+  },
+  "publication_content_check": "reviews/publication-preflight.md",
+  "current_review_state": "限定した管理・参照・計数と各追補の再確認を終了。提出後のAPI実結果はsubmission.jsonへ記録する。",
+  "scientific_questions_accepted": 0,
+  "whole_chapters_accepted": 0,
+  "human_peer_review": false,
+  "full_original_read_count": null,
+  "independent_study_count": null,
+  "notes": [
+    "この自己記録はvalidatorが生成する指定出力報告ではなく、実行ログと独立確認の範囲をまとめた提出記録。",
+    "補助書式警告と科学的未解決事項を必須CIの成功へ隠さない。",
+    "GitHub Actionsの成功はローカル検査から推定しない。提出後に実際の結果を取得する。"
+  ]
+}

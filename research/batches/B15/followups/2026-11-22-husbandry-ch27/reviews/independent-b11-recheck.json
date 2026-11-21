@@ -1,0 +1,52 @@
+{
+  "recheck_id": "RECHECK-B15-B11-20261122-v02",
+  "reviewer_agent": "/root/b11_history",
+  "author_agent": "/root/b15_ch27",
+  "date": "2026-11-22",
+  "timezone": "Asia/Tokyo",
+  "reviewed_version": "drafts/v0.2-revised",
+  "reviewed_manuscript_sha256": "f1349135804f13a6e2455d8d8689e523c38c2c96a8f6ae53396ae2827019171b",
+  "previous_review": "reviews/independent-b11-review.json",
+  "author_response": "reviews/author-response.json",
+  "scope": "先行レビューの3指摘と、それによって変わった2段落・段落項目を再確認。既に確認した原資料の範囲を広げたものではない。",
+  "verdict": "3指摘の修正を確認。今回確認した根拠の範囲で限定稿として採用可能。章全体の科学的受入は未完了。",
+  "resolutions": [
+    {
+      "finding_id": "R-B15-B11-001",
+      "status": "修正を確認",
+      "evidence": "全28段落のtext_sha256とsha256が同値で、実際のtextのSHA-256とも一致した。"
+    },
+    {
+      "finding_id": "R-B15-B11-002",
+      "status": "修正を確認",
+      "evidence": "P022に18施設・山地性3種除外を追加。学位論文p.57の施設別分母、p.70 Fig.12の範囲と一致し、因果関係を断定しない留保も保持。"
+    },
+    {
+      "finding_id": "R-B15-B11-003",
+      "status": "修正を確認",
+      "evidence": "P025が推定で約16か月となり、Eckhardt2017p.2のpresumed lifespanと対応。野外と飼育を分ける説明も保持。"
+    }
+  ],
+  "verification": {
+    "initial_manifest_files": 22,
+    "initial_manifest_intact": true,
+    "revised_manifest_files": 24,
+    "revised_manifest_intact": true,
+    "paragraphs": 28,
+    "body_characters_excluding_whitespace": 5244,
+    "changed_paragraphs": [
+      "CH27-P022",
+      "CH27-P025"
+    ],
+    "all_text_hashes_match": true
+  },
+  "remaining_limits": [
+    "Baines2016の今回の原文再確認は502で未達。既存読解の継承。",
+    "Ferguson2021原誌図表画像と元個票、Hoby補足、学位論文と2024原誌の全同一性は未確認。",
+    "人の専門家による査読や研究データの再解析はしていない。"
+  ],
+  "whole_chapter_accepted": false,
+  "human_peer_review": false,
+  "new_independent_studies_added": 0,
+  "manuscript_modified_by_reviewer": false
+}

@@ -1,0 +1,71 @@
+{
+  "checked_at": "2026-11-22",
+  "version": "v0.4-independent-review-revisions",
+  "verifier": "作成担当AIの機械的自己点検。科学内容の独立レビューとは別。",
+  "scope": "現行追加30段落と置換2段落、固定稿・既存入力の不変、票の参照",
+  "mechanical_checks": {
+    "unique_current_paragraph_ids": true,
+    "unique_new_record_ids": true,
+    "source_and_claim_resolution": true,
+    "paragraphs_in_markdown": true,
+    "text_sha256": true,
+    "body_character_counts": true,
+    "fixed_30_selection": true,
+    "existing_paragraph_collision_absent": true,
+    "replacement_targets_exist": true,
+    "fixed_input_hashes_unchanged": true,
+    "third_party_pdf_image_data_absent": true
+  },
+  "counts": {
+    "selected_species_unchanged": 30,
+    "new_profile_species": 14,
+    "previous_manuscript_species": 6,
+    "combined_manuscript_species": 20,
+    "remaining_species": 10,
+    "combined_genera": 12,
+    "new_sources": 1,
+    "additional_readings": 15,
+    "new_claims": 34,
+    "new_searches": 12,
+    "new_unresolved": 4,
+    "new_book_paragraphs": 30,
+    "new_book_body_characters_excluding_whitespace": 5520,
+    "replacement_paragraphs": 2,
+    "replacement_body_characters_excluding_whitespace": 470,
+    "all_current_paragraph_records_including_replacements": 32,
+    "all_current_text_characters_including_replacements": 5990
+  },
+  "fixed_drafts": [
+    {
+      "manifest": "drafts/manifest.json",
+      "sha256": "ba278c688f011693b02bd900d849eeb201f5ffa4643cb689316acd4cb66a63a5",
+      "files": 14,
+      "all_match": true
+    },
+    {
+      "manifest": "drafts/nadzikambia-addendum-manifest.json",
+      "sha256": "01d61ad3058ece2ffdd55a41145fd391607abad951eeaf90c6407580afb06921",
+      "files": 5,
+      "all_match": true
+    }
+  ],
+  "fixed_input_files_checked": 115,
+  "errors": [],
+  "passed": true,
+  "scientific_independent_review": {
+    "initial_review_completed": true,
+    "nadzikambia_addendum_completed": true,
+    "revision_recheck_completed": false,
+    "review_paths": [
+      "reviews/independent-b15-review.json",
+      "reviews/independent-b15-nadzikambia-review.json"
+    ],
+    "human_peer_review": false,
+    "whole_chapter_scientific_acceptance": false
+  },
+  "limitations": [
+    "機械的整合は科学内容の正しさを証明しない。",
+    "資料ごとの閲読範囲は独立レビューを参照。全原著通読・元データ再解析・原標本再測定は未実施。",
+    "初回自己点検が比較メモの形式不一致を検出できなかった履歴は初稿固定verificationとreview-responseに残す。"
+  ]
+}

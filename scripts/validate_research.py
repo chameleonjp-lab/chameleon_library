@@ -101,7 +101,9 @@ def markdown_links(text):
         inside = text[start:cursor - 1].strip()
         target = inside[1:inside.find(">")] if inside.startswith("<") and ">" in inside else re.split(r"\s+[\"']", inside, 1)[0]
         yield target, text.count("\n", 0, match.start()) + 1
-    for match in re.finditer(r"^\s{0,3}\[[^\]\n]+\]:\s*(<[^>]+>|\S+)", text, re.MULTILINE):
+    # A footnote definition contains prose, not a reference-link destination.
+    # Inline links inside that prose have already been handled above.
+    for match in re.finditer(r"^\s{0,3}\[(?!\^)[^\]\n]+\]:\s*(<[^>]+>|\S+)", text, re.MULTILINE):
         yield match.group(1).strip("<>"), text.count("\n", 0, match.start()) + 1
 
 
@@ -338,6 +340,46 @@ class Validator:
             if declared != expected:
                 self.issue("error", "next_id_mismatch", path, "次のIDが、この版までの最大番号の次ではありません。", field=field, prefix=prefix, declared=declared, expected=expected)
 
+    def ordered_followups(self, folder):
+        """Honor declared predecessors without rewriting earlier snapshots.
+
+        Folder names retain their original role as a stable fallback, not as
+        evidence that one same-day research pass preceded another.
+        """
+        paths = [file.relative_to(self.root).as_posix()
+                 for file in sorted(folder.glob("followups/**/records.json"))
+                 if not self.historical_reason(file.relative_to(self.root).as_posix())]
+        current = set(paths)
+        ordered, completed, active = [], set(), set()
+
+        def visit(path):
+            if path in completed:
+                return
+            if path in active:
+                self.issue("error", "cyclic_followup_dependency", path,
+                           "追補の依存関係が循環しています。元記録を確認してください。")
+                return
+            active.add(path)
+            content = self.documents.get(path)
+            dependencies = content.get("depends_on_followups", []) if isinstance(content, dict) else []
+            if not isinstance(dependencies, list) or any(not isinstance(p, str) for p in dependencies):
+                self.issue("error", "invalid_followup_dependencies", path,
+                           "追補の依存先はリポジトリ相対パスの配列で指定してください。")
+                dependencies = []
+            for dependency in dependencies:
+                if dependency not in current:
+                    self.issue("error", "missing_followup_dependency", path,
+                               "同じ調査単位の現行追補に依存先がありません。", dependency=dependency)
+                else:
+                    visit(dependency)
+            active.remove(path)
+            completed.add(path)
+            ordered.append(path)
+
+        for path in paths:
+            visit(path)
+        return ordered
+
     def collect_records(self):
         root = self.root / "research/batches"
         if not root.is_dir():
@@ -367,10 +409,7 @@ class Validator:
             if baseline and state_path in self.documents:
                 self.check_declared_state(state_path, self.documents[state_path], baseline, own_ids, batch)
             followups = []
-            for file in sorted(folder.glob("followups/**/records.json")):
-                path = file.relative_to(self.root).as_posix()
-                if self.historical_reason(path):
-                    continue
+            for path in self.ordered_followups(folder):
                 content = self.documents.get(path)
                 if not isinstance(content, dict):
                     self.issue("error", "invalid_followup_shape", path, "追加調査は定義した項目を持つオブジェクトで保存してください。")

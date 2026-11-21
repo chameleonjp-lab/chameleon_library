@@ -1,0 +1,139 @@
+{
+  "snapshot": "v0.1-management-initial",
+  "frozen_at_jst": "2026-11-22T05:07:12.324867+09:00",
+  "author": "root",
+  "purpose": "最新の管理資料・集計・検査コードを組み合わせた提出前初稿。変更前の開始再集計・出自照合v1〜v3・既存レビューは別途固定ファイルとして保持。",
+  "scope": "自作の本文/JSON/コードのみ。第三者資料の全文・画像・元データを含めない。",
+  "scientific_acceptance": false,
+  "zip_path": "docs/research/audits/2026-11-22/post37-reconciliation/drafts/v0.1-management-initial.zip",
+  "zip_sha256": "13fa5f9f3aca23a4c9dd1098cb3c30dab3398b2ab583ef9a161ac9df72127698",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2382,
+      "sha256": "1e0ed6d8162eaddd3664d37dd1c315ba67859cf7f5e24d235cecbb9d850ca923"
+    },
+    {
+      "path": "docs/research/README.md",
+      "bytes": 1651,
+      "sha256": "a0b116cb28a70820e965999c52ed43687f166c13695453115bb307e3703ded6f"
+    },
+    {
+      "path": "docs/research/00-research-plan.md",
+      "bytes": 25896,
+      "sha256": "c3e67cdc1306e8269be820663bb4aeadcbef99ea54444c91d62929955e749fa1"
+    },
+    {
+      "path": "docs/research/07-progress.md",
+      "bytes": 5490,
+      "sha256": "9c3aad761ab3eb0e326cd9ab63e2576632f86a71b36e17d3acc90adcce65ac79"
+    },
+    {
+      "path": "docs/research/08-next-actions.md",
+      "bytes": 6470,
+      "sha256": "03ccbea7c4450a0409f7af1a7e648d4193d27e36082b202e9a3c2dcffa29aa0a"
+    },
+    {
+      "path": "docs/research/09-chapter-acceptance.md",
+      "bytes": 4354,
+      "sha256": "507ba9a2e90fea4ae20d16c341f9e462e6184b15d218fac81c4356d519c9e4c9"
+    },
+    {
+      "path": "docs/research/question-register.json",
+      "bytes": 274071,
+      "sha256": "110e106aa9490e03e5f2f726eab6460175486b6bdf70056b56c76127897d7804"
+    },
+    {
+      "path": "docs/research/chapter-register.json",
+      "bytes": 32406,
+      "sha256": "d5c1910490c460da80909bc7b4ceb4703610043905c54431ade550318fdc8672"
+    },
+    {
+      "path": "docs/research/progress.json",
+      "bytes": 116729,
+      "sha256": "374bf308407f7b61f186b79853ee4ac21a7ce32afbbe6f3b8fedbe14b9472d4e"
+    },
+    {
+      "path": "docs/research/current-manuscript-additions.json",
+      "bytes": 2406,
+      "sha256": "8a2b563a7fce4478ad6e65f2d07c6331cd8b727a58bee2eb40f46aa2cad64955"
+    },
+    {
+      "path": "scripts/recount_post37.py",
+      "bytes": 19050,
+      "sha256": "401c3d1e8bd1eb1763149078523b15386595b6a4e13029495a5f2a1c2b1145d1"
+    },
+    {
+      "path": "scripts/reconcile_post37_management.py",
+      "bytes": 13558,
+      "sha256": "1f287b8ae58ee540e18f7c6b78145d5966a5f8ddeabbb6d769f3ca64bbcf687a"
+    },
+    {
+      "path": "scripts/check_source_origins.py",
+      "bytes": 7526,
+      "sha256": "5c9b0ee6d6ca9f45633854956ff4f8089870b6a2148595c4d132d8cd5ebf9ce0"
+    },
+    {
+      "path": "scripts/validate_research.py",
+      "bytes": 62849,
+      "sha256": "6a78346811ed307f3a454d270e822406add6e30bc07cca6950875ccd10e05467"
+    },
+    {
+      "path": "tests/test_post37_recount.py",
+      "bytes": 5216,
+      "sha256": "ec34c8ff4f199b65465c9a5ebb6e2a3f68f2a147b972b3f5ab3e51015fc4988f"
+    },
+    {
+      "path": "tests/test_validate_research.py",
+      "bytes": 33840,
+      "sha256": "344cc759498eb4b47c56de5c4f0e6b3c35236bd6289da8af1b600f4d1e1ae161"
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/post37-reconciliation/report.md",
+      "bytes": 6979,
+      "sha256": "1d3fdd1bcc70f5911c3ada29bcc6c6d484f7cf7276d2e289fe2e66b01b538f0f"
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/post37-reconciliation/source-origins.md",
+      "bytes": 4192,
+      "sha256": "4eebec5d3f6eb16c7f5051176b7d549b026f81b996fdd253f0bb3ff21ce9dcab"
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/post37-reconciliation/all-batch-triage.json",
+      "bytes": 24001,
+      "sha256": "e37a228ee326222cd79af2b3bbb68bc3e8c44da1a9192400a60cccb4bb00eca4"
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/post37-reconciliation/all-batch-triage.md",
+      "bytes": 6477,
+      "sha256": "4b09d10a6504bb35439efed670cc19cdd394b374d8299acec2cad54b26087775"
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/post37-reconciliation/proposal-recount-final.json",
+      "bytes": 1912506,
+      "sha256": "0f0b3b116120bfc172239d178a9b14489d93f50e330d4ac468efce7114e54652"
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/post37-reconciliation/start-interpretation-corrections.json",
+      "bytes": 607,
+      "sha256": "a46f3e16e1e93391f76875380f15a6f1d3ab7c9ff345f40fb6dd5fcd918d3082"
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/post37-reconciliation/source-origin-scope-check.json",
+      "bytes": 346,
+      "sha256": "f979e12bf5b7f2734d9bec036627e60bab5bd7a0083b2135678b9a5edd747d2a"
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/post37-reconciliation/existing-research-preservation.json",
+      "bytes": 365,
+      "sha256": "ae72ad592837905228f696531e5400834c689fc91952cafd6b253f8a2b14ae88"
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/post37-reconciliation/reviews/author-response.json",
+      "bytes": 2746,
+      "sha256": "7b278ce1d1f15692410cafd0a06dc751a3a9e62390baafa65d67c37e3059910f"
+    }
+  ],
+  "file_count": 25,
+  "review_status": "別担当AIのレビュー前。検査方針の承認ハッシュはレビュー後に更新する。"
+}

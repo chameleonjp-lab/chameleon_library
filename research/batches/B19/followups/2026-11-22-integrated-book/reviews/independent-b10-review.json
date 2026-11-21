@@ -1,0 +1,167 @@
+{
+  "review_id": "REV-B19-B10-20261122-v01",
+  "date": "2026-11-22",
+  "reviewer": "/root/b10_species",
+  "integration_author": "/root/b11_history",
+  "independence": "統合作業とは別の担当が固定ZIPを読み、統合スクリプトを呼ばずに元本文・選択・段落・索引を照合した。B10本文の作成者でもあるため、B10科学内容の独立原著確認はB15レビューに依拠し、自分の統合点検を新たな科学的独立検証に数えない。",
+  "reviewed_version": "drafts/v0.1-initial.zip",
+  "manifest_sha256": "1a9626178914f4e4bad519dd654161055ecdce7080ddaee10ff81b68a916bb90",
+  "archive_sha256": "bb8a37966e7aa748caa772a2858dd1489976531afa61af3d8e9e9e8bea62fb35",
+  "fixed_files_checked": 24,
+  "fixed_members_hash_match": true,
+  "input_files_checked": 112,
+  "input_hashes_matched_at_initial_check": true,
+  "post_check_input_update": "初回照合後にB10 v0.5の状態表示が同期された。科学本文とC票の事実は不変。修正後統合稿の再同期・再固定を確認する必要がある。",
+  "verdict": "255段落の本文文字列・順序・置換・計数と固定241種を支持する。3件のメタデータ修正後に再確認する。",
+  "findings": [
+    {
+      "id": "B19-B10-001",
+      "severity": "low",
+      "origin": "独立点検で検出。元CH27担当へ通知済み。",
+      "kind": "冒頭文字列の同期漏れ",
+      "files": [
+        "paragraph-map.json",
+        "research/batches/B15/followups/2026-11-22-husbandry-ch27/paragraph-map.json"
+      ],
+      "paragraph_id": "CH27-P025",
+      "finding": "textは「同論文には、推定で約16か月…」だが、openingは修正前の「同論文には、約16か月…」を保持する。本文、SHA、文字数は正しく、本文改変はない。",
+      "requested_change": "元担当またはrootが現行元mapのopeningを本文冒頭へ同期し、B19へ再取り込みする。固定稿は変更しない。",
+      "body_change_required": false,
+      "status": "修正要求"
+    },
+    {
+      "id": "B19-B10-002",
+      "severity": "low",
+      "origin": "統合担当の申告を起点に独立に具体例を確認。",
+      "kind": "継承した相対参照の基準",
+      "files": [
+        "paragraph-map.json"
+      ],
+      "paragraph_id": "CH21-P001",
+      "finding": "independent_review_record=reviews/independent-root-recheck.jsonは元B11追補の親を基準とする。統合mapの場所を基準に読むと異なる場所を指す。selected_paragraph_map_pathからは辿れるが、継承メタデータの基準が明示されていない。",
+      "requested_change": "元mapの親をinherited_metadata_base_pathなどで全段落へ明示するか、継承相対参照をrepo基準に正規化し、元値を保存する。",
+      "body_change_required": false,
+      "status": "修正要求"
+    },
+    {
+      "id": "B19-B10-003",
+      "severity": "low",
+      "origin": "統合担当の申告と独立に確認した初稿manuscript-stateの表示。",
+      "kind": "過去レビューと今回の統合レビューの範囲",
+      "files": [
+        "manuscript-state.json"
+      ],
+      "chapter_ids": [
+        "CH07",
+        "CH08",
+        "CH09",
+        "CH10",
+        "CH20",
+        "CH25",
+        "CH26",
+        "CH30"
+      ],
+      "finding": "8章のsource_review_statusは開始mainの旧稿から継承され、CH20等では「統合段落…独立AI確認・修正後再確認済み」と記す。現在の統合確認は別途未了と明記されており科学的受入を誤ってtrueにはしていないが、単独の章行だけ読むと今回255段落全体の確認と取り違える余地がある。",
+      "requested_change": "旧範囲をinherited_base_review_statusへ分け、現行の統合確認状態・対象版・レビューを別欄に明示する。",
+      "body_change_required": false,
+      "status": "修正要求"
+    }
+  ],
+  "counts": {
+    "paragraphs": 255,
+    "body_chars": 51232,
+    "written_chapters": 11,
+    "unwritten_chapters": 19,
+    "chapters": {
+      "CH07": {
+        "paragraphs": 15,
+        "body_chars": 3084
+      },
+      "CH08": {
+        "paragraphs": 15,
+        "body_chars": 2812
+      },
+      "CH09": {
+        "paragraphs": 13,
+        "body_chars": 2958
+      },
+      "CH10": {
+        "paragraphs": 13,
+        "body_chars": 2392
+      },
+      "CH20": {
+        "paragraphs": 60,
+        "body_chars": 11368
+      },
+      "CH21": {
+        "paragraphs": 23,
+        "body_chars": 4655
+      },
+      "CH22": {
+        "paragraphs": 24,
+        "body_chars": 5027
+      },
+      "CH25": {
+        "paragraphs": 28,
+        "body_chars": 5909
+      },
+      "CH26": {
+        "paragraphs": 28,
+        "body_chars": 6318
+      },
+      "CH27": {
+        "paragraphs": 28,
+        "body_chars": 5244
+      },
+      "CH30": {
+        "paragraphs": 8,
+        "body_chars": 1465
+      }
+    },
+    "bibliography_entries": 126,
+    "same_doi_groups": 12,
+    "species": 241,
+    "genera": 12,
+    "figure_plan_entries": 113,
+    "index_entries": 92,
+    "timeline_entries": 30
+  },
+  "replacement_checks": [
+    {
+      "old": "P-CH20-T0162-001",
+      "new": "P-CH20-T0162-006",
+      "expected_chapter_position": 10,
+      "actual_chapter_position": 10,
+      "old_absent": true,
+      "new_count": 1
+    },
+    {
+      "old": "P-CH20-T0162-003",
+      "new": "P-CH20-T0162-007",
+      "expected_chapter_position": 12,
+      "actual_chapter_position": 12,
+      "old_absent": true,
+      "new_count": 1
+    }
+  ],
+  "verified": [
+    "24固定ファイルのZIPメンバー集合・バイト数・SHA256。",
+    "255の元段落ID・本文文字列・SHA256・空白除去字数。元稿内と統合稿内に各本文が1回存在する。",
+    "元mapの直接claim_ids/source_ids不変。旧8章と明示5segmentから独立に順序を組み直し、旧2段落をその位置で新2段落へ置換した結果と一致。",
+    "旧001/003は現行mapに無く、新006/007は各1回。置換だけによる純増は80字、段落純増0。",
+    "本文直接126資料とbibliographyのID集合・段落逆参照一致。同一DOIの12組を独立研究数として加算していない。",
+    "B00の241行は元の全項目を同値で保持。T番号・学名・命名者・和名・暫定分布を新しく推測していない。12属を再計数した。",
+    "種索引・索引候補の段落参照が現行IDに解決。255脚注定義があり、未定義の脚注参照なし。",
+    "全30章の題名と順序を保持し、本文なし19章を未執筆と表示。全章の全面受入false。図案113件を完成図や権利確認済みとしていない。"
+  ],
+  "limits": [
+    "原著126資料をこの統合点検で再読していない。各専門レビューの閲読範囲を上げない。",
+    "全ての索引候補が網羅的か、図案の科学的構成・権利が妥当かは独立再調査していない。",
+    "古典の版・成立年・該当種の同定の科学的妥当性は分野別レビューの範囲に限る。",
+    "人による学術査読・全30章の受入・全原著の読了ではない。"
+  ],
+  "scientific_acceptance_completed": false,
+  "human_peer_review": false,
+  "new_independent_studies": 0,
+  "recheck_required": true
+}

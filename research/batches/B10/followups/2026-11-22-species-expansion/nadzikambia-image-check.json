@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-22",
+  "phase": "初稿固定後の追加原資料確認",
+  "source_id": "S-B10-021",
+  "source_title": "Sky Islands of Mozambique harbour cryptic species of chameleons: Description of four new species of sylvan chameleons (Squamata: Chamaeleonidae: Nadzikambia Tilbury, Tolley & Branch, 2006)",
+  "doi": "10.3897/vz.76.e178403",
+  "published_at": "2026-04-21",
+  "retrieval_url": "https://zenodo.org/records/19704774/files/VZ_article_178403.pdf?download=1",
+  "pdf_sha256": "c2b6ab79f4e531c6e288cee39af20593621b08d15200f75fa1829bee68edb4d9",
+  "pdf_bytes": 17115252,
+  "temporary_original_path": "/tmp/b10-nadzikambia-original.pdf",
+  "original_images_republished": false,
+  "reader": "/root/b10_species",
+  "independent_review_pending": false,
+  "locations_read": [
+    "p.211 Morphology",
+    "p.215 Table3",
+    "p.224 Paratypes/Holotype description",
+    "p.225 Table5",
+    "pp.227–228 Natural History",
+    "p.246 Appendix1"
+  ],
+  "new_claim_ids": [
+    "C-B10-089",
+    "C-B10-090",
+    "C-B10-091",
+    "C-B10-092"
+  ],
+  "new_search_id": "L-B10-036",
+  "body_replacements": [
+    {
+      "paragraph_id": "P-CH20-T0162-006",
+      "replaces_paragraph_id": "P-CH20-T0162-001"
+    },
+    {
+      "paragraph_id": "P-CH20-T0162-007",
+      "replaces_paragraph_id": "P-CH20-T0162-003"
+    }
+  ],
+  "checks": {
+    "table3_n": [
+      11,
+      8,
+      7,
+      5,
+      7,
+      5
+    ],
+    "table3_n_sum": 43,
+    "methods_examined_n": 46,
+    "holotype_svl_mm": "70.3",
+    "holotype_tail_mm": "88.1",
+    "calculated_sum_mm": "158.4",
+    "prose_total_mm": "158.1",
+    "table5_total_mm": "158.4",
+    "paratypes_declared_n": 6,
+    "paratypes_listed_catalog_numbers": [
+      "R21164",
+      "R21667",
+      "R21188",
+      "R21189",
+      "R21190"
+    ],
+    "table5_female_catalog_numbers": [
+      "R21167",
+      "R21164",
+      "R21166",
+      "R21188",
+      "R21189",
+      "R21190"
+    ]
+  },
+  "limits": "元標本・実測値・訂正を取得していない。観察対象の範囲の差と誤植のどちらかを推測で決めない。雌の成熟卵記述の分母は標本対応を解決するまで保留。",
+  "independent_review": {
+    "path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-nadzikambia-review.json",
+    "reviewer": "/root/b15_ch27",
+    "result": "新C089〜092と置換2段落を支持、追加修正要求なし。原著内差の原因未解決。",
+    "full_original_verified": false
+  }
+}

@@ -1,0 +1,3158 @@
+{
+  "source_path": "research/batches/B00/species-index.json",
+  "source_sha256": "f7303caa2b4cceaa6f246e8989cba6f7d34c89f346c435444c08f49b2f51a9e9",
+  "information_cutoff_jst": "2026-11-20",
+  "classification": "The Reptile Database online listing retrieved 2026-11-20; compared with Oct 2026 checklist",
+  "limitations": "The 241 names are adopted for the snapshot only; distribution is provisional and not independently verified, source taxonomic histories and all Japanese names are not exhaustively verified.",
+  "species_count": 241,
+  "genus_count": 12,
+  "genus_counts": {
+    "Archaius": 1,
+    "Bradypodion": 20,
+    "Brookesia": 32,
+    "Calumma": 45,
+    "Chamaeleo": 14,
+    "Furcifer": 24,
+    "Kinyongia": 23,
+    "Nadzikambia": 6,
+    "Palleon": 2,
+    "Rhampholeon": 30,
+    "Rieppeleon": 3,
+    "Trioceros": 41
+  },
+  "index_matching_scope": "学名の文字列、種見出し、明示T番号から本文段落を接続。古典の動物を現在種へ推定対応しない。和名だけの言及や略記を網羅した索引ではない。",
+  "records": [
+    {
+      "id": "T0001",
+      "scientific_name": "Archaius tigris",
+      "original_authorship": "(KUHL, 1820)",
+      "japanese_name": null,
+      "provisional_distribution_note": "セーシェル。",
+      "paragraph_ids": [
+        "P-CH20-T0001-001",
+        "P-CH20-T0001-002",
+        "P-CH20-T0001-003",
+        "P-CH20-T0001-004",
+        "P-CH20-T0001-005"
+      ],
+      "paragraph_match_methods": {
+        "P-CH20-T0001-001": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0001-002": [
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0001-003": [
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0001-004": [
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0001-005": [
+          "species_section",
+          "explicit_taxon_id"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0002",
+      "scientific_name": "Bradypodion atromontanum",
+      "original_authorship": "BRANCH, TOLLEY & TILBURY, 2006",
+      "japanese_name": null,
+      "provisional_distribution_note": "南アフリカ共和国。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0003",
+      "scientific_name": "Bradypodion barbatulum",
+      "original_authorship": "TOLLEY, TILBURY & BURGER, 2022",
+      "japanese_name": null,
+      "provisional_distribution_note": "南アフリカ共和国。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0004",
+      "scientific_name": "Bradypodion baviaanense",
+      "original_authorship": "TOLLEY, TILBURY & BURGER, 2022",
+      "japanese_name": null,
+      "provisional_distribution_note": "南アフリカ共和国。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0005",
+      "scientific_name": "Bradypodion caeruleogula",
+      "original_authorship": "RAW & BROTHERS, 2008",
+      "japanese_name": null,
+      "provisional_distribution_note": "南アフリカ共和国。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0006",
+      "scientific_name": "Bradypodion caffrum",
+      "original_authorship": "(BOETTGER, 1889)",
+      "japanese_name": null,
+      "provisional_distribution_note": "南アフリカ共和国。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0007",
+      "scientific_name": "Bradypodion damaranum",
+      "original_authorship": "(BOULENGER, 1887)",
+      "japanese_name": null,
+      "provisional_distribution_note": "南アフリカ共和国。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0008",
+      "scientific_name": "Bradypodion dracomontanum",
+      "original_authorship": "RAW, 1976",
+      "japanese_name": null,
+      "provisional_distribution_note": "南アフリカ共和国・レソト。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0009",
+      "scientific_name": "Bradypodion gutturale",
+      "original_authorship": "(SMITH, 1849)",
+      "japanese_name": null,
+      "provisional_distribution_note": "南アフリカ共和国。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0010",
+      "scientific_name": "Bradypodion kentanicum",
+      "original_authorship": "(HEWITT, 1935)",
+      "japanese_name": null,
+      "provisional_distribution_note": "南アフリカ共和国。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0011",
+      "scientific_name": "Bradypodion melanocephalum",
+      "original_authorship": "(GRAY, 1865)",
+      "japanese_name": null,
+      "provisional_distribution_note": "南アフリカ共和国・モザンビークの記載があるが、kentanicum分離後の範囲は未更新。現行の自然分布は確認待ち。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0012",
+      "scientific_name": "Bradypodion nemorale",
+      "original_authorship": "RAW, 1978",
+      "japanese_name": null,
+      "provisional_distribution_note": "南アフリカ共和国。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0013",
+      "scientific_name": "Bradypodion ngomeense",
+      "original_authorship": "TILBURY & TOLLEY, 2009",
+      "japanese_name": null,
+      "provisional_distribution_note": "南アフリカ共和国。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0014",
+      "scientific_name": "Bradypodion occidentale",
+      "original_authorship": "(HEWITT, 1935)",
+      "japanese_name": null,
+      "provisional_distribution_note": "南アフリカ共和国・ナミビア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0015",
+      "scientific_name": "Bradypodion pumilum",
+      "original_authorship": "(GMELIN, 1789)",
+      "japanese_name": null,
+      "provisional_distribution_note": "南アフリカ共和国・モザンビーク・ナミビア。",
+      "paragraph_ids": [
+        "CH20-P031",
+        "CH20-P032"
+      ],
+      "paragraph_match_methods": {
+        "CH20-P031": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "CH20-P032": [
+          "species_section",
+          "explicit_taxon_id"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0016",
+      "scientific_name": "Bradypodion setaroi",
+      "original_authorship": "RAW, 1976",
+      "japanese_name": null,
+      "provisional_distribution_note": "南アフリカ共和国。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0017",
+      "scientific_name": "Bradypodion taeniabronchum",
+      "original_authorship": "(SMITH, 1831)",
+      "japanese_name": null,
+      "provisional_distribution_note": "南アフリカ共和国。",
+      "paragraph_ids": [
+        "CH08-P004"
+      ],
+      "paragraph_match_methods": {
+        "CH08-P004": [
+          "exact_scientific_name_in_text"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0018",
+      "scientific_name": "Bradypodion thamnobates",
+      "original_authorship": "RAW, 1976",
+      "japanese_name": null,
+      "provisional_distribution_note": "南アフリカ共和国。",
+      "paragraph_ids": [
+        "CH20-P033",
+        "CH20-P034"
+      ],
+      "paragraph_match_methods": {
+        "CH20-P033": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "CH20-P034": [
+          "species_section",
+          "explicit_taxon_id"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0019",
+      "scientific_name": "Bradypodion transvaalense",
+      "original_authorship": "(FITZSIMONS, 1930)",
+      "japanese_name": null,
+      "provisional_distribution_note": "南アフリカ共和国・エスワティニ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0020",
+      "scientific_name": "Bradypodion ventrale",
+      "original_authorship": "(GRAY, 1845)",
+      "japanese_name": null,
+      "provisional_distribution_note": "南アフリカ共和国。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0021",
+      "scientific_name": "Bradypodion venustum",
+      "original_authorship": "TOLLEY, TILBURY & BURGER, 2022",
+      "japanese_name": null,
+      "provisional_distribution_note": "南アフリカ共和国。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0022",
+      "scientific_name": "Brookesia antakarana",
+      "original_authorship": "RAXWORTHY & NUSSBAUM, 1995",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0023",
+      "scientific_name": "Brookesia bekolosy",
+      "original_authorship": "RAXWORTHY & NUSSBAUM, 1995",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0024",
+      "scientific_name": "Brookesia betschi",
+      "original_authorship": "BRYGOO, BLANC & DOMERGUE, 1974",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0025",
+      "scientific_name": "Brookesia bonsi",
+      "original_authorship": "RAMANANTSOA, 1980",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0026",
+      "scientific_name": "Brookesia brunoi",
+      "original_authorship": "CROTTINI, MIRALLES, GLAW, HARRIS, LIMA & VENCES, 2012",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0027",
+      "scientific_name": "Brookesia brygooi",
+      "original_authorship": "RAXWORTHY & NUSSBAUM, 1995",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0028",
+      "scientific_name": "Brookesia confidens",
+      "original_authorship": "GLAW, KÖHLER, TOWNSEND & VENCES, 2012",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0029",
+      "scientific_name": "Brookesia decaryi",
+      "original_authorship": "ANGEL, 1939",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0030",
+      "scientific_name": "Brookesia dentata",
+      "original_authorship": "MOCQUARD, 1900",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0031",
+      "scientific_name": "Brookesia desperata",
+      "original_authorship": "GLAW, KÖHLER, TOWNSEND & VENCES, 2012",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0032",
+      "scientific_name": "Brookesia ebenaui",
+      "original_authorship": "(BOETTGER, 1880)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0033",
+      "scientific_name": "Brookesia exarmata",
+      "original_authorship": "SCHIMMENTI & JESU, 1996",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0034",
+      "scientific_name": "Brookesia griveaudi",
+      "original_authorship": "BRYGOO, BLANC & DOMERGUE, 1974",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0035",
+      "scientific_name": "Brookesia karchei",
+      "original_authorship": "BRYGOO, BLANC & DOMERGUE, 1970",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0036",
+      "scientific_name": "Brookesia lambertoni",
+      "original_authorship": "BRYGOO & DOMERGUE, 1970",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0037",
+      "scientific_name": "Brookesia lineata",
+      "original_authorship": "RAXWORTHY & NUSSBAUM, 1995",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0038",
+      "scientific_name": "Brookesia micra",
+      "original_authorship": "GLAW, KÖHLER, TOWNSEND & VENCES, 2012",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [
+        "CH20-P035",
+        "CH20-P036"
+      ],
+      "paragraph_match_methods": {
+        "CH20-P035": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "CH20-P036": [
+          "species_section",
+          "explicit_taxon_id"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0039",
+      "scientific_name": "Brookesia minima",
+      "original_authorship": "BOETTGER, 1893",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0040",
+      "scientific_name": "Brookesia nana",
+      "original_authorship": "GLAW, KÖHLER, HAWLITSCHEK, RATSOAVINA, RAKOTOARISON, SCHERZ & VENCES, 2021",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [
+        "P-CH20-T0040-001",
+        "P-CH20-T0040-002",
+        "P-CH20-T0040-003",
+        "P-CH20-T0040-004",
+        "P-CH20-T0040-005",
+        "P-CH25-021"
+      ],
+      "paragraph_match_methods": {
+        "P-CH20-T0040-001": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0040-002": [
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0040-003": [
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0040-004": [
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0040-005": [
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH25-021": [
+          "exact_scientific_name_in_text"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0041",
+      "scientific_name": "Brookesia nofy",
+      "original_authorship": "RAKOTOARISON, HASINIAINA, GLAW & VENCES, 2024",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0042",
+      "scientific_name": "Brookesia perarmata",
+      "original_authorship": "(ANGEL, 1933)",
+      "japanese_name": "ロゼッタヒメカメレオン",
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [
+        "CH20-P037",
+        "CH20-P038"
+      ],
+      "paragraph_match_methods": {
+        "CH20-P037": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "CH20-P038": [
+          "species_section",
+          "explicit_taxon_id"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0043",
+      "scientific_name": "Brookesia peyrierasi",
+      "original_authorship": "BRYGOO & DOMERGUE, 1974",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0044",
+      "scientific_name": "Brookesia ramanantsoai",
+      "original_authorship": "BRYGOO & DOMERGUE, 1975",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0045",
+      "scientific_name": "Brookesia stumpffi",
+      "original_authorship": "BOETTGER, 1894",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0046",
+      "scientific_name": "Brookesia superciliaris",
+      "original_authorship": "(KUHL, 1820)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0047",
+      "scientific_name": "Brookesia tedi",
+      "original_authorship": "SCHERZ, KÖHLER, RAKOTOARISON, GLAW & VENCES, 2019",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0048",
+      "scientific_name": "Brookesia therezieni",
+      "original_authorship": "BRYGOO & DOMERGUE, 1970",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0049",
+      "scientific_name": "Brookesia thieli",
+      "original_authorship": "BRYGOO & DOMERGUE, 1969",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0050",
+      "scientific_name": "Brookesia tristis",
+      "original_authorship": "GLAW, KÖHLER, TOWNSEND & VENCES, 2012",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0051",
+      "scientific_name": "Brookesia tuberculata",
+      "original_authorship": "MOCQUARD, 1894",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0052",
+      "scientific_name": "Brookesia vadoni",
+      "original_authorship": "BRYGOO & DOMERGUE, 1968",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0053",
+      "scientific_name": "Brookesia valerieae",
+      "original_authorship": "RAXWORTHY, 1991",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0054",
+      "scientific_name": "Calumma amber",
+      "original_authorship": "RAXWORTHY & NUSSBAUM, 2006",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0055",
+      "scientific_name": "Calumma ambreense",
+      "original_authorship": "(RAMANANTSOA, 1974)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0056",
+      "scientific_name": "Calumma andringitraense",
+      "original_authorship": "(BRYGOO, BLANC & DOMERGUE, 1972)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0057",
+      "scientific_name": "Calumma boettgeri",
+      "original_authorship": "(BOULENGER, 1888)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0058",
+      "scientific_name": "Calumma brevicorne",
+      "original_authorship": "(GÜNTHER, 1879)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0059",
+      "scientific_name": "Calumma capuroni",
+      "original_authorship": "(BRYGOO, BLANC & DOMERGUE, 1972)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0060",
+      "scientific_name": "Calumma crypticum",
+      "original_authorship": "RAXWORTHY & NUSSBAUM, 2006",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0061",
+      "scientific_name": "Calumma cucullatum",
+      "original_authorship": "(GRAY, 1831)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0062",
+      "scientific_name": "Calumma emelinae",
+      "original_authorship": "PRÖTZEL, SCHERZ, RATSOAVINA, VENCES & GLAW, 2020",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0063",
+      "scientific_name": "Calumma fallax",
+      "original_authorship": "(MOCQUARD, 1900)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0064",
+      "scientific_name": "Calumma furcifer",
+      "original_authorship": "(VAILLANT & GRANDIDIER, 1880)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0065",
+      "scientific_name": "Calumma gallus",
+      "original_authorship": "(GÜNTHER, 1877)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル。旧gallus記録のpinocchioへの対応は確認待ち。",
+      "paragraph_ids": [
+        "CH20-P043"
+      ],
+      "paragraph_match_methods": {
+        "CH20-P043": [
+          "exact_scientific_name_in_text"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0066",
+      "scientific_name": "Calumma gastrotaenia",
+      "original_authorship": "(BOULENGER, 1888)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0067",
+      "scientific_name": "Calumma gehringi",
+      "original_authorship": "PRÖTZEL, VENCES, SCHERZ, VIEITES & GLAW, 2017",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0068",
+      "scientific_name": "Calumma glawi",
+      "original_authorship": "BÖHME, 1997",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0069",
+      "scientific_name": "Calumma globifer",
+      "original_authorship": "(GÜNTHER, 1879)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [
+        "CH07-P013"
+      ],
+      "paragraph_match_methods": {
+        "CH07-P013": [
+          "exact_scientific_name_in_text"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0070",
+      "scientific_name": "Calumma guibei",
+      "original_authorship": "(HILLENIUS, 1959)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0071",
+      "scientific_name": "Calumma guillaumeti",
+      "original_authorship": "(BRYGOO, BLANC & DOMERGUE, 1974)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0072",
+      "scientific_name": "Calumma hafahafa",
+      "original_authorship": "RAXWORTHY & NUSSBAUM, 2006",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0073",
+      "scientific_name": "Calumma hilleniusi",
+      "original_authorship": "(BRYGOO, BLANC & DOMERGUE, 1973)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0074",
+      "scientific_name": "Calumma hofreiteri",
+      "original_authorship": "GLAW, AGNE, PRÖTZEL, GEHRING, KÖHLER, PREICK, RATSOAVINA, STRAUBE, WOLLENBERG-VALERO, CROTTINI & VENCES, 2025",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [
+        "CH20-P041",
+        "CH20-P042"
+      ],
+      "paragraph_match_methods": {
+        "CH20-P041": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "CH20-P042": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0075",
+      "scientific_name": "Calumma jejy",
+      "original_authorship": "RAXWORTHY & NUSSBAUM, 2006",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0076",
+      "scientific_name": "Calumma juliae",
+      "original_authorship": "PRÖTZEL, VENCES, HAWLITSCHEK, SCHERZ, RATSOAVINA & GLAW, 2018",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0077",
+      "scientific_name": "Calumma krystalae",
+      "original_authorship": "VENCES, ROTHE, GLAW, SCHERZ, GEHRING, HAWLITSCHEK, KUHN, MULTZSCH, PETZOLD, PREICK, RAKOTOARIMALALA, RASELIMANANA, RATSOAVINA, RUANE, VIEITES, HOFREITER & DUFRESNES, 2026",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル北東部。旧maltheの記録との個別対応は、原著全文と標本で確認待ち。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0078",
+      "scientific_name": "Calumma lefona",
+      "original_authorship": "PRÖTZEL, VENCES, HAWLITSCHEK, SCHERZ, RATSOAVINA & GLAW, 2018",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0079",
+      "scientific_name": "Calumma linotum",
+      "original_authorship": "(MÜLLER, 1924)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0080",
+      "scientific_name": "Calumma malthe",
+      "original_authorship": "(GÜNTHER, 1879)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル。旧malthe北部集団とkrystalaeとの対応は、原著全文と旧標本で確認待ち。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0081",
+      "scientific_name": "Calumma marojezense",
+      "original_authorship": "(BRYGOO, BLANC & DOMERGUE, 1970)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0082",
+      "scientific_name": "Calumma nasutum",
+      "original_authorship": "(DUMÉRIL & BIBRON, 1836)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル。2025年の名前と集団の再対応に合わせた旧記録の照合は未了。",
+      "paragraph_ids": [
+        "CH20-P041",
+        "P26-15"
+      ],
+      "paragraph_match_methods": {
+        "CH20-P041": [
+          "exact_scientific_name_in_text"
+        ],
+        "P26-15": [
+          "exact_scientific_name_in_text"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0083",
+      "scientific_name": "Calumma oshaughnessyi",
+      "original_authorship": "(GÜNTHER, 1881)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0084",
+      "scientific_name": "Calumma parsonii",
+      "original_authorship": "(CUVIER, 1825)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [
+        "CH20-P039",
+        "CH20-P040"
+      ],
+      "paragraph_match_methods": {
+        "CH20-P039": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "CH20-P040": [
+          "species_section",
+          "explicit_taxon_id"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0085",
+      "scientific_name": "Calumma peltierorum",
+      "original_authorship": "RAXWORTHY & NUSSBAUM, 2006",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0086",
+      "scientific_name": "Calumma peyrierasi",
+      "original_authorship": "(BRYGOO, BLANC & DOMERGUE, 1974)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0087",
+      "scientific_name": "Calumma pinocchio",
+      "original_authorship": "GLAW, AGNE, PRÖTZEL, GEHRING, KÖHLER, PREICK, RATSOAVINA, STRAUBE, WOLLENBERG-VALERO, CROTTINI & VENCES, 2025",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [
+        "CH20-P043",
+        "CH20-P044"
+      ],
+      "paragraph_match_methods": {
+        "CH20-P043": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "CH20-P044": [
+          "species_section",
+          "explicit_taxon_id"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0088",
+      "scientific_name": "Calumma radamanus",
+      "original_authorship": "(MERTENS, 1933)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0089",
+      "scientific_name": "Calumma ratnasariae",
+      "original_authorship": "PRÖTZEL, SCHERZ, RATSOAVINA, VENCES & GLAW, 2020",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0090",
+      "scientific_name": "Calumma roaloko",
+      "original_authorship": "PRÖTZEL, LAMBERT, ANDRIANASOLO, HUTTER, COBB, SCHERZ & GLAW, 2018",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0091",
+      "scientific_name": "Calumma tarzan",
+      "original_authorship": "GEHRING, PABIJAN, RATSOAVINA, KÖHLER, VENCES & GLAW, 2010",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0092",
+      "scientific_name": "Calumma tjiasmantoi",
+      "original_authorship": "PRÖTZEL, SCHERZ, RATSOAVINA, VENCES & GLAW, 2020",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0093",
+      "scientific_name": "Calumma tsaratananense",
+      "original_authorship": "(BRYGOO & DOMERGUE, 1967)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0094",
+      "scientific_name": "Calumma tsycorne",
+      "original_authorship": "RAXWORTHY & NUSSBAUM, 2006",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0095",
+      "scientific_name": "Calumma uetzi",
+      "original_authorship": "PRÖTZEL, VENCES, HAWLITSCHEK, SCHERZ, RATSOAVINA & GLAW, 2018",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0096",
+      "scientific_name": "Calumma vatosoa",
+      "original_authorship": "ANDREONE, MATTIOLI, JESU & RANDRIANIRINA, 2001",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0097",
+      "scientific_name": "Calumma vencesi",
+      "original_authorship": "ANDREONE, MATTIOLI, JESU & RANDRIANIRINA, 2001",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0098",
+      "scientific_name": "Calumma vohibola",
+      "original_authorship": "GEHRING, RATSOAVINA, VENCES & GLAW, 2011",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0099",
+      "scientific_name": "Chamaeleo africanus",
+      "original_authorship": "LAURENTI, 1768",
+      "japanese_name": null,
+      "provisional_distribution_note": "アフリカの複数国。ギリシャの記録は自然／移入の由来確認待ち。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0100",
+      "scientific_name": "Chamaeleo anchietae",
+      "original_authorship": "BOCAGE, 1872",
+      "japanese_name": null,
+      "provisional_distribution_note": "コンゴ民主共和国・タンザニア・マラウイ・アンゴラ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0101",
+      "scientific_name": "Chamaeleo arabicus",
+      "original_authorship": "MATSCHIE, 1893",
+      "japanese_name": null,
+      "provisional_distribution_note": "オマーン・イエメン。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0102",
+      "scientific_name": "Chamaeleo calcaricarens",
+      "original_authorship": "BÖHME, 1985",
+      "japanese_name": null,
+      "provisional_distribution_note": "エチオピア・ソマリア・エリトリア・ジブチ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0103",
+      "scientific_name": "Chamaeleo calyptratus",
+      "original_authorship": "DUMÉRIL & BIBRON, 1851",
+      "japanese_name": "エボシカメレオン",
+      "provisional_distribution_note": "イエメン・サウジアラビア南西部。",
+      "paragraph_ids": [
+        "CH20-P045",
+        "CH20-P046"
+      ],
+      "paragraph_match_methods": {
+        "CH20-P045": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "CH20-P046": [
+          "species_section",
+          "explicit_taxon_id"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0104",
+      "scientific_name": "Chamaeleo chamaeleon",
+      "original_authorship": "(LINNAEUS, 1758)",
+      "japanese_name": null,
+      "provisional_distribution_note": "地中海沿岸・北アフリカ・中東など。欧州・島嶼の個体群ごとの由来は未確定。",
+      "paragraph_ids": [
+        "CH09-P004",
+        "CH09-P007"
+      ],
+      "paragraph_match_methods": {
+        "CH09-P004": [
+          "exact_scientific_name_in_text"
+        ],
+        "CH09-P007": [
+          "exact_scientific_name_in_text"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0105",
+      "scientific_name": "Chamaeleo dilepis",
+      "original_authorship": "LEACH, 1819",
+      "japanese_name": null,
+      "provisional_distribution_note": "アフリカの広域。国別記録への疑義と種・亜種の分類対立があり、範囲を要再確認。",
+      "paragraph_ids": [
+        "CH08-P002"
+      ],
+      "paragraph_match_methods": {
+        "CH08-P002": [
+          "exact_scientific_name_in_text"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0106",
+      "scientific_name": "Chamaeleo gracilis",
+      "original_authorship": "HALLOWELL, 1844",
+      "japanese_name": null,
+      "provisional_distribution_note": "アフリカの複数国。etienneiに対応する範囲の扱いは分類確認待ち。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0107",
+      "scientific_name": "Chamaeleo laevigatus",
+      "original_authorship": "GRAY, 1863",
+      "japanese_name": null,
+      "provisional_distribution_note": "アフリカの複数国。中央アフリカ共和国の再同定注記と、カメルーンの記録は確認待ち。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0108",
+      "scientific_name": "Chamaeleo monachus",
+      "original_authorship": "GRAY, 1865",
+      "japanese_name": null,
+      "provisional_distribution_note": "ソコトラ島（DBのYemen表記に対応）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0109",
+      "scientific_name": "Chamaeleo namaquensis",
+      "original_authorship": "SMITH, 1831",
+      "japanese_name": null,
+      "provisional_distribution_note": "南アフリカ共和国・ナミビア・アンゴラ。",
+      "paragraph_ids": [
+        "CH20-P047",
+        "CH20-P048",
+        "CH20-P049"
+      ],
+      "paragraph_match_methods": {
+        "CH20-P047": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "CH20-P048": [
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "CH20-P049": [
+          "species_section",
+          "explicit_taxon_id"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0110",
+      "scientific_name": "Chamaeleo necasi",
+      "original_authorship": "ULLENBRUCH, KRAUSE & BÖHME, 2007",
+      "japanese_name": null,
+      "provisional_distribution_note": "ベナン・トーゴ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0111",
+      "scientific_name": "Chamaeleo senegalensis",
+      "original_authorship": "DAUDIN, 1802",
+      "japanese_name": null,
+      "provisional_distribution_note": "南スーダン・中央アフリカ共和国・ギニアビサウ・コートジボワール・カメルーン・セネガル・ナイジェリア・ベナン・トーゴ・ガーナ・ガンビア・シエラレオネ・リベリア・ギニア・マリ・モーリタニア・スーダン。",
+      "paragraph_ids": [
+        "CH09-P013"
+      ],
+      "paragraph_match_methods": {
+        "CH09-P013": [
+          "exact_scientific_name_in_text"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0112",
+      "scientific_name": "Chamaeleo zeylanicus",
+      "original_authorship": "LAURENTI, 1768",
+      "japanese_name": null,
+      "provisional_distribution_note": "スリランカ・インド・パキスタン。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0113",
+      "scientific_name": "Furcifer angeli",
+      "original_authorship": "(BRYGOO & DOMERGUE, 1968)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0114",
+      "scientific_name": "Furcifer antimena",
+      "original_authorship": "(GRANDIDIER, 1872)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0115",
+      "scientific_name": "Furcifer balteatus",
+      "original_authorship": "(DUMÉRIL & BIBRON, 1851)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0116",
+      "scientific_name": "Furcifer belalandaensis",
+      "original_authorship": "(BRYGOO & DOMERGUE, 1970)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0117",
+      "scientific_name": "Furcifer bifidus",
+      "original_authorship": "(BRONGNIART, 1800)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0118",
+      "scientific_name": "Furcifer campani",
+      "original_authorship": "(GRANDIDIER, 1872)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0119",
+      "scientific_name": "Furcifer cephalolepis",
+      "original_authorship": "(GÜNTHER, 1880)",
+      "japanese_name": null,
+      "provisional_distribution_note": "グランドコモロ島（コモロ諸島）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0120",
+      "scientific_name": "Furcifer labordi",
+      "original_authorship": "(GRANDIDIER, 1872)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [
+        "P-CH20-T0120-001",
+        "P-CH20-T0120-002",
+        "P-CH20-T0120-003",
+        "P-CH20-T0120-004",
+        "P-CH20-T0120-005"
+      ],
+      "paragraph_match_methods": {
+        "P-CH20-T0120-001": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0120-002": [
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0120-003": [
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0120-004": [
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0120-005": [
+          "species_section",
+          "explicit_taxon_id"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0121",
+      "scientific_name": "Furcifer lateralis",
+      "original_authorship": "(GRAY, 1831)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [
+        "CH09-P010"
+      ],
+      "paragraph_match_methods": {
+        "CH09-P010": [
+          "exact_scientific_name_in_text"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0122",
+      "scientific_name": "Furcifer major",
+      "original_authorship": "(BRYGOO, 1971)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0123",
+      "scientific_name": "Furcifer minor",
+      "original_authorship": "(GÜNTHER, 1879)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0124",
+      "scientific_name": "Furcifer monoceras",
+      "original_authorship": "(BOETTGER, 1913)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0125",
+      "scientific_name": "Furcifer nicosiai",
+      "original_authorship": "JESU, MATTIOLI & SCHIMMENTI, 1999",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0126",
+      "scientific_name": "Furcifer oustaleti",
+      "original_authorship": "(MOCQUARD, 1894)",
+      "japanese_name": "ウスタレカメレオン",
+      "provisional_distribution_note": "マダガスカルと周辺島嶼。",
+      "paragraph_ids": [
+        "CH09-P010",
+        "P-CH20-T0120-005",
+        "P26-06"
+      ],
+      "paragraph_match_methods": {
+        "CH09-P010": [
+          "exact_scientific_name_in_text"
+        ],
+        "P-CH20-T0120-005": [
+          "exact_scientific_name_in_text"
+        ],
+        "P26-06": [
+          "exact_scientific_name_in_text"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0127",
+      "scientific_name": "Furcifer pardalis",
+      "original_authorship": "(CUVIER, 1829)",
+      "japanese_name": "パンサーカメレオン",
+      "provisional_distribution_note": "マダガスカルと周辺島嶼。移入・記録不一致は別欄。",
+      "paragraph_ids": [
+        "CH09-P010"
+      ],
+      "paragraph_match_methods": {
+        "CH09-P010": [
+          "exact_scientific_name_in_text"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0128",
+      "scientific_name": "Furcifer petteri",
+      "original_authorship": "(BRYGOO & DOMERGUE, 1966)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0129",
+      "scientific_name": "Furcifer polleni",
+      "original_authorship": "(PETERS, 1874)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マヨット（DBのComoro Islands表記に対応）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0130",
+      "scientific_name": "Furcifer rhinoceratus",
+      "original_authorship": "(GRAY, 1845)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0131",
+      "scientific_name": "Furcifer timoni",
+      "original_authorship": "GLAW, KÖHLER & VENCES, 2009",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0132",
+      "scientific_name": "Furcifer tuzetae",
+      "original_authorship": "(BRYGOO, BOURGAT & DOMERGUE, 1972)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0133",
+      "scientific_name": "Furcifer verrucosus",
+      "original_authorship": "(CUVIER, 1829)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0134",
+      "scientific_name": "Furcifer viridis",
+      "original_authorship": "FLORIO, INGRAM, RAKOTONDRAVONY, LOUIS JR & RAXWORTHY, 2012",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0135",
+      "scientific_name": "Furcifer voeltzkowi",
+      "original_authorship": "(BOETTGER, 1893)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0136",
+      "scientific_name": "Furcifer willsii",
+      "original_authorship": "(GÜNTHER, 1890)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0137",
+      "scientific_name": "Kinyongia adolfifriderici",
+      "original_authorship": "(STERNFELD, 1912)",
+      "japanese_name": null,
+      "provisional_distribution_note": "コンゴ民主共和国・ウガンダ・ルワンダ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0138",
+      "scientific_name": "Kinyongia asheorum",
+      "original_authorship": "NEČAS, SINDACO, KORENÝ, KOPECNÁ, MALONZA & MODRÝ, 2009",
+      "japanese_name": null,
+      "provisional_distribution_note": "ケニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0139",
+      "scientific_name": "Kinyongia boehmei",
+      "original_authorship": "(LUTZMANN & NEČAS, 2002)",
+      "japanese_name": null,
+      "provisional_distribution_note": "ケニア。",
+      "paragraph_ids": [
+        "CH20-P050",
+        "CH20-P051"
+      ],
+      "paragraph_match_methods": {
+        "CH20-P050": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "CH20-P051": [
+          "species_section",
+          "explicit_taxon_id"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0140",
+      "scientific_name": "Kinyongia carpenteri",
+      "original_authorship": "(PARKER, 1929)",
+      "japanese_name": null,
+      "provisional_distribution_note": "コンゴ民主共和国・ウガンダ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0141",
+      "scientific_name": "Kinyongia excubitor",
+      "original_authorship": "(BARBOUR, 1911)",
+      "japanese_name": null,
+      "provisional_distribution_note": "ケニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0142",
+      "scientific_name": "Kinyongia fischeri",
+      "original_authorship": "(REICHENOW, 1887)",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0143",
+      "scientific_name": "Kinyongia gyrolepis",
+      "original_authorship": "GREENBAUM, TOLLEY, JOMA & KUSAMBA, 2012",
+      "japanese_name": null,
+      "provisional_distribution_note": "コンゴ民主共和国。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0144",
+      "scientific_name": "Kinyongia itombwensis",
+      "original_authorship": "HUGHES, KUSAMBA, BEHANGANA & GREENBAUM, 2017",
+      "japanese_name": null,
+      "provisional_distribution_note": "コンゴ民主共和国。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0145",
+      "scientific_name": "Kinyongia magomberae",
+      "original_authorship": "MENEGON, TOLLEY, JONES, ROVERO, MARSHALL & TILBURY, 2009",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0146",
+      "scientific_name": "Kinyongia matschiei",
+      "original_authorship": "(WERNER, 1895)",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [
+        "CH07-P007"
+      ],
+      "paragraph_match_methods": {
+        "CH07-P007": [
+          "exact_scientific_name_in_text"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0147",
+      "scientific_name": "Kinyongia msuyae",
+      "original_authorship": "MENEGON, LOADER , DAVENPORT, HOWELL, TILBURY, MACHAGA & TOLLEY, 2015",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0148",
+      "scientific_name": "Kinyongia multituberculata",
+      "original_authorship": "(NIEDEN, 1913)",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0149",
+      "scientific_name": "Kinyongia mulyai",
+      "original_authorship": "TILBURY & TOLLEY, 2015",
+      "japanese_name": null,
+      "provisional_distribution_note": "コンゴ民主共和国。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0150",
+      "scientific_name": "Kinyongia oxyrhina",
+      "original_authorship": "(KLAVER & BÖHME, 1988)",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0151",
+      "scientific_name": "Kinyongia rugegensis",
+      "original_authorship": "HUGHES, KUSAMBA, BEHANGANA & GREENBAUM, 2017",
+      "japanese_name": null,
+      "provisional_distribution_note": "ブルンジ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0152",
+      "scientific_name": "Kinyongia tavetana",
+      "original_authorship": "(STEINDACHNER, 1891)",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア・ケニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0153",
+      "scientific_name": "Kinyongia tenuis",
+      "original_authorship": "(MATSCHIE, 1892)",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア・ケニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0154",
+      "scientific_name": "Kinyongia tolleyae",
+      "original_authorship": "HUGHES, KUSAMBA, BEHANGANA & GREENBAUM, 2017",
+      "japanese_name": null,
+      "provisional_distribution_note": "ウガンダ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0155",
+      "scientific_name": "Kinyongia uluguruensis",
+      "original_authorship": "(LOVERIDGE, 1957)",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0156",
+      "scientific_name": "Kinyongia uthmoelleri",
+      "original_authorship": "(MÜLLER, 1938)",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0157",
+      "scientific_name": "Kinyongia vanheygeni",
+      "original_authorship": "NEČAS, 2009",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア・マラウイ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0158",
+      "scientific_name": "Kinyongia vosseleri",
+      "original_authorship": "(NIEDEN, 1913)",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0159",
+      "scientific_name": "Kinyongia xenorhina",
+      "original_authorship": "(BOULENGER, 1901)",
+      "japanese_name": null,
+      "provisional_distribution_note": "コンゴ民主共和国・ウガンダ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0160",
+      "scientific_name": "Nadzikambia baylissi",
+      "original_authorship": "BRANCH & TOLLEY, 2010",
+      "japanese_name": null,
+      "provisional_distribution_note": "モザンビーク。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0161",
+      "scientific_name": "Nadzikambia evanescens",
+      "original_authorship": "TOLLEY & CONRADIE, 2026",
+      "japanese_name": null,
+      "provisional_distribution_note": "モザンビーク。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0162",
+      "scientific_name": "Nadzikambia franklinae",
+      "original_authorship": "TOLLEY & CONRADIE, 2026",
+      "japanese_name": null,
+      "provisional_distribution_note": "モザンビーク。",
+      "paragraph_ids": [
+        "P-CH20-T0162-006",
+        "P-CH20-T0162-002",
+        "P-CH20-T0162-007",
+        "P-CH20-T0162-004",
+        "P-CH20-T0162-005"
+      ],
+      "paragraph_match_methods": {
+        "P-CH20-T0162-006": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0162-002": [
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0162-007": [
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0162-004": [
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0162-005": [
+          "species_section",
+          "explicit_taxon_id"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0163",
+      "scientific_name": "Nadzikambia goodallae",
+      "original_authorship": "TOLLEY & CONRADIE, 2026",
+      "japanese_name": null,
+      "provisional_distribution_note": "モザンビーク。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0164",
+      "scientific_name": "Nadzikambia mlanjensis",
+      "original_authorship": "(BROADLEY, 1965)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マラウイ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0165",
+      "scientific_name": "Nadzikambia nubila",
+      "original_authorship": "TOLLEY & CONRADIE, 2026",
+      "japanese_name": null,
+      "provisional_distribution_note": "モザンビーク。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0166",
+      "scientific_name": "Palleon lolontany",
+      "original_authorship": "(RAXWORTHY & NUSSBAUM, 1995)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0167",
+      "scientific_name": "Palleon nasus",
+      "original_authorship": "(BOULENGER, 1887)",
+      "japanese_name": null,
+      "provisional_distribution_note": "マダガスカル（地域内の詳細はDB記載欄参照）。",
+      "paragraph_ids": [
+        "CH20-P052",
+        "CH20-P053"
+      ],
+      "paragraph_match_methods": {
+        "CH20-P052": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "CH20-P053": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0168",
+      "scientific_name": "Rhampholeon acuminatus",
+      "original_authorship": "MARIAUX & TILBURY, 2006",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0169",
+      "scientific_name": "Rhampholeon beraduccii",
+      "original_authorship": "MARIAUX & TILBURY, 2006",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0170",
+      "scientific_name": "Rhampholeon bombayi",
+      "original_authorship": "HUGHES, DEHLING, MENEGON, KUSAMBA & GREENBAUM, 2024",
+      "japanese_name": null,
+      "provisional_distribution_note": "コンゴ民主共和国。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0171",
+      "scientific_name": "Rhampholeon boulengeri",
+      "original_authorship": "STEINDACHNER, 1911",
+      "japanese_name": null,
+      "provisional_distribution_note": "ブルンジ・ケニア・ルワンダ・ウガンダ・コンゴ民主共和国など。タンザニアは文献の記載差を確認待ち。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0172",
+      "scientific_name": "Rhampholeon bruessoworum",
+      "original_authorship": "BRANCH, BAYLISS & TOLLEY, 2014",
+      "japanese_name": null,
+      "provisional_distribution_note": "モザンビーク。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0173",
+      "scientific_name": "Rhampholeon chapmanorum",
+      "original_authorship": "TILBURY, 1992",
+      "japanese_name": null,
+      "provisional_distribution_note": "マラウイ。",
+      "paragraph_ids": [
+        "P-CH20-T0173-001",
+        "P-CH20-T0173-002",
+        "P-CH20-T0173-003",
+        "P-CH20-T0173-004",
+        "P-CH20-T0173-005"
+      ],
+      "paragraph_match_methods": {
+        "P-CH20-T0173-001": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0173-002": [
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0173-003": [
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0173-004": [
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0173-005": [
+          "species_section",
+          "explicit_taxon_id"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0174",
+      "scientific_name": "Rhampholeon colemani",
+      "original_authorship": "MENEGON, LYAKURWA, LOADER & TOLLEY, 2022",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0175",
+      "scientific_name": "Rhampholeon gorongosae",
+      "original_authorship": "BROADLEY, 1971",
+      "japanese_name": null,
+      "provisional_distribution_note": "モザンビーク。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0176",
+      "scientific_name": "Rhampholeon hattinghi",
+      "original_authorship": "TILBURY & TOLLEY, 2015",
+      "japanese_name": null,
+      "provisional_distribution_note": "コンゴ民主共和国。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0177",
+      "scientific_name": "Rhampholeon marshalli",
+      "original_authorship": "BOULENGER, 1906",
+      "japanese_name": null,
+      "provisional_distribution_note": "ジンバブエ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0178",
+      "scientific_name": "Rhampholeon maspictus",
+      "original_authorship": "BRANCH, BAYLISS & TOLLEY, 2014",
+      "japanese_name": null,
+      "provisional_distribution_note": "モザンビーク。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0179",
+      "scientific_name": "Rhampholeon monteslunae",
+      "original_authorship": "HUGHES, BEHANGANA, TILBURY, DEHLING, KUSAMBA & GREENBAUM, 2024",
+      "japanese_name": null,
+      "provisional_distribution_note": "ウガンダ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0180",
+      "scientific_name": "Rhampholeon moyeri",
+      "original_authorship": "MENEGON, SALVIDIO & TILBURY, 2002",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0181",
+      "scientific_name": "Rhampholeon msitugrabensis",
+      "original_authorship": "HUGHES, KUSAMBA, MENEGON & GREENBAUM, 2024",
+      "japanese_name": null,
+      "provisional_distribution_note": "ブルンジ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0182",
+      "scientific_name": "Rhampholeon nalubaale",
+      "original_authorship": "HUGHES, BEHANGANA, LUKWAGO, KUSAMBA & GREENBAUM, 2024",
+      "japanese_name": null,
+      "provisional_distribution_note": "ウガンダ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0183",
+      "scientific_name": "Rhampholeon nchisiensis",
+      "original_authorship": "(LOVERIDGE, 1953)",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア・マラウイ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0184",
+      "scientific_name": "Rhampholeon nebulauctor",
+      "original_authorship": "BRANCH, BAYLISS & TOLLEY, 2014",
+      "japanese_name": null,
+      "provisional_distribution_note": "モザンビーク。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0185",
+      "scientific_name": "Rhampholeon nicolai",
+      "original_authorship": "MENEGON, LYAKURWA, LOADER & TOLLEY, 2022",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0186",
+      "scientific_name": "Rhampholeon platyceps",
+      "original_authorship": "GÜNTHER, 1893",
+      "japanese_name": null,
+      "provisional_distribution_note": "モザンビーク・マラウイ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0187",
+      "scientific_name": "Rhampholeon plumptrei",
+      "original_authorship": "HUGHES, BEHANGANA, TILBURY, MENEGON, KUSAMBA, & GREENBAUM, 2024",
+      "japanese_name": null,
+      "provisional_distribution_note": "ウガンダ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0188",
+      "scientific_name": "Rhampholeon princeeai",
+      "original_authorship": "MENEGON, LYAKURWA, LOADER & TOLLEY, 2022",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0189",
+      "scientific_name": "Rhampholeon rubeho",
+      "original_authorship": "MENEGON, LYAKURWA, LOADER & TOLLEY, 2022",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0190",
+      "scientific_name": "Rhampholeon sabini",
+      "original_authorship": "MENEGON, LYAKURWA, LOADER & TOLLEY, 2022",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0191",
+      "scientific_name": "Rhampholeon spectrum",
+      "original_authorship": "(BUCHHOLZ, 1874)",
+      "japanese_name": null,
+      "provisional_distribution_note": "赤道ギニア・中央アフリカ共和国・カメルーン・ガボン・コンゴ共和国（原文Congo）・ナイジェリア。",
+      "paragraph_ids": [
+        "CH07-P007",
+        "CH20-P054",
+        "CH20-P055",
+        "CH20-P056"
+      ],
+      "paragraph_match_methods": {
+        "CH07-P007": [
+          "exact_scientific_name_in_text"
+        ],
+        "CH20-P054": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "CH20-P055": [
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "CH20-P056": [
+          "species_section",
+          "explicit_taxon_id"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0192",
+      "scientific_name": "Rhampholeon spinosus",
+      "original_authorship": "(MATSCHIE, 1892)",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [
+        "CH10-P007"
+      ],
+      "paragraph_match_methods": {
+        "CH10-P007": [
+          "exact_scientific_name_in_text"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0193",
+      "scientific_name": "Rhampholeon temporalis",
+      "original_authorship": "(MATSCHIE, 1892)",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0194",
+      "scientific_name": "Rhampholeon tilburyi",
+      "original_authorship": "BRANCH, BAYLISS & TOLLEY, 2014",
+      "japanese_name": null,
+      "provisional_distribution_note": "モザンビーク。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0195",
+      "scientific_name": "Rhampholeon uluguruensis",
+      "original_authorship": "TILBURY & EMMRICH, 1996",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0196",
+      "scientific_name": "Rhampholeon viridis",
+      "original_authorship": "MARIAUX & TILBURY, 2006",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0197",
+      "scientific_name": "Rhampholeon waynelotteri",
+      "original_authorship": "MENEGON, LYAKURWA, LOADER & TOLLEY, 2022",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0198",
+      "scientific_name": "Rieppeleon brachyurus",
+      "original_authorship": "(GÜNTHER, 1893)",
+      "japanese_name": null,
+      "provisional_distribution_note": "モザンビーク・タンザニア・マラウイ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0199",
+      "scientific_name": "Rieppeleon brevicaudatus",
+      "original_authorship": "(MATSCHIE, 1892)",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア・ケニア。",
+      "paragraph_ids": [
+        "CH10-P007"
+      ],
+      "paragraph_match_methods": {
+        "CH10-P007": [
+          "exact_scientific_name_in_text"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0200",
+      "scientific_name": "Rieppeleon kerstenii",
+      "original_authorship": "(PETERS, 1868)",
+      "japanese_name": null,
+      "provisional_distribution_note": "ケニア・タンザニア。robecchiiに付くソマリア・エチオピア等の範囲は分類確認待ち。",
+      "paragraph_ids": [
+        "CH20-P057",
+        "CH20-P058"
+      ],
+      "paragraph_match_methods": {
+        "CH20-P057": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "CH20-P058": [
+          "species_section",
+          "explicit_taxon_id"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0201",
+      "scientific_name": "Trioceros affinis",
+      "original_authorship": "(RÜPPELL, 1845)",
+      "japanese_name": null,
+      "provisional_distribution_note": "エチオピア。",
+      "paragraph_ids": [
+        "CH20-P059",
+        "CH20-P060"
+      ],
+      "paragraph_match_methods": {
+        "CH20-P059": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "CH20-P060": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0202",
+      "scientific_name": "Trioceros balebicornutus",
+      "original_authorship": "(TILBURY, 1998)",
+      "japanese_name": null,
+      "provisional_distribution_note": "エチオピア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0203",
+      "scientific_name": "Trioceros bitaeniatus",
+      "original_authorship": "(FISCHER, 1884)",
+      "japanese_name": null,
+      "provisional_distribution_note": "東アフリカなどの記載。ソマリア・南スーダンの記録に留保があり、旧表記S Sudanと現在の国名との対応も未確認。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0204",
+      "scientific_name": "Trioceros camerunensis",
+      "original_authorship": "(MÜLLER, 1909)",
+      "japanese_name": null,
+      "provisional_distribution_note": "カメルーン。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0205",
+      "scientific_name": "Trioceros chapini",
+      "original_authorship": "(DE WITTE, 1964)",
+      "japanese_name": null,
+      "provisional_distribution_note": "コンゴ民主共和国・赤道ギニア・ガボン。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0206",
+      "scientific_name": "Trioceros conirostratus",
+      "original_authorship": "(TILBURY, 1998)",
+      "japanese_name": null,
+      "provisional_distribution_note": "南スーダン・ウガンダ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0207",
+      "scientific_name": "Trioceros cristatus",
+      "original_authorship": "(STUTCHBURY, 1837)",
+      "japanese_name": null,
+      "provisional_distribution_note": "赤道ギニア・中央アフリカ共和国・カメルーン・ガボン・コンゴ共和国（原文Congo）・ナイジェリア・トーゴ・ガーナ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0208",
+      "scientific_name": "Trioceros deremensis",
+      "original_authorship": "(MATSCHIE, 1892)",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0209",
+      "scientific_name": "Trioceros ellioti",
+      "original_authorship": "(GÜNTHER, 1895)",
+      "japanese_name": null,
+      "provisional_distribution_note": "コンゴ民主共和国・南スーダン・タンザニア・ケニア・ウガンダ・ルワンダ・ブルンジ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0210",
+      "scientific_name": "Trioceros feae",
+      "original_authorship": "(BOULENGER, 1906)",
+      "japanese_name": null,
+      "provisional_distribution_note": "赤道ギニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0211",
+      "scientific_name": "Trioceros fuelleborni",
+      "original_authorship": "(TORNIER, 1900)",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0212",
+      "scientific_name": "Trioceros goetzei",
+      "original_authorship": "(TORNIER, 1899)",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア・マラウイ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0213",
+      "scientific_name": "Trioceros hanangensis",
+      "original_authorship": "KRAUSE & BÖHME, 2010",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0214",
+      "scientific_name": "Trioceros harennae",
+      "original_authorship": "(LARGEN, 1995)",
+      "japanese_name": null,
+      "provisional_distribution_note": "エチオピア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0215",
+      "scientific_name": "Trioceros hoehnelii",
+      "original_authorship": "(STEINDACHNER, 1891)",
+      "japanese_name": null,
+      "provisional_distribution_note": "ケニア・ウガンダ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0216",
+      "scientific_name": "Trioceros incornutus",
+      "original_authorship": "(LOVERIDGE, 1932)",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア・マラウイ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0217",
+      "scientific_name": "Trioceros ituriensis",
+      "original_authorship": "(SCHMIDT, 1919)",
+      "japanese_name": null,
+      "provisional_distribution_note": "コンゴ民主共和国・ケニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0218",
+      "scientific_name": "Trioceros jacksonii",
+      "original_authorship": "(BOULENGER, 1896)",
+      "japanese_name": "ジャクソンカメレオン",
+      "provisional_distribution_note": "ケニア・タンザニア。",
+      "paragraph_ids": [
+        "P-CH20-T0218-001",
+        "P-CH20-T0218-002",
+        "P-CH20-T0218-003",
+        "P-CH20-T0218-004",
+        "P-CH20-T0218-005"
+      ],
+      "paragraph_match_methods": {
+        "P-CH20-T0218-001": [
+          "exact_scientific_name_in_text",
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0218-002": [
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0218-003": [
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0218-004": [
+          "species_section",
+          "explicit_taxon_id"
+        ],
+        "P-CH20-T0218-005": [
+          "species_section",
+          "explicit_taxon_id"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0219",
+      "scientific_name": "Trioceros johnstoni",
+      "original_authorship": "(BOULENGER, 1901)",
+      "japanese_name": null,
+      "provisional_distribution_note": "コンゴ民主共和国・ウガンダ・ルワンダ・ブルンジ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0220",
+      "scientific_name": "Trioceros kinangopensis",
+      "original_authorship": "STIPALA, LUTZMANN, MALONZA, WILKINSON, GODLEY, NYAMACHE & EVANS, 2012",
+      "japanese_name": null,
+      "provisional_distribution_note": "ケニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0221",
+      "scientific_name": "Trioceros kinetensis",
+      "original_authorship": "(SCHMIDT, 1943)",
+      "japanese_name": null,
+      "provisional_distribution_note": "南スーダン。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0222",
+      "scientific_name": "Trioceros laterispinis",
+      "original_authorship": "(LOVERIDGE, 1932)",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0223",
+      "scientific_name": "Trioceros marsabitensis",
+      "original_authorship": "(TILBURY, 1991)",
+      "japanese_name": null,
+      "provisional_distribution_note": "ケニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0224",
+      "scientific_name": "Trioceros melleri",
+      "original_authorship": "(GRAY, 1865)",
+      "japanese_name": null,
+      "provisional_distribution_note": "モザンビーク・タンザニア・マラウイ。",
+      "paragraph_ids": [
+        "CH09-P009",
+        "P-CH25-013"
+      ],
+      "paragraph_match_methods": {
+        "CH09-P009": [
+          "exact_scientific_name_in_text"
+        ],
+        "P-CH25-013": [
+          "exact_scientific_name_in_text"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0225",
+      "scientific_name": "Trioceros montium",
+      "original_authorship": "(BUCHHOLZ, 1874)",
+      "japanese_name": null,
+      "provisional_distribution_note": "カメルーン。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0226",
+      "scientific_name": "Trioceros narraioca",
+      "original_authorship": "(NEČAS, MODRY & SLAPETA, 2003)",
+      "japanese_name": null,
+      "provisional_distribution_note": "ケニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0227",
+      "scientific_name": "Trioceros ntunte",
+      "original_authorship": "(NEČAS, MODRY & SLAPETA, 2005)",
+      "japanese_name": null,
+      "provisional_distribution_note": "ケニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0228",
+      "scientific_name": "Trioceros nyirit",
+      "original_authorship": "STIPALA, LUTZMANN, MALONZA, BORGHESIO, WILKINSON, GODLEY & EVANS, 2011",
+      "japanese_name": null,
+      "provisional_distribution_note": "ケニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0229",
+      "scientific_name": "Trioceros oweni",
+      "original_authorship": "(GRAY, 1831)",
+      "japanese_name": null,
+      "provisional_distribution_note": "コンゴ民主共和国・赤道ギニア・中央アフリカ共和国・カメルーン・アンゴラ・ガボン・ナイジェリア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0230",
+      "scientific_name": "Trioceros perreti",
+      "original_authorship": "(KLAVER & BÖHME, 1992)",
+      "japanese_name": null,
+      "provisional_distribution_note": "カメルーン。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0231",
+      "scientific_name": "Trioceros pfefferi",
+      "original_authorship": "(TORNIER, 1900)",
+      "japanese_name": null,
+      "provisional_distribution_note": "カメルーン。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0232",
+      "scientific_name": "Trioceros quadricornis",
+      "original_authorship": "(TORNIER, 1899)",
+      "japanese_name": null,
+      "provisional_distribution_note": "カメルーン・ナイジェリア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0233",
+      "scientific_name": "Trioceros rudis",
+      "original_authorship": "(BOULENGER, 1906)",
+      "japanese_name": null,
+      "provisional_distribution_note": "コンゴ民主共和国・南スーダン・ケニア・ウガンダ・ルワンダ・ブルンジ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0234",
+      "scientific_name": "Trioceros schoutedeni",
+      "original_authorship": "(LAURENT, 1952)",
+      "japanese_name": null,
+      "provisional_distribution_note": "コンゴ民主共和国・ルワンダ。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0235",
+      "scientific_name": "Trioceros schubotzi",
+      "original_authorship": "(STERNFELD, 1912)",
+      "japanese_name": null,
+      "provisional_distribution_note": "ケニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0236",
+      "scientific_name": "Trioceros serratus",
+      "original_authorship": "(MERTENS, 1922)",
+      "japanese_name": null,
+      "provisional_distribution_note": "カメルーン。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0237",
+      "scientific_name": "Trioceros sternfeldi",
+      "original_authorship": "(RAND, 1963)",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0238",
+      "scientific_name": "Trioceros tempeli",
+      "original_authorship": "(TORNIER, 1899)",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0239",
+      "scientific_name": "Trioceros werneri",
+      "original_authorship": "(TORNIER, 1899)",
+      "japanese_name": null,
+      "provisional_distribution_note": "タンザニア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0240",
+      "scientific_name": "Trioceros wiedersheimi",
+      "original_authorship": "(NIEDEN, 1910)",
+      "japanese_name": null,
+      "provisional_distribution_note": "カメルーン・ナイジェリア。",
+      "paragraph_ids": [],
+      "paragraph_match_methods": {},
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    },
+    {
+      "id": "T0241",
+      "scientific_name": "Trioceros wolfgangboehmei",
+      "original_authorship": "KOPPETSCH, NEČAS & WIPFLER, 2021",
+      "japanese_name": null,
+      "provisional_distribution_note": "エチオピア。",
+      "paragraph_ids": [
+        "CH20-P060"
+      ],
+      "paragraph_match_methods": {
+        "CH20-P060": [
+          "exact_scientific_name_in_text"
+        ]
+      },
+      "page_numbers": null,
+      "nomenclature_reverified_in_integration": false
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "scope": "既存N. franklinaeの2段落の置換候補。旧稿を上書きしない。",
+  "paragraphs": [
+    {
+      "paragraph_id": "P-CH20-T0162-006",
+      "replaces_paragraph_id": "P-CH20-T0162-001",
+      "replacement_reason": "原表画像で標本数・番号・全長の差を確認し、分母と加算値を確定した扱いにしないため。",
+      "chapter_id": "CH20",
+      "section": "Nadzikambia franklinae",
+      "taxon_id": "T0162",
+      "text": "Nadzikambia franklinaeは、モザンビークのNamuliにある森林の標本をもとに2026年に記載された。原著の表5には雄1標本と雌6標本が並ぶが、本文の雌の標本番号の列挙は5番号にとどまり、表との番号の対応にも未解決の点がある。雄の頭胴長70.3ミリメートルと尾長88.1ミリメートルを足すと158.4ミリメートルになる一方、本文の全長は158.1ミリメートルと記される。いずれも1標本についての記述であり、標本数や長さを確定値として比較する前に、この差の理由を確認する必要がある。",
+      "text_sha256": "2b561989b283a20d843795e7a29b760661b1084eb656b81858c280062af8e945",
+      "body_characters_excluding_whitespace": 249,
+      "claim_ids": [
+        "C-B10-041",
+        "C-B10-090",
+        "C-B10-091"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-041",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "Taxonomic synonymy; Holotype/paratypes; Table 5"
+          ],
+          "limitations": "雄1標本の値を雄の平均や最大にしない。雌の破損尾を完全長として混ぜない。"
+        },
+        {
+          "claim_id": "C-B10-090",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.224 Holotype description（PDF index17）",
+            "p.225 Table 5 PEM R21165 column（PDF index18）"
+          ],
+          "limitations": "表値または本文値のどちらが正しい実測かは未確定。平均・最大として使わない。"
+        },
+        {
+          "claim_id": "C-B10-091",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.224 Paratypes（PDF index17）",
+            "p.225 Table 5 catalogue row/sex row（PDF index18）"
+          ],
+          "limitations": "数字の似た標本番号を同一標本と自動的に扱わない。7列の存在と7個体の独立確認を区別。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-replacements.md",
+      "source_paragraph_id": "P-CH20-T0162-006",
+      "adoption": "旧段落を保存した置換候補。選択時は旧段落を除いて新段落を1回だけ計上。B15の追加レビューで限定稿として支持。",
+      "scientific_acceptance_completed": false,
+      "review_state": "別担当が原誌7頁と置換本文を確認済み。原著内差の原因・標本対応・章全体受入は未解決。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-nadzikambia-review.json"
+    },
+    {
+      "paragraph_id": "P-CH20-T0162-007",
+      "replaces_paragraph_id": "P-CH20-T0162-003",
+      "replacement_reason": "原表画像で標本数・番号・全長の差を確認し、分母と加算値を確定した扱いにしないため。",
+      "chapter_id": "CH20",
+      "section": "Nadzikambia franklinae",
+      "taxon_id": "T0162",
+      "text": "繁殖について、原著の自然史欄は、11月に採集した雌のうち1標本を除いて成熟した体内卵を7〜10個持ち、残る1標本には未成熟の卵が8個あったと報告している。表5に従えば雌は6標本だが、本文の番号一覧との対応が揃わないため、卵の記録を正確に何個体分として比較できるかは保留する。確かめられたのは採集時の体内の状態を記した原著の説明であり、産卵から孵化まで追跡した結果ではない。年間の産卵回数、孵化率、成熟までの年数も、この記録だけではわからない。",
+      "text_sha256": "0c61156c36c8c40241c3b78adeb5790693d3aff2d8e3e56714ecc90bc2f2315f",
+      "body_characters_excluding_whitespace": 221,
+      "claim_ids": [
+        "C-B10-091",
+        "C-B10-092"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-091",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.224 Paratypes（PDF index17）",
+            "p.225 Table 5 catalogue row/sex row（PDF index18）"
+          ],
+          "limitations": "数字の似た標本番号を同一標本と自動的に扱わない。7列の存在と7個体の独立確認を区別。"
+        },
+        {
+          "claim_id": "C-B10-092",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "pp.227–228 Natural History（PDF indices20–21）",
+            "p.225 Table5; p.224 Paratypes"
+          ],
+          "limitations": "独立に確定した5雌の産卵・孵化結果ではない。体内卵、産卵、孵化、年間回数を混同しない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-replacements.md",
+      "source_paragraph_id": "P-CH20-T0162-007",
+      "adoption": "旧段落を保存した置換候補。選択時は旧段落を除いて新段落を1回だけ計上。B15の追加レビューで限定稿として支持。",
+      "scientific_acceptance_completed": false,
+      "review_state": "別担当が原誌7頁と置換本文を確認済み。原著内差の原因・標本対応・章全体受入は未解決。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-nadzikambia-review.json"
+    }
+  ]
+}
