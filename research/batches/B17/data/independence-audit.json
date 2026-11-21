@@ -1,0 +1,57 @@
+{
+  "source_documents": 19,
+  "primary_research_papers": 9,
+  "conservative_observation_analysis_groups": 7,
+  "strictly_independent_dataset_count": null,
+  "strict_count_note": "7群は整理上の研究群で、群間の過去出現記録や飼育記録の重複まで排除した厳密な独立データ数ではない。",
+  "groups": {
+    "Tolley-Malawi2016": [
+      "S-B17-007"
+    ],
+    "Tarzan-2020-2021-field": [
+      "S-B17-008"
+    ],
+    "Mondanaro2024-model": [
+      "S-B17-009"
+    ],
+    "Robinson-Madagascar2013-2014": [
+      "S-B17-010",
+      "S-B17-014",
+      "S-B17-015"
+    ],
+    "Aduriz2026-ZIMS": [
+      "S-B17-013"
+    ],
+    "Holland-Oahu2009": [
+      "S-B17-016"
+    ],
+    "Sagi-Israel2021-2023": [
+      "S-B17-017"
+    ]
+  },
+  "cross_batch_duplicates": {
+    "S-B17-013": [
+      "S-B08-012"
+    ]
+  },
+  "linked_programmes": [
+    {
+      "sources": [
+        "S-B17-008",
+        "S-B17-011",
+        "S-B17-012"
+      ],
+      "note": "同じ種の現地事業・実施団体。計画や活動報告を原著と独立した効果実証として加算しない。"
+    }
+  ],
+  "proposed_cross_batch_duplicates": [
+    {
+      "source": "S-B17-016",
+      "batch": "B09",
+      "source_number": 10,
+      "source_label_at_observation": "B09の資料010（S）",
+      "observed_commit": "c414ec415650277f59061c13f0f8a6b04b2a3694",
+      "status": "B17基点mainには未収録の提案。現行mainの確定ID参照ではない。"
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "reviewer": "別作業担当AI / B12担当 /root/b09_regions",
+  "review_type": "独立AI資料照合。人間の学術査読ではない。",
+  "reviewed_at_utc": "2026-11-21T16:27:55.320887+00:00",
+  "subject": "B17 v0.1-initial",
+  "manifest_path": "drafts/v0.1-initial/manifest.json",
+  "manifest_sha256": "d40c8dc9fa57e04d00756e833ef7a65cbbf69df640deaf499e2eb696a72f7e4a",
+  "frozen_file_count": 26,
+  "full_important_claim_coverage": "35/35",
+  "method": "固定初稿から主張を取り出し、原PDF・XML・公式または著者公開のWeb本文を独立に読み、取得範囲・数値・日付・対象分類・推論の強さを照合した。通常のWeb調査でありDeep Researchを使用した記録ではない。",
+  "raw_cache_location": "原資料はrepo外 primary-b17。レビューが新規作成した原頁レンダリングもrepo外。",
+  "counts": {
+    "sources_audited": 19,
+    "local_raw_files_hash_verified": 9
+  },
+  "records": [
+    {
+      "source_id": "S-B17-001",
+      "url": "https://portals.iucn.org/library/sites/library/files/documents/RL-2001-001-2nd.pdf",
+      "doi": null,
+      "checked_at_utc": "2026-11-21T16:27:55.320887+00:00",
+      "independent_read_scope": "原PDF 第II部11/12/14、DD/NEとCR/EN定義。",
+      "independent_web_refs": [],
+      "supports_claim_ids": [
+        "C-B17-001",
+        "C-B17-002",
+        "C-B17-004",
+        "C-B17-033",
+        "C-B17-035"
+      ],
+      "unread_limit_preserved": true,
+      "extra_note": "著者が未取得とした範囲を取得済みに変更していない。",
+      "raw_file_name": "iucn-categories2012.pdf",
+      "raw_sha256": "b23a4458722a5507b70d00631872f82e9076278611ae7fe5d7cf582bcab40804",
+      "raw_sha_matches": true,
+      "raw_bytes_match": true
+    },
+    {
+      "source_id": "S-B17-002",
+      "url": "https://nrl.iucnredlist.org/assessment/supporting-information",
+      "doi": null,
+      "checked_at_utc": "2026-11-21T16:27:55.320887+00:00",
+      "independent_read_scope": "公式検索収録の評価要約・分類・訂正案内。直接openは403。",
+      "independent_web_refs": [
+        "turn844713958search0",
+        "turn960837011search1",
+        "turn654574761search1"
+      ],
+      "supports_claim_ids": [
+        "C-B17-003",
+        "C-B17-033"
+      ],
+      "unread_limit_preserved": true,
+      "extra_note": "著者が未取得とした範囲を取得済みに変更していない。"
+    },
+    {
+      "source_id": "S-B17-003",
+      "url": "https://nc.iucnredlist.org/redlist/content/attachment_files/RedListGuidelines.pdf",
+      "doi": null,
+      "checked_at_utc": "2026-11-21T16:27:55.320887+00:00",
+      "independent_read_scope": "公式PDFのWeb抽出：版16表紙、pp.13–14の理由、NE/DD。PDFファイル自体は未取得。",
+      "independent_web_refs": [
+        "turn430335663view2",
+        "turn821991725view5"
+      ],
+      "supports_claim_ids": [
+        "C-B17-002",
+        "C-B17-005"
+      ],
+      "unread_limit_preserved": true,
+      "extra_note": "著者が未取得とした範囲を取得済みに変更していない。"
+    },
+    {
+      "source_id": "S-B17-004",
+      "url": "https://nc.iucnredlist.org/redlist/content/attachment_files/2025-1_RL_Table_7.pdf",
+      "doi": null,
+      "checked_at_utc": "2026-11-21T16:27:55.320887+00:00",
+      "independent_read_scope": "公式PDFのWeb抽出：Calumma tarzanの行。直接PDF取得は403。",
+      "independent_web_refs": [
+        "turn821991725view2"
+      ],
+      "supports_claim_ids": [
+        "C-B17-004",
+        "C-B17-023",
+        "C-B17-033"
+      ],
+      "unread_limit_preserved": true,
+      "extra_note": "著者が未取得とした範囲を取得済みに変更していない。"
+    },
+    {
+      "source_id": "S-B17-005",
+      "url": "https://nc.iucnredlist.org/redlist/content/attachment_files/2025-2_RL_Table7.pdf",
+      "doi": null,
+      "checked_at_utc": "2026-11-21T16:27:55.320887+00:00",
+      "independent_read_scope": "公式PDFのWeb抽出：日付・G/N/E凡例。追加でtarzan行も確認したが、著者の初回取得範囲は書き換えない。",
+      "independent_web_refs": [
+        "turn821991725view1",
+        "turn821991725view3",
+        "turn821991725view4"
+      ],
+      "supports_claim_ids": [
+        "C-B17-005",
+        "C-B17-023"
+      ],
+      "unread_limit_preserved": true,
+      "extra_note": "著者が未取得とした範囲を取得済みに変更していない。"
+    },
+    {
+      "source_id": "S-B17-006",
+      "url": "https://speciesstatus.sanbi.org/assessment/last-assessment/2558/",
+      "doi": null,
+      "checked_at_utc": "2026-11-21T16:27:55.320887+00:00",
+      "independent_read_scope": "公式の検索収録本文：2017-05、地域・区分、Population/Threats。直接openは403でPDF画像未読。",
+      "independent_web_refs": [
+        "turn956279725search1"
+      ],
+      "supports_claim_ids": [
+        "C-B17-006",
+        "C-B17-007",
+        "C-B17-033"
+      ],
+      "unread_limit_preserved": true,
+      "extra_note": "著者が未取得とした範囲を取得済みに変更していない。"
+    },
+    {
+      "source_id": "S-B17-007",
+      "url": "https://doi.org/10.1017/S0030605320000952",
+      "doi": "10.1017/S0030605320000952",
+      "checked_at_utc": "2026-11-21T16:27:55.320887+00:00",
+      "independent_read_scope": "原PDF pp.451–454、Methods/Results/Discussion、Table1画像。個体数と森林面積の単位を確認。",
+      "independent_web_refs": [],
+      "supports_claim_ids": [
+        "C-B17-008",
+        "C-B17-009",
+        "C-B17-010",
+        "C-B17-011",
+        "C-B17-034"
+      ],
+      "unread_limit_preserved": true,
+      "extra_note": "著者が未取得とした範囲を取得済みに変更していない。",
+      "raw_file_name": "tolley2021.pdf",
+      "raw_sha256": "d239949af8c5a87bd8fa1dda24a4ea43e9508a94a8427fbaa7662eb02922424b",
+      "raw_sha_matches": true,
+      "raw_bytes_match": true
+    },
+    {
+      "source_id": "S-B17-008",
+      "url": "https://doi.org/10.1080/21564574.2023.2291358",
+      "doi": "10.1080/21564574.2023.2291358",
+      "checked_at_utc": "2026-11-21T16:27:55.320887+00:00",
+      "independent_read_scope": "著者公開の出版版本文のWeb抽出：Methods、Results、Table2/3、Discussion、謝辞。表画像・補足は未取得。",
+      "independent_web_refs": [
+        "turn825268364view1",
+        "turn825268364view6",
+        "turn755682031view4",
+        "turn816731834view4"
+      ],
+      "supports_claim_ids": [
+        "C-B17-012",
+        "C-B17-013",
+        "C-B17-032",
+        "C-B17-034"
+      ],
+      "unread_limit_preserved": true,
+      "extra_note": "著者が未取得とした範囲を取得済みに変更していない。"
+    },
+    {
+      "source_id": "S-B17-009",
+      "url": "https://www.nature.com/articles/s42003-024-06597-5",
+      "doi": "10.1038/s42003-024-06597-5",
+      "checked_at_utc": "2026-11-21T16:27:55.320887+00:00",
+      "independent_read_scope": "原著XML Methods、Results、Discussion。補足・コードの全再計算なし。",
+      "independent_web_refs": [],
+      "supports_claim_ids": [
+        "C-B17-017",
+        "C-B17-018",
+        "C-B17-019",
+        "C-B17-035"
+      ],
+      "unread_limit_preserved": true,
+      "extra_note": "著者が未取得とした範囲を取得済みに変更していない。",
+      "raw_file_name": "mondanaro2024.xml",
+      "raw_sha256": "a81a5b85e098092f6408301168e0df9df8d3a8e819c984ee3fd21c008b052545",
+      "raw_sha_matches": true,
+      "raw_bytes_match": true
+    },
+    {
+      "source_id": "S-B17-010",
+      "url": "https://doi.org/10.1016/j.envc.2022.100577",
+      "doi": "10.1016/j.envc.2022.100577",
+      "checked_at_utc": "2026-11-21T16:27:55.320887+00:00",
+      "independent_read_scope": "原PDF Methods、Table1画像、Resultsと研究計画の説明。",
+      "independent_web_refs": [],
+      "supports_claim_ids": [
+        "C-B17-030",
+        "C-B17-031"
+      ],
+      "unread_limit_preserved": true,
+      "extra_note": "著者が未取得とした範囲を取得済みに変更していない。",
+      "raw_file_name": "local-use2022.pdf",
+      "raw_sha256": "4a4b693c69c53f59302f6b5a7e69dbb50ba9538eb62e7d0ad11e8792b43cbb25",
+      "raw_sha_matches": true,
+      "raw_bytes_match": true
+    },
+    {
+      "source_id": "S-B17-011",
+      "url": "https://www.madagasikara-voakajy.org/publications/species-conservation-strategy-calumma-tarzan",
+      "doi": null,
+      "checked_at_utc": "2026-11-21T16:27:55.320887+00:00",
+      "independent_read_scope": "原PDF Introduction、謝辞・参加者、Objectives6/7/8の表。",
+      "independent_web_refs": [],
+      "supports_claim_ids": [
+        "C-B17-020",
+        "C-B17-021",
+        "C-B17-032",
+        "C-B17-034"
+      ],
+      "unread_limit_preserved": true,
+      "extra_note": "著者が未取得とした範囲を取得済みに変更していない。",
+      "raw_file_name": "calumma-strategy.pdf",
+      "raw_sha256": "8cdde1b9e3595ea756183b49f546a8bc6fc287da323f491772cec5aae77013fa",
+      "raw_sha_matches": true,
+      "raw_bytes_match": true
+    },
+    {
+      "source_id": "S-B17-012",
+      "url": "https://www.madagasikara-voakajy.org/publications/annual-report-2025-english-version",
+      "doi": null,
+      "checked_at_utc": "2026-11-21T16:27:55.320887+00:00",
+      "independent_read_scope": "原PDF p.10とp.12の画像、関連する本文抽出。活動量と方法欠落を確認。",
+      "independent_web_refs": [],
+      "supports_claim_ids": [
+        "C-B17-022",
+        "C-B17-023",
+        "C-B17-034"
+      ],
+      "unread_limit_preserved": true,
+      "extra_note": "著者が未取得とした範囲を取得済みに変更していない。",
+      "raw_file_name": "mv-report2025.pdf",
+      "raw_sha256": "014cd19e64a49b3cb5e0c90b29d893cc89ad2c21175df4d708e7ad5c830d19d8",
+      "raw_sha_matches": true,
+      "raw_bytes_match": true
+    },
+    {
+      "source_id": "S-B17-013",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/zoo.70078",
+      "doi": "10.1002/zoo.70078",
+      "checked_at_utc": "2026-11-21T16:27:55.320887+00:00",
+      "independent_read_scope": "出版社の本文、Methods冒頭、Results3.1/3.3、Table1/4、Discussion。契約下のZIMS原データは未取得。",
+      "independent_web_refs": [
+        "turn571382545view0",
+        "turn816731834view0",
+        "turn816731834view3"
+      ],
+      "supports_claim_ids": [
+        "C-B17-024",
+        "C-B17-025",
+        "C-B17-034"
+      ],
+      "unread_limit_preserved": true,
+      "extra_note": "著者が未取得とした範囲を取得済みに変更していない。"
+    },
+    {
+      "source_id": "S-B17-014",
+      "url": "https://doi.org/10.5751/ES-09821-230113",
+      "doi": "10.5751/ES-09821-230113",
+      "checked_at_utc": "2026-11-21T16:27:55.320887+00:00",
+      "independent_read_scope": "原PDF Methods、Results prevalence/livelihood/barriers/perceptions。付録を全セル再解析していない。",
+      "independent_web_refs": [],
+      "supports_claim_ids": [
+        "C-B17-026",
+        "C-B17-027",
+        "C-B17-031",
+        "C-B17-035"
+      ],
+      "unread_limit_preserved": true,
+      "extra_note": "著者が未取得とした範囲を取得済みに変更していない。",
+      "raw_file_name": "livelihood2018.pdf",
+      "raw_sha256": "51ae92ce0f69055e2881d2bc5b7a5cc1c6da5accef18f68acae2a14f4bfd6d8e",
+      "raw_sha_matches": true,
+      "raw_bytes_match": true
+    },
+    {
+      "source_id": "S-B17-015",
+      "url": "https://doi.org/10.1016/j.biocon.2018.07.027",
+      "doi": "10.1016/j.biocon.2018.07.027",
+      "checked_at_utc": "2026-11-21T16:27:55.320887+00:00",
+      "independent_read_scope": "著者最終稿PDF Methods2.1–2.4、Results3.2–3.3、Table2画像と脚注。版と分母を分離。",
+      "independent_web_refs": [],
+      "supports_claim_ids": [
+        "C-B17-028",
+        "C-B17-029",
+        "C-B17-031",
+        "C-B17-035"
+      ],
+      "unread_limit_preserved": true,
+      "extra_note": "著者が未取得とした範囲を取得済みに変更していない。",
+      "raw_file_name": "supplychain2018.pdf",
+      "raw_sha256": "45564ce62d2ea38b7989b8fd4c0aee466a7b0f01f3d59b6a6936c4cbf49c2b76",
+      "raw_sha_matches": true,
+      "raw_bytes_match": true
+    },
+    {
+      "source_id": "S-B17-016",
+      "url": "https://doi.org/10.1007/s10531-009-9773-5",
+      "doi": "10.1007/s10531-009-9773-5",
+      "checked_at_utc": "2026-11-21T16:27:55.320887+00:00",
+      "independent_read_scope": "原PDF Abstract、Methods、Results、Discussion冒頭。貝数の内部差は解消しない。",
+      "independent_web_refs": [],
+      "supports_claim_ids": [
+        "C-B17-016"
+      ],
+      "unread_limit_preserved": true,
+      "extra_note": "著者が未取得とした範囲を取得済みに変更していない。",
+      "raw_file_name": "holland2010.pdf",
+      "raw_sha256": "3281e6d96a361f078af58523a57e0c4eb1ec654c47b96f4606791b116b8bfe7d",
+      "raw_sha_matches": true,
+      "raw_bytes_match": true
+    },
+    {
+      "source_id": "S-B17-017",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2351989425006407",
+      "doi": "10.1016/j.gecco.2025.e04038",
+      "checked_at_utc": "2026-11-21T16:27:55.320887+00:00",
+      "independent_read_scope": "著者公開ページの出版版本文抽出、方法・結果・生態的な罠の制限。添付補足の全読了なし。",
+      "independent_web_refs": [
+        "turn755682031view3",
+        "turn825268364view4",
+        "turn825268364view5"
+      ],
+      "supports_claim_ids": [
+        "C-B17-014",
+        "C-B17-015"
+      ],
+      "unread_limit_preserved": true,
+      "extra_note": "著者が未取得とした範囲を取得済みに変更していない。"
+    },
+    {
+      "source_id": "S-B17-018",
+      "url": "https://nc.iucnredlist.org/redlist/content/attachment_files/Green_Status_Supplementary_Information_193482_Calumma_tarzan.pdf",
+      "doi": null,
+      "checked_at_utc": "2026-11-21T16:27:55.320887+00:00",
+      "independent_read_scope": "公式PDFのWeb抽出で図S1/S2説明を確認。数値図・評価原票は未取得のまま。追加表示された表断片は新しい効果主張に採用しない。",
+      "independent_web_refs": [
+        "turn654574761view0",
+        "turn654574761view1"
+      ],
+      "supports_claim_ids": [],
+      "unread_limit_preserved": true,
+      "extra_note": "著者が未取得とした範囲を取得済みに変更していない。"
+    },
+    {
+      "source_id": "S-B17-019",
+      "url": "https://nrl.iucnredlist.org/assessment/updates",
+      "doi": null,
+      "checked_at_utc": "2026-11-21T16:27:55.320887+00:00",
+      "independent_read_scope": "公式予定表と引用・公開案内の検索収録。予定日と公開実績を同一にせず、締切時最新版の未確定を支持。",
+      "independent_web_refs": [
+        "turn654574761search0",
+        "turn956279725search3",
+        "turn926099336search8"
+      ],
+      "supports_claim_ids": [],
+      "unread_limit_preserved": true,
+      "extra_note": "著者が未取得とした範囲を取得済みに変更していない。"
+    }
+  ]
+}
