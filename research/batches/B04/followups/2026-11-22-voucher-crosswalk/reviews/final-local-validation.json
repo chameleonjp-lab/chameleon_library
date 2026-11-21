@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-11-21T15:28:02.205281+00:00",
+  "command": "python scripts/validate_research.py",
+  "exit_code": 0,
+  "errors": 0,
+  "warnings": 79,
+  "json_files": 382,
+  "frozen_files_verified": 7,
+  "limits": "機械検査は科学的正しさの証明ではない。79警告はmain既存の相対リンク・旧スキーマ25と、PR20固定管理初稿の歴史リンク54。",
+  "validation_output": "pass_with_limits: errors=0, warnings=79, JSON=382\n対象とした機械検査で阻害エラーがないこと。研究完了・科学的正しさ・外部URL到達を意味しません。",
+  "base_commit": "b5e7f348b8dff8195689290a03101d928e75143c"
+}
