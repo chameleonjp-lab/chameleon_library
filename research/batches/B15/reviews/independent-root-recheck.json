@@ -1,0 +1,43 @@
+{
+  "reviewer": "/root",
+  "author": "/root/b16_trade",
+  "date": "2026-11-22",
+  "timezone": "Asia/Tokyo",
+  "review_kind": "執筆担当とは別のAIによる修正後再確認。人間の学術査読ではない。",
+  "initial_review": "reviews/independent-root-review.json",
+  "response": "reviews/author-response.json",
+  "frozen_manifest_sha256": "7d04500a15d088f32e632f2839243435170a614bafadb0cbaa6368ec1c311490",
+  "frozen_files_unchanged": 29,
+  "changed_claim_ids": [
+    "C-B15-007",
+    "C-B15-035"
+  ],
+  "other_claims_scientific_content_unchanged": 41,
+  "findings": [
+    {
+      "id": "B15-R01",
+      "status": "解消",
+      "scope": "C007、Q26-02、本文、evidence、比較、図案。原著Farfánの6名班の探索時間と日別率の平均に一致。個体密度・延べ人時へ変換していない。"
+    },
+    {
+      "id": "B15-R02",
+      "status": "解消",
+      "scope": "C035、Q27-04、本文、evidence、比較、図案。Eckhardt公開PDF pp.2–4とFig2の横軸age(months)に一致。約2か月齢からの収容、月齢中央値、逃走4/卵詰まり3の打切りを区別。"
+    }
+  ],
+  "source_access_update": {
+    "source_id": "S-B15-014",
+    "additional_log": "L-B15-028",
+    "read_scope": "pp.2–4のResults/MethodsとFig2。全個体の日付・死亡記録や補足の取得を意味しない。",
+    "raw_sha256": "731cba4fe46b66dacc239cc50f54dc11988368b44fc4fca40fad5073e5f5a121",
+    "source_version_note_preserved": true
+  },
+  "all_43_claims_rechecked_in_combination_with_initial_review": true,
+  "unresolved_ticket": "U-B15-013 部分前進・継続、未終結",
+  "ready_for_draft_pr": true,
+  "scientific_completion": false,
+  "limits": [
+    "初回に示した取得範囲の限定を継承する。",
+    "要旨だけの研究・全種適用・動的ページの締切版・個体別生存再解析は未解決。"
+  ]
+}

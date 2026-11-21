@@ -1,0 +1,128 @@
+{
+  "fixed_species": 241,
+  "fixed_genera": 12,
+  "cutoff": "2026-11-20",
+  "scope": "B15で明示対応した名称だけ。原標本を再同定した一覧や全種の飼育資料充足表ではない。",
+  "unique_taxa": 10,
+  "rows": [
+    {
+      "source_id": "S-B15-003",
+      "original_name": "Chamaeleo chamaeleon",
+      "accepted_name": "Chamaeleo chamaeleon",
+      "taxon_id": "T0104",
+      "relation": "同名。南スペインの当該調査個体群のみ。",
+      "fixed_index_match": true
+    },
+    {
+      "source_id": "S-B15-008",
+      "original_name": "Chamaeleo calyptratus",
+      "accepted_name": "Chamaeleo calyptratus",
+      "taxon_id": "T0103",
+      "relation": "同名・幼体の当該実験。",
+      "fixed_index_match": true
+    },
+    {
+      "source_id": "S-B15-009",
+      "original_name": "Chamaeleo calyptratus",
+      "accepted_name": "Chamaeleo calyptratus",
+      "taxon_id": "T0103",
+      "relation": "同名・27雌29雄の幼体。",
+      "fixed_index_match": true
+    },
+    {
+      "source_id": "S-B15-013",
+      "original_name": "Chamaeleo calyptratus",
+      "accepted_name": "Chamaeleo calyptratus",
+      "taxon_id": "T0103",
+      "relation": "同名・約2か月までの幼体。",
+      "fixed_index_match": true
+    },
+    {
+      "source_id": "S-B15-014",
+      "original_name": "Furcifer labordi",
+      "accepted_name": "Furcifer labordi",
+      "taxon_id": "T0120",
+      "relation": "同名・Kirindy個体群。",
+      "fixed_index_match": true
+    },
+    {
+      "source_id": "S-B15-016",
+      "original_name": "Chamaeleo [Furcifer] pardalis",
+      "accepted_name": "Furcifer pardalis",
+      "taxon_id": "T0127",
+      "relation": "原著題名の属表記を保持し固定名へ対応。",
+      "fixed_index_match": true
+    },
+    {
+      "source_id": "S-B15-017",
+      "original_name": "Furcifer pardalis",
+      "accepted_name": "Furcifer pardalis",
+      "taxon_id": "T0127",
+      "relation": "同名・当該雌個体の実験。",
+      "fixed_index_match": true
+    },
+    {
+      "source_id": "S-B15-019",
+      "original_name": "Chamaeleo bitaeniatus",
+      "accepted_name": "Trioceros bitaeniatus",
+      "taxon_id": "T0203",
+      "relation": "属移動/原著綴りを保持。固定分類への名称対応で、原標本の再同定ではない。",
+      "fixed_index_match": true
+    },
+    {
+      "source_id": "S-B15-019",
+      "original_name": "Chamaeleo dilepis",
+      "accepted_name": "Chamaeleo dilepis",
+      "taxon_id": "T0105",
+      "relation": "属移動/原著綴りを保持。固定分類への名称対応で、原標本の再同定ではない。",
+      "fixed_index_match": true
+    },
+    {
+      "source_id": "S-B15-019",
+      "original_name": "Chamaeleo ellioti",
+      "accepted_name": "Trioceros ellioti",
+      "taxon_id": "T0209",
+      "relation": "属移動/原著綴りを保持。固定分類への名称対応で、原標本の再同定ではない。",
+      "fixed_index_match": true
+    },
+    {
+      "source_id": "S-B15-019",
+      "original_name": "Chamaeleo hohnelii",
+      "accepted_name": "Trioceros hoehnelii",
+      "taxon_id": "T0215",
+      "relation": "属移動/原著綴りを保持。固定分類への名称対応で、原標本の再同定ではない。",
+      "fixed_index_match": true
+    },
+    {
+      "source_id": "S-B15-019",
+      "original_name": "Chamaeleo jacksonii",
+      "accepted_name": "Trioceros jacksonii",
+      "taxon_id": "T0218",
+      "relation": "属移動/原著綴りを保持。固定分類への名称対応で、原標本の再同定ではない。",
+      "fixed_index_match": true
+    },
+    {
+      "source_id": "S-B15-019",
+      "original_name": "Chamaeleo schubotzi",
+      "accepted_name": "Trioceros schubotzi",
+      "taxon_id": "T0235",
+      "relation": "属移動/原著綴りを保持。固定分類への名称対応で、原標本の再同定ではない。",
+      "fixed_index_match": true
+    }
+  ],
+  "unassigned_groups": [
+    {
+      "source_id": "S-B15-002",
+      "original_name": "Calumma nasutum group",
+      "taxon_id": null,
+      "reason": "原著の群を固定1種へ割り振らない。"
+    },
+    {
+      "source_id": "S-B15-002",
+      "original_name": "Brookesia superciliaris group",
+      "taxon_id": null,
+      "reason": "原著の群を固定1種へ割り振らない。"
+    }
+  ],
+  "zoo_species_note": "S015の原著202種という旧分母を固定241へ置換しない。36飼育種の全分類概念照合は本B15の対象外。"
+}
