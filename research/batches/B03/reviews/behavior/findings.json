@@ -1,0 +1,149 @@
+[
+  {
+    "local_id": "BEH-001",
+    "severity": "high",
+    "claim_ids": [
+      "C-B03-044"
+    ],
+    "file_locations": [
+      "research/batches/B03/drafts/v1.0-initial/details/02-camouflage-and-signals.md:55",
+      "research/batches/B03/drafts/v1.0-initial/claims.json:C-B03-044.conditions/limitations",
+      "research/batches/B03/drafts/v1.0-initial/sources.json:S-B03-006.results/limitations",
+      "research/batches/B03/drafts/v1.0-initial/unresolved.json:U-B03-017",
+      "research/batches/B03/drafts/v1.0-initial/01-report.md:Q08-01",
+      "research/batches/B03/drafts/v1.0-initial/figure-designs.json:F-B03-006"
+    ],
+    "problem": "白の傾き単独（本文Table 1、p=.186）と補足の白対灰交互作用（p=.005）を「問いが違う」と整理するだけで、本文Table 2にある白対灰の傾き差自体も非有意（grey versus white p=.588）という結果が落ちている。同じ種類の比較に対する本文・補足の違いを隠してしまう。C044の白単独非有意という中心文は正しいが、採用条件と不一致の説明が不十分。",
+    "primary_evidence": [
+      {
+        "url": "https://eprints.bournemouth.ac.uk/41522/1/major-et-al-2025-flap-necked-chameleons-change-colour-to-match-their-background.pdf",
+        "page": "p.5",
+        "figure": "Tables 1–2、Results 3(b)",
+        "access": "保存原著PDF本文を独立に抽出読了。Table 1 white +.004, CI[-.001,.009], p=.186。Table 2 grey versus white −.003, p=.588。"
+      },
+      {
+        "url": "https://doi.org/10.6084/m9.figshare.29064968",
+        "page": "Supplementary Table S1",
+        "figure": "Table S1",
+        "access": "取得済み原DOCX補足の抽出テキストを独立に確認。time:backgroundWhite +.008, SE .003, p=.005。"
+      },
+      {
+        "url": "https://doi.org/10.6084/m9.figshare.28588874.v4",
+        "page": "Colour_analysis.Rmd lines 219–246, 325–343",
+        "figure": null,
+        "access": "公開Rmdを独立読解。w1はdataW、modelLumはdataBとdataWの合算。後者の傾き・対比較には多重比較調整が含まれる。"
+      }
+    ],
+    "required_fix": "本文Table 1の白単独p=.186、本文Table 2の灰対白p=.588、補足Table S1の白×時間p=.005を併記する。公開コードで確認した使用データ・モデルの違いを記し、差の原因やどちらが正しいかは未確定とする。C044/S006/U017/報告/details/図表条件へ反映する。",
+    "verification_limit": "統計モデルは再推定していない。原値の補正もしていない。モデルや使用データの違いはコードで確認したが、それだけで数値の差の全原因を確定しない。"
+  },
+  {
+    "local_id": "BEH-002",
+    "severity": "medium",
+    "claim_ids": [
+      "C-B03-018",
+      "C-B03-043",
+      "C-B03-044",
+      "C-B03-045"
+    ],
+    "file_locations": [
+      "research/batches/B03/drafts/v1.0-initial/details/02-camouflage-and-signals.md:67",
+      "research/batches/B03/drafts/v1.0-initial/data/S006-public-data-audit.json:anomalies[type=citation_typo]",
+      "research/batches/B03/drafts/v1.0-initial/sources.json:S-B03-006.range/exact_locations",
+      "research/batches/B03/drafts/v1.0-initial/claims.json:C-B03-018/043/044/045.exact_locations"
+    ],
+    "problem": "原著参考文献37のDOIを2858874という短い数字の誤記とする監査記録は、取得済み原資料に一致しない。保存PDF p.8の画像、本文抽出、原XMLはいずれも28588874で一致している。本文全7頁という範囲表記も、全8頁の保存PDFと一致しない。4件の中心的な生物学的主張を否定する問題ではなく、その根拠資料の監査記録に誤りがある。",
+    "primary_evidence": [
+      {
+        "url": "https://eprints.bournemouth.ac.uk/41522/1/major-et-al-2025-flap-necked-chameleons-change-colour-to-match-their-background.pdf",
+        "page": "p.8 Reference 37; PDF全8頁",
+        "figure": null,
+        "access": "原PDF p.8をレンダリングして画像で確認。正しい基底DOIは10.6084/m9.figshare.28588874。証跡: /workspace/scratch/6b091d4109fb/b03_work/reviews/behavior/evidence/S006-p8.png。"
+      },
+      {
+        "url": "https://doi.org/10.1098/rsbl.2025.0134",
+        "page": "References 37, XML",
+        "figure": null,
+        "access": "既存キャッシュS006.xmlおよびS006.xml.txtのReference 37も同じ数字列。"
+      }
+    ],
+    "required_fix": "citation_typoという誤記認定と本文中の短い数字列への警告を撤回する。基底DOIと取得版.v4の違いのみを必要に応じて記録する。S006のページ数を全8頁へ修正する。監査履歴として、初稿の誤認を修正したことを残す。",
+    "verification_limit": "別の公開版に短い数字列が存在したかは確認していない。したがって未確認の旧版誤記を推測して残さない。2026-11-21の大学URL再取得はアクセス拒否だったため、本文の検証は既存の原PDFとXMLで行った。"
+  },
+  {
+    "local_id": "BEH-003",
+    "severity": "medium",
+    "claim_ids": [
+      "C-B03-018",
+      "C-B03-044"
+    ],
+    "file_locations": [
+      "research/batches/B03/drafts/v1.0-initial/claims.json:C-B03-018.conditions",
+      "research/batches/B03/drafts/v1.0-initial/claims.json:C-B03-044.conditions",
+      "research/batches/B03/drafts/v1.0-initial/sources.json:S-B03-006.results",
+      "research/batches/B03/drafts/v1.0-initial/details/02-camouflage-and-signals.md:53–55",
+      "research/batches/B03/drafts/v1.0-initial/03-claims.md:C-B03-018/C-B03-044",
+      "research/batches/B03/drafts/v1.0-initial/figure-designs.json:F-B03-006"
+    ],
+    "problem": "数値の傾きに単位が付いていない。「色差傾きと輝度傾きは単位が違う」と注意する一方、黄/橙の−.052/−.036と黒/白の−.010/+.004を何の毎分変化として読むかが保存されていない。白の平均20.7%とも別の量である。",
+    "primary_evidence": [
+      {
+        "url": "https://eprints.bournemouth.ac.uk/41522/1/major-et-al-2025-flap-necked-chameleons-change-colour-to-match-their-background.pdf",
+        "page": "pp.3,5–6",
+        "figure": "Methods 2(d,f), Table 1, Figs 1–2",
+        "access": "色差は受容器モデル上のJND、明るさは二重錐体応答。時間は分。"
+      },
+      {
+        "url": "https://doi.org/10.6084/m9.figshare.28588874.v4",
+        "page": "Colour_analysis.Rmd: d0/modelとw1/modelLum",
+        "figure": null,
+        "access": "JND ~ minutesとdouble ~ minutesのモデル式を独立確認。"
+      }
+    ],
+    "required_fix": "黄/橙を「モデル上の色差JND/分」、黒/白を「正規化した二重錐体応答double/分」と明記する。明るさを物理的な輝度単位や反射率のパーセントポイントと読み替えない。白の20.7%は傾き値と分ける。",
+    "verification_limit": "単位は原論文の定義、CSV列名、公開モデル式から照合した。元写真から受容器応答を再算出したわけではない。"
+  },
+  {
+    "local_id": "BEH-004",
+    "severity": "low",
+    "claim_ids": [
+      "C-B03-007",
+      "C-B03-025",
+      "C-B03-026",
+      "C-B03-027",
+      "C-B03-028",
+      "C-B03-053"
+    ],
+    "file_locations": [
+      "research/batches/B03/drafts/v1.0-initial/claims.json:C-B03-027.sources/exact_locations",
+      "research/batches/B03/drafts/v1.0-initial/figure-designs.json:F-B03-003/F-B03-007/F-B03-009",
+      "research/batches/B03/drafts/v1.0-initial/06-figure-designs.md:F-B03-003/F-B03-007/F-B03-009",
+      "research/batches/B03/drafts/v1.0-initial/sources.json:S-B03-002.local_transcription",
+      "research/batches/B03/drafts/v1.0-initial/unresolved.json:U-B03-010.next",
+      "research/batches/B03/drafts/v1.0-initial/details/02-camouflage-and-signals.md:35,99"
+    ],
+    "problem": "主張と図表の根拠を追うための参照が一部欠ける。C027は塗色を条件に含むがS019を列挙しない。F003はC007に対応するS001、F007はC053に対応するS013、F009はC028に対応するS008がない。S002/U010は存在しない旧ファイル名S002-table-S1-transcription.jsonを指す。詳細文のS-B03-019/03/04等は旧BEH番号の変換漏れと見られ、正式IDとして曖昧。",
+    "primary_evidence": [
+      {
+        "url": "https://03e7555a-9a73-43bb-a602-6b63da6f93bc.filesusr.com/ugd/bef93c_26fd388f100d4f20898a207953ea3d01.pdf",
+        "page": "pp.2–5",
+        "figure": "Methods/Results/Table 1",
+        "access": "塗色介入の原著を独立確認。C027が述べる介入の直接根拠。"
+      },
+      {
+        "url": "https://03e7555a-9a73-43bb-a602-6b63da6f93bc.filesusr.com/ugd/bef93c_11b27419dcb74fb6abb60cc6c9199af2.pdf",
+        "page": "pp.4,7,9",
+        "figure": "Bite force Methods/Results/Fig.4",
+        "access": "C053の原著を独立確認。"
+      },
+      {
+        "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060025",
+        "page": "Table S1",
+        "figure": "Table S1",
+        "access": "原表21行と保存転記data/S002-lineages.jsonを全行照合。旧名ファイルは固定初稿にない。"
+      }
+    ],
+    "required_fix": "不足する資料IDを各sources/exact_locationsへ追加する。S002原表転記の参照をdata/S002-lineages.jsonへ統一する。曖昧な旧番号列はS-B03-019、S-B03-020、S-B03-013、S-B03-021など正式IDで記す。科学的な採否とは分けて参照だけ修正する。",
+    "verification_limit": "正式IDと初稿内ファイルの照合である。個体重複の同定や追加の種分類対応は実施していない。"
+  }
+]

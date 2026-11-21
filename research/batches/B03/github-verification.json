@@ -1,0 +1,45 @@
+{
+  "checked_at_utc": "2026-11-21 06:10:47 UTC",
+  "timezone_display": "Asia/Tokyo",
+  "repository": "chameleonjp-lab/odoleon",
+  "pr_number": 7,
+  "pr_url": "https://github.com/chameleonjp-lab/odoleon/pull/7",
+  "prior_pr": {
+    "number": 6,
+    "merged_at": "2026-11-21T05:12:53Z"
+  },
+  "snapshot_kind": "調査内容を登録した最初のコミットへのGitHub実ファイル照合。後続コミットは提出確認記録・リンク等のみ。",
+  "head_commit": "8b405541501f2a20039bc9fd6bd9b052687bf308",
+  "base_commit": "8f7e4a53765c09b79594d40dcb9a2b52c7014942",
+  "tree_sha": "589a50db6f4b904d090e047ace2c8bdf2a091615",
+  "state": "open",
+  "draft": true,
+  "merged": false,
+  "mergeable": true,
+  "mergeable_state": "clean",
+  "auto_merge": null,
+  "blob_comparison": {
+    "local_blob_count": 223,
+    "remote_blob_count": 223,
+    "mismatches": [],
+    "tree_sha": "589a50db6f4b904d090e047ace2c8bdf2a091615"
+  },
+  "changed_files_at_content_commit": 107,
+  "changed_paths_all_within_B03": true,
+  "counts_read_from_GitHub": {
+    "questions": 10,
+    "sources": 29,
+    "claims": 67,
+    "searches": 120,
+    "unresolved": 19,
+    "figures": 10
+  },
+  "checks": {
+    "check_runs": 0,
+    "statuses": 0,
+    "combined_state": "pending",
+    "interpretation": "確認時点でcheck-run/commit-statusは0。自動テスト成功とは扱わない。ローカル記録検査はverification.jsonへ。"
+  },
+  "publication_method": "接続済みGitHubのGit Data API。ローカルGitとGitHub側で作成したコミットは別だが、全223ファイルのblobとtreeが一致。",
+  "mutations": "作業ブランチのみ。mainへの直接変更・自動マージなし。"
+}

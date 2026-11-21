@@ -1,0 +1,2787 @@
+{
+  "review_type": "初稿作成に不参加の別AI担当による原著照合。人間の学術査読ではない。",
+  "review_date": "2026-11-21",
+  "date_timezone": "Asia/Tokyo",
+  "important_claims_total": 67,
+  "unique_claims_reviewed": 67,
+  "individual_review_records": 68,
+  "claims": [
+    {
+      "claim_id": "C-B03-001",
+      "q": "Q07-01",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-001",
+          "q": "Q07-01",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-001",
+              "url": "https://www.nature.com/articles/ncomms7368",
+              "supp_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms7368/MediaObjects/41467_2015_BFncomms7368_MOESM1492_ESM.pdf",
+              "access": "原著本文照合",
+              "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/teyssier2015.pdf",
+              "page": "本文p.2 In-vivo photometry and skin structure／補足p.1 Fig.1",
+              "figure": "本文p.2 In-vivo photometry and skin structure／補足p.1 Fig.1",
+              "note": "成体雄5・雌4・幼体4と、異なる形態の表層・深層の記載を確認。"
+            }
+          ],
+          "verdict": "主張は原著の範囲で支持。資料カードの測定単位に修正あり。",
+          "finding_ids": [
+            "MECH-R02"
+          ],
+          "verification_limit": "13個体を各光学実験の共通分母にはできない。採集地・地理型と全身部位別の分布は未確認。",
+          "notes": "二層を真皮全体の二層と取り違えていない。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-002",
+      "q": "Q07-01",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-002",
+          "q": "Q07-01",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-001",
+              "url": "https://www.nature.com/articles/ncomms7368",
+              "supp_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms7368/MediaObjects/41467_2015_BFncomms7368_MOESM1492_ESM.pdf",
+              "access": "原著本文照合",
+              "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/teyssier2015.pdf",
+              "page": "本文p.2／補足p.1 Fig.1b（画像も確認）",
+              "figure": "本文p.2／補足p.1 Fig.1b（画像も確認）",
+              "note": "雌・幼体にも薄いS層が描かれ、雄でより発達する記載と一致。"
+            }
+          ],
+          "verdict": "原著の範囲で支持。",
+          "finding_ids": [],
+          "verification_limit": "皮膚厚の全身分布や全種の性差は測定していない。",
+          "notes": "『雌・幼体にはない』への言い換えを避けた初稿は妥当。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-003",
+      "q": "Q07-01",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-003",
+          "q": "Q07-01",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-001",
+              "url": "https://www.nature.com/articles/ncomms7368",
+              "supp_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms7368/MediaObjects/41467_2015_BFncomms7368_MOESM1492_ESM.pdf",
+              "access": "原著本文照合",
+              "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/teyssier2015.pdf",
+              "page": "本文p.2／補足p.1 Fig.1a,d（画像も確認）",
+              "figure": "本文p.2／補足p.1 Fig.1a,d（画像も確認）",
+              "note": "緑色皮膚の黄色素胞、赤色皮膚の赤色素胞、未同定の暗青色色素を確認。"
+            }
+          ],
+          "verdict": "原著の範囲で支持。",
+          "finding_ids": [],
+          "verification_limit": "赤色皮膚の細胞割合の定量、暗青色色素の化学同定は確定していない。",
+          "notes": "吸収する色素と反射する結晶を分けた説明は、原著の組織像と対応する。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-004",
+      "q": "Q07-02",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-004",
+          "q": "Q07-02",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-001",
+              "url": "https://www.nature.com/articles/ncomms7368",
+              "supp_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms7368/MediaObjects/41467_2015_BFncomms7368_MOESM1492_ESM.pdf",
+              "access": "原著本文照合",
+              "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/teyssier2015.pdf",
+              "page": "本文p.2 Results、p.5 Skin structure and Raman spectroscopy／補足p.4 Table1（画像も確認）",
+              "figure": null,
+              "note": "休止時の間隔が興奮時より平均30%小さいという原報、2 mm生検・最大1 cmの採材間隔を確認。"
+            }
+          ],
+          "verdict": "条件を付けた原報値として支持。",
+          "finding_ids": [],
+          "verification_limit": "同じ生細胞の前後追跡ではない。約30%の重み付け・集計を生データから再現していない。",
+          "notes": "補足表では青・緑のある個体は限られ、5雄すべてに完全な状態対があると書いていないことを確認。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-005",
+      "q": "Q07-02",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-005",
+          "q": "Q07-02",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-001",
+              "url": "https://www.nature.com/articles/ncomms7368",
+              "supp_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms7368/MediaObjects/41467_2015_BFncomms7368_MOESM1492_ESM.pdf",
+              "access": "原著本文照合",
+              "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/teyssier2015.pdf",
+              "page": "本文p.4 Fig.2説明、p.6 Reflectivity measurements / Single-cell videography",
+              "figure": "本文p.4 Fig.2説明、p.6 Reflectivity measurements / Single-cell videography",
+              "note": "反射測定236→1416 mOsm、皮膚内の個々の細胞の撮影236→944 mOsmを確認。"
+            }
+          ],
+          "verdict": "主張の数値・方向は支持。詳細表の試料の呼び方を修正。",
+          "finding_ids": [
+            "MECH-R01"
+          ],
+          "verification_limit": "補足動画本体は未視聴。独立個体数・細胞数の全内訳を確定できず、19曲線を19独立反復にしない。",
+          "notes": "皮膚試料から細胞を単離した実験とは記されない。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-006",
+      "q": "Q07-02",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-006",
+          "q": "Q07-02",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-001",
+              "url": "https://www.nature.com/articles/ncomms7368",
+              "supp_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms7368/MediaObjects/41467_2015_BFncomms7368_MOESM1492_ESM.pdf",
+              "access": "原著本文照合",
+              "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/teyssier2015.pdf",
+              "page": "本文p.4 Discussion",
+              "figure": null,
+              "note": "分子機構は未決定、神経・ホルモンは可能性として述べる。"
+            },
+            {
+              "source_id": "S-B03-012",
+              "url": "https://karger.com/sxd/article-pdf/doi/10.1159/000548930/4455404/000548930.pdf",
+              "access": "原著本文照合",
+              "ref": "turn663370255view0 / turn355776223view0",
+              "page": "PDF pp.6–8 Methods・pp.10–11 Discussion",
+              "figure": null,
+              "note": "長期処置と写真色の解析を確認。結晶間隔・神経経路・受容体の同時測定は示されない。"
+            }
+          ],
+          "verdict": "主張は原著の範囲で支持。図案の出典対応に修正あり。",
+          "finding_ids": [
+            "MECH-R03"
+          ],
+          "verification_limit": "二論文は対象種も異なる。生体の急性入力経路を確定したとは扱わない。2025原色データは未取得。",
+          "notes": "2015時点の未解明と2025で追加された証拠を分けている。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-007",
+      "q": "Q07-03",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-007",
+          "q": "Q07-03",
+          "verdict": "対象条件を保てば支持",
+          "verification_level": "本文原著確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-001",
+              "verification": "本文原著確認",
+              "location": "原PDF p.2 Colour-change abilities; Fig.1説明",
+              "access": "teyssier2015.txt（原PDF抽出）",
+              "url": "https://www.nature.com/articles/ncomms7368",
+              "limit": "補足動画未視聴。C007の性/成長段階と色相/明るさの区別を確認した範囲。"
+            }
+          ],
+          "assessment": "原著は雌雄・全年齢の明るさ調節と成熟雄の大きな色相変化を分けて記す。初稿の限定は維持できる。",
+          "finding_ids": [
+            "BEH-004"
+          ],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-008",
+      "q": "Q07-03",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-008",
+          "q": "Q07-03",
+          "verdict": "対象条件を保てば支持",
+          "verification_level": "本文原著確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-005",
+              "verification": "本文原著確認",
+              "location": "本文pp.2–4、補足§§3–6（4秒、3錐体、28区画、17試合、個体平均）",
+              "access": "本文＋補足を収録した原PDFの抽出",
+              "url": "https://03e7555a-9a73-43bb-a602-6b63da6f93bc.filesusr.com/ugd/bef93c_993d2d0b7d8a4ab5b19db78b61821613.pdf",
+              "limit": "全統計表の再計算、3190元画像再処理なし。受容器モデルとUV除外は原著記載の確認。"
+            }
+          ],
+          "assessment": "28区画、約4秒間隔、UVのない照明下でS/M/Lの3錐体を用いることを補足で確認。撮影刻みを最短速度にしていない。",
+          "finding_ids": [],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-009",
+      "q": "Q07-03",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-009",
+          "q": "Q07-03",
+          "verdict": "対象条件を保てば支持",
+          "verification_level": "本文原著確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-011",
+              "verification": "本文原著確認",
+              "location": "Equipment checklist; Taking/processing photos; Image linearisation; Normalisation; Mapping to cone-catch values",
+              "access": "出版社HTML本文を直接閲覧",
+              "url": "https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.12439",
+              "web_refs": [
+                "turn289164364view1",
+                "turn702473997view4",
+                "turn298848504view1",
+                "turn298848504view2"
+              ],
+              "limit": "補足データ再実行なし。RAWから線形値を保持して抽出する方式と、一般の画像校正の必要性を確認。"
+            }
+          ],
+          "assessment": "線形値、灰色反射標準、照明条件、既知のカメラ感度と対象の感度範囲が必要という方法記載を確認。通常の白バランスとの同一視はしていない。",
+          "finding_ids": [],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-010",
+      "q": "Q07-04",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-010",
+          "q": "Q07-04",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-007",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/3557095/",
+              "access": "要旨の範囲だけ照合",
+              "ref": "turn974312475view4",
+              "page": "PubMed Abstract",
+              "figure": null,
+              "note": "摘出皮膚のα-MSH暗色化、アドレナリン緑化、生理食塩水で変化なしを確認。"
+            }
+          ],
+          "verdict": "要旨の範囲だけ支持。本文Methodsは検証不可。",
+          "finding_ids": [],
+          "verification_limit": "原著全文未取得。n・濃度・用量・時間・性齢・産地・操作対照は検証していない。",
+          "notes": "原表記Chameleo gracilisを保持し、T0106への標本概念対応を確定しない条件は妥当。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-011",
+      "q": "Q07-04",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-011",
+          "q": "Q07-04",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-007",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/3557095/",
+              "access": "要旨の範囲だけ照合",
+              "ref": "turn974312475view4",
+              "page": "PubMed Abstract",
+              "figure": null,
+              "note": "除神経肢・戻した除神経皮膚でも変色が続く結果と、切断脊髄刺激の局所明色化を確認。"
+            }
+          ],
+          "verdict": "要旨の範囲だけ支持。本文Methodsは検証不可。",
+          "finding_ids": [],
+          "verification_limit": "神経除去の完全性、再支配の有無、手術後の期間、刺激設定を評価できない。",
+          "notes": "刺激実験だけで全変色の直接神経支配を断定しない読み方は妥当。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-012",
+      "q": "Q07-05",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-012",
+          "q": "Q07-05",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "支持",
+          "result": "ZSM503/2014の雄、70%エタノール保存、1個体279切片を確認。骨隆起上の表皮の窓と蛍光の記載を支持する。切片数を動物数と混ぜていない。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-008",
+              "url": "https://www.nature.com/articles/s41598-017-19070-7",
+              "page_figure_section": "Fig1C、Fig2、Methods Histology",
+              "access": "原著PDF本文の抽出テキストと該当図の紙面画像",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/vision_temperature/cache/S008.pdf"
+            },
+            {
+              "source_id": "S-B03-008",
+              "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-017-19070-7/MediaObjects/41598_2017_19070_MOESM1_ESM.pdf",
+              "page_figure_section": "FigS5、TableS4",
+              "access": "公開補足PDFの該当表・図を独立照合（指定図表は紙面画像も確認）",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/vision_temperature/cache/S008-supplement.pdf"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-012",
+            "01-report.md",
+            "details/03-vision-temperature-state.md"
+          ],
+          "verification_limit": "切片の再測定や全Calummaへの再現実験は行っていない。原著から当該個体の成体・未成体は確定しない。",
+          "finding_ids": []
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-013",
+      "q": "Q07-05",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-013",
+          "q": "Q07-05",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "支持",
+          "result": "353/433 nmは本文およびFig1Bの説明と整合。Fig1BのC.globifer ZSM221/2002が雌であることをTableS4で確認。別のZSM141/2016雄およびC.crypticum503/2014と混同していない。補足S5Fの425 nm、S5Gの約445 nmを留保する記述も妥当。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-008",
+              "url": "https://www.nature.com/articles/s41598-017-19070-7",
+              "page_figure_section": "本文pp1–2、Fig1B、Methods Fluorescence spectroscopy",
+              "access": "原著PDF本文の抽出テキストと該当図の紙面画像",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/vision_temperature/cache/S008.pdf"
+            },
+            {
+              "source_id": "S-B03-008",
+              "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-017-19070-7/MediaObjects/41598_2017_19070_MOESM1_ESM.pdf",
+              "page_figure_section": "PDF p6 FigS5F/G、PDF p15 TableS4 globifer221/2002行",
+              "access": "公開補足PDFの該当表・図を独立照合（指定図表は紙面画像も確認）",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/vision_temperature/cache/S008-supplement.pdf"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-013",
+            "01-report.md",
+            "details/03-vision-temperature-state.md"
+          ],
+          "verification_limit": "全スペクトル測定個体数と反復数は独立確定できない。原スペクトルを再解析していない。",
+          "finding_ids": []
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-014",
+      "q": "Q07-05",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-014",
+          "q": "Q07-05",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "支持",
+          "result": "Fig3Bの成体126/24、MethodsとTableS1の133/25、PCA140/29、全screen160/31を実際の本文・図・補足と照合した。TableS4表題140/29と一覧の相違も残している。補助的にPDFのleft-side行160件を数えたが、統計対象集合の再構築ではない。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-008",
+              "url": "https://www.nature.com/articles/s41598-017-19070-7",
+              "page_figure_section": "Fig3B/C、Methods Investigated chameleon specimens / Analysis of fluorescent pattern",
+              "access": "原著PDF本文の抽出テキストと該当図の紙面画像",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/vision_temperature/cache/S008.pdf"
+            },
+            {
+              "source_id": "S-B03-008",
+              "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-017-19070-7/MediaObjects/41598_2017_19070_MOESM1_ESM.pdf",
+              "page_figure_section": "PDF p8 TableS1/S2、PDF pp9–17 TableS4",
+              "access": "公開補足PDFの該当表・図を独立照合（指定図表は紙面画像も確認）",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/vision_temperature/cache/S008-supplement.pdf"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-014",
+            "01-report.md",
+            "details/03-vision-temperature-state.md"
+          ],
+          "verification_limit": "全標本の除外基準、欠測処理、原著の統計計算を再現していない。独自の行数確認を著者解析の再現として扱わない。",
+          "finding_ids": []
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-015",
+      "q": "Q07-05",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-015",
+          "q": "Q07-05",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "支持",
+          "result": "S002のVisual modellingとS023の受容器モデルを原著で確認した。動物の受容器感度に基づく計算と実際の主観的な見え方を区別する主張は適切。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-002",
+              "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060025",
+              "page_figure_section": "Methods: Visual modelling",
+              "access": "原著HTMLの該当節を独立読解",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/behavior/evidence/S002.html"
+            },
+            {
+              "source_id": "S-B03-023",
+              "url": "https://www.journals.uchicago.edu/doi/10.1086/522835",
+              "page_figure_section": "印刷pp920–921 Chameleon Visual System / Receptor Quantum Catches",
+              "access": "著者公開原著PDFの該当節",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/vision_temperature/cache/SF2007.pdf"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-015",
+            "01-report.md",
+            "details/03-vision-temperature-state.md"
+          ],
+          "verification_limit": "受容器感度の未公刊元測定データは未取得。モデルを各種の行動閾値で独立検証したものではない。",
+          "finding_ids": []
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-016",
+      "q": "Q08-01",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-016",
+          "q": "Q08-01",
+          "verdict": "対象条件を保てば支持",
+          "verification_level": "本文原著確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-003",
+              "verification": "本文原著確認",
+              "location": "pp.326–328 Methods, Results, Discussion, Table 1, Figs 1–2",
+              "access": "著者公開原PDF抽出",
+              "url": "https://devistuartfox.com/wp-content/uploads/2013/06/stuart-fox_moussalli_whiting-2008-biol-lett_predator-specific-camouflage.pdf",
+              "limit": "独立補足未読。捕食行動の実測、代理視覚の実個体への妥当化は本稿にない。"
+            }
+          ],
+          "assessment": "8雄8雌、各2模型、体側3領域。両モデルで鳥提示時の背景色差/明度差が小さい。実捕食率の主張ではない。",
+          "finding_ids": [],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-017",
+      "q": "Q08-01",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-017",
+          "q": "Q08-01",
+          "verdict": "対象条件を保てば支持",
+          "verification_level": "本文原著確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-004",
+              "verification": "本文原著確認",
+              "location": "pp.438–443 Methods/Results、Tables 1–2",
+              "access": "著者公開原PDF抽出",
+              "url": "https://devistuartfox.com/wp-content/uploads/2013/06/stuart-fox-et-al-2006-bjls_predator-specific-colour-change.pdf",
+              "limit": "旧名4地点から現行T0019への一括対応はしない。原データ再解析なし。"
+            }
+          ],
+          "assessment": "26雄32雌=58、58×2=116。4旧名集団、受け手非依存の320–700nm計算、明度差有意/色差非有意を確認。",
+          "finding_ids": [],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-018",
+      "q": "Q08-01",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-018",
+          "q": "Q08-01",
+          "verdict": "要修正（中心結果は支持）",
+          "verification_level": "本文原著確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-006",
+              "verification": "本文原著確認",
+              "location": "本文pp.2–6 Methods/Results/Table 1–2; p.8 ref37; 補足飼育条件/Tables S1–S2; 公開CSV/Rmd",
+              "access": "原PDF抽出とp.8画像、原補足抽出、原CSV独立集計、Rmd読解",
+              "url": "https://eprints.bournemouth.ac.uk/41522/1/major-et-al-2025-flap-necked-chameleons-change-colour-to-match-their-background.pdf",
+              "data_url": "https://doi.org/10.6084/m9.figshare.28588874.v4",
+              "supplement_url": "https://doi.org/10.6084/m9.figshare.29064968",
+              "limit": "モデル再推定・元写真再処理なし。性/時点の不一致を補正しない。白対灰の本文/補足差の原因は未確定。"
+            }
+          ],
+          "assessment": "黄−.052/橙−.036/黒−.010と信頼区間は原Table 1に一致。数値に単位を加える必要がある。原著DOI誤記という関連監査記録は撤回が必要。",
+          "finding_ids": [
+            "BEH-002",
+            "BEH-003"
+          ],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-019",
+      "q": "Q08-02",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-019",
+          "q": "Q08-02",
+          "verdict": "対象条件を保てば支持",
+          "verification_level": "本文原著確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-005",
+              "verification": "本文原著確認",
+              "location": "本文pp.2–4、補足§§3–6（4秒、3錐体、28区画、17試合、個体平均）",
+              "access": "本文＋補足を収録した原PDFの抽出",
+              "url": "https://03e7555a-9a73-43bb-a602-6b63da6f93bc.filesusr.com/ugd/bef93c_993d2d0b7d8a4ab5b19db78b61821613.pdf",
+              "limit": "全統計表の再計算、3190元画像再処理なし。受容器モデルとUV除外は原著記載の確認。"
+            }
+          ],
+          "assessment": "10雄の総当たり45、補足が規定する双方明色化かつ色欠落なし17、平均3.4試合/雄、個体平均n10を確認。色操作による因果としていない。",
+          "finding_ids": [],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-020",
+      "q": "Q08-02",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-020",
+          "q": "Q08-02",
+          "verdict": "対象条件を保てば支持",
+          "verification_level": "本文原著確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-010",
+              "verification": "本文原著確認",
+              "location": "pp.2–5 Methods/Table 1、p.6 Fig.4 caption、pp.7–9 Results/Discussion該当箇所",
+              "access": "出版社原PDFのweb全文抽出を直接閲覧",
+              "url": "https://journals.biologists.com/jeb/article-pdf/223/20/jeb224550/1980616/jeb224550.pdf",
+              "web_refs": [
+                "turn289164364view0",
+                "turn702473997view1",
+                "turn702473997view2",
+                "turn702473997view3",
+                "turn323924500view0",
+                "turn323924500view1",
+                "turn323924500view2"
+              ],
+              "limit": "独立補足・生行動記録未取得。27件の実交尾内訳は検証不可。"
+            }
+          ],
+          "assessment": "雄19雌9、169遭遇→56受容雌の遭遇、27選択/29非選択をMethodsで確認。反復を独立個体に読み替えていない。",
+          "finding_ids": [],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-021",
+      "q": "Q08-03",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-021",
+          "q": "Q08-03",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "支持",
+          "result": "原表の全6平均値、95%信頼区間、各種雄5、対応t検定の自由度4と記載p値を照合。290–2600 nmの太陽スペクトル加重反射率であり、可視域のみや相対増加率に変えていない。elliotiの差を非有意とする記述も正しい。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-009",
+              "url": "https://studyres.com/doc/17363263/temperature-dependent-color-change-in-kenyan-chameleons",
+              "page_figure_section": "印刷p272 Methods、p275 Table1、pp276–277 Fig1",
+              "access": "原著18頁のスキャン複製を独立閲覧。Table1は正立画像でも確認",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/vision_temperature/cache/S009-studyres.pdf"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-021",
+            "01-report.md#Q08-03",
+            "details/03-vision-temperature-state.md#Table1",
+            "data/S009-table1.json",
+            "figure-designs.json#F-B03-008"
+          ],
+          "verification_limit": "原データとt検定の再計算は未実施。表のp=.0001等は原著掲載値の転記を検査したものであり、統計値の再現確認を意味しない。",
+          "finding_ids": []
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-022",
+      "q": "Q08-03",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-022",
+          "q": "Q08-03",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "支持",
+          "result": "Fig3bの約300–2500 nm軸、1000と548 W/m²の表示、本文の700–1400 nmとthat spectral rangeを別々に確認した。45.2%は表示値の算術確認にとどめ、約45%の分母を一義的に確定しない留保は妥当。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-001",
+              "url": "https://www.nature.com/articles/ncomms7368",
+              "page_figure_section": "Results: Function of D-iridophores、Fig3b、Methods Reflectivity measurements",
+              "access": "原著本文とFig3画像を独立閲覧",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/teyssier2015.pdf"
+            },
+            {
+              "source_id": "S-B03-001",
+              "url": "https://www.nature.com/articles/ncomms7368",
+              "page_figure_section": "Supplementary Information Discussion",
+              "access": "補足原著の該当記述を独立閲覧",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/teyssier2015-supp.pdf"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-022",
+            "01-report.md",
+            "details/03-vision-temperature-state.md"
+          ],
+          "verification_limit": "原スペクトルの再積分、体温の直接測定、補足動画本体の確認は行っていない。",
+          "finding_ids": []
+        }
+      },
+      "additional_reviews": [
+        {
+          "reviewer_group": "mechanisms",
+          "reviewer_record": {
+            "claim_id": "C-B03-022",
+            "q": "Q08-03",
+            "reviewer": "b03_review_mechanisms",
+            "original_source_review": [
+              {
+                "source_id": "S-B03-001",
+                "url": "https://www.nature.com/articles/ncomms7368",
+                "supp_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms7368/MediaObjects/41467_2015_BFncomms7368_MOESM1492_ESM.pdf",
+                "access": "原著本文照合",
+                "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/teyssier2015.pdf",
+                "page": "本文p.3 Function of D-iridophores、p.5 Fig.3b（原画像）、p.6 Reflectivity measurements／補足p.5 Discussion",
+                "figure": "本文p.3 Function of D-iridophores、p.5 Fig.3b（原画像）、p.6 Reflectivity measurements／補足p.5 Discussion",
+                "note": "本文の700–1400 nm、図の300–2500 nm表示と1000/548 W/m²、45.2%の単純計算を確認。"
+              }
+            ],
+            "verdict": "追加確認：分母を留保する判断を支持。",
+            "finding_ids": [],
+            "verification_limit": "元スペクトルの再積分、積分区間の一意な特定、体温変化の直接実証はしていない。",
+            "notes": "700–1400 nmだけの確定反射率、全日射の実測遮断率、体温低下率のいずれにも置き換えない。"
+          }
+        }
+      ],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-023",
+      "q": "Q08-04",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-023",
+          "q": "Q08-04",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "支持",
+          "result": "社会的対面、摘出皮膚等へのホルモン作用、背景操作という別々の条件で明暗の変化を扱うことを、S005本文、S007要旨、S006本文で独立確認した。色と感情の一対一対応には広げていない。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-005",
+              "url": "https://03e7555a-9a73-43bb-a602-6b63da6f93bc.filesusr.com/ugd/bef93c_993d2d0b7d8a4ab5b19db78b61821613.pdf",
+              "page_figure_section": "原著本文冒頭、Methods/Resultsの社会表示の対象",
+              "access": "著者公開PDFの該当箇所",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/behavior/evidence/S005-full-supp.pdf"
+            },
+            {
+              "source_id": "S-B03-007",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/3557095/",
+              "page_figure_section": "PubMed Abstract",
+              "access": "原著要旨のみ。全文未取得"
+            },
+            {
+              "source_id": "S-B03-006",
+              "url": "https://eprints.bournemouth.ac.uk/41522/1/major-et-al-2025-flap-necked-chameleons-change-colour-to-match-their-background.pdf",
+              "page_figure_section": "Abstract、実験の背景操作と色計測の説明",
+              "access": "原著PDF本文の該当箇所",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/behavior/evidence/S006.pdf"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-023",
+            "01-report.md",
+            "details/03-vision-temperature-state.md"
+          ],
+          "verification_limit": "この主張の独立レビューではS005/S006の全補足モデル表やCSVを再監査していない。S007の個体数・用量・対照手術は要旨から確定しない。",
+          "finding_ids": []
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-024",
+      "q": "Q08-04",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-024",
+          "q": "Q08-04",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "支持",
+          "result": "Dollion2020のMethodsとTable1で雄19・雌9、169遭遇、受容的だった56遭遇、繁殖行動による区分を確認した。疾病の有無や色による診断精度を調べた設計ではないという限定は適切。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-010",
+              "url": "https://journals.biologists.com/jeb/article-pdf/223/20/jeb224550/1980616/jeb224550.pdf",
+              "page_figure_section": "Methods: Animals / Experimental design、解析対象の説明、Table1（PDF p5）",
+              "access": "出版社公開原著PDFの該当本文・表"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-024",
+            "01-report.md",
+            "details/03-vision-temperature-state.md"
+          ],
+          "verification_limit": "疾病診断研究一般の不存在は検証していない。補足全文と実交尾だけの件数は未確定。",
+          "finding_ids": []
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-025",
+      "q": "Q08-05",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-025",
+          "q": "Q08-05",
+          "verdict": "対象条件を保てば支持",
+          "verification_level": "本文原著確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-002",
+              "verification": "本文原著確認",
+              "location": "HTML Materials and Methods、Results/Discussion、Figs 3–5 captions; 原DOC Table S1全21行",
+              "access": "原HTML、原DOC抽出、原DOCからの表画像を独立確認",
+              "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060025",
+              "limit": "個体原データ、系統解析、Table 1全統計の再実行なし。現在の種境界との確定対応なし。"
+            }
+          ],
+          "assessment": "原表21行を全行照合し雄nを独立合計116。原本文は記載14種+追加7系統。全行uncertain/confirmed_b00_id=nullを確認。",
+          "finding_ids": [
+            "BEH-004"
+          ],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-026",
+      "q": "Q08-05",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-026",
+          "q": "Q08-05",
+          "verdict": "対象条件を保てば支持",
+          "verification_level": "本文原著確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-002",
+              "verification": "本文原著確認",
+              "location": "HTML Materials and Methods、Results/Discussion、Figs 3–5 captions; 原DOC Table S1全21行",
+              "access": "原HTML、原DOC抽出、原DOCからの表画像を独立確認",
+              "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060025",
+              "limit": "個体原データ、系統解析、Table 1全統計の再実行なし。現在の種境界との確定対応なし。"
+            }
+          ],
+          "assessment": "社会表示の色差幅と目立ちやすさの関連、背景変動との無関連を本文で確認。図3–4は20対比から1外れ値を除く19。一般的な背景合わせの否定ではない。",
+          "finding_ids": [
+            "BEH-004"
+          ],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-027",
+      "q": "Q08-05",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-027",
+          "q": "Q08-05",
+          "verdict": "要修正（中心結果は支持）",
+          "verification_level": "本文原著確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-002",
+              "verification": "本文原著確認",
+              "location": "HTML Materials and Methods、Results/Discussion、Figs 3–5 captions; 原DOC Table S1全21行",
+              "access": "原HTML、原DOC抽出、原DOCからの表画像を独立確認",
+              "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060025",
+              "limit": "個体原データ、系統解析、Table 1全統計の再実行なし。現在の種境界との確定対応なし。"
+            },
+            {
+              "source_id": "S-B03-003",
+              "verification": "本文原著確認",
+              "location": "pp.326–328 Methods, Results, Discussion, Table 1, Figs 1–2",
+              "access": "著者公開原PDF抽出",
+              "url": "https://devistuartfox.com/wp-content/uploads/2013/06/stuart-fox_moussalli_whiting-2008-biol-lett_predator-specific-camouflage.pdf",
+              "limit": "独立補足未読。捕食行動の実測、代理視覚の実個体への妥当化は本稿にない。"
+            },
+            {
+              "source_id": "S-B03-006",
+              "verification": "本文原著確認",
+              "location": "本文pp.2–6 Methods/Results/Table 1–2; p.8 ref37; 補足飼育条件/Tables S1–S2; 公開CSV/Rmd",
+              "access": "原PDF抽出とp.8画像、原補足抽出、原CSV独立集計、Rmd読解",
+              "url": "https://eprints.bournemouth.ac.uk/41522/1/major-et-al-2025-flap-necked-chameleons-change-colour-to-match-their-background.pdf",
+              "data_url": "https://doi.org/10.6084/m9.figshare.28588874.v4",
+              "supplement_url": "https://doi.org/10.6084/m9.figshare.29064968",
+              "limit": "モデル再推定・元写真再処理なし。性/時点の不一致を補正しない。白対灰の本文/補足差の原因は未確定。"
+            },
+            {
+              "source_id": "S-B03-020",
+              "verification": "本文原著確認",
+              "location": "pp.1–7 Results/Discussion、Materials and Methods、Figs 2–4",
+              "access": "著者公開原PDF抽出",
+              "url": "https://devistuartfox.com/wp-content/uploads/2022/12/2022-whiting-chameleon.pdf",
+              "limit": "独立補足/原データ再解析なし。自然集団比較で遺伝・可塑性・環境を分離したとはしない。"
+            },
+            {
+              "source_id": "S-B03-019",
+              "verification": "本文原著確認",
+              "location": "pp.2–5 Methods、Tables 1–2、Results/Discussion",
+              "access": "著者公開原PDF抽出",
+              "url": "https://03e7555a-9a73-43bb-a602-6b63da6f93bc.filesusr.com/ugd/bef93c_26fd388f100d4f20898a207953ea3d01.pdf",
+              "limit": "独立補足・Dryadデータ再解析なし。色は操作、接近行動は観察区分。認知過程を測ったとはしない。"
+            }
+          ],
+          "assessment": "比較進化・模型・背景操作・塗色は別の問い。内容は支持できるが、条件にある塗色の直接根拠S019をsourcesへ足す必要がある。",
+          "finding_ids": [
+            "BEH-004"
+          ],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-028",
+      "q": "Q08-05",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-028",
+          "q": "Q08-05",
+          "verdict": "要旨の範囲を条件に支持",
+          "verification_level": "本文原著確認＋要旨範囲のみ確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-008",
+              "verification": "本文原著確認",
+              "location": "pp.5–6 Putative functions、Methods冒頭",
+              "access": "原PDF抽出",
+              "url": "https://www.nature.com/articles/s41598-017-19070-7",
+              "limit": "C028の機能仮説の位置付けのみを確認。全標本/全統計を独立再集計したとはしない。"
+            },
+            {
+              "source_id": "S-B03-024",
+              "verification": "要旨範囲のみ確認",
+              "location": "出版社Abstract、Supporting Informationの項目",
+              "access": "出版社HTML要旨を直接閲覧",
+              "url": "https://zslpublications.onlinelibrary.wiley.com/doi/10.1111/jzo.70032",
+              "web_refs": [
+                "turn289164364view2"
+              ],
+              "limit": "Methods、個体n、Table 1、原データは未取得で検証不可。要旨のサイズ補正後の無差と著者解釈のみを確認。"
+            }
+          ],
+          "assessment": "2018本文は行動試験/視覚モデルを今後の課題とする。2025要旨は補正後の性/環境差を検出せず著者が信号機能に否定的に解釈。本文未読の限定は維持されている。",
+          "finding_ids": [
+            "BEH-004"
+          ],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-029",
+      "q": "Q07-01",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-029",
+          "q": "Q07-01",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-001",
+              "url": "https://www.nature.com/articles/ncomms7368",
+              "supp_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms7368/MediaObjects/41467_2015_BFncomms7368_MOESM1492_ESM.pdf",
+              "access": "原著本文照合",
+              "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/teyssier2015.pdf",
+              "page": "本文p.5 Fig.3aと図説明（図画像も確認）",
+              "figure": "本文p.5 Fig.3aと図説明（図画像も確認）",
+              "note": "比較3種名とS/D像を確認。"
+            }
+          ],
+          "verdict": "原著の範囲で支持。",
+          "finding_ids": [],
+          "verification_limit": "比較3種の個体数・性齢・標本番号は今回読んだ本文・補足にない。全属・全種の共通性は検証していない。",
+          "notes": "T0103/T0191/T0146はB00固定表の名称と一致。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-030",
+      "q": "Q07-01",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-030",
+          "q": "Q07-01",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-001",
+              "url": "https://www.nature.com/articles/ncomms7368",
+              "supp_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms7368/MediaObjects/41467_2015_BFncomms7368_MOESM1492_ESM.pdf",
+              "access": "原著本文照合",
+              "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/teyssier2015.pdf",
+              "page": "補足p.4 Table1（全12行と総計の画像）／本文p.5 Nanocrystal measurements",
+              "figure": null,
+              "note": "直径1325・間隔1198を原表と独立算術で照合。転記の平均・SD・測定数12行に差は見つからない。"
+            }
+          ],
+          "verdict": "主張・転記・合計は支持。資料カードの測定単位に修正あり。",
+          "finding_ids": [
+            "MECH-R02"
+          ],
+          "verification_limit": "原座標・全測定値・細胞数は未取得。平均やSDの著者統計を再現していない。",
+          "notes": "原表の括弧は結晶測定に使った結晶数であり、細胞nではない。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-031",
+      "q": "Q07-02",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-031",
+          "q": "Q07-02",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-001",
+              "url": "https://www.nature.com/articles/ncomms7368",
+              "supp_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms7368/MediaObjects/41467_2015_BFncomms7368_MOESM1492_ESM.pdf",
+              "access": "原著本文照合",
+              "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/teyssier2015.pdf",
+              "page": "本文pp.2–3 Optical modelling結果、pp.5–6 Optical modelling方法／補足p.3 Fig.3説明",
+              "figure": "本文pp.2–3 Optical modelling結果、pp.5–6 Optical modelling方法／補足p.3 Fig.3説明",
+              "note": "結晶サイズ固定、面心立方の仮定、屈折率1.83/1.33、配向平均と反射1の設定を確認。"
+            }
+          ],
+          "verdict": "モデルとしての範囲で支持。",
+          "finding_ids": [],
+          "verification_limit": "計算コードを再実行していない。生体の全格子が常に理想構造であるとは検証していない。",
+          "notes": "物理モデルと細胞の駆動分子の同定を分けている。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-032",
+      "q": "Q07-02",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-032",
+          "q": "Q07-02",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-001",
+              "url": "https://www.nature.com/articles/ncomms7368",
+              "supp_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms7368/MediaObjects/41467_2015_BFncomms7368_MOESM1492_ESM.pdf",
+              "access": "原著本文照合",
+              "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/teyssier2015.pdf",
+              "page": "本文p.3 Function of D-iridophores／補足p.5 Discussion",
+              "figure": null,
+              "note": "浸透圧処理で可視色変化を認めない記載と、赤外の可変性を今後の研究対象とする記載を確認。"
+            }
+          ],
+          "verdict": "原著の範囲で支持。",
+          "finding_ids": [],
+          "verification_limit": "可視域の陰性を全波長・全種の不変性に拡張できない。赤外の動的実験は本研究では未確認。",
+          "notes": "初稿はこの陰性結果の範囲を守っている。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-033",
+      "q": "Q07-04",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-033",
+          "q": "Q07-04",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-012",
+              "url": "https://karger.com/sxd/article-pdf/doi/10.1159/000548930/4455404/000548930.pdf",
+              "access": "原著本文照合",
+              "ref": "turn663370255view0 / turn355776223view0",
+              "page": "PDF pp.6–8 Methods、pp.9–10 Results",
+              "figure": null,
+              "note": "色解析の群数7/4/5/5/7、計28、0.25 µg/g・週2回、対照、群ごとの明色化・暗色化の記載を確認。"
+            }
+          ],
+          "verdict": "原著の範囲で支持。",
+          "finding_ids": [],
+          "verification_limit": "原色データ・全解析を再実行していない。F(4,140)の構成は検証未了。本文の方法と結果を照合したが図3の実画像の独立確認はできなかった。",
+          "notes": "長期投与、少数家系、飼育条件を全科・野外へ一般化していない。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-034",
+      "q": "Q07-04",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-034",
+          "q": "Q07-04",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-012",
+              "url": "https://karger.com/sxd/article-pdf/doi/10.1159/000548930/4455404/000548930.pdf",
+              "access": "原著本文照合",
+              "ref": "turn663370255view0 / turn355776223view0",
+              "page": "PDF p.8 Capacity for colouration changes",
+              "figure": null,
+              "note": "隣接2斜縞、各3円、半径3 pixel、RGB値、色票あり・解析前の色補正なし、最大興奮画像の選択を確認。"
+            }
+          ],
+          "verdict": "原著の範囲で支持。",
+          "finding_ids": [],
+          "verification_limit": "原写真・補足Fig.S1の実ファイルは未取得。写真から絶対反射率や紫外の見え方を再構成していない。",
+          "notes": "皮膚の反射分光や結晶間隔の実験と区別している。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-035",
+      "q": "Q07-04",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-035",
+          "q": "Q07-04",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-012",
+              "url": "https://karger.com/sxd/article-pdf/doi/10.1159/000548930/4455404/000548930.pdf",
+              "access": "原著本文照合",
+              "ref": "turn663370255view0 / turn355776223view0",
+              "page": "PDF pp.6–8 Methods、p.11 Discussion",
+              "figure": null,
+              "note": "長期投与の設計、行動後約1か月の段階的採血を確認。"
+            }
+          ],
+          "verdict": "原著の範囲で支持。",
+          "finding_ids": [],
+          "verification_limit": "秒単位の血中変動、受容体遮断、神経切断、結晶同時撮影の証拠はない。",
+          "notes": "長期に変色可能な状態を保つ作用と、その瞬間の駆動信号を分けた推論は妥当。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-036",
+      "q": "Q07-04",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-036",
+          "q": "Q07-04",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-012",
+              "url": "https://karger.com/sxd/article-pdf/doi/10.1159/000548930/4455404/000548930.pdf",
+              "access": "原著本文照合",
+              "ref": "turn663370255view0 / turn355776223view0",
+              "page": "PDF p.7 hormone analyses、p.11 Ethics、p.12 Reference7",
+              "figure": null,
+              "note": "2020論文への個体別濃度参照、家系・処置・承認番号・中央値を確認。"
+            },
+            {
+              "source_id": "S-B03-018",
+              "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7021717/fullTextXML",
+              "access": "原著本文照合",
+              "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/bauerova2020.xml",
+              "page": "Materials and Methods全節・Table1（機関公開XML）",
+              "figure": null,
+              "note": "初期40、成長解析33、別プロジェクトの社会行動、血中濃度の群別nと中央値を確認。"
+            }
+          ],
+          "verdict": "独立追試として合算しない判断を支持。図案の出典対応に修正あり。",
+          "finding_ids": [
+            "MECH-R03"
+          ],
+          "verification_limit": "全個体ID、2020の33と2025の31/28の包含関係は照合できない。",
+          "notes": "共有実験を強く示すが、全個体の同一性を確定しない初稿の留保は妥当。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-037",
+      "q": "Q07-04",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-037",
+          "q": "Q07-04",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-013",
+              "url": "https://03e7555a-9a73-43bb-a602-6b63da6f93bc.filesusr.com/ugd/bef93c_11b27419dcb74fb6abb60cc6c9199af2.pdf",
+              "access": "原著本文照合",
+              "local": "/workspace/scratch/6b091d4109fb/b03_work/behavior/evidence/BEH03.pdf",
+              "page": "advance PDF p.3 Behavioral Trials、p.4 Testosterone measurement、pp.7–8 Results/Fig.4（後2頁は画像も確認）",
+              "figure": "advance PDF p.3 Behavioral Trials、p.4 Testosterone measurement、pp.7–8 Results/Fig.4（後2頁は画像も確認）",
+              "note": "全33雄・明色化13雄、試行後5分未満の採血、F1,11=6.42・p=.03・R²=.37を確認。本文stripeと図headの差を確認。"
+            },
+            {
+              "source_id": "S-B03-012",
+              "url": "https://karger.com/sxd/article-pdf/doi/10.1159/000548930/4455404/000548930.pdf",
+              "access": "原著本文照合",
+              "ref": "turn663370255view0 / turn355776223view0",
+              "page": "PDF pp.6–8 Methods",
+              "figure": null,
+              "note": "長期処置で比較する2025研究とは設計と採血時点が異なる。"
+            }
+          ],
+          "verdict": "条件を付けて支持。U019の閲覧範囲の表現を修正。",
+          "finding_ids": [
+            "MECH-R04"
+          ],
+          "verification_limit": "2018の独立補足表8とDryad原データは未取得・未再解析。正しい部位名は未確定。",
+          "notes": "関連を因果にせず、13雄の部分集合を全個体へ広げない条件は妥当。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-038",
+      "q": "Q07-04",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-038",
+          "q": "Q07-04",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-014",
+              "url": "https://www.ryancarney.com/_files/ugd/9006a7_288b44202e2b43609666914a85c67402.pdf",
+              "access": "原著本文照合",
+              "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/garcia2023.pdf",
+              "page": "p.355 Methods and Results（画像も確認）",
+              "figure": null,
+              "note": "F. lateralis4、F. oustaleti2、前者全個体の局所黒化、後者で未検出、針だけで両種とも未検出を確認。"
+            }
+          ],
+          "verdict": "原著の範囲で支持。図案の出典対応に修正あり。",
+          "finding_ids": [
+            "MECH-R03"
+          ],
+          "verification_limit": "種別の性内訳、蚊種×個体別の全結果、独立ケージ反復は不明。",
+          "notes": "小標本で種全体の陽性・陰性を決めない書き方を維持している。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-039",
+      "q": "Q07-04",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-039",
+          "q": "Q07-04",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-014",
+              "url": "https://www.ryancarney.com/_files/ugd/9006a7_288b44202e2b43609666914a85c67402.pdf",
+              "access": "原著本文照合",
+              "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/garcia2023.pdf",
+              "page": "pp.355–356 Discussion・p.355 Fig.2（画像も確認）",
+              "figure": "pp.355–356 Discussion・p.355 Fig.2（画像も確認）",
+              "note": "神経遮断・NO・他の唾液成分は機序案。注射例は別研究由来の1雌の観察。"
+            }
+          ],
+          "verdict": "仮説としての扱いを支持。図案の出典対応に修正あり。",
+          "finding_ids": [
+            "MECH-R03"
+          ],
+          "verification_limit": "色素移動、神経活動、唾液成分や受容体を直接測定した証拠ではない。注射量と濃度もここから確定できない。",
+          "notes": "魚や他昆虫に関する引用をカメレオンでの機序実証として転用していない。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-040",
+      "q": "Q07-01",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-040",
+          "q": "Q07-01",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-015",
+              "url": "https://epubs.icar.org.in/index.php/IJVA/article/view/59528",
+              "access": "要旨の範囲だけ照合",
+              "ref": "turn974312475view5 / turn923783074view0",
+              "page": "出版社Abstract／公式PDFダウンロード先404を今回も確認",
+              "figure": null,
+              "note": "二種の色素細胞という要旨記載を確認。"
+            }
+          ],
+          "verdict": "要旨の範囲だけ支持。本文は検証不可。図案の出典対応に修正あり。",
+          "finding_ids": [
+            "MECH-R03"
+          ],
+          "verification_limit": "本文・染色・採材部位・標本n未取得。黄色素胞などが種全体にないとは判定できない。",
+          "notes": "欠如を採用しないという初稿の境界は妥当。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-041",
+      "q": "Q07-01",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-041",
+          "q": "Q07-01",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-016",
+              "url": "https://onlinelibrary.wiley.com/doi/10.1002/jmor.1051970108",
+              "access": "要旨の範囲だけ照合",
+              "ref": "turn424499354view0 / turn884275192search0",
+              "page": "出版社AbstractとPubMed検索取得Abstract",
+              "figure": null,
+              "note": "複数有鱗類・カメレオン類を含む表皮表面と脱皮段階の研究を確認。"
+            }
+          ],
+          "verdict": "要旨の範囲だけ支持。本文は検証不可。図案と未解決票の参照を修正。",
+          "finding_ids": [
+            "MECH-R03",
+            "MECH-R05"
+          ],
+          "verification_limit": "原著Methods、対象カメレオン種、標本数、採材部位、反射測定の有無、脱皮日数は未確認。",
+          "notes": "一般的な脱皮期間や色変化の量を設定しない初稿の保留は妥当。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-042",
+      "q": "Q07-01",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "mechanisms",
+        "reviewer_record": {
+          "claim_id": "C-B03-042",
+          "q": "Q07-01",
+          "reviewer": "b03_review_mechanisms",
+          "original_source_review": [
+            {
+              "source_id": "S-B03-017",
+              "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jmor.21135",
+              "access": "原著本文照合",
+              "ref": "turn355776223view1 / turn974312475view3",
+              "page": "§2 Materials and Methods、§3.2.2–3.2.4、Fig.4説明",
+              "figure": "§2 Materials and Methods、§3.2.2–3.2.4、Fig.4説明",
+              "note": "成体雄3・雌1、うち3標本の組織分析、通常体側の真皮2層と浅層上部の色素細胞・重層表皮を確認。"
+            }
+          ],
+          "verdict": "原著本文の範囲で支持。",
+          "finding_ids": [],
+          "verification_limit": "細胞型や動的変色は未同定。通常皮膚単独の採材はa sampleと記され、3個体すべてで通常皮膚を採ったとまでは読めない。組織画像の独立鑑定はしていない。",
+          "notes": "3は研究全体の組織標本数として使い、通常皮膚の独立反復数へ置き換えない。真皮2層とS/D2層を区別する初稿は妥当。"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/mechanisms/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-043",
+      "q": "Q08-01",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-043",
+          "q": "Q08-01",
+          "verdict": "対象条件を保てば支持",
+          "verification_level": "本文原著確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-006",
+              "verification": "本文原著確認",
+              "location": "本文pp.2–6 Methods/Results/Table 1–2; p.8 ref37; 補足飼育条件/Tables S1–S2; 公開CSV/Rmd",
+              "access": "原PDF抽出とp.8画像、原補足抽出、原CSV独立集計、Rmd読解",
+              "url": "https://eprints.bournemouth.ac.uk/41522/1/major-et-al-2025-flap-necked-chameleons-change-colour-to-match-their-background.pdf",
+              "data_url": "https://doi.org/10.6084/m9.figshare.28588874.v4",
+              "supplement_url": "https://doi.org/10.6084/m9.figshare.29064968",
+              "limit": "モデル再推定・元写真再処理なし。性/時点の不一致を補正しない。白対灰の本文/補足差の原因は未確定。"
+            }
+          ],
+          "assessment": "補足の同腹亜成体8を確認。CSVを独立集計し8ID/4色/64系列/448行、Gの性不一致、Orange時点異常、公開10ファイルMD5一致を確認。",
+          "finding_ids": [
+            "BEH-002"
+          ],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-044",
+      "q": "Q08-01",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-044",
+          "q": "Q08-01",
+          "verdict": "要修正（中心結果は支持）",
+          "verification_level": "本文原著確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-006",
+              "verification": "本文原著確認",
+              "location": "本文pp.2–6 Methods/Results/Table 1–2; p.8 ref37; 補足飼育条件/Tables S1–S2; 公開CSV/Rmd",
+              "access": "原PDF抽出とp.8画像、原補足抽出、原CSV独立集計、Rmd読解",
+              "url": "https://eprints.bournemouth.ac.uk/41522/1/major-et-al-2025-flap-necked-chameleons-change-colour-to-match-their-background.pdf",
+              "data_url": "https://doi.org/10.6084/m9.figshare.28588874.v4",
+              "supplement_url": "https://doi.org/10.6084/m9.figshare.29064968",
+              "limit": "モデル再推定・元写真再処理なし。性/時点の不一致を補正しない。白対灰の本文/補足差の原因は未確定。"
+            }
+          ],
+          "assessment": "白単独p=.186は正しい。しかし本文の灰対白p=.588と補足p=.005の差が未記録。単位とモデル別比較を追記する必要がある。",
+          "finding_ids": [
+            "BEH-001",
+            "BEH-002",
+            "BEH-003"
+          ],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-045",
+      "q": "Q08-01",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-045",
+          "q": "Q08-01",
+          "verdict": "対象条件を保てば支持",
+          "verification_level": "本文原著確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-006",
+              "verification": "本文原著確認",
+              "location": "本文pp.2–6 Methods/Results/Table 1–2; p.8 ref37; 補足飼育条件/Tables S1–S2; 公開CSV/Rmd",
+              "access": "原PDF抽出とp.8画像、原補足抽出、原CSV独立集計、Rmd読解",
+              "url": "https://eprints.bournemouth.ac.uk/41522/1/major-et-al-2025-flap-necked-chameleons-change-colour-to-match-their-background.pdf",
+              "data_url": "https://doi.org/10.6084/m9.figshare.28588874.v4",
+              "supplement_url": "https://doi.org/10.6084/m9.figshare.29064968",
+              "limit": "モデル再推定・元写真再処理なし。性/時点の不一致を補正しない。白対灰の本文/補足差の原因は未確定。"
+            }
+          ],
+          "assessment": "2配色×3空間サイズ、約21分。模様の時間交互作用/背景比較の非有意を確認。全種/全時間の不可能性へ広げていない。",
+          "finding_ids": [
+            "BEH-002"
+          ],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-046",
+      "q": "Q08-02",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-046",
+          "q": "Q08-02",
+          "verdict": "対象条件を保てば支持",
+          "verification_level": "本文原著確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-010",
+              "verification": "本文原著確認",
+              "location": "pp.2–5 Methods/Table 1、p.6 Fig.4 caption、pp.7–9 Results/Discussion該当箇所",
+              "access": "出版社原PDFのweb全文抽出を直接閲覧",
+              "url": "https://journals.biologists.com/jeb/article-pdf/223/20/jeb224550/1980616/jeb224550.pdf",
+              "web_refs": [
+                "turn289164364view0",
+                "turn702473997view1",
+                "turn702473997view2",
+                "turn702473997view3",
+                "turn323924500view0",
+                "turn323924500view1",
+                "turn323924500view2"
+              ],
+              "limit": "独立補足・生行動記録未取得。27件の実交尾内訳は検証不可。"
+            }
+          ],
+          "assessment": "Methodsは選択index2–6。Table 1に受動/能動受容を含む。Fig.4の試行/交尾表現との幅の差を初稿は残している。実交尾27件とは読めない。",
+          "finding_ids": [],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-047",
+      "q": "Q07-03",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-047",
+          "q": "Q07-03",
+          "verdict": "対象条件を保てば支持",
+          "verification_level": "本文原著確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-010",
+              "verification": "本文原著確認",
+              "location": "pp.2–5 Methods/Table 1、p.6 Fig.4 caption、pp.7–9 Results/Discussion該当箇所",
+              "access": "出版社原PDFのweb全文抽出を直接閲覧",
+              "url": "https://journals.biologists.com/jeb/article-pdf/223/20/jeb224550/1980616/jeb224550.pdf",
+              "web_refs": [
+                "turn289164364view0",
+                "turn702473997view1",
+                "turn702473997view2",
+                "turn702473997view3",
+                "turn323924500view0",
+                "turn323924500view1",
+                "turn323924500view2"
+              ],
+              "limit": "独立補足・生行動記録未取得。27件の実交尾内訳は検証不可。"
+            }
+          ],
+          "assessment": "VIS/UVを2分ごとに順次撮影、RGBからHSV解析。F.pardalis受容器モデルを構築できなかったとMethodsが明記。",
+          "finding_ids": [],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-048",
+      "q": "Q08-02",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-048",
+          "q": "Q08-02",
+          "verdict": "対象条件を保てば支持",
+          "verification_level": "本文原著確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-019",
+              "verification": "本文原著確認",
+              "location": "pp.2–5 Methods、Tables 1–2、Results/Discussion",
+              "access": "著者公開原PDF抽出",
+              "url": "https://03e7555a-9a73-43bb-a602-6b63da6f93bc.filesusr.com/ugd/bef93c_26fd388f100d4f20898a207953ea3d01.pdf",
+              "limit": "独立補足・Dryadデータ再解析なし。色は操作、接近行動は観察区分。認知過程を測ったとはしない。"
+            }
+          ],
+          "assessment": "36雄、27塗色雄×2=54、勝敗明瞭27、色×接近区分交互作用−2.18/SE.51/p<.0001を確認。意思の操作や嘘の認知を測ったとの主張はない。",
+          "finding_ids": [],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-049",
+      "q": "Q08-02",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-049",
+          "q": "Q08-02",
+          "verdict": "対象条件を保てば支持",
+          "verification_level": "本文原著確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-021",
+              "verification": "本文原著確認",
+              "location": "Methods Housing/Aggression trials/Data analysed; Results Darkening differences/Temporal changes; Discussion",
+              "access": "著者公開原PDF抽出",
+              "url": "https://03e7555a-9a73-43bb-a602-6b63da6f93bc.filesusr.com/ugd/bef93c_f6da5e57c98e4fbdacf34a74d8a57352.pdf",
+              "limit": "補足動画/独立補足未読。暗化前後と攻撃の時間対応のみを確認。因果の再実証なし。"
+            }
+          ],
+          "assessment": "40雄79試合、主モデル34、対応比較15、暗化前後28。敗者28/34、勝者11/34を確認。因果/感情診断へ拡張していない。",
+          "finding_ids": [],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-050",
+      "q": "Q08-05",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-050",
+          "q": "Q08-05",
+          "verdict": "対象条件を保てば支持",
+          "verification_level": "本文原著確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-020",
+              "verification": "本文原著確認",
+              "location": "pp.1–7 Results/Discussion、Materials and Methods、Figs 2–4",
+              "access": "著者公開原PDF抽出",
+              "url": "https://devistuartfox.com/wp-content/uploads/2022/12/2022-whiting-chameleon.pdf",
+              "limit": "独立補足/原データ再解析なし。自然集団比較で遺伝・可塑性・環境を分離したとはしない。"
+            }
+          ],
+          "assessment": "Hawaii/Kenyaの自然比較、2006採集、社会表示の明度差有意を確認。遺伝/環境/可塑性の未分離を残している。",
+          "finding_ids": [],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-051",
+      "q": "Q08-05",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-051",
+          "q": "Q08-05",
+          "verdict": "対象条件を保てば支持",
+          "verification_level": "本文原著確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-020",
+              "verification": "本文原著確認",
+              "location": "pp.1–7 Results/Discussion、Materials and Methods、Figs 2–4",
+              "access": "著者公開原PDF抽出",
+              "url": "https://devistuartfox.com/wp-content/uploads/2022/12/2022-whiting-chameleon.pdf",
+              "limit": "独立補足/原データ再解析なし。自然集団比較で遺伝・可塑性・環境を分離したとはしない。"
+            }
+          ],
+          "assessment": "社会表示色差p=.17/.14、ヘビへの色差p=1は原結果に一致。全色指標が増すとはしていない。",
+          "finding_ids": [],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-052",
+      "q": "Q08-04",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-052",
+          "q": "Q08-04",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "主張は支持・関連Uに軽微な修正あり",
+          "result": "原著33成体雄のうち明色化13雄、試験後5分以内採血、F1,11=6.42,p=.03,R²=.37を確認。本文p7のstripeとFig4 p8のheadは確かに不一致であり、部位を断定しない主張は支持。関連U-B03-019の「公開補足の記述差」は実際の閲覧範囲に合わせる必要がある。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-013",
+              "url": "https://03e7555a-9a73-43bb-a602-6b63da6f93bc.filesusr.com/ugd/bef93c_11b27419dcb74fb6abb60cc6c9199af2.pdf",
+              "page_figure_section": "原著PDF pp3–4 Methods、p7 Results、p8 Fig4",
+              "access": "著者公開原著PDFの該当箇所。補足Table8は未閲覧",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/behavior/evidence/BEH03.pdf"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-052",
+            "01-report.md",
+            "unresolved.json#U-B03-019",
+            "05-unresolved.md#U-B03-019"
+          ],
+          "verification_limit": "Dryadの全原データ、R解析、補足Table8は未確認。同一解析か、どちらの部位名が正しいかを確定しない。",
+          "finding_ids": [
+            "VISION-001"
+          ]
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-053",
+      "q": "Q08-02",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "behavior",
+        "reviewer_record": {
+          "claim_id": "C-B03-053",
+          "q": "Q08-02",
+          "verdict": "対象条件を保てば支持",
+          "verification_level": "本文原著確認",
+          "checked_primary": [
+            {
+              "source_id": "S-B03-013",
+              "verification": "本文原著確認",
+              "location": "pp.3–5 Methods、p.7 Results、Fig.4周辺",
+              "access": "著者公開原PDF抽出",
+              "url": "https://03e7555a-9a73-43bb-a602-6b63da6f93bc.filesusr.com/ugd/bef93c_11b27419dcb74fb6abb60cc6c9199af2.pdf",
+              "limit": "独立補足未読。C053の咬合力と縞の最大明度到達時間を確認。別のホルモン結果は部位名不一致を保持。"
+            }
+          ],
+          "assessment": "明色化した13雄、縞の最大明度へ早く達した雄ほど最大咬合力大。F1,11=13.53,p=.004,R²=.55、咬合測定は3–5日前に3回で最大採用。対応図表にS013追加を要する。",
+          "finding_ids": [
+            "BEH-004"
+          ],
+          "statistical_reanalysis": "未実施",
+          "reviewer": "b03_review_behavior（初稿作成に不参加の独立AI点検）",
+          "review_date_jst": "2026-11-21",
+          "information_cutoff": "2026-11-20",
+          "reviewed_version": "v1.0-initial-before-independent-review"
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/behavior/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-054",
+      "q": "Q07-05",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-054",
+          "q": "Q07-05",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "支持",
+          "result": "本文brevicorne p=.016と補足TableS1 Sex=.001031、Species=.016036を独立照合。nasutum .003066、furcifer .1031、parsonii .9518も一致。原著内相違の記録として適切であり、全群有意とする誤読を避けている。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-008",
+              "url": "https://www.nature.com/articles/s41598-017-19070-7",
+              "page_figure_section": "本文Distribution patterns、印刷p4",
+              "access": "原著PDF本文の抽出テキストと該当図の紙面画像",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/vision_temperature/cache/S008.pdf"
+            },
+            {
+              "source_id": "S-B03-008",
+              "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-017-19070-7/MediaObjects/41598_2017_19070_MOESM1_ESM.pdf",
+              "page_figure_section": "PDF p8 TableS1",
+              "access": "公開補足PDFの該当表・図を独立照合（指定図表は紙面画像も確認）",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/vision_temperature/cache/S008-supplement.pdf"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-054",
+            "01-report.md",
+            "details/03-vision-temperature-state.md"
+          ],
+          "verification_limit": "著者訂正の確認、元データ・スクリプトの再計算は未実施。どの掲載値を正式な訂正値とするかは判断しない。",
+          "finding_ids": []
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-055",
+      "q": "Q07-05",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-055",
+          "q": "Q07-05",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "支持",
+          "result": "TableS6のArchaius tigris600/2009雄とPalleon lolontany1679/2012雌の陽性、Chamaeleo等の陰性例、Nadzikambiaのno specimens availableを照合。属の普遍的性質や陽性率へ拡張していない。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-008",
+              "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-017-19070-7/MediaObjects/41598_2017_19070_MOESM1_ESM.pdf",
+              "page_figure_section": "PDF pp18–21 TableS6、特にp18とp21の紙面画像",
+              "access": "公開補足PDFの該当表・図を独立照合（指定図表は紙面画像も確認）",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/vision_temperature/cache/S008-supplement.pdf"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-055",
+            "01-report.md",
+            "details/03-vision-temperature-state.md"
+          ],
+          "verification_limit": "例示標本の観察であり全種・全性齢の調査ではない。保存状態による検出差も全標本で再測定していない。",
+          "finding_ids": []
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-056",
+      "q": "Q07-05",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-056",
+          "q": "Q07-05",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "要旨範囲で支持",
+          "result": "出版社原著要旨に4種、4種類の単錐体、紫外域の感度、C.dilepis角膜・水晶体の約350 nmの透過限界がある。4種を4個体とせず、要旨だけと明示する現行記述は適切。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-022",
+              "url": "https://link.springer.com/article/10.1007/s00359-005-0014-4",
+              "page_figure_section": "Abstract",
+              "access": "出版社公開要旨のみ。本文は購読制限"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-056",
+            "01-report.md",
+            "details/03-vision-temperature-state.md"
+          ],
+          "verification_limit": "全文、全4種名、種別個体数、性齢、具体的測定条件は未確認。自然光下で蛍光を使う行動の証明ではない。",
+          "finding_ids": []
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-057",
+      "q": "Q07-05",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-057",
+          "q": "Q07-05",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "支持",
+          "result": "2007年原著はB.pumilumのLoew/Fleishman未公刊データを使用。365/443/483、長波長側571/619 nm、油滴と眼の透過、300–700 nm、4単錐体と複錐体の役割を仮定する説明を確認した。等寄与等の限界も原著どおり。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-023",
+              "url": "https://www.journals.uchicago.edu/doi/10.1086/522835",
+              "page_figure_section": "印刷pp920–921 Chameleon Visual System / Receptor Quantum Catches",
+              "access": "著者公開原著PDFの該当節",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/vision_temperature/cache/SF2007.pdf"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-057",
+            "01-report.md",
+            "details/03-vision-temperature-state.md"
+          ],
+          "verification_limit": "未公刊の生理測定を直接再確認していない。すべてのBradypodionの感度測定や独立追試として扱わない。",
+          "finding_ids": []
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-058",
+      "q": "Q07-05",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-058",
+          "q": "Q07-05",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "支持",
+          "result": "原著のImage capture、Mapping to cone-catch valuesでRAWの線形化、標準、記録波長域、対象受容器以上の画像チャンネル数等を確認した。未記録の紫外域を通常の可視画像から復元できるとする主張はない。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-011",
+              "url": "https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.12439",
+              "page_figure_section": "Image capture、Mapping to cone-catch values、Testing the toolbox",
+              "access": "出版社原著HTMLの該当節"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-058",
+            "01-report.md",
+            "details/03-vision-temperature-state.md"
+          ],
+          "verification_limit": "同論文の検証対象をカメレオンの直接検証と読み替えない。機器条件や受容器モデルを実動作で再現していない。",
+          "finding_ids": []
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-059",
+      "q": "Q08-03",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-059",
+          "q": "Q08-03",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "支持",
+          "result": "水が循環するブロック、体側中央1 cm²、20/35°Cへの体温平衡、5分以内の走査、開始終了時の総排泄腔温、差1°C未満を原著p272の紙面で確認した。気温だけを設定した実験とは説明していない。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-009",
+              "url": "https://studyres.com/doc/17363263/temperature-dependent-color-change-in-kenyan-chameleons",
+              "page_figure_section": "印刷p272 Reflectance and Absorptance Measurement",
+              "access": "原著18頁のスキャン複製を独立閲覧。Table1は正立画像でも確認",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/vision_temperature/cache/S009-studyres.pdf"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-059",
+            "01-report.md",
+            "details/03-vision-temperature-state.md"
+          ],
+          "verification_limit": "無拘束の野外実験ではない。個体の成体・未成体は当該記述から確定しない。",
+          "finding_ids": []
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-060",
+      "q": "Q08-03",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-060",
+          "q": "Q08-03",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "支持",
+          "result": "0.7°C/.2°Cは反射率と月別気象を用いた熱収支モデルの年間平均平衡体温差。本文p277とEnergy Balance Modelingの設定を照合。実際にそれだけ冷えた観測値とはしていない。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-009",
+              "url": "https://studyres.com/doc/17363263/temperature-dependent-color-change-in-kenyan-chameleons",
+              "page_figure_section": "印刷pp273–274 Energy Balance Modeling、p277 Results、Figs2–3の説明",
+              "access": "原著18頁のスキャン複製を独立閲覧。Table1は正立画像でも確認",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/vision_temperature/cache/S009-studyres.pdf"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-060",
+            "01-report.md",
+            "details/03-vision-temperature-state.md"
+          ],
+          "verification_limit": "全付録の式を実装して予測を再現していない。生存率や繁殖成功への影響は同実験の測定結果ではない。",
+          "finding_ids": []
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-061",
+      "q": "Q08-03",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-061",
+          "q": "Q08-03",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "支持",
+          "result": "色撮影成体雄3、別個体の電気生理1、18–25夜記録から各3夜（計9個体夜）、21–09時、<1 lux/Methodsの1 lux、室温24±1.7°Cを原著で確認。緑から黄への緩やかな色相変化と明期前の回復をFig4aで確認。書誌のオンライン2025-12-29と2026巻号を独立照合し、締切内と確認した。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-025",
+              "url": "https://blumberg.lab.uiowa.edu/sites/blumberg.lab.uiowa.edu/files/2025-12/Libourel-Nat-Neurosci-2025.pdf",
+              "page_figure_section": "PDF p6 Fig4aとResults、p9 Animals、pp11–12行動実験/Video recording",
+              "access": "著者所属大学公開の原著PDFを独立閲覧。Fig4は紙面画像も確認",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/vision_temperature/cache/Bergel2026.pdf"
+            },
+            {
+              "source_id": "S-B03-025",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/41461931/",
+              "page_figure_section": "Publication history: 2025 Dec29 online、2026 Mar;29(3):543–550",
+              "access": "PubMed書誌と出版社検索記録を独立閲覧"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-061",
+            "01-report.md",
+            "details/03-vision-temperature-state.md"
+          ],
+          "verification_limit": "夜間周期の観察であり、恒常条件で自由継続する内因性概日時計を示す実験ではない。9個体夜を9動物に換算しない。",
+          "finding_ids": []
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-062",
+      "q": "Q08-03",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-062",
+          "q": "Q08-03",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "支持",
+          "result": "Fig4本文で色相は明瞭な短周期を示さず、赤い帯間の明るさは175.7±18.3秒、呼吸等と位相関連を持つことを確認。色撮影3と電気生理1は別個体。半径10–30 pixelのHSV値と平均±s.e.m.の記述も照合。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-025",
+              "url": "https://blumberg.lab.uiowa.edu/sites/blumberg.lab.uiowa.edu/files/2025-12/Libourel-Nat-Neurosci-2025.pdf",
+              "page_figure_section": "PDF p6 Fig4c–fとResults、p9 Animals、p13 Chameleon skin brightness and hue values、p14 Statistics",
+              "access": "著者所属大学公開の原著PDFを独立閲覧。Fig4は紙面画像も確認",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/vision_temperature/cache/Bergel2026.pdf"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-062",
+            "01-report.md",
+            "details/03-vision-temperature-state.md"
+          ],
+          "verification_limit": "画像の明るさと絶対分光反射率は同じではない。ホルモンや末梢酸素化の同時計測はない。時系列と解析を再計算していない。",
+          "finding_ids": []
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-063",
+      "q": "Q08-04",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-063",
+          "q": "Q08-04",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "要旨範囲で支持・本文の一部は再確認不可",
+          "result": "原著要旨で26爬虫類（ヘビ6、トカゲ19、カメ1）、C.calyptratusを含むこと、局所の色素細胞腫瘍の肉眼色・病理の記述を確認。26をカメレオン数とする誤りはない。出版社本文への今回のアクセスは403で、初稿が記すAnimals/Results抜粋は独立再取得できなかった。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-026",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/21864845/",
+              "page_figure_section": "Abstract",
+              "access": "PubMed原著要旨の検索取得。出版社本文の再取得は403"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-063",
+            "01-report.md",
+            "details/03-vision-temperature-state.md"
+          ],
+          "verification_limit": "Table1、カメレオンだけの症例数・性齢、179件/9年という本文細目は本レビューでは未確認。著者担当ノートだけを独立検証済みとは扱わない。診断精度研究一般の不存在は結論しない。",
+          "finding_ids": []
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-064",
+      "q": "Q08-04",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-064",
+          "q": "Q08-04",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "限定した統合判断として支持",
+          "result": "体温実験、夜間時系列、局所腫瘍は対象・条件・測定量が異なることを確認した。この限定資料群から全カメレオン共通の色と感情・健康の対応表を作らないという採用制限は妥当。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-009",
+              "url": "https://studyres.com/doc/17363263/temperature-dependent-color-change-in-kenyan-chameleons",
+              "page_figure_section": "MethodsとResults",
+              "access": "原著18頁のスキャン複製を独立閲覧。Table1は正立画像でも確認",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/vision_temperature/cache/S009-studyres.pdf"
+            },
+            {
+              "source_id": "S-B03-025",
+              "url": "https://blumberg.lab.uiowa.edu/sites/blumberg.lab.uiowa.edu/files/2025-12/Libourel-Nat-Neurosci-2025.pdf",
+              "page_figure_section": "Fig4、Animals、行動実験Methods",
+              "access": "著者所属大学公開の原著PDFを独立閲覧。Fig4は紙面画像も確認",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/vision_temperature/cache/Bergel2026.pdf"
+            },
+            {
+              "source_id": "S-B03-026",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/21864845/",
+              "page_figure_section": "Abstract",
+              "access": "原著要旨のみ"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-064",
+            "01-report.md",
+            "details/03-vision-temperature-state.md"
+          ],
+          "verification_limit": "体系的レビューではない。色と健康が無関係、または診断研究が世界に存在しないことを示していない。",
+          "finding_ids": []
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-065",
+      "q": "Q07-05",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-065",
+          "q": "Q07-05",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "支持",
+          "result": "2018 TableS4 p16の旧malthe9標本を2026 p14のタイプ列と独立照合。71/2005が正基準標本、512/2014・513/2014・514/2014・515/2014・516/2014・1704/2012・1705/2012・1833/2010が副基準標本に一致。既存T0077への13件表のうち9件という扱いを確認。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-008",
+              "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-017-19070-7/MediaObjects/41598_2017_19070_MOESM1_ESM.pdf",
+              "page_figure_section": "PDF p16 TableS4 malthe行",
+              "access": "公開補足PDFの該当表・図を独立照合（指定図表は紙面画像も確認）",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/vision_temperature/cache/S008-supplement.pdf"
+            },
+            {
+              "source_id": "S-B03-028",
+              "url": "https://www.mvences.de/p/p1/Vences_A597.pdf",
+              "page_figure_section": "p14 §4 Calumma krystalae、Holotype/Paratypes（紙面画像確認）",
+              "access": "著者公開の原著PDFと該当標本表を独立照合",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/root/cache/calumma2026.pdf"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-065",
+            "01-report.md#Q07-05",
+            "details/04-specimen-name-crosswalk.md",
+            "data/specimen-crosswalk.json",
+            "data/S008-selected-specimens.json"
+          ],
+          "verification_limit": "2018表に産地列がない。8副基準標本の後続補足細目を未確認のままにし、旧malthe全体や2018統計を現行種へ一括置換しない。",
+          "finding_ids": []
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-066",
+      "q": "Q07-05",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-066",
+          "q": "Q07-05",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "主張は支持・付随データに軽微な欠落",
+          "result": "137/2016、321/2000、138/2016をpinocchioのタイプ記載、924/2003をhofreiteriの副基準標本記載と独立照合。番号・性・固定T0087/T0074の対応は正しい。924/2003の採集日は原著p454に18 February 2003とあるため、対応表のnullは補充できる。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-008",
+              "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-017-19070-7/MediaObjects/41598_2017_19070_MOESM1_ESM.pdf",
+              "page_figure_section": "PDF pp12–14 TableS4 gallus/nasutum行",
+              "access": "公開補足PDFの該当表・図を独立照合（指定図表は紙面画像も確認）",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/vision_temperature/cache/S008-supplement.pdf"
+            },
+            {
+              "source_id": "S-B03-029",
+              "url": "https://www.mvences.de/p/p1/Vences_A578.pdf",
+              "page_figure_section": "印刷p445 Table1、p454 C.hofreiteri Paratypes、p456 C.pinocchio Holotype/Paratypes。p454は紙面画像でも確認",
+              "access": "著者公開の原著PDFと該当標本表を独立照合",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/root/cache/calumma2025.pdf"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-066",
+            "details/04-specimen-name-crosswalk.md",
+            "data/specimen-crosswalk.json#ZSM 924/2003"
+          ],
+          "verification_limit": "後続分類原著の採集日・産地を2018年表の記載に遡及させない。博物館台帳そのものは未閲覧。旧名の他の個体の再同定はしていない。",
+          "finding_ids": [
+            "VISION-002"
+          ]
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    },
+    {
+      "claim_id": "C-B03-067",
+      "q": "Q07-05",
+      "importance": "重要",
+      "draft": "drafts/v1.0-initial",
+      "independent_from_author": true,
+      "primary_review": {
+        "reviewer_group": "vision",
+        "reviewer_record": {
+          "claim_id": "C-B03-067",
+          "q": "Q07-05",
+          "reviewer": "b03_review_vision",
+          "reviewed_at": "2026-11-21",
+          "review_timezone": "Asia/Tokyo",
+          "draft": "v1.0-initial",
+          "judgment": "未解決とする判断を支持",
+          "result": "2018 TableS4 p12のZSM139/2018と、2025 Table1 p445/原記載p456のZSM139/2016を独立照合した。表記不一致を維持し同一個体・誤植を断定しない判断は妥当。",
+          "primary_evidence": [
+            {
+              "source_id": "S-B03-008",
+              "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-017-19070-7/MediaObjects/41598_2017_19070_MOESM1_ESM.pdf",
+              "page_figure_section": "PDF p12 TableS4 gallus139/2018行（画像確認）",
+              "access": "公開補足PDFの該当表・図を独立照合（指定図表は紙面画像も確認）",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/vision_temperature/cache/S008-supplement.pdf"
+            },
+            {
+              "source_id": "S-B03-029",
+              "url": "https://www.mvences.de/p/p1/Vences_A578.pdf",
+              "page_figure_section": "印刷p445 Table1、p456 referred material",
+              "access": "著者公開の原著PDFと該当標本表を独立照合",
+              "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/root/cache/calumma2025.pdf"
+            }
+          ],
+          "file_locations": [
+            "claims.json#C-B03-067",
+            "details/04-specimen-name-crosswalk.md",
+            "data/specimen-crosswalk.json#unmatched_examples"
+          ],
+          "verification_limit": "博物館台帳・著者訂正は未確認。2018の139/2018を2016へ、792/2003を似た番号へ自動補正しない。",
+          "finding_ids": []
+        }
+      },
+      "additional_reviews": [],
+      "recheck_status": "初回の範囲付き原著照合に加え、指摘箇所を修正後再検証済み",
+      "limitations": "各reviewer_recordに閲覧範囲・未入手資料を記録。全重要主張に点検記録があることと、全原著本文を読めたことは異なる。",
+      "recheck_record": "reviews/vision/recheck.json"
+    }
+  ],
+  "review_fixes_rechecked": true,
+  "all_original_full_texts_verified": false,
+  "human_academic_peer_review": false
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "U-B02-051",
+    "status": "B02変更候補のみ・本バッチで上書きしない",
+    "resolved_part": "S008 Fig1C/Fig2/Methods/補足FigS5でZSM503/2014が雄、70%エタノール保存、組織対象1個体と確認。",
+    "remaining": "adultかjuvenileかという明示記述は今回確認できない。S4 mとjmの区別だけから成体認定しない。",
+    "next_action": "タイプ記載/採集台帳/標本記録などで齢段階を確認する。",
+    "sources": [
+      "S-B03-008"
+    ],
+    "owner": "B02/B09",
+    "accessed_at": "2026-11-21",
+    "access_timezone": "Asia/Tokyo",
+    "information_cutoff": "2026-11-20",
+    "taxonomy_rule": "B00固定241種・12属・T0001–T0241を変更しない。旧種名は標本・産地照合なしに現行Tへ置換しない。"
+  },
+  {
+    "target": "U-B02-047",
+    "linked": "U-B03-004",
+    "proposal": "Okelo要旨の除神経後の維持と脊髄刺激の双方を併記する候補。本文n/濃度/操作対照は未解決。",
+    "source_ids": [
+      "S-B03-007"
+    ],
+    "applied_to_prior_batch": false
+  },
+  {
+    "target": "U-B02-045",
+    "linked": "U-B03-012",
+    "proposal": "脱皮の種別色測定は未解消。U047は神経制御の別票として分離。",
+    "source_ids": [
+      "S-B03-016"
+    ],
+    "applied_to_prior_batch": false
+  },
+  {
+    "target": "U-B02-038",
+    "linked": "U-B03-015",
+    "proposal": "Bauerová2025本文読了、2020共有実験の強い根拠、n31/28とn33の個体対応未完を追記候補。",
+    "source_ids": [
+      "S-B03-012",
+      "S-B03-018"
+    ],
+    "applied_to_prior_batch": false
+  },
+  {
+    "target": "B00/B01 Calumma旧名対応",
+    "linked": "U-B03-011",
+    "proposal": "13標本のタイプ列一致を別の対応表として提供。固定T番号・元の分類台帳は変更しない。",
+    "source_ids": [
+      "S-B03-008",
+      "S-B03-028",
+      "S-B03-029"
+    ],
+    "applied_to_prior_batch": false
+  }
+]

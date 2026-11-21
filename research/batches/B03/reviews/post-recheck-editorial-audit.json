@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-21",
+  "phase": "担当別再検証後の提出状態表示",
+  "checks": [
+    {
+      "path": "sources.json",
+      "sha256_before": "90466ceb6f26d927cec82823efedfa995ecf368b3fb0777d4ad03952f1bdda7e",
+      "sha256_after": "90466ceb6f26d927cec82823efedfa995ecf368b3fb0777d4ad03952f1bdda7e",
+      "scientific_content_unchanged": true,
+      "allowed_metadata_keys": [
+        "review_status",
+        "review_record"
+      ]
+    },
+    {
+      "path": "claims.json",
+      "sha256_before": "91009193ec032d569ab033591bf160edd52301688e8efba18772bf4abf44086a",
+      "sha256_after": "bcd64411c6c7c44ad2e83d2f171b373c21961043ae802ca7caec64d3880b1933",
+      "scientific_content_unchanged": true,
+      "allowed_metadata_keys": [
+        "review_status",
+        "review_record"
+      ]
+    },
+    {
+      "path": "unresolved.json",
+      "sha256_before": "38da52f830f69fd12d4dba4aee2d65caebe93e114abdf5ffe3cf4086e1e8a467",
+      "sha256_after": "0ae5511f8af52d8f6ae31211c19b84fb377221a1937fb2ad4800c60f901efad1",
+      "scientific_content_unchanged": true,
+      "allowed_metadata_keys": [
+        "review_status",
+        "review_record"
+      ]
+    },
+    {
+      "path": "questions.json",
+      "sha256_before": "2c13f6c01ce92eefdccc7fc8fe6c6530832a8f6486da3fe625743cdb64d7fe1a",
+      "sha256_after": "2c13f6c01ce92eefdccc7fc8fe6c6530832a8f6486da3fe625743cdb64d7fe1a",
+      "scientific_content_unchanged": true,
+      "allowed_metadata_keys": [
+        "review_status",
+        "review_record"
+      ]
+    },
+    {
+      "path": "figure-designs.json",
+      "sha256_before": "4a1cc10499edd80fbb523c86a7893dec6fe2f0473d08f5989ef44b6c9bb226d1",
+      "sha256_after": "4a1cc10499edd80fbb523c86a7893dec6fe2f0473d08f5989ef44b6c9bb226d1",
+      "scientific_content_unchanged": true,
+      "allowed_metadata_keys": [
+        "review_status",
+        "review_record"
+      ]
+    }
+  ],
+  "note": "この後のMarkdown台帳は同じJSON値から再生成する。GitHubリンク、レビュー説明、件数、実行結果を別途更新する。原著の数値・条件・採否を再検証後に変更していない。"
+}

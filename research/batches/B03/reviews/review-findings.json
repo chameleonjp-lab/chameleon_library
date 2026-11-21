@@ -1,0 +1,561 @@
+{
+  "prior_review_ids_preserved": "R-B03-001–014 in 07-review-log.md and drafts/v0.2/07-review-log.md",
+  "new_findings": [
+    {
+      "id": "R-B03-015",
+      "reviewer_group": "mechanisms",
+      "original_local_id": "MECH-R01",
+      "reviewed_version": "drafts/v1.0-initial",
+      "finding": {
+        "local_id": "MECH-R01",
+        "severity": "medium",
+        "claim_ids": [
+          "C-B03-005"
+        ],
+        "file_locations": [
+          {
+            "path": "research/batches/B03/drafts/v1.0-initial/details/01-skin-and-control.md",
+            "line": 57
+          }
+        ],
+        "problem": "比較表の『摘出した単一細胞の撮影』は、細胞自体を皮膚から分離した操作と読める。原著は雄の白い縞から直径2 mmの皮膚試料を取り、チャンバー内で皮膚中の個々のS虹色素胞を撮影している。単離細胞の実験とは書かれていない。claims.jsonの236→944 mOsmという値そのものは合っている。",
+        "primary_evidence": [
+          {
+            "source_id": "S-B03-001",
+            "url": "https://www.nature.com/articles/ncomms7368",
+            "supp_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms7368/MediaObjects/41467_2015_BFncomms7368_MOESM1492_ESM.pdf",
+            "access": "原著本文照合",
+            "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/teyssier2015.pdf",
+            "location": "Methods: Single-cell videography（本文PDF p.6）",
+            "note": "fresh skin samplesを使った観察。細胞単離の手順は記載されない。",
+            "page": "Methods: Single-cell videography（本文PDF p.6）",
+            "figure": null
+          }
+        ],
+        "required_fix": "現行の詳細表を『摘出した皮膚内の単一細胞の撮影』等に変更し、皮膚操作と単一細胞の追跡を区別する。固定初稿とbaseline_snapshotは変更しない。",
+        "verification_limit": "本文Methodsを照合した。補足動画本体は未視聴であり、動画の独立した時間解析や細胞追跡はしていない。"
+      },
+      "status": "修正・再検証済み",
+      "fix_applied": "摘出した皮膚内の単一細胞と記し、細胞を単離した実験という誤読を防いだ。",
+      "recheck_record": "reviews/mechanisms/recheck.json",
+      "caution": "指摘への修正反映を確認した。原著内の不一致・未取得資料・未解決票全体の解消を意味しない。"
+    },
+    {
+      "id": "R-B03-016",
+      "reviewer_group": "mechanisms",
+      "original_local_id": "MECH-R02",
+      "reviewed_version": "drafts/v1.0-initial",
+      "finding": {
+        "local_id": "MECH-R02",
+        "severity": "medium",
+        "claim_ids": [
+          "C-B03-001",
+          "C-B03-030"
+        ],
+        "file_locations": [
+          {
+            "path": "research/batches/B03/drafts/v1.0-initial/sources.json",
+            "line": 17,
+            "json_path": "S-B03-001.scope"
+          },
+          {
+            "path": "research/batches/B03/drafts/v1.0-initial/02-sources.md",
+            "line": 15
+          }
+        ],
+        "problem": "資料カードの現行scopeに『結晶測定Nは細胞・結晶数』が残り、C030および本文の『細胞数ではない』という整理と矛盾する。補足Table1の括弧は結晶測定に使った結晶数であり、総細胞数を示さない。",
+        "primary_evidence": [
+          {
+            "source_id": "S-B03-001",
+            "url": "https://www.nature.com/articles/ncomms7368",
+            "supp_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms7368/MediaObjects/41467_2015_BFncomms7368_MOESM1492_ESM.pdf",
+            "access": "原著本文照合",
+            "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/teyssier2015.pdf",
+            "location": "Supplementary Table1（補足PDF p.4、原表画像）／Methods: Nanocrystal measurements（本文PDF p.5）",
+            "note": "12行の括弧内数、直径合計1325・間隔合計1198を確認。",
+            "page": "Supplementary Table1（補足PDF p.4、原表画像）／Methods: Nanocrystal measurements（本文PDF p.5）",
+            "figure": null
+          }
+        ],
+        "required_fix": "S001の現行scopeと生成された02-sources.mdを『直径1325・間隔1198は結晶の測定数。細胞総数・個体別細胞数は未記載』へ統一する。保存用baseline_snapshotの旧文は改変しない。",
+        "verification_limit": "補足原表の画像、本文Methodsと転記ファイルを照合した。生の結晶座標や個体別細胞台帳は未取得。"
+      },
+      "status": "修正・再検証済み",
+      "fix_applied": "直径1325・間隔1198は結晶測定数、細胞数は未記載として資料・主張を一致させた。",
+      "recheck_record": "reviews/mechanisms/recheck.json",
+      "caution": "指摘への修正反映を確認した。原著内の不一致・未取得資料・未解決票全体の解消を意味しない。"
+    },
+    {
+      "id": "R-B03-017",
+      "reviewer_group": "mechanisms",
+      "original_local_id": "MECH-R03",
+      "reviewed_version": "drafts/v1.0-initial",
+      "finding": {
+        "local_id": "MECH-R03",
+        "severity": "low",
+        "claim_ids": [
+          "C-B03-006",
+          "C-B03-036",
+          "C-B03-038",
+          "C-B03-039",
+          "C-B03-040",
+          "C-B03-041"
+        ],
+        "file_locations": [
+          {
+            "path": "research/batches/B03/drafts/v1.0-initial/figure-designs.json",
+            "json_path": "F-B03-001.sources / F-B03-002.sources / F-B03-004.sources"
+          },
+          {
+            "path": "research/batches/B03/drafts/v1.0-initial/06-figure-designs.md",
+            "line": 11
+          },
+          {
+            "path": "research/batches/B03/drafts/v1.0-initial/06-figure-designs.md",
+            "line": 23
+          },
+          {
+            "path": "research/batches/B03/drafts/v1.0-initial/06-figure-designs.md",
+            "line": 47
+          }
+        ],
+        "problem": "図案の関連主張と出典欄が十分に対応しない。F001にはC040・041があるのにS015・016がない。F002のC006は2025研究も含むのにS012がない。F004には共有個体のC036と蚊のC038・039があるのにS018・014がない。図案の出典欄だけでは各主張を原著へ追えない。",
+        "primary_evidence": [
+          {
+            "source_id": "S-B03-012",
+            "url": "https://karger.com/sxd/article-pdf/doi/10.1159/000548930/4455404/000548930.pdf",
+            "access": "原著本文照合",
+            "ref": "turn663370255view0 / turn355776223view0",
+            "location": "Methods・Discussion（PDF pp.6–11）",
+            "note": "C006後半の出典。",
+            "page": "Methods・Discussion（PDF pp.6–11）",
+            "figure": null
+          },
+          {
+            "source_id": "S-B03-018",
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7021717/fullTextXML",
+            "access": "原著本文照合",
+            "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/bauerova2020.xml",
+            "location": "Materials and Methods・Table1",
+            "note": "C036の2020側の照合先。",
+            "page": "Materials and Methods・Table1",
+            "figure": null
+          },
+          {
+            "source_id": "S-B03-014",
+            "url": "https://www.ryancarney.com/_files/ugd/9006a7_288b44202e2b43609666914a85c67402.pdf",
+            "access": "原著本文照合",
+            "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/garcia2023.pdf",
+            "location": "Methods and Results / Discussion（pp.355–356）",
+            "note": "C038・039の吸血結果と仮説の出典。",
+            "page": "Methods and Results / Discussion（pp.355–356）",
+            "figure": null
+          },
+          {
+            "source_id": "S-B03-015",
+            "url": "https://epubs.icar.org.in/index.php/IJVA/article/view/59528",
+            "access": "要旨の範囲だけ照合",
+            "ref": "turn974312475view5 / turn923783074view0",
+            "location": "出版社Abstract",
+            "note": "C040の限定した記載。",
+            "page": "出版社Abstract",
+            "figure": null
+          },
+          {
+            "source_id": "S-B03-016",
+            "url": "https://onlinelibrary.wiley.com/doi/10.1002/jmor.1051970108",
+            "access": "要旨の範囲だけ照合",
+            "ref": "turn424499354view0 / turn884275192search0",
+            "location": "出版社Abstract",
+            "note": "C041の要旨範囲の根拠。",
+            "page": "出版社Abstract",
+            "figure": null
+          }
+        ],
+        "required_fix": "図に実際に含める主張へclaim_idsを絞るか、それぞれに必要な出典をsources/sourceと06-figure-designs.mdへ加える。未取得の結果を模式図で埋めない。",
+        "verification_limit": "これは出典対応の指摘であり、まだ作成されていない図の実画像の誤りを主張するものではない。"
+      },
+      "status": "修正・再検証済み",
+      "fix_applied": "図に含める主張を絞り、残した主張の全出典を図表設計へ対応させた。",
+      "recheck_record": "reviews/mechanisms/recheck.json",
+      "caution": "指摘への修正反映を確認した。原著内の不一致・未取得資料・未解決票全体の解消を意味しない。"
+    },
+    {
+      "id": "R-B03-018",
+      "reviewer_group": "mechanisms",
+      "original_local_id": "MECH-R04",
+      "reviewed_version": "drafts/v1.0-initial",
+      "finding": {
+        "local_id": "MECH-R04",
+        "severity": "low",
+        "claim_ids": [
+          "C-B03-037"
+        ],
+        "file_locations": [
+          {
+            "path": "research/batches/B03/drafts/v1.0-initial/unresolved.json",
+            "line": 596,
+            "json_path": "U-B03-019.resolved_part"
+          },
+          {
+            "path": "research/batches/B03/drafts/v1.0-initial/05-unresolved.md",
+            "line": 229
+          }
+        ],
+        "problem": "U019の『原著・公開補足の記述差を記録』は、公開補足まで照合したと読める。しかしS013は独立補足ファイルを未読と記し、確認された差は本文Resultsのstripeと本文Fig4のheadである。C037自体はこの差と保留を正しく述べている。",
+        "primary_evidence": [
+          {
+            "source_id": "S-B03-013",
+            "url": "https://03e7555a-9a73-43bb-a602-6b63da6f93bc.filesusr.com/ugd/bef93c_11b27419dcb74fb6abb60cc6c9199af2.pdf",
+            "access": "原著本文照合",
+            "local": "/workspace/scratch/6b091d4109fb/b03_work/behavior/evidence/BEH03.pdf",
+            "location": "advance PDF p.7 Results・p.8 Fig.4（両頁の画像も確認）",
+            "note": "本文はstripe、図の軸・説明はhead。Supplementary Table8の実ファイルは今回も未取得。",
+            "page": "advance PDF p.7 Results・p.8 Fig.4（両頁の画像も確認）",
+            "figure": null
+          }
+        ],
+        "required_fix": "U019の解消部分を『原著本文ResultsとFig4の部位名不一致を確認。補足表8・元データは未照合』等へ改め、05-unresolved.mdにも反映する。",
+        "verification_limit": "本文と図の差は確認したが、どちらが正しいかは確定していない。出版社ページは要旨表示、Dryadの指定DOIは今回取得不能で、補足・データを読んだとは扱わない。"
+      },
+      "status": "修正・再検証済み",
+      "fix_applied": "U019は本文ResultsとFig4の不一致に限定。補足Table8・元データは未読と記した。",
+      "recheck_record": "reviews/mechanisms/recheck.json",
+      "caution": "指摘への修正反映を確認した。原著内の不一致・未取得資料・未解決票全体の解消を意味しない。"
+    },
+    {
+      "id": "R-B03-019",
+      "reviewer_group": "mechanisms",
+      "original_local_id": "MECH-R05",
+      "reviewed_version": "drafts/v1.0-initial",
+      "finding": {
+        "local_id": "MECH-R05",
+        "severity": "low",
+        "claim_ids": [
+          "C-B03-041"
+        ],
+        "file_locations": [
+          {
+            "path": "research/batches/B03/drafts/v1.0-initial/unresolved.json",
+            "line": 416,
+            "json_path": "U-B03-012.next[0]"
+          },
+          {
+            "path": "research/batches/B03/drafts/v1.0-initial/05-unresolved.md",
+            "line": 145
+          }
+        ],
+        "problem": "U012.next[0]にはU-B02-047がまだ残る。同じ票のrouting_correctionは、U047が神経制御票との混同でありU004へ接続すると明記する。B02原票でもU045は脱皮、U047はOkeloの方法未読であり、現行の次作業指示が訂正方針と食い違う。",
+        "primary_evidence": [
+          {
+            "url": "repo:research/batches/B02/unresolved.json",
+            "page": "U-B02-045（1252行付近）／U-B02-047（1323行付近）",
+            "figure": null,
+            "access": "原票を読み取り確認",
+            "note": "U045は脱皮、U047は神経制御。B02は編集していない。"
+          },
+          {
+            "source_id": "S-B03-016",
+            "url": "https://onlinelibrary.wiley.com/doi/10.1002/jmor.1051970108",
+            "access": "要旨の範囲だけ照合",
+            "ref": "turn424499354view0 / turn884275192search0",
+            "location": "出版社Abstract",
+            "note": "U012/C041が扱うのは脱皮段階と表皮形態。",
+            "page": "出版社Abstract",
+            "figure": null
+          }
+        ],
+        "required_fix": "現行U012.next[0]と05-unresolved.mdから誤接続のU-B02-047を除き、U047への接続はU004に残す。B02本体と初稿保存は変更しない。",
+        "verification_limit": "科学結果を否定する指摘ではなく、未解決課題の引継ぎ先の整合性を確認したもの。"
+      },
+      "status": "修正・再検証済み",
+      "fix_applied": "脱皮U012はB02 U045、神経U004はB02 U047へ接続することを明示した。",
+      "recheck_record": "reviews/mechanisms/recheck.json",
+      "caution": "指摘への修正反映を確認した。原著内の不一致・未取得資料・未解決票全体の解消を意味しない。"
+    },
+    {
+      "id": "R-B03-020",
+      "reviewer_group": "behavior",
+      "original_local_id": "BEH-001",
+      "reviewed_version": "drafts/v1.0-initial",
+      "finding": {
+        "local_id": "BEH-001",
+        "severity": "high",
+        "claim_ids": [
+          "C-B03-044"
+        ],
+        "file_locations": [
+          "research/batches/B03/drafts/v1.0-initial/details/02-camouflage-and-signals.md:55",
+          "research/batches/B03/drafts/v1.0-initial/claims.json:C-B03-044.conditions/limitations",
+          "research/batches/B03/drafts/v1.0-initial/sources.json:S-B03-006.results/limitations",
+          "research/batches/B03/drafts/v1.0-initial/unresolved.json:U-B03-017",
+          "research/batches/B03/drafts/v1.0-initial/01-report.md:Q08-01",
+          "research/batches/B03/drafts/v1.0-initial/figure-designs.json:F-B03-006"
+        ],
+        "problem": "白の傾き単独（本文Table 1、p=.186）と補足の白対灰交互作用（p=.005）を「問いが違う」と整理するだけで、本文Table 2にある白対灰の傾き差自体も非有意（grey versus white p=.588）という結果が落ちている。同じ種類の比較に対する本文・補足の違いを隠してしまう。C044の白単独非有意という中心文は正しいが、採用条件と不一致の説明が不十分。",
+        "primary_evidence": [
+          {
+            "url": "https://eprints.bournemouth.ac.uk/41522/1/major-et-al-2025-flap-necked-chameleons-change-colour-to-match-their-background.pdf",
+            "page": "p.5",
+            "figure": "Tables 1–2、Results 3(b)",
+            "access": "保存原著PDF本文を独立に抽出読了。Table 1 white +.004, CI[-.001,.009], p=.186。Table 2 grey versus white −.003, p=.588。"
+          },
+          {
+            "url": "https://doi.org/10.6084/m9.figshare.29064968",
+            "page": "Supplementary Table S1",
+            "figure": "Table S1",
+            "access": "取得済み原DOCX補足の抽出テキストを独立に確認。time:backgroundWhite +.008, SE .003, p=.005。"
+          },
+          {
+            "url": "https://doi.org/10.6084/m9.figshare.28588874.v4",
+            "page": "Colour_analysis.Rmd lines 219–246, 325–343",
+            "figure": null,
+            "access": "公開Rmdを独立読解。w1はdataW、modelLumはdataBとdataWの合算。後者の傾き・対比較には多重比較調整が含まれる。"
+          }
+        ],
+        "required_fix": "本文Table 1の白単独p=.186、本文Table 2の灰対白p=.588、補足Table S1の白×時間p=.005を併記する。公開コードで確認した使用データ・モデルの違いを記し、差の原因やどちらが正しいかは未確定とする。C044/S006/U017/報告/details/図表条件へ反映する。",
+        "verification_limit": "統計モデルは再推定していない。原値の補正もしていない。モデルや使用データの違いはコードで確認したが、それだけで数値の差の全原因を確定しない。"
+      },
+      "status": "修正・再検証済み",
+      "fix_applied": "白の時間傾きp=.186、本文の灰対白p=.588、補足の交互作用p=.005とモデル差を併記。差の原因は再推定せずU017へ残した。",
+      "recheck_record": "reviews/behavior/recheck.json",
+      "caution": "指摘への修正反映を確認した。原著内の不一致・未取得資料・未解決票全体の解消を意味しない。"
+    },
+    {
+      "id": "R-B03-021",
+      "reviewer_group": "behavior",
+      "original_local_id": "BEH-002",
+      "reviewed_version": "drafts/v1.0-initial",
+      "finding": {
+        "local_id": "BEH-002",
+        "severity": "medium",
+        "claim_ids": [
+          "C-B03-018",
+          "C-B03-043",
+          "C-B03-044",
+          "C-B03-045"
+        ],
+        "file_locations": [
+          "research/batches/B03/drafts/v1.0-initial/details/02-camouflage-and-signals.md:67",
+          "research/batches/B03/drafts/v1.0-initial/data/S006-public-data-audit.json:anomalies[type=citation_typo]",
+          "research/batches/B03/drafts/v1.0-initial/sources.json:S-B03-006.range/exact_locations",
+          "research/batches/B03/drafts/v1.0-initial/claims.json:C-B03-018/043/044/045.exact_locations"
+        ],
+        "problem": "原著参考文献37のDOIを2858874という短い数字の誤記とする監査記録は、取得済み原資料に一致しない。保存PDF p.8の画像、本文抽出、原XMLはいずれも28588874で一致している。本文全7頁という範囲表記も、全8頁の保存PDFと一致しない。4件の中心的な生物学的主張を否定する問題ではなく、その根拠資料の監査記録に誤りがある。",
+        "primary_evidence": [
+          {
+            "url": "https://eprints.bournemouth.ac.uk/41522/1/major-et-al-2025-flap-necked-chameleons-change-colour-to-match-their-background.pdf",
+            "page": "p.8 Reference 37; PDF全8頁",
+            "figure": null,
+            "access": "原PDF p.8をレンダリングして画像で確認。正しい基底DOIは10.6084/m9.figshare.28588874。証跡: /workspace/scratch/6b091d4109fb/b03_work/reviews/behavior/evidence/S006-p8.png。"
+          },
+          {
+            "url": "https://doi.org/10.1098/rsbl.2025.0134",
+            "page": "References 37, XML",
+            "figure": null,
+            "access": "既存キャッシュS006.xmlおよびS006.xml.txtのReference 37も同じ数字列。"
+          }
+        ],
+        "required_fix": "citation_typoという誤記認定と本文中の短い数字列への警告を撤回する。基底DOIと取得版.v4の違いのみを必要に応じて記録する。S006のページ数を全8頁へ修正する。監査履歴として、初稿の誤認を修正したことを残す。",
+        "verification_limit": "別の公開版に短い数字列が存在したかは確認していない。したがって未確認の旧版誤記を推測して残さない。2026-11-21の大学URL再取得はアクセス拒否だったため、本文の検証は既存の原PDFとXMLで行った。"
+      },
+      "status": "修正・再検証済み",
+      "fix_applied": "原著DOIの誤植という当方の誤読を撤回し、28588874と取得版.v4を区別。全8頁に訂正した。",
+      "recheck_record": "reviews/behavior/recheck.json",
+      "caution": "指摘への修正反映を確認した。原著内の不一致・未取得資料・未解決票全体の解消を意味しない。"
+    },
+    {
+      "id": "R-B03-022",
+      "reviewer_group": "behavior",
+      "original_local_id": "BEH-003",
+      "reviewed_version": "drafts/v1.0-initial",
+      "finding": {
+        "local_id": "BEH-003",
+        "severity": "medium",
+        "claim_ids": [
+          "C-B03-018",
+          "C-B03-044"
+        ],
+        "file_locations": [
+          "research/batches/B03/drafts/v1.0-initial/claims.json:C-B03-018.conditions",
+          "research/batches/B03/drafts/v1.0-initial/claims.json:C-B03-044.conditions",
+          "research/batches/B03/drafts/v1.0-initial/sources.json:S-B03-006.results",
+          "research/batches/B03/drafts/v1.0-initial/details/02-camouflage-and-signals.md:53–55",
+          "research/batches/B03/drafts/v1.0-initial/03-claims.md:C-B03-018/C-B03-044",
+          "research/batches/B03/drafts/v1.0-initial/figure-designs.json:F-B03-006"
+        ],
+        "problem": "数値の傾きに単位が付いていない。「色差傾きと輝度傾きは単位が違う」と注意する一方、黄/橙の−.052/−.036と黒/白の−.010/+.004を何の毎分変化として読むかが保存されていない。白の平均20.7%とも別の量である。",
+        "primary_evidence": [
+          {
+            "url": "https://eprints.bournemouth.ac.uk/41522/1/major-et-al-2025-flap-necked-chameleons-change-colour-to-match-their-background.pdf",
+            "page": "pp.3,5–6",
+            "figure": "Methods 2(d,f), Table 1, Figs 1–2",
+            "access": "色差は受容器モデル上のJND、明るさは二重錐体応答。時間は分。"
+          },
+          {
+            "url": "https://doi.org/10.6084/m9.figshare.28588874.v4",
+            "page": "Colour_analysis.Rmd: d0/modelとw1/modelLum",
+            "figure": null,
+            "access": "JND ~ minutesとdouble ~ minutesのモデル式を独立確認。"
+          }
+        ],
+        "required_fix": "黄/橙を「モデル上の色差JND/分」、黒/白を「正規化した二重錐体応答double/分」と明記する。明るさを物理的な輝度単位や反射率のパーセントポイントと読み替えない。白の20.7%は傾き値と分ける。",
+        "verification_limit": "単位は原論文の定義、CSV列名、公開モデル式から照合した。元写真から受容器応答を再算出したわけではない。"
+      },
+      "status": "修正・再検証済み",
+      "fix_applied": "黄/橙のJND/分と黒/白のdouble/分を明示し、平均始終変化率%と分けた。",
+      "recheck_record": "reviews/behavior/recheck.json",
+      "caution": "指摘への修正反映を確認した。原著内の不一致・未取得資料・未解決票全体の解消を意味しない。"
+    },
+    {
+      "id": "R-B03-023",
+      "reviewer_group": "behavior",
+      "original_local_id": "BEH-004",
+      "reviewed_version": "drafts/v1.0-initial",
+      "finding": {
+        "local_id": "BEH-004",
+        "severity": "low",
+        "claim_ids": [
+          "C-B03-007",
+          "C-B03-025",
+          "C-B03-026",
+          "C-B03-027",
+          "C-B03-028",
+          "C-B03-053"
+        ],
+        "file_locations": [
+          "research/batches/B03/drafts/v1.0-initial/claims.json:C-B03-027.sources/exact_locations",
+          "research/batches/B03/drafts/v1.0-initial/figure-designs.json:F-B03-003/F-B03-007/F-B03-009",
+          "research/batches/B03/drafts/v1.0-initial/06-figure-designs.md:F-B03-003/F-B03-007/F-B03-009",
+          "research/batches/B03/drafts/v1.0-initial/sources.json:S-B03-002.local_transcription",
+          "research/batches/B03/drafts/v1.0-initial/unresolved.json:U-B03-010.next",
+          "research/batches/B03/drafts/v1.0-initial/details/02-camouflage-and-signals.md:35,99"
+        ],
+        "problem": "主張と図表の根拠を追うための参照が一部欠ける。C027は塗色を条件に含むがS019を列挙しない。F003はC007に対応するS001、F007はC053に対応するS013、F009はC028に対応するS008がない。S002/U010は存在しない旧ファイル名S002-table-S1-transcription.jsonを指す。詳細文のS-B03-019/03/04等は旧BEH番号の変換漏れと見られ、正式IDとして曖昧。",
+        "primary_evidence": [
+          {
+            "url": "https://03e7555a-9a73-43bb-a602-6b63da6f93bc.filesusr.com/ugd/bef93c_26fd388f100d4f20898a207953ea3d01.pdf",
+            "page": "pp.2–5",
+            "figure": "Methods/Results/Table 1",
+            "access": "塗色介入の原著を独立確認。C027が述べる介入の直接根拠。"
+          },
+          {
+            "url": "https://03e7555a-9a73-43bb-a602-6b63da6f93bc.filesusr.com/ugd/bef93c_11b27419dcb74fb6abb60cc6c9199af2.pdf",
+            "page": "pp.4,7,9",
+            "figure": "Bite force Methods/Results/Fig.4",
+            "access": "C053の原著を独立確認。"
+          },
+          {
+            "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060025",
+            "page": "Table S1",
+            "figure": "Table S1",
+            "access": "原表21行と保存転記data/S002-lineages.jsonを全行照合。旧名ファイルは固定初稿にない。"
+          }
+        ],
+        "required_fix": "不足する資料IDを各sources/exact_locationsへ追加する。S002原表転記の参照をdata/S002-lineages.jsonへ統一する。曖昧な旧番号列はS-B03-019、S-B03-020、S-B03-013、S-B03-021など正式IDで記す。科学的な採否とは分けて参照だけ修正する。",
+        "verification_limit": "正式IDと初稿内ファイルの照合である。個体重複の同定や追加の種分類対応は実施していない。"
+      },
+      "status": "修正・再検証済み",
+      "fix_applied": "C027とQ08-05へS019を加え、図表の出典・原表転記の実ファイル名・旧仮番号を訂正した。再点検で見つかったU009の旧BEH03も修正。",
+      "recheck_record": "reviews/behavior/recheck.json",
+      "caution": "指摘への修正反映を確認した。原著内の不一致・未取得資料・未解決票全体の解消を意味しない。"
+    },
+    {
+      "id": "R-B03-024",
+      "reviewer_group": "vision",
+      "original_local_id": "VISION-001",
+      "reviewed_version": "drafts/v1.0-initial",
+      "finding": {
+        "local_id": "VISION-001",
+        "severity": "low",
+        "claim_ids": [
+          "C-B03-052"
+        ],
+        "file_locations": [
+          "research/batches/B03/drafts/v1.0-initial/unresolved.json:U-B03-019.resolved_part（行596）",
+          "research/batches/B03/drafts/v1.0-initial/05-unresolved.md:U-B03-019（行229）"
+        ],
+        "problem": "「原著・公開補足の記述差を記録」とあるが、独立確認できる相違は原著本文Resultsのstripeと同じ原著Fig4のheadである。C-B03-052自身は補足Table8未取得と明記しているため、Uの文言だけが補足まで照合済みのように読める。主張の数値や部位を保留する判断には誤りはない。",
+        "primary_evidence": [
+          {
+            "source_id": "S-B03-013",
+            "url": "https://03e7555a-9a73-43bb-a602-6b63da6f93bc.filesusr.com/ugd/bef93c_11b27419dcb74fb6abb60cc6c9199af2.pdf",
+            "page_figure_section": "PDF p7 Resultsのstripe、p8 Fig4のhead",
+            "access": "原著全文PDFの該当箇所を独立閲覧。補足Table8は未閲覧",
+            "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/behavior/evidence/BEH03.pdf"
+          }
+        ],
+        "required_fix": "U-B03-019のJSONとMarkdownのresolved_partを「本文ResultsとFig4の部位名の差を確認。補足Table8は未取得。」等に変更し、閲覧済み箇所と未読資料を分ける。",
+        "verification_limit": "部位名のどちらが正しいか、両記述が同じ解析かは未解決。追加の著者解析の全面再現は本指摘の解消条件ではない。"
+      },
+      "status": "修正・再検証済み",
+      "duplicate_of": "R-B03-018",
+      "fix_applied": "MECH-R04と同じ指摘。未読補足の扱いをJSON/MD双方で訂正した。",
+      "recheck_record": "reviews/vision/recheck.json",
+      "caution": "指摘への修正反映を確認した。原著内の不一致・未取得資料・未解決票全体の解消を意味しない。"
+    },
+    {
+      "id": "R-B03-025",
+      "reviewer_group": "vision",
+      "original_local_id": "VISION-002",
+      "reviewed_version": "drafts/v1.0-initial",
+      "finding": {
+        "local_id": "VISION-002",
+        "severity": "low",
+        "claim_ids": [
+          "C-B03-066"
+        ],
+        "file_locations": [
+          "research/batches/B03/drafts/v1.0-initial/data/specimen-crosswalk.json:ZSM 924/2003.collection_date_in_revision（行237）"
+        ],
+        "problem": "対応表のcollection_date_in_revisionはnullだが、引用済みの2025年原著p454の副基準標本段落はZSM924/2003の採集日を18 February 2003と明記している。個体同定とT0074への対応は正しいが、確認可能な日付が未収録である。",
+        "primary_evidence": [
+          {
+            "source_id": "S-B03-029",
+            "url": "https://www.mvences.de/p/p1/Vences_A578.pdf",
+            "page_figure_section": "印刷p454（PDF13頁）Calumma hofreiteri, Paratypes。左段ZSM924/2003の文が右段冒頭のcollected on 18 February 2003へ続く。",
+            "access": "著者公開の原著PDFと該当標本表を独立照合",
+            "local_primary": "/workspace/scratch/6b091d4109fb/b03_work/root/cache/calumma2025.pdf"
+          }
+        ],
+        "required_fix": "当該行のcollection_date_in_revisionに2003-02-18を追加し、locatorをp454 Paratypesまで明確にする。これは後続原著側の採集日であるという既存の注意書きを維持する。",
+        "verification_limit": "採集日と標本登録年を区別する。2018年原表に日付・産地欄を追加してあったと解釈しない。博物館台帳ではなく後続原記載の記述を転記する。"
+      },
+      "status": "修正・再検証済み",
+      "fix_applied": "ZSM924/2003の採集日2003-02-18と原著p.454の左右段を対応表・詳細へ追加した。",
+      "recheck_record": "reviews/vision/recheck.json",
+      "caution": "指摘への修正反映を確認した。原著内の不一致・未取得資料・未解決票全体の解消を意味しない。"
+    },
+    {
+      "id": "R-B03-026",
+      "reviewer_group": "root",
+      "original_local_id": "ROOT-001",
+      "reviewed_version": "修正作業中の現行版",
+      "finding": {
+        "severity": "low",
+        "claim_ids": [
+          "C-B03-044"
+        ],
+        "problem": "白背景の明度交互作用を補足Table S2と記したが、原DOCXではTable S1。Table S2は模様である。",
+        "primary_evidence": [
+          {
+            "source_id": "S-B03-006",
+            "url": "https://doi.org/10.6084/m9.figshare.29064968",
+            "location": "Table S1 caption / time:backgroundWhite; Table S2 caption",
+            "access": "原DOCX補足の抽出テキスト"
+          }
+        ],
+        "required_fix": "報告・source/claim/U/figure・データ監査の参照をTable S1に統一する。",
+        "verification_limit": "表番号を照合。統計の再実行ではない。"
+      },
+      "status": "修正・再検証済み",
+      "fix_applied": "補足原DOCXの見出しを再確認し、白の交互作用はTable S1へ訂正。Table S2は模様と区別した。",
+      "recheck_record": "reviews/behavior/recheck.json",
+      "caution": "指摘への修正反映を確認した。原著内の不一致・未取得資料・未解決票全体の解消を意味しない。"
+    }
+  ],
+  "independent_findings_count": 11,
+  "independent_distinct_findings_count": 10,
+  "root_additional_findings_count": 1,
+  "next_review_id": "R-B03-027"
+}
