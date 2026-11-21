@@ -1,0 +1,66 @@
+{
+  "reviewer": "B05追補担当・B04初稿作成者とは別のAI",
+  "date": "2026-11-21",
+  "initial_commit": "034705baf65d7237470cbdd9e6dc80a59b016cab",
+  "corrected_commit": "259f0b558754d470c2dd6c31b436df292579a336",
+  "corrected_records_sha256": "65b59af3e0833ab1f641b56317f88f4faea121229f13a47415b7b5a83d3407f1",
+  "frozen_manifest_sha256": "be80f511b78e1ec570f27038cfc1605313d447cfb62c53fe61948c2fe6348445",
+  "frozen_files_checked": 4,
+  "claim_reviews": [
+    {
+      "claim_id": "C-B04-041",
+      "scope": "2015年の原著公開本文。Fig.4の各7、対象13の参加内訳と統計節を再読した。二群が各7個体なら共通は1〜5。実際の共通個体は特定できない。",
+      "url": "https://doi.org/10.1242/jeb.113084"
+    },
+    {
+      "claim_id": "C-B04-042",
+      "scope": "1997年の本文 Results・図2A/B・3Aの説明と2017年p.150を照合。細胞の種類を分けた図と元のピーク記載を確認。入力値の公開状況に関する初稿の断定を修正済み。",
+      "url": "https://doi.org/10.1016/S0361-9230(97)00285-2"
+    },
+    {
+      "claim_id": "C-B04-043",
+      "scope": "2017年の原著PDF p.146、p.149 Fig.5・眼軸長。外部の眼径12/10、縞の図10/10、軸長は雄の成体と若い個体各1。各群の対応は保留。",
+      "url": "https://ecronicon.net/assets/ecop/pdf/ECOP-06-00181.pdf"
+    },
+    {
+      "claim_id": "C-B04-044",
+      "scope": "2023年第1報の誌面PDF・出版社の方法/結果を照合。11と12は実験別個体数、164は8個体が出した信号数。枝を通す刺激での行動と、接触で誘発した信号を区別した。",
+      "url": "https://doi.org/10.1093/icb/icad085"
+    },
+    {
+      "claim_id": "C-B04-045",
+      "scope": "学位論文の本文、大学の刊行説明、刊行版第1報と第2報の公表結果を照合。学位論文の対面86試行中27・352件、刊行版82試行中25・398件。第2報は出版社が検索に公開した該当段落の範囲。差の原因は不明。",
+      "url": "https://doi.org/10.1093/icb/icad084"
+    },
+    {
+      "claim_id": "C-B04-046",
+      "scope": "Wever原著の出版社要旨で2種、内耳電位、100–10,000 Hz、感度良好200–600 Hzを確認。曲線や音圧校正を要旨から補わなかった。",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/jez.1401680403"
+    },
+    {
+      "claim_id": "C-B04-047",
+      "scope": "2007年の大学公開原著の方法・Table 1で成体8個体、3種、300–400 nmにおける一部の体表の反射を確認。受け手の識別や蛍光の実験は別。",
+      "url": "https://biologie-uni-siegen.de/wp-content/uploads/2020/05/gehring_witte_2007.pdf"
+    }
+  ],
+  "issue_updates_reviewed": [
+    "U-B04-001",
+    "U-B04-004",
+    "U-B04-005",
+    "U-B04-006",
+    "U-B04-009",
+    "U-B04-010"
+  ],
+  "findings": [
+    {
+      "claim_id": "C-B04-042",
+      "severity": "低",
+      "initial": "実入力の公開状況を断定。",
+      "corrected": "未丸め値・補正を今回確認できない旨に限定。",
+      "rechecked": true
+    }
+  ],
+  "human_peer_review": false,
+  "reanalyzed_raw_data": false,
+  "closed_issue_ids": []
+}
