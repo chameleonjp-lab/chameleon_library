@@ -22,7 +22,7 @@
     {
       "source_id": "S-B03-008",
       "previous_access": "本文と補足の該当範囲。5種類の分母・Table S1の不一致・標本選択例は確認済み。",
-      "access": "補足Table S4の全左側行の収蔵番号を新規に集計。対応する紙面2頁を目視。",
+      "access": "補足Table S4の全左側行の収蔵番号を新規に集計。対応する紙面3頁を目視。",
       "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-017-19070-7/MediaObjects/41598_2017_19070_MOESM1_ESM.pdf",
       "location": "補足PDF物理頁9–16。二重の番号表記はpp9,15。",
       "limitations": "当時の収蔵番号と個体の同一性は別。全測定値・統計解析の完全再現は行っていない。",
@@ -92,9 +92,9 @@
         "S-B03-008"
       ],
       "kind": "補足表のラベル照合",
-      "claim": "Table S4には左右各160行があり、左側の収蔵番号欄の異なる表記は158（1044?を1表記に含む）。ZSM 549/2001 と ZSM 1043/2003 が各2回ある。",
-      "location": "補足PDF物理頁9–16、Table S4。549/2001はp9の C. brevicorne 雄2行で値が異なる。1043/2003はp9の C. brevicorne 雄とp15の C. oshaughnessyi 雌。",
-      "limits": "ラベルの一致から標本現物の同一性や誤植は決められず、解析標本数を158に訂正しない。属名・性は原表の記載。",
+      "claim": "Table S4には左右各160行があり、左側の収蔵番号欄の異なる表記は158（p10の2段表記「ZSM 1022/2003」「1044?」は1欄）。ZSM 549/2001 と ZSM 1043/2003 が各2回ある。",
+      "location": "補足PDF物理頁9–16、Table S4。549/2001はp9の C. brevicorne 雄2行で値が異なる。1043/2003はp9の C. brevicorne 雄とp15の C. oshaughnessyi 雌。 p10の2段表記は C. crypticum 雄。",
+      "limits": "ラベルの一致から標本現物の同一性や誤植は決められず、解析標本数を158に訂正しない。属名・性は原表の記載。 2段の意味や当該標本の個数・番号は未確定。",
       "status": "条件付き採用",
       "importance": "重要",
       "independent_studies": 1,
@@ -215,8 +215,8 @@
     "F": "F-B03-011"
   },
   "scientific_completion": false,
-  "version": "v0.1-initial",
-  "review_stage": "初稿固定時点。独立レビュー前。",
+  "version": "v0.2-revised",
+  "review_stage": "独立担当の指摘を受けて初稿から修正。再確認記録は追補のreviewsを参照。",
   "source_files": [
     {
       "name": "UV_R.csv",
@@ -281,13 +281,16 @@
   },
   "audit_result": {
     "S-B03-008": {
-      "distinct_printed_labels_including_1044_question": 158,
+      "distinct_printed_collection_cells": 158,
       "left_rows": 160,
       "recurring_labels": {
         "ZSM 1043/2003": 2,
         "ZSM 549/2001": 2
       },
-      "right_rows": 160
+      "right_rows": 160,
+      "wrapped_collection_cells": [
+        "ZSM 1022/2003 | 1044?"
+      ]
     },
     "S-B03-024": {
       "distinct_ids": 289,

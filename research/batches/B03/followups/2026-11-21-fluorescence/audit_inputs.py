@@ -29,18 +29,26 @@ def audit_specimen_labels(filename):
     layout = subprocess.check_output(["pdftotext", "-layout", filename, "-"], text=True)
     table = layout.split("Table S4.", 1)[1].split("Table S5.", 1)[0]
     labels = []
-    for line in table.splitlines():
+    lines = table.splitlines()
+    wrapped_labels = []
+    for index, line in enumerate(lines):
         if "left side" not in line:
             continue
         label = re.search(r"(?:ZSM\s+\d+/\s*\d+|MRSN\s+R\d+|1044\?)", line)
         if label is None:
             raise ValueError("A left-side row has no recognized collection label.")
-        labels.append(re.sub(r"/\s+", "/", " ".join(label[0].split())))
+        value = re.sub(r"/\s+", "/", " ".join(label[0].split()))
+        preceding_line = lines[index - 1].strip() if index else ""
+        if re.fullmatch(r"(?:ZSM|MRSN)\s+\S+", preceding_line):
+            value = preceding_line + " | " + value
+            wrapped_labels.append(value)
+        labels.append(value)
     counts = Counter(labels)
     return {
         "left_rows": len(labels),
         "right_rows": table.count("right side"),
-        "distinct_printed_labels_including_1044_question": len(counts),
+        "distinct_printed_collection_cells": len(counts),
+        "wrapped_collection_cells": wrapped_labels,
         "recurring_labels": {label: n for label, n in counts.items() if n > 1},
     }
 
