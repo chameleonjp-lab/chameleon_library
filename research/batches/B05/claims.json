@@ -1,0 +1,677 @@
+[
+  {
+    "id": "C-B05-001",
+    "q": "Q10-01",
+    "sources": [
+      "S-B05-004",
+      "S-B05-009",
+      "S-B05-014"
+    ],
+    "claim": "舌を前へ出す、発射する、舌先を変形させて保持する、引き戻す各段階には異なる筋・舌骨の運動が関わる。",
+    "conditions": "対象各種と実験ごとの範囲。視覚の狙いはB04、嚥下後の消化はB06へ。",
+    "exact_locations": [
+      "Herrel2000 pp.3256–3257",
+      "Meyers2000 pp.2835–2836/2842–2844",
+      "Herrel2001 p.3622"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "実測・観察",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-002",
+    "q": "Q10-01",
+    "sources": [
+      "S-B05-009"
+    ],
+    "claim": "旧C. jacksoniiの加速筋へつながる神経を切断した実験では、舌の発射がなくなり、近距離でも舌での保持ができなかった。",
+    "conditions": "各処置3個体の運動解析。神経切断の効果で、自然条件の失敗原因をすべて特定した結果ではない。",
+    "exact_locations": [
+      "pp.2843–2844/Table 7"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "実測・観察",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-003",
+    "q": "Q10-01",
+    "sources": [
+      "S-B05-004"
+    ],
+    "claim": "舌先を引き込む筋の活動と、獲物接触前から始まる形の変化が保持に関わる。",
+    "conditions": "筋電図はC. pardalisの1個体3採食。切断実験は旧C. fischeri 2個体。",
+    "exact_locations": [
+      "Methods Electromyography/Denervation",
+      "Discussion p.3262"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "実測・観察",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-004",
+    "q": "Q10-01",
+    "sources": [
+      "S-B05-014"
+    ],
+    "claim": "生体引戻し力の実験は雌F. oustaleti 1個体と雌C. calyptratus 2個体で、1個体当たり50試行以上を実施した。",
+    "conditions": "旧名C. oustaletiを現行名候補へ対応。図は距離ごとの大きい力を選ぶ。全試行平均ではない。",
+    "exact_locations": [
+      "Methods p.3622",
+      "Fig.2 p.3623"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "実測・観察",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-005",
+    "q": "Q10-01",
+    "sources": [
+      "S-B05-011"
+    ],
+    "claim": "C. calyptratusの浅胸骨舌骨筋には、舌の引戻し筋に似た穿孔したz盤と広い長さ範囲で力を出せる性質が確認された。",
+    "conditions": "成体雄の摘出筋。深胸骨舌骨筋は広い張力範囲を示すがz盤は連続している。",
+    "exact_locations": [
+      "Results 3a/3b",
+      "Figs 3–4"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "実測・観察",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-006",
+    "q": "Q10-02",
+    "sources": [
+      "S-B05-001"
+    ],
+    "claim": "2004年研究は、筋力の瞬間的な出力だけでは説明しにくい運動を、結合組織へ蓄えた力の放出で説明するモデルを提案した。",
+    "conditions": "C. melleri/C. pardalisの研究。今回は原著要旨のみ。鞘のひずみ・潤滑の直接試験は著者も未実施と記す。",
+    "exact_locations": [
+      "Abstract"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "条件付き",
+    "evidence_type": "計算と形態に基づく仮説",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-007",
+    "q": "Q10-02",
+    "sources": [
+      "S-B05-013"
+    ],
+    "claim": "1992年の筋電図研究は、発射前の加速筋活動と、引戻し筋の活動時期を記録し、引戻し筋を発射前の留め具とみなす説を支持しなかった。",
+    "conditions": "旧C. jacksonii 9個体27採食。今回の確認は要旨と方法。筋電図だけで蓄えたエネルギーを測ったわけではない。",
+    "exact_locations": [
+      "Summary p.1",
+      "Methods pp.3–4"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "条件付き",
+    "evidence_type": "実測・観察",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-008",
+    "q": "Q10-02",
+    "sources": [
+      "S-B05-002"
+    ],
+    "claim": "低温にしても発射の性能が引戻しほど落ちない実験結果は、発射と筋収縮を時間的に分ける説明を支持する。",
+    "conditions": "C. calyptratus、15–35°Cの実験。弾性組織のひずみを直接計測した実験ではない。",
+    "exact_locations": [
+      "Results",
+      "Discussion"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "実測を機構と照合した推論",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-009",
+    "q": "Q10-02",
+    "sources": [
+      "S-B05-006"
+    ],
+    "claim": "2012年研究の要旨では、低温で発射前の筋活動時間が長くなり、筋自体の収縮の速さは低下する。",
+    "conditions": "14–36°C。対象種・筋別の個体数と図表は未確認。",
+    "exact_locations": [
+      "Abstract"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "条件付き",
+    "evidence_type": "実測・観察",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-010",
+    "q": "Q10-02",
+    "sources": [
+      "S-B05-010"
+    ],
+    "claim": "2025年研究は、筋と先細りの棒が滑り合う配置による力の伝達を共通の仕組みとして検討した。",
+    "conditions": "両生類とカメレオンの比較モデル。要旨・導入まで。従来の弾性モデルを全面否定したとは判定しない。",
+    "exact_locations": [
+      "Summary",
+      "Introduction"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "条件付き",
+    "evidence_type": "モデルと比較",
+    "adoption": "全文・数式・補足照合までは新モデルの存在と比較課題だけを記す。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-011",
+    "q": "Q10-03",
+    "sources": [
+      "S-B05-002"
+    ],
+    "claim": "2010年の温度比較では5個体から計135の採食映像が得られた。",
+    "conditions": "4個体は各温度10回、5番目は各5回で病気により終了。15/25/35°C。計算4×10×3+1×5×3。",
+    "exact_locations": [
+      "Materials and Methods"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "方法の件数から計算",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-012",
+    "q": "Q10-03",
+    "sources": [
+      "S-B05-002"
+    ],
+    "claim": "同論文Table 2の発射速度は15°Cで3.4±0.1、25°Cで3.8±0.1、35°Cで4.4±0.1 m/s。",
+    "conditions": "個体ごとに距離との回帰から12.5 cm時の値を求め、その平均±標準誤差。生の全試行の単純平均ではない。",
+    "exact_locations": [
+      "Table 2と脚注"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "映像から導出・距離を調整した推定値",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-013",
+    "q": "Q10-03",
+    "sources": [
+      "S-B05-002"
+    ],
+    "claim": "15°C引戻しの出力はResults本文34.4 W/kg、Table 2は69±12 W/kgと一致しない。",
+    "conditions": "同じ温度の表記不一致。正しい値や原因は未確定。",
+    "exact_locations": [
+      "Results paragraph 3",
+      "Table 2"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "見解が分かれる",
+    "evidence_type": "文書内照合",
+    "adoption": "不一致として保持し、この数値を性能図の採用値にしない。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-014",
+    "q": "Q10-03",
+    "sources": [
+      "S-B05-003"
+    ],
+    "claim": "2016年の比較対象は論文表記20分類群9属、55個体279採食記録である。",
+    "conditions": "Table 1に未記載名Bradypodion sp. emeraldを含む。現在の受理種20種とは確定していない。",
+    "exact_locations": [
+      "Table 1",
+      "Methods"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "実測・観察",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-015",
+    "q": "Q10-03",
+    "sources": [
+      "S-B05-003"
+    ],
+    "claim": "2016年研究は、各個体が示した最大の距離・速度・加速度・計算出力を体格と比較した。",
+    "conditions": "採用体温20–25°C、口内温度で確認。個体最大と種平均、全試行平均を混同しない。",
+    "exact_locations": [
+      "Table 1 caption",
+      "Methods"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "実測・観察",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-016",
+    "q": "Q10-03",
+    "sources": [
+      "S-B05-003"
+    ],
+    "claim": "同研究の最大加速度2590 m/s²と計算出力14040 W/kgは、頭胴長47 mmのRhampholeon spinosusで記録された。",
+    "conditions": "筋質量比を仮定した逆動力学の計算。全種の上限や力の直接測定ではない。",
+    "exact_locations": [
+      "Results",
+      "Table 1"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "映像から導出・計算",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-017",
+    "q": "Q10-03",
+    "sources": [
+      "S-B05-003"
+    ],
+    "claim": "表の速度最大5.41 m/sはRieppeleon brevicaudatusで、最大加速度の種とは異なる。",
+    "conditions": "個体最大の範囲。すべての最大値を同じ種・同じ試行へまとめない。",
+    "exact_locations": [
+      "Table 1"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "映像から導出",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-018",
+    "q": "Q10-03",
+    "sources": [
+      "S-B05-003"
+    ],
+    "claim": "距離の体格比は尾を含まない頭胴長で割り、最大で約2.5倍という結果を述べる。",
+    "conditions": "投射距離は下顎先端から舌先まで。筋や舌の解剖学的な全長とは別の量。",
+    "exact_locations": [
+      "Results",
+      "Methods"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "実測・観察",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-019",
+    "q": "Q10-03",
+    "sources": [
+      "S-B05-002",
+      "S-B05-003"
+    ],
+    "claim": "筋質量当たりの出力は、運動の速度と加速度、動かす質量と筋質量の比から算出した値である。",
+    "conditions": "2010年は発射2倍・引戻し4倍の補正。2016年発射は2倍。W/kgをニュートンや直接測定した筋の発熱へ変換しない。",
+    "exact_locations": [
+      "Anderson2010 Materials and Methods",
+      "Anderson2016 Methods"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "計算方法",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-020",
+    "q": "Q10-04",
+    "sources": [
+      "S-B05-005"
+    ],
+    "claim": "Brau2016は3標本の粘液を用い、鋼球の移動から粘度を0.4±0.1 Pa·sと間接推定した。",
+    "conditions": "C. calyptratus。粘液層厚25±10 µmの不確かさを含む。7系列は7個体でない。",
+    "exact_locations": [
+      "PDF pp.1–2/Fig.1"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "実測から間接推定",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-021",
+    "q": "Q10-04",
+    "sources": [
+      "S-B05-005"
+    ],
+    "claim": "人の唾液の約400倍という比較は、カメレオンの推定値と他文献の人唾液値を比べたものである。",
+    "conditions": "同じ装置・同条件で人とカメレオンを直接比較した試験ではない。",
+    "exact_locations": [
+      "PDF p.1 viscosity paragraph"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "文献値との比",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-022",
+    "q": "Q10-04",
+    "sources": [
+      "S-B05-005"
+    ],
+    "claim": "接触面積、粘液厚、粘度と引戻し運動を組み合わせたモデルでは、粘性による付着だけでも大きな獲物の保持を説明し得る。",
+    "conditions": "完全接触などの仮定。最大獲物質量はモデル出力で、飼育で与えてよい餌の大きさではない。",
+    "exact_locations": [
+      "PDF pp.2–4/model and Discussion"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "条件付き",
+    "evidence_type": "力学モデル",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-023",
+    "q": "Q10-04",
+    "sources": [
+      "S-B05-004"
+    ],
+    "claim": "Herrel2000の約70%という吸引寄与は、ガラス管の開閉と筋刺激を比べた試験条件の結果である。",
+    "conditions": "C. melleri 2個体とC. calyptratus 1個体、麻酔下。自然の獲物では質感や形が変わる。",
+    "exact_locations": [
+      "p.3261/Table 1/Fig.8"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "比較実験に基づく寄与推定",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-024",
+    "q": "Q10-04",
+    "sources": [
+      "S-B05-004",
+      "S-B05-005"
+    ],
+    "claim": "2000年のガラス管実験と2016年の粘液モデルは、測る量と仮定が違うため、そのまま相互否定としない。",
+    "conditions": "同じ獲物・接触形状・速度で両機構を分離した比較が必要。",
+    "exact_locations": [
+      "Herrel2000 p.3261–3262",
+      "Brau2016 pp.1–4"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "条件付き",
+    "evidence_type": "研究間の条件比較",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-025",
+    "q": "Q10-04",
+    "sources": [
+      "S-B05-004"
+    ],
+    "claim": "Herrel2000 Table 1の繰返し数を合計すると56であり、本文の誤差自由度45とどう対応するかは未確認である。",
+    "conditions": "表は17+19+20。別の解析対象や除外がある可能性を排除しない。",
+    "exact_locations": [
+      "Table 1",
+      "Results Force p.3261"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "不明",
+    "evidence_type": "表から計算・照合",
+    "adoption": "著者の統計値を改変せず、元データと解析対象の確認を求める。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-026",
+    "q": "Q10-05",
+    "sources": [
+      "S-B05-008"
+    ],
+    "claim": "2014年の種内研究の要旨では、C. calyptratusの成体は幼体より顎・舌の絶対速度が一般に大きい。",
+    "conditions": "12個体の体格比較。方法と表の全文未確認。成長の縦断追跡とは確定していない。",
+    "exact_locations": [
+      "Abstract"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "条件付き",
+    "evidence_type": "実測・観察",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-027",
+    "q": "Q10-05",
+    "sources": [
+      "S-B05-003",
+      "S-B05-007",
+      "S-B05-008"
+    ],
+    "claim": "種間で小型種が高い性能を示すことと、同種内で成体が速くなることは、比較単位と指標をそろえて検討する必要がある。",
+    "conditions": "2016種間、2014種内。2012形態比較を速度測定と取り違えない。",
+    "exact_locations": [
+      "Anderson2016 Results/Methods",
+      "Anderson2012/Herrel2014 Abstract"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "条件付き",
+    "evidence_type": "比較の解釈",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-028",
+    "q": "Q10-05",
+    "sources": [
+      "S-B05-009"
+    ],
+    "claim": "Meyers2000の処置後に距離依存の失敗が増えた結果は、舌が届くことと保持して戻せることを区別する資料になる。",
+    "conditions": "68%→0%・近距離63%の総試行分母は未確認。3個体×3試行の運動解析と成功率の分母を同一視しない。",
+    "exact_locations": [
+      "p.2842 Results",
+      "Methods p.2835"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "条件付き",
+    "evidence_type": "実測・観察",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-029",
+    "q": "Q10-05",
+    "sources": [
+      "S-B05-004",
+      "S-B05-009"
+    ],
+    "claim": "成功映像を選ぶ解析と、全試行を数える成功率調査は異なる。",
+    "conditions": "Herrel2000撮影は各個体で少なくとも5成功例。Meyers2000運動解析は選択された横向き映像。全野外捕食への成功率は導けない。",
+    "exact_locations": [
+      "Herrel2000 p.3256",
+      "Meyers2000 p.2835"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "方法上の制限",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-030",
+    "q": "Q10-03",
+    "sources": [
+      "S-B05-010"
+    ],
+    "claim": "2025年の要旨の5740 m/s²を、カメレオンの新しい最大値とは扱わない。",
+    "conditions": "両群をまとめた範囲。出版社導入では約5740はサンショウウオ、約2600はカメレオンに対応。",
+    "exact_locations": [
+      "Summary",
+      "Introduction"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "対象群の照合",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-031",
+    "q": "Q10-01",
+    "sources": [
+      "S-B05-011"
+    ],
+    "claim": "2025年の筋実験の15個体と、各筋の解析数8/8/4/4は異なる集計である。",
+    "conditions": "収集段階では8/8/5/4。浅胸骨舌骨筋の1試料を外れ値として除外。",
+    "exact_locations": [
+      "Results 3a"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "標本数の照合",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-032",
+    "q": "Q10-05",
+    "sources": [
+      "S-B05-012"
+    ],
+    "claim": "2026年5月の総説を発見したが、本文未確認のため個別の新知見を採用していない。",
+    "conditions": "本の締切前の総説。2025年研究の著者と重なり、独立実験として追加しない。",
+    "exact_locations": [
+      "PubMed bibliographic record/abstract"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "書誌・閲覧範囲",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-033",
+    "q": "Q10-01",
+    "sources": [
+      "S-B05-014"
+    ],
+    "claim": "引戻し筋の収納時の折り畳み、ほどいた筋の長さ、筋節の変化は、同一の伸長率ではない。",
+    "conditions": "2001年の長さの定義。保存標本と生体で測定対象を分ける。",
+    "exact_locations": [
+      "Methods p.3622",
+      "Results pp.3624–3625"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "測定定義の整理",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  },
+  {
+    "id": "C-B05-034",
+    "q": "Q10-03",
+    "sources": [
+      "S-B05-014"
+    ],
+    "claim": "2001年の生体保持力結果にあるN=15とN=30は、実験全体の動物数ではない。",
+    "conditions": "生体実験動物は1＋2個体。距離別最大値を選んだFigure 2と方法を併記し、全試行数へ置換しない。",
+    "exact_locations": [
+      "Methods p.3622",
+      "Results/Fig.2 p.3623"
+    ],
+    "importance": "重要",
+    "reason": "本章の機構・数値・適用範囲の判断に関わる",
+    "status": "裏付けあり",
+    "evidence_type": "標本数と試行の照合",
+    "adoption": "条件を限定して候補。独立検証とB19受入は別途。",
+    "date_checked": "2026-11-21",
+    "review_status": "初稿・別担当検証待ち"
+  }
+]
