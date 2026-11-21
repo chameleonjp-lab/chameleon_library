@@ -1,0 +1,26 @@
+{
+  "stage": "初稿作成時点",
+  "scientific_complete": false,
+  "important_claims": 30,
+  "reviewed_claims": 0,
+  "independent_ai_review": "未実施",
+  "human_peer_review": false,
+  "structural_checks": {
+    "command": "python scripts/validate_research.py --json",
+    "summary": {
+      "errors": 0,
+      "warnings": 79,
+      "information": 5,
+      "json_files": 384,
+      "outline_questions": 150,
+      "record_definitions": 1239,
+      "taxon_index_records": 241,
+      "reference_occurrences": 7121,
+      "archive_reference_occurrences": 59,
+      "relative_links": 625
+    },
+    "b13_issues": [],
+    "checked_at_utc": "2026-11-21T16:02:14.060899+00:00",
+    "note": "既存警告79件。新しいB13の警告0。history-records.jsonという正規の台帳名を使用。構造検査は科学的な受入を保証しない。"
+  }
+}

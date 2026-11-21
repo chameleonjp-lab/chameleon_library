@@ -1,0 +1,46 @@
+{
+  "project": "カメレオンライブラリー",
+  "repository": "https://github.com/chameleonjp-lab/chameleon_library",
+  "batch": "B13",
+  "version": "0.1-frozen-initial",
+  "research_date": "2026-11-22",
+  "timezone": "Asia/Tokyo",
+  "edition_cutoff": "2026-11-20",
+  "base_commit": "b5e7f348b8dff8195689290a03101d928e75143c",
+  "work_branch": "research/B13-japan-culture-20261122",
+  "is_complete": false,
+  "deliverable_stage": "初稿作成・固定。独立AIレビュー待ち。",
+  "counts": {
+    "questions": 5,
+    "sources": 19,
+    "claims": 30,
+    "searches": 22,
+    "unresolved": 12,
+    "figures": 4,
+    "histories": 14
+  },
+  "next_ids": {
+    "S": "S-B13-020",
+    "C": "C-B13-031",
+    "L": "L-B13-023",
+    "U": "U-B13-013",
+    "H": "H-B13-015",
+    "F": "F-CH24-05"
+  },
+  "question_statuses": {
+    "Q24-01": "限定的回答",
+    "Q24-02": "調査中",
+    "Q24-03": "調査中",
+    "Q24-04": "限定的回答",
+    "Q24-05": "限定的回答"
+  },
+  "independent_experimental_studies_added": 0,
+  "source_count_note": "資料数は写本・目録・作品紹介等の記録数。同作品の転載・翻訳・版違いを独立した科学研究として数えない。",
+  "publication": {
+    "state": "PR提出前の作成時点",
+    "draft": true,
+    "merged": false,
+    "pr_number": null
+  },
+  "human_peer_review": false
+}

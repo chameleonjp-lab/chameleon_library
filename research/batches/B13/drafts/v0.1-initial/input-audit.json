@@ -1,0 +1,51 @@
+{
+  "batch": "B13",
+  "base_commit": "b5e7f348b8dff8195689290a03101d928e75143c",
+  "checked_date": "2026-11-22",
+  "timezone": "Asia/Tokyo",
+  "edition_cutoff": "2026-11-20",
+  "inputs": [
+    {
+      "path": "docs/research/00-research-plan.md",
+      "sha256": "5dddb48a9d4392219a95d2c2aebcd13a5aa055f9a0a6c3fd0d9fa687408ed6d6"
+    },
+    {
+      "path": "docs/research/01-book-outline.md",
+      "sha256": "416341f499a26cde6f954a2d4d9e9c4d7ad7f039b4788ccb9b8d7348584d4415"
+    },
+    {
+      "path": "docs/research/02-research-batches.md",
+      "sha256": "731b573672972f10f747da7663e7c1dc1a60a6db4d8ec1d61382f95f48729623"
+    },
+    {
+      "path": "docs/research/03-evidence-templates.md",
+      "sha256": "bddeebf7798fd4639dae87f6ad3308910768ec51f4e57966ab628919c9f0d296"
+    },
+    {
+      "path": "docs/research/question-register.json",
+      "sha256": "0ba056ca4c15058f8fb893c40d69c32e6ea721f725bf6b590499abe212b51c19"
+    },
+    {
+      "path": "research/batches/B00/species-index.json",
+      "sha256": "f7303caa2b4cceaa6f246e8989cba6f7d34c89f346c435444c08f49b2f51a9e9"
+    },
+    {
+      "path": "research/batches/B03/claims.json",
+      "sha256": "bcd64411c6c7c44ad2e83d2f171b373c21961043ae802ca7caec64d3880b1933"
+    },
+    {
+      "path": "research/batches/B03/sources.json",
+      "sha256": "90466ceb6f26d927cec82823efedfa995ecf368b3fb0777d4ad03952f1bdda7e"
+    },
+    {
+      "path": "research/batches/B05/claims.json",
+      "sha256": "ed60eb0e515e194928aab1474145750918726ba0aabd73e2541127895155be23"
+    },
+    {
+      "path": "research/batches/B05/sources.json",
+      "sha256": "ae6c197f46e3f2113dba77aef693f490505c27eac8fc1536077b0cdde0bd0525"
+    }
+  ],
+  "fixed_taxonomy": "241種12属T0001–T0241を変更しない。文化名を強制対応しない。",
+  "cross_batch_note": "B11/B12は別担当が並行調査中。未提出・未マージの結果をmain成果に加算しない。既存B03/B05はmainの台帳を参照。"
+}
