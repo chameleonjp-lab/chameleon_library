@@ -1,0 +1,578 @@
+[
+  {
+    "search_id": "L-B00-001",
+    "date": "2026-11-20",
+    "questions": [
+      "Q02-01",
+      "Q02-02"
+    ],
+    "route": "ユーザー指定の科指定検索を開く",
+    "queries_or_urls": [
+      "https://reptile-database.reptarium.cz/advanced_search?taxon=Chamaeleonidae&submit=Search"
+    ],
+    "result": "241件を取得。案内文字列を除き、学名・命名者年・元行を保存。",
+    "source_ids": [
+      "S-B00-001"
+    ],
+    "decision": "単純検索の件数だけを種数にせず、全行を数える。",
+    "limits": "19:39:43〜19:39:46 JST。元facts JSONにUTCも保存。"
+  },
+  {
+    "search_id": "L-B00-002",
+    "date": "2026-11-20",
+    "questions": [
+      "Q02-01",
+      "Q02-02"
+    ],
+    "route": "公式サイトの配布ページ→Excel",
+    "queries_or_urls": [
+      "https://www.reptile-database.org/data/",
+      "https://www.reptile-database.org/data/reptile_checklist_2026_10.xlsx"
+    ],
+    "result": "公式Excelを取得。Family=Chamaeleonidaeを241行抽出、元一覧との名称差分0。",
+    "source_ids": [
+      "S-B00-007",
+      "S-B00-002"
+    ],
+    "decision": "集合で照合。release notesの日付を分離。",
+    "limits": "ローカル保存完了19:39:57 JST。ファイルの更新時刻から記録。"
+  },
+  {
+    "search_id": "L-B00-003",
+    "date": "2026-11-20",
+    "questions": [
+      "Q02-02"
+    ],
+    "route": "種・亜種CSVの確認",
+    "queries_or_urls": [
+      "https://reptile-database.reptarium.cz/interfaces/export/taxa.csv"
+    ],
+    "result": "検索ツールでは一部行を表示。直接ファイル取得は403。",
+    "source_ids": [
+      "S-B00-009"
+    ],
+    "decision": "全CSVは未取得。件数の根拠にせずExcelを使用。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  },
+  {
+    "search_id": "L-B00-004",
+    "date": "2026-11-20",
+    "questions": [
+      "Q02-01",
+      "Q02-04",
+      "Q02-05"
+    ],
+    "route": "241学名を個別ページURLへ対応して開く",
+    "queries_or_urls": [
+      "https://reptile-database.reptarium.cz/{Genus}/{epithet}"
+    ],
+    "result": "対象欄を全241件取得。名前・科・履歴・分布を記録。",
+    "source_ids": [
+      "S-B00-001"
+    ],
+    "decision": "DBの読解と原記載の読解を分ける。",
+    "limits": "初回バッチ応答の保存完了19:43〜19:44 JST。参照URLはsources.json全種記録。"
+  },
+  {
+    "search_id": "L-B00-005",
+    "date": "2026-11-20",
+    "questions": [
+      "Q02-01",
+      "Q02-04"
+    ],
+    "route": "取得失敗のページを別の公開URL・行位置で再確認",
+    "queries_or_urls": [
+      "https://reptile-database.reptarium.cz/Chamaeleo/dilepis",
+      "https://reptile-database.reptarium.cz/Trioceros/quadricornis"
+    ],
+    "result": "dilepisは該当行を再取得。quadricornisは旧形式の公開ページURLから取得に成功。",
+    "source_ids": [
+      "S-B00-157",
+      "S-B00-284"
+    ],
+    "decision": "再試行後に241件の対象欄を確認。",
+    "limits": "再試行応答の保存完了19:45〜19:46 JST。保護された領域にはアクセスしていない。"
+  },
+  {
+    "search_id": "L-B00-006",
+    "date": "2026-11-20",
+    "questions": [
+      "Q02-01"
+    ],
+    "route": "採用方針と版情報の公式説明",
+    "queries_or_urls": [
+      "https://www.reptile-database.org/",
+      "https://www.reptile-database.org/db-info/introduction.html",
+      "https://www.reptile-database.org/db-info/news.html",
+      "https://www.reptile-database.org/db-info/taxa.html"
+    ],
+    "result": "方針、科の位置、更新日、リリース日を確認。",
+    "source_ids": [
+      "S-B00-003",
+      "S-B00-005",
+      "S-B00-004",
+      "S-B00-006"
+    ],
+    "decision": "複数の日付を統一せず取得版の表示を採用。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  },
+  {
+    "search_id": "L-B00-007",
+    "date": "2026-11-20",
+    "questions": [
+      "Q02-03",
+      "Q02-04"
+    ],
+    "route": "旧名・引用文献から改訂原著へ",
+    "queries_or_urls": [
+      "Calumma nasutum revision 2020 2025",
+      "Calumma gallus hofreiteri pinocchio"
+    ],
+    "result": "2020原著と2025原著の該当節を取得。古い系統対応の見直しを確認。",
+    "source_ids": [
+      "S-B00-024",
+      "S-B00-025"
+    ],
+    "decision": "単純な全旧名置換を禁止。標本・地点・系統を引き継ぐ。",
+    "limits": "一部直接URL再取得は404/403だったが、検索の保存本文で原論文の該当箇所を開けた。"
+  },
+  {
+    "search_id": "L-B00-008",
+    "date": "2026-11-20",
+    "questions": [
+      "Q02-01",
+      "Q02-03"
+    ],
+    "route": "最新改訂と著者所属機関・要旨の確認",
+    "queries_or_urls": [
+      "Calumma krystalae 2026",
+      "Genome-scale molecular systematics of Madagascar occipital-lobed chameleons"
+    ],
+    "result": "書誌・要旨を開いた。出版社・機関PDFの全文は403。",
+    "source_ids": [
+      "S-B00-026",
+      "S-B00-129"
+    ],
+    "decision": "要旨のみ。具体的な方法・診断を補わない。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  },
+  {
+    "search_id": "L-B00-009",
+    "date": "2026-11-20",
+    "questions": [
+      "Q02-03"
+    ],
+    "route": "2026年原著の出版社→公開保管版",
+    "queries_or_urls": [
+      "Nadzikambia 2026 Tolley Conradie",
+      "https://zenodo.org/records/19704774/files/VZ_article_178403.xml?download=1"
+    ],
+    "result": "出版社本文403、PDF容量制限。公開XML本文を取得し方法・結果・議論を読んだ。",
+    "source_ids": [
+      "S-B00-027"
+    ],
+    "decision": "4新種の提案と証拠の制約を併記。全記載節は未通読。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  },
+  {
+    "search_id": "L-B00-010",
+    "date": "2026-11-20",
+    "questions": [
+      "Q02-01",
+      "Q02-04"
+    ],
+    "route": "属改訂の原文・公開抜粋へ",
+    "queries_or_urls": [
+      "Trioceros Tilbury Tolley 2009",
+      "Palleon Glaw 2013",
+      "Rieppeleon Matthee 2004",
+      "Archaius Townsend 2010 2011"
+    ],
+    "result": "4改訂を確認。2009は冒頭1頁、2004は付録C未読、ほかは該当本文を確認。",
+    "source_ids": [
+      "S-B00-028",
+      "S-B00-029",
+      "S-B00-030",
+      "S-B00-031"
+    ],
+    "decision": "属移動・新属・属名復活を区別。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  },
+  {
+    "search_id": "L-B00-011",
+    "date": "2026-11-20",
+    "questions": [
+      "Q02-01",
+      "Q02-03",
+      "Q02-04"
+    ],
+    "route": "dilepis群の新名、旧階級、後続反論を探す",
+    "queries_or_urls": [
+      "Chamaeleo incognitus Nečas 2025",
+      "Chamaeleo roperi martensi",
+      "Main Tilbury Chamaeleo ignotus 2026"
+    ],
+    "result": "Nečas公開PDFversion2取得。Main出版社要旨を確認、直接全文は403。",
+    "source_ids": [
+      "S-B00-032",
+      "S-B00-033",
+      "S-B00-157"
+    ],
+    "decision": "提案と反論の帰属、名称適格性と種境界を分ける。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  },
+  {
+    "search_id": "L-B00-012",
+    "date": "2026-11-20",
+    "questions": [
+      "Q02-01"
+    ],
+    "route": "命名規約と個別登録履歴の確認",
+    "queries_or_urls": [
+      "https://code.iczn.org/criteria-of-publication/article-8-what-constitutes-published-work/",
+      "urn:lsid:zoobank.org:pub:D48754CA-ED40-4331-9487-0A0CA12B8068"
+    ],
+    "result": "規約Art8.5.3.3を確認。個別ZooBankページは取得不可。",
+    "source_ids": [
+      "S-B00-034",
+      "S-B00-032",
+      "S-B00-033"
+    ],
+    "decision": "一般規則を確認済みとしても、個別の登録日を検証済みにしない。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  },
+  {
+    "search_id": "L-B00-013",
+    "date": "2026-11-20",
+    "questions": [
+      "Q01-01",
+      "Q01-03"
+    ],
+    "route": "原論文と比較研究の確認",
+    "queries_or_urls": [
+      "Hand/foot splitting re-evolution mesopodial chameleons",
+      "Assisted walking Malagasy dwarf chamaeleons",
+      "Large-scale phylogeny chameleons Tolley 2013"
+    ],
+    "result": "指・短尾・生活場所の該当本文を取得。",
+    "source_ids": [
+      "S-B00-010",
+      "S-B00-013",
+      "S-B00-011"
+    ],
+    "decision": "種・個体数・飼育と野外を保持。全科例外表は専門担当へ。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  },
+  {
+    "search_id": "L-B00-014",
+    "date": "2026-11-20",
+    "questions": [
+      "Q01-02"
+    ],
+    "route": "色の原研究へ戻る",
+    "queries_or_urls": [
+      "Photonic crystals cause active colour change in chameleons",
+      "Selection for Social Signalling Drives Evolution Chameleon Colour Change"
+    ],
+    "result": "2015組織研究と2008社会的信号研究の本文の該当節を確認。",
+    "source_ids": [
+      "S-B00-014",
+      "S-B00-015"
+    ],
+    "decision": "雄の結果、当時の候補系統、色合い・明るさ・用途を分離。",
+    "limits": "PMC等は再取得時に認証画面になる場合あり。読めた該当節の確認範囲を資料カードに維持。"
+  },
+  {
+    "search_id": "L-B00-015",
+    "date": "2026-11-20",
+    "questions": [
+      "Q01-02"
+    ],
+    "route": "眼・舌の正式題名と原資料",
+    "queries_or_urls": [
+      "Eye movements chameleons not truly independent",
+      "Off like a shot scaling ballistic tongue projection chameleons"
+    ],
+    "result": "眼の方法・議論を取得。舌は原要旨・図説明、本文の一部は検索抜粋のみ。",
+    "source_ids": [
+      "S-B00-016",
+      "S-B00-017"
+    ],
+    "decision": "舌を本文確認済みに格上げしない。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  },
+  {
+    "search_id": "L-B00-016",
+    "date": "2026-11-20",
+    "questions": [
+      "Q01-03"
+    ],
+    "route": "小型種の原記載と標本表",
+    "queries_or_urls": [
+      "Extreme miniaturization new amniote vertebrate genital size chameleons",
+      "Brookesia nana Glaw 2021"
+    ],
+    "result": "著者公開PDFの記載・Table1・方法と議論を確認。",
+    "source_ids": [
+      "S-B00-018"
+    ],
+    "decision": "2標本の値と成熟の根拠を残し、現時点の最小順位としない。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  },
+  {
+    "search_id": "L-B00-017",
+    "date": "2026-11-20",
+    "questions": [
+      "Q01-02",
+      "Q01-05"
+    ],
+    "route": "訂正・後続研究・更新記録",
+    "queries_or_urls": [
+      "各原著の正式題名 + correction / erratum / corrigendum",
+      "Crossmark 10.1038/ncomms7368",
+      "Crossmark 10.1038/srep18625"
+    ],
+    "result": "Collins2025に2026の図訂正を確認。Crossmark2件を確認。",
+    "source_ids": [
+      "S-B00-022",
+      "S-B00-023",
+      "S-B00-020",
+      "S-B00-021"
+    ],
+    "decision": "訂正が見つからないことを不存在の証明にしない。別の眼研究の訂正と混同しない。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  },
+  {
+    "search_id": "L-B00-018",
+    "date": "2026-11-20",
+    "questions": [
+      "Q02-04",
+      "Q01-05"
+    ],
+    "route": "分類原著の訂正・後続論文を探索",
+    "queries_or_urls": [
+      "著者・題名・年 + erratum / corrigendum",
+      "nasutum 2020 2025",
+      "incognitus 2025 2026 correction republication"
+    ],
+    "result": "nasutum後続再定義とdilepis反論を確認。再公表完了の一次確認は未取得。",
+    "source_ids": [
+      "S-B00-024",
+      "S-B00-025",
+      "S-B00-032",
+      "S-B00-033"
+    ],
+    "decision": "見つけた後続変更を記録し、未発見の訂正を不存在扱いしない。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  },
+  {
+    "search_id": "L-B00-019",
+    "date": "2026-11-20",
+    "questions": [
+      "Q01-04",
+      "Q02-05"
+    ],
+    "route": "命名規約の公式本文",
+    "queries_or_urls": [
+      "site:iczn.org code article 5 binominal nomenclature article 51 parentheses",
+      "site:iczn.org glossary species genus family synonym available name valid name",
+      "site:iczn.org Fourth Edition 1999"
+    ],
+    "result": "前文・Glossary・Art5/22/50/51・表紙を確認。",
+    "source_ids": [
+      "S-B00-035"
+    ],
+    "decision": "学名の規則と受理分類を分離。紙版年と改訂を含むウェブ版を区別。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  },
+  {
+    "search_id": "L-B00-020",
+    "date": "2026-11-20",
+    "questions": [
+      "Q01-04"
+    ],
+    "route": "基本語の機関教材",
+    "queries_or_urls": [
+      "site:nhm.ac.uk species what is a species classification genus family",
+      "site:catalogueoflife.org accepted names synonyms taxonomy"
+    ],
+    "result": "博物館の種・分類とCOLの定義を確認。",
+    "source_ids": [
+      "S-B00-036",
+      "S-B00-037",
+      "S-B00-041"
+    ],
+    "decision": "一般定義の出典として使用。COLを241種の別の集計元とはしない。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  },
+  {
+    "search_id": "L-B00-021",
+    "date": "2026-11-20",
+    "questions": [
+      "Q01-04"
+    ],
+    "route": "進化・適応の公式教材",
+    "queries_or_urls": [
+      "site:evolution.berkeley.edu evolution definition adaptation heritable trait",
+      "Evolution101 → Mechanisms → Adaptation / Natural Selection"
+    ],
+    "result": "該当本文を確認。",
+    "source_ids": [
+      "S-B00-038",
+      "S-B00-039",
+      "S-B00-040"
+    ],
+    "decision": "個体の変色と進化を分け、個別の適応機能の実証とはしない。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  },
+  {
+    "search_id": "L-B00-022",
+    "date": "2026-11-20",
+    "questions": [
+      "Q01-04"
+    ],
+    "route": "自然分布・導入の定義",
+    "queries_or_urls": [
+      "site:cbd.int invasive alien species definition introduction natural past present distribution"
+    ],
+    "result": "決定VI/23附属書注57まで確認。",
+    "source_ids": [
+      "S-B00-042"
+    ],
+    "decision": "用語の出典。現在の国内法の判断には使わない。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  },
+  {
+    "search_id": "L-B00-023",
+    "date": "2026-11-20",
+    "questions": [
+      "Q02-05"
+    ],
+    "route": "国内の動物園・協会・大学で和名を探す",
+    "queries_or_urls": [
+      "カメレオン 学名 和名 site:tokyo-zoo.net",
+      "カメレオン 学名 site:city.sapporo.jp/zoo",
+      "site:jaza.jp/animal カメレオン",
+      "ウスタレカメレオン site:kyoto-u.ac.jp",
+      "site:env.go.jp Brookesia perarmata"
+    ],
+    "result": "5種の名称対応を本文・PDF画像で確認。",
+    "source_ids": [
+      "S-B00-043",
+      "S-B00-044",
+      "S-B00-045",
+      "S-B00-046",
+      "S-B00-047"
+    ],
+    "decision": "確認した使用例として採用。世界共通の公式和名とはしない。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  },
+  {
+    "search_id": "L-B00-024",
+    "date": "2026-11-20",
+    "questions": [
+      "Q02-05"
+    ],
+    "route": "別候補の名前を機関資料で探す",
+    "queries_or_urls": [
+      "カメレオン 学名 パーソン",
+      "カメレオン Calumma site:ac.jp",
+      "https://www.asafas.kyoto-u.ac.jp/dl/publications/no_2301/FW.pdf"
+    ],
+    "result": "ASAFASの候補PDFは10MB制限で本文未取得。正式題名・著者・頁未確定。",
+    "source_ids": [
+      "S-B00-052"
+    ],
+    "decision": "名前の確定5例には加えない。未入手として残す。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  },
+  {
+    "search_id": "L-B00-025",
+    "date": "2026-11-20",
+    "questions": [
+      "Q02-05"
+    ],
+    "route": "現地語・販売表示の使用例を探す",
+    "queries_or_urls": [
+      "chameleon tanalahy site:ac.uk",
+      "chameleon vernacular name Furcifer",
+      "タマタブ カメレオン 動物園",
+      "爬虫類倶楽部大宮店2024年6月入荷記事"
+    ],
+    "result": "種単位の現地名は確定できなかった。売り手自身のタマタブ等の表示を確認。",
+    "source_ids": [
+      "S-B00-048"
+    ],
+    "decision": "現地名・地名由来ラベル・種名を分ける。「調べても不明」に格上げせず未確認。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  },
+  {
+    "search_id": "L-B00-026",
+    "date": "2026-11-20",
+    "questions": [
+      "Q01-01"
+    ],
+    "route": "通称の似る別動物を機関資料で確認",
+    "queries_or_urls": [
+      "site:usgs.gov Anolis carolinensis chameleon",
+      "Anolis carolinensis American chameleon museum",
+      "site:reptile-database.reptarium.cz Anolis carolinensis Anolidae",
+      "Anolis carolinensis green chameleon"
+    ],
+    "result": "Bishop Museumと大学でAmerican Chameleon、RDBでAnolidaeを確認。green chameleonは確定できず。",
+    "source_ids": [
+      "S-B00-049",
+      "S-B00-051",
+      "S-B00-050"
+    ],
+    "decision": "Americanの用例だけを採用。別科なので241には加えない。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  },
+  {
+    "search_id": "L-B00-027",
+    "date": "2026-11-20",
+    "questions": [
+      "Q02-04",
+      "Q01-03"
+    ],
+    "route": "取得した全種のDistribution/Commentを通読し突き合わせる",
+    "queries_or_urls": [
+      "species_parsed.json の全241件",
+      "Introduced、Type locality、invalid、not、分割・再同定に関する記述"
+    ],
+    "result": "移入・型産地誤記・分類未反映・欄間の相違を抽出。",
+    "source_ids": [
+      "S-B00-179",
+      "S-B00-063",
+      "S-B00-117",
+      "S-B00-158",
+      "S-B00-252"
+    ],
+    "decision": "個別の注意を各Tに付け、確定分布図にしない。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  },
+  {
+    "search_id": "L-B00-028",
+    "date": "2026-11-20",
+    "questions": [
+      "Q02-02",
+      "Q02-04",
+      "Q02-05"
+    ],
+    "route": "元一覧と整理後台帳の再照合",
+    "queries_or_urls": [
+      "family-query-facts.json",
+      "checklist-family-facts.json",
+      "taxa.json",
+      "sources.json",
+      "claims.json"
+    ],
+    "result": "ID・件数・名称集合・欄・出典の照合を実施。",
+    "source_ids": [
+      "S-B00-001",
+      "S-B00-002"
+    ],
+    "decision": "検査結果をverification.jsonに記録。名称網羅と全原記載読了を区別。",
+    "limits": "確認日は日単位。個々の検索時刻は保存していない。"
+  }
+]

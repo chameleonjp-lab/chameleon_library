@@ -32,3 +32,7 @@
 | L-B05-026 | search2/open：Predation with the tongue through viscous adhesion, a scaling approach / RSC C7SM00134G | 2017モデル研究を追加探索先として記録。本文取得403、今回の主張の根拠にしない。 |
 | L-B05-027 | open：https://pmc.ncbi.nlm.nih.gov/articles/PMC1691657/ / PMC PDF / umdberg deGroot2004.pdf | 要旨は読めた。PDFは確認画面、別公開先は403。購入や認証回避は行っていない。 |
 | L-B05-028 | cross-check：B00 species-index.json and B00 S-B00-017 | 固定241種の対応先と2016論文の重複を確認。旧C.fischeriの同定は保留。 |
+
+## 初稿後の再取得
+
+L-B05-029：Herrel2001の旧NAU公開URLは独立確認時に404。同機関の[別URL](https://in.nau.edu/wp-content/uploads/sites/44/2018/08/Herrel-et-al.-2001b-ek.pdf)で同じ論文を取得し、別担当が図2・3を画像で照合した。調査担当も新URLから方法と結果を再取得した。初回の記録L025は保持し、現在の案内をS014へ反映する。

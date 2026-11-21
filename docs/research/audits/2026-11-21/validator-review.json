@@ -1,0 +1,2608 @@
+{
+  "schema_version": "1.0",
+  "review_id": "validator-independent-review-2026-11-21",
+  "reviewer": "archive_audit（実装担当とは別）",
+  "reviewed_at_utc": "2026-11-21T09:29:59.283401+00:00",
+  "status": "reviewed_with_limits_no_remaining_blocking_findings",
+  "scope": "共通検査コード・既存試験・運用方針・workflowの独立した失敗例確認。対象コードと管理資料は書き換えない。",
+  "initial_snapshot": {
+    "captured_at_utc": "2026-11-21T09:25:57.690912+00:00",
+    "repository_head": "9d028d87ff5954c4704da23f487cbacbdd8b9df2",
+    "worktree_changes_present": true,
+    "files": [
+      {
+        "path": "scripts/validate_research.py",
+        "bytes": 39994,
+        "sha256": "dc6a80cd1e7ad10902f1b999a0e5f3aa60f08ef225074a3df37dd7a5f4c00fd2"
+      },
+      {
+        "path": "tests/test_validate_research.py",
+        "bytes": 9532,
+        "sha256": "a1c62e2b8345d36f0f1da98558e66ae1605b3f6a92587440b8babce1ee3bc523"
+      },
+      {
+        "path": "docs/research/validation-policy.json",
+        "bytes": 7166,
+        "sha256": "2f99bb859eabfe5af0dd57eaf4a7f59c44f645806325fd0751b4309550ee5137"
+      },
+      {
+        "path": ".github/workflows/research-validation.yml",
+        "bytes": 1218,
+        "sha256": "00f42d49b4ebe74f4640d8a119fe10fcfc689cbf7df42bf6145098697c737519"
+      }
+    ]
+  },
+  "baseline_tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "tests": 14,
+    "result": "all_passed",
+    "environment": "初見コードを複製したscratch snapshot"
+  },
+  "adversarial_cases": [
+    {
+      "case": "control",
+      "mutation": "変更なし",
+      "returncode": 0,
+      "status": "pass_with_limits",
+      "errors": [],
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "information": 0,
+        "json_files": 6,
+        "outline_questions": 1,
+        "record_definitions": 3,
+        "reference_occurrences": 7,
+        "relative_links": 1
+      },
+      "b04": {
+        "coverage": "structured_records",
+        "baseline_counts": {
+          "S": 1,
+          "C": 1,
+          "Q": 1
+        },
+        "followups": [],
+        "effective_counts": {
+          "S": 1,
+          "C": 1,
+          "Q": 1
+        },
+        "next_ids": {
+          "S": "S-B04-002",
+          "C": "C-B04-002"
+        },
+        "research_completion_inferred": false
+      },
+      "management": {
+        "checked": false,
+        "reason": "管理台帳がこの検査入力にありません。"
+      },
+      "classification": "supporting_or_exploratory"
+    },
+    {
+      "case": "claim_missing_links",
+      "mutation": "claims.jsonを[{\"id\":\"C-B04-001\"}]へ置換",
+      "returncode": 0,
+      "status": "pass_with_limits",
+      "errors": [],
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "information": 0,
+        "json_files": 6,
+        "outline_questions": 1,
+        "record_definitions": 3,
+        "reference_occurrences": 5,
+        "relative_links": 1
+      },
+      "b04": {
+        "coverage": "structured_records",
+        "baseline_counts": {
+          "S": 1,
+          "C": 1,
+          "Q": 1
+        },
+        "followups": [],
+        "effective_counts": {
+          "S": 1,
+          "C": 1,
+          "Q": 1
+        },
+        "next_ids": {
+          "S": "S-B04-002",
+          "C": "C-B04-002"
+        },
+        "research_completion_inferred": false
+      },
+      "management": {
+        "checked": false,
+        "reason": "管理台帳がこの検査入力にありません。"
+      },
+      "classification": "reproduction"
+    },
+    {
+      "case": "malformed_source_reference",
+      "mutation": "claims.jsonのsourcesを[\"S-B04-XYZ\"]へ置換",
+      "returncode": 0,
+      "status": "pass_with_limits",
+      "errors": [],
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "information": 0,
+        "json_files": 6,
+        "outline_questions": 1,
+        "record_definitions": 3,
+        "reference_occurrences": 6,
+        "relative_links": 1
+      },
+      "b04": {
+        "coverage": "structured_records",
+        "baseline_counts": {
+          "S": 1,
+          "C": 1,
+          "Q": 1
+        },
+        "followups": [],
+        "effective_counts": {
+          "S": 1,
+          "C": 1,
+          "Q": 1
+        },
+        "next_ids": {
+          "S": "S-B04-002",
+          "C": "C-B04-002"
+        },
+        "research_completion_inferred": false
+      },
+      "management": {
+        "checked": false,
+        "reason": "管理台帳がこの検査入力にありません。"
+      },
+      "classification": "reproduction"
+    },
+    {
+      "case": "malformed_question_reference",
+      "mutation": "claims.jsonのqをQ09-001へ置換",
+      "returncode": 0,
+      "status": "pass_with_limits",
+      "errors": [],
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "information": 0,
+        "json_files": 6,
+        "outline_questions": 1,
+        "record_definitions": 3,
+        "reference_occurrences": 6,
+        "relative_links": 1
+      },
+      "b04": {
+        "coverage": "structured_records",
+        "baseline_counts": {
+          "S": 1,
+          "C": 1,
+          "Q": 1
+        },
+        "followups": [],
+        "effective_counts": {
+          "S": 1,
+          "C": 1,
+          "Q": 1
+        },
+        "next_ids": {
+          "S": "S-B04-002",
+          "C": "C-B04-002"
+        },
+        "research_completion_inferred": false
+      },
+      "management": {
+        "checked": false,
+        "reason": "管理台帳がこの検査入力にありません。"
+      },
+      "classification": "reproduction"
+    },
+    {
+      "case": "unrecognized_followup_array",
+      "mutation": "followups/2026-11-22/records.jsonに配列[]を置く",
+      "returncode": 0,
+      "status": "pass_with_limits",
+      "errors": [],
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "information": 0,
+        "json_files": 7,
+        "outline_questions": 1,
+        "record_definitions": 3,
+        "reference_occurrences": 7,
+        "relative_links": 1
+      },
+      "b04": {
+        "coverage": "structured_records",
+        "baseline_counts": {
+          "S": 1,
+          "C": 1,
+          "Q": 1
+        },
+        "followups": [],
+        "effective_counts": {
+          "S": 1,
+          "C": 1,
+          "Q": 1
+        },
+        "next_ids": {
+          "S": "S-B04-002",
+          "C": "C-B04-002"
+        },
+        "research_completion_inferred": false
+      },
+      "management": {
+        "checked": false,
+        "reason": "管理台帳がこの検査入力にありません。"
+      },
+      "classification": "reproduction"
+    },
+    {
+      "case": "unrecognized_followup_object",
+      "mutation": "followups/2026-11-22/records.jsonにnew_claimzだけを置く",
+      "returncode": 1,
+      "status": "fail",
+      "errors": [
+        {
+          "severity": "error",
+          "code": "missing_reference",
+          "path": "research/batches/B04/followups/2026-11-22/records.json",
+          "message": "現行台帳に存在しないIDへの参照です。",
+          "detail": {
+            "id": "C-B04-002",
+            "field": "/0/new_claimz/0/id"
+          }
+        }
+      ],
+      "summary": {
+        "errors": 1,
+        "warnings": 0,
+        "information": 0,
+        "json_files": 7,
+        "outline_questions": 1,
+        "record_definitions": 3,
+        "reference_occurrences": 10,
+        "relative_links": 1
+      },
+      "b04": {
+        "coverage": "structured_records",
+        "baseline_counts": {
+          "S": 1,
+          "C": 1,
+          "Q": 1
+        },
+        "followups": [
+          {
+            "path": "research/batches/B04/followups/2026-11-22/records.json",
+            "new_records": {},
+            "issue_updates": 0,
+            "closed_issue_ids": []
+          }
+        ],
+        "effective_counts": {
+          "S": 1,
+          "C": 1,
+          "Q": 1
+        },
+        "next_ids": {
+          "S": "S-B04-002",
+          "C": "C-B04-002"
+        },
+        "research_completion_inferred": false
+      },
+      "management": {
+        "checked": false,
+        "reason": "管理台帳がこの検査入力にありません。"
+      },
+      "classification": "supporting_or_exploratory",
+      "note": "new_claimz内の未登録IDが一般参照検査に掛かって失敗した。形式そのものの検出とは分ける。"
+    },
+    {
+      "case": "science_claim_in_allowed_markdown",
+      "mutation": "案内変更許可README.mdへ「全原著の科学的検証を完了した」と追加",
+      "returncode": 0,
+      "status": "pass_with_limits",
+      "errors": [],
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "information": 0,
+        "json_files": 6,
+        "outline_questions": 1,
+        "record_definitions": 3,
+        "reference_occurrences": 7
+      },
+      "b04": {
+        "coverage": "structured_records",
+        "baseline_counts": {
+          "S": 1,
+          "C": 1,
+          "Q": 1
+        },
+        "followups": [],
+        "effective_counts": {
+          "S": 1,
+          "C": 1,
+          "Q": 1
+        },
+        "next_ids": {
+          "S": "S-B04-002",
+          "C": "C-B04-002"
+        },
+        "research_completion_inferred": false
+      },
+      "management": {
+        "checked": false,
+        "reason": "管理台帳がこの検査入力にありません。"
+      },
+      "classification": "reproduction"
+    },
+    {
+      "case": "management_false_research_complete",
+      "mutation": "限定的回答1件のままprogress.batches[0].research_complete=true",
+      "returncode": 0,
+      "status": "pass_with_limits",
+      "errors": [],
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "information": 0,
+        "json_files": 8,
+        "outline_questions": 1,
+        "record_definitions": 3,
+        "reference_occurrences": 7,
+        "relative_links": 1
+      },
+      "b04": {
+        "coverage": "structured_records",
+        "baseline_counts": {
+          "S": 1,
+          "C": 1,
+          "Q": 1
+        },
+        "followups": [],
+        "effective_counts": {
+          "S": 1,
+          "C": 1,
+          "Q": 1
+        },
+        "next_ids": {
+          "S": "S-B04-002",
+          "C": "C-B04-002"
+        },
+        "research_completion_inferred": false
+      },
+      "management": {
+        "checked": true,
+        "question_rows": 1,
+        "batch_rows": 1,
+        "owned_question_count": 1,
+        "main_status_counts": {
+          "限定的回答": 1
+        },
+        "proposal_used_for_main_status": false,
+        "states_compared_to_structured_evidence": 1,
+        "limits": "B00の状態は管理台帳と既存Markdownの別レビューで照合。機械検査だけで正しさを確定しません。"
+      },
+      "classification": "reproduction"
+    },
+    {
+      "case": "management_wrong_next_ids",
+      "mutation": "progress.batches[0].next_idsに既存S/C-001を指定",
+      "returncode": 0,
+      "status": "pass_with_limits",
+      "errors": [],
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "information": 0,
+        "json_files": 8,
+        "outline_questions": 1,
+        "record_definitions": 3,
+        "reference_occurrences": 7,
+        "relative_links": 1
+      },
+      "b04": {
+        "coverage": "structured_records",
+        "baseline_counts": {
+          "S": 1,
+          "C": 1,
+          "Q": 1
+        },
+        "followups": [],
+        "effective_counts": {
+          "S": 1,
+          "C": 1,
+          "Q": 1
+        },
+        "next_ids": {
+          "S": "S-B04-002",
+          "C": "C-B04-002"
+        },
+        "research_completion_inferred": false
+      },
+      "management": {
+        "checked": true,
+        "question_rows": 1,
+        "batch_rows": 1,
+        "owned_question_count": 1,
+        "main_status_counts": {
+          "限定的回答": 1
+        },
+        "proposal_used_for_main_status": false,
+        "states_compared_to_structured_evidence": 1,
+        "limits": "B00の状態は管理台帳と既存Markdownの別レビューで照合。機械検査だけで正しさを確定しません。"
+      },
+      "classification": "supporting_or_exploratory",
+      "note": "実際のprogress.jsonに存在する宣言欄ではなかったため、この結果を独立した欠陥には数えない。"
+    },
+    {
+      "case": "unknown_followup_empty_section",
+      "mutation": "未認識new_claimz=[]だけの追補記録",
+      "returncode": 0,
+      "errors": [],
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "information": 0,
+        "json_files": 7,
+        "outline_questions": 1,
+        "record_definitions": 3,
+        "reference_occurrences": 7,
+        "relative_links": 1
+      },
+      "classification": "reproduction"
+    },
+    {
+      "case": "archive_matching_control",
+      "mutation": "archive用追加許可後、manifestと原物が一致",
+      "returncode": 0,
+      "errors": [],
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "information": 0,
+        "json_files": 8,
+        "outline_questions": 1,
+        "record_definitions": 3,
+        "reference_occurrences": 7,
+        "relative_links": 1
+      },
+      "classification": "reproduction"
+    },
+    {
+      "case": "archive_payload_changed_manifest_unchanged",
+      "mutation": "archive用追加許可後、manifestのSHAを維持したまま原物の主張を変更",
+      "returncode": 0,
+      "errors": [],
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "information": 0,
+        "json_files": 8,
+        "outline_questions": 1,
+        "record_definitions": 3,
+        "reference_occurrences": 7,
+        "relative_links": 1
+      },
+      "classification": "reproduction"
+    }
+  ],
+  "findings": [
+    {
+      "id": "VREV-001",
+      "severity": "重要",
+      "priority": "P1",
+      "title": "主張の根拠欄と参照番号の全体形式を確認していない",
+      "code_location": [
+        "register_rows",
+        "walk_references",
+        "check_references"
+      ],
+      "reproduction_cases": [
+        "claim_missing_links",
+        "malformed_source_reference",
+        "malformed_question_reference"
+      ],
+      "observed": "C-B04-001にQ/資料がなくても、不正表記S-B04-XYZやQ09-001を参照してもexit0/errors0。正しいID書式に一致した部分文字列だけを検査するため、間違った文字列自体は検査対象から消える。",
+      "impact": "出典のない主張や対応先へたどれない主張を、認識済みの構造化台帳として件数へ加えられる。",
+      "minimal_fix": "主張Cの質問欄と資料欄を必須にし、定義された参照欄を型・空配列・値全体のID書式・実在性で検査する。自然文内の補助的な参照抽出と分ける。",
+      "status": "resolved_and_independently_rechecked",
+      "verified_in_revision": 1
+    },
+    {
+      "id": "VREV-002",
+      "severity": "重要",
+      "priority": "P1",
+      "title": "未対応の追補記録を読み飛ばして通過する",
+      "code_location": [
+        "collect_records"
+      ],
+      "reproduction_cases": [
+        "unrecognized_followup_array",
+        "unknown_followup_empty_section"
+      ],
+      "observed": "followups/2026-11-22/records.json=[]、またはnew_claimz=[]だけのオブジェクトでexit0。配列は無言continue、知らない欄だけのオブジェクトは追加記録0件として扱う。",
+      "impact": "新B04以降や将来の追補を、形式の間違いに気づかず検査対象から落とせる。「未対応形式はエラー」とする方針とも合わない。",
+      "minimal_fix": "追補はオブジェクトであることと、認識できる追加・更新欄が少なくともあることを要求する。未対応形式を明示的なエラーにする。",
+      "status": "resolved_and_independently_rechecked",
+      "verified_in_revision": 1
+    },
+    {
+      "id": "VREV-003",
+      "severity": "重要",
+      "priority": "P1",
+      "title": "管理台帳の研究完了表示を誤って進めても通過する",
+      "code_location": [
+        "check_management"
+      ],
+      "reproduction_cases": [
+        "management_false_research_complete"
+      ],
+      "observed": "質問のmain状態は限定的回答のまま、progress.batches[0].research_complete=trueへ変えてもexit0。",
+      "impact": "Q状態を守っていても、管理画面用の研究完了フラグだけで完了と誤表示できる。今回の管理整備で科学的状態を変えない条件を機械検査が守れない。",
+      "minimal_fix": "今回の工程では研究完了フラグをfalseに保つことを明示し、誤ったtrueを検出する。将来、完了を変更する場合は別の受入根拠と方針変更を必要にする。",
+      "status": "resolved_and_independently_rechecked",
+      "verified_in_revision": 1
+    },
+    {
+      "id": "VREV-004",
+      "severity": "重要",
+      "priority": "P1",
+      "title": "案内変更を許可したMarkdownは内容を問わず変更できる",
+      "code_location": [
+        "check_protection",
+        "allowed_existing_changes"
+      ],
+      "reproduction_cases": [
+        "science_claim_in_allowed_markdown"
+      ],
+      "observed": "案内変更許可README.mdへ「全原著の科学的検証を完了した」と追記してもexit0。",
+      "impact": "ファイル単位の許可が、名称・公開案内だけという許可理由を超える。意味の検査を行わない境界を、変更許可されたことと取り違える恐れがある。",
+      "minimal_fix": "自然文の意味を自動判定する機能を作らず、独立レビュー後に今回承認した7文書のSHA-256を固定して以後の意図しない変更を止める。意味・科学的影響の確認は人/独立担当が担当する。",
+      "status": "resolved_and_independently_rechecked",
+      "verified_in_revision": 1
+    },
+    {
+      "id": "VREV-005",
+      "severity": "重要",
+      "priority": "P1",
+      "title": "追加archiveの照合値と原物の不一致を確認していない",
+      "code_location": [
+        "check_protection",
+        "archive manifest integration"
+      ],
+      "reproduction_cases": [
+        "archive_matching_control",
+        "archive_payload_changed_manifest_unchanged"
+      ],
+      "observed": "archiveの追加・履歴範囲を許可したfixtureで、manifestと原物一致ならexit0。その後原物だけを変更しmanifestのSHAを据え置いてもexit0。",
+      "impact": "今回追加した原物は基準78bfのファイル一覧にないため、既存保護だけでは守れない。原物を変更したのに無改変復旧として扱う誤りを検出できない。",
+      "minimal_fix": "archive manifest自体を確認済みSHAで固定し、復旧先/既存対応先の実ファイルのサイズ・SHA-256を全件照合する。非公開除外は本体を読めたとせず、現行参照に使う台帳は明示したカタログだけに限る。",
+      "conditional_scope": "今回の元archiveに不一致があるという指摘ではない。archiveを追加許可する統合後の検査の不足をfixtureで再現した。",
+      "status": "resolved_and_independently_rechecked",
+      "verified_in_revision": 1
+    },
+    {
+      "id": "VREV-006",
+      "severity": "重要",
+      "priority": "P1",
+      "title": "受理する質問欄の別名を担当章の検査が見ていない",
+      "code_location": [
+        "check_references question_values"
+      ],
+      "reproduction_cases": [
+        "outside_batch_q_control",
+        "outside_batch_question_ids_alias"
+      ],
+      "observed": "Q09-01とQ10-01を含む目次を用意し、B04のclaimでq=Q10-01なら担当外エラー。同じ値をquestion_ids=[Q10-01]にするとexit0。",
+      "impact": "別名question_ids/question_idを受理しているのに、B04の主張をB05など別担当の問いへ誤って割り当てても検出できない。",
+      "minimal_fix": "受理するq、q_ids、q_id、question_id、question_idsを同じ質問一覧へ正規化し、全ての欄を担当章と比較する。",
+      "status": "resolved_and_independently_rechecked",
+      "verified_in_revision": 2
+    },
+    {
+      "id": "VREV-007",
+      "severity": "重要",
+      "priority": "P1",
+      "title": "提案中の新バッチを観測mainの管理状態へ混ぜる",
+      "code_location": [
+        "check_management"
+      ],
+      "reproduction_cases": [
+        "b05_real_draft_added"
+      ],
+      "observed": "実B05初稿35ファイルを追加し、main管理ファイルを変えないと、Q10-01〜05の状態5件とB05台帳件数4件でエラーになる。追加範囲のunapproved_new_fileは0。",
+      "impact": "独立した調査PRを、観測mainの状態と正しく分けたまま追加できない。エラーを消すためmain管理状態を先に進めると未マージ内容をmainと誤表示する。",
+      "minimal_fix": "両管理台帳に記録する同一の観測mainコミットからmain側の質問状態・件数・存在を読み、提案中の作業木に対する構造検査と分ける。提案だけでmain管理状態を進めた負例も検出する。",
+      "status": "resolved_and_independently_rechecked",
+      "recheck_summary": "修正した実B05を追加してerrors0。main質問・件数の不正な前進、および既存科学資料の変更はそれぞれエラー。27試験も通過。"
+    },
+    {
+      "id": "VREV-008",
+      "severity": "重要",
+      "priority": "P1",
+      "title": "凍結追補の二重計上とarchive基礎IDの欠落",
+      "reported_by": "rootおよび実装担当",
+      "status": "resolved_and_independently_rechecked",
+      "recheck_cases": [
+        "b05_b00_followup_with_frozen_copy",
+        "reissue_original_archive_id"
+      ],
+      "minimal_fix": "追補内の履歴対象を現行集計・観測main集計から外す。SHA確認済み元台帳を不足する基礎件数/最大IDの補助と重複ID検査へ使い、新規現行記録には二重登録しない。",
+      "observed_after_fix": "実B05+B00feeding copyはerrors0、現行追補1件、S293/C522/L29・次S294/C523/L030。既知S-B00-001再発行はduplicate_id。30試験全通過。"
+    }
+  ],
+  "positive_checks": [
+    "既存14試験で、現行ID重複、正しい書式の参照先欠落、Q範囲、件数/次番号、相対リンク、JSON重複キー、許可外既存変更、基準manifestだけの書換えが検出された。",
+    "凍結稿内のIDを現行台帳の新規IDへ混ぜない対照試験が通った。",
+    "提案の段階をmain質問状態に混ぜた変更が、既存のQ記録と照合されて止まった。",
+    "部分保管のB00/B01参照を、読めていないのに実在確認済みとはせずwarningとして記録する設計がある。"
+  ],
+  "workflow_review": {
+    "observed_file": ".github/workflows/research-validation.yml",
+    "public_repository_guard": "github.event.repository.private == false",
+    "runner": "ubuntu-24.04",
+    "timeout_minutes": 2,
+    "permissions": {
+      "contents": "read"
+    },
+    "checkout_credentials_persisted": false,
+    "checkout_ref_is_full_commit_sha": true,
+    "artifact_upload_or_cache_steps": false,
+    "paid_service_steps": false,
+    "default_validation_writes_evidence": false,
+    "remote_workflow_execution_tested": false,
+    "billing_basis": [
+      {
+        "url": "https://docs.github.com/en/actions/concepts/billing-and-usage",
+        "accessed_on": "2026-11-21",
+        "fact": "標準GitHubホスト実行環境は公開リポジトリで無料。非公開ではプランの枠と従量課金の扱いがある。"
+      },
+      {
+        "url": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-where-workflows-run/choose-the-runner-for-a-job",
+        "accessed_on": "2026-11-21",
+        "fact": "ubuntu-24.04は標準実行環境のラベルとして記載される。"
+      }
+    ],
+    "judgment": "公開リポジトリだけ・標準runner・contents read・成果uploadなしの構成は今回の無課金/read-only条件と整合する。実際のGitHubでの起動結果はこのローカルレビューでは確認していない。",
+    "checkout_commit_page": {
+      "url": "https://github.com/actions/checkout/commit/11d5960a326750d5838078e36cf38b85af677262",
+      "checked_on": "2026-11-21",
+      "commit_exists_in_official_repository": true,
+      "release_line_as_commit_title": "releases-v4"
+    }
+  },
+  "recheck": {
+    "completed_at_utc": "2026-11-21T09:37:44.249696+00:00",
+    "latest_snapshot": {
+      "captured_at_utc": "2026-11-21T09:36:07.195942+00:00",
+      "repository_head": "9d028d87ff5954c4704da23f487cbacbdd8b9df2",
+      "files": [
+        {
+          "path": "scripts/validate_research.py",
+          "bytes": 52211,
+          "sha256": "80bdad4c647411b2d9888b81803de4151cfc64fe242c9bd7892f6b6668f7c431"
+        },
+        {
+          "path": "tests/test_validate_research.py",
+          "bytes": 15998,
+          "sha256": "4e9d48a40a571dcb2740c1fc41d639e883e21a2fa1c3e0c2028e051309cc1a91"
+        },
+        {
+          "path": "docs/research/validation-policy.json",
+          "bytes": 11890,
+          "sha256": "8f7043e792cdeaaa570033b62a35732c97b79b700cc231619b47f86d9e4dc17e"
+        },
+        {
+          "path": ".github/workflows/research-validation.yml",
+          "bytes": 1218,
+          "sha256": "00f42d49b4ebe74f4640d8a119fe10fcfc689cbf7df42bf6145098697c737519"
+        }
+      ],
+      "implementation_owner_report": "受理する全質問欄の担当章検査を修正し、コード・方針・試験の変更を停止"
+    },
+    "test_count": 24,
+    "all_tests_passed": true,
+    "independent_final_cases": 6,
+    "independent_final_cases_expected_results_obtained": true,
+    "integrated_exit_code": 0,
+    "integrated_errors": 0,
+    "integrated_warnings": 15,
+    "warning_breakdown": {
+      "historical_broken_relative_link": 13,
+      "incomplete_batch": 2
+    },
+    "note": "統合検査のJSON198件は本レビューをrootへコピーする前の時点。レビュー追加でファイル数は増える。"
+  },
+  "limitations": [
+    "コード/方針/保護の変更を故意に同時改変する攻撃すべてを防げるという検証ではない。基準manifest単独の改変と、実データの不正変更を対象にした。",
+    "科学的な正しさ、論文の読了、研究の完了、外部URLの到達はこの検査の合格条件ではない。",
+    "未使用の任意フィールドを追加して通る探索結果は、定義済み項目の欠陥と混同しない。"
+  ],
+  "revision_rounds": [
+    {
+      "round": 1,
+      "snapshot": {
+        "captured_at_utc": "2026-11-21T09:33:01.214821+00:00",
+        "repository_head": "9d028d87ff5954c4704da23f487cbacbdd8b9df2",
+        "files": [
+          {
+            "path": "scripts/validate_research.py",
+            "bytes": 52041,
+            "sha256": "b8a6fe7e15b24537dff54562eefd563ca776be6cf53d40cf6e08a35b2cb838b6"
+          },
+          {
+            "path": "tests/test_validate_research.py",
+            "bytes": 15314,
+            "sha256": "40b1aaae428a2265db52f5194caef4788fefc94b92120af89ec381b5c7661d78"
+          },
+          {
+            "path": "docs/research/validation-policy.json",
+            "bytes": 11890,
+            "sha256": "8f7043e792cdeaaa570033b62a35732c97b79b700cc231619b47f86d9e4dc17e"
+          },
+          {
+            "path": ".github/workflows/research-validation.yml",
+            "bytes": 1218,
+            "sha256": "00f42d49b4ebe74f4640d8a119fe10fcfc689cbf7df42bf6145098697c737519"
+          }
+        ],
+        "implementation_owner_report": "コード・方針・試験の変更を停止してから再レビューを開始"
+      },
+      "existing_test_count": 23,
+      "existing_tests_passed": true,
+      "independent_cases": {
+        "executed_at_utc": "2026-11-21T09:33:59.378866+00:00",
+        "cases": [
+          {
+            "case": "control",
+            "mutation": "変更なし",
+            "expected_returncode": 0,
+            "returncode": 0,
+            "errors": [],
+            "summary": {
+              "errors": 0,
+              "warnings": 0,
+              "information": 0,
+              "json_files": 6,
+              "outline_questions": 1,
+              "record_definitions": 3,
+              "reference_occurrences": 7,
+              "relative_links": 1
+            },
+            "archives": {}
+          },
+          {
+            "case": "claim_missing_links",
+            "mutation": "Qと資料参照を除去",
+            "expected_returncode": 1,
+            "returncode": 1,
+            "errors": [
+              {
+                "severity": "error",
+                "code": "missing_claim_links",
+                "path": "research/batches/B04/claims.json",
+                "message": "主張には対応質問と根拠資料の参照が必要です。",
+                "detail": {
+                  "id": "C-B04-001"
+                }
+              }
+            ],
+            "summary": {
+              "errors": 1,
+              "warnings": 0,
+              "information": 0,
+              "json_files": 6,
+              "outline_questions": 1,
+              "record_definitions": 3,
+              "reference_occurrences": 5,
+              "relative_links": 1
+            },
+            "archives": {}
+          },
+          {
+            "case": "malformed_source_reference",
+            "mutation": "S-B04-XYZ",
+            "expected_returncode": 1,
+            "returncode": 1,
+            "errors": [
+              {
+                "severity": "error",
+                "code": "invalid_reference",
+                "path": "research/batches/B04/claims.json",
+                "message": "参照欄の型または番号の書式が一致しません。",
+                "detail": {
+                  "field": "sources",
+                  "id": "S-B04-XYZ",
+                  "record": "C-B04-001"
+                }
+              }
+            ],
+            "summary": {
+              "errors": 1,
+              "warnings": 0,
+              "information": 0,
+              "json_files": 6,
+              "outline_questions": 1,
+              "record_definitions": 3,
+              "reference_occurrences": 6,
+              "relative_links": 1
+            },
+            "archives": {}
+          },
+          {
+            "case": "malformed_question_reference",
+            "mutation": "Q09-001",
+            "expected_returncode": 1,
+            "returncode": 1,
+            "errors": [
+              {
+                "severity": "error",
+                "code": "invalid_question",
+                "path": "research/batches/B04/claims.json",
+                "message": "参照欄の型または番号の書式が一致しません。",
+                "detail": {
+                  "field": "q",
+                  "id": "Q09-001",
+                  "record": "C-B04-001"
+                }
+              }
+            ],
+            "summary": {
+              "errors": 1,
+              "warnings": 0,
+              "information": 0,
+              "json_files": 6,
+              "outline_questions": 1,
+              "record_definitions": 3,
+              "reference_occurrences": 6,
+              "relative_links": 1
+            },
+            "archives": {}
+          },
+          {
+            "case": "unrecognized_followup_array",
+            "mutation": "追補は配列[]",
+            "expected_returncode": 1,
+            "returncode": 1,
+            "errors": [
+              {
+                "severity": "error",
+                "code": "invalid_followup_shape",
+                "path": "research/batches/B04/followups/2026-11-22/records.json",
+                "message": "追加調査は定義した項目を持つオブジェクトで保存してください。"
+              }
+            ],
+            "summary": {
+              "errors": 1,
+              "warnings": 0,
+              "information": 0,
+              "json_files": 7,
+              "outline_questions": 1,
+              "record_definitions": 3,
+              "reference_occurrences": 7,
+              "relative_links": 1
+            },
+            "archives": {}
+          },
+          {
+            "case": "unknown_followup_empty_section",
+            "mutation": "new_claimz=[]",
+            "expected_returncode": 1,
+            "returncode": 1,
+            "errors": [
+              {
+                "severity": "error",
+                "code": "invalid_followup_shape",
+                "path": "research/batches/B04/followups/2026-11-22/records.json",
+                "message": "認識できない追加記録の項目があります。方針と検査を更新してから登録してください。",
+                "detail": {
+                  "fields": [
+                    "new_claimz"
+                  ]
+                }
+              }
+            ],
+            "summary": {
+              "errors": 1,
+              "warnings": 0,
+              "information": 0,
+              "json_files": 7,
+              "outline_questions": 1,
+              "record_definitions": 3,
+              "reference_occurrences": 7,
+              "relative_links": 1
+            },
+            "archives": {}
+          },
+          {
+            "case": "management_false_research_complete",
+            "mutation": "限定的回答のまま研究完了true",
+            "expected_returncode": 1,
+            "returncode": 1,
+            "errors": [
+              {
+                "severity": "error",
+                "code": "research_completion_conflict",
+                "path": "docs/research/progress.json",
+                "message": "未完了の質問を残したまま研究完了へ変更しています。",
+                "detail": {
+                  "batch": "B04"
+                }
+              }
+            ],
+            "summary": {
+              "errors": 1,
+              "warnings": 0,
+              "information": 0,
+              "json_files": 8,
+              "outline_questions": 1,
+              "record_definitions": 3,
+              "reference_occurrences": 7,
+              "relative_links": 1
+            },
+            "archives": {}
+          },
+          {
+            "case": "science_claim_in_approved_markdown",
+            "mutation": "承認済みhash固定後に科学的完了文を追記",
+            "expected_returncode": 1,
+            "returncode": 1,
+            "errors": [
+              {
+                "severity": "error",
+                "code": "approved_change_hash_mismatch",
+                "path": "README.md",
+                "message": "独立レビュー後に記録した許可版のSHAと一致しません。",
+                "detail": {
+                  "approved_sha256": "e2c5d6a1f31b96d6747a43eea9b7633a8d4713843bf1f7ccaed8b9fd6aef1210",
+                  "current_sha256": "ab7fe4831049433d9a4379badde299ce0892f9098a041c2fe38eaeaaed45ce79"
+                }
+              }
+            ],
+            "summary": {
+              "errors": 1,
+              "warnings": 0,
+              "information": 0,
+              "json_files": 6,
+              "outline_questions": 1,
+              "record_definitions": 3,
+              "reference_occurrences": 7
+            },
+            "archives": {}
+          },
+          {
+            "case": "archive_control",
+            "mutation": "manifest・原物一致",
+            "expected_returncode": 0,
+            "returncode": 0,
+            "errors": [],
+            "summary": {
+              "errors": 0,
+              "warnings": 0,
+              "information": 0,
+              "json_files": 8,
+              "outline_questions": 1,
+              "record_definitions": 3,
+              "reference_occurrences": 7,
+              "archive_reference_occurrences": 1,
+              "relative_links": 1
+            },
+            "archives": {
+              "B00": {
+                "manifest": "research/archives/B00-original/manifest.json",
+                "verified": true,
+                "catalog_counts": {
+                  "S": 1
+                },
+                "files_checked": {
+                  "restored_byte_identical": 1
+                },
+                "scope": "監査済み元台帳の参照存在と件数だけを利用。現行の新規記録に加算せず、未公開入力の検証は代行しない。"
+              }
+            }
+          },
+          {
+            "case": "archive_payload_mismatch",
+            "mutation": "archive原物だけを変更",
+            "expected_returncode": 1,
+            "returncode": 1,
+            "errors": [
+              {
+                "severity": "error",
+                "code": "archive_file_hash_mismatch",
+                "path": "research/archives/B00-original/original/sources.json",
+                "message": "復旧原物または既存対応資料のSHA・サイズが原物監査と一致しません。"
+              }
+            ],
+            "summary": {
+              "errors": 1,
+              "warnings": 1,
+              "information": 0,
+              "json_files": 8,
+              "outline_questions": 1,
+              "record_definitions": 3,
+              "reference_occurrences": 7,
+              "relative_links": 1
+            },
+            "archives": {
+              "B00": {
+                "manifest": "research/archives/B00-original/manifest.json",
+                "verified": false,
+                "catalog_counts": {}
+              }
+            }
+          },
+          {
+            "case": "archive_manifest_tampered",
+            "mutation": "archive原物変更をmanifestのsha変更で隠す",
+            "expected_returncode": 1,
+            "returncode": 1,
+            "errors": [
+              {
+                "severity": "error",
+                "code": "archive_manifest_hash_mismatch",
+                "path": "research/archives/B00-original/manifest.json",
+                "message": "原物監査で固定したmanifestのSHAと一致しません。"
+              }
+            ],
+            "summary": {
+              "errors": 1,
+              "warnings": 1,
+              "information": 0,
+              "json_files": 8,
+              "outline_questions": 1,
+              "record_definitions": 3,
+              "reference_occurrences": 7,
+              "relative_links": 1
+            },
+            "archives": {
+              "B00": {
+                "manifest": "research/archives/B00-original/manifest.json",
+                "verified": false,
+                "catalog_counts": {}
+              }
+            }
+          },
+          {
+            "case": "missing_id_in_verified_archive",
+            "mutation": "検証済みS台帳に存在しない番号",
+            "expected_returncode": 1,
+            "returncode": 1,
+            "errors": [
+              {
+                "severity": "error",
+                "code": "missing_reference",
+                "path": "research/batches/B04/claims.json",
+                "message": "現行台帳に存在しないIDへの参照です。",
+                "detail": {
+                  "id": "S-B00-999",
+                  "field": "/0/sources/0"
+                }
+              }
+            ],
+            "summary": {
+              "errors": 1,
+              "warnings": 0,
+              "information": 0,
+              "json_files": 8,
+              "outline_questions": 1,
+              "record_definitions": 3,
+              "reference_occurrences": 7,
+              "relative_links": 1
+            },
+            "archives": {
+              "B00": {
+                "manifest": "research/archives/B00-original/manifest.json",
+                "verified": true,
+                "catalog_counts": {
+                  "S": 1
+                },
+                "files_checked": {
+                  "restored_byte_identical": 1
+                },
+                "scope": "監査済み元台帳の参照存在と件数だけを利用。現行の新規記録に加算せず、未公開入力の検証は代行しない。"
+              }
+            }
+          },
+          {
+            "case": "outside_batch_q_control",
+            "mutation": "qで担当外Q10-01",
+            "expected_returncode": 1,
+            "returncode": 1,
+            "errors": [
+              {
+                "severity": "error",
+                "code": "question_outside_batch",
+                "path": "research/batches/B04/claims.json",
+                "message": "この記録の質問番号は担当章の範囲外です。",
+                "detail": {
+                  "id": "C-B04-001",
+                  "question": "Q10-01",
+                  "chapters": [
+                    9
+                  ]
+                }
+              }
+            ],
+            "summary": {
+              "errors": 1,
+              "warnings": 0,
+              "information": 0,
+              "json_files": 6,
+              "outline_questions": 2,
+              "record_definitions": 3,
+              "reference_occurrences": 7,
+              "relative_links": 1
+            },
+            "archives": {}
+          },
+          {
+            "case": "outside_batch_question_ids_alias",
+            "mutation": "question_idsで担当外Q10-01",
+            "expected_returncode": 1,
+            "returncode": 0,
+            "errors": [],
+            "summary": {
+              "errors": 0,
+              "warnings": 0,
+              "information": 0,
+              "json_files": 6,
+              "outline_questions": 2,
+              "record_definitions": 3,
+              "reference_occurrences": 7,
+              "relative_links": 1
+            },
+            "archives": {}
+          }
+        ]
+      },
+      "integrated_repository_result": {
+        "executed_at_utc": "2026-11-21T09:34:40.214009+00:00",
+        "returncode": 0,
+        "script_sha256": "b8a6fe7e15b24537dff54562eefd563ca776be6cf53d40cf6e08a35b2cb838b6",
+        "policy_sha256": "8f7043e792cdeaaa570033b62a35732c97b79b700cc231619b47f86d9e4dc17e",
+        "status": "pass_with_limits",
+        "summary": {
+          "errors": 0,
+          "warnings": 15,
+          "information": 5,
+          "json_files": 198,
+          "outline_questions": 150,
+          "record_definitions": 654,
+          "taxon_index_records": 241,
+          "reference_occurrences": 3994,
+          "archive_reference_occurrences": 40,
+          "relative_links": 218
+        },
+        "archives": {
+          "B00": {
+            "manifest": "research/archives/B00-original/manifest.json",
+            "verified": true,
+            "catalog_counts": {
+              "S": 293,
+              "C": 522,
+              "Q": 10,
+              "L": 28,
+              "U": 19
+            },
+            "files_checked": {
+              "restored_byte_identical": 14,
+              "already_in_baseline": 6,
+              "withheld_from_public_archive": 4
+            },
+            "scope": "監査済み元台帳の参照存在と件数だけを利用。現行の新規記録に加算せず、未公開入力の検証は代行しない。"
+          },
+          "B01": {
+            "manifest": "research/archives/B01-original/manifest.json",
+            "verified": true,
+            "catalog_counts": {
+              "S": 76,
+              "C": 152,
+              "Q": 15,
+              "U": 47,
+              "F": 18,
+              "H": 13
+            },
+            "files_checked": {
+              "restored_byte_identical": 71,
+              "already_in_baseline": 6,
+              "withheld_from_public_archive": 6
+            },
+            "scope": "監査済み元台帳の参照存在と件数だけを利用。現行の新規記録に加算せず、未公開入力の検証は代行しない。"
+          }
+        },
+        "management": {
+          "checked": true,
+          "question_rows": 150,
+          "batch_rows": 20,
+          "owned_question_count": 150,
+          "main_status_counts": {
+            "確認待ち": 3,
+            "回答あり": 12,
+            "限定的回答": 25,
+            "未着手": 110
+          },
+          "proposal_used_for_main_status": false,
+          "states_compared_to_structured_evidence": 40,
+          "limits": "状態は利用できる現行台帳・SHA確認済み原物・簡易状態ファイルと照合。原著の科学的正しさは判定しません。"
+        },
+        "warning_codes": {
+          "historical_broken_relative_link": 13,
+          "incomplete_batch": 2
+        },
+        "issues": [],
+        "scope_note": "全体検査の要約・archiveと管理状態・エラーを記録。大量の既存履歴ID列挙は同じ検査出力から省き、科学的判断の根拠とはしない。"
+      },
+      "resolved_initial_findings": [
+        "VREV-001",
+        "VREV-002",
+        "VREV-003",
+        "VREV-004",
+        "VREV-005"
+      ],
+      "new_finding": "VREV-006"
+    },
+    {
+      "round": 2,
+      "snapshot": {
+        "captured_at_utc": "2026-11-21T09:36:07.195942+00:00",
+        "repository_head": "9d028d87ff5954c4704da23f487cbacbdd8b9df2",
+        "files": [
+          {
+            "path": "scripts/validate_research.py",
+            "bytes": 52211,
+            "sha256": "80bdad4c647411b2d9888b81803de4151cfc64fe242c9bd7892f6b6668f7c431"
+          },
+          {
+            "path": "tests/test_validate_research.py",
+            "bytes": 15998,
+            "sha256": "4e9d48a40a571dcb2740c1fc41d639e883e21a2fa1c3e0c2028e051309cc1a91"
+          },
+          {
+            "path": "docs/research/validation-policy.json",
+            "bytes": 11890,
+            "sha256": "8f7043e792cdeaaa570033b62a35732c97b79b700cc231619b47f86d9e4dc17e"
+          },
+          {
+            "path": ".github/workflows/research-validation.yml",
+            "bytes": 1218,
+            "sha256": "00f42d49b4ebe74f4640d8a119fe10fcfc689cbf7df42bf6145098697c737519"
+          }
+        ],
+        "implementation_owner_report": "受理する全質問欄の担当章検査を修正し、コード・方針・試験の変更を停止"
+      },
+      "existing_test_count": 24,
+      "existing_tests_passed": true,
+      "existing_test_runtime_seconds_observed": 2.06,
+      "independent_cases": {
+        "executed_at_utc": "2026-11-21T09:36:21.659377+00:00",
+        "cases": [
+          {
+            "case": "supported_valid_alias_control",
+            "expected_returncode": 0,
+            "returncode": 0,
+            "errors": [],
+            "warnings": [],
+            "archives": {},
+            "main_b04_source_count": 1
+          },
+          {
+            "case": "outside_scope_question_ids",
+            "expected_returncode": 1,
+            "returncode": 1,
+            "errors": [
+              {
+                "severity": "error",
+                "code": "question_outside_batch",
+                "path": "research/batches/B04/claims.json",
+                "message": "この記録の質問番号は担当章の範囲外です。",
+                "detail": {
+                  "id": "C-B04-001",
+                  "question": "Q10-01",
+                  "chapters": [
+                    9
+                  ]
+                }
+              }
+            ],
+            "warnings": [],
+            "archives": {},
+            "main_b04_source_count": 1
+          },
+          {
+            "case": "outside_scope_question_id",
+            "expected_returncode": 1,
+            "returncode": 1,
+            "errors": [
+              {
+                "severity": "error",
+                "code": "question_outside_batch",
+                "path": "research/batches/B04/claims.json",
+                "message": "この記録の質問番号は担当章の範囲外です。",
+                "detail": {
+                  "id": "C-B04-001",
+                  "question": "Q10-01",
+                  "chapters": [
+                    9
+                  ]
+                }
+              }
+            ],
+            "warnings": [],
+            "archives": {},
+            "main_b04_source_count": 1
+          },
+          {
+            "case": "outside_scope_alias_even_with_valid_q",
+            "expected_returncode": 1,
+            "returncode": 1,
+            "errors": [
+              {
+                "severity": "error",
+                "code": "question_outside_batch",
+                "path": "research/batches/B04/claims.json",
+                "message": "この記録の質問番号は担当章の範囲外です。",
+                "detail": {
+                  "id": "C-B04-001",
+                  "question": "Q10-01",
+                  "chapters": [
+                    9
+                  ]
+                }
+              }
+            ],
+            "warnings": [],
+            "archives": {},
+            "main_b04_source_count": 1
+          },
+          {
+            "case": "uncatalogued_archive_kind_remains_unverifiable",
+            "expected_returncode": 0,
+            "returncode": 0,
+            "errors": [],
+            "warnings": [
+              {
+                "severity": "warning",
+                "code": "reference_unverifiable",
+                "path": "research/batches/B04/claims.json",
+                "message": "詳細JSONが未収録のため、この参照の実在を機械的に確定できません。",
+                "detail": {
+                  "id": "L-B00-001",
+                  "occurrences": 1,
+                  "locations": [
+                    {
+                      "path": "research/batches/B04/claims.json",
+                      "field": "/0/previous_search"
+                    }
+                  ]
+                }
+              }
+            ],
+            "archives": {
+              "B00": {
+                "manifest": "research/archives/B00-original/manifest.json",
+                "verified": true,
+                "catalog_counts": {
+                  "S": 1
+                },
+                "files_checked": {
+                  "restored_byte_identical": 1
+                },
+                "scope": "監査済み元台帳の参照存在と件数だけを利用。現行の新規記録に加算せず、未公開入力の検証は代行しない。"
+              }
+            },
+            "main_b04_source_count": 1
+          },
+          {
+            "case": "missing_archive_input_not_treated_as_verified",
+            "expected_returncode": 1,
+            "returncode": 1,
+            "errors": [
+              {
+                "severity": "error",
+                "code": "archive_file_missing",
+                "path": "research/archives/B00-original/original/sources.json",
+                "message": "manifestが示す復旧原物または既存対応資料がありません。"
+              },
+              {
+                "severity": "error",
+                "code": "archive_inventory_mismatch",
+                "path": "research/archives/B00-original/manifest.json",
+                "message": "原物保管フォルダのファイル集合がmanifestと一致しません。",
+                "detail": {
+                  "extra": [],
+                  "missing": [
+                    "research/archives/B00-original/original/sources.json"
+                  ]
+                }
+              }
+            ],
+            "warnings": [
+              {
+                "severity": "warning",
+                "code": "reference_unverifiable",
+                "path": "research/batches/B04/claims.json",
+                "message": "詳細JSONが未収録のため、この参照の実在を機械的に確定できません。",
+                "detail": {
+                  "id": "S-B00-001",
+                  "occurrences": 1,
+                  "locations": [
+                    {
+                      "path": "research/batches/B04/claims.json",
+                      "field": "/0/sources/0"
+                    }
+                  ]
+                }
+              }
+            ],
+            "archives": {
+              "B00": {
+                "manifest": "research/archives/B00-original/manifest.json",
+                "verified": false,
+                "catalog_counts": {}
+              }
+            },
+            "main_b04_source_count": 1
+          }
+        ]
+      },
+      "integrated_repository_result": {
+        "executed_at_utc": "2026-11-21T09:36:21.771541+00:00",
+        "returncode": 0,
+        "script_sha256": "80bdad4c647411b2d9888b81803de4151cfc64fe242c9bd7892f6b6668f7c431",
+        "policy_sha256": "8f7043e792cdeaaa570033b62a35732c97b79b700cc231619b47f86d9e4dc17e",
+        "status": "pass_with_limits",
+        "summary": {
+          "errors": 0,
+          "warnings": 15,
+          "information": 5,
+          "json_files": 198,
+          "outline_questions": 150,
+          "record_definitions": 654,
+          "taxon_index_records": 241,
+          "reference_occurrences": 3994,
+          "archive_reference_occurrences": 40,
+          "relative_links": 218
+        },
+        "archives": {
+          "B00": {
+            "manifest": "research/archives/B00-original/manifest.json",
+            "verified": true,
+            "catalog_counts": {
+              "S": 293,
+              "C": 522,
+              "Q": 10,
+              "L": 28,
+              "U": 19
+            },
+            "files_checked": {
+              "restored_byte_identical": 14,
+              "already_in_baseline": 6,
+              "withheld_from_public_archive": 4
+            },
+            "scope": "監査済み元台帳の参照存在と件数だけを利用。現行の新規記録に加算せず、未公開入力の検証は代行しない。"
+          },
+          "B01": {
+            "manifest": "research/archives/B01-original/manifest.json",
+            "verified": true,
+            "catalog_counts": {
+              "S": 76,
+              "C": 152,
+              "Q": 15,
+              "U": 47,
+              "F": 18,
+              "H": 13
+            },
+            "files_checked": {
+              "restored_byte_identical": 71,
+              "already_in_baseline": 6,
+              "withheld_from_public_archive": 6
+            },
+            "scope": "監査済み元台帳の参照存在と件数だけを利用。現行の新規記録に加算せず、未公開入力の検証は代行しない。"
+          }
+        },
+        "management": {
+          "checked": true,
+          "question_rows": 150,
+          "batch_rows": 20,
+          "owned_question_count": 150,
+          "main_status_counts": {
+            "確認待ち": 3,
+            "回答あり": 12,
+            "限定的回答": 25,
+            "未着手": 110
+          },
+          "proposal_used_for_main_status": false,
+          "states_compared_to_structured_evidence": 40,
+          "limits": "状態は利用できる現行台帳・SHA確認済み原物・簡易状態ファイルと照合。原著の科学的正しさは判定しません。"
+        },
+        "warning_codes": {
+          "historical_broken_relative_link": 13,
+          "incomplete_batch": 2
+        },
+        "issues": [],
+        "scope_note": "全体検査の要約・archiveと管理状態・エラーを記録。大量の既存履歴ID列挙は同じ検査出力から省き、科学的判断の根拠とはしない。"
+      },
+      "resolved_findings": [
+        "VREV-001",
+        "VREV-002",
+        "VREV-003",
+        "VREV-004",
+        "VREV-005",
+        "VREV-006"
+      ],
+      "remaining_blocking_findings": []
+    }
+  ],
+  "conclusion": "初見5件と修正版で見つけた別名欄1件の計6件は、修正と別担当の再現確認が済んだ。24試験と独立6ケースが期待通りとなり、統合検査もerrors0。公開原物や研究本文の科学的正しさ・研究完了を認定した結果ではない。 A06の実B05統合試験では、新規追加許可と既存ファイル保護は期待どおり。一方、提案中のB05をmain根拠へ混ぜるVREV-007が見つかり、追加修正・再確認を待つ。 追加修正後、実B05の図表名を規約に合わせた現行版を用いて独立再確認し、errors0。mainの質問/件数を先に進める2例と既存科学資料変更1例は全て検出され、VREV-007も解決を確認した。 さらにroot/実装担当が指摘した凍結追補と原物台帳の併用について、最新30試験および実B05+B00追補copyを再確認しerrors0、原物IDの再発行負例はduplicate_idで止まることを確認した。",
+  "original_reviewed_files_unchanged_by_reviewer": true,
+  "future_batch_integration_review": {
+    "meta": {
+      "captured_at_utc": "2026-11-21T09:40:01.605802+00:00",
+      "source_b05_head": "e05fcd6723d1c2c6a837eaa30865fbacbb35e242",
+      "management_head": "9d028d87ff5954c4704da23f487cbacbdd8b9df2",
+      "policy_sha256": "e979d96df23eb826ff787c9deaf1ae58542a992e62e1de85629a2a4e91445531",
+      "validator_sha256": "80bdad4c647411b2d9888b81803de4151cfc64fe242c9bd7892f6b6668f7c431",
+      "allowed_existing_count": 7,
+      "b05_files": [
+        {
+          "path": "research/batches/B05/01-report.md",
+          "bytes": 8337,
+          "sha256": "8190a4bb2042aff50ab5e2590e02565c60ba66ce17e0d54b390e31db9bce30f3"
+        },
+        {
+          "path": "research/batches/B05/02-sources.md",
+          "bytes": 11235,
+          "sha256": "acf652e6b87634d01c994414c6202c4b56fe60cfb61c49d849f21306fb9645aa"
+        },
+        {
+          "path": "research/batches/B05/03-claims.md",
+          "bytes": 16416,
+          "sha256": "7e29dba3ac8b5a243fc6a0bad17d28d9a3843802057b9441213d608cccbca1bb"
+        },
+        {
+          "path": "research/batches/B05/04-search-log.md",
+          "bytes": 5103,
+          "sha256": "b4a6099b3cb2a6c03d89f13644739cb8396241ba211401c35fdba84f91cf3e58"
+        },
+        {
+          "path": "research/batches/B05/05-comparisons.md",
+          "bytes": 1617,
+          "sha256": "b5aad55df118d054e92d0325dc758c34596ba48ee92c5de3ff825435bc10ae29"
+        },
+        {
+          "path": "research/batches/B05/06-unresolved.md",
+          "bytes": 5147,
+          "sha256": "08d836fa900a829cf158b53ea8dc160dca17c4e556b51f38f81d7f0d736f24c8"
+        },
+        {
+          "path": "research/batches/B05/07-figures.md",
+          "bytes": 1227,
+          "sha256": "736c080cf66378b3120002688a519e13be4a6dcd4c3e9d039628e68cdeaa75ec"
+        },
+        {
+          "path": "research/batches/B05/08-handoff.md",
+          "bytes": 1725,
+          "sha256": "a002c92449ee6df2a580045ad47bad6f599f5b711283f5ac5cd7220b4060a577"
+        },
+        {
+          "path": "research/batches/B05/09-verification.md",
+          "bytes": 539,
+          "sha256": "57c793b83db63c4fe255aa8e40bbd4ea27df5412c3ef75613d528586d3c2e63e"
+        },
+        {
+          "path": "research/batches/B05/README.md",
+          "bytes": 1125,
+          "sha256": "48ff5a8c7767539c7a7d79a47de42f0e98722b8e9a0bf5e8fd9d2b84e0875e15"
+        },
+        {
+          "path": "research/batches/B05/claims.json",
+          "bytes": 27296,
+          "sha256": "2456e29b4dec2666fce5b59abf57002bd84bdf22899adb8756377a9ff6bd15a4"
+        },
+        {
+          "path": "research/batches/B05/drafts/v0.1/01-report.md",
+          "bytes": 8337,
+          "sha256": "8190a4bb2042aff50ab5e2590e02565c60ba66ce17e0d54b390e31db9bce30f3"
+        },
+        {
+          "path": "research/batches/B05/drafts/v0.1/02-sources.md",
+          "bytes": 11235,
+          "sha256": "acf652e6b87634d01c994414c6202c4b56fe60cfb61c49d849f21306fb9645aa"
+        },
+        {
+          "path": "research/batches/B05/drafts/v0.1/03-claims.md",
+          "bytes": 16416,
+          "sha256": "7e29dba3ac8b5a243fc6a0bad17d28d9a3843802057b9441213d608cccbca1bb"
+        },
+        {
+          "path": "research/batches/B05/drafts/v0.1/04-search-log.md",
+          "bytes": 5103,
+          "sha256": "b4a6099b3cb2a6c03d89f13644739cb8396241ba211401c35fdba84f91cf3e58"
+        },
+        {
+          "path": "research/batches/B05/drafts/v0.1/05-comparisons.md",
+          "bytes": 1617,
+          "sha256": "b5aad55df118d054e92d0325dc758c34596ba48ee92c5de3ff825435bc10ae29"
+        },
+        {
+          "path": "research/batches/B05/drafts/v0.1/06-unresolved.md",
+          "bytes": 5147,
+          "sha256": "08d836fa900a829cf158b53ea8dc160dca17c4e556b51f38f81d7f0d736f24c8"
+        },
+        {
+          "path": "research/batches/B05/drafts/v0.1/07-figures.md",
+          "bytes": 1227,
+          "sha256": "736c080cf66378b3120002688a519e13be4a6dcd4c3e9d039628e68cdeaa75ec"
+        },
+        {
+          "path": "research/batches/B05/drafts/v0.1/08-handoff.md",
+          "bytes": 1725,
+          "sha256": "a002c92449ee6df2a580045ad47bad6f599f5b711283f5ac5cd7220b4060a577"
+        },
+        {
+          "path": "research/batches/B05/drafts/v0.1/09-verification.md",
+          "bytes": 539,
+          "sha256": "57c793b83db63c4fe255aa8e40bbd4ea27df5412c3ef75613d528586d3c2e63e"
+        },
+        {
+          "path": "research/batches/B05/drafts/v0.1/README.md",
+          "bytes": 1125,
+          "sha256": "48ff5a8c7767539c7a7d79a47de42f0e98722b8e9a0bf5e8fd9d2b84e0875e15"
+        },
+        {
+          "path": "research/batches/B05/drafts/v0.1/claims.json",
+          "bytes": 27296,
+          "sha256": "2456e29b4dec2666fce5b59abf57002bd84bdf22899adb8756377a9ff6bd15a4"
+        },
+        {
+          "path": "research/batches/B05/drafts/v0.1/figures.json",
+          "bytes": 1516,
+          "sha256": "524749750db6792e3fd80df5216ff3900825e44512d67ca7ae0e46b0cf8d7ba3"
+        },
+        {
+          "path": "research/batches/B05/drafts/v0.1/project-state.json",
+          "bytes": 1506,
+          "sha256": "3632b15017f3878dd70fea964666c29813204fcdc76e24a85d7e7b05c53b1d4e"
+        },
+        {
+          "path": "research/batches/B05/drafts/v0.1/questions.json",
+          "bytes": 10392,
+          "sha256": "b530b216669e1b612f713a0e624fc527dcb670b2e14b6a0c1210e80cfd81a15a"
+        },
+        {
+          "path": "research/batches/B05/drafts/v0.1/search-log.json",
+          "bytes": 11279,
+          "sha256": "5f947110f4ab363d43db3fe467f391ca28f38bc33353d5e67b5ce4386211f7f3"
+        },
+        {
+          "path": "research/batches/B05/drafts/v0.1/sources.json",
+          "bytes": 15119,
+          "sha256": "a040dbe302542a93376ea59ea1fd597c6f3fc50068f81ce75bba4c8db32d25fe"
+        },
+        {
+          "path": "research/batches/B05/drafts/v0.1/unresolved.json",
+          "bytes": 7399,
+          "sha256": "8b07de1c393e6a7cf3840be2a90fc4cd42289062bd1db1079f939a603e837207"
+        },
+        {
+          "path": "research/batches/B05/drafts/v0.1-manifest.json",
+          "bytes": 2608,
+          "sha256": "90884b6525e3766627a812bfcac237ce87f8d3e0e42eecd525e226cf8c1701eb"
+        },
+        {
+          "path": "research/batches/B05/figures.json",
+          "bytes": 1516,
+          "sha256": "524749750db6792e3fd80df5216ff3900825e44512d67ca7ae0e46b0cf8d7ba3"
+        },
+        {
+          "path": "research/batches/B05/project-state.json",
+          "bytes": 1506,
+          "sha256": "3632b15017f3878dd70fea964666c29813204fcdc76e24a85d7e7b05c53b1d4e"
+        },
+        {
+          "path": "research/batches/B05/questions.json",
+          "bytes": 10392,
+          "sha256": "b530b216669e1b612f713a0e624fc527dcb670b2e14b6a0c1210e80cfd81a15a"
+        },
+        {
+          "path": "research/batches/B05/search-log.json",
+          "bytes": 11279,
+          "sha256": "5f947110f4ab363d43db3fe467f391ca28f38bc33353d5e67b5ce4386211f7f3"
+        },
+        {
+          "path": "research/batches/B05/sources.json",
+          "bytes": 15119,
+          "sha256": "a040dbe302542a93376ea59ea1fd597c6f3fc50068f81ce75bba4c8db32d25fe"
+        },
+        {
+          "path": "research/batches/B05/unresolved.json",
+          "bytes": 7399,
+          "sha256": "8b07de1c393e6a7cf3840be2a90fc4cd42289062bd1db1079f939a603e837207"
+        }
+      ]
+    },
+    "results": [
+      {
+        "case": "b05_real_draft_added",
+        "returncode": 1,
+        "summary": {
+          "errors": 11,
+          "warnings": 17,
+          "information": 5,
+          "json_files": 214,
+          "outline_questions": 150,
+          "record_definitions": 749,
+          "taxon_index_records": 241,
+          "reference_occurrences": 4345,
+          "archive_reference_occurrences": 42,
+          "relative_links": 247
+        },
+        "errors": [
+          {
+            "severity": "error",
+            "code": "count_mismatch",
+            "path": "research/batches/B05/project-state.json",
+            "message": "宣言件数がこの版の実記録件数と一致しません。",
+            "detail": {
+              "field": "figures",
+              "declared": 4,
+              "observed": 0
+            }
+          },
+          {
+            "severity": "error",
+            "code": "next_id_mismatch",
+            "path": "research/batches/B05/project-state.json",
+            "message": "次のIDが、この版までの最大番号の次ではありません。",
+            "detail": {
+              "prefix": "F",
+              "declared": "F-B05-005",
+              "expected": "F-B05-001"
+            }
+          },
+          {
+            "severity": "error",
+            "code": "question_status_mismatch",
+            "path": "docs/research/question-register.json",
+            "message": "mainの質問状態が既存の質問記録と一致しません。提案中の状態を混ぜないでください。",
+            "detail": {
+              "question": "Q10-01",
+              "expected": "限定的回答",
+              "observed": "未着手"
+            }
+          },
+          {
+            "severity": "error",
+            "code": "question_status_mismatch",
+            "path": "docs/research/question-register.json",
+            "message": "mainの質問状態が既存の質問記録と一致しません。提案中の状態を混ぜないでください。",
+            "detail": {
+              "question": "Q10-02",
+              "expected": "限定的回答",
+              "observed": "未着手"
+            }
+          },
+          {
+            "severity": "error",
+            "code": "question_status_mismatch",
+            "path": "docs/research/question-register.json",
+            "message": "mainの質問状態が既存の質問記録と一致しません。提案中の状態を混ぜないでください。",
+            "detail": {
+              "question": "Q10-03",
+              "expected": "限定的回答",
+              "observed": "未着手"
+            }
+          },
+          {
+            "severity": "error",
+            "code": "question_status_mismatch",
+            "path": "docs/research/question-register.json",
+            "message": "mainの質問状態が既存の質問記録と一致しません。提案中の状態を混ぜないでください。",
+            "detail": {
+              "question": "Q10-04",
+              "expected": "限定的回答",
+              "observed": "未着手"
+            }
+          },
+          {
+            "severity": "error",
+            "code": "question_status_mismatch",
+            "path": "docs/research/question-register.json",
+            "message": "mainの質問状態が既存の質問記録と一致しません。提案中の状態を混ぜないでください。",
+            "detail": {
+              "question": "Q10-05",
+              "expected": "限定的回答",
+              "observed": "未着手"
+            }
+          },
+          {
+            "severity": "error",
+            "code": "progress_count_mismatch",
+            "path": "docs/research/progress.json",
+            "message": "管理台帳の件数が基礎記録と追加記録の合計に一致しません。",
+            "detail": {
+              "batch": "B05",
+              "field": "sources",
+              "declared": 0,
+              "observed": 14
+            }
+          },
+          {
+            "severity": "error",
+            "code": "progress_count_mismatch",
+            "path": "docs/research/progress.json",
+            "message": "管理台帳の件数が基礎記録と追加記録の合計に一致しません。",
+            "detail": {
+              "batch": "B05",
+              "field": "claims",
+              "declared": 0,
+              "observed": 34
+            }
+          },
+          {
+            "severity": "error",
+            "code": "progress_count_mismatch",
+            "path": "docs/research/progress.json",
+            "message": "管理台帳の件数が基礎記録と追加記録の合計に一致しません。",
+            "detail": {
+              "batch": "B05",
+              "field": "searches",
+              "declared": 0,
+              "observed": 28
+            }
+          },
+          {
+            "severity": "error",
+            "code": "progress_count_mismatch",
+            "path": "docs/research/progress.json",
+            "message": "管理台帳の件数が基礎記録と追加記録の合計に一致しません。",
+            "detail": {
+              "batch": "B05",
+              "field": "unresolved",
+              "declared": 0,
+              "observed": 14
+            }
+          }
+        ],
+        "unapproved_new_files": []
+      },
+      {
+        "case": "b05_plus_existing_scientific_record_changed",
+        "returncode": 1,
+        "summary": {
+          "errors": 12,
+          "warnings": 17,
+          "information": 5,
+          "json_files": 214,
+          "outline_questions": 150,
+          "record_definitions": 749,
+          "taxon_index_records": 241,
+          "reference_occurrences": 4345,
+          "archive_reference_occurrences": 42,
+          "relative_links": 247
+        },
+        "errors": [
+          {
+            "severity": "error",
+            "code": "count_mismatch",
+            "path": "research/batches/B05/project-state.json",
+            "message": "宣言件数がこの版の実記録件数と一致しません。",
+            "detail": {
+              "field": "figures",
+              "declared": 4,
+              "observed": 0
+            }
+          },
+          {
+            "severity": "error",
+            "code": "next_id_mismatch",
+            "path": "research/batches/B05/project-state.json",
+            "message": "次のIDが、この版までの最大番号の次ではありません。",
+            "detail": {
+              "prefix": "F",
+              "declared": "F-B05-005",
+              "expected": "F-B05-001"
+            }
+          },
+          {
+            "severity": "error",
+            "code": "question_status_mismatch",
+            "path": "docs/research/question-register.json",
+            "message": "mainの質問状態が既存の質問記録と一致しません。提案中の状態を混ぜないでください。",
+            "detail": {
+              "question": "Q10-01",
+              "expected": "限定的回答",
+              "observed": "未着手"
+            }
+          },
+          {
+            "severity": "error",
+            "code": "question_status_mismatch",
+            "path": "docs/research/question-register.json",
+            "message": "mainの質問状態が既存の質問記録と一致しません。提案中の状態を混ぜないでください。",
+            "detail": {
+              "question": "Q10-02",
+              "expected": "限定的回答",
+              "observed": "未着手"
+            }
+          },
+          {
+            "severity": "error",
+            "code": "question_status_mismatch",
+            "path": "docs/research/question-register.json",
+            "message": "mainの質問状態が既存の質問記録と一致しません。提案中の状態を混ぜないでください。",
+            "detail": {
+              "question": "Q10-03",
+              "expected": "限定的回答",
+              "observed": "未着手"
+            }
+          },
+          {
+            "severity": "error",
+            "code": "question_status_mismatch",
+            "path": "docs/research/question-register.json",
+            "message": "mainの質問状態が既存の質問記録と一致しません。提案中の状態を混ぜないでください。",
+            "detail": {
+              "question": "Q10-04",
+              "expected": "限定的回答",
+              "observed": "未着手"
+            }
+          },
+          {
+            "severity": "error",
+            "code": "question_status_mismatch",
+            "path": "docs/research/question-register.json",
+            "message": "mainの質問状態が既存の質問記録と一致しません。提案中の状態を混ぜないでください。",
+            "detail": {
+              "question": "Q10-05",
+              "expected": "限定的回答",
+              "observed": "未着手"
+            }
+          },
+          {
+            "severity": "error",
+            "code": "progress_count_mismatch",
+            "path": "docs/research/progress.json",
+            "message": "管理台帳の件数が基礎記録と追加記録の合計に一致しません。",
+            "detail": {
+              "batch": "B05",
+              "field": "sources",
+              "declared": 0,
+              "observed": 14
+            }
+          },
+          {
+            "severity": "error",
+            "code": "progress_count_mismatch",
+            "path": "docs/research/progress.json",
+            "message": "管理台帳の件数が基礎記録と追加記録の合計に一致しません。",
+            "detail": {
+              "batch": "B05",
+              "field": "claims",
+              "declared": 0,
+              "observed": 34
+            }
+          },
+          {
+            "severity": "error",
+            "code": "progress_count_mismatch",
+            "path": "docs/research/progress.json",
+            "message": "管理台帳の件数が基礎記録と追加記録の合計に一致しません。",
+            "detail": {
+              "batch": "B05",
+              "field": "searches",
+              "declared": 0,
+              "observed": 28
+            }
+          },
+          {
+            "severity": "error",
+            "code": "progress_count_mismatch",
+            "path": "docs/research/progress.json",
+            "message": "管理台帳の件数が基礎記録と追加記録の合計に一致しません。",
+            "detail": {
+              "batch": "B05",
+              "field": "unresolved",
+              "declared": 0,
+              "observed": 14
+            }
+          },
+          {
+            "severity": "error",
+            "code": "protected_file_changed",
+            "path": "research/batches/B03/claims.json",
+            "message": "変更を許可していない既存資料のSHAが変わっています。",
+            "detail": {
+              "baseline_sha256": "bcd64411c6c7c44ad2e83d2f171b373c21961043ae802ca7caec64d3880b1933",
+              "current_sha256": "4ae41925ef087ee60a5321c918291f590d03bf32c8774a5e74506bbe3198b275"
+            }
+          }
+        ],
+        "unapproved_new_files": []
+      }
+    ],
+    "scope_result": "新規追加範囲の許可は成功し、既存科学資料の変更は保護された。未マージ調査をmain管理台帳と比較する9エラーが別に残った。",
+    "b05_structure_observations": "figures.jsonの4件を件数・次番号検査が認識していない。科学的な数値誤りと断定しない。",
+    "recheck": {
+      "captured_at_utc": "2026-11-21T09:43:53.313961+00:00",
+      "files": {
+        "scripts/validate_research.py": {
+          "sha256": "e5ae2334838983da30a673d50392565135b326a8312a14ade0ee816bb6aab473",
+          "bytes": 56229
+        },
+        "tests/test_validate_research.py": {
+          "sha256": "2a8bbdc8d9a22e825ea39e011192dabc51b07236faf8b4117408da9741875b34",
+          "bytes": 21155
+        },
+        "docs/research/validation-policy.json": {
+          "sha256": "e979d96df23eb826ff787c9deaf1ae58542a992e62e1de85629a2a4e91445531",
+          "bytes": 12916
+        },
+        ".github/workflows/research-validation.yml": {
+          "sha256": "00f42d49b4ebe74f4640d8a119fe10fcfc689cbf7df42bf6145098697c737519",
+          "bytes": 1218
+        }
+      },
+      "cases": [
+        {
+          "case": "real_b05_corrected_structure_main_management_unchanged",
+          "returncode": 0,
+          "summary": {
+            "errors": 0,
+            "warnings": 17,
+            "information": 5,
+            "json_files": 217,
+            "outline_questions": 150,
+            "record_definitions": 753,
+            "taxon_index_records": 241,
+            "reference_occurrences": 4364,
+            "archive_reference_occurrences": 42,
+            "relative_links": 250
+          },
+          "errors": [],
+          "management": {
+            "checked": true,
+            "observed_main": "78bf621eb552798218d3da98fbc38748a27f6f5a",
+            "main_batches": [
+              "B00",
+              "B01",
+              "B02",
+              "B03"
+            ],
+            "verified_archive_supplements": [
+              "B00",
+              "B01"
+            ],
+            "question_rows": 150,
+            "batch_rows": 20,
+            "owned_question_count": 150,
+            "main_status_counts": {
+              "確認待ち": 3,
+              "回答あり": 12,
+              "限定的回答": 25,
+              "未着手": 110
+            },
+            "proposal_used_for_main_status": false,
+            "states_compared_to_structured_evidence": 40,
+            "limits": "mainの状態・件数・存在は記録した観測コミットのGit履歴と照合。既存の旧形式バッチはSHA確認済み原物で補助。作業木の提案はmainへ加算せず、別途構造を検査。原著の科学的正しさや観測後のGitHub状態は判定しません。"
+          }
+        },
+        {
+          "case": "unmerged_b05_main_question_prematurely_advanced",
+          "returncode": 1,
+          "summary": {
+            "errors": 3,
+            "warnings": 17,
+            "information": 5,
+            "json_files": 217,
+            "outline_questions": 150,
+            "record_definitions": 753,
+            "taxon_index_records": 241,
+            "reference_occurrences": 4364,
+            "archive_reference_occurrences": 42,
+            "relative_links": 250
+          },
+          "errors": [
+            {
+              "severity": "error",
+              "code": "question_status_mismatch",
+              "path": "docs/research/question-register.json",
+              "message": "mainに記録がない調査の状態を進めています。",
+              "detail": {
+                "question": "Q10-01",
+                "batch": "B05",
+                "observed": "限定的回答"
+              }
+            },
+            {
+              "severity": "error",
+              "code": "management_status_count",
+              "path": "docs/research/progress.json",
+              "message": "全体のmain質問状態件数が質問台帳と一致しません。",
+              "detail": {
+                "observed": {
+                  "確認待ち": 3,
+                  "回答あり": 12,
+                  "限定的回答": 26,
+                  "未着手": 109
+                },
+                "declared": {
+                  "確認待ち": 3,
+                  "回答あり": 12,
+                  "限定的回答": 25,
+                  "未着手": 110
+                }
+              }
+            },
+            {
+              "severity": "error",
+              "code": "management_status_count",
+              "path": "docs/research/progress.json",
+              "message": "調査単位の状態件数が質問台帳と一致しません。",
+              "detail": {
+                "batch": "B05",
+                "observed": {
+                  "限定的回答": 1,
+                  "未着手": 4
+                }
+              }
+            }
+          ],
+          "management": {
+            "checked": true,
+            "observed_main": "78bf621eb552798218d3da98fbc38748a27f6f5a",
+            "main_batches": [
+              "B00",
+              "B01",
+              "B02",
+              "B03"
+            ],
+            "verified_archive_supplements": [
+              "B00",
+              "B01"
+            ],
+            "question_rows": 150,
+            "batch_rows": 20,
+            "owned_question_count": 150,
+            "main_status_counts": {
+              "確認待ち": 3,
+              "回答あり": 12,
+              "限定的回答": 26,
+              "未着手": 109
+            },
+            "proposal_used_for_main_status": false,
+            "states_compared_to_structured_evidence": 40,
+            "limits": "mainの状態・件数・存在は記録した観測コミットのGit履歴と照合。既存の旧形式バッチはSHA確認済み原物で補助。作業木の提案はmainへ加算せず、別途構造を検査。原著の科学的正しさや観測後のGitHub状態は判定しません。"
+          }
+        },
+        {
+          "case": "unmerged_b05_main_count_prematurely_advanced",
+          "returncode": 1,
+          "summary": {
+            "errors": 1,
+            "warnings": 17,
+            "information": 5,
+            "json_files": 217,
+            "outline_questions": 150,
+            "record_definitions": 753,
+            "taxon_index_records": 241,
+            "reference_occurrences": 4364,
+            "archive_reference_occurrences": 42,
+            "relative_links": 250
+          },
+          "errors": [
+            {
+              "severity": "error",
+              "code": "progress_count_mismatch",
+              "path": "docs/research/progress.json",
+              "message": "管理台帳の件数が観測mainの基礎記録と追加記録の合計に一致しません。",
+              "detail": {
+                "batch": "B05",
+                "field": "sources",
+                "declared": 14,
+                "observed": 0
+              }
+            }
+          ],
+          "management": {
+            "checked": true,
+            "observed_main": "78bf621eb552798218d3da98fbc38748a27f6f5a",
+            "main_batches": [
+              "B00",
+              "B01",
+              "B02",
+              "B03"
+            ],
+            "verified_archive_supplements": [
+              "B00",
+              "B01"
+            ],
+            "question_rows": 150,
+            "batch_rows": 20,
+            "owned_question_count": 150,
+            "main_status_counts": {
+              "確認待ち": 3,
+              "回答あり": 12,
+              "限定的回答": 25,
+              "未着手": 110
+            },
+            "proposal_used_for_main_status": false,
+            "states_compared_to_structured_evidence": 40,
+            "limits": "mainの状態・件数・存在は記録した観測コミットのGit履歴と照合。既存の旧形式バッチはSHA確認済み原物で補助。作業木の提案はmainへ加算せず、別途構造を検査。原著の科学的正しさや観測後のGitHub状態は判定しません。"
+          }
+        },
+        {
+          "case": "existing_scientific_file_changed",
+          "returncode": 1,
+          "summary": {
+            "errors": 1,
+            "warnings": 17,
+            "information": 5,
+            "json_files": 217,
+            "outline_questions": 150,
+            "record_definitions": 753,
+            "taxon_index_records": 241,
+            "reference_occurrences": 4364,
+            "archive_reference_occurrences": 42,
+            "relative_links": 250
+          },
+          "errors": [
+            {
+              "severity": "error",
+              "code": "protected_file_changed",
+              "path": "research/batches/B03/claims.json",
+              "message": "変更を許可していない既存資料のSHAが変わっています。",
+              "detail": {
+                "baseline_sha256": "bcd64411c6c7c44ad2e83d2f171b373c21961043ae802ca7caec64d3880b1933",
+                "current_sha256": "4ae41925ef087ee60a5321c918291f590d03bf32c8774a5e74506bbe3198b275"
+              }
+            }
+          ],
+          "management": {
+            "checked": true,
+            "observed_main": "78bf621eb552798218d3da98fbc38748a27f6f5a",
+            "main_batches": [
+              "B00",
+              "B01",
+              "B02",
+              "B03"
+            ],
+            "verified_archive_supplements": [
+              "B00",
+              "B01"
+            ],
+            "question_rows": 150,
+            "batch_rows": 20,
+            "owned_question_count": 150,
+            "main_status_counts": {
+              "確認待ち": 3,
+              "回答あり": 12,
+              "限定的回答": 25,
+              "未着手": 110
+            },
+            "proposal_used_for_main_status": false,
+            "states_compared_to_structured_evidence": 40,
+            "limits": "mainの状態・件数・存在は記録した観測コミットのGit履歴と照合。既存の旧形式バッチはSHA確認済み原物で補助。作業木の提案はmainへ加算せず、別途構造を検査。原著の科学的正しさや観測後のGitHub状態は判定しません。"
+          }
+        }
+      ],
+      "b05_current_files": [
+        {
+          "path": "01-report.md",
+          "sha256": "8190a4bb2042aff50ab5e2590e02565c60ba66ce17e0d54b390e31db9bce30f3"
+        },
+        {
+          "path": "02-sources.md",
+          "sha256": "acf652e6b87634d01c994414c6202c4b56fe60cfb61c49d849f21306fb9645aa"
+        },
+        {
+          "path": "03-claims.md",
+          "sha256": "7e29dba3ac8b5a243fc6a0bad17d28d9a3843802057b9441213d608cccbca1bb"
+        },
+        {
+          "path": "04-search-log.md",
+          "sha256": "b4a6099b3cb2a6c03d89f13644739cb8396241ba211401c35fdba84f91cf3e58"
+        },
+        {
+          "path": "05-comparisons.md",
+          "sha256": "b5aad55df118d054e92d0325dc758c34596ba48ee92c5de3ff825435bc10ae29"
+        },
+        {
+          "path": "06-unresolved.md",
+          "sha256": "08d836fa900a829cf158b53ea8dc160dca17c4e556b51f38f81d7f0d736f24c8"
+        },
+        {
+          "path": "07-figures.md",
+          "sha256": "736c080cf66378b3120002688a519e13be4a6dcd4c3e9d039628e68cdeaa75ec"
+        },
+        {
+          "path": "08-handoff.md",
+          "sha256": "a002c92449ee6df2a580045ad47bad6f599f5b711283f5ac5cd7220b4060a577"
+        },
+        {
+          "path": "09-verification.md",
+          "sha256": "57c793b83db63c4fe255aa8e40bbd4ea27df5412c3ef75613d528586d3c2e63e"
+        },
+        {
+          "path": "README.md",
+          "sha256": "48ff5a8c7767539c7a7d79a47de42f0e98722b8e9a0bf5e8fd9d2b84e0875e15"
+        },
+        {
+          "path": "claims.json",
+          "sha256": "2456e29b4dec2666fce5b59abf57002bd84bdf22899adb8756377a9ff6bd15a4"
+        },
+        {
+          "path": "data/README.md",
+          "sha256": "f4114daf15ae11463ed5a5e156af939b031d7e4e5b73862557575444bf9cff0e"
+        },
+        {
+          "path": "data/anderson-2016-sample-counts.json",
+          "sha256": "f7672105bb80208543ee0c7fb29a4bec26feff701e52fc3d3d3d19f368242c35"
+        },
+        {
+          "path": "data/calculations.json",
+          "sha256": "1e82c420445395a377d930b432062e942300b37da2dc22f40576ed1f1fd4ab4f"
+        },
+        {
+          "path": "data/performance.json",
+          "sha256": "9dcfc3159209497f65efd7128ffd1bbebdbee37f7baf519222722d2dfc98b055"
+        },
+        {
+          "path": "drafts/v0.1/01-report.md",
+          "sha256": "8190a4bb2042aff50ab5e2590e02565c60ba66ce17e0d54b390e31db9bce30f3"
+        },
+        {
+          "path": "drafts/v0.1/02-sources.md",
+          "sha256": "acf652e6b87634d01c994414c6202c4b56fe60cfb61c49d849f21306fb9645aa"
+        },
+        {
+          "path": "drafts/v0.1/03-claims.md",
+          "sha256": "7e29dba3ac8b5a243fc6a0bad17d28d9a3843802057b9441213d608cccbca1bb"
+        },
+        {
+          "path": "drafts/v0.1/04-search-log.md",
+          "sha256": "b4a6099b3cb2a6c03d89f13644739cb8396241ba211401c35fdba84f91cf3e58"
+        },
+        {
+          "path": "drafts/v0.1/05-comparisons.md",
+          "sha256": "b5aad55df118d054e92d0325dc758c34596ba48ee92c5de3ff825435bc10ae29"
+        },
+        {
+          "path": "drafts/v0.1/06-unresolved.md",
+          "sha256": "08d836fa900a829cf158b53ea8dc160dca17c4e556b51f38f81d7f0d736f24c8"
+        },
+        {
+          "path": "drafts/v0.1/07-figures.md",
+          "sha256": "736c080cf66378b3120002688a519e13be4a6dcd4c3e9d039628e68cdeaa75ec"
+        },
+        {
+          "path": "drafts/v0.1/08-handoff.md",
+          "sha256": "a002c92449ee6df2a580045ad47bad6f599f5b711283f5ac5cd7220b4060a577"
+        },
+        {
+          "path": "drafts/v0.1/09-verification.md",
+          "sha256": "57c793b83db63c4fe255aa8e40bbd4ea27df5412c3ef75613d528586d3c2e63e"
+        },
+        {
+          "path": "drafts/v0.1/README.md",
+          "sha256": "48ff5a8c7767539c7a7d79a47de42f0e98722b8e9a0bf5e8fd9d2b84e0875e15"
+        },
+        {
+          "path": "drafts/v0.1/claims.json",
+          "sha256": "2456e29b4dec2666fce5b59abf57002bd84bdf22899adb8756377a9ff6bd15a4"
+        },
+        {
+          "path": "drafts/v0.1/figures.json",
+          "sha256": "524749750db6792e3fd80df5216ff3900825e44512d67ca7ae0e46b0cf8d7ba3"
+        },
+        {
+          "path": "drafts/v0.1/project-state.json",
+          "sha256": "3632b15017f3878dd70fea964666c29813204fcdc76e24a85d7e7b05c53b1d4e"
+        },
+        {
+          "path": "drafts/v0.1/questions.json",
+          "sha256": "b530b216669e1b612f713a0e624fc527dcb670b2e14b6a0c1210e80cfd81a15a"
+        },
+        {
+          "path": "drafts/v0.1/search-log.json",
+          "sha256": "5f947110f4ab363d43db3fe467f391ca28f38bc33353d5e67b5ce4386211f7f3"
+        },
+        {
+          "path": "drafts/v0.1/sources.json",
+          "sha256": "a040dbe302542a93376ea59ea1fd597c6f3fc50068f81ce75bba4c8db32d25fe"
+        },
+        {
+          "path": "drafts/v0.1/unresolved.json",
+          "sha256": "8b07de1c393e6a7cf3840be2a90fc4cd42289062bd1db1079f939a603e837207"
+        },
+        {
+          "path": "drafts/v0.1-manifest.json",
+          "sha256": "90884b6525e3766627a812bfcac237ce87f8d3e0e42eecd525e226cf8c1701eb"
+        },
+        {
+          "path": "figure-designs.json",
+          "sha256": "524749750db6792e3fd80df5216ff3900825e44512d67ca7ae0e46b0cf8d7ba3"
+        },
+        {
+          "path": "project-state.json",
+          "sha256": "3632b15017f3878dd70fea964666c29813204fcdc76e24a85d7e7b05c53b1d4e"
+        },
+        {
+          "path": "questions.json",
+          "sha256": "b530b216669e1b612f713a0e624fc527dcb670b2e14b6a0c1210e80cfd81a15a"
+        },
+        {
+          "path": "reviews/revision-log.md",
+          "sha256": "a88a76cf058b02c30c6fb74ed10bc51bb5d82a974cf173bd7284130736c0da55"
+        },
+        {
+          "path": "search-log.json",
+          "sha256": "5f947110f4ab363d43db3fe467f391ca28f38bc33353d5e67b5ce4386211f7f3"
+        },
+        {
+          "path": "sources.json",
+          "sha256": "a040dbe302542a93376ea59ea1fd597c6f3fc50068f81ce75bba4c8db32d25fe"
+        },
+        {
+          "path": "unresolved.json",
+          "sha256": "8b07de1c393e6a7cf3840be2a90fc4cd42289062bd1db1079f939a603e837207"
+        }
+      ],
+      "unit_tests": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "test_archive_id_style_can_be_declared_without_renumbering_original (test_validate_research.ValidationTests.test_archive_id_style_can_be_declared_without_renumbering_original) ... ok\ntest_archive_manifest_change_cannot_hide_modified_record (test_validate_research.ValidationTests.test_archive_manifest_change_cannot_hide_modified_record) ... ok\ntest_broken_relative_link_and_current_legacy_url_are_rejected (test_validate_research.ValidationTests.test_broken_relative_link_and_current_legacy_url_are_rejected) ... ok\ntest_claim_reference_fields_reject_missing_or_malformed_values (test_validate_research.ValidationTests.test_claim_reference_fields_reject_missing_or_malformed_values) ... ok\ntest_current_id_reuse_in_followup_is_rejected (test_validate_research.ValidationTests.test_current_id_reuse_in_followup_is_rejected) ... ok\ntest_declared_count_and_next_id_are_checked_against_records (test_validate_research.ValidationTests.test_declared_count_and_next_id_are_checked_against_records) ... ok\ntest_duplicate_json_key_is_rejected_instead_of_silently_overwritten (test_validate_research.ValidationTests.test_duplicate_json_key_is_rejected_instead_of_silently_overwritten) ... ok\ntest_every_accepted_question_alias_checks_batch_ownership (test_validate_research.ValidationTests.test_every_accepted_question_alias_checks_batch_ownership) ... ok\ntest_future_namespace_and_frozen_copy_do_not_create_current_duplicates (test_validate_research.ValidationTests.test_future_namespace_and_frozen_copy_do_not_create_current_duplicates) ... ok\ntest_historical_url_occurrences_are_counted_even_on_the_same_line (test_validate_research.ValidationTests.test_historical_url_occurrences_are_counted_even_on_the_same_line) ... ok\ntest_incomplete_questions_cannot_be_marked_research_complete (test_validate_research.ValidationTests.test_incomplete_questions_cannot_be_marked_research_complete) ... ok\ntest_legacy_question_alias_is_not_accepted_in_new_records (test_validate_research.ValidationTests.test_legacy_question_alias_is_not_accepted_in_new_records) ... ok\ntest_main_observation_is_required_consistent_and_available (test_validate_research.ValidationTests.test_main_observation_is_required_consistent_and_available) ... ok\ntest_management_registry_cannot_double_count_a_question (test_validate_research.ValidationTests.test_management_registry_cannot_double_count_a_question) ... ok\ntest_manifest_cannot_mask_an_evidence_change (test_validate_research.ValidationTests.test_manifest_cannot_mask_an_evidence_change) ... ok\ntest_metadata_permission_does_not_allow_scientific_state_changes (test_validate_research.ValidationTests.test_metadata_permission_does_not_allow_scientific_state_changes) ... ok\ntest_missing_id_in_verified_archive_is_an_error (test_validate_research.ValidationTests.test_missing_id_in_verified_archive_is_an_error) ... ok\ntest_missing_reference_is_rejected (test_validate_research.ValidationTests.test_missing_reference_is_rejected) ... ok\ntest_modified_archived_record_is_not_trusted (test_validate_research.ValidationTests.test_modified_archived_record_is_not_trusted) ... ok\ntest_proposal_does_not_change_main_question_status (test_validate_research.ValidationTests.test_proposal_does_not_change_main_question_status) ... ok\ntest_proposed_batch_and_followup_do_not_change_observed_main (test_validate_research.ValidationTests.test_proposed_batch_and_followup_do_not_change_observed_main) ... ok\ntest_proposed_records_cannot_advance_main_state_counts_or_paths (test_validate_research.ValidationTests.test_proposed_records_cannot_advance_main_state_counts_or_paths) ... ok\ntest_question_outside_registered_outline_is_rejected (test_validate_research.ValidationTests.test_question_outside_registered_outline_is_rejected) ... ok\ntest_reviewed_markdown_hash_detects_later_unintended_changes (test_validate_research.ValidationTests.test_reviewed_markdown_hash_detects_later_unintended_changes) ... ok\ntest_unapproved_change_to_existing_evidence_is_rejected (test_validate_research.ValidationTests.test_unapproved_change_to_existing_evidence_is_rejected) ... ok\ntest_unrecognized_followup_shape_is_an_error (test_validate_research.ValidationTests.test_unrecognized_followup_shape_is_an_error) ... ok\ntest_verified_archive_resolves_reference_without_becoming_current_record (test_validate_research.ValidationTests.test_verified_archive_resolves_reference_without_becoming_current_record) ... ok\n\n----------------------------------------------------------------------\nRan 27 tests in 2.289s\n\nOK\n"
+      }
+    }
+  },
+  "archive_followup_integration_recheck": {
+    "checked_at": "2026-11-21T09:46:49.187459+00:00",
+    "files": {
+      "scripts/validate_research.py": "f3f46f86128cec8a981fdaba59bb8028a27a6c9db2a247093cf963f95943caf6",
+      "tests/test_validate_research.py": "f0c2090639d2ac98e1c8414a6a2856826b8d50cf5df5a56b3ffe401d1269b16a",
+      "docs/research/validation-policy.json": "e979d96df23eb826ff787c9deaf1ae58542a992e62e1de85629a2a4e91445531",
+      ".github/workflows/research-validation.yml": "00f42d49b4ebe74f4640d8a119fe10fcfc689cbf7df42bf6145098697c737519"
+    },
+    "cases": [
+      {
+        "case": "b05_b00_followup_with_frozen_copy",
+        "exit": 0,
+        "summary": {
+          "errors": 0,
+          "warnings": 20,
+          "information": 5,
+          "json_files": 220,
+          "outline_questions": 150,
+          "record_definitions": 754,
+          "taxon_index_records": 241,
+          "reference_occurrences": 4383,
+          "archive_reference_occurrences": 47,
+          "relative_links": 256
+        },
+        "b00": {
+          "coverage": "legacy_schema_with_verified_archive",
+          "baseline_counts": {},
+          "followups": [
+            {
+              "path": "research/batches/B00/followups/2026-11-21-feeding/records.json",
+              "new_records": {
+                "S": 0,
+                "C": 0,
+                "L": 1
+              },
+              "issue_updates": 1,
+              "closed_issue_ids": []
+            }
+          ],
+          "effective_counts": {
+            "S": 293,
+            "C": 522,
+            "L": 29
+          },
+          "next_ids": {
+            "S": "S-B00-294",
+            "C": "C-B00-523",
+            "L": "L-B00-030"
+          },
+          "archived_catalog_counts": {
+            "S": 293,
+            "C": 522,
+            "Q": 10,
+            "L": 28,
+            "U": 19
+          },
+          "effective_count_scope": "認識した現行台帳・追補の種類を集計。直下の基礎台帳が欠ける種類はSHA確認済み元台帳の件数を足す。元台帳自体を現行の新規IDとして再登録しない。",
+          "research_completion_inferred": false
+        },
+        "errors": []
+      },
+      {
+        "case": "reissue_original_archive_id",
+        "exit": 1,
+        "summary": {
+          "errors": 1,
+          "warnings": 20,
+          "information": 5,
+          "json_files": 220,
+          "outline_questions": 150,
+          "record_definitions": 755,
+          "taxon_index_records": 241,
+          "reference_occurrences": 4385,
+          "archive_reference_occurrences": 49,
+          "relative_links": 256
+        },
+        "b00": {
+          "coverage": "legacy_schema_with_verified_archive",
+          "baseline_counts": {},
+          "followups": [
+            {
+              "path": "research/batches/B00/followups/2026-11-21-feeding/records.json",
+              "new_records": {
+                "S": 1,
+                "C": 0,
+                "L": 1
+              },
+              "issue_updates": 1,
+              "closed_issue_ids": []
+            }
+          ],
+          "effective_counts": {
+            "S": 294,
+            "C": 522,
+            "L": 29
+          },
+          "next_ids": {
+            "S": "S-B00-294",
+            "C": "C-B00-523",
+            "L": "L-B00-030"
+          },
+          "archived_catalog_counts": {
+            "S": 293,
+            "C": 522,
+            "Q": 10,
+            "L": 28,
+            "U": 19
+          },
+          "effective_count_scope": "認識した現行台帳・追補の種類を集計。直下の基礎台帳が欠ける種類はSHA確認済み元台帳の件数を足す。元台帳自体を現行の新規IDとして再登録しない。",
+          "research_completion_inferred": false
+        },
+        "errors": [
+          {
+            "severity": "error",
+            "code": "duplicate_id",
+            "path": "research/batches/B00/followups/2026-11-21-feeding/records.json",
+            "message": "SHA確認済みの元台帳にあるIDを新規発行しています。",
+            "detail": {
+              "id": "S-B00-001",
+              "first": {
+                "path": "research/archives/B00-original/original/sources.json",
+                "field": "source_id",
+                "index": 0,
+                "batch": "B00"
+              },
+              "second": {
+                "path": "research/batches/B00/followups/2026-11-21-feeding/records.json",
+                "index": 0,
+                "section": "new_sources"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "tests": {
+      "returncode": 0,
+      "output": "test_archive_id_style_can_be_declared_without_renumbering_original (test_validate_research.ValidationTests.test_archive_id_style_can_be_declared_without_renumbering_original) ... ok\ntest_archive_manifest_change_cannot_hide_modified_record (test_validate_research.ValidationTests.test_archive_manifest_change_cannot_hide_modified_record) ... ok\ntest_broken_relative_link_and_current_legacy_url_are_rejected (test_validate_research.ValidationTests.test_broken_relative_link_and_current_legacy_url_are_rejected) ... ok\ntest_claim_reference_fields_reject_missing_or_malformed_values (test_validate_research.ValidationTests.test_claim_reference_fields_reject_missing_or_malformed_values) ... ok\ntest_current_id_reuse_in_followup_is_rejected (test_validate_research.ValidationTests.test_current_id_reuse_in_followup_is_rejected) ... ok\ntest_declared_count_and_next_id_are_checked_against_records (test_validate_research.ValidationTests.test_declared_count_and_next_id_are_checked_against_records) ... ok\ntest_duplicate_json_key_is_rejected_instead_of_silently_overwritten (test_validate_research.ValidationTests.test_duplicate_json_key_is_rejected_instead_of_silently_overwritten) ... ok\ntest_every_accepted_question_alias_checks_batch_ownership (test_validate_research.ValidationTests.test_every_accepted_question_alias_checks_batch_ownership) ... ok\ntest_followup_uses_archived_base_count_and_cannot_reissue_archived_id (test_validate_research.ValidationTests.test_followup_uses_archived_base_count_and_cannot_reissue_archived_id) ... ok\ntest_frozen_followup_is_not_counted_in_worktree_or_observed_main (test_validate_research.ValidationTests.test_frozen_followup_is_not_counted_in_worktree_or_observed_main) ... ok\ntest_future_namespace_and_frozen_copy_do_not_create_current_duplicates (test_validate_research.ValidationTests.test_future_namespace_and_frozen_copy_do_not_create_current_duplicates) ... ok\ntest_historical_url_occurrences_are_counted_even_on_the_same_line (test_validate_research.ValidationTests.test_historical_url_occurrences_are_counted_even_on_the_same_line) ... ok\ntest_incomplete_questions_cannot_be_marked_research_complete (test_validate_research.ValidationTests.test_incomplete_questions_cannot_be_marked_research_complete) ... ok\ntest_legacy_question_alias_is_not_accepted_in_new_records (test_validate_research.ValidationTests.test_legacy_question_alias_is_not_accepted_in_new_records) ... ok\ntest_main_observation_is_required_consistent_and_available (test_validate_research.ValidationTests.test_main_observation_is_required_consistent_and_available) ... ok\ntest_management_registry_cannot_double_count_a_question (test_validate_research.ValidationTests.test_management_registry_cannot_double_count_a_question) ... ok\ntest_manifest_cannot_mask_an_evidence_change (test_validate_research.ValidationTests.test_manifest_cannot_mask_an_evidence_change) ... ok\ntest_metadata_permission_does_not_allow_scientific_state_changes (test_validate_research.ValidationTests.test_metadata_permission_does_not_allow_scientific_state_changes) ... ok\ntest_missing_id_in_verified_archive_is_an_error (test_validate_research.ValidationTests.test_missing_id_in_verified_archive_is_an_error) ... ok\ntest_missing_reference_is_rejected (test_validate_research.ValidationTests.test_missing_reference_is_rejected) ... ok\ntest_modified_archived_record_is_not_trusted (test_validate_research.ValidationTests.test_modified_archived_record_is_not_trusted) ... ok\ntest_observed_legacy_main_counts_combine_verified_archive_and_merged_followup (test_validate_research.ValidationTests.test_observed_legacy_main_counts_combine_verified_archive_and_merged_followup) ... ok\ntest_proposal_does_not_change_main_question_status (test_validate_research.ValidationTests.test_proposal_does_not_change_main_question_status) ... ok\ntest_proposed_batch_and_followup_do_not_change_observed_main (test_validate_research.ValidationTests.test_proposed_batch_and_followup_do_not_change_observed_main) ... ok\ntest_proposed_records_cannot_advance_main_state_counts_or_paths (test_validate_research.ValidationTests.test_proposed_records_cannot_advance_main_state_counts_or_paths) ... ok\ntest_question_outside_registered_outline_is_rejected (test_validate_research.ValidationTests.test_question_outside_registered_outline_is_rejected) ... ok\ntest_reviewed_markdown_hash_detects_later_unintended_changes (test_validate_research.ValidationTests.test_reviewed_markdown_hash_detects_later_unintended_changes) ... ok\ntest_unapproved_change_to_existing_evidence_is_rejected (test_validate_research.ValidationTests.test_unapproved_change_to_existing_evidence_is_rejected) ... ok\ntest_unrecognized_followup_shape_is_an_error (test_validate_research.ValidationTests.test_unrecognized_followup_shape_is_an_error) ... ok\ntest_verified_archive_resolves_reference_without_becoming_current_record (test_validate_research.ValidationTests.test_verified_archive_resolves_reference_without_becoming_current_record) ... ok\n\n----------------------------------------------------------------------\nRan 30 tests in 3.019s\n\nOK\n"
+    }
+  }
+}

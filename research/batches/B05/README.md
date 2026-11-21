@@ -2,7 +2,7 @@
 
 対象はCH10・Q10-01〜Q10-05。正本は[調査単位](../../../docs/research/02-research-batches.md)と[目次](../../../docs/research/01-book-outline.md)。正規リポジトリは https://github.com/chameleonjp-lab/chameleon_library 。
 
-**初稿。全5問は限定的回答で、研究・書籍本文とも未完了。** 本の仮情報締切は2026年11月20日。調査実施日は翌21日。
+**修正版0.2。全5問は限定的回答で、研究・書籍本文とも未完了。** 本の仮情報締切は2026年11月20日。調査実施日は翌21日。
 
 | 内容 | 入口 |
 |---|---|
@@ -13,3 +13,9 @@
 | 図表と再確認 | [図表設計](07-figures.md)・[検証](09-verification.md) |
 
 同名JSONが機械処理用の台帳。初稿はdrafts/v0.1へ固定し、以後の指摘・修正・再確認をreviewsへ保存する。原著PDFや検索結果の全文は公開成果へ複製しない。
+
+## 修正後の確認
+
+14資料・34重要主張・29検索記録・14未解決票・4図表案を保存した。別のAI担当が34主張を原著の読めた範囲まで照合し、3件の指摘を修正して再確認した。詳細は[独立検証](reviews/independent-review.md)と[各主張の確認範囲](reviews/claim-review-coverage.json)へ残す。人間の学術査読や全資料の全文確認ではない。
+
+[条件付き数値表](data/README.md)と、既存U-B00-009を閉じずに読めた範囲を増やした[B00追補](../B00/followups/2026-11-21-feeding/README.md)も収録する。初稿のGitHubコミットは[0025e24](https://github.com/chameleonjp-lab/chameleon_library/commit/0025e248fe936e35269019ed968e1040f2c4f386)で、ローカル初稿e05fcd6と同一のファイル内容を確認した。

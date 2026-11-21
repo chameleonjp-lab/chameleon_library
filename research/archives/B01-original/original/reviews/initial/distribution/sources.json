@@ -1,0 +1,974 @@
+{
+  "metadata": {
+    "project": "odoleon B01 CH04",
+    "book_cutoff": "2026-11-20 JST",
+    "checked_date": "2026-11-20",
+    "taxonomy": "B00: 241 species / 12 genera; T0001–T0241 immutable",
+    "scope": "選択した実証例の資料台帳。全241種の自然分布、全移入地点を網羅した調査ではない。",
+    "local_ids": "DIは統合時にrootが恒久S番号へ対応させる。"
+  },
+  "sources": [
+    {
+      "source_id": "DI001",
+      "authors": [
+        "Tolley, Krystal A.",
+        "Townsend, Ted M.",
+        "Vences, Miguel"
+      ],
+      "year": 2013,
+      "title": "Large-scale phylogeny of chameleons suggests African origins and Eocene diversification",
+      "publication": "Proceedings of the Royal Society B 280(1759):20130184",
+      "doi": "10.1098/rspb.2013.0184",
+      "urls": [
+        "https://doi.org/10.1098/rspb.2013.0184",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3619509/"
+      ],
+      "locator": "Abstract、Results: Biogeography and dating、Discussionのアフリカ起源・Madagascar・Socotraの段落。B00は§1–4の該当節も確認。",
+      "access_level": "一部",
+      "verified_scope": "本担当は検索サービスが返す原論文の該当段落を確認。174分類単位6遺伝子と25分類単位13遺伝子、祖先地域推定、Socotraで両仮説を排除できない議論を確認。",
+      "limitations": "本担当のPMC直接openは確認画面となった。補足全標本は未照合。174を現在の種数または全解析の個体数にしない。節の読了はB00と本担当で区別。",
+      "adoption_reason": "2002年の起源地推定との比較、推定値と移動時点の区別、Socotraの留保。",
+      "web_refs": [
+        "turn505614068search0",
+        "turn505614068search6",
+        "turn920817542view0"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [
+        "S-B00-011",
+        "S-B00-012"
+      ],
+      "taxon_ids": [],
+      "dependency": "既存配列を含む。S-B00-012は同一研究のDryadデータ。Giles & Arbuckle 2022は樹を再利用するため独立の系統樹検証と数えない。",
+      "source_type": "一次研究"
+    },
+    {
+      "source_id": "DI002",
+      "authors": [
+        "Raxworthy, Christopher J.",
+        "Forstner, Michael R. J.",
+        "Nussbaum, Ronald A."
+      ],
+      "year": 2002,
+      "title": "Chameleon radiation by oceanic dispersal",
+      "publication": "Nature 415(6873):784–787",
+      "doi": "10.1038/415784a",
+      "urls": [
+        "https://www.nature.com/articles/415784a",
+        "https://hdl.handle.net/2027.42/62614",
+        "https://lukejharmon.github.io/herpclass/assets/papers/415784a.pdf"
+      ],
+      "locator": "pp.784–787、系統の比較と生物地理の説明（特にp.784の対象・p.786の分散議論）。",
+      "access_level": "全文の該当箇所",
+      "verified_scope": "公開PDFを取得し、52分類単位、形態・行動とミトコンドリアND4を併用する当時の解析、および単純なゴンドワナ分裂と異なる系統配置を読んだ。",
+      "limitations": "当時の分類・標本抽出・系統推定に依存する。現行のアフリカ起源を支持した論文として引用しない。古い科の扱いも現行分類へ転用しない。",
+      "adoption_reason": "分散説の成立と、後年の移動方向の変更を対比する。",
+      "web_refs": [
+        "turn264136097view3",
+        "turn153393775search4",
+        "turn382110198search26"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [],
+      "taxon_ids": [],
+      "dependency": "後続研究がこのND4配列を再利用する部分がある。別URLは同一論文。",
+      "source_type": "一次研究"
+    },
+    {
+      "source_id": "DI003",
+      "authors": [
+        "Townsend, Ted M.",
+        "Tolley, Krystal A.",
+        "Glaw, Frank",
+        "Böhme, Wolfgang",
+        "Vences, Miguel"
+      ],
+      "year": 2011,
+      "title": "Eastward from Africa: palaeocurrent-mediated chameleon dispersal to the Seychelles islands",
+      "publication": "Biology Letters 7(2):225–228; online 2010-09-08",
+      "doi": "10.1098/rsbl.2010.0701",
+      "urls": [
+        "https://doi.org/10.1098/rsbl.2010.0701",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3061160/",
+        "https://pubmed.ncbi.nlm.nih.gov/20826471/"
+      ],
+      "locator": "Abstract、Introductionの分布・系統的位置の説明。",
+      "access_level": "一部",
+      "verified_scope": "原論文の公開要旨と検索で返された導入部を確認。SeychellesのtigrisがアフリカのRieppeleonに近いこと、海流の過去の向きとの整合性を支持する結論。",
+      "limitations": "本文全体・補足の標本数・全較正条件は未読。漂流の実測や上陸地点の特定ではない。要旨から精密な渡海年月を作らない。",
+      "adoption_reason": "Seychellesの固有種の古い自然分散と現代移入を分ける。",
+      "web_refs": [
+        "turn505614068search1",
+        "turn170809963search1",
+        "turn534200822search23"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [],
+      "taxon_ids": [
+        "T0001"
+      ],
+      "dependency": "既存配列を含む系統研究。Tolley2013と共有配列の全内訳は未照合。",
+      "source_type": "一次研究"
+    },
+    {
+      "source_id": "DI004",
+      "authors": [
+        "Paulo, Octávio S.",
+        "Pinto, Isabel",
+        "Bruford, Michael W.",
+        "Jordan, William C.",
+        "Nichols, Richard A."
+      ],
+      "year": 2002,
+      "title": "The double origin of Iberian peninsular chameleons",
+      "publication": "Biological Journal of the Linnean Society 75(1):1–7",
+      "doi": "10.1046/j.1095-8312.2002.00002.x",
+      "urls": [
+        "https://doi.org/10.1046/j.1095-8312.2002.00002.x",
+        "https://fenix.ciencias.ulisboa.pt/downloadFile/2814887206062932/Paulo%20et%20al._2002_Biological%20Journal%20of%20the%20Linnean%20Society.pdf",
+        "https://orca.cardiff.ac.uk/id/eprint/63911/"
+      ],
+      "locator": "pp.1–3の対象・方法、pp.5–6 Discussion。特にp.6の三つの起源仮説と未採集地域。",
+      "access_level": "全文の該当箇所",
+      "verified_scope": "イベリア17、北アフリカ20個体の16S比較。二つの由来を支持するが、最近の自然移入／先史・歴史時代の人為移入／最近の人為移入を遺伝資料だけで区別できないと明記。",
+      "limitations": "標本密度は不均一でRabat–Tangier等が未採集。性・成長段階の全内訳未整理。移入年代・経路の確定ではない。",
+      "adoption_reason": "欧州を一括して自然／移入に塗り分けない根拠。",
+      "web_refs": [
+        "turn657204842view1",
+        "turn815581401search17"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [],
+      "taxon_ids": [
+        "T0104"
+      ],
+      "dependency": "本論文内で既存知見を参照するが、ここでは独自の37個体の比較と著者の留保を採用。",
+      "source_type": "一次研究"
+    },
+    {
+      "source_id": "DI005",
+      "authors": [
+        "Dimaki, Maria",
+        "Hundsdörfer, Anna K.",
+        "Fritz, Uwe"
+      ],
+      "year": 2008,
+      "title": "Eastern Mediterranean chameleons (Chamaeleo chamaeleon, Ch. africanus) are distinct",
+      "publication": "Amphibia-Reptilia 29:535–540",
+      "doi": "10.1163/156853808786230415",
+      "urls": [
+        "https://doi.org/10.1163/156853808786230415",
+        "https://www.senckenberg.de/wp-content/uploads/2019/08/dimaki_2008_chamaeleon.pdf"
+      ],
+      "locator": "pp.535–536、AbstractとMaterial and methods。",
+      "access_level": "一部",
+      "verified_scope": "公開PDFの冒頭2頁を確認。新規africanus3、chamaeleon11、既存を合わせafricanus5/chamaeleon49。エジプト試料を加えギリシャ集団のNile Delta由来を推論。",
+      "limitations": "追加エジプト試料はAssuanで、デルタの多数地点を直接網羅した研究ではない。後半・全補足未読。人為移入時期は未確定。",
+      "adoption_reason": "ギリシャafricanusとchamaeleonを別の履歴として扱う。",
+      "web_refs": [
+        "turn657204842view0",
+        "turn534200822search14"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [],
+      "taxon_ids": [
+        "T0099",
+        "T0104"
+      ],
+      "dependency": "Kosuch et al.1999等の既存配列を再利用。既存研究との独立した反復数を増やさない。",
+      "source_type": "一次研究"
+    },
+    {
+      "source_id": "DI006",
+      "authors": [
+        "Basso, Roberto",
+        "Vannuccini, Maria Luisa",
+        "Nerva, Luca",
+        "Mazza, Giuseppe",
+        "Seno, Matteo",
+        "Mori, Emiliano"
+      ],
+      "year": 2019,
+      "title": "Multiple origins of the common chameleon in southern Italy",
+      "publication": "Herpetozoa 32:11–19; 2019-05-13",
+      "doi": "10.3897/herpetozoa.32.e35611",
+      "urls": [
+        "https://herpetozoa.pensoft.net/article/35611/",
+        "https://www.zobodat.at/pdf/HER_32_0011-0019.pdf",
+        "https://zenodo.org/records/3066534"
+      ],
+      "locator": "pp.12–15、Materials and methods、Results、Discussion、Conclusion。",
+      "access_level": "全文の該当箇所",
+      "verified_scope": "Zobodat公開PDFを取得。Salentoの1951–2017年の博物館標本18を方法で記述し、約380bpの16Sと既存34配列を比較。北アフリカと中東の複数由来、および繁殖雌・卵・幼体の記録を報告。",
+      "limitations": "方法18に対し本文の群別数5+2+10=17で一致しないため比率の再計算をしない。古い年代には聞き取りもあり、17世紀導入を確定しない。附録全標本の照合は未実施。",
+      "adoption_reason": "Salentoの地域内でも複数回の人為移動を扱う実例。",
+      "web_refs": [
+        "turn647498879search0",
+        "turn647498879search4",
+        "turn647498879search25",
+        "turn748027661view0"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [],
+      "taxon_ids": [
+        "T0104"
+      ],
+      "dependency": "Andreone et al.2016等の既存34配列と比較。全部が新規個体ではない。2016と2019を完全独立と数えない。",
+      "source_type": "一次研究"
+    },
+    {
+      "source_id": "DI007",
+      "authors": [
+        "Hawaiʻi Invasive Species Council"
+      ],
+      "year": null,
+      "title": "Jackson’s Chameleon",
+      "publication": "State of Hawaiʻi, Department of Land and Natural Resources; 動的公式ページ",
+      "doi": null,
+      "urls": [
+        "https://dlnr.hawaii.gov/hisc/info/invasive-species-profiles/jacksons-chameleon/"
+      ],
+      "locator": "Distribution項、1972年の導入およびHawaiʻi/Maui/OʻahuとKauaʻi/Lānaʻiの区別。",
+      "access_level": "全文の該当箇所",
+      "verified_scope": "2026-11-20確認時点の島別公式説明を読んだ。",
+      "limitations": "原調査の年・全調査努力は表示されない。1972年の詳細経路は当時の原記録を未照合。Molokaʻi等の記載なしを不在に置き換えない。",
+      "adoption_reason": "公式の移入・定着区分として限定採用。",
+      "web_refs": [
+        "turn622999066view2"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [],
+      "taxon_ids": [
+        "T0218"
+      ],
+      "dependency": "行政の編集資料。1972年の歴史記述と現在の管理判断を一つの独立実験とは数えない。",
+      "source_type": "公的機関による分布・管理情報"
+    },
+    {
+      "source_id": "DI008",
+      "authors": [
+        "Maddox, M.",
+        "Beloyan, K.",
+        "Claunch, N. M.",
+        "Johnson, S. A."
+      ],
+      "year": 2022,
+      "title": "Florida’s Nonnative Herpetofauna: Veiled Chameleon (Chamaeleo calyptratus), Oustalet’s Chameleon (Furcifer oustaleti), and Panther Chameleon (Furcifer pardalis)",
+      "publication": "EDIS 2022(6), WEC456/UW501; published 2022-12-14; reviewed 2025-12-15",
+      "doi": "10.32473/edis-uw501-2022",
+      "urls": [
+        "https://ask.ifas.ufl.edu/publication/UW501",
+        "https://ask.ifas.ufl.edu/publication/UW501/about",
+        "https://doi.org/10.32473/edis-uw501-2022"
+      ],
+      "locator": "冒頭の8記録種/3定着種、Florida Range and Habitats、Aboutの書誌。",
+      "access_level": "一部",
+      "verified_scope": "公開原ページの検索取得本文とAboutの正式引用を確認。掲載時点に繁殖定着した3種を区別する。",
+      "limitations": "直接openはredirect loop。現行ページ見出しはIntroduced Reptilesへ変更。2026年の新規全州調査とは扱わない。著者表示と推奨引用の著者数が異なるため正式引用を保持。",
+      "adoption_reason": "Floridaの後年の状態を2013年の報告に追加する公式整理。",
+      "web_refs": [
+        "turn424702270search1",
+        "turn424702270search4",
+        "turn921097911search1",
+        "turn999389807view2"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [
+        "S-B00-050"
+      ],
+      "taxon_ids": [
+        "T0103",
+        "T0126",
+        "T0127"
+      ],
+      "dependency": "先行原著を整理した機関資料。Fieldsend2021等と独立した繁殖実験ではない。",
+      "source_type": "大学機関の分布解説"
+    },
+    {
+      "source_id": "DI009",
+      "authors": [
+        "Rochford, Michael R.",
+        "Edwards, Jake R.",
+        "Howell, Patricia L.",
+        "Eckles, Jennifer Ketterlin",
+        "Barraco, Liz A.",
+        "Connor, Laurence L.",
+        "Curtis, Michelle J.",
+        "Krysko, Kenneth L.",
+        "Mazzotti, Frank J."
+      ],
+      "year": 2013,
+      "title": "The Panther Chameleon, Furcifer pardalis (Cuvier 1829) (Chamaeleonidae), Another Introduced Chameleon Species in Florida",
+      "publication": "Reptiles & Amphibians 20(4):205–207",
+      "doi": "10.17161/randa.v20i4.13974",
+      "urls": [
+        "https://journals.ku.edu/reptilesandamphibians/article/view/13974",
+        "https://journals.ku.edu/reptilesandamphibians/article/download/13974/12903"
+      ],
+      "locator": "pp.205–207、個体記録と最後の定着可能性の段落。",
+      "access_level": "全文の該当箇所",
+      "verified_scope": "3頁の原報を読み、Browardで約300m内の6個体、成体/幼体と両性、著者のincipient populationの留保、46.45 person-hours等を確認。",
+      "limitations": "6個体だけでは繁殖と反復放逐を区別していない。2008年の最初の記録を定着開始年へ変換しない。",
+      "adoption_reason": "単発・複数発見・定着の段階差を示す主要例。",
+      "web_refs": [
+        "turn622999066view0"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [],
+      "taxon_ids": [
+        "T0127"
+      ],
+      "dependency": "古いDeSotoの1個体はKryskoらの報告を引用。ここでの新規Broward6個体と分ける。",
+      "source_type": "一次研究"
+    },
+    {
+      "source_id": "DI010",
+      "authors": [
+        "Fieldsend, Thomas W.",
+        "Claunch, Natalie M.",
+        "Fridie, Brian T.",
+        "Goodman, Colin M.",
+        "Harman, Madison E. A.",
+        "Krysko, Kenneth L.",
+        "Raxworthy, Christopher J.",
+        "Romagosa, Christina M.",
+        "Collins, Timothy M."
+      ],
+      "year": 2021,
+      "title": "Extreme male color polymorphism supports the introduction of multiple native-range Panther Chameleon (Furcifer pardalis) lineages to Florida, USA",
+      "publication": "Reptiles & Amphibians 28(2):257–261; online 2021-07-15",
+      "doi": "10.17161/randa.v28i2.15599",
+      "urls": [
+        "https://journals.ku.edu/reptilesandamphibians/article/view/15599",
+        "https://journals.ku.edu/reptilesandamphibians/article/download/15599/14030"
+      ],
+      "locator": "pp.257–260、導入史・20成体雄の写真比較、分類手順。",
+      "access_level": "全文の該当箇所",
+      "verified_scope": "原PDF本文を取得。定着と7郡の記録は導入部の既存知見で、独自データは20成体雄の写真による色の比較であることを確認。",
+      "limitations": "この研究が7郡すべての繁殖を独自確認したわけではない。色で推定した系統の遺伝的同定ではない。B/C2等を一意識別できない場合がある。",
+      "adoption_reason": "定着と由来の証拠の種類を分ける。",
+      "web_refs": [
+        "turn492701414view2",
+        "turn921097911search0",
+        "turn647498879view0"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [],
+      "taxon_ids": [
+        "T0127"
+      ],
+      "dependency": "Grbic et al.2015の色の分類法とKrysko et al.2016の分布を利用。同じデータの引用を独立記録と数えない。",
+      "source_type": "一次研究"
+    },
+    {
+      "source_id": "DI011",
+      "authors": [
+        "Direction de l’Environnement, de l’Aménagement et du Logement de La Réunion"
+      ],
+      "year": null,
+      "title": "Protocole technique de sauvetage des caméléons Furcifer pardalis présents sur une emprise de travaux, et son inscription dans la procédure de dérogation à la protection stricte de cette espèce",
+      "publication": "DEAL Réunion; 行政技術文書（本文年未確認）",
+      "doi": null,
+      "urls": [
+        "https://www.reunion.gouv.fr/contenu/telechargement/28018/210135/file/annexe02__deal_protocole_cameleon.pdf"
+      ],
+      "locator": "冒頭のGénéralités / Origine・Répartitionの段落。",
+      "access_level": "一部",
+      "verified_scope": "検索で返る行政原PDF冒頭を確認。Madagascar原産でRéunionへ導入、1830年ごろSaint-Paulとの推定を記す。",
+      "limitations": "直接openは502。発行日を検索表示の相対日時から補わない。1830年は推測の表現を保つ。現在の全島野外センサスではない。",
+      "adoption_reason": "Réunionを自然分布と混同しないため、由来だけを限定採用。",
+      "web_refs": [
+        "turn170809963search6",
+        "turn961355845view3"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [],
+      "taxon_ids": [
+        "T0127"
+      ],
+      "dependency": "行政資料が既知の自然史を要約。歴史導入年の原記録を独立検証したわけではない。",
+      "source_type": "公的機関による技術文書"
+    },
+    {
+      "source_id": "DI012",
+      "authors": [
+        "Muséum national d’Histoire naturelle, Paris"
+      ],
+      "year": 2021,
+      "title": "Specimen MNHN-RA-0.6520: Furcifer pardalis (Cuvier, 1829)",
+      "publication": "Collection Reptiles et Amphibiens; Lescure 2021による産地注記、動的標本記録",
+      "doi": null,
+      "urls": [
+        "https://science.mnhn.fr/institution/mnhn/collection/ra/item/0.6520?listIndex=156",
+        "http://coldb.mnhn.fr/catalognumber/mnhn/ra/0.6520"
+      ],
+      "locator": "Origin: Country label、Verbatim locality、Determination history。",
+      "access_level": "全文の該当箇所",
+      "verified_scope": "博物館原標本ページを直接開き、Madagascar由来の標本をMauritiusで入手した経緯と1829年の誤産地を説明する注記、holotypeの履歴を確認。",
+      "limitations": "この一標本の履歴はMauritiusの現代の野外定着の有無を解決しない。古いCuvier/Lesson原文自体は未読。",
+      "adoption_reason": "取得地と生息地を混同しない実例。",
+      "web_refs": [
+        "turn999389807view1",
+        "turn921097911search2",
+        "turn921097911search4"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [
+        "S-B00-179"
+      ],
+      "taxon_ids": [
+        "T0127"
+      ],
+      "dependency": "保管機関の標本履歴であり、後続チェックリストの転記より原標本に近い。",
+      "source_type": "博物館の原標本台帳"
+    },
+    {
+      "source_id": "DI013",
+      "authors": [
+        "Cole, Nik C."
+      ],
+      "year": 2009,
+      "title": "A Field Guide to the Reptiles and Amphibians of Mauritius",
+      "publication": "Mauritian Wildlife Foundation, Vacoas, 80 pp.; ISBN 9789990331417（書誌間に2008/別ISBNの異同あり）",
+      "doi": null,
+      "urls": [
+        "https://books.google.com/books/about/A_Field_Guide_to_the_Reptiles_and_Amphib.html?id=L24OMwEACAAJ",
+        "https://research-information.bris.ac.uk/en/publications/a-field-guide-to-the-reptiles-and-amphibians-of-mauritius/",
+        "https://www.mauritian-wildlife.org/mwf-files/files/files/MWF%20Annual%20Report%202011-2012%281%29.pdf"
+      ],
+      "locator": "書誌情報のみ。F. pardalis当該頁は未入手。",
+      "access_level": "書誌",
+      "verified_scope": "著者所属機関の書誌、出版物目録・図書情報で存在を確認。後続文献がMauritiusの根拠として挙げることを追跡した。",
+      "limitations": "当該種の本文、標本・野外繁殖記録を未読。書誌確認から分布の事実を採用しない。",
+      "adoption_reason": "B00のMauritius矛盾を解く次の候補として記録する。",
+      "web_refs": [
+        "turn772409031search2",
+        "turn772409031search3",
+        "turn772409031search4",
+        "turn772409031search8",
+        "turn772409031search9"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [
+        "S-B00-179"
+      ],
+      "taxon_ids": [
+        "T0127"
+      ],
+      "dependency": "未読候補。複数書誌ページを複数の分布証拠と数えない。",
+      "source_type": "専門家の現地図鑑（本文未取得）"
+    },
+    {
+      "source_id": "DI014",
+      "authors": [
+        "Rocha, Sara",
+        "Carretero, Miguel A.",
+        "Harris, D. James"
+      ],
+      "year": 2005,
+      "title": "Mitochondrial DNA sequence data suggests two independent colonizations of the Comoros archipelago by Chameleons of the genus Furcifer",
+      "publication": "Belgian Journal of Zoology 135(1):39–42",
+      "doi": null,
+      "urls": [
+        "https://biblio.naturalsciences.be/associated_publications/bjz/135-1/volume-135-1-pp-39-42.pdf"
+      ],
+      "locator": "pp.39–42、Abstract、Materials and methods、Results/Discussion。",
+      "access_level": "全文の該当箇所",
+      "verified_scope": "原PDFを取得し、F. polleni8、F. cephalolepis2、ND4等815bp、2回の到達説と島の年齢・分子時計の不整合を確認。",
+      "limitations": "単一ミトコンドリア領域中心。2種間の差は現在の島の分離時点の直接測定ではない。序論のF. pardalis Réunion/Mauritius自然到達説を現行判断へ採用しない。DOI未確認。",
+      "adoption_reason": "Comorosの自然到達史と後年の島間人為移入を分ける。",
+      "web_refs": [
+        "turn657204842view2"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [],
+      "taxon_ids": [
+        "T0119",
+        "T0129"
+      ],
+      "dependency": "Madagascar等の既存配列を比較に使用。2002年研究を参照し、古いF. pardalis由来推定には依存する。",
+      "source_type": "一次研究"
+    },
+    {
+      "source_id": "DI015",
+      "authors": [
+        "Hawlitschek, Oliver",
+        "Brückmann, Boris",
+        "Berger, Johannes",
+        "Green, Katie",
+        "Glaw, Frank"
+      ],
+      "year": 2011,
+      "title": "Integrating field surveys and remote sensing data to study distribution, habitat use and conservation status of the herpetofauna of the Comoro Islands",
+      "publication": "ZooKeys 144:21–79; 2011-11-03",
+      "doi": "10.3897/zookeys.144.1648",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3233692/",
+        "https://zookeys.pensoft.net/article/1648/",
+        "https://www.researchgate.net/publication/51971399_Integrating_field_surveys_and_remote_sensing_data_to_study_distribution_habitat_use_and_conservation_status_of_the_herpetofauna_of_the_Comoro_Islands"
+      ],
+      "locator": "p.21 Abstract、pp.35–37識別表・Fig.6、p.48 Fig.12説明、p.61 Furcifer cephalolepis / F. polleni評価節。",
+      "access_level": "全文の該当箇所",
+      "verified_scope": "著者公開全文の該当箇所を直接開いて読んだ。MayotteとGrand Comoroの分布、Anjouan・Homboの移入集団を占有面積から除いたこと、Mohéliの旧記録を誤りと扱う理由を確認。",
+      "limitations": "調査は2000–2010年の資料等を統合。2026年の全島再調査ではない。種別の全標本・全位置・全表を照合していない。現行保全区分としては使わない。",
+      "adoption_reason": "島名の羅列で移入・疑わしい記録を自然分布へ混入する誤りを防ぐ。",
+      "web_refs": [
+        "turn999389807view0",
+        "turn702505289view0",
+        "turn974807211view1"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [],
+      "taxon_ids": [
+        "T0119",
+        "T0129"
+      ],
+      "dependency": "野外調査のほか博物館・文献を統合。Meirte2004等由来の記録も含むため、全点を新規と数えない。",
+      "source_type": "一次研究"
+    },
+    {
+      "source_id": "DI016",
+      "authors": [
+        "Tolley, Krystal A.",
+        "Tilbury, Colin R.",
+        "Measey, G. John",
+        "Menegon, Michele",
+        "Branch, William R.",
+        "Matthee, Conrad A."
+      ],
+      "year": 2011,
+      "title": "Ancient forest fragmentation or recent radiation? Testing refugial speciation models in chameleons within an African biodiversity hotspot",
+      "publication": "Journal of Biogeography 38(9):1748–1760",
+      "doi": "10.1111/j.1365-2699.2011.02529.x",
+      "urls": [
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1365-2699.2011.02529.x",
+        "https://www.researchgate.net/publication/229868073_Tolley_KA_Tilbury_CR_Measey_GJ_Menegon_M_Branch_WR_Matthee_CA_Ancient_forest_fragmentation_or_recent_radiation_Testing_refugial_speciation_models_in_chameleons_within_an_African_biodiversity_hotspot_J"
+      ],
+      "locator": "pp.1748–1749 Abstract/Introduction、pp.1750–1751 Materials and methodsの系統データ。",
+      "access_level": "一部",
+      "verified_scope": "著者公開本文の要旨・導入・方法を確認。Kinyongia53個体、当時17記載種中15、2mt+1核2139bp。33個体は先行研究の配列。古い山地間分岐と長い枝をもつ系統の保持を支持する結論を確認。",
+      "limitations": "全Results、年代推定感度・補足は未読。報告年代はモデル依存。2011年の15種を2026年の属全種に広げない。",
+      "adoption_reason": "種間の古い隔離と、同年のK. boehmei種内研究の時間尺度を比較する。",
+      "web_refs": [
+        "turn999389807view3",
+        "turn974807211view0",
+        "turn363544391view0"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [],
+      "taxon_ids": [],
+      "dependency": "33既存個体と新規データ。DI017の年代率はこの研究の推定を利用し、完全独立の時計ではない。",
+      "source_type": "一次研究"
+    },
+    {
+      "source_id": "DI017",
+      "authors": [
+        "Measey, G. John",
+        "Tolley, Krystal A."
+      ],
+      "year": 2011,
+      "title": "Sequential Fragmentation of Pleistocene Forests in an East Africa Biodiversity Hotspot: Chameleons as a Model to Track Forest History",
+      "publication": "PLoS ONE 6(10):e26606; 2011-10-28",
+      "doi": "10.1371/journal.pone.0026606",
+      "urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026606"
+      ],
+      "locator": "Sampling、Divergence times、Results、Discussion、Fig.1–3説明。",
+      "access_level": "全文の該当箇所",
+      "verified_scope": "HTML原文を読んだ。2002–2008年、Taita Hillsの4山地、K. boehmei146野外個体。ND2全146、複数遺伝子の系統は各山3、年代解析の抽出は別。0.93–0.59Ma、95%区間0.22–1.84Ma。",
+      "limitations": "解析ごとの有効個体数を分ける。人口拡大推定は世代時間2年などの仮定、モデルのmigration=0等に依存。川沿いの森林と根株に付いた卵の移入は推論。",
+      "adoption_reason": "距離と隔離順序が一致しない種内実例。",
+      "web_refs": [
+        "turn264136097view2",
+        "turn492701414view0",
+        "turn153393775search0"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [],
+      "taxon_ids": [
+        "T0139"
+      ],
+      "dependency": "年代率はTolley et al.2011の系統推定を参照。既存の核配列等も含む。",
+      "source_type": "一次研究"
+    },
+    {
+      "source_id": "DI018",
+      "authors": [
+        "Tolley, Krystal A.",
+        "Burger, Marius",
+        "Turner, Andrew A.",
+        "Matthee, Conrad A."
+      ],
+      "year": 2006,
+      "title": "Biogeographic patterns and phylogeography of dwarf chameleons (Bradypodion) in an African biodiversity hotspot",
+      "publication": "Molecular Ecology 15(3):781–793",
+      "doi": "10.1111/j.1365-294X.2006.02836.x",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/16499702/",
+        "https://doi.org/10.1111/j.1365-294X.2006.02836.x",
+        "https://opus.sanbi.org/sanbiserver/api/core/bitstreams/b9e5ee11-cd58-42ad-b5d9-7feee83a8be9/content"
+      ],
+      "locator": "Abstract。",
+      "access_level": "要旨",
+      "verified_scope": "Cape Floristic Regionの138個体、ND2/16S、2主要系統と3–6Ma頃の系統分化に関する著者要旨を確認。",
+      "limitations": "機関PDFは取得失敗。全文の採集一覧・時計の較正・詳細な種境界未読。現在の属全体の結論として使わない。",
+      "adoption_reason": "南アフリカの特定地域の例として限定採用。",
+      "web_refs": [
+        "turn153393775search2",
+        "turn153393775search3",
+        "turn153393775search6"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [],
+      "taxon_ids": [],
+      "dependency": "本文未読につき先行配列との共有全内訳は不明。独立性は追加確認が必要。",
+      "source_type": "一次研究"
+    },
+    {
+      "source_id": "DI019",
+      "authors": [
+        "Branch, William R.",
+        "Bayliss, Julian",
+        "Tolley, Krystal A."
+      ],
+      "year": 2014,
+      "title": "Pygmy chameleons of the Rhampholeon platyceps compex (Squamata: Chamaeleonidae): Description of four new species from isolated ‘sky islands’ of northern Mozambique",
+      "publication": "Zootaxa 3814(1):1–36; 原題のcompexは原文表記",
+      "doi": "10.11646/zootaxa.3814.1.1",
+      "urls": [
+        "https://mapress.com/zt/article/view/zootaxa.3814.1.1",
+        "https://www.sanbi.org/wp-content/uploads/2018/04/branch-bayliss-tolley-2014-pygmy-chameleons-rhampholeon-platyceps-complex-squamata-chamaeleonidae-de.pdf"
+      ],
+      "locator": "pp.4–6 Methods、pp.13–14 Discussion、表1の対象。",
+      "access_level": "全文の該当箇所",
+      "verified_scope": "原PDFを読み、新規21+既存23の外群込み44、ND2/16S/RAG1、4山地の新種、年代推定の暫定性、未調査山地、R. platyceps旧産地の再検討を確認。",
+      "limitations": "4種の全記載・全タイプ一覧は未読。44を全形態標本数にしない。地域全体の空白を埋めた研究ではない。",
+      "adoption_reason": "山地隔離・未調査の影響・古い産地訂正を同じ実例で示す。",
+      "web_refs": [
+        "turn712282038search50",
+        "turn712282038search6",
+        "turn712282038search2"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [],
+      "taxon_ids": [
+        "T0178",
+        "T0184",
+        "T0194",
+        "T0172",
+        "T0186"
+      ],
+      "dependency": "23既存個体の配列を利用。Nadzikambia2026が分岐時期を比較する基準でもあり、両論文を独立な年代測定2例としない。",
+      "source_type": "一次研究"
+    },
+    {
+      "source_id": "DI020",
+      "authors": [
+        "Tolley, K.",
+        "Conradie, W."
+      ],
+      "year": 2026,
+      "title": "Sky Islands of Mozambique harbour cryptic species of chameleons: Description of four new species of sylvan chameleons (Squamata: Chamaeleonidae: Nadzikambia Tilbury, Tolley & Branch, 2006)",
+      "publication": "Vertebrate Zoology 76: 207–246. 2026-04-21。",
+      "doi": "10.3897/vz.76.e178403",
+      "urls": [
+        "https://doi.org/10.3897/vz.76.e178403",
+        "https://vertebrate-zoology.arphahub.com/article/178403/",
+        "https://zenodo.org/records/19704774",
+        "https://zenodo.org/records/19704774/files/VZ_article_178403.xml?download=1"
+      ],
+      "locator": "Methods: Phylogenetic Dataset / Morphology、Results: Morphology、Discussion、およびN. nubilaのHabitat/Distribution。Zenodo本文XML。",
+      "access_level": "全文の該当箇所",
+      "verified_scope": "本担当は本文XMLを取得して上記を読んだ。2014–2018野外採集、ingroup31（うち新規18）+Bradypodion外群2、3mt+RAG1、形態46、定量比較は雌のみ。4新種の山地対応、形態の重複・核型の共有・年代比較の制約を確認。",
+      "limitations": "本文の標本数は分析別。表3の主要計測個体数は46と同じ意味ではない。全記載・付録・遺伝配列は未通覧。N. nubilaの採集高度を生理的限界としない。",
+      "adoption_reason": "2026年の分類変更と山地の空白を同時に反映する。",
+      "web_refs": [
+        "turn712282038search9",
+        "turn505614068search2",
+        "turn505614068search4",
+        "turn191426555search3"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [
+        "S-B00-027"
+      ],
+      "taxon_ids": [
+        "T0162",
+        "T0163",
+        "T0161",
+        "T0165"
+      ],
+      "dependency": "既存2種の配列を含む。年代の議論はRhampholeonとの比較を含み、独立した化石較正による直接年代測定ではない。",
+      "source_type": "一次研究"
+    },
+    {
+      "source_id": "DI021",
+      "authors": [
+        "Tolley, Krystal A.",
+        "Tilbury, Colin R.",
+        "da Silva, Jessica M.",
+        "Brown, Gary",
+        "Chapeta, Yankho",
+        "Anderson, Christopher V."
+      ],
+      "year": 2022,
+      "title": "Clinging to survival: Critically Endangered Chapman’s pygmy chameleon Rhampholeon chapmanorum persists in shrinking forest patches",
+      "publication": "Oryx 56(3):451–456; first online 2021-08-03",
+      "doi": "10.1017/S0030605320000952",
+      "urls": [
+        "https://doi.org/10.1017/S0030605320000952"
+      ],
+      "locator": "pp.451–455、Introduction、Methods、Results、Discussion。",
+      "access_level": "全文の該当箇所",
+      "verified_scope": "公開PDFを取得し該当節を確認。1998年Mikundiへ37移植、2016年に成体21+幼体等11。自然森林2区と移植先の遺伝構造、遺伝多様性の解釈の留保を確認。",
+      "limitations": "刊行号は2022だが初回公開2021。野外状況は2016年で2026年現況ではない。ミトコンドリア1領域から現在の核遺伝子流や新種分化を確定しない。",
+      "adoption_reason": "自然分布と保全移植、森林分断と多様性の時間差を示す。",
+      "web_refs": [
+        "turn935264859view2",
+        "turn916569579view3"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [],
+      "taxon_ids": [
+        "T0173"
+      ],
+      "dependency": "1998年標本との比較を含む。過去の移植37の男女は24雌13雄。2016年観察個体数は全遺伝試料数ではない。",
+      "source_type": "一次研究"
+    },
+    {
+      "source_id": "DI022",
+      "authors": [
+        "Townsend, Ted M.",
+        "Vieites, David R.",
+        "Glaw, Frank",
+        "Vences, Miguel"
+      ],
+      "year": 2009,
+      "title": "Testing Species-Level Diversification Hypotheses in Madagascar: The Case of Microendemic Brookesia Leaf Chameleons",
+      "publication": "Systematic Biology 58(6):641–656",
+      "doi": "10.1093/sysbio/syp073",
+      "urls": [
+        "https://doi.org/10.1093/sysbio/syp073",
+        "https://mvences.de/p/p1/Vences_A169.pdf",
+        "https://academic.oup.com/sysbio/article-abstract/58/6/641/1636411"
+      ],
+      "locator": "pp.643–644 Methods、pp.651–653 Results/Discussion、Abstract。",
+      "access_level": "全文の該当箇所",
+      "verified_scope": "著者PDFを取得し、28種相当（未記載を含む）、核RAG1/c-mosとmtND1/ND2/ND4、山地・河川・流域仮説の比較、標高関連と種内採集制約を読んだ。",
+      "limitations": "当時Brookesiaとした群に現Palleonを含む。全形態・全地点・補足未照合。古い分岐と分布の消去が仮説検出を弱める可能性がある。",
+      "adoption_reason": "標高相関を一方向の因果や普遍則に変えない例。",
+      "web_refs": [
+        "turn382110198search25",
+        "turn329063373search1",
+        "turn329063373search3",
+        "turn329063373search49"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [],
+      "taxon_ids": [],
+      "dependency": "Raxworthy2002等のND4を一部再利用。現在の属の範囲へ数値を無変更で転記しない。",
+      "source_type": "一次研究"
+    },
+    {
+      "source_id": "DI024",
+      "authors": [
+        "Chapman, Arthur D.",
+        "Wieczorek, John R."
+      ],
+      "year": 2020,
+      "title": "Georeferencing Best Practices",
+      "publication": "Copenhagen: GBIF Secretariat; 動的HTMLの改訂情報は2025年更新を含む",
+      "doi": "10.15468/doc-gg7h-s853",
+      "urls": [
+        "https://doi.org/10.15468/doc-gg7h-s853",
+        "https://docs.gbif.org/georeferencing-best-practices/1.0/en/"
+      ],
+      "locator": "§§2.13–2.14・2.17、§3.2のUsing Date Constraints、§3.3.2 Point-radius Method、§3.4冒頭、§6.3.1歴史的地名の調査。",
+      "access_level": "全文の該当箇所",
+      "verified_scope": "記録の由来・非検出、日付による地名の変化、座標と最大不確実性距離を併記する方法、原資料の照合方針を読んだ。",
+      "limitations": "版表示に揺れがある動的文書。全節を読んだとはしない。カメレオンの生物学的分布を証明する資料ではない。",
+      "adoption_reason": "地図の誤差・旧地名・飼育記録の扱いを再現可能にする方法資料。",
+      "web_refs": [
+        "turn935264859view1",
+        "turn702505289view2",
+        "turn826002260view0"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [],
+      "taxon_ids": [],
+      "dependency": "機関の方法指針。生物の独立観察数には加えない。",
+      "source_type": "一次的な方法指針"
+    },
+    {
+      "source_id": "DI025",
+      "authors": [
+        "Glaw, F.",
+        "Agne, S.",
+        "Prötzel, D.",
+        "Gehring, P.-S.",
+        "Köhler, J.",
+        "Preick, M.",
+        "Ratsoavina, F. M.",
+        "Straube, N.",
+        "Wollenberg Valero, K.",
+        "Crottini, A.",
+        "Vences, M."
+      ],
+      "year": 2025,
+      "title": "Towards a revision of the Malagasy chameleons of the Calumma gallus complex: Redefinition of Calumma nasutum based on a museomics approach and descriptions of two new species",
+      "publication": "Salamandra 61(4): 442–466. 2025-10-30。doi欄は論文保管版のZenodo DOI。",
+      "doi": "10.5281/zenodo.17482578",
+      "urls": [
+        "https://flore.unifi.it/bitstream/2158/1438867/1/Glaw_et_al_Salamandra_2025.pdf",
+        "https://doi.org/10.5281/zenodo.17482578",
+        "https://zenodo.org/records/17482578",
+        "https://zenodo.org/api/records/17482578",
+        "https://www.mvences.de/p/p1/Vences_A578.pdf"
+      ],
+      "locator": "pp.456–461、C. hofreiteri / C. pinocchioのDistribution、Discussion: Distribution of the C. gallus complex。B00のpp.442–443・453・459–460確認と相補。",
+      "access_level": "全文の該当箇所",
+      "verified_scope": "著者PDFを取得。hofreiteriの5地点/881–1394m、pinocchioの遺伝確認6地点/30–889m、および旧gallusの複数産地の再評価を読んだ。Nosy Beはunreliable、Andapaは要確認、Ambatoromaは混同の疑いで除外、Vohibolaは誤ラベル仮説と区別。",
+      "limitations": "核配列の技術的問題を著者が認め、今後の新鮮試料を求める。旧nasutum/gallus全記録の自動置換は不可。本文DOI17145003はデータ保管、論文保管版は17482578。",
+      "adoption_reason": "分類・同定・地名・ラベルが同時に変わる地図の具体例。",
+      "web_refs": [
+        "turn264136097view0",
+        "turn230709317view0",
+        "turn763877006view0",
+        "turn255284759view3"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [
+        "S-B00-025"
+      ],
+      "taxon_ids": [
+        "T0082",
+        "T0065",
+        "T0074",
+        "T0087"
+      ],
+      "dependency": "Prötzel2020等の標本・配列を再利用し歴史タイプDNAで対応を変更。別保管先は同一論文。",
+      "source_type": "一次研究"
+    },
+    {
+      "source_id": "DI026",
+      "authors": [
+        "Vences, M.",
+        "Rothe, L.-D.",
+        "Glaw, F.",
+        "Scherz, M. D.",
+        "Gehring, P.-S.",
+        "Hawlitschek, O.",
+        "Kuhn, A.",
+        "Multzsch, M.",
+        "Petzold, A.",
+        "Preick, M.",
+        "Rakotoarimalala, F.",
+        "Raselimanana, A. P.",
+        "Ratsoavina, F. M.",
+        "Ruane, S.",
+        "Vieites, D. R.",
+        "Hofreiter, M.",
+        "Dufresnes, C."
+      ],
+      "year": 2026,
+      "title": "Genome-scale molecular systematics of Madagascar’s occipital-lobed chameleons reveals polyphyly and mito-nuclear discordances",
+      "publication": "Molecular Phylogenetics and Evolution 224: 108689. オンライン公表2026-07-10、号は2026年11月。",
+      "doi": "10.1016/j.ympev.2026.108689",
+      "urls": [
+        "https://doi.org/10.1016/j.ympev.2026.108689",
+        "https://researchprofiles.ku.dk/en/publications/genome-scale-molecular-systematics-of-madagascars-occipital-lobed/",
+        "https://pubmed.ncbi.nlm.nih.gov/42431244/",
+        "https://researchprofiles.ku.dk/files/563850706/1-s2.0-S1055790326001594-main.pdf",
+        "https://www.sciencedirect.com/science/article/pii/S1055790326001594",
+        "https://www.mvences.de/p/p1/Vences_A597.pdf"
+      ],
+      "locator": "本文pp.7・9のMA1/MA2/MA3、p.13のMA3暫定割当て、pp.14–15 C. krystalae記載・Distribution。§2の解析別標本構成を一部確認。",
+      "access_level": "全文の該当箇所",
+      "verified_scope": "B00では全文未取得だったが、本担当は著者一覧で実在リンクを確認して公開PDFを取得。MA1がmalthe基準標本と対応し、MA2+MA3がkrystalae。遺伝確認6地点1280–1638m、holotype成体雄+11paratypes（8雄3雌）、遺伝未確認の幼若記録を区別。 p.13を追加確認。新種記載はMA2に基づき、SorataのMA3は雄標本が1個体しかなく暫定割当てである。",
+      "limitations": "全解析・全補足は未読。旧malthe全記録を一括移動しない。77等は解析別の対象数で、すべての解析に共通するnではない。本文の世界236種/Calumma44はB00固定241/45を上書きしない。 Sorataは分布節に含まれるが、新種との対応は暫定。6地点を同じ確信度で描かない。",
+      "adoption_reason": "2026年の名前の変更が分布・高度幅へ及ぼす影響を原本文で示す。",
+      "web_refs": [
+        "turn264136097view0",
+        "turn943320292view0",
+        "turn269448540view1"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [
+        "S-B00-026"
+      ],
+      "taxon_ids": [
+        "T0080",
+        "T0077"
+      ],
+      "dependency": "既存配列・歴史標本・新規核データの組み合わせ。補足内の共有個体を全照合していない。",
+      "source_type": "一次研究"
+    },
+    {
+      "source_id": "DI027",
+      "authors": [
+        "Uetz, P. (ed.)",
+        "Freed, P. (ed.)",
+        "Aguilar, R. (ed.)",
+        "Reyes, F. (ed.)",
+        "Kudera, J. (ed.)",
+        "Hošek, J. (ed.)"
+      ],
+      "year": null,
+      "title": "Bradypodion melanocephalum | The Reptile Database",
+      "publication": "The Reptile Database",
+      "doi": null,
+      "urls": [
+        "https://reptile-database.reptarium.cz/Bradypodion/melanocephalum"
+      ],
+      "locator": "B00保存版 Distribution / Comment: B. kentanicum分離後の分布未修正という注記。",
+      "access_level": "全文の該当箇所",
+      "verified_scope": "B00の取得版と分布注意表を読み、DB自身が旧分布の未修正を明記することを確認。",
+      "limitations": "これは原分類改訂論文ではなくDBの編集上の注意。現行の両種分布を独立確定した証拠ではない。",
+      "adoption_reason": "旧地図を現在の種へ自動結合しない確認例。",
+      "web_refs": [
+        "turn968063248search28"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [
+        "S-B00-063"
+      ],
+      "taxon_ids": [
+        "T0011",
+        "T0010"
+      ],
+      "dependency": "B00と同じDBの取得版。独立した二資料として数えない。",
+      "source_type": "データベースの自己注記"
+    },
+    {
+      "source_id": "DI028",
+      "authors": [
+        "Glaw, Frank"
+      ],
+      "year": 2015,
+      "title": "Taxonomic checklist of chameleons (Squamata: Chamaeleonidae)",
+      "publication": "Vertebrate Zoology 65(2):167–246",
+      "doi": "10.3897/vz.65.e31518",
+      "urls": [
+        "https://doi.org/10.3897/vz.65.e31518",
+        "https://www.researchgate.net/publication/289630189_Taxonomic_checklist_of_chameleons_Squamata_Chamaeleonidae",
+        "https://inpn.mnhn.fr/docs-web/docs/download/146648"
+      ],
+      "locator": "Archaius tigris項: Distribution。原本文の頁は今回のHTML表示から確定できず、節名で指定。",
+      "access_level": "全文の該当箇所",
+      "verified_scope": "公開全文の該当項を読んだ。Seychelles3島、Zanzibarへの古い移入記録をBoulenger1887p461/Werner1911p24に帰属し、近年確認なしと注記。",
+      "limitations": "原記録2冊は未読。2015年の非確認を2026年の不在とみなさない。全202種等の旧総数は現在の名簿に使わない。",
+      "adoption_reason": "Zanzibarを現在定着の証拠にしないため留保だけ採用。",
+      "web_refs": [
+        "turn974807211view2",
+        "turn363544391view1"
+      ],
+      "date_checked": "2026-11-20",
+      "b00_source_ids": [],
+      "taxon_ids": [
+        "T0001"
+      ],
+      "dependency": "文献を整理したチェックリストであり歴史記録の新規現地確認ではない。",
+      "source_type": "分類・分布の学術的整理"
+    }
+  ]
+}

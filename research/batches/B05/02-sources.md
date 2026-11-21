@@ -136,10 +136,10 @@ Peter C. Wainwright；Albert F. Bennett（1992）. **The mechanism of tongue pro
 
 ## S-B05-014
 
-Anthony Herrel；Jay J. Meyers；Peter Aerts；Kiisa C. Nishikawa（2001）. **Functional implications of supercontracting muscle in the chameleon tongue retractors**. Journal of Experimental Biology 204(21):3621–3627. DOI: 10.1242/jeb.204.21.3621. [閲覧先](https://nau.edu/wp-content/uploads/sites/133/2018/05/Herrel-et-al.-2001b.pdf)
+Anthony Herrel；Jay J. Meyers；Peter Aerts；Kiisa C. Nishikawa（2001）. **Functional implications of supercontracting muscle in the chameleon tongue retractors**. Journal of Experimental Biology 204(21):3621–3627. DOI: 10.1242/jeb.204.21.3621. [閲覧先](https://in.nau.edu/wp-content/uploads/sites/44/2018/08/Herrel-et-al.-2001b-ek.pdf)
 
-確認日：2026-11-21。**全文の該当箇所**。原著PDF方法p.3622、結果pp.3623–3625、Fig.2–6説明。Fig.2と3をPDF画像で再確認予定。
+確認日：2026-11-21。**全文の該当箇所**。原著PDF方法p.3622、結果pp.3623–3625、Fig.2–6説明。Fig.2と3は別担当が著者所属機関のPDFを取得し、画像で再確認した。
 
-対象：生体保持力：雌C. oustaleti 1と雌C. calyptratus 2、各50試行以上。別に刺激実験C. calyptratus 4（雄3雌1）、電子顕微鏡C. melleri 1。
+対象：生体の舌の引戻し力：雌C. oustaleti 1と雌C. calyptratus 2、各50試行以上。別に刺激実験C. calyptratus 4（雄3雌1）、電子顕微鏡C. melleri 1。
 
 制限：距離ごとの大きい力を選んだ表示と、全試行の平均を区別。筋の収納時長・ほどいた長・最適長の分母は別。

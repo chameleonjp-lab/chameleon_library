@@ -1,0 +1,1066 @@
+{
+  "origin": "添付B00 ZIP、SHA256 9d012c9def8d895d40747d086e14c31974fe624600516e983e3fb880b33e5305",
+  "policy": "参照用複製。B00の種・資料・主張番号を変更していない。",
+  "project_state": {
+    "project": "odoleon",
+    "batch": "B00 基礎・分類",
+    "report_version": "B00-v1.0",
+    "plan_version": "2026-11-20 v1.0",
+    "plan_main_commit": "9e2118a180e988d377d3c7739bfe971469f4e7fa",
+    "research_date_jst": "2026-11-20",
+    "provisional_book_cutoff": "2026-11-20",
+    "cutoff_changes": [
+      {
+        "date": "2026-11-20",
+        "action": "初期設定",
+        "old_cutoff": null,
+        "new_cutoff": "2026-11-20",
+        "reason": "計画v1.0および依頼に従いB00の実施日を本全体の仮締切日とする。"
+      }
+    ],
+    "adopted_classification": "The Reptile Database 2026-11-20取得オンライン版（2026-10-01配布チェックリストと名称集合一致）",
+    "scope": "Chamaeleonidaeの現生受理種。亜種・異名・候補・化石・地域型・通称による別科を除外して別管理。",
+    "accepted_species": 241,
+    "genera": {
+      "Archaius": 1,
+      "Bradypodion": 20,
+      "Brookesia": 32,
+      "Calumma": 45,
+      "Chamaeleo": 14,
+      "Furcifer": 24,
+      "Kinyongia": 23,
+      "Nadzikambia": 6,
+      "Palleon": 2,
+      "Rhampholeon": 30,
+      "Rieppeleon": 3,
+      "Trioceros": 41
+    },
+    "list_coverage": {
+      "family_names": "241/241取得・照合済み",
+      "individual_pages_target_fields": "241/241取得",
+      "official_checklist_names": "241/241一致",
+      "primary_descriptions": "全種分は未検証",
+      "japanese_names": "5種の機関用例確認、236種未確認",
+      "native_ranges": "全種独立照合は未了",
+      "candidate_fossil_trade_lists": "全件表未作成"
+    },
+    "foundation_ready": true,
+    "all_introductory_questions_final": false,
+    "finalization_for_q0101_to_q0103": "B02〜B09等の結果をB19前半で反映",
+    "questions": [
+      {
+        "q_id": "Q01-01",
+        "status": "確認待ち",
+        "current_answer": "科の対象、特徴の組合せ、短尾と通称の例外の入口回答あり。",
+        "claim_ids": [
+          "C-B00-006",
+          "C-B00-007",
+          "C-B00-008",
+          "C-B00-009"
+        ],
+        "unresolved_ids": [
+          "U-B00-010"
+        ],
+        "owner_next": "B01・B02・B07 → B19前半",
+        "date_checked": "2026-11-20",
+        "report_file": "01-report.md",
+        "answer_complete_within_stated_b00_scope": false
+      },
+      {
+        "q_id": "Q01-02",
+        "status": "確認待ち",
+        "current_answer": "色・舌・眼の通説に条件を付ける暫定回答あり。",
+        "claim_ids": [
+          "C-B00-010",
+          "C-B00-011",
+          "C-B00-012",
+          "C-B00-013",
+          "C-B00-036"
+        ],
+        "unresolved_ids": [
+          "U-B00-009",
+          "U-B00-011",
+          "U-B00-012"
+        ],
+        "owner_next": "B03・B04・B05 → B19前半",
+        "date_checked": "2026-11-20",
+        "report_file": "01-report.md",
+        "answer_complete_within_stated_b00_scope": false
+      },
+      {
+        "q_id": "Q01-03",
+        "status": "確認待ち",
+        "current_answer": "生活場所・大きさ・性・段階を分ける暫定回答あり。",
+        "claim_ids": [
+          "C-B00-014",
+          "C-B00-015",
+          "C-B00-010"
+        ],
+        "unresolved_ids": [
+          "U-B00-013",
+          "U-B00-015"
+        ],
+        "owner_next": "B06・B07・B08・B09 → B19前半",
+        "date_checked": "2026-11-20",
+        "report_file": "01-report.md",
+        "answer_complete_within_stated_b00_scope": false
+      },
+      {
+        "q_id": "Q01-04",
+        "status": "回答あり",
+        "current_answer": "入口用語と資料に基づく定義案を用意した。",
+        "claim_ids": [
+          "C-B00-016",
+          "C-B00-017"
+        ],
+        "unresolved_ids": [],
+        "owner_next": "必要に応じて専門調査が用語を追加",
+        "date_checked": "2026-11-20",
+        "report_file": "01-report.md",
+        "answer_complete_within_stated_b00_scope": true
+      },
+      {
+        "q_id": "Q01-05",
+        "status": "回答あり",
+        "current_answer": "記述の性質と根拠の状態を別管理する規則を定めた。",
+        "claim_ids": [
+          "C-B00-018",
+          "C-B00-037",
+          "C-B00-038"
+        ],
+        "unresolved_ids": [],
+        "owner_next": "全担当・B19",
+        "date_checked": "2026-11-20",
+        "report_file": "01-report.md",
+        "answer_complete_within_stated_b00_scope": true
+      },
+      {
+        "q_id": "Q02-01",
+        "status": "限定的回答",
+        "current_answer": "採用版・科・12属、別の扱いの実例あり。",
+        "claim_ids": [
+          "C-B00-001",
+          "C-B00-003",
+          "C-B00-004",
+          "C-B00-024",
+          "C-B00-025"
+        ],
+        "unresolved_ids": [
+          "U-B00-002",
+          "U-B00-003",
+          "U-B00-004",
+          "U-B00-005",
+          "U-B00-007",
+          "U-B00-008"
+        ],
+        "owner_next": "B00継続・各関連担当",
+        "date_checked": "2026-11-20",
+        "report_file": "01-report.md",
+        "answer_complete_within_stated_b00_scope": false
+      },
+      {
+        "q_id": "Q02-02",
+        "status": "回答あり",
+        "current_answer": "採用版の241件を照合し、数える対象と除外を定義した。",
+        "claim_ids": [
+          "C-B00-001",
+          "C-B00-002",
+          "C-B00-005",
+          "C-B00-039",
+          "C-B00-040"
+        ],
+        "unresolved_ids": [
+          "U-B00-018"
+        ],
+        "owner_next": "分類更新時に再集計",
+        "date_checked": "2026-11-20",
+        "report_file": "01-report.md",
+        "answer_complete_within_stated_b00_scope": true
+      },
+      {
+        "q_id": "Q02-03",
+        "status": "限定的回答",
+        "current_answer": "複数証拠による種の区別と限界を実例で説明できる。",
+        "claim_ids": [
+          "C-B00-026",
+          "C-B00-027",
+          "C-B00-028",
+          "C-B00-024"
+        ],
+        "unresolved_ids": [
+          "U-B00-002",
+          "U-B00-007",
+          "U-B00-016",
+          "U-B00-019"
+        ],
+        "owner_next": "B00継続・B01・B10",
+        "date_checked": "2026-11-20",
+        "report_file": "01-report.md",
+        "answer_complete_within_stated_b00_scope": false
+      },
+      {
+        "q_id": "Q02-04",
+        "status": "限定的回答",
+        "current_answer": "ID規則、名前履歴、代表13件の変更対応を記録した。",
+        "claim_ids": [
+          "C-B00-019",
+          "C-B00-029",
+          "C-B00-027",
+          "C-B00-028",
+          "C-B00-030",
+          "C-B00-032",
+          "C-B00-033"
+        ],
+        "unresolved_ids": [
+          "U-B00-001",
+          "U-B00-007",
+          "U-B00-015",
+          "U-B00-016"
+        ],
+        "owner_next": "B00継続・B09・B10・B14",
+        "date_checked": "2026-11-20",
+        "report_file": "01-report.md",
+        "answer_complete_within_stated_b00_scope": false
+      },
+      {
+        "q_id": "Q02-05",
+        "status": "限定的回答",
+        "current_answer": "和名5種、学名・英名等の管理、販売表示の用例を確認。",
+        "claim_ids": [
+          "C-B00-020",
+          "C-B00-021",
+          "C-B00-022",
+          "C-B00-023"
+        ],
+        "unresolved_ids": [
+          "U-B00-006",
+          "U-B00-014"
+        ],
+        "owner_next": "B12・B13・B10",
+        "date_checked": "2026-11-20",
+        "report_file": "01-report.md",
+        "answer_complete_within_stated_b00_scope": false
+      }
+    ],
+    "next_ids": {
+      "taxon_id": "T0242",
+      "source_id": "S-B00-294",
+      "claim_id": "C-B00-523",
+      "search_id": "L-B00-029",
+      "unresolved_id": "U-B00-020",
+      "change_id": "X-B00-014",
+      "historical_concept_id": "H-B00-014"
+    },
+    "id_policy": "同一対象の改名はID保持。範囲変更を伴う分割・統合は旧IDを廃止記録として保存し新IDへ対応。再利用・上書き禁止。",
+    "artifacts_index": "00-README.md",
+    "count_of_source_records": 293,
+    "count_of_claim_records": 522,
+    "count_of_search_groups": 28
+  },
+  "name_changes": [
+    {
+      "change_id": "X-B00-001",
+      "historical_concept_id": "H-B00-001",
+      "old_id": "H-B00-001",
+      "old_project_taxon_id": null,
+      "old_name_or_concept": "Chamaeleo (Trioceros) conirostratus",
+      "new_ids": [
+        "T0206"
+      ],
+      "new_names": [
+        "Trioceros conirostratus"
+      ],
+      "change_type": "亜属を属として扱う変更と属移動",
+      "source_ids": [
+        "S-B00-028",
+        "S-B00-258"
+      ],
+      "affected_questions": [
+        "Q02-01",
+        "Q02-03",
+        "Q02-04"
+      ],
+      "mapping_scope": "指定した種の旧組合せと現行見出し。2009原著は冒頭p57のみ、詳細診断は未読。",
+      "mapping_certainty": "対象名の対応を確認",
+      "event_date": "2009-04-22",
+      "date_recorded": "2026-11-20",
+      "id_note": "初回作成以前の文献概念のため旧プロジェクトT番号なし。H番号は歴史的概念の参照用で、受理種として加算しない。現在版のT番号変更はまだ発生していない。"
+    },
+    {
+      "change_id": "X-B00-002",
+      "historical_concept_id": "H-B00-002",
+      "old_id": "H-B00-002",
+      "old_project_taxon_id": null,
+      "old_name_or_concept": "Brookesia nasus",
+      "new_ids": [
+        "T0167"
+      ],
+      "new_names": [
+        "Palleon nasus"
+      ],
+      "change_type": "属新設に伴う既存種の属移動",
+      "source_ids": [
+        "S-B00-029",
+        "S-B00-219"
+      ],
+      "affected_questions": [
+        "Q02-01",
+        "Q02-03",
+        "Q02-04"
+      ],
+      "mapping_scope": "nasusの対象。属の新設を種の新設と数えず、亜種paulianiを別種にしない。",
+      "mapping_certainty": "対象名の対応を確認",
+      "event_date": "2013-12-30",
+      "date_recorded": "2026-11-20",
+      "id_note": "初回作成以前の文献概念のため旧プロジェクトT番号なし。H番号は歴史的概念の参照用で、受理種として加算しない。現在版のT番号変更はまだ発生していない。"
+    },
+    {
+      "change_id": "X-B00-003",
+      "historical_concept_id": "H-B00-003",
+      "old_id": "H-B00-003",
+      "old_project_taxon_id": null,
+      "old_name_or_concept": "Brookesia lolontany",
+      "new_ids": [
+        "T0166"
+      ],
+      "new_names": [
+        "Palleon lolontany"
+      ],
+      "change_type": "属新設に伴う既存種の属移動",
+      "source_ids": [
+        "S-B00-029",
+        "S-B00-218"
+      ],
+      "affected_questions": [
+        "Q02-01",
+        "Q02-03",
+        "Q02-04"
+      ],
+      "mapping_scope": "lolontanyの対象。",
+      "mapping_certainty": "対象名の対応を確認",
+      "event_date": "2013-12-30",
+      "date_recorded": "2026-11-20",
+      "id_note": "初回作成以前の文献概念のため旧プロジェクトT番号なし。H番号は歴史的概念の参照用で、受理種として加算しない。現在版のT番号変更はまだ発生していない。"
+    },
+    {
+      "change_id": "X-B00-004",
+      "historical_concept_id": "H-B00-004",
+      "old_id": "H-B00-004",
+      "old_project_taxon_id": null,
+      "old_name_or_concept": "Rhampholeon kerstenii",
+      "new_ids": [
+        "T0200"
+      ],
+      "new_names": [
+        "Rieppeleon kerstenii"
+      ],
+      "change_type": "旧属の一部を新属へ移す",
+      "source_ids": [
+        "S-B00-030",
+        "S-B00-252"
+      ],
+      "affected_questions": [
+        "Q02-01",
+        "Q02-03",
+        "Q02-04"
+      ],
+      "mapping_scope": "この種の組合せだけを対応。旧Rhampholeon全体を一括置換しない。付録Cの全診断は未読。",
+      "mapping_certainty": "対象名の対応を確認",
+      "event_date": "2004",
+      "date_recorded": "2026-11-20",
+      "id_note": "初回作成以前の文献概念のため旧プロジェクトT番号なし。H番号は歴史的概念の参照用で、受理種として加算しない。現在版のT番号変更はまだ発生していない。"
+    },
+    {
+      "change_id": "X-B00-005",
+      "historical_concept_id": "H-B00-005",
+      "old_id": "H-B00-005",
+      "old_project_taxon_id": null,
+      "old_name_or_concept": "Rhampholeon brevicaudatus",
+      "new_ids": [
+        "T0199"
+      ],
+      "new_names": [
+        "Rieppeleon brevicaudatus"
+      ],
+      "change_type": "旧属の一部を新属へ移す",
+      "source_ids": [
+        "S-B00-030",
+        "S-B00-251"
+      ],
+      "affected_questions": [
+        "Q02-01",
+        "Q02-03",
+        "Q02-04"
+      ],
+      "mapping_scope": "この種の組合せだけを対応。旧Rhampholeon全体を一括置換しない。付録Cの全診断は未読。",
+      "mapping_certainty": "対象名の対応を確認",
+      "event_date": "2004",
+      "date_recorded": "2026-11-20",
+      "id_note": "初回作成以前の文献概念のため旧プロジェクトT番号なし。H番号は歴史的概念の参照用で、受理種として加算しない。現在版のT番号変更はまだ発生していない。"
+    },
+    {
+      "change_id": "X-B00-006",
+      "historical_concept_id": "H-B00-006",
+      "old_id": "H-B00-006",
+      "old_project_taxon_id": null,
+      "old_name_or_concept": "Rhampholeon brachyurus",
+      "new_ids": [
+        "T0198"
+      ],
+      "new_names": [
+        "Rieppeleon brachyurus"
+      ],
+      "change_type": "旧属の一部を新属へ移す",
+      "source_ids": [
+        "S-B00-030",
+        "S-B00-250"
+      ],
+      "affected_questions": [
+        "Q02-01",
+        "Q02-03",
+        "Q02-04"
+      ],
+      "mapping_scope": "この種の組合せだけを対応。旧Rhampholeon全体を一括置換しない。付録Cの全診断は未読。",
+      "mapping_certainty": "対象名の対応を確認",
+      "event_date": "2004",
+      "date_recorded": "2026-11-20",
+      "id_note": "初回作成以前の文献概念のため旧プロジェクトT番号なし。H番号は歴史的概念の参照用で、受理種として加算しない。現在版のT番号変更はまだ発生していない。"
+    },
+    {
+      "change_id": "X-B00-007",
+      "historical_concept_id": "H-B00-007",
+      "old_id": "H-B00-007",
+      "old_project_taxon_id": null,
+      "old_name_or_concept": "Calumma tigris",
+      "new_ids": [
+        "T0001"
+      ],
+      "new_names": [
+        "Archaius tigris"
+      ],
+      "change_type": "既存属名の復活・属移動",
+      "source_ids": [
+        "S-B00-031",
+        "S-B00-053"
+      ],
+      "affected_questions": [
+        "Q02-01",
+        "Q02-03",
+        "Q02-04"
+      ],
+      "mapping_scope": "Archaius Gray,1865の復活。新しい属名の創作とは書かない。",
+      "mapping_certainty": "対象名の対応を確認",
+      "event_date": "オンライン2010-09-08／号2011-04-23",
+      "date_recorded": "2026-11-20",
+      "id_note": "初回作成以前の文献概念のため旧プロジェクトT番号なし。H番号は歴史的概念の参照用で、受理種として加算しない。現在版のT番号変更はまだ発生していない。"
+    },
+    {
+      "change_id": "X-B00-008",
+      "historical_concept_id": "H-B00-008",
+      "old_id": "H-B00-008",
+      "old_project_taxon_id": null,
+      "old_name_or_concept": "Calumma nasutum sensu Prötzel et al. 2020（系統K）",
+      "new_ids": [
+        "T0074"
+      ],
+      "new_names": [
+        "Calumma hofreiteri"
+      ],
+      "change_type": "名前と対象集団の再対応・新種記載",
+      "source_ids": [
+        "S-B00-024",
+        "S-B00-025",
+        "S-B00-126"
+      ],
+      "affected_questions": [
+        "Q02-01",
+        "Q02-03",
+        "Q02-04"
+      ],
+      "mapping_scope": "2020年の系統Kに範囲を限定。旧nasutum全記録を機械的に置換しない。標本・地点・配列で個別に照合。",
+      "mapping_certainty": "対象名の対応を確認",
+      "event_date": "2025-10-30",
+      "date_recorded": "2026-11-20",
+      "id_note": "初回作成以前の文献概念のため旧プロジェクトT番号なし。H番号は歴史的概念の参照用で、受理種として加算しない。現在版のT番号変更はまだ発生していない。"
+    },
+    {
+      "change_id": "X-B00-009",
+      "historical_concept_id": "H-B00-009",
+      "old_id": "H-B00-009",
+      "old_project_taxon_id": null,
+      "old_name_or_concept": "過去にCalumma gallusとされた記録の一部",
+      "new_ids": [
+        "T0087"
+      ],
+      "new_names": [
+        "Calumma pinocchio"
+      ],
+      "change_type": "誤適用・旧概念の一部の対応",
+      "source_ids": [
+        "S-B00-025",
+        "S-B00-139"
+      ],
+      "affected_questions": [
+        "Q02-01",
+        "Q02-03",
+        "Q02-04"
+      ],
+      "mapping_scope": "全gallusの改名ではない。旧記録個別の割当ては未完。",
+      "mapping_certainty": "一部の対応を論文・DBが指摘。個別記録は確認待ち",
+      "event_date": "2025-10-30",
+      "date_recorded": "2026-11-20",
+      "id_note": "初回作成以前の文献概念のため旧プロジェクトT番号なし。H番号は歴史的概念の参照用で、受理種として加算しない。現在版のT番号変更はまだ発生していない。"
+    },
+    {
+      "change_id": "X-B00-010",
+      "historical_concept_id": "H-B00-010",
+      "old_id": "H-B00-010",
+      "old_project_taxon_id": null,
+      "old_name_or_concept": "Chamaeleo roperi（Nečas 2025の種扱い）",
+      "new_ids": [
+        "T0105"
+      ],
+      "new_names": [
+        "Chamaeleo dilepis"
+      ],
+      "change_type": "種から亜種へ戻す提案・採用分類との差",
+      "source_ids": [
+        "S-B00-032",
+        "S-B00-033",
+        "S-B00-157"
+      ],
+      "affected_questions": [
+        "Q02-01",
+        "Q02-03",
+        "Q02-04"
+      ],
+      "mapping_scope": "現在の親種T番号への参照先。下位の名前はChamaeleo dilepis roperiとして保持。単純な綴り変更としない。",
+      "mapping_certainty": "著者間で見解が分かれる。採用DBは亜種欄",
+      "event_date": "2025提案／2026反論",
+      "date_recorded": "2026-11-20",
+      "id_note": "初回作成以前の文献概念のため旧プロジェクトT番号なし。H番号は歴史的概念の参照用で、受理種として加算しない。現在版のT番号変更はまだ発生していない。"
+    },
+    {
+      "change_id": "X-B00-011",
+      "historical_concept_id": "H-B00-011",
+      "old_id": "H-B00-011",
+      "old_project_taxon_id": null,
+      "old_name_or_concept": "Chamaeleo martensi（Nečas 2025の種扱い）",
+      "new_ids": [
+        "T0105"
+      ],
+      "new_names": [
+        "Chamaeleo dilepis"
+      ],
+      "change_type": "種から亜種へ戻す提案・採用分類との差",
+      "source_ids": [
+        "S-B00-032",
+        "S-B00-033",
+        "S-B00-157"
+      ],
+      "affected_questions": [
+        "Q02-01",
+        "Q02-03",
+        "Q02-04"
+      ],
+      "mapping_scope": "現在の親種T番号への参照先。下位の名前はChamaeleo dilepis martensiとして保持。単純な綴り変更としない。",
+      "mapping_certainty": "著者間で見解が分かれる。採用DBは亜種欄",
+      "event_date": "2025提案／2026反論",
+      "date_recorded": "2026-11-20",
+      "id_note": "初回作成以前の文献概念のため旧プロジェクトT番号なし。H番号は歴史的概念の参照用で、受理種として加算しない。現在版のT番号変更はまだ発生していない。"
+    },
+    {
+      "change_id": "X-B00-012",
+      "historical_concept_id": "H-B00-012",
+      "old_id": "H-B00-012",
+      "old_project_taxon_id": null,
+      "old_name_or_concept": "Chamaeleo incognitus（Nečas 2025の提案名）",
+      "new_ids": [
+        "T0105"
+      ],
+      "new_names": [
+        "Chamaeleo dilepis"
+      ],
+      "change_type": "提案名の記録・命名上の反論",
+      "source_ids": [
+        "S-B00-032",
+        "S-B00-033",
+        "S-B00-034",
+        "S-B00-157"
+      ],
+      "affected_questions": [
+        "Q02-01",
+        "Q02-03",
+        "Q02-04"
+      ],
+      "mapping_scope": "DBの履歴の参照先として親種T番号へ結ぶ。名前の適格性の反論を生物学的な統合の最終証明に置き換えない。",
+      "mapping_certainty": "登録日時は未独立照合。受理種に追加しない",
+      "event_date": "2025提案／2026反論",
+      "date_recorded": "2026-11-20",
+      "id_note": "初回作成以前の文献概念のため旧プロジェクトT番号なし。H番号は歴史的概念の参照用で、受理種として加算しない。現在版のT番号変更はまだ発生していない。"
+    },
+    {
+      "change_id": "X-B00-013",
+      "historical_concept_id": "H-B00-013",
+      "old_id": "H-B00-013",
+      "old_project_taxon_id": null,
+      "old_name_or_concept": "Calumma maltheとして扱われた北部集団",
+      "new_ids": [
+        "T0077"
+      ],
+      "new_names": [
+        "Calumma krystalae"
+      ],
+      "change_type": "種の分割に関する対応（原著要旨まで）",
+      "source_ids": [
+        "S-B00-026",
+        "S-B00-129"
+      ],
+      "affected_questions": [
+        "Q02-01",
+        "Q02-03",
+        "Q02-04"
+      ],
+      "mapping_scope": "旧maltheすべての改名ではない。残る現行maltheはT0080。北部のどの旧標本・地点が対象かは原著全文と旧記録で確認する。",
+      "mapping_certainty": "要旨で提案の内容を確認。旧記録の個別割当ては未確定",
+      "event_date": "オンライン2026-07-10／号2026年11月",
+      "date_recorded": "2026-11-20",
+      "id_note": "初回作成以前の文献概念のため旧プロジェクトT番号なし。H番号は歴史的概念の参照用で、受理種として加算しない。現在版のT番号変更はまだ発生していない。"
+    }
+  ],
+  "unresolved": [
+    {
+      "unresolved_id": "U-B00-001",
+      "q_ids": [
+        "Q02-04"
+      ],
+      "subject": "nasutum／gallusの旧研究の対象対応",
+      "status": "確認待ち",
+      "source_ids": [
+        "S-B00-024",
+        "S-B00-025",
+        "S-B00-134",
+        "S-B00-117"
+      ],
+      "what_is_unresolved": "旧研究ごとに標本番号・採集地・配列・系統記号を取り出し、hofreiteri／pinocchio等へ対応できるか判定する。",
+      "next_action": "旧研究ごとに標本番号・採集地・配列・系統記号を取り出し、hofreiteri／pinocchio等へ対応できるか判定する。",
+      "owner": "B00継続・B09・B10",
+      "blocking_scope": "該当旧記録の現行種への転記。無関係な種の調査は開始可。",
+      "reason_not_unknown_after_search": "必要な本文・標本対応・一次記録の確認が残るため「調べても不明」にしない。",
+      "date_recorded": "2026-11-20"
+    },
+    {
+      "unresolved_id": "U-B00-002",
+      "q_ids": [
+        "Q02-01",
+        "Q02-03",
+        "Q02-04"
+      ],
+      "subject": "dilepis群の提案と反論・命名記録",
+      "status": "確認待ち",
+      "source_ids": [
+        "S-B00-032",
+        "S-B00-033",
+        "S-B00-034",
+        "S-B00-157"
+      ],
+      "what_is_unresolved": "Main & Tilbury全文の公開版、Nečas version1/2の違い、ZooBank公式の登録日時、訂正・再公表を照合する。",
+      "next_action": "Main & Tilbury全文の公開版、Nečas version1/2の違い、ZooBank公式の登録日時、訂正・再公表を照合する。",
+      "owner": "B00継続",
+      "blocking_scope": "種を追加・統合したという最終断定。採用DBのdilepis名での探索は可。",
+      "reason_not_unknown_after_search": "必要な本文・標本対応・一次記録の確認が残るため「調べても不明」にしない。",
+      "date_recorded": "2026-11-20"
+    },
+    {
+      "unresolved_id": "U-B00-003",
+      "q_ids": [
+        "Q02-01",
+        "Q02-02"
+      ],
+      "subject": "robecchiiの階級・年・分布",
+      "status": "確認待ち",
+      "source_ids": [
+        "S-B00-252"
+      ],
+      "what_is_unresolved": "Mazuch2013等の昇格とその後の扱いの原典、1891/1892の出版年を照合する。DBの欄間の不整合を解決した扱いにしない。",
+      "next_action": "Mazuch2013等の昇格とその後の扱いの原典、1891/1892の出版年を照合する。DBの欄間の不整合を解決した扱いにしない。",
+      "owner": "B00継続・B09",
+      "blocking_scope": "robecchiiを別種として数えることと、その分布を割り振ること。",
+      "reason_not_unknown_after_search": "必要な本文・標本対応・一次記録の確認が残るため「調べても不明」にしない。",
+      "date_recorded": "2026-11-20"
+    },
+    {
+      "unresolved_id": "U-B00-004",
+      "q_ids": [
+        "Q02-01",
+        "Q02-02"
+      ],
+      "subject": "etienneiの階級と分布",
+      "status": "確認待ち",
+      "source_ids": [
+        "S-B00-158"
+      ],
+      "what_is_unresolved": "亜種欄と種扱いCommentの原典、後続の受理名一覧を照合する。",
+      "next_action": "亜種欄と種扱いCommentの原典、後続の受理名一覧を照合する。",
+      "owner": "B00継続・B09",
+      "blocking_scope": "etienneiの独立種数への加算、確定分布。",
+      "reason_not_unknown_after_search": "必要な本文・標本対応・一次記録の確認が残るため「調べても不明」にしない。",
+      "date_recorded": "2026-11-20"
+    },
+    {
+      "unresolved_id": "U-B00-005",
+      "q_ids": [
+        "Q02-01",
+        "Q02-02"
+      ],
+      "subject": "eisentrautiの種／亜種",
+      "status": "確認待ち",
+      "source_ids": [
+        "S-B00-284"
+      ],
+      "what_is_unresolved": "Barej et al.2010と別種扱いの原著を取得し、標本と遺伝・形態の範囲を比較する。",
+      "next_action": "Barej et al.2010と別種扱いの原著を取得し、標本と遺伝・形態の範囲を比較する。",
+      "owner": "B00継続・B10",
+      "blocking_scope": "該当集団の種境界の確定。",
+      "reason_not_unknown_after_search": "必要な本文・標本対応・一次記録の確認が残るため「調べても不明」にしない。",
+      "date_recorded": "2026-11-20"
+    },
+    {
+      "unresolved_id": "U-B00-006",
+      "q_ids": [
+        "Q02-05"
+      ],
+      "subject": "parsoniiの命名年1824／1825",
+      "status": "確認待ち",
+      "source_ids": [
+        "S-B00-136",
+        "S-B00-035"
+      ],
+      "what_is_unresolved": "Cuvier原記載と実際の刊行日を確認。取得表記は上書きせず、採用年の理由を別欄で記録する。",
+      "next_action": "Cuvier原記載と実際の刊行日を確認。取得表記は上書きせず、採用年の理由を別欄で記録する。",
+      "owner": "B00継続・B14",
+      "blocking_scope": "命名年の最終訂正。生態の探索そのものは開始可。",
+      "reason_not_unknown_after_search": "必要な本文・標本対応・一次記録の確認が残るため「調べても不明」にしない。",
+      "date_recorded": "2026-11-20"
+    },
+    {
+      "unresolved_id": "U-B00-007",
+      "q_ids": [
+        "Q02-01",
+        "Q02-03",
+        "Q02-04"
+      ],
+      "subject": "Vences et al.2026のCalumma原著全文と旧maltheの対応",
+      "status": "確認待ち",
+      "source_ids": [
+        "S-B00-026",
+        "S-B00-129",
+        "S-B00-132"
+      ],
+      "what_is_unresolved": "無料公開の正式本文・補足を入手し、標本数、方法、診断、旧malthe北部集団の記録とkrystalaeとの対応範囲を確認する。現在は要旨・書誌まで。",
+      "next_action": "無料公開の正式本文・補足を入手し、標本数、方法、診断、旧malthe北部集団の記録とkrystalaeとの対応範囲を確認する。現在は要旨・書誌まで。",
+      "owner": "B00継続・B01・B10",
+      "blocking_scope": "要旨にない具体的な方法・診断・数値と、旧maltheの現行種への一括転記。",
+      "reason_not_unknown_after_search": "必要な本文・標本対応・一次記録の確認が残るため「調べても不明」にしない。",
+      "date_recorded": "2026-11-20"
+    },
+    {
+      "unresolved_id": "U-B00-008",
+      "q_ids": [
+        "Q02-01",
+        "Q02-04"
+      ],
+      "subject": "Tilbury & Tolley2009の残りの本文",
+      "status": "確認待ち",
+      "source_ids": [
+        "S-B00-028"
+      ],
+      "what_is_unresolved": "p58–68の本文と付表を入手し、属を分けた診断形質・対応種の全体を確認する。",
+      "next_action": "p58–68の本文と付表を入手し、属を分けた診断形質・対応種の全体を確認する。",
+      "owner": "B00継続・B02",
+      "blocking_scope": "Trioceros全種の詳細診断をこの資料から作ること。",
+      "reason_not_unknown_after_search": "必要な本文・標本対応・一次記録の確認が残るため「調べても不明」にしない。",
+      "date_recorded": "2026-11-20"
+    },
+    {
+      "unresolved_id": "U-B00-009",
+      "q_ids": [
+        "Q01-02"
+      ],
+      "subject": "Anderson2016の方法・補足",
+      "status": "確認待ち",
+      "source_ids": [
+        "S-B00-017"
+      ],
+      "what_is_unresolved": "全文とSupplementary Table S1等を実際に開き、個体数と試行数、温度、性・段階、測定量を照合する。検索抜粋だけで方法確認済みにしない。",
+      "next_action": "全文とSupplementary Table S1等を実際に開き、個体数と試行数、温度、性・段階、測定量を照合する。検索抜粋だけで方法確認済みにしない。",
+      "owner": "B05",
+      "blocking_scope": "性能の詳細値・最大値を本文で確定すること。",
+      "reason_not_unknown_after_search": "必要な本文・標本対応・一次記録の確認が残るため「調べても不明」にしない。",
+      "date_recorded": "2026-11-20"
+    },
+    {
+      "unresolved_id": "U-B00-010",
+      "q_ids": [
+        "Q01-01"
+      ],
+      "subject": "全科の形態の共通点と例外",
+      "status": "確認待ち",
+      "source_ids": [
+        "S-B00-010",
+        "S-B00-013",
+        "S-B00-011"
+      ],
+      "what_is_unresolved": "全属を対象に部位・性・成長段階別の例外表を作り、近縁群の系統更新を確認する。",
+      "next_action": "全属を対象に部位・性・成長段階別の例外表を作り、近縁群の系統更新を確認する。",
+      "owner": "B01・B02・B07 → B19前半",
+      "blocking_scope": "Q01-01の最終確定のみ。基盤の引渡しを止めない。",
+      "reason_not_unknown_after_search": "必要な本文・標本対応・一次記録の確認が残るため「調べても不明」にしない。",
+      "date_recorded": "2026-11-20"
+    },
+    {
+      "unresolved_id": "U-B00-011",
+      "q_ids": [
+        "Q01-02"
+      ],
+      "subject": "色の仕組み・機能・種間差",
+      "status": "確認待ち",
+      "source_ids": [
+        "S-B00-014",
+        "S-B00-015"
+      ],
+      "what_is_unresolved": "補足と後続研究を読み、色合い／明るさ、種・性・段階、実験／野外、熱への働きの実証と仮説を分ける。",
+      "next_action": "補足と後続研究を読み、色合い／明るさ、種・性・段階、実験／野外、熱への働きの実証と仮説を分ける。",
+      "owner": "B03 → B19前半",
+      "blocking_scope": "Q01-02の色の最終確定。",
+      "reason_not_unknown_after_search": "必要な本文・標本対応・一次記録の確認が残るため「調べても不明」にしない。",
+      "date_recorded": "2026-11-20"
+    },
+    {
+      "unresolved_id": "U-B00-012",
+      "q_ids": [
+        "Q01-02"
+      ],
+      "subject": "眼の協調と感覚・後続研究",
+      "status": "確認待ち",
+      "source_ids": [
+        "S-B00-016",
+        "S-B00-022",
+        "S-B00-023"
+      ],
+      "what_is_unresolved": "眼球運動と知覚を分け、2015補足・後続研究を確認。2025視神経原著を読むなら2026訂正も合わせる。",
+      "next_action": "眼球運動と知覚を分け、2015補足・後続研究を確認。2025視神経原著を読むなら2026訂正も合わせる。",
+      "owner": "B04 → B19前半",
+      "blocking_scope": "Q01-02の眼の最終確定。",
+      "reason_not_unknown_after_search": "必要な本文・標本対応・一次記録の確認が残るため「調べても不明」にしない。",
+      "date_recorded": "2026-11-20"
+    },
+    {
+      "unresolved_id": "U-B00-013",
+      "q_ids": [
+        "Q01-03"
+      ],
+      "subject": "生活場所・雌雄・成長・大小の全体像",
+      "status": "確認待ち",
+      "source_ids": [
+        "S-B00-013",
+        "S-B00-018"
+      ],
+      "what_is_unresolved": "野外の活動・休息の場所を分け、頭胴長と全長、性・成熟の根拠をそろえて比較表を作る。最小・最大順位は基準日まで再検索。",
+      "next_action": "野外の活動・休息の場所を分け、頭胴長と全長、性・成熟の根拠をそろえて比較表を作る。最小・最大順位は基準日まで再検索。",
+      "owner": "B06〜B09 → B19前半",
+      "blocking_scope": "Q01-03の最終確定、全種の最大最小の断定。",
+      "reason_not_unknown_after_search": "必要な本文・標本対応・一次記録の確認が残るため「調べても不明」にしない。",
+      "date_recorded": "2026-11-20"
+    },
+    {
+      "unresolved_id": "U-B00-014",
+      "q_ids": [
+        "Q02-05"
+      ],
+      "subject": "236種の和名・現地名の未確認",
+      "status": "確認待ち",
+      "source_ids": [
+        "S-B00-043",
+        "S-B00-047",
+        "S-B00-046",
+        "S-B00-052"
+      ],
+      "what_is_unresolved": "国内動物誌・辞典・原著・機関用例で和名を確認。現地名は言語・地域・話者・時期・指す範囲を記録する。名前を創作しない。",
+      "next_action": "国内動物誌・辞典・原著・機関用例で和名を確認。現地名は言語・地域・話者・時期・指す範囲を記録する。名前を創作しない。",
+      "owner": "B10・B12・B13",
+      "blocking_scope": "未確認名を本文の確定名として使うこと。学名での調査は開始可。",
+      "reason_not_unknown_after_search": "必要な本文・標本対応・一次記録の確認が残るため「調べても不明」にしない。",
+      "date_recorded": "2026-11-20"
+    },
+    {
+      "unresolved_id": "U-B00-015",
+      "q_ids": [
+        "Q01-03",
+        "Q02-04"
+      ],
+      "subject": "自然分布・移入・DB欄の不一致",
+      "status": "確認待ち",
+      "source_ids": [
+        "S-B00-179",
+        "S-B00-063",
+        "S-B00-151",
+        "S-B00-156",
+        "S-B00-050"
+      ],
+      "what_is_unresolved": "08-range-cautions.mdの対象を優先し、現在の同定、記録日、自然分布／移入／定着、型産地の訂正を原著で確認する。",
+      "next_action": "08-range-cautions.mdの対象を優先し、現在の同定、記録日、自然分布／移入／定着、型産地の訂正を原著で確認する。",
+      "owner": "B09（B01の分布整理後）",
+      "blocking_scope": "確定分布図・国別集計。仮の探索用概略としての使用は可。",
+      "reason_not_unknown_after_search": "必要な本文・標本対応・一次記録の確認が残るため「調べても不明」にしない。",
+      "date_recorded": "2026-11-20"
+    },
+    {
+      "unresolved_id": "U-B00-016",
+      "q_ids": [
+        "Q02-03",
+        "Q02-04"
+      ],
+      "subject": "241種の原記載と名前履歴の独立照合",
+      "status": "確認待ち",
+      "source_ids": [
+        "S-B00-001",
+        "S-B00-002"
+      ],
+      "what_is_unresolved": "種台帳の未読欄から原記載・改訂を順に取得し、旧組合せ、異名、誤綴り、誤適用を区別する。DB Referencesの存在を読了扱いにしない。",
+      "next_action": "種台帳の未読欄から原記載・改訂を順に取得し、旧組合せ、異名、誤綴り、誤適用を区別する。DB Referencesの存在を読了扱いにしない。",
+      "owner": "B00継続・B10・B14",
+      "blocking_scope": "全種の原記載読了・全異名対応完成という表示。",
+      "reason_not_unknown_after_search": "必要な本文・標本対応・一次記録の確認が残るため「調べても不明」にしない。",
+      "date_recorded": "2026-11-20"
+    },
+    {
+      "unresolved_id": "U-B00-017",
+      "q_ids": [
+        "Q01-05",
+        "Q02-03"
+      ],
+      "subject": "補足・生データと独立性",
+      "status": "確認待ち",
+      "source_ids": [
+        "S-B00-011",
+        "S-B00-012",
+        "S-B00-019"
+      ],
+      "what_is_unresolved": "補足・生データの内容と版を確認し、同じ系統樹の再解析を別の標本研究と数えない。独自の検定と共通データを分ける。",
+      "next_action": "補足・生データの内容と版を確認し、同じ系統樹の再解析を別の標本研究と数えない。独自の検定と共通データを分ける。",
+      "owner": "B01・B14",
+      "blocking_scope": "同じ原典を独立な裏付けとして加算すること。",
+      "reason_not_unknown_after_search": "必要な本文・標本対応・一次記録の確認が残るため「調べても不明」にしない。",
+      "date_recorded": "2026-11-20"
+    },
+    {
+      "unresolved_id": "U-B00-018",
+      "q_ids": [
+        "Q02-02"
+      ],
+      "subject": "化石・候補種・地域型の全件台帳",
+      "status": "確認待ち",
+      "source_ids": [
+        "S-B00-008",
+        "S-B00-001"
+      ],
+      "what_is_unresolved": "それぞれの対象一覧を別に作る。化石は後の再同定を確認し、候補は正式記載の有無を調べる。現生受理種へ混ぜない。",
+      "next_action": "それぞれの対象一覧を別に作る。化石は後の再同定を確認し、候補は正式記載の有無を調べる。現生受理種へ混ぜない。",
+      "owner": "B01・B09・B12・B16",
+      "blocking_scope": "各カテゴリーを網羅済みとする表示。241の採用版集計は使える。",
+      "reason_not_unknown_after_search": "必要な本文・標本対応・一次記録の確認が残るため「調べても不明」にしない。",
+      "date_recorded": "2026-11-20"
+    },
+    {
+      "unresolved_id": "U-B00-019",
+      "q_ids": [
+        "Q02-03"
+      ],
+      "subject": "Nadzikambia2026の新種各記載と補足",
+      "status": "確認待ち",
+      "source_ids": [
+        "S-B00-027"
+      ],
+      "what_is_unresolved": "各新種の全記載・図表・付録を確認する。方法・結果の主要節を読んだことと、4種それぞれの診断完了を区別する。",
+      "next_action": "各新種の全記載・図表・付録を確認する。方法・結果の主要節を読んだことと、4種それぞれの診断完了を区別する。",
+      "owner": "B10（対象選定後）",
+      "blocking_scope": "4種の詳細な診断や保全評価の確定。",
+      "reason_not_unknown_after_search": "必要な本文・標本対応・一次記録の確認が残るため「調べても不明」にしない。",
+      "date_recorded": "2026-11-20"
+    }
+  ],
+  "snapshot_manifest": {
+    "snapshot_id": "B00-20261120",
+    "research_date_jst": "2026-11-20",
+    "adopted_basis": "The Reptile Database 2026-11-20取得オンライン版（2026-10-01配布チェックリストと名称集合一致）",
+    "provisional_book_cutoff": "2026-11-20",
+    "family_query": {
+      "source_url": "https://reptile-database.reptarium.cz/advanced_search?taxon=Chamaeleonidae&submit=Search",
+      "condition": {
+        "taxon": "Chamaeleonidae",
+        "submit": "Search"
+      },
+      "retrieval_start_utc": "2026-11-20T10:39:43Z",
+      "retrieval_end_utc": "2026-11-20T10:39:46Z",
+      "retrieval_start_jst": "2026-11-20T19:39:43+09:00",
+      "retrieval_end_jst": "2026-11-20T19:39:46+09:00",
+      "scope": "科指定検索の全241受理名行。未整理の原表記・元行順を保持。",
+      "saved_factual_extract": "snapshots/family-query-facts.json",
+      "full_html_saved_in_deliverable": false
+    },
+    "official_checklist": {
+      "url": "https://www.reptile-database.org/data/reptile_checklist_2026_10.xlsx",
+      "download_complete_time_utc_from_file_mtime": "2026-11-20T10:39:57.099930+00:00",
+      "download_time_kind": "ローカル保存完了時刻。HTTP応答時刻ではない。",
+      "data_collection_deadline": "2026-09-15",
+      "release_date": "2026-10-01",
+      "announcement": "ca. 2026-10-26",
+      "sha256": "463275b93d1f2efc5dd467a120f380aa977d69ec7819a2cab2b7ae21a7bf88c5",
+      "bytes": 733456,
+      "original_local_working_path": "/workspace/scratch/6b091d4109fb/b00_work/reptile_checklist_2026_10.xlsx",
+      "original_redistributed": false,
+      "source_sheet": "reptile checklist Oct 2026",
+      "filter": {
+        "Family": "Chamaeleonidae"
+      },
+      "factual_subset_saved": "snapshots/checklist-family-facts.json",
+      "source_row_count": 241
+    },
+    "individual_pages": {
+      "scope": "241受理種の見出し・所属・名前履歴・亜種・Common Names・分布欄、取得できたCommentの点検",
+      "retrieval_date_jst": "2026-11-20",
+      "response_files_completion_window_jst": "2026-11-20T19:43:07+09:00 ～ 2026-11-20T19:46:04+09:00",
+      "timestamp_limit": "全ページのHTTP取得開始時刻を個別保存していない。バッチ応答の保存完了時刻と確認日を記録。",
+      "factual_extract": "snapshots/species-page-fields-facts.json",
+      "synonym_relation_limit": "原表記の使用履歴であり、全行の関係を原典で再判定したものではない。"
+    },
+    "other_acquisition": {
+      "taxa_csv": "一部の表示は取得。直接取得403で全ファイル未取得。計数には不使用。"
+    },
+    "preservation_limits": [
+      "データベース・配布Excelの全文再配布条件の全確認には至っていないため、公開元の全文・画像・論文全文・非公開診断を成果へ同梱しない。",
+      "名前・命名者年・出典行などの事実抽出と、自作の照合結果・要約を固定して保存。整理後のtaxa.jsonとは区別。",
+      "元Excelの作業用一次保管先は記録するが、成果物としての永続的な全文保管は保証しない。再取得時はSHA-256と対象科の事実抽出で照合する。",
+      "精密な標本採集座標・タイプ産地を広域分布の抽出から外した。元資料の該当欄位置は資料台帳に残す。"
+    ],
+    "normalized_inventory": "taxa.json",
+    "snapshot_files": [
+      {
+        "path": "snapshots/family-query-facts.json",
+        "sha256": "27718e161a5e0470f4cadb01a08f92462d4647a8acad2cd533d54e659a77fbdf",
+        "bytes": 61394
+      },
+      {
+        "path": "snapshots/checklist-family-facts.json",
+        "sha256": "40c7535f9243cb540b2457768b494fbe5aa3d432de1cf8b0e3bc285216bc65d3",
+        "bytes": 53185
+      },
+      {
+        "path": "snapshots/species-page-fields-facts.json",
+        "sha256": "63e962486599ffbb024263af4221850ee364b2173d0ba6e44448321f59bbe5a8",
+        "bytes": 397910
+      }
+    ]
+  }
+}

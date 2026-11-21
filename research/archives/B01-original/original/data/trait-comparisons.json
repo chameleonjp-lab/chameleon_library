@@ -1,0 +1,680 @@
+[
+  {
+    "comparison_id": "M-B01-001",
+    "claim_id": "C-B01-090",
+    "taxon_ids": [
+      "T0103"
+    ],
+    "comparison": "カメレオンの前足と後足は5本の指を異なる組合せで束ねる。外見の2分割を2本指と説明しない。",
+    "conditions": {
+      "sample": "C.calyptratusの発生系列と8属の比較標本。補足標本数未確認",
+      "sex_stage": "胚・成体標本",
+      "environment": "飼育胚26°C"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-059",
+        "locator": "Fig.1; Methods; Figs15/18"
+      }
+    ],
+    "evidence_state": "裏付けあり",
+    "limits": [
+      "比較の全種で全個体の指・骨数を検証したわけではない。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-002",
+    "claim_id": "C-B01-091",
+    "taxon_ids": [
+      "T0103"
+    ],
+    "comparison": "手首・足首の独立した骨要素には属間の違いがあり、胚の骨の前段階や癒合を追うと、消失・再獲得の見かけが変わる。",
+    "conditions": {
+      "sample": "8属の標本比較、Palleonは他論文3D画像",
+      "sex_stage": "胚と成体",
+      "fitness": "未測定"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-059",
+        "locator": "pp.15–17 comparative anatomy; pp.19–23 Discussion"
+      }
+    ],
+    "evidence_state": "条件付き",
+    "limits": [
+      "骨数増加が握力を増すことはこの論文では直接測定していない。",
+      "原著のhigher/basalを「進歩した／原始的な動物」と言い換えない。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-003",
+    "claim_id": "C-B01-092",
+    "taxon_ids": [
+      "T0011",
+      "T0018"
+    ],
+    "comparison": "2014年のBradypodion実験では前足の引き離し力が細い試験棒で大きかったが、尾の力には同じ一律の差がなかった。走力は別の平らな走路で測っており、棒径の比較ではない。",
+    "conditions": {
+      "sample": "採集171（85雌86雄）、5形態群7地点。解析数は変動",
+      "unknown_taxa": [
+        "Type A",
+        "Type B",
+        "Type C"
+      ],
+      "temperature": "28–32°Cで自発的体温調節後、外気で測定",
+      "substrate": "直径4.0/9.25mm; 前足は水平、尾は垂直に引く",
+      "sex_stage": "雌雄を別解析、野外採集",
+      "sprint_protocol": "走力は平らな1 m走路の25 cm区間を測定。棒径による握力比較とは別試験。"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-050",
+        "locator": "Methods performance; Results performance tables"
+      }
+    ],
+    "evidence_state": "条件付き",
+    "limits": [
+      "後足の力を測っていない。温度を完全に同値へ固定した試験ではない。",
+      "引く方向と棒の太さの範囲に依存する。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-004",
+    "claim_id": "C-B01-093",
+    "taxon_ids": [
+      "T0017",
+      "T0020"
+    ],
+    "comparison": "環境の大分類が同じでも、実際に利用する枝径と手足の大きさは一致しないことがある。2025年のfynbos2群ではtaeniabronchumの手足が大きく、groendalの手足が小さかった。",
+    "conditions": {
+      "sample": "形態232（111雌121雄）; 夜間使用枝300記録（142/86/72）",
+      "unknown_taxa": [
+        "Bradypodion “groendal”"
+      ],
+      "stage": "吻端肛門長36mm未満を除外",
+      "environment": "Eastern Cape,野外"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-057",
+        "locator": "Morphology results; Habitat results; Discussion paragraphs3–4; Tables2/5/10"
+      }
+    ],
+    "evidence_state": "条件付き",
+    "limits": [
+      "夜間の休息枝。風の強さによる選択は逸話的説明で未測定。",
+      "形態・利用枝の関連は移植実験による適応の証明ではない。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-005",
+    "claim_id": "C-B01-094",
+    "taxon_ids": [
+      "T0001",
+      "T0014",
+      "T0015",
+      "T0048",
+      "T0084",
+      "T0103",
+      "T0109",
+      "T0127",
+      "T0191",
+      "T0199",
+      "T0224"
+    ],
+    "comparison": "尾椎の比較では、樹上性群に多数の遠位尾椎がある傾向と、地上性でも残る系統由来の形態の両方が見られた。",
+    "conditions": {
+      "sample": "13種各1標本を列挙。T.melleri除外。縮小解析はさらに2種除外",
+      "sex_stage": "本文で性・成熟度を確認できず",
+      "environment": "保存標本",
+      "unresolved_taxon_mappings": [
+        {
+          "author_name": "Kinyongia fischeri",
+          "voucher": "AH0133",
+          "candidate_taxon_id": "T0142",
+          "status": "保留"
+        },
+        {
+          "author_name": "Nadzikambia baylissi",
+          "voucher": "BOR21128",
+          "candidate_taxon_id": "T0160",
+          "status": "保留：2026年のPEM R21128との番号対応の確認が必要"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-058",
+        "locator": "§2.1–2.4, §3.1–3.3, §4.1–4.3, Table1"
+      }
+    ],
+    "evidence_state": "条件付き",
+    "limits": [
+      "握力、筋収縮、耐荷重の直接測定ではない。",
+      "尾の根元と先端の椎骨を交換可能な標本として扱えない。",
+      "少数個体、外れ値除外、末端解像度制約。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-006",
+    "claim_id": "C-B01-095",
+    "taxon_ids": [
+      "T0015"
+    ],
+    "comparison": "頭飾りの高さは咬合力と同じ指標ではない。B.pumilumの性×環境の4区分では、体サイズを考慮した頭幅と咬合力の関連が多重比較補正後も3区分で残ったが、開放環境の雌では明確でなかった。頭飾り高さの関連は明確でなかった。",
+    "conditions": {
+      "sample": "105成体。開放環境24雌33雄、閉鎖環境23雌25雄",
+      "temperature": "25±2°C",
+      "measurement": "5回の最大咬合力、5mm咬み板",
+      "subgroup_result": "Table3: 頭幅の残差の関連は雄の両環境と閉鎖環境雌で多重比較補正後に有意。開放環境雌は補正後非有意。"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-051",
+        "locator": "Results; Fig.1E/F; Table3"
+      }
+    ],
+    "evidence_state": "裏付けあり",
+    "limits": [
+      "頭飾りを操作しておらず、頭幅が直接原因であることまでは示さない。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-007",
+    "claim_id": "C-B01-096",
+    "taxon_ids": [
+      "T0015"
+    ],
+    "comparison": "B.pumilumの雄の争いでは相対的な頭飾り高さが勝敗と関連したが、同じデータで体長・体重に有意な関係は検出されなかった。",
+    "conditions": {
+      "sample": "36成体雄、107対戦; 雌比較20",
+      "environment": "Stellenbosch野外採集、単独飼育後の実験",
+      "temperature": "試行28°C",
+      "effect": "casque係数0.61±0.28SE, P=.028; standardized .51"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-052",
+        "locator": "pp.1267–1268 Tables1/3; Results Predictors of fighting ability"
+      }
+    ],
+    "evidence_state": "条件付き",
+    "limits": [
+      "107独立個体ではない。",
+      "体サイズ極小の雄は除外。頭飾り操作なし、経験項は未測定能力と交絡しうる。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-008",
+    "claim_id": "C-B01-097",
+    "taxon_ids": [
+      "T0120"
+    ],
+    "comparison": "F.labordiでは雄同士の勝敗を説明する最上位モデルに体サイズと体サイズを考慮した鼻突起長が含まれ、鼻突起は短い方向を示した。ただしその効果の区間は広い。交尾成立には体サイズと鼻突起幅が関連した。",
+    "conditions": {
+      "sample": "雄同士26組; 交尾成立解析21組（成功13/不成功8）",
+      "environment": "Ranobe屋外中立囲い,2003-12-20–2004-02-06",
+      "sex_stage": "成体、野外採集翌日",
+      "duration": "各30分",
+      "rostral_length_effect": "最上位モデルのオッズ比0.62、95%信頼区間0.33–1.10（1を含む）。モデル選択による関連と係数の不確かさを分ける。"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-053",
+        "locator": "pp.1082–1083; Tables1–3"
+      }
+    ],
+    "evidence_state": "条件付き",
+    "limits": [
+      "26組に対して多数候補モデル。最良モデルだけで機構や生涯適応度を断定しない。",
+      "短い鼻突起の効果の推定区間は、効果なしを表すオッズ比1をまたぐ。短いほど必ず有利という規則にはしない。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-009",
+    "claim_id": "C-B01-098",
+    "taxon_ids": [
+      "T0133"
+    ],
+    "comparison": "F.verrucosusでは大きい雄が争いに勝ちやすく、交尾成立には背中の数えた突起数や頭飾り高さが関連したが、争いの標本は7組と少ない。",
+    "conditions": {
+      "sample": "雄同士7組; 交尾成立解析18組（9成功/9不成功）",
+      "effect": "争いで吻端肛門長1mm差のオッズ比1.18,95%区間1.03–1.57",
+      "count_definition": "背中の高い突起だけを数える。小突起を除外"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-053",
+        "locator": "pp.1083–1084; Tables4–5"
+      }
+    ],
+    "evidence_state": "条件付き",
+    "limits": [
+      "突起数は全突起の解剖学的総数ではなく年齢の影響を受けうる。",
+      "年齢・経験説は解釈。年齢を操作・追跡していない。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-010",
+    "claim_id": "C-B01-099",
+    "taxon_ids": [
+      "T0065",
+      "T0074",
+      "T0082",
+      "T0087"
+    ],
+    "comparison": "Calumma nasutum群の柔らかな鼻先の突起を、一律に接触戦闘の武器と呼ぶ根拠はない。",
+    "conditions": {
+      "sample": "分類比較標本と生体の観察、機能操作実験なし",
+      "trait": "皮膚主体の曲がる突起",
+      "sex_stage": "主に成体雄の突起比較"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-045",
+        "locator": "pp.461–462 Function and evolution of rostral appendages"
+      }
+    ],
+    "evidence_state": "条件付き",
+    "limits": [
+      "Parcher1974の切除実験は本調査未読。",
+      "信号・迷彩・捕食者への効果の相対的重要性は不明。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-011",
+    "claim_id": "C-B01-100",
+    "taxon_ids": [
+      "T0015"
+    ],
+    "comparison": "性別による体サイズと形の違いは同じ方向とは限らない。B.pumilumでは雌が体長で大きくても、雄が相対的に長い尾と大きな頭飾りをもつ。",
+    "conditions": {
+      "sample": "36雄20雌",
+      "effect": "平均吻端肛門長:雄78.1±1.0mm,雌84.7±1.4mm（SE）",
+      "stage": "成体、特定集団"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-052",
+        "locator": "Table1 Sexual dimorphism"
+      }
+    ],
+    "evidence_state": "裏付けあり",
+    "limits": [
+      "標本で小さい雄を除外しているため野外の性差の大きさを過小評価しうる。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-012",
+    "claim_id": "C-B01-101",
+    "taxon_ids": [
+      "T0103"
+    ],
+    "comparison": "C.calyptratusでは40–43日齢の精巣除去後も雄らしい大きさと頭飾り成長が続き、処置後の雄の生殖腺由来アンドロゲンが必須という仮説は支持されなかった。",
+    "conditions": {
+      "sample": "初期5群各8=40; 成長解析7/6/7/7/6=33",
+      "stage": "40–43日齢処置、最長89週齢まで。成長解析33には63–72週齢で死亡した5個体も含む。",
+      "temperature": "周囲23–26°C,日光浴部約34°C",
+      "environment": "飼育、単独、2血縁母由来"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-054",
+        "locator": "Methods; Results Figs1–3; Discussion"
+      }
+    ],
+    "evidence_state": "条件付き",
+    "limits": [
+      "出生前・処置前の効果、性染色体、卵巣作用を分離していない。",
+      "非有意は効果ゼロの証明ではない。卵巣ホルモン説は未検証。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-013",
+    "claim_id": "C-B01-102",
+    "taxon_ids": [
+      "T0103"
+    ],
+    "comparison": "同研究では成体時点の頭長と頭飾りの関係が似ていても、成長中の傾きは雌雄で異なった。成体比率だけでは成長機構を説明できない。",
+    "conditions": {
+      "sample": "成長解析は33個体。成体頭形の比較は術後56週の時点。89週齢の終点比較と同一視しない。",
+      "repeated_measures": "急成長期2週ごと、その後4週ごと",
+      "result": "去勢雄の成長関係は対照雄と差を検出せず; 対照雌は傾きが低い"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-054",
+        "locator": "Results Head shape lines187–190; Discussion lines217–223"
+      }
+    ],
+    "evidence_state": "裏付けあり",
+    "limits": [
+      "頭長は本研究の代理変数。吻端肛門長の成長を直接観測したと書かない。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-014",
+    "claim_id": "C-B01-103",
+    "taxon_ids": [
+      "T0103"
+    ],
+    "comparison": "大きさや能力と防御行動の関連は確認できても、生存への効果は別の試験を要する。C.calyptratusの模型試験では大きさ・相対咬合力と威嚇、相対走力と逃走に関連が見られた。",
+    "conditions": {
+      "sample": "27雄のうち健康理由で1除外、26解析",
+      "size": "吻端肛門長3.4–22.6cm,1.26–166g",
+      "trials": "各16回、開放/閉鎖植生×鳥/蛇模型×4反復",
+      "performance_temperature": "31.7°Cで1時間馴化"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-055",
+        "locator": "Methods; Results Tables1–2"
+      }
+    ],
+    "evidence_state": "条件付き",
+    "limits": [
+      "幼体と大きい個体の供給元が異なる。",
+      "模型試験は死亡回避効果の直接測定ではない。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-015",
+    "claim_id": "C-B01-104",
+    "taxon_ids": [
+      "T0040"
+    ],
+    "comparison": "B.nanaの成熟判定は見た目の小ささだけによらず、雄の発達した交尾器と雌の体内卵を用いた。ただし雄1雌1である。",
+    "conditions": {
+      "sample": "雄ホロタイプ1、雌パラタイプ1",
+      "measurements": "雄SVL13.5mm,尾8.1mm;雌SVL19.2mm,尾9.7mm",
+      "site": "Sorata,2012採集",
+      "stage": "雄発達交尾器、雌CTで発達卵2を確認"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-056",
+        "locator": "Taxonomy; Table1; Fig3; Discussion"
+      }
+    ],
+    "evidence_state": "条件付き",
+    "limits": [
+      "2個体から平均・性差の分布を推定しない。",
+      "本文尾長比の性別取り違え疑いがある。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-016",
+    "claim_id": "C-B01-105",
+    "taxon_ids": [
+      "T0040"
+    ],
+    "comparison": "小型種で雄の交尾器が相対的に大きい傾向が報告されたが、雌との大きさの適合が原因かは未検証である。",
+    "conditions": {
+      "sample": "4属52種97成体雄、解析は種平均",
+      "effect": "相対交尾器長と体長Spearman R=-.358,P=.0085",
+      "B_nana": "交尾器長/SVL18.5%"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-056",
+        "locator": "genital allometry; Fig6; Discussion; Methods"
+      }
+    ],
+    "evidence_state": "条件付き",
+    "limits": [
+      "系統補正なし。",
+      "比率に分母として体サイズを使うため共通成分の影響を評価する必要がある。",
+      "雌の生殖器構造・機械的適合を測定していない。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-017",
+    "claim_id": "C-B01-107",
+    "taxon_ids": [],
+    "comparison": "広域比較は頭部・体幹の11形質が繰り返し現れ失われたと推定したが、165種で全形質の戦闘機能を実証した研究ではない。",
+    "conditions": {
+      "sample": "165種、雌雄11有無形質、図鑑由来",
+      "analysis": "尤度復元と100通りの確率的変化史を作成し、そのうち最初の10通りで統計結果の感度を比較。",
+      "traits": "著者がweapons sensu latoとまとめた形質"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-060",
+        "locator": "Data collection; Gains and losses; Discussion"
+      }
+    ],
+    "evidence_state": "条件付き",
+    "limits": [
+      "S-B01-045は柔らかな鼻突起を武器と一括する機能解釈に留保を示す。",
+      "著者公開PDFの方法・結果の該当箇所を追加確認。全補足と生データ再解析は未了。",
+      "多くの形質で異率モデルの適合が良いが、著者は希少状態の根の復元を問題視して等率モデルを採用。樹形の分布を通じた感度解析は行っていない。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-018",
+    "claim_id": "C-B01-108",
+    "taxon_ids": [
+      "T0061",
+      "T0058",
+      "T0080"
+    ],
+    "comparison": "Calummaの大きな後頭葉をもつ形態群は、2026年の核ゲノム規模解析で単一の祖先群にまとまらなかった。似た形から近縁関係を直接決められない。",
+    "conditions": {
+      "sample": "全体77試料=Calumma71＋Furcifer6,1643遺伝領域,8135SNP",
+      "comparison": "全体解析と別の種系統推定"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-046",
+        "locator": "§3.1, §3.7, Fig2"
+      }
+    ],
+    "evidence_state": "裏付けあり",
+    "limits": [
+      "非単系統だけから、後頭葉の獲得・喪失の全順序は確定しない。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-019",
+    "claim_id": "C-B01-109",
+    "taxon_ids": [
+      "T0015"
+    ],
+    "comparison": "B.pumilumの環境型は、2009年のND2の集団構造では外見に対応する二つの単位にならず、地理的近さの関係が強かった。",
+    "conditions": {
+      "sample": "ND2 43個体,502bp,14地点;27新規+16既存",
+      "result": "距離による構造r=.71,P<.01"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-051",
+        "locator": "Genetic methods/results; Table1; Fig2"
+      }
+    ],
+    "evidence_state": "条件付き",
+    "limits": [
+      "mtDNA1領域だけで遺伝子交流の有無・全系統独立性を確定しない。",
+      "環境型の遺伝性をこの研究で共通環境実験したわけではない。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-020",
+    "claim_id": "C-B01-110",
+    "taxon_ids": [
+      "T0017",
+      "T0020"
+    ],
+    "comparison": "2025年のventrale複合群の形態・環境・遺伝の一致は生態的種分化モデルに整合するが、現在の遺伝子流動と祖先由来の共有を分離しきれていない。",
+    "conditions": {
+      "sample": "ND2 42;マイクロサテライト18座位（taeniabronchum2座位増幅せず）;総数本文144/内訳143",
+      "unknown_taxa": [
+        "groendal"
+      ],
+      "morphology": "232個体"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-057",
+        "locator": "Population genetics results; Discussion"
+      }
+    ],
+    "evidence_state": "条件付き",
+    "limits": [
+      "STRUCTURE/DAPCは3群、Genelandは5群。ventrale内は距離による差でも説明可能。",
+      "受精・雑種適応度・接触域の密な調査・選択係数を測っていない。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-021",
+    "claim_id": "C-B01-119",
+    "taxon_ids": [
+      "T0075",
+      "T0085"
+    ],
+    "comparison": "C.jejyとC.peltierorumは外見が大きく違うが、核とミトコンドリアの両方で浅く近縁な関係を示す。ただしミトコンドリアではC.peltierorumが側系統となり、二種を単純な相互単系統の姉妹関係とは表せない。急速な形態進化という著者の説明は、年代や選択を直接測ったものではない。",
+    "conditions": {
+      "sample": "研究内の両種標本、種別nは補足未再集計",
+      "geography": "著者の既知範囲では異所的",
+      "mitochondrial_topology": "Marojejyのpeltierorum群が、Tsaratanana/Bemanevika/Ampotsidyのpeltierorum群+C.jejyに対する姉妹群。peltierorumは側系統（§3.3, Fig.4）。"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-046",
+        "locator": "§3.1; §3.3 Fig.4（peltierorum側系統）; §3.4; §3.7"
+      }
+    ],
+    "evidence_state": "条件付き",
+    "limits": [
+      "浅い枝だけで種の同一化をしない。",
+      "形態差が性選択で生じたという部分は仮説。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-022",
+    "claim_id": "C-B01-120",
+    "taxon_ids": [
+      "T0015",
+      "T0017",
+      "T0020"
+    ],
+    "comparison": "似た環境型に似た頭飾りがあることは収斂の候補となるが、全形質・雌雄が同じ方向へ変化するとは限らない。",
+    "conditions": {
+      "sex_stage": "雌雄を別解析",
+      "traits": "頭飾り、手足、尾で別パターン"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-057",
+        "locator": "Morphology results; Discussion paragraphs3–4"
+      },
+      {
+        "source_id": "S-B01-051",
+        "locator": "Results/Discussion"
+      }
+    ],
+    "evidence_state": "条件付き",
+    "limits": [
+      "形態群の重なり、サイズ補正法、同じ指標の異なる定義に注意。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-023",
+    "claim_id": "C-B01-123",
+    "taxon_ids": [
+      "T0015",
+      "T0011",
+      "T0018"
+    ],
+    "comparison": "2009年pumilumでは開放環境雄の体サイズを統計的に考慮した咬合力が高い一方、2014年の別のBradypodion放散では形態群間のサイズ補正咬合力差を検出しなかった。",
+    "conditions": {
+      "comparison": "同一種の環境型と複数形態群の比較は対象が異なる",
+      "temperature": "2009:25±2°C;2014:28–32°C自己調節後外気",
+      "analysis": "体サイズ補正・斜率の扱いが異なる"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-051",
+        "locator": "Fig1D; Table2"
+      },
+      {
+        "source_id": "S-B01-049",
+        "locator": "Results Ecomorphological differences"
+      }
+    ],
+    "evidence_state": "条件付き",
+    "limits": [
+      "同じ対象の直接的再現失敗ではない。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-024",
+    "claim_id": "C-B01-124",
+    "taxon_ids": [
+      "T0011",
+      "T0018"
+    ],
+    "comparison": "2014年の4形態群では雌の大きさによる絶対咬合力と、閉鎖環境2群での雄の相対咬合力の優位を区別する必要がある。",
+    "conditions": {
+      "sample": "155個体79雄76雌;TypeA/B含む",
+      "effect": "relative雄優位thamnobates P=.004,TypeB P=.003;開放2群非有意",
+      "absolute": "雌の絶対優位は全群有意ではない"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-049",
+        "locator": "Results Sexual dimorphism; Ecomorphological differences"
+      }
+    ],
+    "evidence_state": "条件付き",
+    "limits": [
+      "自然選択と性選択の相対強度は本研究で直接測定していない。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  },
+  {
+    "comparison_id": "M-B01-025",
+    "claim_id": "C-B01-126",
+    "taxon_ids": [
+      "T0040"
+    ],
+    "comparison": "Brookesiaの小型化の回数と原因は確定しない。最小級の種が姉妹種でないことだけでは、独立小型化と大型への逆戻りを一意に分けられない。",
+    "conditions": {
+      "data": "既存分子系統と体サイズ比較",
+      "ecology": "nanaの詳細な微小生息場所・食性等は乏しい"
+    },
+    "sources": [
+      {
+        "source_id": "S-B01-056",
+        "locator": "Discussion on miniaturization, p.10"
+      }
+    ],
+    "evidence_state": "条件付き",
+    "limits": [
+      "体サイズの祖先状態の全感度解析はない。"
+    ],
+    "scope": "研究内の比較。241種の均一データ表ではない。"
+  }
+]
