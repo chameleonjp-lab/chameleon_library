@@ -1,0 +1,63 @@
+{
+  "reviewer": "B05追補担当（B08著者とは別のAI）",
+  "review_date": "2026-11-21",
+  "initial_record": "initial-independent-review.json",
+  "frozen_manifest_sha256": "eb1ca20aeb7bc55e5bc22c84f589f778f974136235bb1538586c4703402cf7fd",
+  "verified_frozen_files": 20,
+  "initial_claim_count": 25,
+  "revised_claim_count": 27,
+  "revised_checks": [
+    {
+      "finding": "R1",
+      "verified": true,
+      "evidence": "S015/C026–027、Q15-01、U015と依存表を確認。査読前、28℃例外、旧研究と異なる分析を明記。"
+    },
+    {
+      "finding": "R2",
+      "verified": true,
+      "evidence": "C002はsiblingsをきょうだいとし、同一クラッチを確定しない。"
+    },
+    {
+      "finding": "R3",
+      "verified": true,
+      "evidence": "C014は主要産卵期と孵化期の間隔からの推定と明記。S010の閲覧範囲には追加で確認した段落を区別。"
+    },
+    {
+      "finding": "R4",
+      "verified": true,
+      "evidence": "S002・S006の著者欄を同論文書誌で再照合。J. L. Banks、Lucas F. Chauke、Jennifer C. Jacksonを確認。"
+    }
+  ],
+  "additional_claims": [
+    {
+      "claim_id": "C-B08-026",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11398420/",
+      "location": "Results: Environmental impact on sex determination; Methods: Environment and sex determination",
+      "finding": "3母体4温度群、割付49+47+48+48=192、うち非生存2。産卵後70–160日の条件と、28℃だけで雄になる卵のほうが重いこと、著者の総合解釈を本文で照合。温度×卵重の公表統計を再解析していない。",
+      "verdict": "明示した条件と査読前の版に限り対応"
+    },
+    {
+      "claim_id": "C-B08-027",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11398420/",
+      "location": "同じResults/Methods。Methods: Sex chromosome analysisも照合。",
+      "finding": "外形を2担当が判定し不一致は合意まで再判定。遺伝子判定担当は外形結果を知らず、5例は外形雄・遺伝的雌。著者は外見の誤判定が妥当と解釈した。温度による性逆転を確定しない。既往の遺伝的データについては2018年原著由来の再利用を識別。",
+      "verdict": "明示した条件と査読前の版に限り対応"
+    }
+  ],
+  "observed_content_sha256": {
+    "claims.json": "28fb1a9a58849b9e74bd9421d71b8f838c3db0d9c096bfeb6691dc1a2154242a",
+    "sources.json": "d69ac91b64ae153eaf5f424017c9b5269371b031ad0f887bcf68888537494f7e",
+    "questions.json": "98a127e430a88254b221df403ce350ac00daa3f303b405e91b8005a61bfc62f9",
+    "unresolved.json": "e3a45a3c41b0c342d7fc0cf7531350950965971612f86f2bdb8b3c185f043299",
+    "search-log.json": "43c1e295ae139f222cffa4b22098452d8f8f687d846de93a00577556c8ea9fa4"
+  },
+  "observed_hash_rule": "各JSON配列から各レコード最上位のreview_status/date_checked/reviewed_atのみ除外し、UTF-8、ensure_ascii=False、sort_keys=True、separators=(comma,colon)で直列化。",
+  "review_result": "初稿4件の指摘について科学的な記述修正を確認。追加2主張は一次の査読前原著に限定して対応。",
+  "source_access_limits": "S004/S006/S008/S014は一次要旨まで。S009は原著要旨と出版社の方法冒頭。S010は要旨と本文の該当段落だけ。補足・全試料・全統計を再現していない。",
+  "questions": 5,
+  "unresolved_retained_initial": 14,
+  "unresolved_added": 1,
+  "closed_issue_ids": [],
+  "human_peer_review": false,
+  "scientific_completion": false
+}
