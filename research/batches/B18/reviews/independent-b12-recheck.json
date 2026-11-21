@@ -1,0 +1,410 @@
+{
+  "reviewer": "別作業担当AI / B12担当 /root/b09_regions",
+  "review_type": "独立AI再確認。人間の学術査読ではない。",
+  "rechecked_at_utc": "2026-11-21T16:49:47.672135+00:00",
+  "subject": "B18 修正作業版",
+  "initial_manifest_sha256": "d501f5964923e834f03e6eb1f17a4ee2c959f02ac993a1860b54d155cce27f63",
+  "decision": "3軽微指摘は解消。全27重要主張は現在の限定内で支持。提出準備へ進める。",
+  "findings": [
+    {
+      "finding_id": "R-B18-B12-001",
+      "status": "解消",
+      "check": "C021の主論文参照がp.4 Performance of ATACSへ変わり、03-claims.mdとも一致。原PDF p.4を再読して25.5°C超と−20°Cを確認。補足・機器の限定は不変。"
+    },
+    {
+      "finding_id": "R-B18-B12-002",
+      "status": "解消",
+      "check": "F-CH30-02に各科学例の原著5Sと4Cが対応し、07-figures.mdでも同じ対応を確認。S008は編集方針として分離。"
+    },
+    {
+      "finding_id": "R-B18-B12-003",
+      "status": "解消",
+      "check": "C005と03-claims.mdを単著Bennettへ修正。原PDF p.1のAlbert F. Bennett表示を再読。"
+    }
+  ],
+  "hash_spec": {
+    "excluded_top_level_fields": [
+      "date_checked",
+      "review_status",
+      "independent_review",
+      "source_recheck",
+      "recheck"
+    ],
+    "serialization": "json.dumps(record_without_exclusions, ensure_ascii=False, sort_keys=True); default separators; UTF-8; no final newline"
+  },
+  "counts": {
+    "important_claims": 27,
+    "initial_review_covered": 27,
+    "specific_findings_rechecked": 3,
+    "closed_findings": 3,
+    "unresolved_review_findings": 0,
+    "unchanged_scientific_content_hashes": 25,
+    "reference_field_only_changes": 2,
+    "unchanged_science_statement_conditions_limits": 27,
+    "frozen_files_unchanged": 24
+  },
+  "claim_hashes": [
+    {
+      "claim_id": "C-B18-001",
+      "reviewed_scientific_content_sha256": "2a09bc9d9380a908b93173d0c52fd15bd38f501374cc9d199d86717ddaf36529",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-002",
+      "reviewed_scientific_content_sha256": "8cbf82e5f5a13bf796079cafb622e4d894b64c8b75fa5dfcdd0ba9061aab846b",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-003",
+      "reviewed_scientific_content_sha256": "5af3aa1ba3b4d699ae766d2ec6092bacff6985a1908c21de4e045b28ba977f49",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-004",
+      "reviewed_scientific_content_sha256": "28ae5a4e1dca22ef4cf0d1b0630ccdf981ccfbf993d11d8fd811eb74c18db117",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-005",
+      "reviewed_scientific_content_sha256": "640b70785ae9295c405390b7ddc22d9d5c0a890d63e28be8bea3099a22a381f0",
+      "changed_from_initial_content_hash": true,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-006",
+      "reviewed_scientific_content_sha256": "30d30f765c01c478dfccd993e1a7403edff0d0022928392e21041a25899495cf",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-007",
+      "reviewed_scientific_content_sha256": "5a503ba96d73861b0a1bb50cbe644a489e25b150c231a6a02dc67e016ab78381",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-008",
+      "reviewed_scientific_content_sha256": "7f6b30c432b40c1854d03469d16164f272f331c1fd1efd9cefc5995b6341a708",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-009",
+      "reviewed_scientific_content_sha256": "15e0dc759da00cf2b132494c2ba5af808f96c0065f672ebd0ae4d5acb8bad2d9",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-010",
+      "reviewed_scientific_content_sha256": "bb138b73457b1be199ee3106a0ab4cb029b2184dced49ceb36f4adf839e9383c",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-011",
+      "reviewed_scientific_content_sha256": "2ca03794e2907a3f0f10bbf7b44769bf2a7e478cac0c377c8f386adab0722a0c",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-012",
+      "reviewed_scientific_content_sha256": "104b3b65531be292d117fae874cda0b6aa9f2570de3034754de5d56d6c9b2803",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-013",
+      "reviewed_scientific_content_sha256": "d5d5c9b715249e363f5d79e4d04fb42b33976d2d635a0fcbfc900ce09bc8aea6",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-014",
+      "reviewed_scientific_content_sha256": "552c98904e685ab2a2f4bc923dd608eff2a0f55f1ec62239218acc97ac148c24",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-015",
+      "reviewed_scientific_content_sha256": "184c613b47ddfa97f86b9e136855d151e246ea01007ae6d84c009044016caa3c",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-016",
+      "reviewed_scientific_content_sha256": "961a90d8f2a848c1038099f71fb6b0c9cb5da9b882b7fddfe2c5291467fddb6b",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-017",
+      "reviewed_scientific_content_sha256": "fcb2eed9023f57ebd5e91fff0d80308aabcf1e808c5da2c911382fb28a34ff10",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-018",
+      "reviewed_scientific_content_sha256": "bf81d75fd9afa82e951853345e289a3e00b7190c66ba9862cc285776bf8ebc66",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-019",
+      "reviewed_scientific_content_sha256": "2b96895c4507487ea134f1c5d8052824b001a75ce92581a9be07029729c5e998",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-020",
+      "reviewed_scientific_content_sha256": "f7019f2e7d684cf2c5247445e98464ab91d081ba7e4b0b9fe68261317ad1bf28",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-021",
+      "reviewed_scientific_content_sha256": "12cc1e207f638841d6a4ab7d6a1f979cb1faf6683b5ae85889e07fd3a9c53afc",
+      "changed_from_initial_content_hash": true,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-022",
+      "reviewed_scientific_content_sha256": "a1800a8cab431b2c7285b6138ff5fb4ec6dc4d972523c0b052e356d09303eff0",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-023",
+      "reviewed_scientific_content_sha256": "cdfcc7bd0f233bc54e4e1826a362ddbe942e642a889f304752bee2a1bda2b036",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-024",
+      "reviewed_scientific_content_sha256": "8022a1b7b4b682e110fe67b8aa905015297e8d1e15a3c4da0b10d7d02906072f",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-025",
+      "reviewed_scientific_content_sha256": "b5aacbcc0239c060dad5f02bab90c8c8197935570ee8eb3e3b2b24c11666854d",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-026",
+      "reviewed_scientific_content_sha256": "bfe8fe42c2c54a050a1df3a536ace0e9ab604d0b34aa5d1ab65fe88312962fa2",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    },
+    {
+      "claim_id": "C-B18-027",
+      "reviewed_scientific_content_sha256": "21fee17c8cd4db2327e701bcbc7c2bf7a764d65e8e812768ad9960a6b250aa0f",
+      "changed_from_initial_content_hash": false,
+      "science_statement_conditions_limits_unchanged": true,
+      "verdict": "修正を含め現在の限定内で支持"
+    }
+  ],
+  "reference_only_changes": [
+    {
+      "claim_id": "C-B18-005",
+      "fields": [
+        "exact_locations"
+      ]
+    },
+    {
+      "claim_id": "C-B18-021",
+      "fields": [
+        "exact_locations"
+      ]
+    }
+  ],
+  "frozen_files": [
+    {
+      "path": "01-report.md",
+      "sha256": "26dabea412880698a31be3e8f1ef8ec0e138587c11d6a803a9ebfcd6e04dea57",
+      "matches": true
+    },
+    {
+      "path": "02-sources.md",
+      "sha256": "e3dd94b8cc151482a074ac5d5e0a60ed1104df3a5470ec9a97e24c46e906aa90",
+      "matches": true
+    },
+    {
+      "path": "03-claims.md",
+      "sha256": "88b198c355a6f747ccd03d7e97c98574c6a5e21c8ea9ae7dd5609361a52d10cf",
+      "matches": true
+    },
+    {
+      "path": "04-search-log.md",
+      "sha256": "7e53a47c71ed9df22ecf22a9e5a75d4ce37f43dfbee2b2104c0629cdf67381c3",
+      "matches": true
+    },
+    {
+      "path": "05-comparisons.md",
+      "sha256": "9a7e472083d934c9766d87ae2e413533398b4bb2d2beb19e70a2381f62eaed30",
+      "matches": true
+    },
+    {
+      "path": "06-unresolved.md",
+      "sha256": "42bc4c8a70f6b0a26142c74a521bbc5126f9579a954318be57531c51c0d6657c",
+      "matches": true
+    },
+    {
+      "path": "07-figures.md",
+      "sha256": "bcad2d60a81631d4f734a9b1a3704441d01cb2a3b6c6610bb0a4ae166911e58d",
+      "matches": true
+    },
+    {
+      "path": "08-handoff.md",
+      "sha256": "2378f4b21dde742beee915179fa44853d2d9d5bc8131315de80b1b19a6be45ea",
+      "matches": true
+    },
+    {
+      "path": "09-verification.md",
+      "sha256": "cf8df99fecf3a594376fdaccae4108dbfba2b2d4ac2bc417a6bca0c0af655b5a",
+      "matches": true
+    },
+    {
+      "path": "README.md",
+      "sha256": "dede90ed307a1374b35462260d8407638aa1e9908a6c0cb0b326c5b81d0c45bc",
+      "matches": true
+    },
+    {
+      "path": "claims.json",
+      "sha256": "f2faea6dd4267fed48d25ae568155f5ec4b827cb181a34bfd54df06ebde5de80",
+      "matches": true
+    },
+    {
+      "path": "data/dimension-check.json",
+      "sha256": "ee718217378cf2e56a1465c34f8954eea3f387d10bce6e14c76630719561179b",
+      "matches": true
+    },
+    {
+      "path": "data/suction-trials.json",
+      "sha256": "0c61d8f55a28c971951a810e65611b96d556b5fdb6fe20839aeb8d00b9560321",
+      "matches": true
+    },
+    {
+      "path": "data/unresolved-map.json",
+      "sha256": "c71883f70698e95cb6717804b0cd04a2c07f87f59469d2cf74d01289b498b886",
+      "matches": true
+    },
+    {
+      "path": "evidence.md",
+      "sha256": "8d3ef382166a0b93f9693ce99e3eae6a4b15c4485bb84dc6439972a2bd9d1f72",
+      "matches": true
+    },
+    {
+      "path": "figure-designs.json",
+      "sha256": "5f63a3727f230d08ecf646f49800b7865a8ce0eaa3d7236c6c7a92bbf201ca6a",
+      "matches": true
+    },
+    {
+      "path": "input-audit.json",
+      "sha256": "1a2a39fef20b5d1185681f3f283b9fcbcb0d9c3dd080faa6b475e4ed6f8eaf78",
+      "matches": true
+    },
+    {
+      "path": "project-state.json",
+      "sha256": "90bd81151ac21578fceb9886dac0af1796dd0f762fa68e1cd894f67c06de760d",
+      "matches": true
+    },
+    {
+      "path": "questions.json",
+      "sha256": "7d7fade893329feaf4b4a05bd7fe31925c4b1636f0dc37dd5bf77d2b2a63e193",
+      "matches": true
+    },
+    {
+      "path": "search-log.json",
+      "sha256": "1d6e6fa9af080262f81a3029bcaea3484d1e902e45e9bdb4fd1b610753d3092b",
+      "matches": true
+    },
+    {
+      "path": "sources.json",
+      "sha256": "98b697ab919a7458592a6a340f220539ec7feffdda028d14be4024fca9103012",
+      "matches": true
+    },
+    {
+      "path": "study-comparisons.json",
+      "sha256": "214c4dc660c8a002e986128abb6a9ba6c4769190d414f97798e3585eb85bc39c",
+      "matches": true
+    },
+    {
+      "path": "unresolved.json",
+      "sha256": "1cd0af148868bda19870728bef89b63616537040a5d223030851f8a91b178a93",
+      "matches": true
+    },
+    {
+      "path": "verification.json",
+      "sha256": "4107c503dc3689d380040b30a8efb019637aeb2cd4491bc60eefbbcb011dfcf1",
+      "matches": true
+    }
+  ],
+  "current_rechecked_file_hashes": [
+    {
+      "path": "claims.json",
+      "sha256": "b32697db4bc33864bcdba0db570c6a8368d5f10da54626b8bb9526081fcf0fa2"
+    },
+    {
+      "path": "03-claims.md",
+      "sha256": "2f0153dc4e2bf5640721b6d78fa9ec8403ec81b88539ae923f50ae299e940567"
+    },
+    {
+      "path": "figure-designs.json",
+      "sha256": "94c976506c7c2c4fa3496cfd0e52ddf60ceb350af8820bec3fa7b063bc4814d6"
+    },
+    {
+      "path": "07-figures.md",
+      "sha256": "79601c88977d89a7494fa52d1a4c65afd3ea12c6c4da41fe74052e539fd89e9e"
+    }
+  ],
+  "past_review_file_hashes": [
+    {
+      "path": "reviews/independent-b12-claim-coverage.json",
+      "sha256": "8d0b3ec06d412417382b5672f8d63b3f62c26894ae8379a512f52d08887cbc87"
+    },
+    {
+      "path": "reviews/independent-b12-review.json",
+      "sha256": "52c9b3d0d622869d9a729cc6cd0499b8b133ef332e79fd41d591f983148351a3"
+    },
+    {
+      "path": "reviews/independent-b12-review.md",
+      "sha256": "395cd64950ef48a31ef4894518e0d538f80e5b955ba8a76991af6798d2318ef7"
+    },
+    {
+      "path": "reviews/independent-b12-source-audit.json",
+      "sha256": "c0406285ff57a361c47309bb127dd30db2ce7fbd12363dc6c58e097a3d8cda86"
+    }
+  ],
+  "limits": "初回に確認した原資料の範囲を維持。未取得補足、動画、独立製作数、原著内の圧力/色・寸法百分率の差は解決扱いにしない。科学内容ハッシュには参照箇所も含むため、参照だけ直した2件も変化として記録した。全書受入・全文再解析の宣言ではない。"
+}

@@ -1,0 +1,48 @@
+{
+  "project": "カメレオンライブラリー",
+  "repository": "https://github.com/chameleonjp-lab/chameleon_library",
+  "batch": "B18",
+  "version": "0.2-reviewed",
+  "research_date": "2026-11-22",
+  "timezone": "Asia/Tokyo",
+  "edition_cutoff": "2026-11-20",
+  "base_commit": "68d5c8a4a9c018b67494f95248b9ae1a684bde4b",
+  "work_branch": "research/B18-synthesis-applications-20261122",
+  "is_complete": false,
+  "deliverable_stage": "初稿固定→別AI全27主張レビュー→軽微3件修正→別AI再確認、Draft PR提出準備",
+  "counts": {
+    "questions": 5,
+    "sources": 8,
+    "claims": 27,
+    "searches": 22,
+    "unresolved": 12,
+    "figures": 3,
+    "comparisons": 4
+  },
+  "next_ids": {
+    "S": "S-B18-009",
+    "C": "C-B18-028",
+    "L": "L-B18-023",
+    "U": "U-B18-013",
+    "M": "M-B18-005",
+    "F": "F-CH30-04"
+  },
+  "question_statuses": {
+    "Q30-01": "調査中",
+    "Q30-02": "調査中",
+    "Q30-03": "限定的回答",
+    "Q30-04": "調査中",
+    "Q30-05": "限定的回答"
+  },
+  "new_engineering_research_groups": 4,
+  "group_count_note": "異なる原著4件。本文・補足・転載・既存科学研究の再確認を加算しない。独立装置数・独立再現実験数の確定とは異なる。",
+  "human_peer_review": false,
+  "publication": {
+    "state": "PR提出前の作成時点",
+    "draft": true,
+    "merged": false,
+    "pr_number": null
+  },
+  "initial_input_commit": "b5e7f348b8dff8195689290a03101d928e75143c",
+  "current_main_note": "初稿後にPR21–31がmainへ統合。C027の65問はb5e7f3で固定した当時の入力。最新全体件数は取りまとめ管理PRで再集計する。"
+}
