@@ -2,7 +2,7 @@
 
 2026年11月21日に、計画v1.0のCH10・Q10-01〜05について英語の原著を再調査した。版の仮締切は11月20日。前回の[調査報告](https://github.com/chameleonjp-lab/chameleon_library/blob/f186882c4a9ae2c200139d076ee5ff72f647d937/research/batches/B05/01-report.md)に対し、新たに3報を登録し、既出の4報を再度開いた。5問はいずれも限定的回答で、14票のうち6票で読めた根拠が増えた。閉じた票はない。
 
-**野外で舌を発射した回数と、口に戻した後の動きを、別々の原著で確かめられた。** 南アフリカの1地点では、観察中に舌を発射した7個体の15回すべてで捕獲した。狙った後に発射を取りやめた例もあり、見つけた餌がどれだけ口に入ったかはわからない。別の飼育実験では、旧学名 *Chamaeleo jacksonii* の成体3個体について、噛む動きと餌を咽頭へ運ぶ動きを映像で区別した。嚥下のときにどの筋が働いたかは、この比較からはわからない。［[Butler 2005](https://www2.hawaii.edu/~mbutler/PDFs/Butler05.pdf)・[So ほか 1992](https://fishlab.ucdavis.edu/wp-content/uploads/sites/397/2020/06/So-et-al-1992.pdf)］
+**野外で舌を発射した回数と、口に戻した後の動きを、別々の原著で確かめられた。** 南アフリカの1地点では、観察中に舌を発射した7個体の15回すべてで捕獲した。狙った後に発射を取りやめた例もあり、見つけた餌がどれだけ口に入ったかはわからない。別の飼育実験では、旧学名 *Chamaeleo jacksonii* の成体3個体について、餌の位置と舌骨の動きから、噛む動きと餌を咽頭へ運ぶ動きの典型例を選び、計15周期を比較した。嚥下のときにどの筋が働いたかは、この比較からはわからない。［[Butler 2005](https://www2.hawaii.edu/~mbutler/PDFs/Butler05.pdf)・[So ほか 1992](https://fishlab.ucdavis.edu/wp-content/uploads/sites/397/2020/06/So-et-al-1992.pdf)］
 
 2004年の原著では、発射時の映像の速度と加速度から出力を求めた本文の式まで確認した。2025年の原著は、弾性の役割にも触れながら、筋と棒状の骨格の間で力を伝える仕組みを扱う。両研究が示す弾性の寄与を数値で比べるには、後者の式と補足の確認が要る。［[de Groot・van Leeuwen 2004](https://umdberg.pbworks.com/f/deGroot2004.pdf)・[Zeng ほか 2025](https://www.sciencedirect.com/science/article/pii/S0960982225010309)］
 

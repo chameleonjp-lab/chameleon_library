@@ -6,7 +6,7 @@
   "timezone": "Asia/Tokyo",
   "base_commit": "f186882c4a9ae2c200139d076ee5ff72f647d937",
   "plan_version": "1.0",
-  "scope": "CH10・通常Web調査。候補は版締切以前の資料。初稿作成者による照合。",
+  "scope": "CH10・通常Web調査。候補は版締切以前の資料。",
   "classification": {
     "species": 241,
     "genera": 12,
@@ -81,7 +81,7 @@
       "previous_access": "PMC本文・表",
       "access": "誌面PDFの該当箇所",
       "url": "https://scispace.com/pdf/ballistic-tongue-projection-in-chameleons-maintains-high-1y9fdnrkig.pdf",
-      "location": "PNAS Early Editionの公開再掲。PDF p.1 Resultsとp.2 Table 2、同じDOIのPMC本文・表も照合。",
+      "location": "PNAS Early Editionの公開再掲。誌面p.1 Resultsとp.2 Table 2（配信PDFの2〜3枚目）、同じDOIのPMC本文・表も照合。",
       "limitations": "最終号の出版社直配信PDF、正誤表、個体別データでの説明を確認できていない。",
       "independent_new_study": false
     },
@@ -150,7 +150,7 @@
       ],
       "kind": "同一原著の版面照合",
       "claim": "15℃引戻しの最大出力は早期公開版PDFでも本文34.4、表69±12 W/kgで一致しない。",
-      "location": "PDF pp.1–2、Results・Table 2。表は5個体で距離12.5 cmに調整した推定値の平均±標準誤差。",
+      "location": "誌面pp.1–2（配信PDFの表紙を含めて2〜3枚目）、Results・Table 2。表は5個体で距離12.5 cmに調整した推定値の平均±標準誤差。",
       "limits": "採用値は未定。推定した筋質量当たりの出力であり、力の単位ではない。",
       "status": "条件付き",
       "independent_studies": 1,
@@ -179,9 +179,9 @@
         "S-B05-016"
       ],
       "kind": "飼育個体の撮影",
-      "claim": "旧C. jacksoniiの記録では、噛む周期では餌が口の前方に留まり、輸送周期では舌骨が大きく後退して餌を咽頭へ運んだ。",
-      "location": "Methods、Results、Table II、Discussion。ナイロビ産成体3個体、体温20–22℃、コオロギ。2行動から選んだ計15周期を比較。",
-      "limits": "嚥下も一連の観察の記述に含むが、選択した15周期は咀嚼・輸送。嚥下時の筋活動や食道内の運動の定量は保留。",
+      "claim": "旧C. jacksoniiで、餌が前方に留まるか、舌骨が大きく後退するかなどを目印に、噛む動きと咽頭へ餌を運ぶ動きの典型的な周期を選んで比較した。",
+      "location": "Methods pp.48–50、Results、Table II、Discussion。ナイロビ産成体3個体、体温20–22℃、コオロギ。各個体・各行動で2〜3周期、合計15周期。同じ採食からは各行動につき最多1周期。判別が明瞭なものだけを解析。",
+      "limits": "選別に使った特徴を、独立に行動を識別できた証拠に数えない。嚥下の記述はあるが、この15周期の定量は咀嚼・口腔内輸送に限る。",
       "status": "条件付き",
       "independent_studies": 1,
       "study_count_note": "同じ原著の別版・再掲は1研究。",
@@ -497,5 +497,7 @@
     "U": "U-B05-015",
     "F": "F-B05-005"
   },
-  "scientific_completion": false
+  "scientific_completion": false,
+  "version": "v0.2-revised",
+  "review_stage": "別担当の指摘を受けて現行版を修正。個々の指摘の確認結果は独立担当が記録する。"
 }
