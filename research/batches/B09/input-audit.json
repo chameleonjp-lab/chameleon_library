@@ -1,0 +1,135 @@
+{
+  "base_commit": "6c5535ef6ec68beeba9d921969b2494223cbfc1a",
+  "date_checked": "2026-11-21",
+  "accessed_at": "2026-11-21T14:58:32.703916+00:00",
+  "scope": "計画v1.0、固定分類、B01の分布・旧名・復旧記録、B06/B08の書式と横断参照。読了の範囲は本文・必要節・JSON構造を区別。",
+  "classification": {
+    "species_count": 241,
+    "genera_count": 12,
+    "taxon_id_range": "T0001–T0241",
+    "edition_cutoff": "2026-11-20"
+  },
+  "files": [
+    {
+      "path": "docs/research/00-research-plan.md",
+      "sha256": "1ac8f941ab844568e4c6b6bd00e2eac0cd711e05bd25b17351f8523e3ee13051",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "docs/research/01-book-outline.md",
+      "sha256": "416341f499a26cde6f954a2d4d9e9c4d7ad7f039b4788ccb9b8d7348584d4415",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "docs/research/02-research-batches.md",
+      "sha256": "731b573672972f10f747da7663e7c1dc1a60a6db4d8ec1d61382f95f48729623",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "docs/research/03-evidence-templates.md",
+      "sha256": "bddeebf7798fd4639dae87f6ad3308910768ec51f4e57966ab628919c9f0d296",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "research/batches/B00/species-index.json",
+      "sha256": "f7303caa2b4cceaa6f246e8989cba6f7d34c89f346c435444c08f49b2f51a9e9",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "research/batches/B00/01-report.md",
+      "sha256": "e52c0edc326a98f638c38b4a52cb6f388ff1b789ef2bb2ad78ff66054e0d4ffe",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "research/batches/B00/07-handoff.md",
+      "sha256": "082e2fcd04daf4f22201b3145bf01a9549faa490f7e5583e30de88e969232732",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "research/batches/B01/01-report.md",
+      "sha256": "973d2ee8610b48fc3960fdb99aa59ccd2e5ce4eae12bbe4a38285da5096928fb",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "research/batches/B01/07-handoff.md",
+      "sha256": "e6f9ba265b515b52255be2dacd6e37a4ad73c88fa07eaeeb97df37024af178f8",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "research/archives/B00-original/manifest.json",
+      "sha256": "d9d602f54e474bd00943572cdc57c005174e033f99a4a34519893af4b6832f75",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "research/archives/B01-original/README.md",
+      "sha256": "a5edceb8e8ce0fa2e4f9b11ec6659d04699e4d43c9f7293117c36ca36e27a87a",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "research/archives/B01-original/manifest.json",
+      "sha256": "aa9c8ac6d1952f6ee6ecf5ede4ecf784b3a6c9192568b9d7eb08e0f558ed10e8",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "research/archives/B01-original/original/sources.json",
+      "sha256": "7d1a8946b1af08f714e4581ea0838257c48e53dc9b9a02bce47f51e1e63a973e",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "research/archives/B01-original/original/claims.json",
+      "sha256": "4753a0bec09281e5ffd47ca63e5decb88198efc6fd95275dd70c324eaca0f51c",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "research/archives/B01-original/original/data/distribution-cases.json",
+      "sha256": "fc51941c3de6e1b8f5ec22ce1e3a686199bdcc76abf5d062e2474ddb8299d0ac",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "research/archives/B01-original/original/data/taxon-concept-links.json",
+      "sha256": "eae17bab19987ffdcc7da90e471a1d307750c5b2d29af6bdd6ce3417705485c1",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "docs/research/audits/2026-11-21/archive-audit.md",
+      "sha256": "351e5ac090e939d9e902bffb19169dc173418a46bdee1b137d7c2eda02b85ed0",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "research/batches/B06/sources.json",
+      "sha256": "610892319e9da4858577fbe5f05ab0df98c88429247baa344380ddd5e7ef0fab",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "research/batches/B06/claims.json",
+      "sha256": "584f174c18e07cfa8a8e2cb083a23b38c005370880dedd20826f2a8ca70e7155",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "research/batches/B06/questions.json",
+      "sha256": "b21bbbf8249ecb1d30dcf6125925230ed979ef1e1c232d373312527830004501",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "research/batches/B08/claims.json",
+      "sha256": "37c5a1f010d8080d17e6d5f853409d18aaa148bd1c0ac92064f6c9425a80a09b",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "research/batches/B08/reviews/initial-independent-review.json",
+      "sha256": "95df5db4f92469775c0584785375ceb79dc7a8cf32dcd4dc44580451c6c115b4",
+      "scope": "必要節・レコードを参照"
+    },
+    {
+      "path": "research/batches/B08/reviews/scientific-recheck.json",
+      "sha256": "4a1d8a62c7ffb972608447a01b263a2a0ae694cebc2ae0c4f4004321c99f5393",
+      "scope": "必要節・レコードを参照"
+    }
+  ],
+  "not_publicly_recovered": [
+    "B00原taxa.jsonと原データ全表",
+    "B01原data/regional-coding.json",
+    "B01原search-log.json"
+  ],
+  "limitations": "原保管物を公開repoへ複製せず、241種の旧名と地域を全件独立照合したとはしない。"
+}

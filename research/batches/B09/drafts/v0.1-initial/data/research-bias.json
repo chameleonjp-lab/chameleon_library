@@ -1,0 +1,74 @@
+{
+  "not_a_bibliometric_census": true,
+  "observations": [
+    {
+      "area": "Madagascar",
+      "observed_in_this_batch": "Sorata・Vohimanaとnasutum/gallus改訂に重点がある",
+      "missing": "西部・南部・乾燥地・高地、Palleon等の原著",
+      "sources": [
+        "S-B09-002",
+        "S-B09-003",
+        "S-B09-004",
+        "S-B09-016"
+      ]
+    },
+    {
+      "area": "アフリカ大陸",
+      "observed_in_this_batch": "Mozambique/MalawiのNadzikambiaの新改訂が中心",
+      "missing": "西・中央・北東アフリカ、低地・草原の全属対照",
+      "sources": [
+        "S-B09-005"
+      ]
+    },
+    {
+      "area": "島・地中海・アジア",
+      "observed_in_this_batch": "Comoros、南Italy、Hawaiʻiを詳しく扱った",
+      "missing": "Seychelles本文、他の地中海、Arabia/Socotra、Sri Lanka本文、India/Pakistan",
+      "sources": [
+        "S-B09-006",
+        "S-B09-007",
+        "S-B09-008",
+        "S-B09-009",
+        "S-B09-010",
+        "S-B09-012"
+      ]
+    },
+    {
+      "area": "体サイズと生活",
+      "observed_in_this_batch": "B.nana追報と既存舌実験に偏る",
+      "missing": "大型候補の同じ部位の測定・体重、繁殖と生活史の全群比較",
+      "sources": [
+        "S-B09-003",
+        "S-B09-004",
+        "S-B09-015"
+      ]
+    }
+  ],
+  "local_institution_examples": [
+    {
+      "source_id": "S-B09-004",
+      "basis": "原著の著者所属を確認",
+      "institutions": [
+        "Université d’Antsiranana",
+        "Université d’Antananarivo",
+        "WWF Madagascar",
+        "Association Vahatra"
+      ],
+      "limit": "所属だけから個々の研究者の国籍・民族・調査分担を推測しない。"
+    },
+    {
+      "source_id": "S-B09-013",
+      "basis": "原著要旨を保管する地域資料サイト",
+      "institutions": [
+        "Environmental Information Service (Namibia)"
+      ],
+      "limit": "保管機関を原研究の実施機関とみなさない。"
+    }
+  ],
+  "language_limits": "主に英語原著。日本語・フランス語検索も行ったが全地域言語を網羅していない。",
+  "sampling_bias_examples": [
+    "夜の発見率、道沿いの到達可能性、季節ごとの探索日数、未調査の森林区画を分離する。",
+    "577観察を577個体、採録論文数を地域の研究総数としない。"
+  ],
+  "conclusion": "今回の不足は記録できるが、世界の研究空白の順位はまだ判断できない。"
+}

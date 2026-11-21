@@ -1,0 +1,237 @@
+{
+  "source_records": 18,
+  "distinct_original_research_publications": 13,
+  "count_explanation": "S002〜S008、S010、S012〜S016を原著論文の13刊行物として数える。S001は総覧、S009/S011/S017は機関・DB、S018は固定入力。本文未取得・要旨確認の原著も含むため、13件の全文確認や13件の独立データセットを意味しない。",
+  "independent_dataset_count": null,
+  "records": [
+    {
+      "source_id": "S-B09-001",
+      "publication_key": "doi:10.3897/vz.65.e31518",
+      "cross_batch_source_ids": [
+        "S-B01-048"
+      ],
+      "source_kind": "分類総覧・標本名簿",
+      "read_scope": "本文の該当箇所",
+      "is_new_independent_study_due_to_b09_reuse": false,
+      "dataset_independence": "未判定。別論文でも標本・系列を再利用している可能性があり、論文数を独立標本群数と呼ばない。",
+      "count_in_new_b09_source_register": 1,
+      "counting_rule": "同一DOI・同一刊行物は1資料群。複数サイト・紹介記事・他バッチでの引用を足さない。"
+    },
+    {
+      "source_id": "S-B09-002",
+      "publication_key": "publication:Towards a revision of the Malagasy chameleons of the Calumma gallus complex: Redefinition of Calumma nasutum based on a museomics approach and descriptions of two new species",
+      "cross_batch_source_ids": [
+        "S-B01-045"
+      ],
+      "source_kind": "原論文",
+      "read_scope": "本文の該当箇所",
+      "is_new_independent_study_due_to_b09_reuse": false,
+      "dataset_independence": "未判定。別論文でも標本・系列を再利用している可能性があり、論文数を独立標本群数と呼ばない。",
+      "count_in_new_b09_source_register": 1,
+      "counting_rule": "同一DOI・同一刊行物は1資料群。複数サイト・紹介記事・他バッチでの引用を足さない。"
+    },
+    {
+      "source_id": "S-B09-003",
+      "publication_key": "doi:10.1038/s41598-020-80955-1",
+      "cross_batch_source_ids": [
+        "S-B01-056",
+        "S-B02-047"
+      ],
+      "source_kind": "原論文",
+      "read_scope": "本文の該当箇所",
+      "is_new_independent_study_due_to_b09_reuse": false,
+      "dataset_independence": "未判定。別論文でも標本・系列を再利用している可能性があり、論文数を独立標本群数と呼ばない。",
+      "count_in_new_b09_source_register": 1,
+      "counting_rule": "同一DOI・同一刊行物は1資料群。複数サイト・紹介記事・他バッチでの引用を足さない。"
+    },
+    {
+      "source_id": "S-B09-004",
+      "publication_key": "publication:A brief overview of the natural history of the recently described, miniaturised leaf chameleon, Brookesia nana Glaw et al., 2021, from Sorata Forest, northeastern Madagascar",
+      "cross_batch_source_ids": [],
+      "source_kind": "原論文",
+      "read_scope": "本文・表の該当箇所、Table 1/2の画像を照合",
+      "is_new_independent_study_due_to_b09_reuse": false,
+      "dataset_independence": "未判定。別論文でも標本・系列を再利用している可能性があり、論文数を独立標本群数と呼ばない。",
+      "count_in_new_b09_source_register": 1,
+      "counting_rule": "同一DOI・同一刊行物は1資料群。複数サイト・紹介記事・他バッチでの引用を足さない。"
+    },
+    {
+      "source_id": "S-B09-005",
+      "publication_key": "doi:10.3897/vz.76.e178403",
+      "cross_batch_source_ids": [
+        "S-B01-041"
+      ],
+      "source_kind": "原論文",
+      "read_scope": "刊行者XMLの該当節を確認",
+      "is_new_independent_study_due_to_b09_reuse": false,
+      "dataset_independence": "未判定。別論文でも標本・系列を再利用している可能性があり、論文数を独立標本群数と呼ばない。",
+      "count_in_new_b09_source_register": 1,
+      "counting_rule": "同一DOI・同一刊行物は1資料群。複数サイト・紹介記事・他バッチでの引用を足さない。"
+    },
+    {
+      "source_id": "S-B09-006",
+      "publication_key": "doi:10.3897/zookeys.144.1648",
+      "cross_batch_source_ids": [
+        "S-B01-036"
+      ],
+      "source_kind": "原論文",
+      "read_scope": "本文の該当箇所",
+      "is_new_independent_study_due_to_b09_reuse": false,
+      "dataset_independence": "未判定。別論文でも標本・系列を再利用している可能性があり、論文数を独立標本群数と呼ばない。",
+      "count_in_new_b09_source_register": 1,
+      "counting_rule": "同一DOI・同一刊行物は1資料群。複数サイト・紹介記事・他バッチでの引用を足さない。"
+    },
+    {
+      "source_id": "S-B09-007",
+      "publication_key": "doi:10.1098/rsbl.2010.0701",
+      "cross_batch_source_ids": [
+        "S-B01-018"
+      ],
+      "source_kind": "原論文",
+      "read_scope": "要旨とFig.1説明",
+      "is_new_independent_study_due_to_b09_reuse": false,
+      "dataset_independence": "未判定。別論文でも標本・系列を再利用している可能性があり、論文数を独立標本群数と呼ばない。",
+      "count_in_new_b09_source_register": 1,
+      "counting_rule": "同一DOI・同一刊行物は1資料群。複数サイト・紹介記事・他バッチでの引用を足さない。"
+    },
+    {
+      "source_id": "S-B09-008",
+      "publication_key": "doi:10.3897/herpetozoa.32.e35611",
+      "cross_batch_source_ids": [
+        "S-B01-027"
+      ],
+      "source_kind": "原論文",
+      "read_scope": "本文・Appendix 1の該当箇所",
+      "is_new_independent_study_due_to_b09_reuse": false,
+      "dataset_independence": "未判定。別論文でも標本・系列を再利用している可能性があり、論文数を独立標本群数と呼ばない。",
+      "count_in_new_b09_source_register": 1,
+      "counting_rule": "同一DOI・同一刊行物は1資料群。複数サイト・紹介記事・他バッチでの引用を足さない。"
+    },
+    {
+      "source_id": "S-B09-009",
+      "publication_key": "publication:Jackson’s Chameleon",
+      "cross_batch_source_ids": [
+        "S-B01-028"
+      ],
+      "source_kind": "地域行政機関",
+      "read_scope": "公式頁の該当箇所",
+      "is_new_independent_study_due_to_b09_reuse": false,
+      "dataset_independence": "未判定。別論文でも標本・系列を再利用している可能性があり、論文数を独立標本群数と呼ばない。",
+      "count_in_new_b09_source_register": 1,
+      "counting_rule": "同一DOI・同一刊行物は1資料群。複数サイト・紹介記事・他バッチでの引用を足さない。"
+    },
+    {
+      "source_id": "S-B09-010",
+      "publication_key": "doi:10.1007/s10531-009-9773-5",
+      "cross_batch_source_ids": [],
+      "source_kind": "原論文",
+      "read_scope": "原著の該当箇所",
+      "is_new_independent_study_due_to_b09_reuse": false,
+      "dataset_independence": "未判定。別論文でも標本・系列を再利用している可能性があり、論文数を独立標本群数と呼ばない。",
+      "count_in_new_b09_source_register": 1,
+      "counting_rule": "同一DOI・同一刊行物は1資料群。複数サイト・紹介記事・他バッチでの引用を足さない。"
+    },
+    {
+      "source_id": "S-B09-011",
+      "publication_key": "doi:10.32473/edis-uw501-2022",
+      "cross_batch_source_ids": [
+        "S-B01-029"
+      ],
+      "source_kind": "大学普及資料",
+      "read_scope": "書誌・既存B01の到達点だけ",
+      "is_new_independent_study_due_to_b09_reuse": false,
+      "dataset_independence": "未判定。別論文でも標本・系列を再利用している可能性があり、論文数を独立標本群数と呼ばない。",
+      "count_in_new_b09_source_register": 1,
+      "counting_rule": "同一DOI・同一刊行物は1資料群。複数サイト・紹介記事・他バッチでの引用を足さない。"
+    },
+    {
+      "source_id": "S-B09-012",
+      "publication_key": "doi:10.47605/tapro.v1i2.18",
+      "cross_batch_source_ids": [],
+      "source_kind": "原論文",
+      "read_scope": "著者要旨・刊行書誌",
+      "is_new_independent_study_due_to_b09_reuse": false,
+      "dataset_independence": "未判定。別論文でも標本・系列を再利用している可能性があり、論文数を独立標本群数と呼ばない。",
+      "count_in_new_b09_source_register": 1,
+      "counting_rule": "同一DOI・同一刊行物は1資料群。複数サイト・紹介記事・他バッチでの引用を足さない。"
+    },
+    {
+      "source_id": "S-B09-013",
+      "publication_key": "publication:Comparative ecology and behavior of Chamaeleo pumilus pumilus (Gmelin) and C. namaquensis A. Smith (Sauria: Chamaeleonidae)",
+      "cross_batch_source_ids": [
+        "S-B06-010"
+      ],
+      "source_kind": "原論文",
+      "read_scope": "原著要旨・地域機関書誌",
+      "is_new_independent_study_due_to_b09_reuse": false,
+      "dataset_independence": "未判定。別論文でも標本・系列を再利用している可能性があり、論文数を独立標本群数と呼ばない。",
+      "count_in_new_b09_source_register": 1,
+      "counting_rule": "同一DOI・同一刊行物は1資料群。複数サイト・紹介記事・他バッチでの引用を足さない。"
+    },
+    {
+      "source_id": "S-B09-014",
+      "publication_key": "doi:10.1002/jmor.21093",
+      "cross_batch_source_ids": [
+        "S-B01-058",
+        "S-B02-028"
+      ],
+      "source_kind": "原論文",
+      "read_scope": "著者要旨・正式書誌",
+      "is_new_independent_study_due_to_b09_reuse": false,
+      "dataset_independence": "未判定。別論文でも標本・系列を再利用している可能性があり、論文数を独立標本群数と呼ばない。",
+      "count_in_new_b09_source_register": 1,
+      "counting_rule": "同一DOI・同一刊行物は1資料群。複数サイト・紹介記事・他バッチでの引用を足さない。"
+    },
+    {
+      "source_id": "S-B09-015",
+      "publication_key": "doi:10.1038/srep18625",
+      "cross_batch_source_ids": [
+        "S-B05-003"
+      ],
+      "source_kind": "原論文",
+      "read_scope": "本文の該当箇所",
+      "is_new_independent_study_due_to_b09_reuse": false,
+      "dataset_independence": "未判定。別論文でも標本・系列を再利用している可能性があり、論文数を独立標本群数と呼ばない。",
+      "count_in_new_b09_source_register": 1,
+      "counting_rule": "同一DOI・同一刊行物は1資料群。複数サイト・紹介記事・他バッチでの引用を足さない。"
+    },
+    {
+      "source_id": "S-B09-016",
+      "publication_key": "publication:Diversity, Distribution, and Microclimatic Conditions Experienced by the Chameleons of the Vohimana Reserve, Madagascar",
+      "cross_batch_source_ids": [
+        "S-B01-069",
+        "S-B06-001"
+      ],
+      "source_kind": "原論文",
+      "read_scope": "本文の該当箇所",
+      "is_new_independent_study_due_to_b09_reuse": false,
+      "dataset_independence": "未判定。別論文でも標本・系列を再利用している可能性があり、論文数を独立標本群数と呼ばない。",
+      "count_in_new_b09_source_register": 1,
+      "counting_rule": "同一DOI・同一刊行物は1資料群。複数サイト・紹介記事・他バッチでの引用を足さない。"
+    },
+    {
+      "source_id": "S-B09-017",
+      "publication_key": "publication:Furcifer pardalis | The Reptile Database",
+      "cross_batch_source_ids": [
+        "S-B00-179"
+      ],
+      "source_kind": "分類データベース",
+      "read_scope": "公開欄の該当箇所",
+      "is_new_independent_study_due_to_b09_reuse": false,
+      "dataset_independence": "未判定。別論文でも標本・系列を再利用している可能性があり、論文数を独立標本群数と呼ばない。",
+      "count_in_new_b09_source_register": 1,
+      "counting_rule": "同一DOI・同一刊行物は1資料群。複数サイト・紹介記事・他バッチでの引用を足さない。"
+    },
+    {
+      "source_id": "S-B09-018",
+      "publication_key": "publication:B00 fixed species index and research plan v1.0",
+      "cross_batch_source_ids": [],
+      "source_kind": "プロジェクト固定基準",
+      "read_scope": "固定入力を照合",
+      "is_new_independent_study_due_to_b09_reuse": false,
+      "dataset_independence": "未判定。別論文でも標本・系列を再利用している可能性があり、論文数を独立標本群数と呼ばない。",
+      "count_in_new_b09_source_register": 1,
+      "counting_rule": "同一DOI・同一刊行物は1資料群。複数サイト・紹介記事・他バッチでの引用を足さない。"
+    }
+  ]
+}
