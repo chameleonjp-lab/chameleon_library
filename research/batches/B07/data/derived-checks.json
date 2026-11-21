@@ -1,0 +1,96 @@
+{
+  "purpose": "原資料の最小限の値を使った自作の照合計算。元データ・原表の複製ではない。",
+  "date": "2026-11-21",
+  "reanalysis_of_raw_data": false,
+  "checks": [
+    {
+      "source_ids": [
+        "S-B07-002"
+      ],
+      "claim_ids": [
+        "C-B07-001",
+        "C-B07-002"
+      ],
+      "calculation": "175 + 13 + 139 = 327",
+      "computed": 327,
+      "meaning": "記載された成功試行数の合計",
+      "not_meaning": "全試行数/個体数/成功確率"
+    },
+    {
+      "source_ids": [
+        "S-B07-006"
+      ],
+      "claim_ids": [
+        "C-B07-013"
+      ],
+      "calculation": "Table1のF. labordi雌雄合算: February 92+99=191（種別欄183）; March 114+128=242（224）; April 41+133=174（164）",
+      "differences": [
+        8,
+        18,
+        10
+      ],
+      "adoption": "不一致を報告、真の値は未決定"
+    },
+    {
+      "source_ids": [
+        "S-B07-006"
+      ],
+      "claim_ids": [
+        "C-B07-013"
+      ],
+      "calculation": "F. cf. nicosiai Table1: 27+24+30+17+10+9=117; 本文は感染試料118",
+      "computed": 117,
+      "adoption": "対象範囲の対応が未確定。本文の誤りや同一分母内の矛盾と断定せず、感染率を再計算しない。",
+      "comparison_scope": "117はTable1の6か月の欄を足した値。本文の感染118との対応は不明。本文には別に孵化幼体・幼体の糞207試料を記す。117を全発育段階・全期間の唯一の分母にしない。"
+    },
+    {
+      "source_ids": [
+        "S-B07-011"
+      ],
+      "claim_ids": [
+        "C-B07-025"
+      ],
+      "calculation": "Table1の括弧別Nを全て足した場合CM1=168、CM5=187、表示行の合計396。本文は398信号、DiscussionはCM1最多N=135と記す。",
+      "computed_from_visible_counts": {
+        "CM1": 168,
+        "CM5": 187,
+        "visible_total": 396
+      },
+      "caveat": "索引表の表示・集計範囲の差を未解消。原著の訂正と断定しない。個体別割合と総信号の再集計を本文の結論に採用しない。"
+    },
+    {
+      "source_ids": [
+        "S-B07-007"
+      ],
+      "claim_ids": [
+        "C-B07-014"
+      ],
+      "calculation": "105 × 0.69 = 72.45",
+      "computed": 72.44999999999999,
+      "adoption": "丸めた百分率から原数は確定できない。72にも73にも決めない。畑の死亡率にも変換しない。"
+    },
+    {
+      "source_ids": [
+        "S-B07-012"
+      ],
+      "claim_ids": [
+        "C-B07-026"
+      ],
+      "calculation": "36+60+25=121",
+      "computed": 121,
+      "meaning": "対面試行数、172個体とは別"
+    },
+    {
+      "source_ids": [
+        "S-B07-014"
+      ],
+      "claim_ids": [
+        "C-B07-005"
+      ],
+      "calculation": "17+19+2=38; 102.0+65.1+4.0=171.1",
+      "animals": 38,
+      "hours": 171.1,
+      "meaning": "性別内訳と観察時間の合計。発信機12個体との混同を防ぐ"
+    }
+  ]
+}

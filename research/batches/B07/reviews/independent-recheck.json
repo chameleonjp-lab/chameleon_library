@@ -1,0 +1,76 @@
+{
+  "reviewer": "B09担当AI（初稿作成者とは別）",
+  "date_utc": "2026-11-21T15:33:10.704660+00:00",
+  "reviewed_version": "0.2-revised",
+  "initial_review": "reviews/independent-review.json",
+  "author_response": "reviews/revision-response.json",
+  "initial_manifest_sha256": "f8a7a5257e927ece8c7882a7858c3cf6d85f454f724f68475585f0e75ba5743a",
+  "frozen_hashes_all_match": true,
+  "findings_rechecked": [
+    {
+      "finding_id": "R-B07-REV-001",
+      "claim_id": "C-B07-007",
+      "status": "修正を再確認・指摘解消",
+      "assessment": "同じ視覚モデル内の比較条件と、鳥/ヘビの視覚間比較の別方向を追加。p.328 Fig.2の確認と一致。",
+      "reviewed_scientific_content_sha256": "3fd12ea3187c2e43799660a292944a550229003d95f7a78764a1777ee32b1fe7"
+    },
+    {
+      "finding_id": "R-B07-REV-002",
+      "claim_id": "C-B07-013",
+      "status": "修正を再確認・指摘解消",
+      "assessment": "Table1のF.labordiの直接差とF.cf.nicosiaiの範囲対応未確定を分離。幼体207試料を記録し率を補正していない。",
+      "reviewed_scientific_content_sha256": "c4fcf8c70b73a012782ca27f3d6e9b1b5508f60b175a031edcc4dbf64c02d934"
+    },
+    {
+      "finding_id": "R-B07-REV-003",
+      "claim_id": "C-B07-010",
+      "status": "修正を再確認・指摘解消",
+      "assessment": "Figures1–2と著者公開版の取得URLを追加。2例の結末の留保は維持。",
+      "reviewed_scientific_content_sha256": "eab766b917c2910607a75ff46eee619faec4bbe999f2e4ede1d8b8b8bc6f51e4"
+    }
+  ],
+  "additional_changed_scope_fields_checked": [
+    "C-B07-011 sample_by_sourceの単位注意書き",
+    "C-B07-012 sample_by_sourceの単位注意書き"
+  ],
+  "additional_change_result": "S006の範囲不明を明確にした同じ修正であり、原著の採用範囲を広げていない。",
+  "unresolved_review_findings": [],
+  "unchanged_important_claims": "残る32Cの科学的本文・方法・限界等は固定初稿から変更されておらず、初回全37Cのcoverageを維持。",
+  "outcome": "3指摘を解消。現行の制限内で提出可能。科学研究全体の完了認定ではない。",
+  "human_peer_review": false,
+  "source_read_limits": "初回レビューの要旨/部分閲覧/元データ未再解析の制限を維持。",
+  "files_reviewed": [
+    {
+      "path": "claims.json",
+      "sha256": "4d4ec1f2e4eea501c51df08b8492bef31514c8a41bb65dc11f5d9a2bfbd9b9c0"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "7c9c054bf69a117049941e18694bc8b0ea1236d74ed770aa37ee9f9a83778a22"
+    },
+    {
+      "path": "report.md",
+      "sha256": "a1dcf64bc91f8b3e13a065298e78557e3fc022e2ffe39d63aca7ac4d86cb7d61"
+    },
+    {
+      "path": "questions.json",
+      "sha256": "5261a2c270df456af008019febddf3ee1255f48939c4f602a9b3f05c2629aaaa"
+    },
+    {
+      "path": "evidence.md",
+      "sha256": "f479c837605efcd1db6b9319b44248d935628128d6211fb2df52379f7457bfb4"
+    },
+    {
+      "path": "unresolved.json",
+      "sha256": "849c6a07bb1d3b4be0296b635875f7ef04ea055a64af6df3f7f8de229162e1ae"
+    },
+    {
+      "path": "data/derived-checks.json",
+      "sha256": "03d402601520b259336eefb9f826d4addd93a97492f45fa8814aa7e0972c0927"
+    },
+    {
+      "path": "search-log.json",
+      "sha256": "1ef7264e624cc62a61cf77629bd8409221327c8745fc8be36b7f5ba645bff468"
+    }
+  ]
+}

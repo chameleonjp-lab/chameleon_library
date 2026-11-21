@@ -1,0 +1,74 @@
+{
+  "project": "カメレオンライブラリー",
+  "repository": "https://github.com/chameleonjp-lab/chameleon_library",
+  "batch": "B07",
+  "version": "0.2-revised",
+  "research_date": "2026-11-21",
+  "timezone": "UTC",
+  "edition_cutoff": "2026-11-20",
+  "base_commit": "6c5535ef6ec68beeba9d921969b2494223cbfc1a",
+  "work_branch": "research/B07-behavior-20261121",
+  "is_complete": false,
+  "deliverable_stage": "独立AIレビュー・修正再確認済みの限定資料",
+  "counts": {
+    "sources": 19,
+    "claims": 37,
+    "questions": 10,
+    "searches": 32,
+    "unresolved": 18,
+    "figures": 4,
+    "comparisons": 8
+  },
+  "next_ids": {
+    "S": "S-B07-020",
+    "C": "C-B07-038",
+    "L": "L-B07-033",
+    "U": "U-B07-019",
+    "M": "M-B07-009",
+    "F-CH13": "F-CH13-03",
+    "F-CH14": "F-CH14-03"
+  },
+  "question_statuses": {
+    "Q13-01": "限定的回答",
+    "Q13-02": "限定的回答",
+    "Q13-03": "限定的回答",
+    "Q13-04": "限定的回答",
+    "Q13-05": "限定的回答",
+    "Q14-01": "限定的回答",
+    "Q14-02": "限定的回答",
+    "Q14-03": "限定的回答",
+    "Q14-04": "限定的回答",
+    "Q14-05": "調査中"
+  },
+  "classification": {
+    "accepted_species": 241,
+    "genera": 12,
+    "changed": false
+  },
+  "publication": {
+    "state": "未提出",
+    "draft": true,
+    "merged": false,
+    "pr_number": null
+  },
+  "limits": [
+    "通常Web検索。Deep Researchは利用していない。",
+    "9問は限定的回答、1問は調査中。受入・書籍完成を認定しない。",
+    "原著PDF/画像/第三者の原データは同梱しない。",
+    "AIの独立検証は人間の学術査読ではない。"
+  ],
+  "independent_ai_review": {
+    "status": "全37重要主張を確認、指摘3件の修正を別AIが再確認",
+    "requested_claims": 37,
+    "reviewed_claims": 37,
+    "initial_supported": 34,
+    "initial_findings": 3,
+    "review_record": "reviews/independent-review.json",
+    "response_record": "reviews/revision-response.json",
+    "human_peer_review": false,
+    "recheck_record": "reviews/independent-recheck.json",
+    "unresolved_review_findings": 0
+  },
+  "integration_base_commit": "b5e7f348b8dff8195689290a03101d928e75143c",
+  "integration_audit": "data/integration-audit.json"
+}

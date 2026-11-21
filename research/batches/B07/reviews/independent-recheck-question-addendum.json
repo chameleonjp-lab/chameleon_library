@@ -1,0 +1,25 @@
+{
+  "date_utc": "2026-11-21T15:37:28.167180+00:00",
+  "reviewer": "B09担当AI（初稿作成者とは別）",
+  "parent_recheck": "reviews/independent-recheck.json",
+  "scope": "独立再確認後のQ13-04要約の追記だけを確認",
+  "question_id": "Q13-04",
+  "result": "表内の数の差と、表/本文の集計範囲対応が不明な箇所を分離した。C-B07-013の再確認結果と整合し、感染率の推測補正をしていない。",
+  "question_sha256": "a5655229da539b9fc20bd65d775b6b78507a5dcd7c368c6261a52b22c3204867",
+  "scientific_claim_hash_format": {
+    "excluded_top_level_fields": [
+      "independent_review",
+      "source_recheck",
+      "date_checked"
+    ],
+    "python_serialization": "json.dumps(d, ensure_ascii=False, sort_keys=True)",
+    "indent": null,
+    "separators": "Python default: comma+space and colon+space",
+    "trailing_newline": false,
+    "encoding": "UTF-8",
+    "digest": "SHA256"
+  },
+  "unresolved_review_findings": [],
+  "human_peer_review": false,
+  "manuscript_modified_by_reviewer": false
+}

@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-21T15:31:52.849741+00:00",
+  "review": "independent-review.json",
+  "draft_manifest_sha256": "f8a7a5257e927ece8c7882a7858c3cf6d85f454f724f68475585f0e75ba5743a",
+  "version": "0.2-revised",
+  "status": "別AIが3指摘の修正を再確認済み",
+  "fixed_draft_modified": false,
+  "reviewer_original_records_modified": false,
+  "changes": [
+    {
+      "finding_id": "R-B07-REV-001",
+      "claim_ids": [
+        "C-B07-007"
+      ],
+      "response": "同じ視覚モデルで二つの反応色を比べた場合と主張内に明記。別視覚間の比較の方向も限界に記載し、参照にFigure2を追加。",
+      "files": [
+        "claims.json",
+        "sources.json",
+        "report.md",
+        "questions.json",
+        "evidence.md",
+        "search-log.json"
+      ]
+    },
+    {
+      "finding_id": "R-B07-REV-002",
+      "claim_ids": [
+        "C-B07-013"
+      ],
+      "response": "F. labordiの表内不一致と、F. cf. nicosiaiの117/118の範囲対応未確定を分離。別記の孵化幼体・幼体207試料を明記。率再計算は保留のまま。",
+      "files": [
+        "claims.json",
+        "sources.json",
+        "evidence.md",
+        "unresolved.json",
+        "questions.json",
+        "data/derived-checks.json",
+        "search-log.json"
+      ]
+    },
+    {
+      "finding_id": "R-B07-REV-003",
+      "claim_ids": [
+        "C-B07-010"
+      ],
+      "response": "Figures1–2へ修正し、実際に再閲覧した著者公開版URLを記録。観察2例の最終生死は不明という制限を維持。",
+      "files": [
+        "claims.json",
+        "sources.json",
+        "evidence.md",
+        "search-log.json"
+      ]
+    }
+  ],
+  "independent_recheck": "independent-recheck.json"
+}
