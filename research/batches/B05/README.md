@@ -20,4 +20,4 @@
 
 [条件付き数値表](data/README.md)と、既存U-B00-009を閉じずに読めた範囲を増やした[B00追補](../B00/followups/2026-11-21-feeding/README.md)も収録する。初稿のGitHubコミットは[0025e24](https://github.com/chameleonjp-lab/chameleon_library/commit/0025e248fe936e35269019ed968e1040f2c4f386)で、ローカル初稿e05fcd6と同一のファイル内容を確認した。
 
-提出先は[Draft PR #9](https://github.com/chameleonjp-lab/chameleon_library/pull/9)。提出時のGitHub自動検査は成功した。現在のマージ状態はPR画面を確認する。
+[PR #9](https://github.com/chameleonjp-lab/chameleon_library/pull/9)は2026年11月21日20時22分33秒（日本時間）にマージ済み。提出時のDraft表記とGitHub検査結果は固定履歴として保持する。追加検証は最新mainからの別PRへ提出し、14票の未解決を引き継ぐ。

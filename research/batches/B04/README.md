@@ -15,4 +15,4 @@ CH09のQ09-01〜05に対する調査資料。**40重要主張の独立照合、7
 
 [独立確認の報告](reviews/independent-review.md)には、別のAI担当が実際に読めた範囲、7指摘と修正、40主張の制限を記録した。全文未取得や未解決票は残っており、人間の学術査読や原データの全面再解析を行ったという意味ではない。同時提出の[B00感覚追補](../B00/followups/2026-11-21-senses/README.md)も、U-B00-012とQ01-02を未解決のまま保つ。
 
-提出先は[Draft PR #11](https://github.com/chameleonjp-lab/chameleon_library/pull/11)。[管理追補 #10](https://github.com/chameleonjp-lab/chameleon_library/pull/10)を先に取り込むと、差分は研究資料とB00感覚追補だけになる。初回提出のGitHub自動検査は成功した。研究の完了やB19での受入は未実施である。
+[PR #11](https://github.com/chameleonjp-lab/chameleon_library/pull/11)は2026年11月21日20時22分50秒（日本時間）にマージ済み。[管理追補 #10](https://github.com/chameleonjp-lab/chameleon_library/pull/10)も取り込み済みである。提出時のDraft表記と検査結果は固定履歴として保持する。追加検証は最新mainからの別PRへ提出する。研究の完了やB19での受入は未実施である。

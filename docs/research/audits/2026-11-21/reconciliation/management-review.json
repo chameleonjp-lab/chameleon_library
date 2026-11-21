@@ -1,0 +1,48 @@
+{
+  "reviewer": "B04担当（管理初稿と別のAI）",
+  "date": "2026-11-21",
+  "base": "f186882c4a9ae2c200139d076ee5ff72f647d937",
+  "files_checked": 12,
+  "frozen_hashes_match": true,
+  "original_ledger_diffs": 0,
+  "merged_commits_checked": 11,
+  "remote_observation_source": "管理担当取得JSON、各merge SHAは別担当がローカルGitで祖先性を照合",
+  "states": {
+    "回答あり": 12,
+    "限定的回答": 35,
+    "確認待ち": 3,
+    "未着手": 100
+  },
+  "counts": {
+    "sources": 508,
+    "claims": 946,
+    "searches_including_reported": 423,
+    "unresolved": 165
+  },
+  "search_limit": "B01の102は個別再計数不可",
+  "findings": [
+    {
+      "id": "MG-F01",
+      "path": "docs/research/08-next-actions.md",
+      "section": "6",
+      "finding": "旧提出順#10→#11を現行手順のように残す。統合済みの記録へ直し、再開時の案内へ置換。",
+      "status": "修正と独立再確認済み"
+    }
+  ],
+  "scientific_review": false,
+  "policy_recheck": {
+    "changed_keys": [
+      "allowed_existing_changes",
+      "approved_change_review"
+    ],
+    "exact_hashes_verified": [
+      "README.md",
+      "docs/research/README.md",
+      "docs/research/00-research-plan.md",
+      "docs/research/04-deep-research-prompts.md",
+      "research/batches/B00/README.md",
+      "research/batches/B01/README.md"
+    ],
+    "controls_or_globs_changed": false
+  }
+}

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "chameleonjp-lab/chameleon_library",
-  "updated_at": "2026-11-21T19:16:57.857881+09:00",
-  "observed_main": "47e94326bb0717c80f3c41b2845c5d215762899b",
+  "updated_at": "2026-11-21T20:37:14+09:00",
+  "observed_main": "f186882c4a9ae2c200139d076ee5ff72f647d937",
   "edition_cutoff": "2026-11-20",
   "classification": {
     "species": 241,
@@ -14,8 +14,8 @@
   "main_question_status_counts": {
     "確認待ち": 3,
     "回答あり": 12,
-    "限定的回答": 25,
-    "未着手": 110
+    "限定的回答": 35,
+    "未着手": 100
   },
   "manuscript": {
     "chapters_planned": 30,
@@ -43,7 +43,7 @@
       "record_counts": {
         "sources": 293,
         "claims": 522,
-        "searches": 28,
+        "searches": 30,
         "unresolved": 19,
         "figures": null
       },
@@ -59,7 +59,9 @@
         "research/batches/B00/species-index.json",
         "research/batches/B00/07-handoff.md",
         "research/batches/B00/05-claims.md",
-        "research/batches/B00/06-search-log.md"
+        "research/batches/B00/06-search-log.md",
+        "research/batches/B00/followups/2026-11-21-feeding/records.json",
+        "research/batches/B00/followups/2026-11-21-senses/records.json"
       ],
       "pull_requests": [
         {
@@ -67,8 +69,10 @@
           "title": "research: B00 基礎・分類の調査結果と241種の索引を追加",
           "state": "closed",
           "draft": false,
+          "merged": true,
           "merged_at": "2026-11-20T13:51:18Z",
           "merge_commit_sha": "8033bb5f8c3056a0732b123055b3453fa7eda9d9",
+          "base": "main",
           "head": "research/B00-foundation-20261120",
           "head_sha": "fb0ec6af92567446323b8dde5a4893dcf2c81058",
           "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/2"
@@ -80,7 +84,9 @@
         "B19"
       ],
       "next_action": "旧名・原記載・和名・自然分布の未解決19票を継続。Q01-01〜03は専門結果をB19で照合。",
-      "proposal": {
+      "proposal": null,
+      "counts_note": "元台帳を再集計。293資料中241件は同一データベースの種ページ。検索は元28件＋取り込み済み追補2件。未解決19票を維持。",
+      "merged_followups": {
         "stage": "引継ぎ可能",
         "question_status_change": false,
         "issue_updates": [
@@ -106,9 +112,8 @@
           "L-B00-030"
         ],
         "next_search_after_both": "L-B00-031",
-        "note": "各追補は独立PR。Collinsの既知補足は新規前進に数えない。mainの検索28・未解決19は維持する。"
-      },
-      "counts_note": "元ZIP・main記録の表示値。293資料中241件は同一データベースの種ページ。"
+        "note": "PR #9/#11で取り込み済み。同じ原著の追加読解で、新たな独立研究ではない。両票は部分前進・継続。"
+      }
     },
     {
       "batch": "B01",
@@ -153,8 +158,10 @@
           "title": "research: B01 進化・分布・多様性の調査修正版 v1.1 を追加",
           "state": "closed",
           "draft": false,
+          "merged": true,
           "merged_at": "2026-11-21T02:40:56Z",
           "merge_commit_sha": "2fc22f5da7835c554bea7537553a08fa64c1afc4",
+          "base": "main",
           "head": "research/B01-evolution-distribution-20261121",
           "head_sha": "a8d85c0520c0e473349550dba51d2e6378d395a3",
           "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/3"
@@ -167,9 +174,9 @@
         "B09",
         "B14"
       ],
-      "next_action": "元ZIPを監査・復旧し、化石原記載、較正、旧標本、自然分布を追加検証。",
+      "next_action": "復旧済み台帳を使い、化石原記載・較正・旧標本・自然分布を追加検証する。",
       "proposal": null,
-      "counts_note": "元ZIPの記録数。主要Markdown以外の復旧状況は今回の保管監査に記載。"
+      "counts_note": "資料76・主張152・未解決47・図18は復旧JSONから再集計。検索102は元成果の保存済み申告値で、検索台帳が公開保管対象外のため今回の個別再計数はできない。"
     },
     {
       "batch": "B02",
@@ -229,8 +236,10 @@
           "title": "research(B02): 追加調査の原著照合・未解決事項の追補",
           "state": "closed",
           "draft": false,
+          "merged": true,
           "merged_at": "2026-11-21T04:52:05Z",
           "merge_commit_sha": "12328dfac07e3aa6605bf4a321ec2a2db1e7b3e7",
+          "base": "main",
           "head": "research/B02-followup-20261121",
           "head_sha": "827adc53ec926eb1ff61e666333c224fbeb01e97",
           "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/5"
@@ -240,8 +249,10 @@
           "title": "B02「体の構造」調査資料 v1.1：初稿・敵対的検証・引継ぎを追加",
           "state": "closed",
           "draft": false,
+          "merged": true,
           "merged_at": "2026-11-21T02:41:08Z",
           "merge_commit_sha": "f8202681fad11e3f081b3dc34a13a61d06fc3bda",
+          "base": "main",
           "head": "research/B02-anatomy-20261121",
           "head_sha": "138e69fb92c10802230197c612b79a2e3fe86760",
           "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/4"
@@ -312,8 +323,10 @@
           "title": "B03 色の仕組みと使い方 v1.0：追加原著照合・独立検証・引継ぎ",
           "state": "closed",
           "draft": false,
+          "merged": true,
           "merged_at": "2026-11-21T07:07:29Z",
           "merge_commit_sha": "78bf621eb552798218d3da98fbc38748a27f6f5a",
+          "base": "main",
           "head": "research/B03-color-followup-20261121",
           "head_sha": "10264b16fbe99add1ab97d9ff442f9742bc12ede",
           "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/7"
@@ -323,8 +336,10 @@
           "title": "research(B03): 色の仕組みと使い方 — 原著確認の初回資料（未完了）",
           "state": "closed",
           "draft": false,
+          "merged": true,
           "merged_at": "2026-11-21T05:12:53Z",
           "merge_commit_sha": "8f7e4a53765c09b79594d40dcb9a2b52c7014942",
+          "base": "main",
           "head": "research/B03-color-evidence-initial-20261121",
           "head_sha": "8838572a48dfb6d5a38ba7d7083dd0ad9794505d",
           "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/6"
@@ -349,23 +364,77 @@
       ],
       "owns_initial_questions": true,
       "question_count": 5,
-      "main_research_stage": "未着手",
+      "main_research_stage": "引継ぎ可能（科学的未完了）",
       "main_question_status_counts": {
-        "未着手": 5
+        "限定的回答": 5
       },
       "record_counts": {
-        "sources": 0,
-        "claims": 0,
-        "searches": 0,
-        "unresolved": 0,
-        "figures": 0
+        "sources": 25,
+        "claims": 40,
+        "searches": 47,
+        "unresolved": 14,
+        "figures": 6
       },
       "record_counts_meaning": "既存記録の件数。資料は独立研究数でなく、未着手の0件は不明の解消を意味しない。",
       "research_complete": false,
       "manuscript_acceptance": "未実施",
-      "main_entry": null,
-      "deliverables": [],
-      "pull_requests": [],
+      "main_entry": "research/batches/B04/README.md",
+      "deliverables": [
+        "research/batches/B04/00-input-audit.md",
+        "research/batches/B04/01-report.md",
+        "research/batches/B04/02-sources.md",
+        "research/batches/B04/03-claims.md",
+        "research/batches/B04/04-search-log.md",
+        "research/batches/B04/05-unresolved.md",
+        "research/batches/B04/06-figure-designs.md",
+        "research/batches/B04/07-review-log.md",
+        "research/batches/B04/08-handoff.md",
+        "research/batches/B04/09-verification.md",
+        "research/batches/B04/10-questions.md",
+        "research/batches/B04/README.md",
+        "research/batches/B04/claims.json",
+        "research/batches/B04/data/quantitative-audit.json",
+        "research/batches/B04/data/source-crosswalk.json",
+        "research/batches/B04/details/collins-2025-audit.md",
+        "research/batches/B04/details/comparisons.md",
+        "research/batches/B04/details/ketter-katz-2015-audit.md",
+        "research/batches/B04/details/lev-ari-2017-audit.md",
+        "research/batches/B04/figure-designs.json",
+        "research/batches/B04/input-audit.json",
+        "research/batches/B04/project-state.json",
+        "research/batches/B04/questions.json",
+        "research/batches/B04/reviews/claim-review-coverage.json",
+        "research/batches/B04/reviews/freeze.json",
+        "research/batches/B04/reviews/independent-review.md",
+        "research/batches/B04/reviews/input-snapshot-independent-review.json",
+        "research/batches/B04/reviews/input-snapshot-integration.json",
+        "research/batches/B04/reviews/input-snapshot-integration.md",
+        "research/batches/B04/reviews/management-integration.md",
+        "research/batches/B04/reviews/review-findings.json",
+        "research/batches/B04/reviews/root-prior-record-review.md",
+        "research/batches/B04/reviews/status-update-audit.json",
+        "research/batches/B04/search-log.json",
+        "research/batches/B04/sources.json",
+        "research/batches/B04/tests/test_input_snapshot.py",
+        "research/batches/B04/unresolved.json",
+        "research/batches/B04/validate_records.py",
+        "research/batches/B04/verification.json"
+      ],
+      "pull_requests": [
+        {
+          "number": 11,
+          "title": "B04: 眼と感覚5問の調査・独立照合とB00感覚追補",
+          "state": "closed",
+          "draft": false,
+          "merged": true,
+          "merged_at": "2026-11-21T11:22:50Z",
+          "merge_commit_sha": "f186882c4a9ae2c200139d076ee5ff72f647d937",
+          "base": "main",
+          "head": "research/B04-senses-20261121",
+          "head_sha": "c601e80d73e3465c35cfd3d6a1a8d78c35ca473b",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/11"
+        }
+      ],
       "start_inputs": [
         "B00"
       ],
@@ -375,44 +444,23 @@
       ],
       "next_action": "未取得原著本文・補足、解析対象数、計算入力、非視覚感覚の方法を追加確認する。",
       "proposal": {
-        "stage": "引継ぎ可能",
-        "answer_status": "限定的回答",
-        "question_status_counts": {
-          "限定的回答": 5
-        },
-        "branch": "research/B04-senses-20261121",
-        "pr": 11,
-        "pr_url": "https://github.com/chameleonjp-lab/chameleon_library/pull/11",
-        "publication_state": "Draft PR・未マージ",
-        "entry": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B04-senses-20261121/research/batches/B04/README.md",
-        "record_counts": {
-          "sources": 25,
-          "claims": 40,
-          "searches": 47,
-          "unresolved": 14,
-          "figures": 6
-        },
-        "source_access_counts": {
-          "要旨": 10,
-          "一部": 5,
-          "全文の該当箇所": 9,
-          "書誌": 1
-        },
-        "important_claims_reviewed": 40,
-        "review_findings_resolved": 7,
-        "human_peer_review": false,
-        "research_complete": false,
-        "manuscript_acceptance": "未実施",
-        "deliverables": [
-          "日本語報告",
-          "資料・主張・質問・検索・未解決・図表の台帳",
-          "研究間比較・条件付き数値監査",
-          "固定初稿・独立照合・修正と再確認",
-          "引継ぎ・機械検証記録"
-        ],
-        "note": "資料総数は全文確認件数や独立研究数ではない。mainには未反映。",
-        "dependency_pr": 10
-      }
+        "stage": "調査中",
+        "branch": "research/B04-followup-20261121",
+        "pr": null,
+        "publication_state": "ローカル作業中・未提出",
+        "question_status_change": false,
+        "record_counts": null,
+        "note": "今回の追加原資料照合。初稿・独立確認前の成果をmainへ加算しない。"
+      },
+      "source_access_counts": {
+        "要旨": 10,
+        "一部": 5,
+        "全文の該当箇所": 9,
+        "書誌": 1
+      },
+      "important_claims_reviewed": 40,
+      "review_findings_resolved": 7,
+      "human_peer_review": false
     },
     {
       "batch": "B05",
@@ -422,23 +470,64 @@
       ],
       "owns_initial_questions": true,
       "question_count": 5,
-      "main_research_stage": "未着手",
+      "main_research_stage": "引継ぎ可能（科学的未完了）",
       "main_question_status_counts": {
-        "未着手": 5
+        "限定的回答": 5
       },
       "record_counts": {
-        "sources": 0,
-        "claims": 0,
-        "searches": 0,
-        "unresolved": 0,
-        "figures": 0
+        "sources": 14,
+        "claims": 34,
+        "searches": 29,
+        "unresolved": 14,
+        "figures": 4
       },
       "record_counts_meaning": "既存記録の件数。資料は独立研究数でなく、未着手の0件は不明の解消を意味しない。",
       "research_complete": false,
       "manuscript_acceptance": "未実施",
-      "main_entry": null,
-      "deliverables": [],
-      "pull_requests": [],
+      "main_entry": "research/batches/B05/README.md",
+      "deliverables": [
+        "research/batches/B05/01-report.md",
+        "research/batches/B05/02-sources.md",
+        "research/batches/B05/03-claims.md",
+        "research/batches/B05/04-search-log.md",
+        "research/batches/B05/05-comparisons.md",
+        "research/batches/B05/06-unresolved.md",
+        "research/batches/B05/07-figures.md",
+        "research/batches/B05/08-handoff.md",
+        "research/batches/B05/09-verification.md",
+        "research/batches/B05/README.md",
+        "research/batches/B05/claims.json",
+        "research/batches/B05/data/README.md",
+        "research/batches/B05/data/anderson-2016-sample-counts.json",
+        "research/batches/B05/data/calculations.json",
+        "research/batches/B05/data/performance.json",
+        "research/batches/B05/figure-designs.json",
+        "research/batches/B05/project-state.json",
+        "research/batches/B05/questions.json",
+        "research/batches/B05/reviews/claim-review-coverage.json",
+        "research/batches/B05/reviews/independent-review.md",
+        "research/batches/B05/reviews/review-findings.json",
+        "research/batches/B05/reviews/revision-log.md",
+        "research/batches/B05/search-log.json",
+        "research/batches/B05/sources.json",
+        "research/batches/B05/unresolved.json",
+        "research/batches/B05/verification.json"
+      ],
+      "pull_requests": [
+        {
+          "number": 9,
+          "title": "B05: 舌と捕食機構5問の調査・独立照合とB00追補",
+          "state": "closed",
+          "draft": false,
+          "merged": true,
+          "merged_at": "2026-11-21T11:22:33Z",
+          "merge_commit_sha": "25097143f76bb777089e585fe9e5f3b0833530e8",
+          "base": "main",
+          "head": "research/B05-feeding-20261121",
+          "head_sha": "d368b67c934572a05dd50e9e7eec81e33ab24f8d",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/9"
+        }
+      ],
       "start_inputs": [
         "B00"
       ],
@@ -448,42 +537,22 @@
       ],
       "next_action": "2025年モデルと2004年原著の本文・式・補足、2010年数値不一致、2000年統計、野外成功率を確認する。",
       "proposal": {
-        "stage": "引継ぎ可能",
-        "answer_status": "限定的回答",
-        "question_status_counts": {
-          "限定的回答": 5
-        },
-        "branch": "research/B05-feeding-20261121",
-        "pr": 9,
-        "pr_url": "https://github.com/chameleonjp-lab/chameleon_library/pull/9",
-        "publication_state": "Draft PR・未マージ",
-        "entry": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B05-feeding-20261121/research/batches/B05/README.md",
-        "record_counts": {
-          "sources": 14,
-          "claims": 34,
-          "searches": 29,
-          "unresolved": 14,
-          "figures": 4
-        },
-        "source_access_counts": {
-          "要旨のみ": 5,
-          "全文の該当箇所": 7,
-          "本文の一部": 2
-        },
-        "important_claims_reviewed": 34,
-        "review_findings_resolved": 3,
-        "human_peer_review": false,
-        "research_complete": false,
-        "manuscript_acceptance": "未実施",
-        "deliverables": [
-          "日本語報告",
-          "資料・主張・質問・検索・未解決・図表の台帳",
-          "研究間比較・条件付き数値監査",
-          "固定初稿・独立照合・修正と再確認",
-          "引継ぎ・機械検証記録"
-        ],
-        "note": "資料総数は全文確認件数や独立研究数ではない。mainには未反映。"
-      }
+        "stage": "調査中",
+        "branch": "research/B05-followup-20261121",
+        "pr": null,
+        "publication_state": "ローカル作業中・未提出",
+        "question_status_change": false,
+        "record_counts": null,
+        "note": "今回の追加原資料照合。初稿・独立確認前の成果をmainへ加算しない。"
+      },
+      "source_access_counts": {
+        "要旨のみ": 5,
+        "全文の該当箇所": 7,
+        "本文の一部": 2
+      },
+      "important_claims_reviewed": 34,
+      "review_findings_resolved": 3,
+      "human_peer_review": false
     },
     {
       "batch": "B06",
@@ -519,7 +588,17 @@
         "B08"
       ],
       "next_action": "野外と飼育の環境・食性・水分・代謝を調査。B03の熱モデルとホルモンの未取得を引継ぐ。",
-      "proposal": null
+      "proposal": {
+        "stage": "調査中",
+        "branch": "research/B06-environment-20261121",
+        "pr": null,
+        "publication_state": "ローカル作業中・未提出",
+        "question_status_counts": {
+          "調査中": 10
+        },
+        "record_counts": null,
+        "note": "今回B06の全10問を調査開始。原著閲覧と報告作成中。mainの未着手10問は維持する。"
+      }
     },
     {
       "batch": "B07",
@@ -1022,5 +1101,23 @@
       "proposal": null,
       "integration_scope": "他バッチ所有の150問を照合する。初期質問総数へ二重加算しない。"
     }
-  ]
+  ],
+  "github_observation": "docs/research/audits/2026-11-21/reconciliation/github-observed.json",
+  "merge_observation": {
+    "open_pr_count_at_observation": 0,
+    "merged_prs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "note": "取得時点のGitHub状態。今後のPR作業はproposalへ分離する。"
+  }
 }
