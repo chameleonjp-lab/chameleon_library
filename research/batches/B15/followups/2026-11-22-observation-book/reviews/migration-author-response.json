@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-11-22",
+  "timezone": "Asia/Tokyo",
+  "batch": "B15",
+  "followup": "2026-11-22-observation-book",
+  "kind": "独立移行レビューに対する著者応答",
+  "status": "採用・修正済み。独立した修正後再確認待ち。",
+  "review_files": [
+    "reviews/migration-independent-review.json",
+    "reviews/migration-independent-review.md"
+  ],
+  "finding_id": "B15-MIGRATION-IND-B10-001",
+  "decision": "採用",
+  "target_path": "counterevidence.md",
+  "before_text": "U-B15-017、006〜012",
+  "after_text": "U-B15-017、022〜028",
+  "reason": "日本語の読点後に続く省略した未解決ID範囲が旧番号のまま残っていたため、U番号の加算16に従って対応させた。",
+  "before_sha256": "4ed667aaf6713e626a30bfe981b932f13f00d378c1a73d09e92c8401957a204d",
+  "after_sha256": "66a301935869930a2098b163813b5a90bea3a71d3a0153a173afe8542d0a313d",
+  "original_preserved_path": "drafts/pre-collision-current/counterevidence.md",
+  "original_preserved_sha256": "a38a8bdd9deec87dbec90804ce8dca359e57055d91f9e24a5f0ba480c81151a9",
+  "same_document_abbreviated_reference_check": {
+    "scope": "counterevidence.md全体のみ。ほかの文書や科学的内容の再レビューではない。",
+    "reference_expression_groups": 6,
+    "expanded_reference_occurrences": 35,
+    "groups_corrected": 1,
+    "other_groups_requiring_correction": 0,
+    "entire_after_text_matches_original_with_only_id_mapping": true,
+    "expressions": [
+      {
+        "original_expression": "C-B15-001〜004・008",
+        "before_expression": "C-B15-044〜047・051",
+        "expected_and_after_expression": "C-B15-044〜047・051",
+        "changed": false,
+        "expanded_current_ids": [
+          "C-B15-044",
+          "C-B15-045",
+          "C-B15-046",
+          "C-B15-047",
+          "C-B15-051"
+        ],
+        "all_current_ids_exist": true,
+        "matches_original_mapping": true
+      },
+      {
+        "original_expression": "S-B15-001・002・004",
+        "before_expression": "S-B15-021・022・024",
+        "expected_and_after_expression": "S-B15-021・022・024",
+        "changed": false,
+        "expanded_current_ids": [
+          "S-B15-021",
+          "S-B15-022",
+          "S-B15-024"
+        ],
+        "all_current_ids_exist": true,
+        "matches_original_mapping": true
+      },
+      {
+        "original_expression": "C-B15-011〜012・021・035",
+        "before_expression": "C-B15-054〜055・064・078",
+        "expected_and_after_expression": "C-B15-054〜055・064・078",
+        "changed": false,
+        "expanded_current_ids": [
+          "C-B15-054",
+          "C-B15-055",
+          "C-B15-064",
+          "C-B15-078"
+        ],
+        "all_current_ids_exist": true,
+        "matches_original_mapping": true
+      },
+      {
+        "original_expression": "C-B15-018〜025",
+        "before_expression": "C-B15-061〜068",
+        "expected_and_after_expression": "C-B15-061〜068",
+        "changed": false,
+        "expanded_current_ids": [
+          "C-B15-061",
+          "C-B15-062",
+          "C-B15-063",
+          "C-B15-064",
+          "C-B15-065",
+          "C-B15-066",
+          "C-B15-067",
+          "C-B15-068"
+        ],
+        "all_current_ids_exist": true,
+        "matches_original_mapping": true
+      },
+      {
+        "original_expression": "C-B15-026〜027・030〜034",
+        "before_expression": "C-B15-069〜070・073〜077",
+        "expected_and_after_expression": "C-B15-069〜070・073〜077",
+        "changed": false,
+        "expanded_current_ids": [
+          "C-B15-069",
+          "C-B15-070",
+          "C-B15-073",
+          "C-B15-074",
+          "C-B15-075",
+          "C-B15-076",
+          "C-B15-077"
+        ],
+        "all_current_ids_exist": true,
+        "matches_original_mapping": true
+      },
+      {
+        "original_expression": "U-B15-001、006〜012",
+        "before_expression": "U-B15-017、006〜012",
+        "expected_and_after_expression": "U-B15-017、022〜028",
+        "changed": true,
+        "expanded_current_ids": [
+          "U-B15-017",
+          "U-B15-022",
+          "U-B15-023",
+          "U-B15-024",
+          "U-B15-025",
+          "U-B15-026",
+          "U-B15-027",
+          "U-B15-028"
+        ],
+        "all_current_ids_exist": true,
+        "matches_original_mapping": true
+      }
+    ]
+  },
+  "historical_records_policy": "rootの追加指定に従い、既存初稿・過去レビュー・移行自己点検・移行時manifestとpath-mapはその時点の記録として保存。この新規応答に変更前後のhashを記す。",
+  "historical_manifest": {
+    "path": "migration/file-manifest.json",
+    "sha256": "5fea1024faa9a968d2a6729ba024d832669316e3465b41ccdf078424fcf187e3",
+    "target_sha256_at_migration": "4ed667aaf6713e626a30bfe981b932f13f00d378c1a73d09e92c8401957a204d",
+    "preserved_without_overwrite": true,
+    "current_target_sha256_is_documented_by_this_response": true
+  },
+  "protected_hash_checks": [
+    {
+      "path": "migration/verification.json",
+      "sha256_before": "41cab7bcbfd06854ab32c82f83617e2206dcc308aa7561265d3f3e815c842ebc",
+      "sha256_after": "41cab7bcbfd06854ab32c82f83617e2206dcc308aa7561265d3f3e815c842ebc",
+      "unchanged": true
+    },
+    {
+      "path": "migration/file-manifest.json",
+      "sha256_before": "5fea1024faa9a968d2a6729ba024d832669316e3465b41ccdf078424fcf187e3",
+      "sha256_after": "5fea1024faa9a968d2a6729ba024d832669316e3465b41ccdf078424fcf187e3",
+      "unchanged": true
+    },
+    {
+      "path": "migration/path-map.json",
+      "sha256_before": "594e34030926b4d80b30f6644b2b0051f92410c0f3f25d6501c3e21f83cbb417",
+      "sha256_after": "594e34030926b4d80b30f6644b2b0051f92410c0f3f25d6501c3e21f83cbb417",
+      "unchanged": true
+    },
+    {
+      "path": "records.json",
+      "sha256_before": "3147a3e2bcba19a82b1d872e622a5b3f055f9dd2f6c6449128dbef2e7dade941",
+      "sha256_after": "3147a3e2bcba19a82b1d872e622a5b3f055f9dd2f6c6449128dbef2e7dade941",
+      "unchanged": true
+    },
+    {
+      "path": "manuscript-candidate/CH26.md",
+      "sha256_before": "9777f74ec2bad1a4138a3c6e087071882e74d3230faf74dc801db63e7940b5a0",
+      "sha256_after": "9777f74ec2bad1a4138a3c6e087071882e74d3230faf74dc801db63e7940b5a0",
+      "unchanged": true
+    },
+    {
+      "path": "manuscript-candidate/paragraph-source-map.json",
+      "sha256_before": "da6e0bc08e26c521e87af3e8504e1902a309452f12dda9f735ad6c5005ecb644",
+      "sha256_after": "da6e0bc08e26c521e87af3e8504e1902a309452f12dda9f735ad6c5005ecb644",
+      "unchanged": true
+    },
+    {
+      "path": "drafts/v0.1-initial/manifest.json",
+      "sha256_before": "3b0cb2be7573f1c6c11bbbb7b32ecfef4f4d0c5477017455df71313066dc74a1",
+      "sha256_after": "3b0cb2be7573f1c6c11bbbb7b32ecfef4f4d0c5477017455df71313066dc74a1",
+      "unchanged": true
+    },
+    {
+      "path": "drafts/pre-collision-current/manifest.json",
+      "sha256_before": "9d008a523838c909d8dd69fbc0043fb329c9c998e0911a8c8b9212e81cc0cdbb",
+      "sha256_after": "9d008a523838c909d8dd69fbc0043fb329c9c998e0911a8c8b9212e81cc0cdbb",
+      "unchanged": true
+    },
+    {
+      "path": "drafts/pre-collision-current/counterevidence.md",
+      "sha256_before": "a38a8bdd9deec87dbec90804ce8dca359e57055d91f9e24a5f0ba480c81151a9",
+      "sha256_after": "a38a8bdd9deec87dbec90804ce8dca359e57055d91f9e24a5f0ba480c81151a9",
+      "unchanged": true
+    }
+  ],
+  "files_changed": [
+    "counterevidence.md"
+  ],
+  "files_added": [
+    "reviews/migration-author-response.json",
+    "reviews/migration-author-response.md"
+  ],
+  "markdown_response_sha256": "9130dc446d67d77412aeb8dc1b2d190056855e56c2c51ef3e34e3c8fa85e2d0b",
+  "scientific_content_changed": false,
+  "question_statuses_changed": false,
+  "unresolved_statuses_changed": false,
+  "new_primary_source_retrieval": false,
+  "independent_recheck": "B10担当へ依頼。別の新規再確認票で記録予定。",
+  "external_root_changed": false,
+  "B19_or_management_changed": false,
+  "git_or_pr_operations": false
+}

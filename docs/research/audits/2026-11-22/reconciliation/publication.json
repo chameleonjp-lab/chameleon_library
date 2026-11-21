@@ -1,0 +1,43 @@
+{
+  "pull_request": 37,
+  "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/37",
+  "branch": "research/reconcile-and-expand-20261122",
+  "draft": false,
+  "merged": false,
+  "initial_head": "6ee3489e7d908dc5096f863fb1aea51bf91a1ef6",
+  "initial_base_main": "a1d567a0ddcf362a400bb9ed33dda9ff44e26958",
+  "created_at_utc": "2026-11-21T17:45:55Z",
+  "stage": "独立検証とローカル自動検査を終えた最終提出版。GitHubの最新headと検査結果はPRの説明とChecksへ。",
+  "external_prs": [
+    34,
+    35,
+    36
+  ],
+  "latest_main_observed": "302260adbc433c4a853d3c30e30006c76fc6095c",
+  "external_prs_merged": [
+    34,
+    35,
+    36
+  ],
+  "main_pull_request_38_inherited": true,
+  "main_direct_push": false,
+  "automatic_merge": false,
+  "merge_performed_by_this_execution": false,
+  "local_validation": "submission-verification.json",
+  "final_content_summary": "submission-report.md",
+  "initial_head_checks": {
+    "name": "records",
+    "conclusion": "success",
+    "url": "https://github.com/chameleonjp-lab/chameleon_library/actions/runs/44931825895/job/136929901607",
+    "scope": "初回研究コミット6ee3489のみ。最終提出headとは区別。"
+  },
+  "updated_at_jst": "2026-11-22T03:16:29.980389+09:00",
+  "draft_status_correction": {
+    "previous_local_value": true,
+    "observed_api_value": false,
+    "observed_at_jst": "2026-11-22T03:20:32.383807+09:00",
+    "source_url": "https://api.github.com/repos/chameleonjp-lab/chameleon_library/pulls/37",
+    "head_sha": "6ee3489e7d908dc5096f863fb1aea51bf91a1ef6",
+    "note": "提出状態のローカル記録をGitHub APIの実測値へ訂正。研究・本文・集計値は変更していない。"
+  }
+}

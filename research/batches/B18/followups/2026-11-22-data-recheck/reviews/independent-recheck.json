@@ -1,0 +1,81 @@
+{
+  "review_id": "B18-data-recheck-20261122-recheck",
+  "reviewer_agent": "research_b14",
+  "author_agent": "root",
+  "created_at_jst": "2026-11-22T02:34:09.291305+09:00",
+  "input_version": "0.2-revised",
+  "scope": "初回独立レビューの3指摘の修正箇所。初回に独立読解・原データ再計算した結果と、変更後の保存値を比較。今回全原資料を再取得したとは扱わない。",
+  "findings": [
+    {
+      "finding_id": "B18-DR-001",
+      "author_response_alias": "DR001",
+      "result": "解決",
+      "basis": "本文004を列見出しと保存値の確認へ限定。本文数値と列の対応を確定できたという表現を除き、未再現を維持。"
+    },
+    {
+      "finding_id": "B18-DR-002",
+      "author_response_alias": "DR002",
+      "result": "解決",
+      "basis": "C029と本文004の根拠に原著S-B18-006を追加。原著Results / Performance of the ATACSの数値列挙箇所を明記。初回の原著閲覧で照合済みの箇所と一致。"
+    },
+    {
+      "finding_id": "B18-DR-003",
+      "author_response_alias": "DR003",
+      "result": "解決",
+      "basis": "低温追加試験の目標をFig.2aへ仮に適用した探索計算、青末尾約40°C、設定の同一性未確認を4箇所に追加。U013でも元設定の確認を先に置き、原著値の誤りと断定していない。"
+    }
+  ],
+  "all_initial_findings_resolved": true,
+  "verdict": "3指摘すべて解決",
+  "numerical_output_fields_changed": [],
+  "independent_previous_calculations_mismatches": [],
+  "independent_previous_calculation_record": "reviews/independent-data-check.json",
+  "body_paragraphs": 8,
+  "body_characters_excluding_whitespace": 1465,
+  "changed_body_paragraph_ids": [
+    "P-CH30-data-004"
+  ],
+  "fixed_initial_files": 10,
+  "fixed_initial_hash_mismatches": [],
+  "checked_current_files": [
+    {
+      "path": "records.json",
+      "sha256": "5b4ef57d7fff631eaebb2a20355d22fabe7de1ab1d94412e39d2298079310e28"
+    },
+    {
+      "path": "paragraph-map.json",
+      "sha256": "ba1b20c72e6849476765be4260350d9917ff6d9aee1175b5504a2bbc240efb1c"
+    },
+    {
+      "path": "CH30-manuscript-candidate.md",
+      "sha256": "43239e7e0370ac4ec0d4ac2363472f37e937bf416a8b6bd931845c4f959b5b22"
+    },
+    {
+      "path": "data-check.json",
+      "sha256": "eb388e4f255d3b8b79ba95e95c70e9167cef559e3db1a91db4db3d553bca4951"
+    },
+    {
+      "path": "report.md",
+      "sha256": "f82499060a18c97eea1415a2969c4e65b5ceedcef7c4566712ee2c325ac89265"
+    },
+    {
+      "path": "recheck_source_data.py",
+      "sha256": "9106ef4afb1e7e4f2c0d8aa5c483d0518020785bf8a180f9e101f06a4cd8451c"
+    },
+    {
+      "path": "verification.json",
+      "sha256": "21f4260e52d7f3c752ed567533411d16816efa969bea467ffa9839975c4ae682"
+    }
+  ],
+  "unresolved_remains": [
+    "U-B18-013: Fig.2aの実際の設定温度・時刻原点・特性時間の算出手順・図への処理",
+    "U-B18-014: Fig.S23の標準偏差算出の採用点・丸め",
+    "Dong2019図中寸法と本文割合の差、独立製作装置数等は初回の限定を保持"
+  ],
+  "scientific_acceptance_completed": false,
+  "whole_chapter_accepted": false,
+  "human_peer_review": false,
+  "raw_files_added_to_repository": false,
+  "new_originals_retrieved_in_this_recheck": 0,
+  "errors": []
+}

@@ -1,0 +1,460 @@
+{
+  "schema_version": "1.0",
+  "batch": "B18",
+  "version": "0.2-revised",
+  "base_commit": "9f92f2a04164e15e2e5f9cf560a61f847c736db0",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-22",
+  "scope": "既存U006/007/008を追加調査。歴史的台帳の変更・削除はしない。",
+  "new_sources": [
+    {
+      "id": "S-B18-009",
+      "authors": [
+        "Hyeonseok Kim",
+        "Joonhwa Choi",
+        "Kyun Kyu Kim",
+        "Phillip Won",
+        "Sukjoon Hong",
+        "Seung Hwan Ko"
+      ],
+      "year": 2021,
+      "title": "Source data: Biomimetic Chameleon Soft Robot with Artificial Crypsis and Disruptive Coloration Skin, version 1",
+      "publication": "Figshare dataset accompanying Nature Communications 12,4658",
+      "doi": "10.6084/m9.figshare.14853753.v1",
+      "url": "https://doi.org/10.6084/m9.figshare.14853753.v1",
+      "source_type": "同一研究の公開図データ",
+      "access_scope": "該当箇所のみ確認。公開APIでversion1・全20ファイルの書誌を確認し、FIgure 2_Data.xlsxのFig.2a、fIgure S5_Data.xlsxのfig.s5、fIgure S23_Data.xlsxのfig.s23を全行数値読取。残る17ファイルは未取得。Fig.2b/2dは表の名称と冒頭のみ。",
+      "exact_locations": [
+        "data-check.json",
+        "source-data-manifest.json"
+      ],
+      "date_checked": "2026-11-22",
+      "published_at": "2021-06-27T08:23:50Z",
+      "version": 1,
+      "study_group": "kim2021",
+      "independent_study": false,
+      "limitations": "時系列の後処理・公開前の原測定の対応・独立装置数は確認できない。原著報告値を再現したと扱わない。",
+      "edition_cutoff": "2026-11-20",
+      "rights": "公開メタデータはCC BY 4.0と記す。原xlsx/PDF/図はリポジトリへ複製しない。自作計算・必要な書誌・参照位置のみ公開。"
+    }
+  ],
+  "new_claims": [
+    {
+      "id": "C-B18-028",
+      "q": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-006",
+        "S-B18-009"
+      ],
+      "claim": "2021年論文が指定する図データのversion 1は2021年6月27日公開で、全20ファイルを含む。今回3ファイルを取得し公開MD5と一致した。",
+      "exact_locations": [
+        "原著Data availability、Figshare API /v2/articles/14853753、source-data-manifest.json"
+      ],
+      "conditions": "同一研究の図・補足・公開値を照合した範囲。生体の種・性・年齢は工学装置に割り当てない。",
+      "limitations": "公開データの版と取得の確認。3ファイルを3独立研究に数えない。",
+      "status": "条件付き",
+      "importance": "重要",
+      "review_status": "別担当AIが初稿の重要8主張を該当原資料・公開値と照合し、修正3点を再確認済み。科学的受入未完。",
+      "date_checked": "2026-11-22",
+      "independent_recheck": "reviews/independent-recheck.json"
+    },
+    {
+      "id": "C-B18-029",
+      "q": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-006",
+        "S-B18-007",
+        "S-B18-009"
+      ],
+      "claim": "公開されたFig.2aの列見出しは青・緑・赤の順で、本文が数値を列挙する赤・緑・青の順とは異なる。本文の0.44・0.45・0.46秒とデータの対応を確定できなかった。",
+      "exact_locations": [
+        "S-B18-006 Results / Performance of the ATACS：赤・緑・青と0.44/0.45/0.46秒の記述",
+        "Fig.2a B2:G2/A3:G37、Supplementary Note 2 p.9、data-check.json Fig2a"
+      ],
+      "conditions": "同一研究の図・補足・公開値を照合した範囲。生体の種・性・年齢は工学装置に割り当てない。",
+      "limitations": "25.5・28・36°Cへの最初の上昇交差を直線補間すると能動制御はR約0.468/G約0.446/B約0.442秒。この独自計算を著者の特性時間へ置き換えない。 25.5/28/36°Cは補足Note 2の低温追加試験の目標値。Fig.2aにも同じ設定が使われたとは未確認であり、同値を仮に当てはめた探索的計算。青の保存末尾は約40°Cのため、同じ目標の再現試験とは呼ばない。",
+      "status": "条件付き",
+      "importance": "重要",
+      "review_status": "別担当AIが初稿の重要8主張を該当原資料・公開値と照合し、修正3点を再確認済み。科学的受入未完。",
+      "date_checked": "2026-11-22",
+      "independent_recheck": "reviews/independent-recheck.json"
+    },
+    {
+      "id": "C-B18-030",
+      "q": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-007",
+        "S-B18-009"
+      ],
+      "claim": "低温3条件の公開時系列から指定温度への最初の交差を計算すると、9条件とも0.6秒未満となった。しかし補足Fig.5dの個別数値は一律には再現できない。",
+      "exact_locations": [
+        "Supplementary Note 2 p.9/Fig.5d p.10、fig.s5 B3:J97、data-check.json S5"
+      ],
+      "conditions": "同一研究の図・補足・公開値を照合した範囲。生体の種・性・年齢は工学装置に割り当てない。",
+      "limitations": "自作補間は約0.359〜0.559秒、掲載表は0.46〜0.57秒。開始時刻・加工処理などの対応は未確認。本文p.9の5°C青0.49秒と表の0.50秒も区別する。",
+      "status": "条件付き",
+      "importance": "重要",
+      "review_status": "別担当AIが初稿の重要8主張を該当原資料・公開値と照合し、修正3点を再確認済み。科学的受入未完。",
+      "date_checked": "2026-11-22",
+      "independent_recheck": "reviews/independent-recheck.json"
+    },
+    {
+      "id": "C-B18-031",
+      "q": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-007",
+        "S-B18-009"
+      ],
+      "claim": "補足Fig.23の公開表には、0から1000まで10周期刻みの101行が保存されている。保存101点を1000個の独立測定や1000台の装置とは数えない。",
+      "exact_locations": [
+        "fig.s23 A2:D102、Supplementary Fig.23 p.35"
+      ],
+      "conditions": "同一研究の図・補足・公開値を照合した範囲。生体の種・性・年齢は工学装置に割り当てない。",
+      "limitations": "本文の1000周期という反復条件と、公開された101時点と、独立製作台数は異なる。列に独立装置の識別番号はない。",
+      "status": "条件付き",
+      "importance": "重要",
+      "review_status": "別担当AIが初稿の重要8主張を該当原資料・公開値と照合し、修正3点を再確認済み。科学的受入未完。",
+      "date_checked": "2026-11-22",
+      "independent_recheck": "reviews/independent-recheck.json"
+    },
+    {
+      "id": "C-B18-032",
+      "q": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-007",
+        "S-B18-009"
+      ],
+      "claim": "保存された101点から計算した標本標準偏差は、赤約0.04558°C、緑約0.05400°C、青約0.07083°Cだった。掲載値0.04・0.05・0.07°Cとの完全一致は確認できない。",
+      "exact_locations": [
+        "Supplementary Fig.23 p.35、fig.s23 B2:D102、data-check.json S23"
+      ],
+      "conditions": "同一研究の図・補足・公開値を照合した範囲。生体の種・性・年齢は工学装置に割り当てない。",
+      "limitations": "母標準偏差でも赤は約0.04536°C。丸め・切捨て・点選択・元測定の違いは未確定。再現範囲だけ記し著者の値を訂正しない。",
+      "status": "条件付き",
+      "importance": "重要",
+      "review_status": "別担当AIが初稿の重要8主張を該当原資料・公開値と照合し、修正3点を再確認済み。科学的受入未完。",
+      "date_checked": "2026-11-22",
+      "independent_recheck": "reviews/independent-recheck.json"
+    },
+    {
+      "id": "C-B18-033",
+      "q": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-004"
+      ],
+      "claim": "2019年の寸法比較図を再読した結果、従来材料30.48→25.23 mm、試作材料33.61→33.89 mmの表記を再確認した。初期長さで割る計算は約17.22%減と約0.83%増で、本文の約23%との差は残る。",
+      "exact_locations": [
+        "Dong2019 Fig.2i、Results該当段落、既存data/dimension-check.json"
+      ],
+      "conditions": "同一研究の図・補足・公開値を照合した範囲。生体の種・性・年齢は工学装置に割り当てない。",
+      "limitations": "2枚のシャーレで面内変形を比較した条件。独立の新実験、自由空間の体積一定、著者訂正を意味しない。",
+      "status": "条件付き",
+      "importance": "重要",
+      "review_status": "別担当AIが初稿の重要8主張を該当原資料・公開値と照合し、修正3点を再確認済み。科学的受入未完。",
+      "date_checked": "2026-11-22",
+      "independent_recheck": "reviews/independent-recheck.json"
+    },
+    {
+      "id": "C-B18-034",
+      "q": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-004"
+      ],
+      "claim": "2019年論文は、Fig.2の誤差棒を3回の独立測定の標準偏差、Fig.3cを3つの異なる試料、Fig.3eを3つの独立試料と記している。",
+      "exact_locations": [
+        "Dong2019 Figs.2/3 captions"
+      ],
+      "conditions": "同一研究の図・補足・公開値を照合した範囲。生体の種・性・年齢は工学装置に割り当てない。",
+      "limitations": "図ごとに反復単位を保持し、すべての図を独立装置3台と統一しない。補足未取得で全実験の個体相当数は確定しない。",
+      "status": "条件付き",
+      "importance": "重要",
+      "review_status": "別担当AIが初稿の重要8主張を該当原資料・公開値と照合し、修正3点を再確認済み。科学的受入未完。",
+      "date_checked": "2026-11-22",
+      "independent_recheck": "reviews/independent-recheck.json"
+    },
+    {
+      "id": "C-B18-035",
+      "q": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-004",
+        "S-B18-006",
+        "S-B18-007",
+        "S-B18-009"
+      ],
+      "claim": "今回の追補は既存2研究の追加閲覧と同一研究データの照合であり、B18の独立した応用研究数を4から増やさない。",
+      "exact_locations": [
+        "既存study-comparisons.json M-B18-001〜004、本追補M-B18-005"
+      ],
+      "conditions": "同一研究の図・補足・公開値を照合した範囲。生体の種・性・年齢は工学装置に割り当てない。",
+      "limitations": "研究群の重複管理に関する判断。公開図データを得ても、装置の製品化や人・捕食者の発見率の検証完了とはならない。",
+      "status": "条件付き",
+      "importance": "重要",
+      "review_status": "別担当AIが初稿の重要8主張を該当原資料・公開値と照合し、修正3点を再確認済み。科学的受入未完。",
+      "date_checked": "2026-11-22",
+      "independent_recheck": "reviews/independent-recheck.json"
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B18-023",
+      "date": "2026-11-22",
+      "q": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-004"
+      ],
+      "query": "Dong2019 full text and Fig2i dimensions",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6941885/"
+      ],
+      "result": "本文該当箇所とFig.2画像を取得し、数値・シャーレ拘束・3測定/3試料を再読。",
+      "method": "通常Web検索、公開HTTP取得、ローカル読取。認証回避・購入・著者連絡なし。"
+    },
+    {
+      "id": "L-B18-024",
+      "date": "2026-11-22",
+      "q": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-005"
+      ],
+      "query": "Dong2019 supplemental PDF official routes",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/instance/6941885/bin/NIHMS1060777-supplement-SI.pdf"
+      ],
+      "result": "PMCはPDFではなく準備/認証HTML、出版社は403。取得済みとしない。",
+      "method": "通常Web検索、公開HTTP取得、ローカル読取。認証回避・購入・著者連絡なし。"
+    },
+    {
+      "id": "L-B18-025",
+      "date": "2026-11-22",
+      "q": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-005"
+      ],
+      "query": "Europe PMC fullTextXML and supplementaryFiles PMC6941885",
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6941885/supplementaryFiles"
+      ],
+      "result": "本文XMLは時間内に取得できず、補足APIは200でもnotOpenAccessのXML。ZIPや補足PDFは取得していない。",
+      "method": "通常Web検索、公開HTTP取得、ローカル読取。認証回避・購入・著者連絡なし。"
+    },
+    {
+      "id": "L-B18-026",
+      "date": "2026-11-22",
+      "q": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-004"
+      ],
+      "query": "Chameleon-Inspired Strain-Accommodating Smart Skin correction erratum",
+      "urls": [
+        "https://doi.org/10.1021/acsnano.9b04231"
+      ],
+      "result": "実施した題名・DOI検索では対応する訂正を確認できなかった。訂正が存在しないとの結論にはしない。",
+      "method": "通常Web検索、公開HTTP取得、ローカル読取。認証回避・購入・著者連絡なし。"
+    },
+    {
+      "id": "L-B18-027",
+      "date": "2026-11-22",
+      "q": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-006",
+        "S-B18-009"
+      ],
+      "query": "Kim2021 Data availability and Figshare version1",
+      "urls": [
+        "https://api.figshare.com/v2/articles/14853753"
+      ],
+      "result": "論文記載DOIとversion1・公開日時・20ファイルを照合。",
+      "method": "通常Web検索、公開HTTP取得、ローカル読取。認証回避・購入・著者連絡なし。"
+    },
+    {
+      "id": "L-B18-028",
+      "date": "2026-11-22",
+      "q": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-009"
+      ],
+      "query": "Figshare file28596783 28596798 28596831",
+      "urls": [
+        "https://ndownloader.figshare.com/files/28596783"
+      ],
+      "result": "公開APIのdownload_urlから3ファイルを取得。公開MD5と一致。図データはscratch内のみ。自作読取プログラムで指定3シートを検算。",
+      "method": "通常Web検索、公開HTTP取得、ローカル読取。認証回避・購入・著者連絡なし。"
+    },
+    {
+      "id": "L-B18-029",
+      "date": "2026-11-22",
+      "q": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-007"
+      ],
+      "query": "Kim2021 supplementaryFiles Notes2/6 Figs5/23",
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8355336/supplementaryFiles"
+      ],
+      "result": "正規公開ZIPから補足PDF取得。p.9/10/34/35を読取、p.10/35を画像確認。補足全文の確認を宣言しない。",
+      "method": "通常Web検索、公開HTTP取得、ローカル読取。認証回避・購入・著者連絡なし。"
+    },
+    {
+      "id": "L-B18-030",
+      "date": "2026-11-22",
+      "q": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-007",
+        "S-B18-009"
+      ],
+      "query": "Compare published response time and SD with source spreadsheet",
+      "urls": [
+        "https://doi.org/10.6084/m9.figshare.14853753.v1"
+      ],
+      "result": "3シートの時刻・値・列見出し・101点の標準偏差を再計算。結果差をU013/014へ記録。",
+      "method": "通常Web検索、公開HTTP取得、ローカル読取。認証回避・購入・著者連絡なし。"
+    }
+  ],
+  "new_unresolved": [
+    {
+      "id": "U-B18-013",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "topic": "2021公開時系列と特性時間の対応",
+      "status": "調査中",
+      "remaining": "本文のRGB順、Fig.2a列順と応答値、Fig.5dの値を同一の算出法で再現できない。補足Note2の5°C青0.49秒とFig.5dの0.50秒の違いも残る。 Fig.2a自体の目標温度・特性時間の定義が低温追加試験と共通かも未確認。",
+      "next": "Fig.2a自体の温度設定を先に確認する。v1各時系列の開始基準、元データから掲載図への変換、特性時間の算出手順・版差を公開記録から確認。独自の直線補間を著者法と呼ばない。",
+      "sources": [
+        "S-B18-006",
+        "S-B18-007",
+        "S-B18-009"
+      ]
+    },
+    {
+      "id": "U-B18-014",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "topic": "Fig.23の標準偏差と反復単位",
+      "status": "調査中",
+      "remaining": "公開表101点の赤SDは標本/母どちらも約0.045°C、掲載は0.04°C。算出対象、丸め、装置独立数は未確定。",
+      "next": "公開表の行の意味と著者の統計処理を確認。1000周期を1000独立試料へ変換しない。",
+      "sources": [
+        "S-B18-007",
+        "S-B18-009"
+      ]
+    }
+  ],
+  "new_comparisons": [
+    {
+      "id": "M-B18-005",
+      "sources": [
+        "S-B18-004",
+        "S-B18-006",
+        "S-B18-007",
+        "S-B18-009"
+      ],
+      "q_ids": [
+        "Q30-03"
+      ],
+      "comparison": "2019寸法と2021温度時系列・反復データの再読",
+      "independence": "既存dong2019/kim2021群。新規独立研究0。",
+      "limits": "異なる論文の寸法変化と温度応答を同じ性能尺度で順位付けしない。"
+    }
+  ],
+  "new_figures": [
+    {
+      "id": "F-CH30-04",
+      "chapter": "CH30",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-006",
+        "S-B18-009"
+      ],
+      "title": "原著の報告値と公開時系列の独自計算を分ける対応図",
+      "plan": "別の2列で報告値・独自補間を示し、目標温度・測定単位・未解決箇所を併記する自作図。",
+      "status": "設計のみ。原図・原データをそのまま複製しない。"
+    }
+  ],
+  "issue_updates": [
+    {
+      "issue_id": "U-B18-006",
+      "closed": false,
+      "status_after": "未解決・継続",
+      "progress": "3正規経路を再試行したが補足取得には至らなかった。"
+    },
+    {
+      "issue_id": "U-B18-007",
+      "closed": false,
+      "status_after": "未解決・継続",
+      "progress": "原図寸法と拘束条件を再確認。本文23%との差を解消する元測定はない。"
+    },
+    {
+      "issue_id": "U-B18-008",
+      "closed": false,
+      "status_after": "部分前進・継続",
+      "progress": "公開データv1の3ファイル・3シートを数値照合。残り17ファイル・独立装置数・知覚評価は未確認。新規U013/014を追加。"
+    }
+  ],
+  "closed_issue_ids": [],
+  "additional_readings": [
+    {
+      "source_id": "S-B18-004",
+      "scope": "本文のResults/MethodsとFigs2/3/5キャプション、Fig2画像。補足未取得。"
+    },
+    {
+      "source_id": "S-B18-006",
+      "scope": "本文Results/Discussion/Methods/Data availability。"
+    },
+    {
+      "source_id": "S-B18-007",
+      "scope": "Notes2/6 p.9/34、Figs5/23 p.10/35を文字・画像で確認。"
+    }
+  ],
+  "independent_studies_added": 0,
+  "next_ids": {
+    "source": "S-B18-010",
+    "claim": "C-B18-036",
+    "search": "L-B18-031",
+    "unresolved": "U-B18-015",
+    "comparison": "M-B18-006",
+    "figure": "F-CH30-05"
+  },
+  "scientific_completion": false,
+  "created_at": "2026-11-22T02:19:27+09:00",
+  "review_records": [
+    "reviews/independent-review.json",
+    "reviews/author-responses.json",
+    "reviews/independent-recheck.json"
+  ]
+}

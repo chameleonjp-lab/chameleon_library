@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-22T03:14:15.316990+09:00",
+  "author": "root integration editor",
+  "basis": "reviews/independent-integration-recheck.json",
+  "changes": [
+    {
+      "path": "verification.json",
+      "before_sha256": "d76a8cf68eb1b7908883d62afad427378a87a5e5bd16f3c22d8d3b4014f311e5",
+      "after_sha256": "9fd6bb6fe3bbd95d1409096ab8b624e1ad1d9154d60cce71fa56abb19a302cba",
+      "scope": "検証状態と参照の更新。科学本文・段落・資料・主張・採否は変更しない。"
+    },
+    {
+      "path": "manuscript-state.json",
+      "before_sha256": "a55d3ab051f44c7a19a58ca9da050037b64574015341332d066c8aae41937cda",
+      "after_sha256": "71067031b420f4185bda623f0da3927dd9cae5ec6d7a9899ef69eefbcc3d1b5b",
+      "scope": "検証状態と参照の更新。科学本文・段落・資料・主張・採否は変更しない。"
+    },
+    {
+      "path": "README.md",
+      "before_sha256": "5adfffb059c9f3818161d464799f03e0dcfe6e01bbfbfcd87cc7bb53cc8de280",
+      "after_sha256": "9c47c438c490ea18226f6472a423b34e64c7689bb100b32fa996df9a9fb8871c",
+      "scope": "検証状態と参照の更新。科学本文・段落・資料・主張・採否は変更しない。"
+    }
+  ],
+  "book_body_changed": false,
+  "past_reviews_overwritten": false,
+  "scientific_acceptance_completed": false
+}

@@ -1,0 +1,201 @@
+{
+  "review_id": "B18-data-recheck-independent-review-20261122",
+  "reviewer": "research_b14（追補作成rootと別担当AI）",
+  "date": "2026-11-22",
+  "timezone": "Asia/Tokyo",
+  "input_version": "drafts/v0.1-initial",
+  "input_hashes": [
+    {
+      "path": "CH30-manuscript-candidate.md",
+      "sha256": "531d9d9b535ab2d97488abbff29ef98aba441f6c299611b7c8dcc40a94055574"
+    },
+    {
+      "path": "README.md",
+      "sha256": "8f18adf991116fe64d881ad99517af7645f0bb620c8bfb35527fdeb552174818"
+    },
+    {
+      "path": "data-check.json",
+      "sha256": "176344c0405b7fd7de0813ff702c1fe7bd61df4bb5c0aa8fcc05b3c80dd9b570"
+    },
+    {
+      "path": "paragraph-map.json",
+      "sha256": "3d296e856147227a7bae7cc403ed057077f1120f0db90c8a7adf7f29a550d616"
+    },
+    {
+      "path": "question-update.json",
+      "sha256": "ead73f8a4a16ad2034e17e4df293c275e51b10bef4e9495a8eabd5d916d1594d"
+    },
+    {
+      "path": "recheck_source_data.py",
+      "sha256": "9563e77b0644e51e2386351c25ecc3ede5e3fee2b08cb2311e3f4bc8fdbcd822"
+    },
+    {
+      "path": "records.json",
+      "sha256": "531d1fb7ac37ddc07f783c3dae9b593b1905ef3f98fd5793fd9fb7463f1854dc"
+    },
+    {
+      "path": "report.md",
+      "sha256": "9f2b37dfb78654ee8c3ef220169d07a00d1f718acdfbbcfa181a8f84d2ae3d5a"
+    },
+    {
+      "path": "source-data-manifest.json",
+      "sha256": "53e765b44cf1c58f84520ecc840056c3f48acc7b8ef8fd481a2eb9343724dbde"
+    },
+    {
+      "path": "verification.json",
+      "sha256": "fec9d6a66efe7b9e4ba2c52e6f760c230f22d007da4452677371ff45e93a1526"
+    }
+  ],
+  "frozen_hash_errors": [],
+  "coverage": {
+    "important_claims_total": 8,
+    "important_claims_checked": 8,
+    "paragraphs_total": 8,
+    "paragraphs_checked": 8,
+    "body_characters": 1464
+  },
+  "methods": [
+    "原著PMCのResults/Discussion/Figs2/3 captionsをWebで独立閲覧",
+    "公開APIを独立再取得して版・公開日・20ファイル・MD5を確認",
+    "primary runtime openpyxlの読取専用モードで全指定3シートを読み、rootのXML parserを使わず補間・平方和で独立計算",
+    "補足PDF p9/10/34/35の文字と保存PNG、DongFig2画像を目視",
+    "初稿10ファイルhash照合、8段落文字数独立計数"
+  ],
+  "source_urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8355336/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6941885/",
+    "https://api.figshare.com/v2/articles/14853753",
+    "https://doi.org/10.6084/m9.figshare.14853753.v1"
+  ],
+  "claim_reviews": [
+    {
+      "claim_id": "C-B18-028",
+      "result": "確認できた範囲で支持",
+      "evidence": "Figshare APIを独立再取得しv1、2021-06-27T08:23:50Z、20ファイルを確認。3原xlsxのMD5を再計算し公開APIのcomputed_md5と一致。"
+    },
+    {
+      "claim_id": "C-B18-029",
+      "result": "出典と限定を修正",
+      "evidence": "列見出しB/G/Rと本文のRGB列挙を確認。rootと別の読取・計算でB約0.441992/G約0.446187/R約0.468120を得るが、著者の手順再現ではない。DR002/003。"
+    },
+    {
+      "claim_id": "C-B18-030",
+      "result": "限定を保って支持",
+      "evidence": "補足p9/10を文字と図で確認。9条件の自作補間は約0.358587〜0.558549秒でrootと一致。Fig5dは0.46〜0.57、5℃青は本文0.49/表0.50を区別。"
+    },
+    {
+      "claim_id": "C-B18-031",
+      "result": "確認できた範囲で支持",
+      "evidence": "xlsxの実際のA2:A102を読み、0〜1000の10刻み101点と一致。装置数には変換しない。"
+    },
+    {
+      "claim_id": "C-B18-032",
+      "result": "限定を保って支持",
+      "evidence": "独自平方和から標本SD0.0455830794/0.0540001905/0.0708277982、母SD0.0453568592/0.0537321978/0.0704762933。画像の0.04/0.05/0.07と赤の差を残す。著者誤りとしない。"
+    },
+    {
+      "claim_id": "C-B18-033",
+      "result": "限定を保って支持",
+      "evidence": "Fig2i画像で30.48→25.23 mm、33.61→33.89 mm。初期値分母の計算-17.224409%/+0.833085%。本文~23%とシャーレ面内拘束を原著で確認。"
+    },
+    {
+      "claim_id": "C-B18-034",
+      "result": "確認できた範囲で支持",
+      "evidence": "原著Fig2末尾のthree independent measurements、Fig3cのthree different samples、Fig3eのthree independent samplesを確認。単位の違いを保持。"
+    },
+    {
+      "claim_id": "C-B18-035",
+      "result": "重複管理として支持",
+      "evidence": "S004はdong2019、S006/S007/S009はkim2021。既存研究と補足データの再読で、新しい独立研究ではない。4群の数を増やしていない。"
+    }
+  ],
+  "paragraph_reviews": [
+    {
+      "paragraph_id": "P-CH30-data-001",
+      "result": "対応主張の限定範囲で採用可",
+      "note": "液晶と銀線ヒーター・センサ制御を原著Abstract/Resultsで確認。"
+    },
+    {
+      "paragraph_id": "P-CH30-data-002",
+      "result": "対応主張の限定範囲で採用可",
+      "note": "移動実演に模様認識を含めないことを原著Discussion行234で確認。"
+    },
+    {
+      "paragraph_id": "P-CH30-data-003",
+      "result": "対応主張の限定範囲で採用可",
+      "note": "0.44〜0.46秒は論文の報告値で、全身の色・模様を整える時間ではない。"
+    },
+    {
+      "paragraph_id": "P-CH30-data-004",
+      "result": "修正要",
+      "note": "DR001により列の確認と本文値への対応の確定を区別する。"
+    },
+    {
+      "paragraph_id": "P-CH30-data-005",
+      "result": "対応主張の限定範囲で採用可",
+      "note": "101保存点と1000周期と独立装置数を分ける記述を支持。"
+    },
+    {
+      "paragraph_id": "P-CH30-data-006",
+      "result": "対応主張の限定範囲で採用可",
+      "note": "算出差を示し著者の数値を勝手に訂正しない判断を支持。"
+    },
+    {
+      "paragraph_id": "P-CH30-data-007",
+      "result": "対応主張の限定範囲で採用可",
+      "note": "2シャーレの面内拘束と図/本文の数値差の限定を支持。"
+    },
+    {
+      "paragraph_id": "P-CH30-data-008",
+      "result": "対応主張の限定範囲で採用可",
+      "note": "発見率や製品化に広げず、公開実験の範囲に留める。"
+    }
+  ],
+  "findings": [
+    {
+      "id": "B18-DR-001",
+      "severity": "medium",
+      "target": "P-CH30-data-004 第二文",
+      "issue": "「本文の数値がどの列に対応するかまで確認できる」は、同追補C-B18-029の「対応を確定できなかった」と食い違う。",
+      "requested_change": "「図データの列見出しと保存値を確認できる」等へ修正し、本文の値への対応の未確定を残す。",
+      "basis": [
+        "C-B18-029",
+        "fig.2a B2:G2/A3:G37",
+        "原著Performance of the ATACS 第2段落"
+      ]
+    },
+    {
+      "id": "B18-DR-002",
+      "severity": "medium",
+      "target": "C-B18-029 sources / exact_locations",
+      "issue": "主張は「本文が赤緑青の順で0.44/0.45/0.46秒を列挙」と述べるが、sourcesに原著S-B18-006がなく、該当箇所も原著Resultsの位置を含んでいない。補足Note2 p9は低温条件の説明でこの3数値の列挙ではない。",
+      "requested_change": "S-B18-006とResults: Performance of the ATACSの該当段落を明示する。S007は補間に仮用した目標温度の根拠として役割を分ける。",
+      "basis": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8355336/",
+        "Performance of the ATACS 第2段落、web行169"
+      ]
+    },
+    {
+      "id": "B18-DR-003",
+      "severity": "medium",
+      "target": "C-B18-029 limitations / data-check.json method / U-B18-013",
+      "issue": "Supplementary Note2の25.5/28/36℃は低温追加実験で指定された温度。Fig2aへの同一目標適用は未確認であり、青列の末尾4.96秒の保存値は約40.06692℃。Fig2aの著者特性時間と独自計算の差は列順だけでは説明できない。",
+      "requested_change": "Fig2aへ低温実験の名目目標を仮用した検査であることを明示する。設定温度・特性時間の定義が同じと確認されるまではRGBの並べ違い・原著値の誤りを推定しない。",
+      "basis": [
+        "Supplementary Note2 p9 lines124–129",
+        "fig.2a B37=40.06692",
+        "independent-data-check.json fig2a"
+      ]
+    }
+  ],
+  "verdict": "新8主張を全件照合。独自計算は全件一致。3指摘の出典・仮定・本文表現を修正して再確認する。",
+  "scientific_acceptance": false,
+  "human_peer_review": false,
+  "raw_files_added_to_repository": false,
+  "author_values_corrected": false,
+  "limitations": [
+    "Dong2019補足は今回も未取得扱い。",
+    "Kim2021の3シート以外の17ファイル、著者の原測定後処理、独立装置数、知覚的な発見率を確認したとはしない。",
+    "Fig2aへの低温実験目標の適用は仮定であり、算出差から著者誤りを結論しない。"
+  ]
+}

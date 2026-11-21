@@ -1,0 +1,406 @@
+{
+  "review_id": "B15-MIGRATION-INDEPENDENT-B10-RECHECK-20261122",
+  "reviewer": "/root/research_b10",
+  "date": "2026-11-22",
+  "timezone": "Asia/Tokyo",
+  "scope": "番号移行の修正後独立確認。科学本文の全面再読・原著再取得・科学的受入ではない。",
+  "initial_review": "reviews/migration-independent-review.json",
+  "author_response": "reviews/migration-author-response.json",
+  "checks": {
+    "original_64_inventory_hashes": true,
+    "external_root_68_bytes_unchanged": true,
+    "external_root_no_leftover_local_files": true,
+    "external_input_manifest_hashes": true,
+    "pre_collision_current_manifest_hash": true,
+    "historical_39_unchanged": true,
+    "current_25_preserved_in_additional_snapshot": true,
+    "all_107_id_map_entries_unique": true,
+    "all_107_mapping_provenance_view_targets": true,
+    "all_107_original_fields_expected_transform": true,
+    "mapped_record_counts": true,
+    "canonical_and_7_views_identical": true,
+    "external_ids_reserved_sources.json": true,
+    "external_ids_reserved_claims.json": true,
+    "external_ids_reserved_search-log.json": true,
+    "external_ids_reserved_unresolved.json": true,
+    "external_ids_reserved_study-comparisons.json": true,
+    "external_ids_reserved_figure-designs.json": true,
+    "question_10_ids_preserved": true,
+    "question_answer_only_declared_state_changes": true,
+    "two_questions_conservative_underway": true,
+    "CH26_entire_file_bytes_unchanged": true,
+    "paragraph_28_ids_unchanged": true,
+    "all_28_paragraph_hashes_and_all_map_fields": true,
+    "CH26_6328_characters": true,
+    "same_work_10_pairs_metadata": true,
+    "distinct_bibliographic_works_27": true,
+    "related_works_not_forced_into_independent_count": true,
+    "fixed_cutoff_no_scientific_completion": true,
+    "historical_file_manifest_has_only_documented_revision": true,
+    "historical_path_map_has_only_documented_revision": true,
+    "all_initial_input_hashes_still_unchanged": true,
+    "author_response_protected_hashes_independently_match": true,
+    "counterevidence_entire_expected_transform": true,
+    "original_counterevidence_snapshot_bytes": true,
+    "revision_hash_chain": true,
+    "historical_manifest_hash_matches_author_record": true,
+    "author_response_markdown_hash": true,
+    "counterevidence_6_groups_35_references": true,
+    "expanded_expressions_match_author_response": true,
+    "counterevidence_no_remaining_expected_diff": true
+  },
+  "check_count": 41,
+  "findings": [
+    {
+      "id": "B15-MIGRATION-IND-B10-001",
+      "decision": "修正を独立確認し解決",
+      "before": "U-B15-017、006〜012",
+      "after": "U-B15-017、022〜028",
+      "evidence": "移行前保存版の全文から独立に番号変換し、修正後counterevidence.md全文と一致。6参照群を35件へ展開し全件を正本で確認。"
+    }
+  ],
+  "historical_manifest_interpretation": {
+    "policy": "移行時manifest・path-map・自己点検と初回独立レビューは、その時点の記録として上書きしない。初回レビューの更新依頼はrootの後続指定により新規著者応答での接続に置き換える。",
+    "changed_file": "counterevidence.md",
+    "manifest_and_path_map_record_before_sha256": "4ed667aaf6713e626a30bfe981b932f13f00d378c1a73d09e92c8401957a204d",
+    "current_sha256": "66a301935869930a2098b163813b5a90bea3a71d3a0153a173afe8542d0a313d",
+    "new_hash_record": "reviews/migration-author-response.json",
+    "other_98_manifest_entries_match": true,
+    "other_63_path_map_current_hashes_match": true
+  },
+  "independently_rechecked_counts": {
+    "original_files": 64,
+    "external_files": 68,
+    "historical_files": 39,
+    "current_files": 25,
+    "id_mappings": 107,
+    "mapped_records": {
+      "sources.json": 17,
+      "claims.json": 38,
+      "search-log.json": 22,
+      "unresolved.json": 12,
+      "figure-designs.json": 4,
+      "study-comparisons.json": 14
+    },
+    "paragraphs": 28,
+    "body_characters": 6328
+  },
+  "reference_groups": [
+    {
+      "original_expression": "C-B15-001〜004・008",
+      "expected_current_expression": "C-B15-044〜047・051",
+      "expanded_current_ids": [
+        "C-B15-044",
+        "C-B15-045",
+        "C-B15-046",
+        "C-B15-047",
+        "C-B15-051"
+      ],
+      "all_ids_in_canonical": true,
+      "current_expression_present": true
+    },
+    {
+      "original_expression": "S-B15-001・002・004",
+      "expected_current_expression": "S-B15-021・022・024",
+      "expanded_current_ids": [
+        "S-B15-021",
+        "S-B15-022",
+        "S-B15-024"
+      ],
+      "all_ids_in_canonical": true,
+      "current_expression_present": true
+    },
+    {
+      "original_expression": "C-B15-011〜012・021・035",
+      "expected_current_expression": "C-B15-054〜055・064・078",
+      "expanded_current_ids": [
+        "C-B15-054",
+        "C-B15-055",
+        "C-B15-064",
+        "C-B15-078"
+      ],
+      "all_ids_in_canonical": true,
+      "current_expression_present": true
+    },
+    {
+      "original_expression": "C-B15-018〜025",
+      "expected_current_expression": "C-B15-061〜068",
+      "expanded_current_ids": [
+        "C-B15-061",
+        "C-B15-062",
+        "C-B15-063",
+        "C-B15-064",
+        "C-B15-065",
+        "C-B15-066",
+        "C-B15-067",
+        "C-B15-068"
+      ],
+      "all_ids_in_canonical": true,
+      "current_expression_present": true
+    },
+    {
+      "original_expression": "C-B15-026〜027・030〜034",
+      "expected_current_expression": "C-B15-069〜070・073〜077",
+      "expanded_current_ids": [
+        "C-B15-069",
+        "C-B15-070",
+        "C-B15-073",
+        "C-B15-074",
+        "C-B15-075",
+        "C-B15-076",
+        "C-B15-077"
+      ],
+      "all_ids_in_canonical": true,
+      "current_expression_present": true
+    },
+    {
+      "original_expression": "U-B15-001、006〜012",
+      "expected_current_expression": "U-B15-017、022〜028",
+      "expanded_current_ids": [
+        "U-B15-017",
+        "U-B15-022",
+        "U-B15-023",
+        "U-B15-024",
+        "U-B15-025",
+        "U-B15-026",
+        "U-B15-027",
+        "U-B15-028"
+      ],
+      "all_ids_in_canonical": true,
+      "current_expression_present": true
+    }
+  ],
+  "record_field_comparison": {
+    "records_checked": 107,
+    "all_original_fields_equal_independently_expected_transform": true,
+    "differences": [],
+    "direct_japanese_adjacent_and_abbreviated_ids_included": true
+  },
+  "paragraph_checks": [
+    {
+      "paragraph_id": "P26-01",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "ac5062ca1c41def7ddd25148098f4a1c2dc63c082f9c69c8998d9735b43fb1ef"
+    },
+    {
+      "paragraph_id": "P26-02",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "0ed45a1429c1c75883c44c111986c7ea2a3b6e1b99fa0d55f6b5ef68b4a7c1a5"
+    },
+    {
+      "paragraph_id": "P26-03",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "418a8cf0ca6ab92e33a3a9f82e5422b9fc11aae10379097942d3e380744a242f"
+    },
+    {
+      "paragraph_id": "P26-04",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "9f1236708e1cf797e8dc6f11d756ce94ac5314f0befc832509501f00d6f88d58"
+    },
+    {
+      "paragraph_id": "P26-05",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "71b6e7789cdc7491684a4dbc423f28c9101f9cc73b73de60dc79c852b7bb068b"
+    },
+    {
+      "paragraph_id": "P26-06",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "50fb0269b9e2141918e1fb64b34bab3d104659cd67684687dc120769dc7cf3ac"
+    },
+    {
+      "paragraph_id": "P26-07",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "b59d70187ef02266f578f6ed15c5d4c36721b67f202ef28a7d50eab833ad93d0"
+    },
+    {
+      "paragraph_id": "P26-08",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "f54150406c487b7754b05056a88ad2393397e942fc4a956bfb5738825c8c1ec5"
+    },
+    {
+      "paragraph_id": "P26-09",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "a3d82431712c0f7aec130a2f75e138b874ffc0335932e8c661cc06539f51257b"
+    },
+    {
+      "paragraph_id": "P26-10",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "0517861b9f32dda01fc49b0d618ee14a2e9874d904eaba5dcb9b3f2cb127cabd"
+    },
+    {
+      "paragraph_id": "P26-11",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "9a4c27320b0d0f66f0854e70332b934b6be33632bdd9d888a36e194407a85640"
+    },
+    {
+      "paragraph_id": "P26-12",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "7995f7a503e039a87406cc8d10368c7eafb9f4bf1a0cd7902b4ceecb6b0f576e"
+    },
+    {
+      "paragraph_id": "P26-13",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "cbeb66615297a67d559d247ec9a6e5645861132d4ee0389471b76236488b6f4b"
+    },
+    {
+      "paragraph_id": "P26-14",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "616ca5dc2b46959adf250ca49126fe425c57d84a7c3e6b306bf642478ca12abd"
+    },
+    {
+      "paragraph_id": "P26-15",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "0a9d2cf3261b0e08a86b34e695cbd6a7732089df56ce7cd23919d5c35870cf0a"
+    },
+    {
+      "paragraph_id": "P26-16",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "d4b6b5815575ac94196e08c982242a34bc5e5af5daf4d49c33789e762de7e7e3"
+    },
+    {
+      "paragraph_id": "P26-17",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "dfc64bbda475d8f6e1c463b4be29c1d3437352f388b0808354d18863599f04a3"
+    },
+    {
+      "paragraph_id": "P26-18",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "d5335920691b7f57ff5d537d7bf76e8ded4e9186a8d0d36d62eda63a4ccaf24f"
+    },
+    {
+      "paragraph_id": "P26-19",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "b1f0aaf94fa2399791242efc0d33af74ddb1aff6c5ef9cb0d57c63da1ba16feb"
+    },
+    {
+      "paragraph_id": "P26-20",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "18accf2772aa473196fa8fe14c507b937b9b43a365e35cf8bde5c5e624223006"
+    },
+    {
+      "paragraph_id": "P26-21",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "cb93473ef33e85e0124597594dd60d93ba0b488fa44753903d7ac86a5b4892af"
+    },
+    {
+      "paragraph_id": "P26-22",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "70083076f2e4c7175892dd79c06b7abdbc0764127e4c95f86fff5883e7611dd7"
+    },
+    {
+      "paragraph_id": "P26-23",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "4f55ad162e4c1710d5d32378fec4d0d997747c8ba6bc8392f3694c38cb3dfe71"
+    },
+    {
+      "paragraph_id": "P26-24",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "d7ce451729b3eca019601d9e39e8b1b262cafba2221e1a9b35a865fa0135f399"
+    },
+    {
+      "paragraph_id": "P26-25",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "ee519f006a97ff8b3a46da4cca504720c149ff98bc900a57c0f6647d4482f364"
+    },
+    {
+      "paragraph_id": "P26-26",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "9100d72f58a0958a75271f74b50ae051fc5f89741ebd1464947391cfca1fc4b3"
+    },
+    {
+      "paragraph_id": "P26-27",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "56ab1728a462f656a911525b57a6788afd04f71381d29f888a3195889e5c5018"
+    },
+    {
+      "paragraph_id": "P26-28",
+      "all_original_fields_match_expected": true,
+      "text_sha256": "f3c75698c265e39f71de72ec5f963aa2ee11a3b59efc27605972927b7e5d6b3f"
+    }
+  ],
+  "source_relationships": {
+    "same_work_pairs": 10,
+    "combined_source_entries": 37,
+    "distinct_bibliographic_works": 27,
+    "related_but_not_same_groups": 3,
+    "independent_study_count": null,
+    "metadata_hash_unchanged_and_pair_checks_rerun": true,
+    "new_primary_source_retrieval": false
+  },
+  "questions": {
+    "limited_answer": 8,
+    "under_investigation": [
+      "Q26-04",
+      "Q27-01"
+    ],
+    "newly_completed": 0
+  },
+  "key_file_hashes": [
+    {
+      "path": "reviews/migration-independent-review.json",
+      "sha256": "a03c4e69c56b8e2f5cb03dbd0b9fc7bc1d111f6ab0a6f84d09cbe77635359759"
+    },
+    {
+      "path": "reviews/migration-independent-review.md",
+      "sha256": "624e3447f6db8bea560b05d666fadb6106527063c6d97f3d2493b4366d496c25"
+    },
+    {
+      "path": "reviews/migration-author-response.json",
+      "sha256": "a6e69d3f2056ababdda41290232cd91d01e90fdd45ed52e6b817927040c155a5"
+    },
+    {
+      "path": "reviews/migration-author-response.md",
+      "sha256": "9130dc446d67d77412aeb8dc1b2d190056855e56c2c51ef3e34e3c8fa85e2d0b"
+    },
+    {
+      "path": "migration/id-map.json",
+      "sha256": "498330a56e71da798e051d4e4323ed6941a674c042a252d32a628af65431da34"
+    },
+    {
+      "path": "migration/path-map.json",
+      "sha256": "594e34030926b4d80b30f6644b2b0051f92410c0f3f25d6501c3e21f83cbb417"
+    },
+    {
+      "path": "migration/file-manifest.json",
+      "sha256": "5fea1024faa9a968d2a6729ba024d832669316e3465b41ccdf078424fcf187e3"
+    },
+    {
+      "path": "migration/verification.json",
+      "sha256": "41cab7bcbfd06854ab32c82f83617e2206dcc308aa7561265d3f3e815c842ebc"
+    },
+    {
+      "path": "records.json",
+      "sha256": "3147a3e2bcba19a82b1d872e622a5b3f055f9dd2f6c6449128dbef2e7dade941"
+    },
+    {
+      "path": "counterevidence.md",
+      "sha256": "66a301935869930a2098b163813b5a90bea3a71d3a0153a173afe8542d0a313d"
+    },
+    {
+      "path": "manuscript-candidate/CH26.md",
+      "sha256": "9777f74ec2bad1a4138a3c6e087071882e74d3230faf74dc801db63e7940b5a0"
+    },
+    {
+      "path": "manuscript-candidate/paragraph-source-map.json",
+      "sha256": "da6e0bc08e26c521e87af3e8504e1902a309452f12dda9f735ad6c5005ecb644"
+    },
+    {
+      "path": "drafts/v0.1-initial/manifest.json",
+      "sha256": "3b0cb2be7573f1c6c11bbbb7b32ecfef4f4d0c5477017455df71313066dc74a1"
+    },
+    {
+      "path": "drafts/pre-collision-current/manifest.json",
+      "sha256": "9d008a523838c909d8dd69fbc0043fb329c9c998e0911a8c8b9212e81cc0cdbb"
+    }
+  ],
+  "decision": "指摘1件の解決を独立確認。今回の番号・出自・保護・参照対応の範囲で移行を受け入れ可能。科学的受入は行わない。",
+  "open_required_findings": 0,
+  "scientific_acceptance": false,
+  "author_files_modified_by_reviewer": [],
+  "git_or_remote_operations": false,
+  "limits": [
+    "書誌の同一関係は保存済み台帳の題名・年・DOI・URLを再照合。今回新たな原著取得はない。",
+    "一般的な科学的正確性や原研究の独立性を全面的に再評価したものではない。",
+    "rootからのmain統合通知は参考情報で、レビュアー自身によるgit/remote確認はない。"
+  ]
+}

@@ -1,0 +1,277 @@
+[
+  {
+    "source_id": "S-B11-002",
+    "title": "Aristotle, History of Animals II.11, D’Arcy Thompson英訳",
+    "url": "https://classics.mit.edu/Aristotle/history_anim.2.ii.html",
+    "access": "本文の該当章",
+    "exact_locations": "Book II, Part 11 全節（ウェブ行116–123）",
+    "sample": {
+      "animals": null
+    },
+    "limitations": "原ギリシア語と原刊画像は今回再照合していない。章内の不在確認を著作全体の不在としない。",
+    "study_group": "aristotle-ha-II11",
+    "date_checked": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "edition_cutoff": "2026-11-20",
+    "new_source_id_issued": false,
+    "rights": "第三者の原著本文・PDF・画像・元データは複製しない。書誌、閲覧URL、該当箇所、自作の要約だけを保存する。"
+  },
+  {
+    "source_id": "S-B11-003",
+    "title": "Pliny, Naturalis Historia VIII.51 §§120–122（Mayhoff校訂1909電子化）",
+    "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/8*.html",
+    "access": "本文の該当節",
+    "exact_locations": "VIII.51 §122のラテン語、飲食せず空気を栄養とする箇所",
+    "sample": {
+      "animals": null
+    },
+    "limitations": "現代の生物事実の根拠ではなく、著作が伝える説明の根拠。最初の考案者・正確な観察日を決めない。",
+    "study_group": "pliny-NH-VIII51",
+    "date_checked": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "edition_cutoff": "2026-11-20",
+    "new_source_id_issued": false,
+    "rights": "第三者の原著本文・PDF・画像・元データは複製しない。書誌、閲覧URL、該当箇所、自作の要約だけを保存する。"
+  },
+  {
+    "source_id": "S-B11-008",
+    "title": "Browne, Pseudodoxia Epidemica III.xxi（1672年第6版）",
+    "url": "https://penelope.uchicago.edu/pseudodoxia/pseudo321.html",
+    "access": "本文の該当章",
+    "exact_locations": "III.xxi pp.172–179、空気食説の引用群、直接観察経験の欠如、Peiresc/Vizzaniusの記述",
+    "sample": {
+      "animals": null
+    },
+    "limitations": "電子転写。同著作1646年版との差分であって独立した動物実験ではない。中間版の変更時点は未確認。",
+    "study_group": "browne-pseudodoxia-chameleon",
+    "date_checked": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "edition_cutoff": "2026-11-20",
+    "new_source_id_issued": false,
+    "rights": "第三者の原著本文・PDF・画像・元データは複製しない。書誌、閲覧URL、該当箇所、自作の要約だけを保存する。"
+  },
+  {
+    "source_id": "S-B11-012",
+    "title": "Perrault, Description anatomique d’un cameleon…（1669）",
+    "url": "https://archive.org/stream/BIUSante_05291/BIUSante_05291_djvu.txt",
+    "access": "文字認識本文の該当箇所",
+    "exact_locations": "p.5（エジプトからの生体）、pp.11–12（色と反復）、p.21（死後解剖）、pp.33–34（採餌と消化管）、pp.36–38（解釈・道徳的使用）。OCRウェブ行332–349,529–562,857–860,1270–1317,1355–1435。",
+    "sample": {
+      "animals": 1,
+      "species": "現代種未確定",
+      "trials": null
+    },
+    "limitations": "今回原刊画像は再取得できず、画像位置はB11記録を継承。古綴り・OCR誤りがあるため長い直接引用を採らない。1生体の観察と死後解剖を2個体に数えない。",
+    "study_group": "perrault1669-chameleon",
+    "date_checked": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "edition_cutoff": "2026-11-20",
+    "new_source_id_issued": false,
+    "rights": "第三者の原著本文・PDF・画像・元データは複製しない。書誌、閲覧URL、該当箇所、自作の要約だけを保存する。",
+    "bibliographic_url": "https://archive.org/details/BIUSante_05291",
+    "image_scope_inherited_from": "B11 S-B11-012"
+  },
+  {
+    "source_id": "S-B05-001",
+    "title": "de Groot & van Leeuwen 2004, Evidence for an elastic projection mechanism in the chameleon tongue",
+    "url": "https://www.researchgate.net/publication/8499253_Evidence_for_elastic_projection_mechanism_in_the_chameleon_tongue",
+    "access": "著者公開原著の文字抽出・該当節",
+    "exact_locations": "pp.761–770、Abstract、Introduction、§2 Morphological observations、§3 Experimental methods、Discussion、末尾受理・公開日",
+    "sample": {
+      "dissection": {
+        "Chamaeleo pardalis": 2,
+        "Chamaeleo jacksonii": 1,
+        "Chamaeleo chamaeleon": 2
+      },
+      "video": {
+        "Chamaeleo pardalis": {
+          "animals": 1,
+          "recordings": 13,
+          "fps": 250
+        },
+        "Chamaeleo melleri": {
+          "animals": 1,
+          "recordings": 25,
+          "fps": 250
+        }
+      },
+      "xray": "同じC. melleri、500 frames/s"
+    },
+    "limitations": "原著の旧学名を保持。撮影回数は個体数でない。解剖群と撮影群の個体重複は未確定。画像照合は今回未実施。直接の内部ひずみ等は未測定と論文が述べる。",
+    "study_group": "degroot2004",
+    "date_checked": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "edition_cutoff": "2026-11-20",
+    "new_source_id_issued": false,
+    "rights": "第三者の原著本文・PDF・画像・元データは複製しない。書誌、閲覧URL、該当箇所、自作の要約だけを保存する。",
+    "doi": "10.1098/rspb.2003.2637",
+    "publication_date": "2004-03-08オンライン、2004-04-07巻号日",
+    "prior_ids": [],
+    "official_url": "https://research.wur.nl/en/publications/evidence-for-an-elastic-projection-mechanism-in-the-chameleon-ton/",
+    "taxon_ids": [
+      "T0127",
+      "T0218",
+      "T0104",
+      "T0224"
+    ]
+  },
+  {
+    "source_id": "S-B03-001",
+    "title": "Teyssier et al. 2015, Photonic crystals cause active colour change in chameleons",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4366488/",
+    "access": "原著HTMLの該当節",
+    "exact_locations": "Abstract、Results、Figs.1–2 captions、Discussion、Methods Animals / Histology / Osmotic pressure experiments",
+    "sample": {
+      "Furcifer pardalis": {
+        "adult_males": 5,
+        "adult_females": 4,
+        "juveniles": 4
+      },
+      "other_species": "Chamaeleo calyptratus, Rhampholeon spectrum, Kinyongia matschiei；層比較の個体数は当該本文で未確定"
+    },
+    "limitations": "13個体は組織観察の採集構成であり各実験の同一分母ではない。全241種の同一機構、赤外線反射の体温効果の実証、色素機能の否定へ広げない。",
+    "study_group": "teyssier2015",
+    "date_checked": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "edition_cutoff": "2026-11-20",
+    "new_source_id_issued": false,
+    "rights": "第三者の原著本文・PDF・画像・元データは複製しない。書誌、閲覧URL、該当箇所、自作の要約だけを保存する。",
+    "doi": "10.1038/ncomms7368",
+    "publication_date": "2015-03-10",
+    "prior_ids": [
+      "S-B11-016"
+    ],
+    "taxon_ids": [
+      "T0127"
+    ]
+  },
+  {
+    "source_id": "S-B01-004",
+    "title": "Daza et al. 2016, Mid-Cretaceous amber fossils illuminate the past diversity of tropical lizards",
+    "url": "https://www.researchgate.net/publication/296706990_Mid-Cretaceous_amber_fossils_illuminate_the_past_diversity_of_tropical_lizards",
+    "access": "著者公開原著の文字抽出・該当節",
+    "exact_locations": "Science Advances 2:e1501080、Results Stem Chamaeleonidae、Figs.2K/3 caption、Methods Specimen origin、Acknowledgments（pp.1–8中の該当箇所）",
+    "sample": {
+      "amber_specimens_total": 12,
+      "putative_stem_chameleon": 1,
+      "specimen_id": "JZC Bu154"
+    },
+    "limitations": "一部本文にJCZという綴りもあるが標本同一性は2020論文と照合。科の外に置いた2016仮説を現在の分類としない。原購入・発掘日の完全な履歴は不明。",
+    "study_group": "daza2016-amber",
+    "date_checked": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "edition_cutoff": "2026-11-20",
+    "new_source_id_issued": false,
+    "rights": "第三者の原著本文・PDF・画像・元データは複製しない。書誌、閲覧URL、該当箇所、自作の要約だけを保存する。",
+    "doi": "10.1126/sciadv.1501080",
+    "publication_date": "2016-03-04",
+    "received_date": "2015-08-12",
+    "accepted_date": "2016-01-13",
+    "taxon_ids": []
+  },
+  {
+    "source_id": "S-B01-005",
+    "title": "Daza et al. 2020, Enigmatic amphibians in mid-Cretaceous amber were chameleon-like ballistic feeders",
+    "url": "https://www.academia.edu/179547425/Enigmatic_amphibians_in_mid_Cretaceous_amber_were_chameleon_like_ballistic_feeders",
+    "access": "公開稿の文字抽出の該当箇所＋公式書誌",
+    "exact_locations": "公開稿 pp.3–7、Systematic palaeontology、Holotype / Paratype / Referred specimen、JZC Bu154の再同定、舌器官と系統解析。UCL書誌でScience 370:687–691を照合。",
+    "sample": {
+      "specimens": 3,
+      "holotype": "GRS-Ref-060829",
+      "paratype": "JZC Bu154（2016年と同じ幼体）",
+      "referred": "GRS-Ref-27746"
+    },
+    "limitations": "UCL受理稿PDFの取得は失敗。別経路の稿にはSubmitted Manuscript: Confidentialのヘッダがあり最終版との逐語一致は未確認。500 m/sという速度の誤記らしき箇所は不採用。現生カメレオン科の資料数に含めない。",
+    "study_group": "daza2020-amber",
+    "date_checked": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "edition_cutoff": "2026-11-20",
+    "new_source_id_issued": false,
+    "rights": "第三者の原著本文・PDF・画像・元データは複製しない。書誌、閲覧URL、該当箇所、自作の要約だけを保存する。",
+    "doi": "10.1126/science.abb6005",
+    "publication_date": "2020-11-06",
+    "official_url": "https://discovery.ucl.ac.uk/id/eprint/10114312/",
+    "taxon_ids": []
+  },
+  {
+    "source_id": "S-B02-047",
+    "title": "Glaw et al. 2021, Extreme miniaturization of a new amniote vertebrate and insights into the evolution of genital size in chameleons",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7844282/",
+    "access": "原著HTMLの該当節",
+    "exact_locations": "Taxonomy / Holotype / Paratype、Fig.1 captions、Methods Sampling / Morphological measurements、Acknowledgements、Author information",
+    "sample": {
+      "Brookesia_nana_types": 2,
+      "holotype": "ZSM 1660/2012, male, collected 2012-12-01",
+      "paratype": "UADBA-R/FGZC 3752, female, collected 2012-11-29",
+      "comparative_genital_dataset": "97 adult males of 52 species"
+    },
+    "limitations": "新種2個体と属をまたぐ比較標本群を混同しない。細かな採集座標は本台帳に転載しない。個別協力者の全役割、未記名者の氏名はわからない。",
+    "study_group": "glaw2021-nana",
+    "date_checked": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "edition_cutoff": "2026-11-20",
+    "new_source_id_issued": false,
+    "rights": "第三者の原著本文・PDF・画像・元データは複製しない。書誌、閲覧URL、該当箇所、自作の要約だけを保存する。",
+    "doi": "10.1038/s41598-020-80955-1",
+    "publication_date": "2021-01-28",
+    "received_date": "2020-08-09",
+    "accepted_date": "2020-12-29",
+    "taxon_ids": [
+      "T0040"
+    ]
+  },
+  {
+    "source_id": "S-B03-029",
+    "title": "Glaw et al. 2025, Towards a revision of the Malagasy chameleons of the Calumma gallus complex: Redefinition of Calumma nasutum based on a museomics approach and descriptions of two new species",
+    "url": "https://www.researchgate.net/publication/397057380_Towards_a_revision_of_the_Malagasy_chameleons_of_the_Calumma_gallus_complex_Redefinition_of_Calumma_nasutum_based_on_a_museomics_approach_and_descriptions_of_two_new_species",
+    "access": "著者公開原著の文字抽出・該当節＋公式書誌",
+    "exact_locations": "Salamandra 61(4):442–466、pp.442–444 Introduction / Museomics、p.451 Molecular and morphological identity、Table 1、Acknowledgements。Zenodo v1書誌。",
+    "sample": {
+      "historical_lectotype_sequenced": 1,
+      "specimen": "MNHN-RA-1994.610 (= MNHN-RA-6643C)",
+      "broader_dataset": "表全行の数値画像照合は未完了。総数を採用しない。"
+    },
+    "limitations": "文字抽出で数字・固有名に欠落。核の遺伝情報などの未解決を論文自体が挙げる。1836年原記載と2020年原論文の全面再読は未了。すべての旧C. nasutum記録を一括改名しない。",
+    "study_group": "glaw2025-gallus",
+    "date_checked": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "edition_cutoff": "2026-11-20",
+    "new_source_id_issued": false,
+    "rights": "第三者の原著本文・PDF・画像・元データは複製しない。書誌、閲覧URL、該当箇所、自作の要約だけを保存する。",
+    "doi": "10.5281/zenodo.17482578",
+    "publication_date": "2025-10-30",
+    "official_url": "https://zenodo.org/records/17482578",
+    "prior_ids": [
+      "S-B02-049"
+    ],
+    "taxon_ids": [
+      "T0082",
+      "T0074",
+      "T0087"
+    ]
+  },
+  {
+    "source_id": "S-B04-012",
+    "title": "Collins et al. 2026, Correction: A novel mechanism of optic nerve elongation during binocular convergence in the veiled chameleon",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12848111/",
+    "access": "訂正文全文",
+    "exact_locations": "2026-01-27訂正文、Fig.4のHTML読込み不具合、PDFには問題がなかったという説明、原記事訂正の記載",
+    "sample": {
+      "new_experiment": false
+    },
+    "limitations": "表示上の訂正の対象を確認した。視神経の結論全体の撤回としない。原研究を新たに独立検証した訂正文でもない。",
+    "study_group": "collins2025-optic-nerve",
+    "date_checked": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "edition_cutoff": "2026-11-20",
+    "new_source_id_issued": false,
+    "rights": "第三者の原著本文・PDF・画像・元データは複製しない。書誌、閲覧URL、該当箇所、自作の要約だけを保存する。",
+    "doi": "10.1038/s41598-026-37237-z",
+    "publication_date": "2026-01-27",
+    "original_publication_date": "2025-11-10",
+    "prior_ids": [
+      "S-B02-063"
+    ],
+    "original_source_id": "S-B04-011"
+  }
+]

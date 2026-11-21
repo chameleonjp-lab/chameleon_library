@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-22T03:10:29.690732+09:00",
+  "author": "root integration editor",
+  "basis": "reviews/migration-independent-recheck.json",
+  "changes": [
+    {
+      "path": "README.md",
+      "before_sha256": "dcc6b802262e3d3160e7dd02da0d4e7598599eeddcc82472f77e681a95fe44ab",
+      "after_sha256": "3ff9789404ac4f4c62a9b5955deaa68f23b61dc078a02dc158fbecd1208cedc4",
+      "scope": "現行のレビュー状態と参照だけ。本文・正本・質問・未解決票は不変。"
+    },
+    {
+      "path": "project-state.json",
+      "before_sha256": "952e8ea9af9e63f891387465343e817bf3935ebd186d2f9e53b3657734ec85b5",
+      "after_sha256": "7b62fd3588dbe42bdae85b323af0dfe8053525bcb25b3c406ca4f239241df48f",
+      "scope": "現行のレビュー状態と参照だけ。本文・正本・質問・未解決票は不変。"
+    },
+    {
+      "path": "verification.json",
+      "before_sha256": "e5cb5daac66e2883af4229bc741c6a60bfbbf1640873b1cc96f3e01d7bfbad2e",
+      "after_sha256": "79dc15b0d8ac381c2c8d5b537788bbe209a385ee722b7950c881e3a571ec46ee",
+      "scope": "現行のレビュー状態と参照だけ。本文・正本・質問・未解決票は不変。"
+    }
+  ],
+  "scientific_body_changed": false,
+  "old_migration_records_modified": false
+}

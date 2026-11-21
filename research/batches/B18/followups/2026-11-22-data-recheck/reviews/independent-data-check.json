@@ -1,0 +1,187 @@
+{
+  "reviewer": "B14担当AI",
+  "reader": "primary runtime openpyxl read_only/data_only, rootのzip/XML parserとは別実装",
+  "file_checks": [
+    {
+      "file_id": 28596783,
+      "md5": "ac836ea676135cd50c73c08594814912",
+      "public_md5_matches": true
+    },
+    {
+      "file_id": 28596798,
+      "md5": "60669e8154f8577d8b7bd11869f0903e",
+      "public_md5_matches": true
+    },
+    {
+      "file_id": 28596831,
+      "md5": "f54fadab1120b546394fad9e1c6b8e64",
+      "public_md5_matches": true
+    }
+  ],
+  "fig2a": [
+    {
+      "column": "B",
+      "header": "B: active feedback controll",
+      "target_C": 36,
+      "seconds": 0.44199199520269983,
+      "left_row": 8,
+      "right_row": 9,
+      "matches_root": true
+    },
+    {
+      "column": "C",
+      "header": "B: passive control",
+      "target_C": 36,
+      "seconds": 3.397820163487739,
+      "left_row": 27,
+      "right_row": 28,
+      "matches_root": true
+    },
+    {
+      "column": "D",
+      "header": "G: active feedback control",
+      "target_C": 28,
+      "seconds": 0.4461871595592403,
+      "left_row": 8,
+      "right_row": 9,
+      "matches_root": true
+    },
+    {
+      "column": "E",
+      "header": "G: passive control",
+      "target_C": 28,
+      "seconds": null,
+      "left_row": null,
+      "right_row": null,
+      "matches_root": true
+    },
+    {
+      "column": "F",
+      "header": "R: active feedback contro",
+      "target_C": 25.5,
+      "seconds": 0.4681198797054873,
+      "left_row": 8,
+      "right_row": 9,
+      "matches_root": true
+    },
+    {
+      "column": "G",
+      "header": "R: passive control",
+      "target_C": 25.5,
+      "seconds": 3.0082352941176382,
+      "left_row": 24,
+      "right_row": 25,
+      "matches_root": true
+    }
+  ],
+  "figS5": [
+    {
+      "column": "B",
+      "header": "Red (@ -5℃)",
+      "target_C": 25.5,
+      "seconds": 0.5157510689514484,
+      "matches_root": true
+    },
+    {
+      "column": "C",
+      "header": "Green (@ -5℃)",
+      "target_C": 28,
+      "seconds": 0.5061844754671933,
+      "matches_root": true
+    },
+    {
+      "column": "D",
+      "header": "Blue (@ -5℃)",
+      "target_C": 36,
+      "seconds": 0.5585487836792156,
+      "matches_root": true
+    },
+    {
+      "column": "E",
+      "header": "Red (@ 5℃)",
+      "target_C": 25.5,
+      "seconds": 0.4528436939626145,
+      "matches_root": true
+    },
+    {
+      "column": "F",
+      "header": "Green (@ 5℃)",
+      "target_C": 28,
+      "seconds": 0.43801687379789905,
+      "matches_root": true
+    },
+    {
+      "column": "G",
+      "header": "Blue (@ 5℃)",
+      "target_C": 36,
+      "seconds": 0.4583237267080745,
+      "matches_root": true
+    },
+    {
+      "column": "H",
+      "header": "Red (@ 15℃)",
+      "target_C": 25.5,
+      "seconds": 0.3720593799070662,
+      "matches_root": true
+    },
+    {
+      "column": "I",
+      "header": "Green (@ 15℃)",
+      "target_C": 28,
+      "seconds": 0.38036678849204175,
+      "matches_root": true
+    },
+    {
+      "column": "J",
+      "header": "Blue (@ 15℃)",
+      "target_C": 36,
+      "seconds": 0.35858728171573473,
+      "matches_root": true
+    }
+  ],
+  "figS23": [
+    {
+      "column": "B",
+      "color_from_figure": "Red",
+      "n": 101,
+      "mean_C": 25.48331287128713,
+      "sample_sd_C": 0.04558307936804257,
+      "population_sd_C": 0.04535685921549601,
+      "matches_root": true
+    },
+    {
+      "column": "C",
+      "color_from_figure": "Green",
+      "n": 101,
+      "mean_C": 28.506186435643567,
+      "sample_sd_C": 0.05400019051048181,
+      "population_sd_C": 0.05373219783635394,
+      "matches_root": true
+    },
+    {
+      "column": "D",
+      "color_from_figure": "Blue",
+      "n": 101,
+      "mean_C": 36.02064712871287,
+      "sample_sd_C": 0.07082779823397929,
+      "population_sd_C": 0.07047629334349878,
+      "matches_root": true
+    }
+  ],
+  "manuscript": {
+    "paragraphs": 8,
+    "characters": 1464
+  },
+  "cycle_count": 101,
+  "cycles_exactly_0_to_1000_step10": true,
+  "dimension_percent": {
+    "conventional_change": -17.224409448818896,
+    "sass_change": 0.8330853912526068
+  },
+  "source_data_api_retrieval": {
+    "version": 1,
+    "published_date": "2021-06-27T08:23:50Z",
+    "files": 20,
+    "all_selected_md5_match_api": true
+  }
+}

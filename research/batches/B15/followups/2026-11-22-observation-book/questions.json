@@ -1,0 +1,422 @@
+[
+  {
+    "id": "Q26-01",
+    "title": "野外調査、標本調査、飼育実験、写真・動画から、それぞれ何を知ることができるか。",
+    "status": "限定的回答",
+    "answer": "野外調査は、観察した日時・場所・条件で、どの動物が見つかったかを示す。夜に休む位置、そこから調査線までの距離、観察位置の温湿度などは測れるが、発見数を全生息個体数とは呼べない。Bemarahaの距離調査も、観察した758件と、距離からモデルで求めた密度を分けている。Vohimanaの577件も観察記録である。［C-B15-048〜052］\n\n飼育実験では餌や光、社会的経験を変えて結果を比べられる。ただし少数種・限られた年齢・囲いの中での結果である。写真や動画は姿勢や色を繰り返し確認する手掛かりになる一方、写真だけでは種を確定できない場合があり、近づくこと自体で色が変わる例もある。標本や組織は形態・病理を調べる情報を持つが、生きているときの行動をそのまま再現する資料ではない。後半は記録の役割を分ける編集上の整理で、標本調査の全方法を調べ終えたものではない。［C-B15-053〜054・064・067］",
+    "claim_ids": [
+      "C-B15-044",
+      "C-B15-048",
+      "C-B15-049",
+      "C-B15-050",
+      "C-B15-051",
+      "C-B15-052",
+      "C-B15-053",
+      "C-B15-054",
+      "C-B15-064",
+      "C-B15-067"
+    ],
+    "source_ids": [
+      "S-B15-021",
+      "S-B15-023",
+      "S-B15-024",
+      "S-B15-027",
+      "S-B15-029",
+      "S-B15-031"
+    ],
+    "unresolved_ids": [
+      "U-B15-019",
+      "U-B15-028"
+    ],
+    "remaining": "未解決票を参照。全種・全地域・歴史全体を網羅せず、科学的完了とはしない。",
+    "date_updated": "2026-11-22",
+    "acceptance_note": "移行前原稿の重要38主張は独立AIレビューと指摘2件の修正後再確認済み。未解決は閉じず、移行時の問別状態はmigration/question-state-decisions.jsonに記録。科学的受入は未了。",
+    "status_before_migration": "限定的回答",
+    "external_baseline_status": "限定的回答",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "Q26-01",
+      "original_path": "research/batches/B15/questions.json",
+      "preserved_path": "drafts/pre-collision-current/questions.json",
+      "original_file_sha256": "1eb0fba57607a6e27bafe5751db75bfc17fa78c30c325e64be9cd23a42e1b905"
+    },
+    "state_decision": "migration/question-state-decisions.json"
+  },
+  {
+    "id": "Q26-02",
+    "title": "時間帯、季節、場所、調査者、機器による発見・測定の偏りをどう記録するか。",
+    "status": "限定的回答",
+    "answer": "時刻、季節、探索場所、探索に使った人と時間を分けて記録する。スペインの比較では夜間の時間当たり発見数が多かったが、昼夜で日・区間・速度も異なった。報告された5.48個体/時を、夜ならどこでも同じ倍率で見つかるという係数にはできない。［C-B15-044〜045］\n\n道から離れるほど発見数が少なかったマダガスカルの研究は、道を歩く記録が森林全体を代表するという仮定を点検する理由になる。同研究は探索方向を交互にして疲労の影響を抑えようとした。Vohimanaでは夏冬の調査日数をモデルに入れたが、それでも観察率と本当の生息数・発見確率は同じではない。カメラ、照明、測定器と測定位置も残し、体温と空気温度、瞬間値と一日の総量を混ぜない。［C-B15-046〜047・051〜052］",
+    "claim_ids": [
+      "C-B15-044",
+      "C-B15-045",
+      "C-B15-046",
+      "C-B15-047",
+      "C-B15-048",
+      "C-B15-049",
+      "C-B15-050",
+      "C-B15-051",
+      "C-B15-052"
+    ],
+    "source_ids": [
+      "S-B15-021",
+      "S-B15-022",
+      "S-B15-023",
+      "S-B15-024"
+    ],
+    "unresolved_ids": [
+      "U-B15-017",
+      "U-B15-018",
+      "U-B15-019"
+    ],
+    "remaining": "未解決票を参照。全種・全地域・歴史全体を網羅せず、科学的完了とはしない。",
+    "date_updated": "2026-11-22",
+    "acceptance_note": "移行前原稿の重要38主張は独立AIレビューと指摘2件の修正後再確認済み。未解決は閉じず、移行時の問別状態はmigration/question-state-decisions.jsonに記録。科学的受入は未了。",
+    "status_before_migration": "限定的回答",
+    "external_baseline_status": "限定的回答",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "Q26-02",
+      "original_path": "research/batches/B15/questions.json",
+      "preserved_path": "drafts/pre-collision-current/questions.json",
+      "original_file_sha256": "1eb0fba57607a6e27bafe5751db75bfc17fa78c30c325e64be9cd23a42e1b905"
+    },
+    "state_decision": "migration/question-state-decisions.json"
+  },
+  {
+    "id": "Q26-03",
+    "title": "再現できる観察記録には、日時、天候、位置精度、行動、同定根拠など何が必要か。",
+    "status": "限定的回答",
+    "answer": "一回の観察結果と、一回の探索全体の記録を分ける。探索側には開始終了時刻と時差、実探索時間、経路、人数、速度、天候、季節、道からの距離、照明と機器を書く。結果側には原種名、同定根拠、個体を再識別できたか、行動、休息・活動の別、位置と精度、接近や捕獲の有無を書く。年齢を見た目で推定したときは、実際の誕生日と区別する。［C-B15-047〜051・053・057］\n\n観察しなかった時間、調べたが見つからなかった時間、記入を忘れた欄は別にする。位置や権利、同定を項目へ分ける考え方はDarwin Coreの規格解説を参照した。observation-record-template.mdは原著で生じた解釈上の問題を減らすための編集案であり、記入すれば誤差が消えると検証された様式ではない。［C-B15-057〜060］",
+    "claim_ids": [
+      "C-B15-047",
+      "C-B15-048",
+      "C-B15-049",
+      "C-B15-050",
+      "C-B15-051",
+      "C-B15-053",
+      "C-B15-057",
+      "C-B15-058",
+      "C-B15-059"
+    ],
+    "source_ids": [
+      "S-B15-021",
+      "S-B15-022",
+      "S-B15-023",
+      "S-B15-024",
+      "S-B15-025",
+      "S-B15-026",
+      "S-B15-036"
+    ],
+    "unresolved_ids": [
+      "U-B15-018",
+      "U-B15-019"
+    ],
+    "remaining": "未解決票を参照。全種・全地域・歴史全体を網羅せず、科学的完了とはしない。",
+    "date_updated": "2026-11-22",
+    "acceptance_note": "移行前原稿の重要38主張は独立AIレビューと指摘2件の修正後再確認済み。未解決は閉じず、移行時の問別状態はmigration/question-state-decisions.jsonに記録。科学的受入は未了。",
+    "status_before_migration": "限定的回答",
+    "external_baseline_status": "限定的回答",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "Q26-03",
+      "original_path": "research/batches/B15/questions.json",
+      "preserved_path": "drafts/pre-collision-current/questions.json",
+      "original_file_sha256": "1eb0fba57607a6e27bafe5751db75bfc17fa78c30c325e64be9cd23a42e1b905"
+    },
+    "state_decision": "migration/question-state-decisions.json"
+  },
+  {
+    "id": "Q26-04",
+    "title": "観察や撮影が動物に与える影響を、どの研究や地域の指針から判断できるか。",
+    "status": "調査中",
+    "answer": "直接確認できた例は、若齢C. calyptratusで観察者の接近により色がすぐ変わり、安静時の色を定量できなかったという実験者の記載である。一方、別のF. pardalis研究で逃げる反応がなかったという記載は、ホルモンや健康状態で負担がないと検証した結果ではない。反応の有無と負担の評価を分ける。［C-B15-054〜055］\n\n2004年の研究指針は、観察・操作による影響を認め、種と研究目的に応じて必要な範囲に抑えることを求める。ただし今回の調査から、撮影の閃光・照明の強さ・当てる時間について全種に安全な数字はわからない。地域別の現行指針と許可も未確認である。記録票には接近、触れたか、照明、動物の反応を残し、影響がなかったと後から言い切らない。［C-B15-056〜057、U-B15-017・020］",
+    "claim_ids": [
+      "C-B15-054",
+      "C-B15-055",
+      "C-B15-056"
+    ],
+    "source_ids": [
+      "S-B15-025",
+      "S-B15-029",
+      "S-B15-031"
+    ],
+    "unresolved_ids": [
+      "U-B15-017",
+      "U-B15-020"
+    ],
+    "remaining": "未解決票を参照。全種・全地域・歴史全体を網羅せず、科学的完了とはしない。",
+    "date_updated": "2026-11-22",
+    "acceptance_note": "移行前原稿の重要38主張は独立AIレビューと指摘2件の修正後再確認済み。未解決は閉じず、移行時の問別状態はmigration/question-state-decisions.jsonに記録。科学的受入は未了。",
+    "status_before_migration": "限定的回答",
+    "external_baseline_status": "調査中",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "Q26-04",
+      "original_path": "research/batches/B15/questions.json",
+      "preserved_path": "drafts/pre-collision-current/questions.json",
+      "original_file_sha256": "1eb0fba57607a6e27bafe5751db75bfc17fa78c30c325e64be9cd23a42e1b905"
+    },
+    "state_decision": "migration/question-state-decisions.json",
+    "state_decision_reason": "接近による色の変化、逃走反応の不在、2004年研究指針は記録されている。しかし撮影灯等の影響を条件別に判断する実証と対象地域の現行指針が未取得で、追補の追加資料もこの不足を埋めない。回答の内容を保ち、質問全体は調査中とする。"
+  },
+  {
+    "id": "Q26-05",
+    "title": "市民の観察記録、博物館資料、公開データを使うとき、同定、権利、希少種の地点をどう扱うか。",
+    "status": "限定的回答",
+    "answer": "原記録の識別子、誰が何を根拠に同定したか、原種名と本書で対応させた名前、画像の権利、取得日と版を残す。規格に合わせて項目を埋めることは情報の共有に役立つが、同定の正しさを保証するものではない。C. nasutum群を写真だけで一種へ寄せるような補正をしない。［C-B15-053・058・060］\n\n希少種の正確な地点が危険な採集につながる場合には、原記録を保管したうえで、公開側を格子や地域の範囲へ粗くする。公開値の精度と理由を明示し、正確そうな偽の地点にしない。今回、個別投稿サイトや博物館の全規約を確認したわけではないので、実資料を転載する前にその資料の条件を調べる。第三者の全文PDFや図版は本バッチへ複製していない。［C-B15-059〜060］",
+    "claim_ids": [
+      "C-B15-053",
+      "C-B15-058",
+      "C-B15-059",
+      "C-B15-060"
+    ],
+    "source_ids": [
+      "S-B15-024",
+      "S-B15-026",
+      "S-B15-036"
+    ],
+    "unresolved_ids": [
+      "U-B15-020"
+    ],
+    "remaining": "未解決票を参照。全種・全地域・歴史全体を網羅せず、科学的完了とはしない。",
+    "date_updated": "2026-11-22",
+    "acceptance_note": "移行前原稿の重要38主張は独立AIレビューと指摘2件の修正後再確認済み。未解決は閉じず、移行時の問別状態はmigration/question-state-decisions.jsonに記録。科学的受入は未了。",
+    "status_before_migration": "限定的回答",
+    "external_baseline_status": "限定的回答",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "Q26-05",
+      "original_path": "research/batches/B15/questions.json",
+      "preserved_path": "drafts/pre-collision-current/questions.json",
+      "original_file_sha256": "1eb0fba57607a6e27bafe5751db75bfc17fa78c30c325e64be9cd23a42e1b905"
+    },
+    "state_decision": "migration/question-state-decisions.json"
+  },
+  {
+    "id": "Q27-01",
+    "title": "飼育・展示・繁殖の知識はどのように記録され、研究や野生個体の取引とどう関係してきたか。",
+    "status": "調査中",
+    "answer": "1996年にはF. pardalisで食餌中ビタミンと紫外線を比較する実験が公表されていた。2010年の栄養実験のような処置記録、動物園の病理記録、ZIMSの保有・出生・生存記録は、異なる種類の飼育知識を残している。いずれも「昔から言われている」で一括せず、いつ、どの種を、何匹、どう測ったかを添える。［C-B15-061・071・073・080］\n\nただし今回取得した資料から飼育史全体は書けない。また出生304件という施設記録があっても、成体まで育った数や、野生由来個体の取引を減らした量はわからない。取引との関係は由来・輸出入側・対象物を分けたB16の資料に接続し、繁殖件数だけで因果関係を作らない。［C-B15-074、U-B15-021］",
+    "claim_ids": [
+      "C-B15-061",
+      "C-B15-071",
+      "C-B15-073",
+      "C-B15-074",
+      "C-B15-080"
+    ],
+    "source_ids": [
+      "S-B15-027",
+      "S-B15-032",
+      "S-B15-033",
+      "S-B15-037"
+    ],
+    "unresolved_ids": [
+      "U-B15-021",
+      "U-B15-028"
+    ],
+    "remaining": "未解決票を参照。全種・全地域・歴史全体を網羅せず、科学的完了とはしない。",
+    "date_updated": "2026-11-22",
+    "acceptance_note": "移行前原稿の重要38主張は独立AIレビューと指摘2件の修正後再確認済み。未解決は閉じず、移行時の問別状態はmigration/question-state-decisions.jsonに記録。科学的受入は未了。",
+    "status_before_migration": "限定的回答",
+    "external_baseline_status": "調査中",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "Q27-01",
+      "original_path": "research/batches/B15/questions.json",
+      "preserved_path": "drafts/pre-collision-current/questions.json",
+      "original_file_sha256": "1eb0fba57607a6e27bafe5751db75bfc17fa78c30c325e64be9cd23a42e1b905"
+    },
+    "state_decision": "migration/question-state-decisions.json",
+    "state_decision_reason": "1996年以降の実験、病理・ZIMS記録という飼育知識の例はあるが、飼育・展示史の推移、知識が広まった経路、繁殖が野生由来取引を置き換えたかを示す原資料が不足する。追補の病理研究も歴史や取引への効果を検証していない。"
+  },
+  {
+    "id": "Q27-02",
+    "title": "温度、水、光、空間、餌の条件を、生態の知見と動物園・獣医学の資料でどう比較できるか。",
+    "status": "限定的回答",
+    "answer": "比較表では、野外で経験した条件、動物が選んだ条件、研究者が与えた条件を別欄にする。Vohimanaで動物のいた場所の空気温度を測っても、それは好む体温や飼育で必要な温度を直接示さない。餌、水、空間、光についても、選べた範囲と測った結果を確認する。［C-B15-052・081］\n\nHobyらの56孵化個体の研究は、栄養とUVを特定の組合せで比較した。カルシウムとビタミンAを同時に補う結果から、各成分単独の必要量は決められない。KarstenらのUV研究は6若齢個体で、位置を後日たどる光反応指標を使った。2021年研究の要旨では同程度の総量でも繁殖の指標に差があるが、今回は全文とnが未取得である。これらを一つの全種向け照明表へまとめない。［C-B15-061〜062・065〜068・081］",
+    "claim_ids": [
+      "C-B15-052",
+      "C-B15-061",
+      "C-B15-062",
+      "C-B15-065",
+      "C-B15-066",
+      "C-B15-067",
+      "C-B15-068",
+      "C-B15-070",
+      "C-B15-072",
+      "C-B15-076",
+      "C-B15-081"
+    ],
+    "source_ids": [
+      "S-B15-024",
+      "S-B15-027",
+      "S-B15-028",
+      "S-B15-029",
+      "S-B15-030",
+      "S-B15-031",
+      "S-B15-032",
+      "S-B15-034"
+    ],
+    "unresolved_ids": [
+      "U-B15-022",
+      "U-B15-023",
+      "U-B15-024",
+      "U-B15-027"
+    ],
+    "remaining": "未解決票を参照。全種・全地域・歴史全体を網羅せず、科学的完了とはしない。",
+    "date_updated": "2026-11-22",
+    "acceptance_note": "移行前原稿の重要38主張は独立AIレビューと指摘2件の修正後再確認済み。未解決は閉じず、移行時の問別状態はmigration/question-state-decisions.jsonに記録。科学的受入は未了。",
+    "status_before_migration": "限定的回答",
+    "external_baseline_status": "限定的回答",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "Q27-02",
+      "original_path": "research/batches/B15/questions.json",
+      "preserved_path": "drafts/pre-collision-current/questions.json",
+      "original_file_sha256": "1eb0fba57607a6e27bafe5751db75bfc17fa78c30c325e64be9cd23a42e1b905"
+    },
+    "state_decision": "migration/question-state-decisions.json"
+  },
+  {
+    "id": "Q27-03",
+    "title": "健康や負担の評価は何を観察・測定し、体色だけでは判断できない点は何か。",
+    "status": "限定的回答",
+    "answer": "体色は行動の情報になるが、接近や対面の状況で変わるため、それだけで健康や負担の程度を決めない。栄養実験は一般状態、行動、体重、骨や血液などを組み合わせ、重い状態に進んだ個体は事前の終了基準で実験を終えていた。研究の終了条件と自然死亡も別に記録する。［C-B15-054〜055・063〜064・069］\n\n死亡記録に腎病変が多く見えても、分母は組織を検査した死亡個体であり、全飼育個体の罹患率ではない。爪のホルモン測定も、測定法があるだけで診断基準ができたわけではない。観察できる変化を記録する段階と、検査や専門的な判断が必要な段階を分け、本章から診断や投薬・補足剤の量を作らない。［C-B15-071〜072・078〜079］",
+    "claim_ids": [
+      "C-B15-054",
+      "C-B15-055",
+      "C-B15-063",
+      "C-B15-064",
+      "C-B15-067",
+      "C-B15-069",
+      "C-B15-070",
+      "C-B15-071",
+      "C-B15-072",
+      "C-B15-077",
+      "C-B15-078",
+      "C-B15-079"
+    ],
+    "source_ids": [
+      "S-B15-025",
+      "S-B15-027",
+      "S-B15-029",
+      "S-B15-031",
+      "S-B15-032",
+      "S-B15-034",
+      "S-B15-035"
+    ],
+    "unresolved_ids": [
+      "U-B15-022",
+      "U-B15-024",
+      "U-B15-025"
+    ],
+    "remaining": "未解決票を参照。全種・全地域・歴史全体を網羅せず、科学的完了とはしない。",
+    "date_updated": "2026-11-22",
+    "acceptance_note": "移行前原稿の重要38主張は独立AIレビューと指摘2件の修正後再確認済み。未解決は閉じず、移行時の問別状態はmigration/question-state-decisions.jsonに記録。科学的受入は未了。",
+    "status_before_migration": "限定的回答",
+    "external_baseline_status": "限定的回答",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "Q27-03",
+      "original_path": "research/batches/B15/questions.json",
+      "preserved_path": "drafts/pre-collision-current/questions.json",
+      "original_file_sha256": "1eb0fba57607a6e27bafe5751db75bfc17fa78c30c325e64be9cd23a42e1b905"
+    },
+    "state_decision": "migration/question-state-decisions.json"
+  },
+  {
+    "id": "Q27-04",
+    "title": "繁殖・寿命・行動の飼育記録を野生の暮らしへ広げると、どのような誤りが起こるか。",
+    "status": "限定的回答",
+    "answer": "飼育下の出生数、寿命、行動は、飼育の条件と記録の選び方を含む。ZIMSのある日の保有975個体を寿命解析の標本数に流用せず、出生数を生存率にしない。最初の日の死亡や不確かな出生時刻を除外した解析なら、その除外を付けて結果を説明する。［C-B15-073〜075］\n\nF. labordiの飼育40個体は野外より多くの条件が同時に変わるため、長い生存を温度や水一つの効果にはできない。卵詰まりで死亡した雌を生存曲線では打ち切りとする処理も、全死因での寿命とは意味が異なる。また幼い時期の群飼育で行動が変わった実験から、成体や野生の社会性をそのまま決めない。［C-B15-069〜070・076〜077］",
+    "claim_ids": [
+      "C-B15-049",
+      "C-B15-063",
+      "C-B15-069",
+      "C-B15-070",
+      "C-B15-073",
+      "C-B15-074",
+      "C-B15-075",
+      "C-B15-076",
+      "C-B15-077"
+    ],
+    "source_ids": [
+      "S-B15-023",
+      "S-B15-024",
+      "S-B15-027",
+      "S-B15-031",
+      "S-B15-033",
+      "S-B15-034"
+    ],
+    "unresolved_ids": [
+      "U-B15-026"
+    ],
+    "remaining": "未解決票を参照。全種・全地域・歴史全体を網羅せず、科学的完了とはしない。",
+    "date_updated": "2026-11-22",
+    "acceptance_note": "移行前原稿の重要38主張は独立AIレビューと指摘2件の修正後再確認済み。未解決は閉じず、移行時の問別状態はmigration/question-state-decisions.jsonに記録。科学的受入は未了。",
+    "status_before_migration": "限定的回答",
+    "external_baseline_status": "限定的回答",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "Q27-04",
+      "original_path": "research/batches/B15/questions.json",
+      "preserved_path": "drafts/pre-collision-current/questions.json",
+      "original_file_sha256": "1eb0fba57607a6e27bafe5751db75bfc17fa78c30c325e64be9cd23a42e1b905"
+    },
+    "state_decision": "migration/question-state-decisions.json"
+  },
+  {
+    "id": "Q27-05",
+    "title": "よくある飼育説明の根拠、適用種、研究不足、専門的な判断が必要な範囲をどう伝えるか。",
+    "status": "限定的回答",
+    "answer": "説明ごとに、適用した種と生活段階、標本数、与えた条件、測った結果、まだ調べていない範囲を並べる。「この実験では起きなかった」と「どの条件でも起きない」を分け、同じ実験の別論文を独立した裏付けとして数えない。全文が読めない資料は要旨の範囲に留める。［C-B15-062・065・068・070・081］\n\n今回わからないのは、全241種の適切な設定、撮影時の安全な照明条件、未取得の病理・UV研究の細部、長期・成体への外挿などである。本文は研究の読み方と記録の役割を説明し、個体の病気の診断、投薬、補足剤の用量へ進まない。正規10問のうち8問を限定的回答、Q26-04とQ27-01を調査中とし、重要38主張の独立AIレビューと未解決事項を引き継ぐ。［C-B15-078〜081、U-B15-017・022〜028］",
+    "claim_ids": [
+      "C-B15-052",
+      "C-B15-062",
+      "C-B15-065",
+      "C-B15-068",
+      "C-B15-070",
+      "C-B15-075",
+      "C-B15-078",
+      "C-B15-079",
+      "C-B15-080",
+      "C-B15-081"
+    ],
+    "source_ids": [
+      "S-B15-024",
+      "S-B15-025",
+      "S-B15-027",
+      "S-B15-028",
+      "S-B15-029",
+      "S-B15-030",
+      "S-B15-031",
+      "S-B15-032",
+      "S-B15-033",
+      "S-B15-034",
+      "S-B15-035",
+      "S-B15-037"
+    ],
+    "unresolved_ids": [
+      "U-B15-022",
+      "U-B15-023",
+      "U-B15-024",
+      "U-B15-026",
+      "U-B15-027",
+      "U-B15-028"
+    ],
+    "remaining": "未解決票を参照。全種・全地域・歴史全体を網羅せず、科学的完了とはしない。",
+    "date_updated": "2026-11-22",
+    "acceptance_note": "移行前原稿の重要38主張は独立AIレビューと指摘2件の修正後再確認済み。未解決は閉じず、移行時の問別状態はmigration/question-state-decisions.jsonに記録。科学的受入は未了。",
+    "status_before_migration": "限定的回答",
+    "external_baseline_status": "限定的回答",
+    "origin": {
+      "namespace": "b15-observation-book-before-pr36",
+      "original_id": "Q27-05",
+      "original_path": "research/batches/B15/questions.json",
+      "preserved_path": "drafts/pre-collision-current/questions.json",
+      "original_file_sha256": "1eb0fba57607a6e27bafe5751db75bfc17fa78c30c325e64be9cd23a42e1b905"
+    },
+    "state_decision": "migration/question-state-decisions.json"
+  }
+]

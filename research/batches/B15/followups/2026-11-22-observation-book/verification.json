@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-22",
+  "kind": "追補移行の参照・保存確認。科学的再レビューではない。",
+  "passed": true,
+  "status": "移行の独立確認と1指摘の修正後独立再確認済み。",
+  "counts": {
+    "questions": 10,
+    "sources": 17,
+    "claims": 38,
+    "searches": 22,
+    "unresolved": 12,
+    "figures": 4,
+    "empirical_papers": 14,
+    "technical_standard_papers": 1,
+    "guidance_documents": 2,
+    "provisional_empirical_study_families": 13,
+    "independent_studies": null,
+    "manuscript_paragraphs": 28,
+    "manuscript_characters": 6328,
+    "comparisons": 14
+  },
+  "origin_verification": "drafts/pre-collision-current/verification.json",
+  "scientific_acceptance": false,
+  "migration_verification": "migration/verification.json",
+  "independent_ai_review": "移行前原稿のレビューと修正後再確認はreviewsに不変で保存。移行後の独立確認は別工程。",
+  "checks": {
+    "external_root_bytes_match": true,
+    "historical_files_unchanged": 39,
+    "pre_collision_current_files_match": 25,
+    "canonical_views_match": true,
+    "mapped_records_unique": 107,
+    "manuscript_bytes_unchanged": true,
+    "paragraph_hashes_match": 28,
+    "question_states_conservative": true,
+    "unresolved_closed": 0,
+    "scoped_validator_b15_errors": 0
+  },
+  "independent_migration_review": "reviews/migration-independent-review.json",
+  "independent_migration_recheck": "reviews/migration-independent-recheck.json"
+}

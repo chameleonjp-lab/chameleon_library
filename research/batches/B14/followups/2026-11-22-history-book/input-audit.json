@@ -1,0 +1,48 @@
+{
+  "base_commit": "a1d567a0ddcf362a400bb9ed33dda9ff44e26958",
+  "research_origin_base_commit": "9f92f2a04164e15e2e5f9cf560a61f847c736db0",
+  "origin": "local-research-b14-20261122",
+  "checked_at": "2026-11-22",
+  "external_pr34_head": "d40b6240d14f13b129a2917262ab84abcac7c440",
+  "external_maximum_ids": {
+    "S": "S-B14-017",
+    "C": "C-B14-034",
+    "L": "L-B14-023",
+    "U": "U-B14-014",
+    "M": "M-B14-007",
+    "H": "H-B14-015",
+    "F": "F-CH25-03"
+  },
+  "migration_offsets": {
+    "S": 17,
+    "C": 34,
+    "L": 23,
+    "U": 14,
+    "M": 7,
+    "H": 15,
+    "F-CH25": 3
+  },
+  "prior_input_audit": "drafts/pre-collision-current/input-audit.json",
+  "classification": {
+    "batch": "B00",
+    "species_count": 241,
+    "genera_count": 12,
+    "taxon_id_range": "T0001–T0241",
+    "edition_cutoff": "2026-11-20"
+  },
+  "reused_source_ids_unchanged": [
+    "S-B11-002",
+    "S-B11-003",
+    "S-B11-008",
+    "S-B11-012",
+    "S-B05-001",
+    "S-B03-001",
+    "S-B01-004",
+    "S-B01-005",
+    "S-B02-047",
+    "S-B03-029",
+    "S-B04-012"
+  ],
+  "canonical_records": "records.json",
+  "migration_independently_reviewed": false
+}

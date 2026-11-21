@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-22",
+  "kind": "独立再確認後の状態表示を同期。本文段落・数値・根拠の科学内容は変更なし。",
+  "independent_recheck": "independent-b10-recheck.json",
+  "changed_files": [
+    {
+      "path": "handoff.json",
+      "before_sha256": "ce02e62a209fba6bb032b2ebe38abef9c243e30b681eb5b7b1b065c86aad05f3",
+      "after_sha256": "27f6aedc1b0e1f88094031d7f73ae2e847f8ff4266ccb619f1b6400913a4bf19"
+    },
+    {
+      "path": "input-audit.json",
+      "before_sha256": "9fac3842a104a3156d9acb5707afb22687d7cbf1e6605740f30d10cd959902df",
+      "after_sha256": "66e65008c5280b514c09f64eff55b65c253a5d7807f36e6434b7b5ffdf8b99ca"
+    },
+    {
+      "path": "project-state.json",
+      "before_sha256": "551e968b78050f192642699518383c19bb72861bb0319ec204df17c5a7074e5e",
+      "after_sha256": "db465975e7d1991d06e88499766293eb7140e201d08ece3be53f2cc2c06a32a9"
+    },
+    {
+      "path": "verification.json",
+      "before_sha256": "e72a3c7b3d99d5d5d6bfffa9ec2620ec6ed93d2324bed9dceac45fe7bce9a6d7",
+      "after_sha256": "0a00c7c0a17585397050db59422d76957e86595ab9d0df3b455fd2cb5478b171"
+    },
+    {
+      "path": "claims.json",
+      "before_sha256": "36316d8868922dfe3c0a653b40d6693131397bdf62bdc456ea95aaf65785100b",
+      "after_sha256": "ad694b5b0c62997336407eef78b0ea099ff122f121359058bc7fb6d4d35bf146"
+    },
+    {
+      "path": "report.md",
+      "before_sha256": "a60ca53cd5b92073e24a3e0c7c1af7bc167a56661fd17b47a3dde32e82f361a9",
+      "after_sha256": "0a416fda4a0de02bcc65b16e89069fa0f8b38419fe3e03bd006abf3c2e7350e1"
+    },
+    {
+      "path": "verification.md",
+      "before_sha256": "97be5f8f06685c22e48738651450811989d5ba2d8fcc2a8d6f73eef3f0640f04",
+      "after_sha256": "d5852915f626fde23665c0a6026e8e3efaa033c0dd7aba1e84eea2325100c47e"
+    },
+    {
+      "path": "README.md",
+      "before_sha256": "e80c414bc2a59843641f42adb3418d93b1e044d8b395592d849b9ed75ec1d0b1",
+      "after_sha256": "d7cc7607414b227fcb3c8bb357a64c12b367f629a5824249ca368f28f0834ec6"
+    },
+    {
+      "path": "questions.json",
+      "before_sha256": "12727e51ec5fea5248f0e8422c380754c9de0d85c6f7ba6223ea376bb3cd0cdf",
+      "after_sha256": "1eb0fba57607a6e27bafe5751db75bfc17fa78c30c325e64be9cd23a42e1b905"
+    },
+    {
+      "path": "handoff.md",
+      "before_sha256": "f0b2f5c6aefb13c226354f8f663facc0e3f4c7a939f01fb1a517a33d89083d9e",
+      "after_sha256": "6f6dde2ea33450a9f1d1398d886062bb7b37c163330566785cdf9ab9032d9c92"
+    },
+    {
+      "path": "manuscript-candidate/CH26.md",
+      "before_sha256": "6f1e8060636d88be1d26531e9af638bfe044da244e3c83cb94820e63a25ad42a",
+      "after_sha256": "9777f74ec2bad1a4138a3c6e087071882e74d3230faf74dc801db63e7940b5a0"
+    },
+    {
+      "path": "manuscript-candidate/paragraph-source-map.json",
+      "before_sha256": "24506d38afdf691ad3567c78e0693127c3ccabffdabd2abe23b86b1730fe5ac8",
+      "after_sha256": "4beccef67aedab47e20611ecc872505a6df5c24f7e9dad1db7d1099aeb51c8d0"
+    }
+  ],
+  "paragraph_hashes_unchanged_from_recheck": true,
+  "paragraph_count": 28,
+  "body_characters": 6328,
+  "current_manuscript_sha256": "9777f74ec2bad1a4138a3c6e087071882e74d3230faf74dc801db63e7940b5a0",
+  "current_paragraph_map_sha256": "4beccef67aedab47e20611ecc872505a6df5c24f7e9dad1db7d1099aeb51c8d0",
+  "scientific_acceptance": false
+}

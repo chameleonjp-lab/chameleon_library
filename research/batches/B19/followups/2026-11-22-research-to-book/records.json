@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0",
+  "batch": "B19",
+  "base_commit": "302260adbc433c4a853d3c30e30006c76fc6095c",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-22",
+  "version": "0.3-parallel-integration",
+  "scope": "本実行の4部分稿、既存mainのCH09/10、別実行PR35のCH07/08を出自付きで統合。複製を文字数へ二重加算しない。",
+  "new_sources": [],
+  "new_claims": [],
+  "new_searches": [
+    {
+      "id": "L-B19-034",
+      "date": "2026-11-22",
+      "q": [],
+      "query": "CH09の現行自作稿と根拠対応の取り込み・文字数・旧版重複を照合",
+      "method": "ローカルの正本台帳とマージ済みPR/未マージ作業版の照合。新しい原著Web検索ではない。",
+      "result": "13段落・空白除外2958字。章全体受入は未完。",
+      "input_path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/CH09-manuscript.md"
+    },
+    {
+      "id": "L-B19-035",
+      "date": "2026-11-22",
+      "q": [],
+      "query": "CH10の現行自作稿と根拠対応の取り込み・文字数・旧版重複を照合",
+      "method": "ローカルの正本台帳とマージ済みPR/未マージ作業版の照合。新しい原著Web検索ではない。",
+      "result": "13段落・空白除外2392字。章全体受入は未完。",
+      "input_path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/CH10-manuscript.md"
+    },
+    {
+      "id": "L-B19-036",
+      "date": "2026-11-22",
+      "q": [],
+      "query": "CH20の現行自作稿と根拠対応の取り込み・文字数・旧版重複を照合",
+      "method": "ローカルの正本台帳とマージ済みPR/未マージ作業版の照合。新しい原著Web検索ではない。",
+      "result": "30段落・空白除外5768字。章全体受入は未完。",
+      "input_path": "research/batches/B19/followups/2026-11-22-research-to-book/CH20-manuscript.md"
+    },
+    {
+      "id": "L-B19-037",
+      "date": "2026-11-22",
+      "q": [],
+      "query": "CH25の現行自作稿と根拠対応の取り込み・文字数・旧版重複を照合",
+      "method": "ローカルの正本台帳とマージ済みPR/未マージ作業版の照合。新しい原著Web検索ではない。",
+      "result": "28段落・空白除外5909字。章全体受入は未完。",
+      "input_path": "research/batches/B19/followups/2026-11-22-research-to-book/CH25-manuscript.md"
+    },
+    {
+      "id": "L-B19-038",
+      "date": "2026-11-22",
+      "q": [],
+      "query": "CH26の現行自作稿と根拠対応の取り込み・文字数・旧版重複を照合",
+      "method": "ローカルの正本台帳とマージ済みPR/未マージ作業版の照合。新しい原著Web検索ではない。",
+      "result": "28段落・空白除外6318字。章全体受入は未完。",
+      "input_path": "research/batches/B19/followups/2026-11-22-research-to-book/CH26-manuscript.md"
+    },
+    {
+      "id": "L-B19-039",
+      "date": "2026-11-22",
+      "q": [],
+      "query": "CH30の現行自作稿と根拠対応の取り込み・文字数・旧版重複を照合",
+      "method": "ローカルの正本台帳とマージ済みPR/未マージ作業版の照合。新しい原著Web検索ではない。",
+      "result": "8段落・空白除外1465字。章全体受入は未完。",
+      "input_path": "research/batches/B19/followups/2026-11-22-research-to-book/CH30-manuscript.md"
+    },
+    {
+      "id": "L-B19-040",
+      "date": "2026-11-22",
+      "q": [],
+      "query": "外部PR35のCH07/08本文・対応表・採否・独立再確認を継承し、計数と原物不変を照合",
+      "method": "取得済みGitHubの自作原稿とローカル比較。全原著の新規再読ではない。",
+      "result": "CH07 3084字/15段落、CH08 2812字/15段落。外部成果として5896字を分離。"
+    },
+    {
+      "id": "L-B19-041",
+      "date": "2026-11-22",
+      "q": [],
+      "query": "外部PR34/36と本実行の資料番号競合を、出自と対応表で解消し段落根拠へ反映",
+      "method": "並行PRの最大番号と元資料を確認し、固定稿・過去レビューを変更せず現行へ追補。",
+      "result": "B14/B15追補へ参照更新。B19のL022–027は固定稿出自を保ち現行L034–039へ対応。"
+    }
+  ],
+  "new_unresolved": [],
+  "new_comparisons": [
+    {
+      "id": "M-B19-001",
+      "chapters": [
+        "CH20",
+        "CH25"
+      ],
+      "comparison": "Brookesia nana：2021記載の雄雌各1標本と2026追跡7個体を分離。採集日と出版日、97雄52種の比較群を混同しない。",
+      "claim_ids": [
+        "C-B10-010",
+        "C-B10-011",
+        "C-B14-053",
+        "C-B14-056"
+      ],
+      "result": "統合担当が本文・対応記録の整合を確認。各原著の確認は分野別レビューを継承。",
+      "scientific_acceptance": false
+    },
+    {
+      "id": "M-B19-002",
+      "chapters": [
+        "CH20",
+        "CH26"
+      ],
+      "comparison": "F. labordi：囲い40個体と野外記録を分け、逃走・卵詰まり死亡の解析上の扱いを残す。野外＋飼育の期間を野外寿命としない。",
+      "claim_ids": [
+        "C-B10-032",
+        "C-B10-033"
+      ],
+      "result": "統合担当が本文・対応記録の整合を確認。各原著の確認は分野別レビューを継承。",
+      "scientific_acceptance": false
+    },
+    {
+      "id": "M-B19-003",
+      "chapters": [
+        "CH10",
+        "CH25"
+      ],
+      "comparison": "2004舌研究：2種各1個体、13/25映像、同じmelleriのX線、解剖群との重複未確定。力ではなく蓄えたエネルギー。",
+      "claim_ids": [
+        "C-B14-045",
+        "C-B14-046"
+      ],
+      "result": "統合担当が本文・対応記録の整合を確認。各原著の確認は分野別レビューを継承。",
+      "scientific_acceptance": false
+    },
+    {
+      "id": "M-B19-004",
+      "chapters": [
+        "CH07",
+        "CH25"
+      ],
+      "comparison": "2015色変化：色素と結晶の役割を併記。主組織群5雄4雌4若齢と各操作の分母を分ける。CH07は別実行PR35の部分稿と原台帳を継承し、種と分母の説明の一致を照合。",
+      "claim_ids": [
+        "C-B14-047",
+        "C-B14-048"
+      ],
+      "result": "統合担当が本文・対応記録の整合を確認。各原著の確認は分野別レビューを継承。",
+      "scientific_acceptance": false
+    },
+    {
+      "id": "M-B19-005",
+      "chapters": [
+        "CH09",
+        "CH25"
+      ],
+      "comparison": "視神経の訂正：2026訂正文はHTMLのFig.4表示を対象とする。書誌題名訂正はB14の継承訂正に残し、旧B04記録を消さない。",
+      "claim_ids": [
+        "C-B14-059"
+      ],
+      "result": "統合担当が本文・対応記録の整合を確認。各原著の確認は分野別レビューを継承。",
+      "scientific_acceptance": false
+    },
+    {
+      "id": "M-B19-006",
+      "chapters": [
+        "CH26",
+        "CH30"
+      ],
+      "comparison": "反復単位：観察数と個体数、保存点数と製作装置数を分離。野外検出と人工装置の知覚効果は別の問い。",
+      "claim_ids": [
+        "C-B18-031",
+        "C-B18-035"
+      ],
+      "result": "統合担当が本文・対応記録の整合を確認。各原著の確認は分野別レビューを継承。",
+      "scientific_acceptance": false
+    }
+  ],
+  "issue_updates": [
+    {
+      "id": "U-B19-001",
+      "status": "継続",
+      "note": "mainの状態行と今回のB10新規5問・B14/B15追補15問の回答更新を区別。外部PR33〜36の採否は管理台帳へ。受入0。全150問受入は未了。"
+    },
+    {
+      "id": "U-B19-004",
+      "status": "部分前進・継続",
+      "note": "本実行の6章分と別PR35の2章を合わせた部分稿、追加4章の参考資料・索引候補まで進めた。30章全体の本文、独立研究重複、索引・図版の完成は未了。"
+    }
+  ],
+  "closed_issue_ids": [],
+  "independent_studies_added": 0,
+  "next_ids": {
+    "search": "L-B19-042",
+    "unresolved": "U-B19-009",
+    "comparison": "M-B19-007"
+  },
+  "scientific_completion": false
+}

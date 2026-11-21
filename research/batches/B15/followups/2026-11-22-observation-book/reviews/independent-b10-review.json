@@ -1,0 +1,80 @@
+{
+  "review_id": "B15-INDEPENDENT-B10-20261122",
+  "reviewer": "独立AI /root/research_b10",
+  "author_agent": "/root/research_b15",
+  "date": "2026-11-22",
+  "timezone": "Asia/Tokyo",
+  "reviewed_version": "drafts/v0.1-initial",
+  "manifest_sha256": "3b0cb2be7573f1c6c11bbbb7b32ecfef4f4d0c5477017455df71313066dc74a1",
+  "snapshot_file_count": 25,
+  "snapshot_hash_mismatches": [],
+  "review_scope": {
+    "important_claims": 38,
+    "claims_reviewed": 38,
+    "chapter": "CH26",
+    "paragraphs": 28,
+    "paragraphs_read": 28,
+    "sources": 17,
+    "source_scope_counts": {
+      "本文の該当箇所": 12,
+      "要旨": 4,
+      "要旨と検索経由の本文断片": 1
+    },
+    "full_paper_cover_to_cover": 0,
+    "questions": 10,
+    "question_status": "全10件の限定的回答を維持する判断"
+  },
+  "current_changes_before_scientific_correction": "M-ID追加とその記録・引継ぎ・検証への反映を確認。科学本文の訂正は別の応答履歴と再点検で扱う。",
+  "method": "固定初稿全重要主張とCH26全段落を読み、種、標本単位、条件、測定法、数値、重複、一般化、取得範囲を原資料の再取得範囲と照合した。原著を取得できたことと全文を読み通したことを区別する。",
+  "findings": [
+    {
+      "id": "R-B15-IND-B10-001",
+      "severity": "中",
+      "required_before_integration": true,
+      "status_at_review": "未修正の固定初稿を対象。担当へ通知済み。",
+      "claim_ids": [
+        "C-B15-005"
+      ],
+      "paragraph_ids": [
+        "P26-09"
+      ],
+      "issue": "perpendicular distance の「垂直距離」という訳が、地面からの高さと混同される。原著は線から直角に測る距離と休息枝高を別に測っている。",
+      "source_id": "S-B15-003",
+      "source_location": "Methods, chameleon surveys（Cambridge HTML、段落 We measured...）",
+      "source_url": "https://www.cambridge.org/core/journals/oryx/article/identifying-important-areas-for-the-conservation-of-dwarf-chameleons-brookesia-spp-in-tsingy-de-bemaraha-national-park-western-madagascar/3FB6442BF4A40D0AFC602F9F1895F5E5",
+      "suggested_change": "「調査線から個体の位置まで、調査線に直角に測った距離」へ変更し、枝高を別項目にする。claims、evidence、本文、記録票と根拠対応表を同期する。",
+      "reason": "測った変数が変わって読めるため、観察記録の説明の中心に関わる。"
+    },
+    {
+      "id": "R-B15-IND-B10-002",
+      "severity": "低",
+      "required_before_integration": false,
+      "status_at_review": "出典箇所の追記を推奨",
+      "claim_ids": [
+        "C-B15-024"
+      ],
+      "paragraph_ids": [],
+      "issue": "再現日の光による過小評価は本文Resultsにあるが、exact_locationsはMethodsとDiscussionを示している。主張の内容自体は原著と一致する。",
+      "source_id": "S-B15-009",
+      "source_location": "Results、maximum amount of available UVB on model-retrace days の段落",
+      "source_url": "https://www.journals.uchicago.edu/doi/abs/10.1086/597525",
+      "suggested_change": "exact_locationsにResultsの再現日と観察日の比較段落を追加する。",
+      "reason": "読者が重要な限界の記載へ戻りやすくする。"
+    }
+  ],
+  "decision": "条件付き。中1件を訂正した上で、既存の要旨限定・未解決12件を保って編集候補へ進める。独立レビューは完了したが資料網羅・科学的全面受入ではない。",
+  "known_limits": [
+    "CH27本文は今回の提出対象にないため本文段落レビューはCH26のみ。",
+    "17資料のうち4件は要旨、1件は要旨と検索断片。本文未取得部分を検証済みとしない。",
+    "生データ・実験動画・全図表画像・統計モデルの再解析は未実施。",
+    "当該研究の存在や一般的な方法論を、現在の法令・獣医療・全種の推奨に拡張していない。",
+    "元論文の訂正・撤回を網羅して再検索したレビューではない。"
+  ],
+  "supporting_files": [
+    "independent-b10-source-audit.json",
+    "independent-b10-claim-audit.json",
+    "independent-b10-paragraph-audit.json"
+  ],
+  "author_files_modified_by_reviewer": [],
+  "third_party_raw_republished": false
+}

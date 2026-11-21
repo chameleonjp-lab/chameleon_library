@@ -1,0 +1,35 @@
+{
+  "batch": "B10",
+  "phase": "v0.2・独立AIレビューと修正再確認済み・条件付き編集候補",
+  "counts": {
+    "sources": 37,
+    "claims": 58,
+    "questions": 5,
+    "searches": 24,
+    "unresolved": 25,
+    "figures": 3
+  },
+  "next_ids": {
+    "source": "S-B10-038",
+    "claim": "C-B10-059",
+    "search": "L-B10-025",
+    "unresolved": "U-B10-026",
+    "figure": "F-CH20-04"
+  },
+  "question_status": {
+    "限定的回答": 3,
+    "調査中": 2
+  },
+  "target_rows": 150,
+  "independent_ai_review": "全58重要主張・30種・150組・6本文を別AIが点検し、2指摘の修正を独立再確認済み。質問状態は維持。",
+  "information_cutoff": "2026-11-20",
+  "accessed_at": "2026-11-22",
+  "review_corrections": "reviews/scientific-corrections.json",
+  "review_files": [
+    "reviews/independent-b15-review.json",
+    "reviews/author-response.json",
+    "reviews/independent-b15-recheck.json"
+  ],
+  "revision_manifest": "reviews/revision-manifest.json",
+  "scientific_acceptance": false
+}

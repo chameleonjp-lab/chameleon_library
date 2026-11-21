@@ -1,0 +1,238 @@
+{
+  "review_id": "MGR-20261122-recheck",
+  "reviewer_agent": "research_b14",
+  "author_agent": "root",
+  "created_at_jst": "2026-11-22T02:32:55.422323+09:00",
+  "scope": "管理独立レビューの3指摘の修正箇所。観測mainと追加提案を分け、元mainの原台帳をGit内容から読んで照合。外部URLへ再アクセスしたレビューではない。",
+  "observed_main": "9f92f2a04164e15e2e5f9cf560a61f847c736db0",
+  "verdict": "全3指摘の修正を確認",
+  "findings": [
+    {
+      "finding_id": "MGR-20261122-001",
+      "result": "解決",
+      "checked_source_records": 684,
+      "original_record_files": 21,
+      "url_null_records": 0,
+      "urls_array_mismatches": [],
+      "actual_access_urls_mismatches": [],
+      "link_reachability_rechecked": false,
+      "actual_access_comparison": "元台帳のaccess_records内を含めactual_access_urlsを走査し、出現順を保ち重複を除いて照合。"
+    },
+    {
+      "finding_id": "MGR-20261122-002",
+      "result": "解決",
+      "checked_questions": 10,
+      "b00_answered_ids": [
+        "Q01-04",
+        "Q01-05",
+        "Q02-02"
+      ],
+      "rows": [
+        {
+          "question_id": "Q01-01",
+          "main_status": "確認待ち",
+          "inherited_scope_complete": false,
+          "scope_matches": true
+        },
+        {
+          "question_id": "Q01-02",
+          "main_status": "確認待ち",
+          "inherited_scope_complete": false,
+          "scope_matches": true
+        },
+        {
+          "question_id": "Q01-03",
+          "main_status": "確認待ち",
+          "inherited_scope_complete": false,
+          "scope_matches": true
+        },
+        {
+          "question_id": "Q01-04",
+          "main_status": "回答あり",
+          "inherited_scope_complete": true,
+          "scope_matches": true
+        },
+        {
+          "question_id": "Q01-05",
+          "main_status": "回答あり",
+          "inherited_scope_complete": true,
+          "scope_matches": true
+        },
+        {
+          "question_id": "Q02-01",
+          "main_status": "限定的回答",
+          "inherited_scope_complete": false,
+          "scope_matches": true
+        },
+        {
+          "question_id": "Q02-02",
+          "main_status": "回答あり",
+          "inherited_scope_complete": true,
+          "scope_matches": true
+        },
+        {
+          "question_id": "Q02-03",
+          "main_status": "限定的回答",
+          "inherited_scope_complete": false,
+          "scope_matches": true
+        },
+        {
+          "question_id": "Q02-04",
+          "main_status": "限定的回答",
+          "inherited_scope_complete": false,
+          "scope_matches": true
+        },
+        {
+          "question_id": "Q02-05",
+          "main_status": "限定的回答",
+          "inherited_scope_complete": false,
+          "scope_matches": true
+        }
+      ],
+      "mismatches": []
+    },
+    {
+      "finding_id": "MGR-20261122-003",
+      "result": "解決",
+      "display_label": "根拠の確認記録を継承した回答（元台帳の範囲）",
+      "main_answered_status_count": 13,
+      "management_originals_reread": 0,
+      "scientific_acceptance_count": 0,
+      "mismatches": []
+    }
+  ],
+  "invariants": {
+    "main_question_counts": {
+      "確認待ち": 3,
+      "回答あり": 13,
+      "限定的回答": 85,
+      "調査中": 28,
+      "未着手": 21
+    },
+    "question_state_rows": 130,
+    "unstarted_with_original_row": 1,
+    "main_body_characters": 5350,
+    "accepted_chapters": 0,
+    "source_records": 684,
+    "independent_study_count": null,
+    "errors": []
+  },
+  "frozen_initial_files": 7,
+  "frozen_hash_mismatches": [],
+  "checked_current_files": [
+    {
+      "path": "docs/research/audits/2026-11-22/reconciliation/source-reading-inventory.json",
+      "sha256": "a6f0b18d6b466b77c06610c2c471e43cd85dc0c87d6d0b80c517cf6dda36a566"
+    },
+    {
+      "path": "docs/research/question-register.json",
+      "sha256": "1ec9dbe0acb215b9ee6f25d7bece72df75af6292f5b1027920eadcc5b9571d45"
+    },
+    {
+      "path": "docs/research/progress.json",
+      "sha256": "b637b5969d0e3ad74cfa34b64f0071bafb20edf267e12725d3e49ea38983a38e"
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/reconciliation/recount.json",
+      "sha256": "ed0683a5dd03c7f6353e72175c9f0dc734908c8d57f8602bbf11552b758faed1"
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/reconciliation/report.md",
+      "sha256": "2ece07b0dbd61cdec956dd36ac2b9ed4768814737f7f9a36aa80584a13c224bf"
+    }
+  ],
+  "original_main_file_hashes": [
+    {
+      "path": "research/archives/B00-original/original/questions.json",
+      "sha256": "3d65fd82c36161558a37b67788a382697d4553daf5b33fbc30a5871f8cde7d99"
+    },
+    {
+      "path": "research/archives/B00-original/original/sources.json",
+      "sha256": "e28bd5c6840255fcece5a6612c6e8ffa72da4d60b8978ef08003781d527fed11"
+    },
+    {
+      "path": "research/archives/B01-original/original/sources.json",
+      "sha256": "7d1a8946b1af08f714e4581ea0838257c48e53dc9b9a02bce47f51e1e63a973e"
+    },
+    {
+      "path": "research/batches/B02/followups/2026-11-21-growth-comparison/records.json",
+      "sha256": "ddb52e9c9b9fa8894d4bdec58e35ec922acace2c38090d803c1aee9fee1b0639"
+    },
+    {
+      "path": "research/batches/B02/followups/2026-11-21/records.json",
+      "sha256": "379c8f4d74f1db8482785b661f7b485506741b36bad92d57b178a3c011c4426e"
+    },
+    {
+      "path": "research/batches/B02/sources.json",
+      "sha256": "e8959781d966a40d015ee9093be86d5a62bc60f3afbd5b54ca2d6475f23e0a49"
+    },
+    {
+      "path": "research/batches/B03/sources.json",
+      "sha256": "90466ceb6f26d927cec82823efedfa995ecf368b3fb0777d4ad03952f1bdda7e"
+    },
+    {
+      "path": "research/batches/B04/followups/2026-11-21-primary-recheck/records.json",
+      "sha256": "876ad5536b1dd9a99bda593e944c232c02bab74a9796bb4caa6f725a98ffdaba"
+    },
+    {
+      "path": "research/batches/B04/followups/2026-11-22-voucher-crosswalk/records.json",
+      "sha256": "5c9cc92bfe02b8e2c34a8105e14f0082e24027e97357491b39af77a5658b19e8"
+    },
+    {
+      "path": "research/batches/B04/sources.json",
+      "sha256": "a686e41522290fb31dd48de2e4abbe266bb412185a97314e676adb086c197a4e"
+    },
+    {
+      "path": "research/batches/B05/followups/2026-11-21-primary-recheck/records.json",
+      "sha256": "f9ad3435d83a9c64b8675c82b3b1a5ebe3b65c6416c7d10c3e02cdcb19ea6df3"
+    },
+    {
+      "path": "research/batches/B05/sources.json",
+      "sha256": "ae6c197f46e3f2113dba77aef693f490505c27eac8fc1536077b0cdde0bd0525"
+    },
+    {
+      "path": "research/batches/B06/sources.json",
+      "sha256": "610892319e9da4858577fbe5f05ab0df98c88429247baa344380ddd5e7ef0fab"
+    },
+    {
+      "path": "research/batches/B07/sources.json",
+      "sha256": "7c9c054bf69a117049941e18694bc8b0ea1236d74ed770aa37ee9f9a83778a22"
+    },
+    {
+      "path": "research/batches/B08/sources.json",
+      "sha256": "0eb3795e097fb137bfa45f81dabcb5ac069510684c7dfa51c4ec5617e83dd59b"
+    },
+    {
+      "path": "research/batches/B09/sources.json",
+      "sha256": "928eb02948500af07b722b4972d15ca45dde2759f13e4d61184f69f588b22e66"
+    },
+    {
+      "path": "research/batches/B11/sources.json",
+      "sha256": "a634242fb267b43ee27f90f2fc538d9d9bfb0451cf5e8b9f0d1acdc2bc0ac35e"
+    },
+    {
+      "path": "research/batches/B12/sources.json",
+      "sha256": "96ec77198535cd9a296376829df5c32bbcea3042c92832595fe7302b4548f290"
+    },
+    {
+      "path": "research/batches/B13/sources.json",
+      "sha256": "fcf26fa6f8f763b2efcfb56a62c4195139446b7dc6da5a8fc9bfbd070df3e7e0"
+    },
+    {
+      "path": "research/batches/B16/sources.json",
+      "sha256": "3a7133aba49ba918ea73c0db95d5fa5bbdc0a8291de9a0d3970f6acbc765e41c"
+    },
+    {
+      "path": "research/batches/B17/sources.json",
+      "sha256": "d4622735fd936ca3355999f5c7091e45c6fd8aaf3a3fad3fdc0cdb913b09e2c9"
+    },
+    {
+      "path": "research/batches/B18/sources.json",
+      "sha256": "98b697ab919a7458592a6a340f220539ec7feffdda028d14be4024fca9103012"
+    }
+  ],
+  "scientific_acceptance": false,
+  "human_peer_review": false,
+  "new_scientific_sources_read": 0,
+  "errors": []
+}

@@ -1,0 +1,105 @@
+{
+  "rule": "旧名文字列の一致だけでは対象同一としない。",
+  "records": [
+    {
+      "taxon_id": "T0001",
+      "original_name_scope": "Calumma tigris / Chamaeleo tigris",
+      "adopted_name": "Archaius tigris",
+      "source_ids": [
+        "S-B10-012",
+        "S-B10-013",
+        "S-B10-014"
+      ],
+      "decision": "同一種の属名変更として接続。Calumma属全体の生態へ合算しない。"
+    },
+    {
+      "taxon_id": "T0015",
+      "original_name_scope": "Chamaeleo pumilus pumilus",
+      "adopted_name": "Bradypodion pumilum",
+      "source_ids": [
+        "S-B10-017"
+      ],
+      "decision": "要旨の旧名対応。地域・標本を確認するまで旧pumilus広義群の全記録を現行種へ移さない。"
+    },
+    {
+      "taxon_id": "T0074",
+      "original_name_scope": "Calumma nasutum sensu previous authors / nasutum group",
+      "adopted_name": "Calumma hofreiteri",
+      "source_ids": [
+        "S-B10-007",
+        "S-B10-008"
+      ],
+      "decision": "一部が現行種へ対応するが、群レベル207観察は対応不能。"
+    },
+    {
+      "taxon_id": "T0087",
+      "original_name_scope": "Calumma gallus northern clade",
+      "adopted_name": "Calumma pinocchio",
+      "source_ids": [
+        "S-B10-007"
+      ],
+      "decision": "2025年記載の標本・遺伝確認地点へ限定。旧gallusの全生態値は移さない。"
+    },
+    {
+      "taxon_id": "T0142",
+      "original_name_scope": "Chamaeleo/Kinyongia fischeri sensu lato",
+      "adopted_name": "Kinyongia fischeri",
+      "source_ids": [
+        "S-B10-020",
+        "S-B10-027"
+      ],
+      "decision": "旧広義群と現行種・実験個体の再同定を分ける。"
+    },
+    {
+      "taxon_id": "T0162",
+      "original_name_scope": "Nadzikambia baylissi part / N. aff. baylissi (Namuli)",
+      "adopted_name": "Nadzikambia franklinae",
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "decision": "Namuliタイプ系列へ接続。他山域baylissiの値を移さない。"
+    },
+    {
+      "taxon_id": "T0167",
+      "original_name_scope": "Brookesia nasus",
+      "adopted_name": "Palleon nasus",
+      "source_ids": [
+        "S-B10-022",
+        "S-B10-023"
+      ],
+      "decision": "属移動。P. lolontanyの標本・卵をnasusに転用しない。"
+    },
+    {
+      "taxon_id": "T0218",
+      "original_name_scope": "Chamaeleo jacksonii / Trioceros jacksonii xantholophus",
+      "adopted_name": "Trioceros jacksonii",
+      "source_ids": [
+        "S-B10-027",
+        "S-B10-028"
+      ],
+      "decision": "属移動と亜種名を別欄に残す。全亜種共通の値としない。"
+    },
+    {
+      "taxon_id": "T0201",
+      "original_name_scope": "Chamaeleo affinis / T. affinis complex",
+      "adopted_name": "Trioceros affinis",
+      "source_ids": [
+        "S-B10-029",
+        "S-B10-036",
+        "S-B10-037"
+      ],
+      "decision": "2021年分割前のGoba/Bale記録を自動対応しない。標本ごとの照合待ち。"
+    },
+    {
+      "taxon_id": "T0200",
+      "original_name_scope": "Rieppeleon kerstenii vs R. brevicaudatus",
+      "adopted_name": "Rieppeleon kerstenii",
+      "source_ids": [
+        "S-B10-027",
+        "S-B10-034",
+        "S-B10-035"
+      ],
+      "decision": "同じ属の別種。舌実験のbrevicaudatusをkersteniiへ置換しない。"
+    }
+  ]
+}

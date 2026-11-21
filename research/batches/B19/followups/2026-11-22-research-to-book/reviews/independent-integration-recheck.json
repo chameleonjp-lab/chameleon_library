@@ -1,0 +1,241 @@
+{
+  "review_id": "B19-INTEGRATION-INDEPENDENT-B14-RECHECK-20261122",
+  "reviewer": "/root/research_b14",
+  "author": "/root",
+  "date_jst": "2026-11-22T03:12:54.895463+09:00",
+  "initial_review": "reviews/independent-integration-review.json",
+  "author_response": "reviews/author-responses.json",
+  "author_response_sha256": "7afca356ba9e043d7f1a9dfa9db3b424608e70522d238cd552303c9908521cbd",
+  "bibliography_before_fix_sha256": "c6139f67d8a85d18f7a41a9f879ab9eee7ca3315654c9385fa48cf2de024fceb",
+  "current_bibliography_sha256": "0272581c25ebde0043ea5b98f0fbb1600a02f3fe32ddef0df896f2d577117d0d",
+  "scope": "正式指摘001の修正11書誌と出自説明、本文・参照・計数・保護を独立再確認。全原著の再取得を伴わない。",
+  "finding_results": [
+    {
+      "finding_id": "B19-INT-B14-001",
+      "status": "解決",
+      "checked": "元B04とB19固定初稿の正題名、B14固定初稿の誤題名、B14現行の訂正を各実ファイルから確認。現行title_provenanceはこの区別と一致。旧履歴を改変せず著者応答・READMEで現在の説明へ案内している。",
+      "changed_source_ids": [
+        "S-B01-004",
+        "S-B01-005",
+        "S-B02-047",
+        "S-B03-001",
+        "S-B03-029",
+        "S-B04-012",
+        "S-B05-001",
+        "S-B11-002",
+        "S-B11-003",
+        "S-B11-008",
+        "S-B11-012"
+      ],
+      "formal_source_fields_match": true,
+      "paragraph_text_changes": 0
+    }
+  ],
+  "required_open_findings": 0,
+  "withdrawn_candidate": "B19-INT-B14-002はレビュアーの読み違いを訂正して取り下げ。元研究CH09-P003/訂正文CH25-P028の関係を確認。",
+  "quantitative_coverage": {
+    "new_characters": 19460,
+    "new_paragraphs": 94,
+    "main_characters": 11246,
+    "main_paragraphs": 56,
+    "combined_characters": 30706,
+    "combined_paragraphs": 150,
+    "distinct_claim_ids": 91,
+    "paragraph_claim_links": 170,
+    "bibliography_entries": 50,
+    "index_candidates": 30,
+    "index_paragraph_links": 130,
+    "cross_chapter_comparisons": 6
+  },
+  "chapter_counts": {
+    "CH20": {
+      "paragraphs": 30,
+      "characters": 5768,
+      "new_in_this_execution": true
+    },
+    "CH25": {
+      "paragraphs": 28,
+      "characters": 5909,
+      "new_in_this_execution": true
+    },
+    "CH26": {
+      "paragraphs": 28,
+      "characters": 6318,
+      "new_in_this_execution": true
+    },
+    "CH30": {
+      "paragraphs": 8,
+      "characters": 1465,
+      "new_in_this_execution": true
+    },
+    "CH07": {
+      "paragraphs": 15,
+      "characters": 3084,
+      "new_in_this_execution": false
+    },
+    "CH08": {
+      "paragraphs": 15,
+      "characters": 2812,
+      "new_in_this_execution": false
+    },
+    "CH09": {
+      "paragraphs": 13,
+      "characters": 2958,
+      "new_in_this_execution": false
+    },
+    "CH10": {
+      "paragraphs": 13,
+      "characters": 2392,
+      "new_in_this_execution": false
+    }
+  },
+  "frozen_drafts": [
+    {
+      "directory": "drafts/v0.1-initial",
+      "files": 16,
+      "manifest_sha256": "bba12e68eb0f8333cd64a602d101d7eeb445ab455f6603658daa5efac388c4e1"
+    },
+    {
+      "directory": "drafts/pre-collision-current",
+      "files": 16,
+      "manifest_sha256": "8bf120ff157b94162c901cb4cf4c7174928b0336ebb3ea54bda8cccbdfdd9869"
+    }
+  ],
+  "input_files_checked": 17,
+  "input_file_hash_mismatches": [],
+  "data_check": {
+    "path": "reviews/independent-integration-data-check.json",
+    "sha256": "f6f6b0de5a10a667e42dd90c26d2b3464dd446b96c57987a4448ffe0a09800ef",
+    "check_count": 2358,
+    "failed_checks": 0,
+    "meaning": "条件式による構造確認の件数であり、独立研究数・原著読了数ではない。"
+  },
+  "namespace_migration_rechecks": [
+    {
+      "batch": "B14",
+      "path": "research/batches/B14/followups/2026-11-22-history-book/reviews/migration-independent-recheck.json",
+      "sha256": "6ff1d55c6db7c4cddc5c6d922c66203c081973f05d2d99e2fb388352df2f2cc8",
+      "reviewer": "/root/research_b10",
+      "required_open_findings": 0,
+      "scope": "番号・出自・保護・参照・本文維持の修正後独立確認。科学本文の原著照合を全面再実施していない。"
+    },
+    {
+      "batch": "B15",
+      "path": "research/batches/B15/followups/2026-11-22-observation-book/reviews/migration-independent-recheck.json",
+      "sha256": "3499efafe97ef03719d5562f32dd15d95053f66349369bdb62e3afdd626fbce8",
+      "reviewer": "/root/research_b10",
+      "required_open_findings": 0,
+      "scope": "番号移行の修正後独立確認。科学本文の全面再読・原著再取得・科学的受入ではない。"
+    }
+  ],
+  "source_read_scope_note": "修正11件のbibliographyは元台帳の書誌・取得範囲を示す。B14による後続の追加閲覧と原資料の確認箇所は、paragraph-mapのC→B14 records.json→additional_readingsに残る。元台帳の一部閲覧を今回の全面読了へ昇格させない。",
+  "same_identifier_groups": {
+    "count": 4,
+    "meaning": "同じDOIまたは関連系列をまとめた候補。独立研究数の確定ではない。"
+  },
+  "reviewed_current_files": [
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/CH20-manuscript.md",
+      "sha256": "7c47cff5302d879b8ba1128932b9c88a0fe1cce0d8360ddaa3493b7105cc0c2d"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/CH25-manuscript.md",
+      "sha256": "71776c3a764742d57514b3588e5615bb48015df92d623b70a0445ee240156e35"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/CH26-manuscript.md",
+      "sha256": "ca381db708a5ba8f1057f1c5bcfd8c4e888a1f33d300ef0f1182668eef6d7884"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/CH30-manuscript.md",
+      "sha256": "a6217869c4566a33013f37c82e5d91cdef68bbd8f9208cc36c43f8584be176e7"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/README.md",
+      "sha256": "5adfffb059c9f3818161d464799f03e0dcfe6e01bbfbfcd87cc7bb53cc8de280"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/bibliography.json",
+      "sha256": "0272581c25ebde0043ea5b98f0fbb1600a02f3fe32ddef0df896f2d577117d0d"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/cross-chapter-check.json",
+      "sha256": "512685788d57414f35144a765d483cbe962d60a73b332b9283729bced2a357ba"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/figure-plan.md",
+      "sha256": "8ab81c2d1f23a10ba883c2c90d52fbcbbc475604fb347f750dbfaec37427fc85"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/handoff.md",
+      "sha256": "1b5d89eda809e5dbdb4dff5d56dc25dc63939bf542481c96ea5e56d472db9898"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/index-candidates.json",
+      "sha256": "f0a87ed855079f8438cb4d5c80432b3ba66792522bb45f97d46d0fe7f392244b"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/input-manifest.json",
+      "sha256": "cd9f05843fd650d67862c3f08f6cbdd8d7747a148f3ea9e662d371960c3bc7f2"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/manuscript-state.json",
+      "sha256": "a55d3ab051f44c7a19a58ca9da050037b64574015341332d066c8aae41937cda"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/paragraph-map.json",
+      "sha256": "2cf2a17a243002edd570474c88fda84ce65b0752f0aeed9d51b2e5ff088e2990"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/records.json",
+      "sha256": "2877573135d1926c6891773382fe98693c060e345ecf8a4aa12970ffbfcb762c"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/references.md",
+      "sha256": "6bff69fdc6986ab7b97313b11318be8cfdb0145b2b4b7c07cb4aabfcfd0cd5ef"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/verification.json",
+      "sha256": "d76a8cf68eb1b7908883d62afad427378a87a5e5bd16f3c22d8d3b4014f311e5"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/reviews/parallel-integration-author-record.json",
+      "sha256": "c6b003d11542f8d91122b5459a6e6c085c9da053e17ffd082a77ddb1c6476440"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/reviews/author-responses.json",
+      "sha256": "7afca356ba9e043d7f1a9dfa9db3b424608e70522d238cd552303c9908521cbd"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/reviews/author-responses.md",
+      "sha256": "cf94a31ae1d76ca73a044d3f555ed11a4109435dc285f31c66c52f5f6007de4d"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/reviews/bibliography-before-intake-fix.json",
+      "sha256": "c6139f67d8a85d18f7a41a9f879ab9eee7ca3315654c9385fa48cf2de024fceb"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/reviews/revision-diff.json",
+      "sha256": "600af27fef24ffc50d0f1c7ec80c33abadfbb03a93f6ca7f383a1649e53a2b17"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/reviews/revision-notes.md",
+      "sha256": "6ad6d0ef60f4c971fd84985c8bc398577122bcfb0eef5955a9d3e623a07d2726"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/reviews/intake-self-corrections.json",
+      "sha256": "d8d35a91ff7a20e2b2fe97ecf38c52ea88890bd24794c4f222ee3915791f02b4"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-research-to-book/reviews/source-review-intake.json",
+      "sha256": "ebce0871454b66ecbeccb32871b6919eaf9ccc8e0660399cb38b47d081df2bf2"
+    }
+  ],
+  "pending_status_only_sync": "この票を受けて作成担当が現行verification/manuscript-state等の未完表示を更新する。本文・資料定義・根拠箇所を変更する場合は別の再確認が必要。",
+  "verdict": "今回の書籍取り込みの範囲では、指摘001の修正を含めて参照・本文・字数・出自の整合を確認した。統合レビューを完了できる。章全体と科学的受入は未完のまま。",
+  "integration_review_completed": true,
+  "new_primary_source_reads": 0,
+  "scientific_acceptance": false,
+  "whole_chapter_acceptance": false,
+  "human_peer_review": false
+}

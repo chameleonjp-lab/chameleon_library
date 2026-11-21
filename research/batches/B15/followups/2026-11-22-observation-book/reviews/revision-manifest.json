@@ -1,0 +1,194 @@
+{
+  "batch": "B15",
+  "version": "0.1.4-reviewed-conditional",
+  "date": "2026-11-22",
+  "timezone": "Asia/Tokyo",
+  "stage": "独立AIレビュー、採否、指摘2件の修正後独立再確認、状態表示同期を完了。質問状態は全10問限定的回答。科学的受入なし。",
+  "initial_manifest_sha256": "3b0cb2be7573f1c6c11bbbb7b32ecfef4f4d0c5477017455df71313066dc74a1",
+  "current_file_count": 36,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "d7cc7607414b227fcb3c8bb357a64c12b367f629a5824249ca368f28f0834ec6",
+      "bytes": 3108
+    },
+    {
+      "path": "claims.json",
+      "sha256": "ad694b5b0c62997336407eef78b0ea099ff122f121359058bc7fb6d4d35bf146",
+      "bytes": 51214
+    },
+    {
+      "path": "comparisons.md",
+      "sha256": "afd01c55658d41a48942c406d669aa1257f8779dc15ea357db1d634776e212af",
+      "bytes": 11858
+    },
+    {
+      "path": "counterevidence.md",
+      "sha256": "a38a8bdd9deec87dbec90804ce8dca359e57055d91f9e24a5f0ba480c81151a9",
+      "bytes": 2254
+    },
+    {
+      "path": "data/derived-checks.json",
+      "sha256": "7112686101773128881284e5bb7dacf859b7accba248c80d92ffe1113d112a67",
+      "bytes": 2093
+    },
+    {
+      "path": "data/study-overlap.json",
+      "sha256": "580ee00b2b8e7d9889a51c66aec58f94c2d2d5f409d853cd6b86dd3aa9d5e82d",
+      "bytes": 2089
+    },
+    {
+      "path": "evidence.md",
+      "sha256": "1774688470ec2ceb7b4e48f008d6e23102276cdf94922df59bb20b4fcc3fd926",
+      "bytes": 31280
+    },
+    {
+      "path": "figure-designs.json",
+      "sha256": "a83fac7d0265c8491cef975dcd2f440705e01376e536bb69e795243783db0fdc",
+      "bytes": 2945
+    },
+    {
+      "path": "figure-designs.md",
+      "sha256": "a660422c41748f47457e7d883bafbfdfc3bb0ef726ff34cf92e4da3d4b9e8979",
+      "bytes": 1792
+    },
+    {
+      "path": "handoff.json",
+      "sha256": "27f6aedc1b0e1f88094031d7f73ae2e847f8ff4266ccb619f1b6400913a4bf19",
+      "bytes": 3667
+    },
+    {
+      "path": "handoff.md",
+      "sha256": "6f6dde2ea33450a9f1d1398d886062bb7b37c163330566785cdf9ab9032d9c92",
+      "bytes": 2869
+    },
+    {
+      "path": "input-audit.json",
+      "sha256": "66e65008c5280b514c09f64eff55b65c253a5d7807f36e6434b7b5ffdf8b99ca",
+      "bytes": 3895
+    },
+    {
+      "path": "manuscript-candidate/CH26.md",
+      "sha256": "9777f74ec2bad1a4138a3c6e087071882e74d3230faf74dc801db63e7940b5a0",
+      "bytes": 19681
+    },
+    {
+      "path": "manuscript-candidate/paragraph-source-map.json",
+      "sha256": "4beccef67aedab47e20611ecc872505a6df5c24f7e9dad1db7d1099aeb51c8d0",
+      "bytes": 47767
+    },
+    {
+      "path": "observation-record-template.md",
+      "sha256": "4feaf131cd01dca0de36ee05719f332cde7ad994665044c33f3c2d60769122f1",
+      "bytes": 3631
+    },
+    {
+      "path": "project-state.json",
+      "sha256": "db465975e7d1991d06e88499766293eb7140e201d08ece3be53f2cc2c06a32a9",
+      "bytes": 2823
+    },
+    {
+      "path": "questions.json",
+      "sha256": "1eb0fba57607a6e27bafe5751db75bfc17fa78c30c325e64be9cd23a42e1b905",
+      "bytes": 18806
+    },
+    {
+      "path": "report.md",
+      "sha256": "0a416fda4a0de02bcc65b16e89069fa0f8b38419fe3e03bd006abf3c2e7350e1",
+      "bytes": 21211
+    },
+    {
+      "path": "reviews/author-response.json",
+      "sha256": "340ef12b7c9bde8c525cd16335fd1d37fc72a983ef6c0037fac8492acdf981ab",
+      "bytes": 1012
+    },
+    {
+      "path": "reviews/format-corrections.json",
+      "sha256": "567c8952d4bc600a204ee6979eabd3c4d906437cc8f55d8906b8b657c32f2f83",
+      "bytes": 1884
+    },
+    {
+      "path": "reviews/independent-b10-claim-audit.json",
+      "sha256": "66dd4d7ad0298d2834c835a7d9cd3fef27abac0d4aa519498b03497617311049",
+      "bytes": 23687
+    },
+    {
+      "path": "reviews/independent-b10-paragraph-audit.json",
+      "sha256": "9d1069cebe0d65710032c2841e7c38eb2c56fec25b6526c7b087c00ea2907b6d",
+      "bytes": 11866
+    },
+    {
+      "path": "reviews/independent-b10-recheck.json",
+      "sha256": "f863e7693bebe141827e8073ed6ad35ac0f4347bae7ad9dd8244ce134fe85e9b",
+      "bytes": 2682
+    },
+    {
+      "path": "reviews/independent-b10-recheck.md",
+      "sha256": "a7bc2772b62f6bdc8e41fcdb55efe7190b4d5e2b3a70baf7fa2a28e56f6b9f9f",
+      "bytes": 1307
+    },
+    {
+      "path": "reviews/independent-b10-review.json",
+      "sha256": "0d2ee6d7bef65f235c023688f19977bf73dd8ae12c988f0dd7d2ffa88ad786b0",
+      "bytes": 4425
+    },
+    {
+      "path": "reviews/independent-b10-review.md",
+      "sha256": "e30e738d0cfc68d70a89e30fa872997883e1fb4ba23d1cb021ffaa60c3279e3a",
+      "bytes": 6280
+    },
+    {
+      "path": "reviews/independent-b10-source-audit.json",
+      "sha256": "f8e3925feb72eeb393f09fc27040871153fdb98aba5fcf60123d3636c476607a",
+      "bytes": 13055
+    },
+    {
+      "path": "reviews/post-review-state-sync.json",
+      "sha256": "d1543fab07f1810c8118fbacdc0022dcfee873b6c3696a01c60d030e619c70ba",
+      "bytes": 3306
+    },
+    {
+      "path": "reviews/scientific-corrections.json",
+      "sha256": "8f599832a5c90d2722fdc9baaf006cc77ff00b0a1b987f371fde8efa6d608c10",
+      "bytes": 4799
+    },
+    {
+      "path": "search-log.json",
+      "sha256": "725a9a933d6974d0111dd30d1372ae1e95b9cef9cadbbedab6f76343b6e0665b",
+      "bytes": 14479
+    },
+    {
+      "path": "search-log.md",
+      "sha256": "de6220ecf6d8d065588957d3933a245551129e0175611634deb699b3c67fbb1d",
+      "bytes": 5927
+    },
+    {
+      "path": "sources.json",
+      "sha256": "e6421b6bb93168faa670d405de4922eac9bdd9f99a546be901ac59001516fa52",
+      "bytes": 26890
+    },
+    {
+      "path": "study-comparisons.json",
+      "sha256": "ed200472ac2597a198c5cc7745dfed3677a21ff89e3e8864454ac7577701a4de",
+      "bytes": 11650
+    },
+    {
+      "path": "unresolved.json",
+      "sha256": "e5019ac46957d854851b5abe64e2df6ba14f57185a244f6245a331753645cc74",
+      "bytes": 7831
+    },
+    {
+      "path": "verification.json",
+      "sha256": "0a00c7c0a17585397050db59422d76957e86595ab9d0df3b455fd2cb5478b171",
+      "bytes": 1997
+    },
+    {
+      "path": "verification.md",
+      "sha256": "d5852915f626fde23665c0a6026e8e3efaa033c0dd7aba1e84eea2325100c47e",
+      "bytes": 1378
+    }
+  ],
+  "self_excluded": true,
+  "drafts_excluded": "固定初稿は別manifestのまま保持",
+  "scientific_acceptance": false
+}

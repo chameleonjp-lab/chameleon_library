@@ -1,0 +1,110 @@
+{
+  "scope": "本文の整数合計と単位を照合する自作検算。原表・個票は再公開しない。",
+  "checks": [
+    {
+      "id": "FARFAN-CAPTURES",
+      "inputs": {
+        "day_standard": [
+          2,
+          1,
+          0,
+          1,
+          0
+        ],
+        "day_slow": [
+          10,
+          8,
+          8
+        ],
+        "night_slow": [
+          7,
+          9,
+          8
+        ]
+      },
+      "result": {
+        "group_sums": [
+          4,
+          26,
+          24
+        ],
+        "all_capture_records": 54
+      },
+      "source": "S-B15-021 Table I",
+      "caution": "6人の探索時間であり人時ではない。日別平均効率と総数/総時間を同じ値にしない。"
+    },
+    {
+      "id": "METCALF-OBSERVATIONS",
+      "inputs": [
+        58,
+        53
+      ],
+      "sum": 111,
+      "source": "S-B15-022 Results"
+    },
+    {
+      "id": "BEMARAHA-OBSERVATIONS",
+      "inputs": [
+        444,
+        192,
+        98,
+        22,
+        2
+      ],
+      "sum": 758,
+      "source": "S-B15-023 Results"
+    },
+    {
+      "id": "VOHIMANA-SURVEY-DAYS",
+      "inputs": {
+        "summer": [
+          92,
+          66
+        ],
+        "winter": [
+          12,
+          25
+        ]
+      },
+      "result": {
+        "summer": 158,
+        "winter": 37,
+        "total": 195
+      },
+      "source": "S-B15-024 Methods"
+    },
+    {
+      "id": "HOBY-SEX-N",
+      "inputs": {
+        "male": 29,
+        "female": 27
+      },
+      "sum": 56,
+      "source": "S-B15-027 Methods"
+    },
+    {
+      "id": "BALLEN-SOCIAL-N",
+      "inputs": {
+        "male": 22,
+        "female": 13
+      },
+      "sum": 35,
+      "source": "S-B15-031 Methods"
+    },
+    {
+      "id": "LABORDI-CAPTIVE-N",
+      "inputs": {
+        "male": 20,
+        "female": 20
+      },
+      "sum": 40,
+      "source": "S-B15-034 Methods"
+    }
+  ],
+  "unresolved_not_recomputed": [
+    "Metcalfの全調査努力量",
+    "腎病変41.7%の分母",
+    "ZIMS生存曲線と除外順",
+    "UV装置・照射の単位変換"
+  ]
+}

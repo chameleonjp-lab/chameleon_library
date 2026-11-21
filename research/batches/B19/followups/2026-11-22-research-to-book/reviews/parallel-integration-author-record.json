@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-22T03:00:35.662533+09:00",
+  "version": "0.3-parallel-integration",
+  "source_reviews": [
+    {
+      "batch": "B10",
+      "origin": "this-execution author/reviewer pair; initial base 9f92f2a04164e15e2e5f9cf560a61f847c736db0",
+      "review": "research/batches/B10/reviews/independent-b15-review.json",
+      "recheck": "research/batches/B10/reviews/independent-b15-recheck.json",
+      "review_sha256": "acdbd5673d68ac068d97f68b36ed81fd270dcfdaf7e65e00c4bebc033afe6973",
+      "recheck_sha256": "45e8deae3de24f05f6144d0112e389196be2cc68c2d286196e0bfead007c1345",
+      "scientific_scope": "原記録の取得範囲に限定したAI照合。科学的全面受入・人間査読ではない。",
+      "id_migration": null
+    },
+    {
+      "batch": "B14",
+      "origin": "this-execution author/reviewer pair; initial base 9f92f2a04164e15e2e5f9cf560a61f847c736db0",
+      "review": "research/batches/B14/followups/2026-11-22-history-book/reviews/independent-review.json",
+      "recheck": "research/batches/B14/followups/2026-11-22-history-book/reviews/independent-recheck.json",
+      "review_sha256": "1ebd2f32506ec8f34cdcb568ccc78363941b7266f1ca8d6390e401862061b614",
+      "recheck_sha256": "9362d7bf221b685f8fe749fdaf5c949caf3c69800916c976b3fdfae9e043a002",
+      "scientific_scope": "原記録の取得範囲に限定したAI照合。科学的全面受入・人間査読ではない。",
+      "id_migration": "research/batches/B14/followups/2026-11-22-history-book/migration/"
+    },
+    {
+      "batch": "B15",
+      "origin": "this-execution author/reviewer pair; initial base 9f92f2a04164e15e2e5f9cf560a61f847c736db0",
+      "review": "research/batches/B15/followups/2026-11-22-observation-book/reviews/independent-b10-review.json",
+      "recheck": "research/batches/B15/followups/2026-11-22-observation-book/reviews/independent-b10-recheck.json",
+      "review_sha256": "0d2ee6d7bef65f235c023688f19977bf73dd8ae12c988f0dd7d2ffa88ad786b0",
+      "recheck_sha256": "f863e7693bebe141827e8073ed6ad35ac0f4347bae7ad9dd8244ce134fe85e9b",
+      "scientific_scope": "原記録の取得範囲に限定したAI照合。科学的全面受入・人間査読ではない。",
+      "id_migration": "research/batches/B15/followups/2026-11-22-observation-book/migration/"
+    },
+    {
+      "batch": "B18",
+      "origin": "this-execution author/reviewer pair; initial base 9f92f2a04164e15e2e5f9cf560a61f847c736db0",
+      "review": "research/batches/B18/followups/2026-11-22-data-recheck/reviews/independent-review.json",
+      "recheck": "research/batches/B18/followups/2026-11-22-data-recheck/reviews/independent-recheck.json",
+      "review_sha256": "7405aebbfb643ee54c4b03867438ea83e4fc85fbb8617f98537407ee74dc54b1",
+      "recheck_sha256": "5700c8d1c4b63912fdecbad1c282e23911bd5b0bcf994c3c35e628ccd6886ba5",
+      "scientific_scope": "原記録の取得範囲に限定したAI照合。科学的全面受入・人間査読ではない。",
+      "id_migration": null
+    }
+  ],
+  "main_base": "302260adbc433c4a853d3c30e30006c76fc6095c",
+  "merged_external_prs": [
+    33,
+    34,
+    35,
+    36,
+    38
+  ],
+  "external_manuscripts": {
+    "pr": 35,
+    "head": "b600720a323388d17b5869a8db9a1e683cc0198f",
+    "chapters": [
+      "CH07",
+      "CH08"
+    ],
+    "bytes_unchanged": true,
+    "body_characters": 5896,
+    "originals_reopened_by_this_book_intake": false
+  },
+  "own_new_manuscript_characters": 19460,
+  "combined_manuscript_characters": 30706,
+  "paragraphs": {
+    "own_new": 94,
+    "combined": 150
+  },
+  "search_id_map": [
+    {
+      "origin": "this-execution fixed B19 initial/pre-collision",
+      "old_id": "L-B19-022",
+      "new_id": "L-B19-034"
+    },
+    {
+      "origin": "this-execution fixed B19 initial/pre-collision",
+      "old_id": "L-B19-023",
+      "new_id": "L-B19-035"
+    },
+    {
+      "origin": "this-execution fixed B19 initial/pre-collision",
+      "old_id": "L-B19-024",
+      "new_id": "L-B19-036"
+    },
+    {
+      "origin": "this-execution fixed B19 initial/pre-collision",
+      "old_id": "L-B19-025",
+      "new_id": "L-B19-037"
+    },
+    {
+      "origin": "this-execution fixed B19 initial/pre-collision",
+      "old_id": "L-B19-026",
+      "new_id": "L-B19-038"
+    },
+    {
+      "origin": "this-execution fixed B19 initial/pre-collision",
+      "old_id": "L-B19-027",
+      "new_id": "L-B19-039"
+    }
+  ],
+  "new_search_ids": [
+    "L-B19-040",
+    "L-B19-041"
+  ],
+  "unchanged_new_body_paragraphs_after_namespace_migration": 94,
+  "prior_self_corrections_record": "reviews/intake-self-corrections.json",
+  "prior_revision_diff": "reviews/revision-diff.json",
+  "independent_migration_review": "B14/B15それぞれのmigration-independent-review/recheckへ。",
+  "book_intake_independent_review_pending": true,
+  "scientific_acceptance_completed": false,
+  "old_fixed_drafts_or_reviews_modified": false
+}
