@@ -1,0 +1,463 @@
+{
+  "schema_version": "1.0",
+  "batch": "B09",
+  "base_commit": "9f92f2a04164e15e2e5f9cf560a61f847c736db0",
+  "version": "0.2",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-22",
+  "scope": "Q18-03のスペイン・ネゲブの限定的回答。島や全北縁地域を調べ終えたとはしない。",
+  "new_sources": [
+    {
+      "id": "S-B09-019",
+      "authors": [
+        "Carmen Díaz-Paniagua",
+        "Mariano Cuadrado",
+        "Ma. Carmen Blázquez",
+        "José A. Mateo"
+      ],
+      "title": "Reproduction of Chamaeleo chamaeleon under contrasting environmental conditions",
+      "year": 2002,
+      "publication": "The Herpetological Journal 12:99–104, July 2002",
+      "identifier": "ISSN 0268-0130; 掲載本文でDOIを確認できず",
+      "url": "https://www.thebhs.org/publications/the-herpetological-journal/volume-12-number-3-july-2002/1683-02-reproduction-of-chamaeleo-chamaeleon-under-contrasting-environmental-conditions/file",
+      "accessed_at": "2026-11-22",
+      "access": "学会公開PDF7枚。本文pp.99–104を読んだ。Methods/Results/Discussion、Table1/2・Fig1〜4。pp.100〜102は画像でも確認。",
+      "sha256": "25be3ddf63250be93e5daae0f0ddc69eb24f50dc8ebfef99fe3478d51e3eda8b",
+      "study_group": "DIAZ2002_SPAIN_1995_1996",
+      "limits": "観察比較。降水・餌を操作した実験ではない。2000年の死体報告やCuadradoの同地域資料との個体単位の独立性は未確認。"
+    },
+    {
+      "id": "S-B09-020",
+      "authors": [
+        "Liran Sagi",
+        "Amos Bouskila"
+      ],
+      "title": "First evidence of yearly allochrony in a terrestrial vertebrate: A case study of an annual chameleon",
+      "year": 2025,
+      "publication": "Ecology 106(6):e70144, published 2025-06-25",
+      "doi": "10.1002/ecy.70144",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12188629/",
+      "publisher_url": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.70144",
+      "accessed_at": "2026-11-22",
+      "access": "PMC全文とEurope PMCの原文XML。Methods、Results、Discussion、Table1と図説明、データ公開声明を確認。原データ・MARK解析の再実行はできていない。",
+      "xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12188629/fullTextXML",
+      "xml_sha256": "81af9990a96e9850a5012e991db4f57d1a3c177ea7187fe723c2cf47a187eaaf",
+      "study_group": "SAGI2025_NEGEV",
+      "limits": "原著の亜種名C. chamaeleon musaeを保持。年齢の一部と生存率は計算による推定。遺伝的分化の検証は今後の課題。"
+    },
+    {
+      "id": "S-B09-021",
+      "authors": [
+        "Liran Sagi",
+        "Amos Bouskila"
+      ],
+      "title": "Data for: First evidence of yearly allochrony in a terrestrial vertebrate: A case study of an annual chameleon",
+      "year": 2025,
+      "publication": "Dryad, version displayed 2025-05-13",
+      "doi": "10.5061/dryad.v9s4mw758",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.v9s4mw758",
+      "accessed_at": "2026-11-22",
+      "access": "公開ページの版表示、3ファイルの目録とREADME表示のみ。個別ファイルはWeb/HTTPとも403。CSV/ZIP/READMEファイルは未取得。",
+      "study_group": "SAGI2025_NEGEV",
+      "limits": "S020の同じ研究のデータ公開物。独立研究として追加しない。READMEのSurveyData.csvと目録のSurveyData_Aged.csvは表記が異なる。個体IDや欠測行を再集計したとはしない。"
+    }
+  ],
+  "new_claims": [
+    {
+      "id": "C-B09-033",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "source_ids": [
+        "S-B09-019"
+      ],
+      "claim": "スペイン南部Rota/San Fernandoの1995年と1996年の繁殖観察は、乾燥年と多雨年の比較である。比較した11月〜翌10月の雨量は201 mmと917 mmだった。",
+      "taxon_id": "T0104",
+      "accepted_name": "Chamaeleo chamaeleon",
+      "original_population_name": "Chamaeleo chamaeleon musae（S020/021）; Chamaeleo chamaeleon（S019）",
+      "location": "p.99 Methods/Introduction",
+      "limits": "調査は両年9〜11月。雨量の集計期間と同一にしない。実験操作はなく、餌不足が繁殖差を生んだという原因は仮説。",
+      "evidence_type": "直接観察と著者の統計解析の区別",
+      "status": "条件付き",
+      "important": true
+    },
+    {
+      "id": "C-B09-034",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "source_ids": [
+        "S-B09-019"
+      ],
+      "claim": "1995年は巣65件で産卵期9月25日〜11月7日、1996年は巣53件で9月19日〜10月28日を報告し、多雨年に早かった。",
+      "taxon_id": "T0104",
+      "accepted_name": "Chamaeleo chamaeleon",
+      "original_population_name": "Chamaeleo chamaeleon musae（S020/021）; Chamaeleo chamaeleon（S019）",
+      "location": "p.100 Results/Fig.2",
+      "limits": "巣数は全観察個体数ではない。平均日の検定は報告された結果で、環境の因果効果や他地域の繁殖暦を証明しない。",
+      "evidence_type": "直接観察と著者の統計解析の区別",
+      "status": "条件付き",
+      "important": true
+    },
+    {
+      "id": "C-B09-035",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "source_ids": [
+        "S-B09-019"
+      ],
+      "claim": "追跡した抱卵雌84例中14例と、翌年50例中2例で死亡を発見した。1995年の14例には猫1、交通2、外傷のない11例が含まれる。",
+      "taxon_id": "T0104",
+      "accepted_name": "Chamaeleo chamaeleon",
+      "original_population_name": "Chamaeleo chamaeleon musae（S020/021）; Chamaeleo chamaeleon（S019）",
+      "location": "p.102 Mortality of nesting females",
+      "limits": "死因のうち外傷なし11例を繁殖ストレスによる死亡としたのは著者の推測。全14例を産卵死に数えない。年ごとの見逃しを補正した生存確率ではない。",
+      "evidence_type": "直接観察と著者の統計解析の区別",
+      "status": "条件付き",
+      "important": true
+    },
+    {
+      "id": "C-B09-036",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "source_ids": [
+        "S-B09-019"
+      ],
+      "claim": "卵数の集計は1995年29クラッチ、1996年25クラッチであり、巣65/53件や雌84/50例とは別の母数である。本文と表には値の不一致があり、卵塊質量などの詳細比較は保留する。",
+      "taxon_id": "T0104",
+      "accepted_name": "Chamaeleo chamaeleon",
+      "original_population_name": "Chamaeleo chamaeleon musae（S020/021）; Chamaeleo chamaeleon（S019）",
+      "location": "p.100 Methods、p.101 Table1、p.102 Table2",
+      "limits": "Methodsの1996年トンネル測定n23に対しResultsはn53。卵塊質量の引き算はMethodsが産卵前−後、Table1説明が逆。表の1996年産卵後体重SD59.8等は推測で訂正しない。U-B09-019。",
+      "evidence_type": "直接観察と著者の統計解析の区別",
+      "status": "条件付き",
+      "important": true
+    },
+    {
+      "id": "C-B09-037",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "source_ids": [
+        "S-B09-020"
+      ],
+      "claim": "ネゲブ砂漠の調査は月2夜の反復で、Resultsに1081個体・1549観察とある。年齢区分ごとの観察数1289・231・27の合計は1547で、2件の差が残る。",
+      "taxon_id": "T0104",
+      "accepted_name": "Chamaeleo chamaeleon",
+      "original_population_name": "Chamaeleo chamaeleon musae（S020/021）; Chamaeleo chamaeleon（S019）",
+      "location": "Methods Study site、Results第2段落",
+      "limits": "個体数と観察数を区別。欠測や除外が2件あったとは断定せず、元データと対応を要確認。Methodsの2009年5月〜2021年6月、図の2009〜2020年という期間差も保持。U-B09-020。",
+      "evidence_type": "直接観察と著者の統計解析の区別",
+      "status": "条件付き",
+      "important": true
+    },
+    {
+      "id": "C-B09-038",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "source_ids": [
+        "S-B09-020"
+      ],
+      "claim": "幼体として捕獲された713個体は年齢分類の足がかりとなり、ほかの年齢は体サイズ・日付・性などを使う分類計算で補った。",
+      "taxon_id": "T0104",
+      "accepted_name": "Chamaeleo chamaeleon",
+      "original_population_name": "Chamaeleo chamaeleon musae（S020/021）; Chamaeleo chamaeleon（S019）",
+      "location": "Methods Age classification、Results",
+      "limits": "713個体すべての孵化日を直接観察したという意味ではない。9個体が後に1〜2歳でも再捕されたと記す。分類の誤りとその生存推定への影響は今回再解析していない。",
+      "evidence_type": "一部の観察年齢と機械学習による分類",
+      "status": "条件付き",
+      "important": true
+    },
+    {
+      "id": "C-B09-039",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "source_ids": [
+        "S-B09-020"
+      ],
+      "claim": "孵化時から2回目の繁殖期までの生存0.19%は捕獲・再捕記録からのモデル推定である。実際に見つかった個体や最初の繁殖期に達した個体を分母にして単純に割った値ではない。",
+      "taxon_id": "T0104",
+      "accepted_name": "Chamaeleo chamaeleon",
+      "original_population_name": "Chamaeleo chamaeleon musae（S020/021）; Chamaeleo chamaeleon（S019）",
+      "location": "Methods Survival and population estimate、Results、Fig.3説明",
+      "limits": "月内の2夜を閉じた集団、月間を開いた集団とするなどの仮定がある。遺伝子の行き来の実測値や、全地域の寿命上限へ変換しない。",
+      "evidence_type": "捕獲・再捕に基づく統計推定",
+      "status": "条件付き",
+      "important": true
+    },
+    {
+      "id": "C-B09-040",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "source_ids": [
+        "S-B09-020"
+      ],
+      "claim": "冬に推定個体数が急に下がる図の形について、著者は見つける確率が低いことによる影響を説明する。",
+      "taxon_id": "T0104",
+      "accepted_name": "Chamaeleo chamaeleon",
+      "original_population_name": "Chamaeleo chamaeleon musae（S020/021）; Chamaeleo chamaeleon（S019）",
+      "location": "Results Fig.4/5説明周辺、Discussion",
+      "limits": "冬に見つからなかったすべての個体が死んだという判断には使えない。活動量・隠れ場所・個体数を同じ指標として扱わない。",
+      "evidence_type": "直接観察と著者の統計解析の区別",
+      "status": "条件付き",
+      "important": true
+    },
+    {
+      "id": "C-B09-041",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "source_ids": [
+        "S-B09-020"
+      ],
+      "claim": "奇数年と偶数年の生活周期が分かれる可能性は人口学的な観察と推定で論じられ、遺伝的な違いの検証は今後の研究として残される。",
+      "taxon_id": "T0104",
+      "accepted_name": "Chamaeleo chamaeleon",
+      "original_population_name": "Chamaeleo chamaeleon musae（S020/021）; Chamaeleo chamaeleon（S019）",
+      "location": "Discussion終盤",
+      "limits": "論文要旨の強い分離表現だけで、遺伝的交流が完全にゼロ、または新種が生じたと断定しない。",
+      "evidence_type": "著者の解釈・今後の検証",
+      "status": "条件付き",
+      "important": true
+    },
+    {
+      "id": "C-B09-042",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "source_ids": [
+        "S-B09-021"
+      ],
+      "claim": "公開READMEは欠測理由として、測定上の制約、後から加わった測定項目、同月の再捕では再測定を控えた場合を挙げる。",
+      "taxon_id": "T0104",
+      "accepted_name": "Chamaeleo chamaeleon",
+      "original_population_name": "Chamaeleo chamaeleon musae（S020/021）; Chamaeleo chamaeleon（S019）",
+      "location": "Dryad Description of the data and file structure",
+      "limits": "CSV自体を取得できず、どの行がどの理由かは不明。目録・説明の確認を元データの再解析としない。",
+      "evidence_type": "データ目録・READMEの確認",
+      "status": "条件付き",
+      "important": true
+    },
+    {
+      "id": "C-B09-043",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "source_ids": [
+        "S-B09-019",
+        "S-B09-020"
+      ],
+      "claim": "今回確認できたスペインとネゲブの研究だけでは、北側・乾燥地・島の条件を独立に比べられない。",
+      "taxon_id": "T0104",
+      "accepted_name": "Chamaeleo chamaeleon",
+      "original_population_name": "Chamaeleo chamaeleon musae（S020/021）; Chamaeleo chamaeleon（S019）",
+      "location": "本追補の地域・方法比較",
+      "limits": "年、地域、亜種表記、標識法、検出方法が異なる。島嶼・アラビア・アジアの季節と繁殖の原著は継続調査とする。",
+      "evidence_type": "調査範囲の限界",
+      "status": "条件付き",
+      "important": true
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B09-020",
+      "date": "2026-11-22",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "query": "Chamaeleo chamaeleon reproduction seasonal activity Spain Cyprus field study incubation Diaz Paniagua Cuadrado 2002",
+      "result": "学会公式で2002年の2年比較研究を特定。PubMedの2008年発生停止研究は候補に留め、本文確認済み資料にしない。",
+      "urls": [
+        "https://www.thebhs.org/publications/the-herpetological-journal/volume-12-number-3-july-2002/1683-02-reproduction-of-chamaeleo-chamaeleon-under-contrasting-environmental-conditions/file"
+      ],
+      "method": "通常Web検索2系統、原著PDF/XMLと図表の照合。Deep Research不使用。"
+    },
+    {
+      "id": "L-B09-021",
+      "date": "2026-11-22",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "query": "Socotra Chamaeleo monachus ecology reproduction 2011 survey activity; Sri Lanka north western 2009",
+      "result": "Socotra2011の分布研究と既存S-B09-012の所在を確認。島の生涯追跡・季節比較を本追補で取得したとはしない。",
+      "urls": [
+        "https://www.mapress.com/zt/article/view/zootaxa.2826.1.1",
+        "https://www.taprobanica.org/m/Archives/Volume-1-8-2009-16/Volume-1-Number-2-November-2009/v1i218.html"
+      ],
+      "method": "通常Web検索2系統、原著PDF/XMLと図表の照合。Deep Research不使用。"
+    },
+    {
+      "id": "L-B09-022",
+      "date": "2026-11-22",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "query": "First evidence of yearly allochrony in a terrestrial vertebrate Sagi Bouskila 2025",
+      "result": "PMC全文、出版社書誌、EuropePMC原文XMLを確認。論文2025年6月25日、締切前。",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12188629/",
+        "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.70144"
+      ],
+      "method": "通常Web検索2系統、原著PDF/XMLと図表の照合。Deep Research不使用。"
+    },
+    {
+      "id": "L-B09-023",
+      "date": "2026-11-22",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "query": "Díaz-Paniagua2002 Methods Results Table1 Table2 original figures",
+      "result": "7枚の学会PDFを取得しpp.99–104を読み、100〜102頁を画像で確認。母数・引き算・表中SDの不一致を記録。",
+      "urls": [
+        "https://www.thebhs.org/publications/the-herpetological-journal/volume-12-number-3-july-2002/1683-02-reproduction-of-chamaeleo-chamaeleon-under-contrasting-environmental-conditions/file"
+      ],
+      "method": "通常Web検索2系統、原著PDF/XMLと図表の照合。Deep Research不使用。"
+    },
+    {
+      "id": "L-B09-024",
+      "date": "2026-11-22",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "query": "Sagi2025 1081 1549 1289 231 27 age classification survival",
+      "result": "原著Methods、Results、Discussion、Table1、図説明を照合。年齢群の和1547と総1549の差、調査期間の表記差を記録。",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12188629/"
+      ],
+      "method": "通常Web検索2系統、原著PDF/XMLと図表の照合。Deep Research不使用。"
+    },
+    {
+      "id": "L-B09-025",
+      "date": "2026-11-22",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "query": "10.5061/dryad.v9s4mw758",
+      "result": "Dryadの2025-05-13版・ファイル目録・README表示を確認。論文とデータを独立2研究と数えない。",
+      "urls": [
+        "https://datadryad.org/dataset/doi:10.5061/dryad.v9s4mw758"
+      ],
+      "method": "通常Web検索2系統、原著PDF/XMLと図表の照合。Deep Research不使用。"
+    },
+    {
+      "id": "L-B09-026",
+      "date": "2026-11-22",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "query": "Dryad SurveyData_Aged.csv MARK_Output.zip README retrieval",
+      "result": "公開リンクからWebと通常HTTPで3ファイル取得を試み、いずれも403。内容・行数・解析コードの再実行は未確認。",
+      "urls": [
+        "https://datadryad.org/downloads/file_stream/4066315",
+        "https://datadryad.org/downloads/file_stream/4066320",
+        "https://datadryad.org/downloads/file_stream/4066311"
+      ],
+      "method": "通常Web検索2系統、原著PDF/XMLと図表の照合。Deep Research不使用。"
+    },
+    {
+      "id": "L-B09-027",
+      "date": "2026-11-22",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "query": "Some Aspects of Ecology Chamaeleo chamaeleon musae Northern Sinai Egypt",
+      "result": "2013年の出版社掲載先と書誌候補を発見したが、公式本文取得は502。不十分な取得から時季・試料数を採用せず、次の確認先へ残した。",
+      "urls": [
+        "https://rjh.folium.ru/index.php/rjh/article/view/821"
+      ],
+      "method": "通常Web検索2系統、原著PDF/XMLと図表の照合。Deep Research不使用。"
+    }
+  ],
+  "new_unresolved": [
+    {
+      "id": "U-B09-019",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "source_ids": [
+        "S-B09-019"
+      ],
+      "claim_ids": [
+        "C-B09-036"
+      ],
+      "status": "確認待ち",
+      "topic": "2002年比較研究の母数・計算式・表記差",
+      "remaining": "トンネル測定1996年n23/53とF(1,36)、卵塊質量の引き算の向き、1996年産卵後体重SD59.8・産卵前体重range31.1–8.8等。画像でも原記載を確認したが修正値はわからない。",
+      "next": "正誤表・原データ・解析対象を探索。想定値へ訂正せず、これらに依存する具体的数値の一般化を保留。"
+    },
+    {
+      "id": "U-B09-020",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "source_ids": [
+        "S-B09-020",
+        "S-B09-021"
+      ],
+      "claim_ids": [
+        "C-B09-037",
+        "C-B09-038",
+        "C-B09-039"
+      ],
+      "status": "確認待ち",
+      "topic": "2025年長期追跡の観察数・期間・分類/生存推定への入力",
+      "remaining": "1549観察と年齢群の和1547の2件差、Methods2009–2021と図/Discussion2009–2020、Introduction11年とDiscussion12年、CSV/ZIPの実内容。遺伝的分化は未検証。",
+      "next": "Dryadの個体ID・セッション・年齢欄を取得して論文の集計に対応させる。欠測理由を行単位で推測せず、解析再現と独立追試を分ける。"
+    }
+  ],
+  "issue_updates": [
+    {
+      "issue_id": "U-B09-012",
+      "question_ids": [
+        "Q18-03"
+      ],
+      "source_ids": [
+        "S-B09-019",
+        "S-B09-020",
+        "S-B09-021"
+      ],
+      "claim_ids": [
+        "C-B09-033",
+        "C-B09-034",
+        "C-B09-035",
+        "C-B09-036",
+        "C-B09-037",
+        "C-B09-038",
+        "C-B09-039",
+        "C-B09-040",
+        "C-B09-041",
+        "C-B09-042",
+        "C-B09-043"
+      ],
+      "status_before": "調査中（重点外で未探索）",
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "progress": "地中海の乾燥/多雨年とネゲブの長期追跡を方法・結果・図表で比較した。",
+      "remaining": "島の季節比較、アラビア・アジアの直接資料、地域差の原因、U019/020の原データと内部差。",
+      "next": "入手候補のSinai原著、Socotraなど島の季節・繁殖の直接研究、Dryad原データを確認する。"
+    }
+  ],
+  "closed_issue_ids": [],
+  "independent_studies_added": 2,
+  "independent_studies_note": "異なる2地域の調査資料群として新規登録。全書内の同地調査との厳密な個体データ独立性を保証しない。DryadはS020と同一研究。",
+  "next_ids": {
+    "source": "S-B09-022",
+    "claim": "C-B09-044",
+    "search": "L-B09-028",
+    "unresolved": "U-B09-021"
+  },
+  "scientific_completion": false,
+  "independent_review": {
+    "reviewer": "/root/b16_trade",
+    "important_claims_reviewed": 11,
+    "findings": 2,
+    "corrections_applied": 2,
+    "recheck": "修正2点を別担当が再確認済み",
+    "human_peer_review": false
+  }
+}

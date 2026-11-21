@@ -431,20 +431,48 @@
     "chapter_id": "CH18",
     "owner_batch": "B09",
     "question_text": "北側・乾燥地・島などの条件で、活動や繁殖にどのような違いが研究されているか。",
-    "status": "未着手",
-    "answer_summary": "今回の重点外。地域の比較原著をまだ調べていない。",
-    "claim_ids": [],
-    "source_ids": [],
-    "search_record": [],
+    "status": "限定的回答",
+    "answer_summary": "スペイン1995/96年とネゲブの長期研究を、雨量・巣・雌・観察・推定の母数を分けて比較。島/アラビア/アジアと原データは不足。",
+    "claim_ids": [
+      "C-B09-033",
+      "C-B09-034",
+      "C-B09-035",
+      "C-B09-036",
+      "C-B09-037",
+      "C-B09-038",
+      "C-B09-039",
+      "C-B09-040",
+      "C-B09-041",
+      "C-B09-042",
+      "C-B09-043"
+    ],
+    "source_ids": [
+      "S-B09-019",
+      "S-B09-020",
+      "S-B09-021"
+    ],
+    "search_record": [
+      "L-B09-020",
+      "L-B09-021",
+      "L-B09-022",
+      "L-B09-023",
+      "L-B09-024",
+      "L-B09-025",
+      "L-B09-026",
+      "L-B09-027"
+    ],
     "unresolved_ids": [
-      "U-B09-012"
+      "U-B09-012",
+      "U-B09-019",
+      "U-B09-020"
     ],
     "target_ids": [
       "Q18-03-T01"
     ],
-    "acceptance_note": "地域別の季節・繁殖研究は未探索。",
-    "reviewed_at": "2026-11-21",
-    "review_method": "担当AIの通常Web調査、別AIによる全32重要主張の独立レビュー、修正2件の別AI再確認済み。質問の不足範囲は維持。"
+    "acceptance_note": "観測された差と原因、観察数と生存推定、遺伝的分化の未検証を分ける。",
+    "reviewed_at": "2026-11-22",
+    "review_method": "初稿固定。別AIの敵対的検証前。",
+    "followup_path": "research/batches/B09/followups/2026-11-22-seasonal-reproduction"
   },
   {
     "id": "Q18-04",
