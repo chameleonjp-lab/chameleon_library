@@ -103,8 +103,16 @@
     "確認待ち": 6
   },
   "publication": {
-    "state": "GitHub登録前",
-    "planned_draft": true,
+    "state": "後続下書きPRを作成・GitHubの実ファイル照合済み",
+    "pr_number": 7,
+    "pr_url": "https://github.com/chameleonjp-lab/odoleon/pull/7",
+    "draft": true,
+    "merged": false,
+    "content_commit": "8b405541501f2a20039bc9fd6bd9b052687bf308",
+    "content_tree": "589a50db6f4b904d090e047ace2c8bdf2a091615",
+    "mergeable_at_check": true,
+    "mergeable_state_at_check": "clean",
+    "verification_record": "github-verification.json",
     "prior_pr": 6
   },
   "completed_at_utc": "2026-11-21T06:05:55.290670+00:00"

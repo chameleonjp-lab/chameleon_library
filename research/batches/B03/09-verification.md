@@ -23,6 +23,12 @@
 
 ## GitHub上の確認
 
-PR #6は2026-11-21T05:12:53Zにマージ済みであることを再確認した。後続ブランチは `research/B03-color-followup-20261121`、基点は `8f7e4a53765c09b79594d40dcb9a2b52c7014942`。この記録の初回保存時点では、後続PRの登録前である。登録後の実ファイル・差分・下書き状態・マージ可否は、この節と `github-verification.json` に追加する。
+PR #6は2026-11-21T05:12:53Zにマージ済みであることを再確認した。後続ブランチは `research/B03-color-followup-20261121`、基点は `8f7e4a53765c09b79594d40dcb9a2b52c7014942`。[後続PR #7](https://github.com/chameleonjp-lab/odoleon/pull/7)を作成し、GitHubのREST情報で下書き・未マージ・mergeable=true・mergeable_state=cleanを確認した。
 
 全問が限定的回答で、原著未取得・重要な確認待ちがあるため、PRは下書きを維持する。mainへ直接変更せず、自動マージしない。
+
+## GitHub実ファイル照合
+
+調査内容コミット `8b405541501f2a20039bc9fd6bd9b052687bf308` のtreeをGitHubから読み、全223ファイルのblob識別値をローカルGitと比較して不一致0だった。GitHub上のproject-state.jsonも再取得し、資料29・主張67・検索120・未解決19・図表10、仮締切と次番号を確認した。初回差分107ファイルはすべてB03配下である。
+
+GitHub側のcheck-runとcommit-statusは確認時点で0件で、統合状態のpendingをテスト成功と解釈していない。手元の41項目成功と区別する。この提出確認JSON・リンクの追記は後続コミットへ保存し、原著・主張・未解決の科学内容は変えない。最終登録後も実ファイル一致とPR状態を再確認する。
