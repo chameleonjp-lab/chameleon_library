@@ -63,9 +63,13 @@
     "scope": "正本の図表番号と追補形式の共通検査対応を、管理PRと同じ内容で取り込んだ。"
   },
   "publication": {
-    "state": "Draft PR提出版",
+    "state": "Draft PRとして提出・未マージ（観測時点）",
     "draft": true,
     "merged": false,
-    "pr_url": null
+    "pr_number": 11,
+    "pr_url": "https://github.com/chameleonjp-lab/chameleon_library/pull/11",
+    "first_submitted_head": "634dd3d7d37152ad803347e5bf0f3654a6cb63c0",
+    "checked_on": "2026-11-21",
+    "current_state_source": "GitHubのPR画面。将来の状態は再取得する。"
   }
 }
