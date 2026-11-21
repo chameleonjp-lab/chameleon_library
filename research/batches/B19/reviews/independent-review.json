@@ -1,0 +1,648 @@
+{
+  "reviewer": "取りまとめAI /root（初稿執筆AIとは別担当）",
+  "review_date": "2026-11-21",
+  "human_peer_review": false,
+  "input_base_commit": "f186882c4a9ae2c200139d076ee5ff72f647d937",
+  "scope": "CH09原稿9段落、本文使用22主張、保留理由を含む40主張の受入判断。150問は資料在否と基点台帳の対応のみ。",
+  "frozen_initial_files": [
+    {
+      "path": "01-intake.md",
+      "sha256": "9db0dd0f4d9a637e2f679305206422688770dc398092003fb3f0571e545fc741",
+      "matches": true
+    },
+    {
+      "path": "CH09-intake.json",
+      "sha256": "d9d0dc6a4ae4a15576cc660593424cae774243933f7eb8bf281f4e8c09c23a9a",
+      "matches": true
+    },
+    {
+      "path": "CH09-manuscript.md",
+      "sha256": "fc3f0293b09e472425a9d3db0f2e2890f9cbbede790fd1c29f4a31af0664ddf4",
+      "matches": true
+    },
+    {
+      "path": "CH09-paragraph-map.json",
+      "sha256": "711faa7c08b853b0dcdeed2e32227471100cdd1054b5c4034bf4de1f0b3641b3",
+      "matches": true
+    },
+    {
+      "path": "CH09-references.md",
+      "sha256": "0177f61e2dd4c97042998100626eb47e5f1c1841025668742719121c0389b159",
+      "matches": true
+    },
+    {
+      "path": "README.md",
+      "sha256": "f719b125fdee0cfdd557cdc88a13fadc16373aae64d7c4b96e26467263e6885f",
+      "matches": true
+    },
+    {
+      "path": "input-audit.json",
+      "sha256": "7c8e030544551595a0a130b243cbfc58400e17267bc58cb7a2b8e508f3d9ad01",
+      "matches": true
+    },
+    {
+      "path": "question-inventory.json",
+      "sha256": "0173050f759d07110cdcce30feac2b3934bc5a5ae977e80c2780f1c89d27c91a",
+      "matches": true
+    },
+    {
+      "path": "search-log.json",
+      "sha256": "c55685c49c52e03e296119b8fd9fdc10ad585459a4e6fad921737093a9877a08",
+      "matches": true
+    }
+  ],
+  "source_access": [
+    {
+      "source_id": "S-B04-001",
+      "access": "一次要旨",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16025336/",
+      "location_and_limits": "Abstract。4種、単錐体の4型と紫外線吸収。4種名・個体数・方法本文は未取得。地域と属名の不整合は原稿に採用しない。",
+      "checked_on": "2026-11-21"
+    },
+    {
+      "source_id": "S-B04-002",
+      "access": "一次要旨",
+      "url": "https://www.nature.com/articles/267346a0",
+      "location_and_limits": "出版社要旨。調節を距離手掛かりとする実験の報告。対象種・個体数・全方法は未確認。",
+      "checked_on": "2026-11-21"
+    },
+    {
+      "source_id": "S-B04-003",
+      "access": "一次要旨",
+      "url": "https://www.nature.com/articles/373692a0",
+      "location_and_limits": "出版社要旨。水晶体の負の屈折力と調節による距離判断。拡大率や個体数は原稿へ加えない。",
+      "checked_on": "2026-11-21"
+    },
+    {
+      "source_id": "S-B04-005",
+      "access": "一次要旨",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11497059/",
+      "location_and_limits": "Abstract。追跡時の時間的同期と異なる振幅、注視していない場合の非同期を区別。全種・全場面へ広げない。",
+      "checked_on": "2026-11-21"
+    },
+    {
+      "source_id": "S-B04-006",
+      "access": "本文の該当箇所",
+      "url": "https://www.researchgate.net/publication/279929784_Eye_movements_in_chameleons_are_not_truly_independent_-_evidence_from_simultaneous_monocular_tracking_of_two_targets",
+      "location_and_limits": "表示ページの書誌はKnightの紹介記事。掲載本文の冒頭・著者・巻頁・DOIはKetter Katzら原著10.1242/jeb.113084と照合。Abstract、Results、Fig.2説明、Side preference、眼の解析条件を読み、二標的から一標的へ向く実例を確認。補足・生時系列の再解析はしない。",
+      "checked_on": "2026-11-21"
+    },
+    {
+      "source_id": "S-B04-008",
+      "access": "一次要旨",
+      "url": "https://cris.haifa.ac.il/en/publications/avoidance-of-a-moving-threat-in-the-common-chameleon-chamaeleo-ch/",
+      "location_and_limits": "著者所属機関の要旨。ふ化直後のC. chamaeleon、縦の止まり木、動く脅威、体の回転と眼。本文の個体数は未確認。",
+      "checked_on": "2026-11-21"
+    },
+    {
+      "source_id": "S-B04-009",
+      "access": "本文・図の該当箇所",
+      "url": "https://ecronicon.net/assets/ecop/pdf/ECOP-06-00181.pdf",
+      "location_and_limits": "Methods pp.146–147、Results pp.148–149、Fig.5のPDF画像、計算とDiscussion pp.150–151を再確認。図の小・大各n10、成熟約9/幼体約5という著者の行動評価、約12での反応再増加を確認。形態計算の入力不整合や補足動画は未解消。",
+      "checked_on": "2026-11-21"
+    },
+    {
+      "source_id": "S-B04-011",
+      "access": "本文の該当箇所",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12603110/fullTextXML",
+      "location_and_limits": "原著XMLのResults・Discussion・Materials and methods。成体3種各1標本、神経の曲がった経路、機能仮説を確認。固定標本の構造と生体の伸張力を分ける。補足比欄の不一致はこの工程で再計算していない。",
+      "checked_on": "2026-11-21"
+    },
+    {
+      "source_id": "S-B04-015",
+      "access": "一次要旨",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37365691/",
+      "location_and_limits": "原著Abstract。棒を振動装置につなぎ刺激前後の移動を比較したこと、特定周波数で動きが減ることを確認。版元全文は取得失敗。執筆者による索引本文の確認とは区別する。",
+      "checked_on": "2026-11-21"
+    },
+    {
+      "source_id": "S-B04-017",
+      "access": "本文の該当箇所",
+      "url": "https://in.nau.edu/wp-content/uploads/sites/44/2018/08/Herrel-et-al.-2001a-ek.pdf",
+      "location_and_limits": "Methods: Electron Microscopy p.156、Results: Occurrence and Distribution of Taste Buds p.163、Discussion pp.168–169。電子顕微鏡1個体、原著のChameleo melleri、味蕾の観察を確認。現行名との対応はB00固定名簿による名前の照合に限り、標本の再同定ではない。",
+      "checked_on": "2026-11-21"
+    },
+    {
+      "source_id": "S-B04-021",
+      "access": "本文の該当箇所",
+      "url": "https://research.vu.nl/ws/portalfiles/portal/44414519/Pr_tzel_et_al_2018_Scientific_Reports.pdf",
+      "location_and_limits": "著者所属大学保管の出版版。Abstract、Hypothesis of ecological relevance、Materials and Methodsを確認。行動試験と視覚モデルを今後の工程とする記述に対応。標本全表とB03未解決票の集計を解消した扱いにしない。",
+      "checked_on": "2026-11-21"
+    }
+  ],
+  "findings": [
+    {
+      "id": "B19-R1",
+      "severity": "中",
+      "targets": [
+        "CH09-paragraph-map.json",
+        "CH09-intake.json",
+        "01-intake.md"
+      ],
+      "initial_problem": "P1の水晶体とP5の反復測定の主張が本文の記述と対応しない。本文使用と編集上の制約が混在。受入の四区分と章全体の受入範囲も明確化が必要。",
+      "fix": "直接の根拠と編集上の制約を別欄にし、本文使用23から22へ修正。全40件に依頼された四区分と理由を付し、受入は9段落に限定。",
+      "recheck": "全9段落と対応表を読み直し、直接使用ID集合22件、全40判断、四区分の合計40を確認。章全体の受入は未完。"
+    },
+    {
+      "id": "B19-R2",
+      "severity": "中",
+      "targets": [
+        "C-B04-031",
+        "CH09-manuscript.md"
+      ],
+      "initial_problem": "味蕾の例で電子顕微鏡標本1個体と旧名の扱いが本文から分からない。",
+      "fix": "原著表記Chameleo melleri、1個体、現行名Trioceros melleriへの名前の対応、標本再同定未確認を明記。",
+      "recheck": "原著p.156とResults/Discussionを再読し、1個体の構造観察の範囲に限定されたことを確認。"
+    },
+    {
+      "id": "B19-R3",
+      "severity": "中",
+      "targets": [
+        "S-B04-006",
+        "CH09-references.md",
+        "search-log.json"
+      ],
+      "initial_problem": "本文取得先ページの表題とDOIがKnightの紹介記事を指す一方、掲載本文はKetter Katzら原著。取得URLだけでは論文の取り違えを起こし得る。",
+      "fix": "原著の著者・巻頁2097–2105・DOI10.1242/jeb.113084を優先表示し、ページ側の紹介記事DOI10.1242/jeb.126953との相違を記録。",
+      "recheck": "掲載本文冒頭と本文中の誌名・巻頁・DOI、PubMed原著書誌を突き合わせ、実際に照合した本文を区別した。"
+    },
+    {
+      "id": "B19-R4",
+      "severity": "軽微",
+      "targets": [
+        "C-B04-014",
+        "CH09-manuscript.md"
+      ],
+      "initial_problem": "single conesを「単独に並ぶ細胞」と表し、未確認の配列を意味する表現になっていた。",
+      "fix": "受容細胞のうち単錐体に光の吸収が異なる四つの型がある、という要旨の範囲へ変更。",
+      "recheck": "原著要旨に戻り、細胞の並び方を追加していないことを確認。"
+    }
+  ],
+  "claim_coverage": [
+    {
+      "claim_id": "C-B04-001",
+      "manuscript_paragraphs": [
+        2
+      ],
+      "editorial_classification": "条件を付ければ執筆可能",
+      "checked_evidence": [
+        "S-B04-003"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "実験個体数・種別・光学測定の全条件は不明。全科の同じ数値へ広げない。"
+    },
+    {
+      "claim_id": "C-B04-002",
+      "manuscript_paragraphs": [
+        2
+      ],
+      "editorial_classification": "条件を付ければ執筆可能",
+      "checked_evidence": [
+        "S-B04-002"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "全方法・個体数・対象範囲は未確認。全種の唯一の距離手掛かりとはしない。"
+    },
+    {
+      "claim_id": "C-B04-003",
+      "manuscript_paragraphs": [],
+      "editorial_classification": "重要な根拠が不足しており、追加調査が必要",
+      "checked_evidence": [],
+      "review_mode": "不採用の理由・残る根拠不足を既存台帳と照合。原資料をすべて再閲覧した意味ではない。",
+      "result": "保留を維持",
+      "limits": "C.calyptratus/C.dilepisの課題条件に限定。全試行・個体数は未確認。"
+    },
+    {
+      "claim_id": "C-B04-004",
+      "manuscript_paragraphs": [],
+      "editorial_classification": "重要な根拠が不足しており、追加調査が必要",
+      "checked_evidence": [],
+      "review_mode": "不採用の理由・残る根拠不足を既存台帳と照合。原資料をすべて再閲覧した意味ではない。",
+      "result": "保留を維持",
+      "limits": "研究者の解釈であり、カメレオン全体の立体視の不存在を証明しない。"
+    },
+    {
+      "claim_id": "C-B04-005",
+      "manuscript_paragraphs": [
+        1
+      ],
+      "editorial_classification": "条件を付ければ執筆可能",
+      "checked_evidence": [
+        "S-B04-005"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "360度の視野を原著で測定したという主張は採用していない。実際の種別視野値は未確定。"
+    },
+    {
+      "claim_id": "C-B04-006",
+      "manuscript_paragraphs": [
+        4
+      ],
+      "editorial_classification": "条件を付ければ執筆可能",
+      "checked_evidence": [
+        "S-B04-005"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "タイミングの同期を、全方向・全場面の同一運動にしない。"
+    },
+    {
+      "claim_id": "C-B04-007",
+      "manuscript_paragraphs": [
+        4
+      ],
+      "editorial_classification": "条件を付ければ執筆可能",
+      "checked_evidence": [
+        "S-B04-005"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "種・n・時系列の詳細は未確認。時間的交代を加えない。"
+    },
+    {
+      "claim_id": "C-B04-008",
+      "manuscript_paragraphs": [
+        4,
+        5
+      ],
+      "editorial_classification": "根拠と条件を確認でき、執筆可能",
+      "checked_evidence": [
+        "S-B04-006"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "C.chamaeleonの飼育実験。25fpsから2フレームごとの解析で、神経活動・野外の捕獲成功を測ったものではない。"
+    },
+    {
+      "claim_id": "C-B04-009",
+      "manuscript_paragraphs": [
+        4
+      ],
+      "editorial_classification": "条件を付ければ執筆可能",
+      "checked_evidence": [
+        "S-B04-006"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "神経回路や主観的な二画面を直接測定していない。"
+    },
+    {
+      "claim_id": "C-B04-010",
+      "manuscript_paragraphs": [],
+      "editorial_classification": "重要な根拠が不足しており、追加調査が必要",
+      "checked_evidence": [
+        "S-B04-006"
+      ],
+      "review_mode": "不採用の理由・残る根拠不足を既存台帳と照合。原資料をすべて再閲覧した意味ではない。",
+      "result": "保留を維持",
+      "limits": "本文のN=7・解析23との対応は未確定。補足画像は本レビューでは独立表示できず、作成者の画像再確認と区別。S4の27件という周辺誤記は削除された。"
+    },
+    {
+      "claim_id": "C-B04-011",
+      "manuscript_paragraphs": [],
+      "editorial_classification": "現段階では掲載を見送る",
+      "checked_evidence": [
+        "S-B04-006"
+      ],
+      "review_mode": "不採用の理由・残る根拠不足を既存台帳と照合。原資料をすべて再閲覧した意味ではない。",
+      "result": "保留を維持",
+      "limits": "生時系列の再解析は行っていない。観察された運動と検定の強さを分ける。"
+    },
+    {
+      "claim_id": "C-B04-012",
+      "manuscript_paragraphs": [],
+      "editorial_classification": "現段階では掲載を見送る",
+      "checked_evidence": [],
+      "review_mode": "不採用の理由・残る根拠不足を既存台帳と照合。原資料をすべて再閲覧した意味ではない。",
+      "result": "保留を維持",
+      "limits": "飼育親4雄10雌を実験母数としない。全結果表の有効nは未照合。"
+    },
+    {
+      "claim_id": "C-B04-013",
+      "manuscript_paragraphs": [
+        5
+      ],
+      "editorial_classification": "条件を付ければ執筆可能",
+      "checked_evidence": [
+        "S-B04-008"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "nと全条件は未確認。刺激速度を能力の最大値にしない。"
+    },
+    {
+      "claim_id": "C-B04-014",
+      "manuscript_paragraphs": [
+        6
+      ],
+      "editorial_classification": "条件を付ければ執筆可能",
+      "checked_evidence": [
+        "S-B04-001"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "4は種数であり個体数ではない。全4種の対応表・全方法は未取得。"
+    },
+    {
+      "claim_id": "C-B04-015",
+      "manuscript_paragraphs": [
+        6
+      ],
+      "editorial_classification": "条件を付ければ執筆可能",
+      "checked_evidence": [
+        "S-B04-001"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "吸収極大を視覚の波長下限や行動弁別の閾値へ変えない。"
+    },
+    {
+      "claim_id": "C-B04-016",
+      "manuscript_paragraphs": [
+        6
+      ],
+      "editorial_classification": "条件を付ければ執筆可能",
+      "checked_evidence": [
+        "S-B04-001"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "色覚モデルの存在から当該行動試験の実施を推定しない。"
+    },
+    {
+      "claim_id": "C-B04-017",
+      "manuscript_paragraphs": [],
+      "editorial_classification": "重要な根拠が不足しており、追加調査が必要",
+      "checked_evidence": [],
+      "review_mode": "不採用の理由・残る根拠不足を既存台帳と照合。原資料をすべて再閲覧した意味ではない。",
+      "result": "保留を維持",
+      "limits": "21集団の全個体で視細胞を測定したとはいえない。入力の生データは未確認。"
+    },
+    {
+      "claim_id": "C-B04-018",
+      "manuscript_paragraphs": [
+        7
+      ],
+      "editorial_classification": "条件を付ければ執筆可能",
+      "checked_evidence": [
+        "S-B04-009"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "Methods成熟12/幼体10、Fig.5各10、Table1全22/片眼8は比較単位が違う。確定閾値や種間順位にしない。"
+    },
+    {
+      "claim_id": "C-B04-019",
+      "manuscript_paragraphs": [
+        7
+      ],
+      "editorial_classification": "条件を付ければ執筆可能",
+      "checked_evidence": [
+        "S-B04-009"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "PND・不等号付き密度は著者の未丸め入力ではない。15%省略が真の計算手順だったとは推測しない。"
+    },
+    {
+      "claim_id": "C-B04-020",
+      "manuscript_paragraphs": [
+        7
+      ],
+      "editorial_classification": "条件を付ければ執筆可能",
+      "checked_evidence": [
+        "S-B04-009"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "幼体側の増加は有意でないと原著に記載。錯視という説明は未検証で、測定失敗の原因を確定しない。"
+    },
+    {
+      "claim_id": "C-B04-021",
+      "manuscript_paragraphs": [
+        3
+      ],
+      "editorial_classification": "根拠と条件を確認でき、執筆可能",
+      "checked_evidence": [
+        "S-B04-011"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "胚・他の解剖標本と全個体の重なりは未確定。各種1を種平均や全科へ一般化しない。"
+    },
+    {
+      "claim_id": "C-B04-022",
+      "manuscript_paragraphs": [
+        3
+      ],
+      "editorial_classification": "条件を付ければ執筆可能",
+      "checked_evidence": [
+        "S-B04-011"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "張力・弾性・生体内での神経の動きを実測したとはいわない。"
+    },
+    {
+      "claim_id": "C-B04-023",
+      "manuscript_paragraphs": [],
+      "editorial_classification": "重要な根拠が不足しており、追加調査が必要",
+      "checked_evidence": [
+        "S-B04-011"
+      ],
+      "review_mode": "不採用の理由・残る根拠不足を既存台帳と照合。原資料をすべて再閲覧した意味ではない。",
+      "result": "保留を維持",
+      "limits": "未丸め値・統計コードなし。Methodsの直線距離とResults検定文の脳長の分母差は未解決。元表の正規値を決めない。"
+    },
+    {
+      "claim_id": "C-B04-024",
+      "manuscript_paragraphs": [],
+      "editorial_classification": "現段階では掲載を見送る",
+      "checked_evidence": [],
+      "review_mode": "不採用の理由・残る根拠不足を既存台帳と照合。原資料をすべて再閲覧した意味ではない。",
+      "result": "保留を維持",
+      "limits": "数値・母数・解析の訂正と解釈しない。訂正後画像を全て比較したわけではない。"
+    },
+    {
+      "claim_id": "C-B04-025",
+      "manuscript_paragraphs": [],
+      "editorial_classification": "重要な根拠が不足しており、追加調査が必要",
+      "checked_evidence": [],
+      "review_mode": "不採用の理由・残る根拠不足を既存台帳と照合。原資料をすべて再閲覧した意味ではない。",
+      "result": "保留を維持",
+      "limits": "要旨12種4属に対し方法には曖昧同定を含む16名称とCT3名称。Appendixを読めず全標本数を確定しない。新しい聴覚閾値ではない。"
+    },
+    {
+      "claim_id": "C-B04-026",
+      "manuscript_paragraphs": [],
+      "editorial_classification": "重要な根拠が不足しており、追加調査が必要",
+      "checked_evidence": [],
+      "review_mode": "不採用の理由・残る根拠不足を既存台帳と照合。原資料をすべて再閲覧した意味ではない。",
+      "result": "保留を維持",
+      "limits": "聴覚能力の肯定・否定の直接根拠にはしない。"
+    },
+    {
+      "claim_id": "C-B04-027",
+      "manuscript_paragraphs": [],
+      "editorial_classification": "現段階では掲載を見送る",
+      "checked_evidence": [],
+      "review_mode": "不採用の理由・残る根拠不足を既存台帳と照合。原資料をすべて再閲覧した意味ではない。",
+      "result": "保留を維持",
+      "limits": "nは未確認。発信の記録から受信・意味の理解・通信機能を確定しない。"
+    },
+    {
+      "claim_id": "C-B04-028",
+      "manuscript_paragraphs": [
+        8
+      ],
+      "editorial_classification": "条件を付ければ執筆可能",
+      "checked_evidence": [
+        "S-B04-015"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "Table1は15個体、実験1成体5/幼体6、実験2成体7/幼体5。Resultsの成体8/5表記が未整合。無反応の周波数を可聴域外としない。"
+    },
+    {
+      "claim_id": "C-B04-029",
+      "manuscript_paragraphs": [],
+      "editorial_classification": "現段階では掲載を見送る",
+      "checked_evidence": [],
+      "review_mode": "不採用の理由・残る根拠不足を既存台帳と照合。原資料をすべて再閲覧した意味ではない。",
+      "result": "保留を維持",
+      "limits": "398は信号数。主に一部の雄に偏る。信号内容の解読や再生実験による受信機能の確定ではない。全本文未取得。"
+    },
+    {
+      "claim_id": "C-B04-030",
+      "manuscript_paragraphs": [],
+      "editorial_classification": "現段階では掲載を見送る",
+      "checked_evidence": [
+        "S-B04-015"
+      ],
+      "review_mode": "不採用の理由・残る根拠不足を既存台帳と照合。原資料をすべて再閲覧した意味ではない。",
+      "result": "保留を維持",
+      "limits": "全飼育履歴まで確定していない。同名だから全条件が同一とも推定しない。"
+    },
+    {
+      "claim_id": "C-B04-031",
+      "manuscript_paragraphs": [
+        9
+      ],
+      "editorial_classification": "根拠と条件を確認でき、執筆可能",
+      "checked_evidence": [
+        "S-B04-017"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "器官の観察は味の好み・弁別能力の行動試験ではない。別の組織化学用標本数を混ぜない。"
+    },
+    {
+      "claim_id": "C-B04-032",
+      "manuscript_paragraphs": [],
+      "editorial_classification": "現段階では掲載を見送る",
+      "checked_evidence": [],
+      "review_mode": "不採用の理由・残る根拠不足を既存台帳と照合。原資料をすべて再閲覧した意味ではない。",
+      "result": "保留を維持",
+      "limits": "37種はトカゲ全体の範囲。カメレオン個体数と原図の記号位置は未確定。"
+    },
+    {
+      "claim_id": "C-B04-033",
+      "manuscript_paragraphs": [],
+      "editorial_classification": "現段階では掲載を見送る",
+      "checked_evidence": [],
+      "review_mode": "不採用の理由・残る根拠不足を既存台帳と照合。原資料をすべて再閲覧した意味ではない。",
+      "result": "保留を維持",
+      "limits": "提示回数を個体数へ変えない。味・匂い・視覚の因果的な分離はできない。"
+    },
+    {
+      "claim_id": "C-B04-034",
+      "manuscript_paragraphs": [],
+      "editorial_classification": "重要な根拠が不足しており、追加調査が必要",
+      "checked_evidence": [],
+      "review_mode": "不採用の理由・残る根拠不足を既存台帳と照合。原資料をすべて再閲覧した意味ではない。",
+      "result": "保留を維持",
+      "limits": "n・全方法・査読論文が未確認。陰性結果を非視覚感覚の不存在としない。"
+    },
+    {
+      "claim_id": "C-B04-035",
+      "manuscript_paragraphs": [],
+      "editorial_classification": "重要な根拠が不足しており、追加調査が必要",
+      "checked_evidence": [],
+      "review_mode": "不採用の理由・残る根拠不足を既存台帳と照合。原資料をすべて再閲覧した意味ではない。",
+      "result": "保留を維持",
+      "limits": "査読論文でなく全手順が不明。触覚や風受容の経路は確定できない。"
+    },
+    {
+      "claim_id": "C-B04-036",
+      "manuscript_paragraphs": [
+        6
+      ],
+      "editorial_classification": "条件を付ければ執筆可能",
+      "checked_evidence": [
+        "S-B04-021"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "B03の全標本集計とU005/U018は本レビューで再検証済みとはしない。自然条件での受け手の利用を確定しない。"
+    },
+    {
+      "claim_id": "C-B04-037",
+      "manuscript_paragraphs": [],
+      "editorial_classification": "現段階では掲載を見送る",
+      "checked_evidence": [],
+      "review_mode": "不採用の理由・残る根拠不足を既存台帳と照合。原資料をすべて再閲覧した意味ではない。",
+      "result": "保留を維持",
+      "limits": "Bradypodion5種の比較。全種で蛍光機能なしという因果的結論へ広げない。有効n未確認。"
+    },
+    {
+      "claim_id": "C-B04-038",
+      "manuscript_paragraphs": [
+        8
+      ],
+      "editorial_classification": "条件を付ければ執筆可能",
+      "checked_evidence": [
+        "S-B04-015"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "枝を通る振動への反応から空気中の可聴域を定めない。"
+    },
+    {
+      "claim_id": "C-B04-039",
+      "manuscript_paragraphs": [
+        5
+      ],
+      "editorial_classification": "条件を付ければ執筆可能",
+      "checked_evidence": [
+        "S-B04-006"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "原著には意識体験を直接測定する実験はない。"
+    },
+    {
+      "claim_id": "C-B04-040",
+      "manuscript_paragraphs": [
+        9
+      ],
+      "editorial_classification": "条件を付ければ執筆可能",
+      "checked_evidence": [
+        "S-B04-006",
+        "S-B04-009",
+        "S-B04-015"
+      ],
+      "review_mode": "採用範囲を原資料・原稿・台帳で個別照合",
+      "result": "限定された叙述と対応",
+      "limits": "これは新しい実験結果ではない。未読部分や測定限界を解消したことにもならない。"
+    }
+  ],
+  "result": "4指摘を修正後再確認。9段落の叙述は明示した根拠の取得範囲に対応。原著全体・全補足・全30章・全150問の科学的照合は未完。",
+  "source_access_counts": {
+    "本文等の該当箇所": 5,
+    "一次要旨": 6
+  },
+  "scientific_completion": false
+}

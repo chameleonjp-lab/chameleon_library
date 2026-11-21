@@ -1,0 +1,56 @@
+{
+  "batch": "B19",
+  "base_commit": "f186882c4a9ae2c200139d076ee5ff72f647d937",
+  "edition_cutoff": "2026-11-20",
+  "work_branch": "research/B19-intake-20261121",
+  "owns_initial_questions": false,
+  "is_complete": false,
+  "phase": "前半一部受入・限定原稿の再照合済み",
+  "counts": {
+    "inventory_questions": 150,
+    "evidence_present_at_base": 50,
+    "without_batch_record_at_base": 100,
+    "claim_decisions": 40,
+    "claims_used_in_manuscript": 22,
+    "sources_reopened": 11,
+    "new_sources": 0,
+    "new_claims": 0,
+    "searches": 11,
+    "unresolved": 4,
+    "manuscript_paragraphs": 9,
+    "manuscript_body_characters": 2152
+  },
+  "manuscript_measurement": "見出しを除く本文9段落のUnicode文字数。空白と改行を除く。",
+  "chapter_status": {
+    "CH09": "9段落のみ条件付き受入・照合済み、章全体は未受入",
+    "other_chapters": "29章の個別受入・執筆は未実施"
+  },
+  "complete_chapters": 0,
+  "all_question_scientific_audit_complete": false,
+  "whole_manuscript_check_complete": false,
+  "human_peer_review": false,
+  "publication": {
+    "state": "Draft PR提出済み・未マージ（観測時点）",
+    "draft": true,
+    "merged": false,
+    "pr_number": 17,
+    "pr_url": "https://github.com/chameleonjp-lab/chameleon_library/pull/17",
+    "branch": "research/B19-intake-20261121",
+    "checked_at_utc": "2026-11-21T12:07:53Z",
+    "observation_record": "publication.json"
+  },
+  "next_ids": {
+    "L": "L-B19-012",
+    "U": "U-B19-005"
+  },
+  "fixed_classification": {
+    "species": 241,
+    "genera": 12,
+    "changed": false
+  },
+  "publication_before_submission": {
+    "state": "提出準備",
+    "draft": true,
+    "merged": false
+  }
+}

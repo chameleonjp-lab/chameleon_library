@@ -1,0 +1,47 @@
+{
+  "human_peer_review": false,
+  "scientific_completion": false,
+  "initial_files_verified": 9,
+  "initial_mismatches": 0,
+  "review_findings": 4,
+  "findings_addressed": 4,
+  "manuscript_paragraphs_rechecked": 9,
+  "manuscript_claims_rechecked": 22,
+  "decision_rows_checked": 40,
+  "question_inventory_checked": 150,
+  "all_question_original_source_audit": false,
+  "full_book_final_check": false,
+  "source_access_record": "reviews/independent-review.json",
+  "revised_manuscript_manifest": "drafts/v0.2-manifest.json",
+  "structural_check": {
+    "command": "python scripts/validate_research.py --json",
+    "checked_at_utc": "2026-11-21T12:05:34.381552+00:00",
+    "summary": {
+      "errors": 0,
+      "warnings": 22,
+      "information": 5,
+      "json_files": 275,
+      "outline_questions": 150,
+      "record_definitions": 908,
+      "taxon_index_records": 241,
+      "reference_occurrences": 5339,
+      "archive_reference_occurrences": 59,
+      "relative_links": 361
+    },
+    "new_issues": [
+      {
+        "severity": "warning",
+        "code": "historical_broken_relative_link",
+        "path": "research/batches/B19/drafts/v0.2-reviewed/CH09-references.md",
+        "message": "相対リンクの参照先がありません。",
+        "detail": {
+          "line": 73,
+          "target": "reviews/independent-review.json",
+          "historical_reason": "保存時点を固定した初稿・旧版。現行の根拠として新規採番しない。"
+        }
+      }
+    ],
+    "revised_frozen_files": 4,
+    "revised_mismatches": 0
+  }
+}
