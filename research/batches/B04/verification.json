@@ -1,0 +1,158 @@
+{
+  "checked_at": "2026-11-21",
+  "scope": "ID・参照・件数・初期読解時点の入力・算術・公開物の機械確認。現行ファイルの保護は共通validator/policyが担う。科学的な独立検証とは別。",
+  "checks": [
+    {
+      "name": "sources unique IDs",
+      "passed": true,
+      "detail": "25 records, 25 distinct IDs"
+    },
+    {
+      "name": "claims unique IDs",
+      "passed": true,
+      "detail": "40 records, 40 distinct IDs"
+    },
+    {
+      "name": "questions unique IDs",
+      "passed": true,
+      "detail": "5 records, 5 distinct IDs"
+    },
+    {
+      "name": "search-log unique IDs",
+      "passed": true,
+      "detail": "47 records, 47 distinct IDs"
+    },
+    {
+      "name": "unresolved unique IDs",
+      "passed": true,
+      "detail": "14 records, 14 distinct IDs"
+    },
+    {
+      "name": "figure-designs unique IDs",
+      "passed": true,
+      "detail": "6 records, 6 distinct IDs"
+    },
+    {
+      "name": "cross-record references",
+      "passed": true,
+      "detail": "383 referenced fields checked"
+    },
+    {
+      "name": "state counts",
+      "passed": true,
+      "detail": {
+        "sources": 25,
+        "claims": 40,
+        "important_claims": 40,
+        "questions": 5,
+        "search_records": 47,
+        "unresolved": 14,
+        "figures": 6
+      }
+    },
+    {
+      "name": "five questions remain limited",
+      "passed": true,
+      "detail": "調査全体の完了や回答ありへ変更しない。"
+    },
+    {
+      "name": "access and limitations explicit",
+      "passed": true,
+      "detail": {
+        "要旨": 10,
+        "一部": 5,
+        "全文の該当箇所": 9,
+        "書誌": 1
+      }
+    },
+    {
+      "name": "important claims carry scope and review state",
+      "passed": true,
+      "detail": "重要は確証の強さではない。独立検証の状態を別項目に記録。"
+    },
+    {
+      "name": "fixed taxonomy",
+      "passed": true,
+      "detail": {
+        "used": [
+          "T0003",
+          "T0007",
+          "T0015",
+          "T0017",
+          "T0020",
+          "T0046",
+          "T0103",
+          "T0104",
+          "T0199",
+          "T0218",
+          "T0224"
+        ],
+        "unknown": [],
+        "fixed_species": 241
+      }
+    },
+    {
+      "name": "read input snapshot matches base commit",
+      "passed": true,
+      "detail": {
+        "base_commit": "78bf621eb552798218d3da98fbc38748a27f6f5a",
+        "files_checked": 19,
+        "snapshot_mismatches": [],
+        "current_differences": [
+          {
+            "path": "docs/research/00-research-plan.md",
+            "base_commit_sha256": "d92391e495f279426e27071ce6dd8af9ac3a845387892e35da82723a7272df46",
+            "current_sha256": "12cf64cd9e89f642d93d18c78849be2bab9d4dc012952bf82633d46a59a66a5a"
+          },
+          {
+            "path": "docs/research/04-deep-research-prompts.md",
+            "base_commit_sha256": "c13786c3176613d87dffa6ab121cee0135c29ce9ad9e9cf023cddbda3f720621",
+            "current_sha256": "853d406824174573a7aeb3f0dede7ef8105e9dc1af0bc91a340543fa68b243b3"
+          },
+          {
+            "path": "research/batches/B03/08-handoff.md",
+            "base_commit_sha256": "a3141b5734f3c528138ce0a23af39e53c7b43a409242c0c957551db6ed7ce46c",
+            "current_sha256": "d02bf72eaf6df9d363b4831f606355c78cd7520dd72f74dd8041b3b2f3c7fefc"
+          }
+        ],
+        "current_file_protection": "scripts/validate_research.py and docs/research/validation-policy.json"
+      }
+    },
+    {
+      "name": "Collins audit arithmetic",
+      "passed": true,
+      "detail": "34=31+3; 10.94/5.78=1.89273356…（原著訂正・統計再解析ではない）"
+    },
+    {
+      "name": "no original article files in deliverable",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "frozen draft intact",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "local markdown links",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "passed": true,
+  "passed_count": 17,
+  "failed_count": 0,
+  "independent_review_status": "実施済み（読めた範囲と制限付き）",
+  "scientific_completion": false,
+  "limits": [
+    "未取得原著・未解決の矛盾は残る",
+    "原データを用いた統計再現はしていない"
+  ],
+  "github_validation_at_first_submission": {
+    "head_sha": "634dd3d7d37152ad803347e5bf0f3654a6cb63c0",
+    "run_id": 44893391758,
+    "url": "https://github.com/chameleonjp-lab/chameleon_library/actions/runs/44893391758",
+    "conclusion": "success",
+    "scope": "初回提出commitの自動検査。今後のcommitは各runで確認する。"
+  }
+}

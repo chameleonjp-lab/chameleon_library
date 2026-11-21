@@ -1,0 +1,115 @@
+{
+  "checked_at": "2026-11-21",
+  "purpose": "原表の再配布ではなく、集計と不一致を説明する自作の監査要約。統計解析の再現ではない。",
+  "ketter_katz_2015": {
+    "source": "S-B04-006",
+    "locators": [
+      "Methods",
+      "Supplementary TableS1",
+      "Supplementary TableS4"
+    ],
+    "unique_individuals": 13,
+    "single_trials_sum": 171,
+    "diverging_trials_sum": 63,
+    "supplement_analysis_entry_sums": {
+      "single": 11,
+      "diverging": 28
+    },
+    "main_analysis_reported": {
+      "individuals": 7,
+      "diverging_trials": 23
+    },
+    "unresolved": "U-B04-004",
+    "recount_method": "TableS1の各列を画像と突合し、縦に加算。13個体の原行データはrepoに転載しない。"
+  },
+  "collins_2025": {
+    "source": "S-B04-011",
+    "correction": "S-B04-012",
+    "table_species_rows": 34,
+    "non_chameleon_rows": 31,
+    "chameleon_rows": 3,
+    "main_results_species": 34,
+    "main_methods_datasets": 31,
+    "ratio_example": {
+      "taxon": "T0103",
+      "specimen": "UF-herp-191369",
+      "side": "left",
+      "calculation": "10.94 / 5.78",
+      "value": 1.8927335640138407,
+      "main_reported": 1.89,
+      "supplement_ratio_cell": 1.84,
+      "supplement_average_cell": 1.76
+    },
+    "statistic_conflict": "Methodsは経路長/直線距離、Resultsの検定文はoptic nerve to brain length ratioと記す。補足は別にRelative length欄も持つ。",
+    "unresolved": "U-B04-007",
+    "rights_note": "原補足DOCX・全34行の数表は転載しない。",
+    "prior_audit": "B02 data/optic-data-audit.jsonに同じ補足SHA・行数・比不一致が既出。本ファイルは再確認の要約。"
+  },
+  "denny_2023": {
+    "sources": [
+      "S-B04-015",
+      "S-B04-016"
+    ],
+    "part_i_total_individuals_in_table": 15,
+    "part_i_experiment1_table_subscripts": {
+      "adult": 5,
+      "juvenile": 6
+    },
+    "part_i_experiment2_table_subscripts": {
+      "adult": 7,
+      "juvenile": 5
+    },
+    "adult_N_disagreement": {
+      "results": 8,
+      "figure_and_table": 5
+    },
+    "part_ii_individuals": 11,
+    "part_ii_trials": 82,
+    "part_ii_vibrations": 398,
+    "unresolved": "U-B04-010",
+    "limits": "部分本文の範囲での監査。実験別の有効n/試行を確定したものではない。"
+  },
+  "lev_ari_2017": {
+    "source": "S-B04-009",
+    "claim": "C-B04-019",
+    "locator": "pp.149–150 Visual Acuity",
+    "formula": "(2*pi*PND/360)*1.15*sqrt(D)/2",
+    "author_reported": {
+      "mature": 7.4,
+      "juvenile": 2.5,
+      "unit": "cycles/degree"
+    },
+    "independent_calculations": [
+      {
+        "stage": "mature",
+        "pnd_mm": 6.5,
+        "density_reference_per_mm2": 13000,
+        "without_15_percent": 6.467439945949435,
+        "with_15_percent": 7.437555937841848
+      },
+      {
+        "stage": "juvenile",
+        "pnd_mm": 2.5,
+        "density_reference_per_mm2": 13000,
+        "without_15_percent": 2.4874769022882437,
+        "with_15_percent": 2.8605984376314804
+      },
+      {
+        "stage": "mature",
+        "pnd_mm": 6.5,
+        "density_reference_per_mm2": 11000,
+        "without_15_percent": 5.949179478000996,
+        "with_15_percent": 6.841556399701145
+      },
+      {
+        "stage": "juvenile",
+        "pnd_mm": 2.5,
+        "density_reference_per_mm2": 11000,
+        "without_15_percent": 2.288145953077306,
+        "with_15_percent": 2.631367846038902
+      }
+    ],
+    "limits": "PNDは公表丸め値。密度は原著で >13000 / >11000 と記される参照値を代入した検算で、著者の未丸め入力を再現していない。未補正値への近さから実際の処理を推測しない。原値は変更しない。",
+    "unresolved": "U-B04-006"
+  }
+}

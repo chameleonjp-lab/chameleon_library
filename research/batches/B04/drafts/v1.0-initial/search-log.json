@@ -1,0 +1,935 @@
+[
+  {
+    "id": "L-B04-001",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-01",
+      "Q09-02",
+      "Q09-03",
+      "Q09-04",
+      "Q09-05"
+    ],
+    "purpose": "先行研究と固定分類の引継ぎ",
+    "platform": "ローカルrepo",
+    "queries": [],
+    "urls": [
+      "docs/research/00-research-plan.md",
+      "docs/research/01-book-outline.md",
+      "docs/research/02-research-batches.md",
+      "docs/research/03-evidence-templates.md",
+      "docs/research/04-deep-research-prompts.md",
+      "research/batches/B00/species-index.json",
+      "research/batches/B03/08-handoff.md",
+      "research/batches/B03/unresolved.json",
+      "research/batches/B02/followups/2026-11-21/07-next-roadmap.md"
+    ],
+    "sources": [],
+    "result": "固定241種、Q09-01〜05、B02 U043とB03 UV/蛍光課題を確認。",
+    "next": "先行IDをsource crosswalkへ。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-002",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-03"
+    ],
+    "purpose": "Bowmaker一次要旨・書誌",
+    "platform": "Web検索→出版社/PubMed",
+    "queries": [],
+    "urls": [
+      "https://link.springer.com/article/10.1007/s00359-005-0014-4",
+      "https://pubmed.ncbi.nlm.nih.gov/16025336/"
+    ],
+    "sources": [
+      "S-B04-001"
+    ],
+    "result": "要旨を取得。4種・視物質吸収の証拠に限定。",
+    "next": "本文の種別表とn。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-003",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-03"
+    ],
+    "purpose": "Bowmaker公開版の探索",
+    "platform": "OpenAlex公開API→大学リポジトリ",
+    "queries": [],
+    "urls": [
+      "https://api.openalex.org/works/https://doi.org/10.1007/s00359-005-0014-4",
+      "https://discovery.ucl.ac.uk/id/eprint/37673/"
+    ],
+    "sources": [
+      "S-B04-001"
+    ],
+    "result": "OpenAlexでUCL候補を得た。UCLは取得不可/404、出版社は要旨。",
+    "next": "著者公開版・別の機関所在。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-004",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-03"
+    ],
+    "purpose": "Bowmakerの他の公開経路",
+    "platform": "Web検索/ResearchGate",
+    "queries": [],
+    "urls": [
+      "https://www.researchgate.net/publication/7720156_The_cone_photoreceptors_and_visual_pigments_of_chameleons"
+    ],
+    "sources": [
+      "S-B04-001"
+    ],
+    "result": "Request full-textの表示。メールや依頼送信は行わず本文未取得。",
+    "next": "公開される版を待つ。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-005",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-03"
+    ],
+    "purpose": "Bowmaker訂正の探索",
+    "platform": "Web検索system2",
+    "queries": [
+      "\"10.1007/s00359-005-0014-4\" correction erratum retraction"
+    ],
+    "urls": [
+      "https://link.springer.com/article/10.1007/s00359-005-0014-4"
+    ],
+    "sources": [
+      "S-B04-001"
+    ],
+    "result": "今回の結果では明確な訂正文を同定せず。不存在の証明ではない。",
+    "next": "本文取得時に出版社の更新履歴も確認。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-006",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-01",
+      "Q09-03"
+    ],
+    "purpose": "Harkness原著",
+    "platform": "Web検索→Nature/PubMed",
+    "queries": [],
+    "urls": [
+      "https://www.nature.com/articles/267346a0",
+      "https://pubmed.ncbi.nlm.nih.gov/865631/"
+    ],
+    "sources": [
+      "S-B04-002"
+    ],
+    "result": "Nature要旨、PubMed書誌。PDFは認証へ遷移し取得できず。",
+    "next": "合法公開版・Oxford学位論文。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-007",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-03"
+    ],
+    "purpose": "Harknessリポジトリ候補",
+    "platform": "Web検索→所蔵先",
+    "queries": [],
+    "urls": [
+      "https://hdl.handle.net/2027.42/62797"
+    ],
+    "sources": [
+      "S-B04-002"
+    ],
+    "result": "隣接論文と冒頭断片を含む候補。全原著として取得できず。",
+    "next": "題名で照合してから全文扱いにする。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-008",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-01"
+    ],
+    "purpose": "Ott1995光学",
+    "platform": "出版社/PubMed/OpenAlex",
+    "queries": [],
+    "urls": [
+      "https://www.nature.com/articles/373692a0",
+      "https://pubmed.ncbi.nlm.nih.gov/7854450/"
+    ],
+    "sources": [
+      "S-B04-003"
+    ],
+    "result": "一次要旨を確認。直接PDF要求はHTML応答または認証。",
+    "next": "本文全体。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-009",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-01"
+    ],
+    "purpose": "Ott1995末尾画像",
+    "platform": "Web検索→大学の公開PDF",
+    "queries": [],
+    "urls": [
+      "https://vision.psychol.cam.ac.uk/jdmollon/papers/WebsterMollon1995.pdf"
+    ],
+    "sources": [
+      "S-B04-003"
+    ],
+    "result": "別論文PDFのp.1が原誌p.694。画像で原著末尾を確認、全3頁とはしない。",
+    "next": "原誌692–693頁。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-010",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-01",
+      "Q09-03"
+    ],
+    "purpose": "Ott1998の一次要旨",
+    "platform": "出版社",
+    "queries": [],
+    "urls": [
+      "https://link.springer.com/article/10.1007/s003590050182"
+    ],
+    "sources": [
+      "S-B04-004"
+    ],
+    "result": "種名2つと捕食時の焦点・眼位の記述を確認。",
+    "next": "本文と個体別方法。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-011",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-01"
+    ],
+    "purpose": "Ott1998本文候補の不一致",
+    "platform": "Web検索→Academia",
+    "queries": [],
+    "urls": [
+      "https://doi.org/10.1007/s003590050182"
+    ],
+    "sources": [
+      "S-B04-004"
+    ],
+    "result": "検索候補のリンク先本文が無関係の内容。本文として採用せず。",
+    "next": "出版社/著者公開版。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-012",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-02"
+    ],
+    "purpose": "Ott2001の一次要旨とPDF候補",
+    "platform": "出版社/PubMed/CiteSeer",
+    "queries": [],
+    "urls": [
+      "https://link.springer.com/article/10.1007/s002210100774",
+      "https://pubmed.ncbi.nlm.nih.gov/11497059/",
+      "https://citeseerx.ist.psu.edu/document?doi=a69cdd3b66b4611ad3b99519a401945a6c8a19c8&repid=rep1&type=pdf"
+    ],
+    "sources": [
+      "S-B04-005"
+    ],
+    "result": "一次要旨は取得。CiteSeerは403。",
+    "next": "種・個体・解析法を全文で確認。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-013",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-02",
+      "Q09-05"
+    ],
+    "purpose": "2015追跡原著",
+    "platform": "出版社HTML",
+    "queries": [],
+    "urls": [
+      "https://journals.biologists.com/jeb/article/218/13/2097/13789/Eye-movements-in-chameleons-are-not-truly"
+    ],
+    "sources": [
+      "S-B04-006"
+    ],
+    "result": "本文Results/Discussion/Methodsを確認。初期の誤った記事番号URLは捨て、13789で本文同定。",
+    "next": "補足を照合。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-014",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-05"
+    ],
+    "purpose": "2015補足の原表確認",
+    "platform": "出版社PDF・画像",
+    "queries": [],
+    "urls": [
+      "https://journals.biologists.com/jeb/article-supplement/13789/pdf/jeb113084supp/"
+    ],
+    "sources": [
+      "S-B04-006"
+    ],
+    "result": "12頁補足を取得。p.1 TableS1とp.4 TableS4を画像照合。個体/試行数の相違を未解決化。",
+    "next": "解析用行と本文の選別基準を照合。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-015",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-02"
+    ],
+    "purpose": "2012脅威課題",
+    "platform": "PubMed/出版社/著者公開ページ",
+    "queries": [],
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/22460630/",
+      "https://www.academia.edu/83928594/Threat_perception_in_the_chameleon_Chamaeleo_chameleon_evidence_for_lateralized_eye_use"
+    ],
+    "sources": [
+      "S-B04-007"
+    ],
+    "result": "要旨と抽出本文の方法を確認。段組混在に注意。",
+    "next": "条件ごとの原表画像とn。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-016",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-02"
+    ],
+    "purpose": "2016脅威回避課題",
+    "platform": "出版社",
+    "queries": [],
+    "urls": [
+      "https://link.springer.com/article/10.1007/s00359-016-1106-z"
+    ],
+    "sources": [
+      "S-B04-008"
+    ],
+    "result": "要旨確認。正DOI末尾は1106-z。誤った1105候補は採用せず。",
+    "next": "全文とn。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-017",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-03",
+      "Q09-05"
+    ],
+    "purpose": "2017解像度課題",
+    "platform": "出版社PDF→ローカル抽出",
+    "queries": [],
+    "urls": [
+      "https://ecronicon.net/assets/ecop/pdf/ECOP-06-00181.pdf"
+    ],
+    "sources": [
+      "S-B04-009"
+    ],
+    "result": "10頁PDFを取得。Methods/Results/Discussion、Fig5画像と数値を確認。",
+    "next": "原時系列と反応再増加の説明。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-018",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-01"
+    ],
+    "purpose": "三次元眼位置と視野の区別",
+    "platform": "PubMed/出版社/機関リポジトリ",
+    "queries": [],
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/11448716/",
+      "https://repub.eur.nl/pub/66756/",
+      "https://www.sciencedirect.com/science/article/pii/S0042698901001110"
+    ],
+    "sources": [
+      "S-B04-010"
+    ],
+    "result": "要旨と書誌。種名は後続引用から独立確認としない。",
+    "next": "原著全文、視野測定の原著。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-019",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-01"
+    ],
+    "purpose": "日本語の視野検索",
+    "platform": "Web検索",
+    "queries": [
+      "カメレオン 視野 眼 論文"
+    ],
+    "urls": [],
+    "sources": [],
+    "result": "動物園の概数、人の仮想体験の研究などを検討。動物の視野の一次測定として採用せず。",
+    "next": "英語の視野/眼位原著に戻る。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-020",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-01",
+      "Q09-05"
+    ],
+    "purpose": "Collins本文",
+    "platform": "出版社/Europe PMC",
+    "queries": [],
+    "urls": [
+      "https://www.nature.com/articles/s41598-025-20357-3",
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12603110/fullTextXML"
+    ],
+    "sources": [
+      "S-B04-011"
+    ],
+    "result": "本文HTML/XML取得。Methods、Results、Discussionを照合。",
+    "next": "補足表を取得。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-021",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-05"
+    ],
+    "purpose": "Collins訂正",
+    "platform": "出版社/Europe PMC",
+    "queries": [],
+    "urls": [
+      "https://www.nature.com/articles/s41598-026-37237-z",
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12848111/fullTextXML"
+    ],
+    "sources": [
+      "S-B04-012"
+    ],
+    "result": "訂正本文を取得。HTMLFig4のみと確認。",
+    "next": "比や標本数の訂正と混ぜない。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-022",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-05"
+    ],
+    "purpose": "Collins補足の取得・計算",
+    "platform": "出版社静的ファイル→ZIP/XML抽出",
+    "queries": [],
+    "urls": [
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-025-20357-3/MediaObjects/41598_2025_20357_MOESM1_ESM.docx"
+    ],
+    "sources": [
+      "S-B04-011"
+    ],
+    "result": "58,615,634byteのDOCX取得。34種行、比の欄、旧綴り、標本番号を確認。C.calyptratus左比を再計算。",
+    "next": "U-B02-043へ新証拠を返す。原データをrepoに同梱しない。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-023",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-04"
+    ],
+    "purpose": "中耳の構造比較",
+    "platform": "出版社Wiley",
+    "queries": [],
+    "urls": [
+      "https://anatomypubs.onlinelibrary.wiley.com/doi/10.1002/ar.24879"
+    ],
+    "sources": [
+      "S-B04-013"
+    ],
+    "result": "本文該当節は取得。Appendix1と3は403。",
+    "next": "標本ごとの一覧、古い生理論文。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-024",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-04"
+    ],
+    "purpose": "Barnett1999",
+    "platform": "JSTOR/著者の大学業績一覧",
+    "queries": [],
+    "urls": [
+      "https://www.jstor.org/pss/1447408",
+      "https://cocroftr.mufaculty.umsystem.edu/publications"
+    ],
+    "sources": [
+      "S-B04-014"
+    ],
+    "result": "要旨・書誌を確認。業績一覧から全文リンクを得られず。",
+    "next": "原著4頁を探す。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-025",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-04",
+      "Q09-05"
+    ],
+    "purpose": "Denny2023 PartI",
+    "platform": "Oxford出版社と公開表",
+    "queries": [],
+    "urls": [
+      "https://academic.oup.com/icb/article/63/2/484/7208014",
+      "https://academic.oup.com/view-large/414935914"
+    ],
+    "sources": [
+      "S-B04-015"
+    ],
+    "result": "本文連続取得は認証・403で失敗。一次検索索引の方法/結果とTable1は取得。成体N不一致を記録。",
+    "next": "本文全体と補足。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-026",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-04",
+      "Q09-05"
+    ],
+    "purpose": "Denny2023 PartII",
+    "platform": "Oxford出版社PDF・一次索引",
+    "queries": [],
+    "urls": [
+      "https://academic.oup.com/icb/article/63/2/498/7208015",
+      "https://academic.oup.com/icb/article-pdf/63/2/498/51232966/icad084.pdf"
+    ],
+    "sources": [
+      "S-B04-016"
+    ],
+    "result": "PDF初部と一次索引の本文箇所を確認。11個体・82試行・398振動を分ける。",
+    "next": "PartIとの個体対応と全条件表。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-027",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-04"
+    ],
+    "purpose": "日本語の非視覚感覚検索",
+    "platform": "Web検索",
+    "queries": [
+      "カメレオン 振動 味覚 研究"
+    ],
+    "urls": [],
+    "sources": [],
+    "result": "一般解説を起点に一次研究を追跡。一般解説を個体数や機序の根拠にはしない。",
+    "next": "英語の原著題名と旧学名で追う。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-028",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-04"
+    ],
+    "purpose": "Herrel2001の原著",
+    "platform": "大学保存PDF/PubMed",
+    "queries": [],
+    "urls": [
+      "https://in.nau.edu/wp-content/uploads/sites/44/2018/08/Herrel-et-al.-2001a-ek.pdf",
+      "https://pubmed.ncbi.nlm.nih.gov/11466743/"
+    ],
+    "sources": [
+      "S-B04-017"
+    ],
+    "result": "原PDFを取得、方法と舌表面結果を確認。電子顕微鏡の1個体と別の方法の個体を分離。",
+    "next": "引用されたSchwenk1985とLarsen1992へ。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-029",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-04"
+    ],
+    "purpose": "Herrel2001のDOI照合",
+    "platform": "Web検索system2",
+    "queries": [
+      "\"Morphology and Histochemistry of the Hyolingual Apparatus\" DOI"
+    ],
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/11466743/"
+    ],
+    "sources": [
+      "S-B04-017"
+    ],
+    "result": "10.1002/jmor.1047を一次書誌で確認。推測した番号は使用しない。",
+    "next": "書誌と本文の同一性を維持。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-030",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-04"
+    ],
+    "purpose": "Larsen1992の原著探索",
+    "platform": "Web検索→公開転記",
+    "queries": [
+      "\"Larsen\" \"chameleon\" \"1992\" \"butterflies\" pdf",
+      "site.troplep.org Larsen 1992 101 104 chameleon"
+    ],
+    "urls": [
+      "https://abdb-africa.org/library/bibliography/2177.pdf"
+    ],
+    "sources": [
+      "S-B04-018"
+    ],
+    "result": "転記の冒頭と表・後半索引を確認。再取得403。原誌4頁の画像未確認。",
+    "next": "原誌の公開所蔵先。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-031",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-04"
+    ],
+    "purpose": "Larsen1992の味と視覚の区別",
+    "platform": "Web検索system1",
+    "queries": [
+      "\"A chameleon as predator\" \"powder\" OR \"taste\" OR \"wings\""
+    ],
+    "urls": [
+      "https://abdb-africa.org/library/bibliography/2177.pdf"
+    ],
+    "sources": [
+      "S-B04-018"
+    ],
+    "result": "明るさ・翅の見え方、捕獲後放出、後日の拒否の記述を確認。感覚の切り分けは保留。",
+    "next": "全手続を原誌で確認。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-032",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-04"
+    ],
+    "purpose": "Wever1968原著の入口",
+    "platform": "PubMed/出版社",
+    "queries": [],
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/5749141/",
+      "https://onlinelibrary.wiley.com/doi/pdf/10.1002/jez.1401680403"
+    ],
+    "sources": [
+      "S-B04-019"
+    ],
+    "result": "書誌のみ確認。具体的な聴覚閾値は引用しない。",
+    "next": "1969原著も種名・刺激経路を区別して追う。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-033",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-03"
+    ],
+    "purpose": "色対比モデルの入力を確認",
+    "platform": "著者公開PDF",
+    "queries": [],
+    "urls": [
+      "https://devistuartfox.com/wp-content/uploads/2013/06/stuart-fox-moussalli-whiting-2007-am-nat_natural-selection-on-social-signals.pdf"
+    ],
+    "sources": [
+      "S-B04-020"
+    ],
+    "result": "p.920と謝辞でB.pumilumの未公表データを確認。",
+    "next": "Bowmaker本文と混ぜず、行動弁別課題を探す。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-034",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-03"
+    ],
+    "purpose": "蛍光原著の再確認",
+    "platform": "Web検索/出版社/PubMed/PMC",
+    "queries": [
+      "\"Widespread bone-based fluorescence in chameleons\" original"
+    ],
+    "urls": [
+      "https://www.nature.com/articles/s41598-017-19070-7",
+      "https://pubmed.ncbi.nlm.nih.gov/29335580/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5768862/"
+    ],
+    "sources": [
+      "S-B04-021"
+    ],
+    "result": "一次要旨は確認。Nature認証遷移、PMC表示確認画面により本文再取得は未了。",
+    "next": "B03未解決を維持し、本文/補足再照合は別作業。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-035",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-03"
+    ],
+    "purpose": "2025蛍光形態比較",
+    "platform": "Web検索→出版社",
+    "queries": [
+      "\"Barends\" \"chameleon\" fluorescence 2025 70032"
+    ],
+    "urls": [
+      "https://zslpublications.onlinelibrary.wiley.com/doi/10.1111/jzo.70032"
+    ],
+    "sources": [
+      "S-B04-022"
+    ],
+    "result": "要旨、補足の説明、データ所在を確認。全データを読了としない。",
+    "next": "本文・Figshare・補足の公開取得。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-036",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-04"
+    ],
+    "purpose": "Schwenk1985の一次本文",
+    "platform": "著者名義公開ページ",
+    "queries": [],
+    "urls": [
+      "https://www.academia.edu/322075/Occurrence_Distribution_and_Functional_Significance_of_Taste_Buds_In_Lizards"
+    ],
+    "sources": [
+      "S-B04-023"
+    ],
+    "result": "抽出本文Methods/Results、Fig2D説明を確認。幼体C.jacksoniと味蕾。表の記号位置は壊れるため転写しない。",
+    "next": "原誌画像と標本一覧。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-037",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-04"
+    ],
+    "purpose": "嗅覚と触覚の探索",
+    "platform": "Web検索system2",
+    "queries": [
+      "\"chameleon\" olfaction taste touch \"experiment\"",
+      "\"chameleon\" \"olfactory\" experiment odor discrimination",
+      "\"chameleon\" \"tactile\" sensory receptors experiment"
+    ],
+    "urls": [],
+    "sources": [],
+    "result": "魚のchameleon cichlid、人のchameleon effect、人工皮膚を除外。2014大学要旨と2017研究室紹介を発見。",
+    "next": "学術原著・学位論文へ追跡。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-038",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-04"
+    ],
+    "purpose": "2014非視覚餌刺激の要旨",
+    "platform": "大学公式PDF",
+    "queries": [],
+    "urls": [
+      "https://www.geneseo.edu/sites/default/files/sites/oip/2014%20GREAT%20Day%20Program.pdf"
+    ],
+    "sources": [
+      "S-B04-024"
+    ],
+    "result": "poster13全文確認。統計差なし、個体数不明。原著として能力確証にしない。",
+    "next": "Clark/Cheung/Smith/Holtzmanの後続原著を探す。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-039",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-04"
+    ],
+    "purpose": "2017風/視覚刺激の研究紹介",
+    "platform": "研究室・研究者ページ",
+    "queries": [
+      "\"Cryptic walking\" \"chameleons\" 2017"
+    ],
+    "urls": [
+      "https://www.abg.eriophora.com.au/2017/08/15/cryptic-walking-of-chameleons/",
+      "https://www.angelasimms.com.au/research.html",
+      "https://www.angelasimms.com.au/publications.html"
+    ],
+    "sources": [
+      "S-B04-025"
+    ],
+    "result": "雌1個体の記述を確認。Publicationsを確認したが該当原著を同定できず、再アクセス502。",
+    "next": "原著・学位資料を追跡。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-040",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-04"
+    ],
+    "purpose": "Smithsonian検索候補の対象を確認",
+    "platform": "所蔵PDF",
+    "queries": [],
+    "urls": [
+      "https://repository.si.edu/server/api/core/bitstreams/901ef084-7367-4d35-9377-ae7646d2e3ad/content"
+    ],
+    "sources": [],
+    "result": "ミミズ抽出物の嗅覚試験はhellbenderの節だった。カメレオンは別の視覚観察節。カメレオン嗅覚証拠から除外。",
+    "next": "検索抜粋の隣接節混入を避ける。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-041",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-01",
+      "Q09-02",
+      "Q09-04"
+    ],
+    "purpose": "主要原著の訂正探索",
+    "platform": "Web検索system2",
+    "queries": [
+      "\"Chameleons use accommodation cues to judge distance\" correction",
+      "\"Chameleons have independent eye movements\" correction",
+      "\"Independent origins\" \"atympanic\" correction",
+      "\"A negatively powered lens in the chameleon\" correction"
+    ],
+    "urls": [],
+    "sources": [
+      "S-B04-002",
+      "S-B04-003",
+      "S-B04-005",
+      "S-B04-013"
+    ],
+    "result": "今回の結果で明確な訂正文を同定せず。検索は網羅的ではない。",
+    "next": "取得版ごとに更新履歴を再確認。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-042",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-05"
+    ],
+    "purpose": "2015/2023の訂正探索",
+    "platform": "Web検索system1",
+    "queries": [
+      "\"10.1242/jeb.113084\" correction retraction",
+      "\"10.1093/icb/icad085\" correction erratum"
+    ],
+    "urls": [],
+    "sources": [
+      "S-B04-006",
+      "S-B04-015"
+    ],
+    "result": "訂正を同定せず。原著内の不一致は解消済みにしない。",
+    "next": "公開データ・出版社履歴。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-043",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-02"
+    ],
+    "purpose": "新しい眼追跡研究の対象確認",
+    "platform": "Web検索/PLOS索引",
+    "queries": [],
+    "urls": [
+      "https://doi.org/10.1371/journal.pbio.3004066"
+    ],
+    "sources": [],
+    "result": "新規装置の実験対象はPogona vitticeps等。カメレオンを引用するだけの結果を新しいカメレオン実験として採用せず。",
+    "next": "他群との方法比較の候補としてのみ保存。",
+    "cutoff": "2026-11-20"
+  },
+  {
+    "id": "L-B04-044",
+    "date": "2026-11-21",
+    "owner": "B04",
+    "questions": [
+      "Q09-04"
+    ],
+    "purpose": "総説から古い原著を追う",
+    "platform": "著者公開章・出版社検索",
+    "queries": [],
+    "urls": [
+      "https://www.anthonyherrel.fr/publications/Herrel%202013%20Physiology%20-%20Chameleon%20Book.pdf",
+      "https://www.sciencedirect.com/science/article/pii/S108495211930240X"
+    ],
+    "sources": [],
+    "result": "Herrelの感覚概説を原著探索の起点に使用。本文再取得timeout、視覚総説は403。総説を独立実験に数えず。",
+    "next": "Wever/Schwenk/Harknessへ接続。",
+    "cutoff": "2026-11-20"
+  }
+]

@@ -1,0 +1,213 @@
+{
+  "project": "カメレオンライブラリー",
+  "batch": "B00",
+  "followup": "2026-11-21-senses",
+  "owner_batch": "B04",
+  "date": "2026-11-21",
+  "edition_cutoff": {
+    "date": "2026-11-20",
+    "status": "仮"
+  },
+  "base_commit": "78bf621eb552798218d3da98fbc38748a27f6f5a",
+  "version": "v0.1-initial",
+  "new_sources": [],
+  "new_claims": [],
+  "additional_readings": [
+    {
+      "source_ids": [
+        "S-B00-016",
+        "S-B04-006"
+      ],
+      "doi": "10.1242/jeb.113084",
+      "prior_scope": "B00は本文該当節、13個体、実験参加群を確認済み。",
+      "added_scope": "出版社補足Table S1/S4を画像照合。S1の試行集計、解析欄の対応不一致、本文の反復依存無視を確認。",
+      "access": "本文の該当箇所＋補足の該当表",
+      "claim_refs": [
+        "C-B04-008",
+        "C-B04-009",
+        "C-B04-010",
+        "C-B04-011",
+        "C-B04-039"
+      ],
+      "unresolved_refs": [
+        "U-B04-004"
+      ],
+      "is_new_progress_for_b00_issue": true,
+      "limits": "全補足・動画・生時系列の再解析なし。解析Nの対応は未確定。"
+    },
+    {
+      "source_ids": [
+        "S-B04-009"
+      ],
+      "doi": null,
+      "prior_scope": "B00 U012の後続研究確認として未記録だった読解。",
+      "added_scope": "2017縞反応研究のMethods/Results/Discussion、Fig5を確認。行動評価と形態計算、反応再増加の問題を区別。",
+      "access": "本文の該当箇所",
+      "claim_refs": [
+        "C-B04-018",
+        "C-B04-019",
+        "C-B04-020"
+      ],
+      "unresolved_refs": [
+        "U-B04-006"
+      ],
+      "is_new_progress_for_b00_issue": true,
+      "limits": "確定視力や種間順位にしない。別研究室の独立再現は未確認。"
+    },
+    {
+      "source_ids": [
+        "S-B04-015",
+        "S-B04-016"
+      ],
+      "doi": [
+        "10.1093/icb/icad085",
+        "10.1093/icb/icad084"
+      ],
+      "prior_scope": "B00 U012の感覚後続研究として未記録だった読解。",
+      "added_scope": "2023振動研究PartIの一次索引本文/直接Table1、PartIIのPDF冒頭/一次索引本文。反応と社会場面、個体と試行と信号を区別。",
+      "access": "一部。連続した本文全体・全補足は未取得。",
+      "claim_refs": [
+        "C-B04-028",
+        "C-B04-029",
+        "C-B04-030",
+        "C-B04-038"
+      ],
+      "unresolved_refs": [
+        "U-B04-010",
+        "U-B04-011"
+      ],
+      "is_new_progress_for_b00_issue": true,
+      "limits": "可聴域・信号内容の確定にしない。同系列のPartI/IIを独立追試に足さない。"
+    },
+    {
+      "source_ids": [
+        "S-B00-022",
+        "S-B00-023",
+        "S-B02-062",
+        "S-B02-063",
+        "S-B02-071",
+        "S-B04-011",
+        "S-B04-012"
+      ],
+      "doi": [
+        "10.1038/s41598-025-20357-3",
+        "10.1038/s41598-026-37237-z"
+      ],
+      "prior_scope": "B00原著カードは書誌のみだが、B02本体は本文と同一SHA補足および不一致を確認済み。訂正文も既読。",
+      "added_scope": "B04は本文・同じ補足・訂正を再確認し、既存B02へ対応した。",
+      "access": "本文と補足の該当箇所、訂正全文",
+      "claim_refs": [
+        "C-B04-021",
+        "C-B04-022",
+        "C-B04-023",
+        "C-B04-024"
+      ],
+      "unresolved_refs": [
+        "U-B02-043",
+        "U-B04-007",
+        "U-B04-008"
+      ],
+      "is_new_progress_for_b00_issue": false,
+      "limits": "既知の表不一致を新規解消にしない。訂正は2015行動原著の訂正ではない。"
+    }
+  ],
+  "issue_updates": [
+    {
+      "issue_id": "U-B00-012",
+      "question_id": "Q01-02",
+      "status": "継続（追加読解の範囲で部分前進）",
+      "closed": false,
+      "question_status_before": "確認待ち",
+      "question_status_after": "確認待ち",
+      "progress": "2015補足の一部と後続感覚研究を実際に確認し、取得範囲と数の不一致をB04へ記録。",
+      "not_new_progress": "Collins2025本文・補足の問題はB02で既出であり再確認のみ。",
+      "remaining": [
+        "2015本文と補足の解析対象数の対応",
+        "眼位と視野と知覚の区別を保った種別直接測定",
+        "未取得原著の全方法と個体/試行",
+        "2017反応再増加、2023母数・同系列性の照合",
+        "独立研究・種間差・自然条件での再現"
+      ],
+      "claim_refs": [
+        "C-B04-010",
+        "C-B04-011",
+        "C-B04-018",
+        "C-B04-020",
+        "C-B04-028",
+        "C-B04-030",
+        "C-B04-039"
+      ],
+      "handoff": [
+        "B04",
+        "B19前半"
+      ]
+    }
+  ],
+  "search_records": [
+    {
+      "id": "L-B00-030",
+      "date": "2026-11-21",
+      "question_ids": [
+        "Q01-02"
+      ],
+      "issue_ids": [
+        "U-B00-012"
+      ],
+      "route": "B00 S016/S022/S023/C013/U012→B04取得原著/補足→B02原台帳比較",
+      "urls": [
+        "https://journals.biologists.com/jeb/article-supplement/13789/pdf/jeb113084supp/",
+        "https://ecronicon.net/assets/ecop/pdf/ECOP-06-00181.pdf",
+        "https://academic.oup.com/icb/article/63/2/484/7208014",
+        "https://academic.oup.com/icb/article/63/2/498/7208015"
+      ],
+      "b04_search_refs": [
+        "L-B04-013",
+        "L-B04-014",
+        "L-B04-017",
+        "L-B04-025",
+        "L-B04-026",
+        "L-B04-045"
+      ],
+      "result": "追加読解と既存再確認を分ける。U012は継続、Q01-02確認待ちを維持。"
+    }
+  ],
+  "numbering": {
+    "new_source_ids": [],
+    "new_claim_ids": [],
+    "reserved_search_id": "L-B00-030",
+    "next_search_candidate": "L-B00-031",
+    "note": "L-B00-029はB05追補担当が使用。親担当がB00全体を最終管理する。"
+  },
+  "classification": {
+    "species_count": 241,
+    "taxon_changes": false
+  },
+  "originals_unchanged": [
+    {
+      "path": "research/batches/B00/01-report.md",
+      "sha256": "e52c0edc326a98f638c38b4a52cb6f388ff1b789ef2bb2ad78ff66054e0d4ffe"
+    },
+    {
+      "path": "research/batches/B00/04-sources.md",
+      "sha256": "1daa740f2481948273501ff87d54c88ad831cebd51fc31388dc31f712447b939"
+    },
+    {
+      "path": "research/batches/B00/05-claims.md",
+      "sha256": "aba1cf5f5e4e9bc93ec2842ed5c443abfd21f5d5d134eb785b7829d48c64e139"
+    },
+    {
+      "path": "research/batches/B00/07-handoff.md",
+      "sha256": "082e2fcd04daf4f22201b3145bf01a9549faa490f7e5583e30de88e969232732"
+    },
+    {
+      "path": "research/batches/B00/species-index.json",
+      "sha256": "f7303caa2b4cceaa6f246e8989cba6f7d34c89f346c435444c08f49b2f51a9e9"
+    }
+  ],
+  "review": {
+    "initial_frozen": true,
+    "independent_status": "未実施",
+    "reviewer_expected": "archive_audit",
+    "finalized": false
+  }
+}
