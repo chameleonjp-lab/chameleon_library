@@ -7,3 +7,5 @@
 [検索の記録](04-search-log.md)、[未解決の問い](06-unresolved.md)、[図表の設計](07-figures.md)、[他章への引き継ぎ](08-handoff.md)、[確認状況](09-verification.md)を添えた。機械で読める同内容の各台帳と[質問台帳](questions.json)、[開始時の入力](input-audit.json)を同じフォルダーに置いた。
 
 [重要主張23件を独立照合した報告](reviews/independent-review.md)で、原著に戻って修正した5点を確認できる。
+
+提出先は[Draft PR #15](https://github.com/chameleonjp-lab/chameleon_library/pull/15)。[公開状態の取得記録](publication.json)を保存した。マージ状態と科学的な完了は別に扱う。
