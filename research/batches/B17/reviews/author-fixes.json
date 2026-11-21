@@ -1,0 +1,100 @@
+{
+  "batch": "B17",
+  "updated_at_utc": "2026-11-21T16:30:28.835475+00:00",
+  "source_image_rechecked": "S-B17-012印刷p.12の画像を担当AIも再読し、312回と4840 kmの範囲表記が異なることを確認。",
+  "responses": [
+    {
+      "finding_id": "R-B17-B12-001",
+      "action": "312回と4840 kmを分け、距離の地域内訳を未確認とした。C022、Q29-03、本文、比較表、evidence、S012、原資料監査、U007を整合。",
+      "status": "修正済み・独立再確認待ち"
+    },
+    {
+      "finding_id": "R-B17-B12-002",
+      "action": "F-CH29-01のJSONと図案本文にS007を追加。原著言及と最新IUCN原票の未取得を明示。",
+      "status": "修正済み・独立再確認待ち"
+    }
+  ],
+  "changed_files": [
+    {
+      "path": "01-report.md",
+      "before_sha256": "684cf94567e8781ff41fc1e9f0c6db98a2d96bcb42ab29119948b05932f2c9d9",
+      "after_sha256": "ed50eb90397de32cd2c002d29ffd4ae4adfdf0d664db65465306803f43f005cb"
+    },
+    {
+      "path": "questions.json",
+      "before_sha256": "14164da881529737a5c94fd7c7807497b7e153dc4f1b24b014194362e2fc41fd",
+      "after_sha256": "eb372302bcb7f9e551851f7f93dc804bbc4963f2f8afb4982d8fd50b58b77477"
+    },
+    {
+      "path": "claims.json",
+      "before_sha256": "d3c2fbe0b415c846475cbaf39dbe4655be0f598e186ab5616a1eb90dce7a7571",
+      "after_sha256": "a8ce89ce4bda022936e39c06219bf976b27de35223a853b776156224f1af35cc"
+    },
+    {
+      "path": "evidence.md",
+      "before_sha256": "3e0804d3b7ff209a4948825e2fc7b0b6bcb97dfcedab60973920f9791afa52ad",
+      "after_sha256": "451817c5f0e2f8cbec9990109384037f1438480dd353d3497121716812772f50"
+    },
+    {
+      "path": "02-comparison-tables.md",
+      "before_sha256": "f71725368cafcd7bd628fa18c5374b4fa4b2c877171fe352ee066177305f84f9",
+      "after_sha256": "d987185c9001834991164f9e7ca4c399eb543d5294edde61cd5e7c00a9ca9701"
+    },
+    {
+      "path": "sources.json",
+      "before_sha256": "c13182350d01dbfe8ec69ad4cdeefe18e663fb6cc0994d4d98935d9887d15a3d",
+      "after_sha256": "d4622735fd936ca3355999f5c7091e45c6fd8aaf3a3fad3fdc0cdb913b09e2c9"
+    },
+    {
+      "path": "data/source-read-audit.json",
+      "before_sha256": "53a01c65ae60de2df8a2aae05040a455eff02deb3ba696da2ecf5de53b6a2be6",
+      "after_sha256": "500a80fe1ef63d7476cfc76332f90373748e50da91958cfa1bff6a10c816b657"
+    },
+    {
+      "path": "unresolved.json",
+      "before_sha256": "9d16a880fb71cf8f4ca1d34ebdc9e66d3bb38b6258ca6cec796760c541deea1b",
+      "after_sha256": "68309fab38bdc4b701c63410dec75a8812682afa173a35edc6ff34e2fc41ec83"
+    },
+    {
+      "path": "figure-designs.json",
+      "before_sha256": "06757c2ad24873852123126e66ea1091194c5dc9a144384e579cc0b6c6fc809a",
+      "after_sha256": "0c319fa12af5cf7468861d6434761e9f9b65280e9859ad456f7082c12a016a86"
+    },
+    {
+      "path": "04-figure-plan.md",
+      "before_sha256": "22a23699b94d80717a5641c7761d34091fdd46570258226be77066efca641e96",
+      "after_sha256": "004c9f285b4c2bb0a0e04c5509c0c601c12171a358aefface05a340832831b80"
+    },
+    {
+      "path": "project-state.json",
+      "before_sha256": "19fb1dc769a51c8decbac4effd3b1d71fa88fc1354b0a57c23dde5273307cf43",
+      "after_sha256": "9d8fba0c3b8cadfb06741dfc361e6f941ac601449bb1952a6d5e1bb66696af8b"
+    },
+    {
+      "path": "README.md",
+      "before_sha256": "645eaadc990a7248733def2dbed0397975f5a4eb8e6f458d06d7d570eb6443a9",
+      "after_sha256": "3d512fb0b2dcc217a2786e3fbc0a264883de713705cd7decb17d8c63919ec689"
+    },
+    {
+      "path": "08-handoff.md",
+      "before_sha256": "6ff95a1c01a0858b0f4b362ad4226cca24c099d010ee212f59722788e2a0c6e5",
+      "after_sha256": "c308a61617f50af07848736e1977d34f0ba0640608fe59b565f69ff2b524c40a"
+    }
+  ],
+  "frozen_manifest_sha256": "d40c8dc9fa57e04d00756e833ef7a65cbbf69df640deaf499e2eb696a72f7e4a",
+  "frozen_files_unchanged": 26,
+  "counts_unchanged": {
+    "S": 19,
+    "C": 35,
+    "L": 22,
+    "U": 15,
+    "F": 4,
+    "Q": 5
+  },
+  "followup_correction": {
+    "at_utc": "2026-11-21T16:30:54.815765+00:00",
+    "file": "evidence.md",
+    "change": "C022条件欄に残っていた旧範囲表現もclaims.jsonの修正conditionsへ一致させた。"
+  },
+  "subsequent_recheck": "independent-b12-recheck.json にて2指摘解消と全35Cの変更影響を再確認済み。上の修正時点ログは保持。"
+}

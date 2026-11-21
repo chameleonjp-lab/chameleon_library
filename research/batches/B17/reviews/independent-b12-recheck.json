@@ -1,0 +1,202 @@
+{
+  "batch": "B17",
+  "reviewer": "/root/b09_regions（B12担当）",
+  "review_type": "独立AI再確認・変更影響確認。人間の学術査読ではない。",
+  "reviewed_at_utc": "2026-11-21T16:33:53.286915+00:00",
+  "decision": "軽微指摘2件を解消。初回全35重要Cの確認と修正影響確認を完了。",
+  "initial_review": "independent-b12-review.json",
+  "initial_coverage": "independent-b12-claim-coverage.json",
+  "findings": [
+    {
+      "finding_id": "R-B17-B12-001",
+      "status": "解消",
+      "claim_id": "C-B17-022",
+      "observed_change": "巡回312回を全活動地域の記録とし、4840 kmは別記録で地域内訳未確認と明示した。本文・Q29-03・比較表・根拠の条件欄・資料台帳・U007も一致。",
+      "basis": "初回に照合したS012印刷p.12では312回はacross all sites、4840 kmはacross the entire site。数値の範囲差を保持する修正であり、新たな地域内訳を推定していない。",
+      "reviewed_scientific_content_sha256": "d0627f0b89071011c04602435d90b2703119adb111bbb6b6acc5fbe13b34f70d"
+    },
+    {
+      "finding_id": "R-B17-B12-002",
+      "status": "解消",
+      "figure_id": "F-CH29-01",
+      "observed_change": "JSONと図案本文の出典へS007を追加した。原著における危険度言及であり、最新IUCN原票を取得した意味ではないという限定を確認した。"
+    }
+  ],
+  "verification": {
+    "frozen_manifest_sha256": "d40c8dc9fa57e04d00756e833ef7a65cbbf69df640deaf499e2eb696a72f7e4a",
+    "frozen_files_hash_and_size_matches": 26,
+    "all_35_important_claims_in_initial_coverage": true,
+    "scientific_content_changed_claims": [
+      "C-B17-022"
+    ],
+    "scientific_content_unchanged_claim_count": 34,
+    "evidence_c022_conditions_matches_claim": true,
+    "current_counts": {
+      "S": 19,
+      "C": 35,
+      "L": 22,
+      "U": 15,
+      "F": 4,
+      "Q": 5
+    },
+    "question_status": "全5問限定的回答",
+    "current_author_files_edited_by_reviewer": false
+  },
+  "hash_specification": {
+    "excluded_top_level_fields": [
+      "date_checked",
+      "independent_review",
+      "recheck",
+      "review_status",
+      "source_recheck"
+    ],
+    "serialization": "json.dumps(record_without_exclusions, ensure_ascii=False, sort_keys=True)、Python標準区切り、UTF-8、末尾改行なし"
+  },
+  "current_claim_scientific_hashes": [
+    {
+      "claim_id": "C-B17-001",
+      "sha256": "fa611ba8d2831675f3647a93b263c38f96820194fba279ae302ed7291ae9eb2b"
+    },
+    {
+      "claim_id": "C-B17-002",
+      "sha256": "e517a2452e4a463d7f80ec7a88d709d7459bb305065c735e8c970101a6ebdc86"
+    },
+    {
+      "claim_id": "C-B17-003",
+      "sha256": "abed14d0ee539fb91c8b9aed41f29f9be6d1b23e4d6a09bab6a8c91517103e07"
+    },
+    {
+      "claim_id": "C-B17-004",
+      "sha256": "4bdbcc73df16971c04bd43d90d0913ffb983032cada1c32a92e47d0506218662"
+    },
+    {
+      "claim_id": "C-B17-005",
+      "sha256": "1abc072063e08bcbd597942c7d5b3ef4d5dd1375789548cf987b1ccd64d35da7"
+    },
+    {
+      "claim_id": "C-B17-006",
+      "sha256": "7c308067416b74d35bf90ecb8cfdf2b90653282862f3a6c0ad41ee4cd74e6538"
+    },
+    {
+      "claim_id": "C-B17-007",
+      "sha256": "142167ab694d534090142b0998c371decb9697f3600ca44db5eb5885493f2118"
+    },
+    {
+      "claim_id": "C-B17-008",
+      "sha256": "4dcf8d9bdfb32116a81183c6ef7ece4944706531b160383c45d3e1a768100710"
+    },
+    {
+      "claim_id": "C-B17-009",
+      "sha256": "636e2187c463bfe7e60aa70ad03140048cdf79d3c243d56faaab96b40ecd6868"
+    },
+    {
+      "claim_id": "C-B17-010",
+      "sha256": "c378f7b6a45995b45b6d575066fb1faefa116ce21e9a525b716e515234455118"
+    },
+    {
+      "claim_id": "C-B17-011",
+      "sha256": "4fa90894e031eba191d49e7009201cb0e5fa341e0d14b6dbf8e120c3c7e2a22c"
+    },
+    {
+      "claim_id": "C-B17-012",
+      "sha256": "346e1285d4bdd8490e59c7c558abeba61b92fee20f92ee4a1aaf0a21686eeb82"
+    },
+    {
+      "claim_id": "C-B17-013",
+      "sha256": "cb218129ee67ff388bc1b4b8223ae4a3cd39ff1685217a027cddfc99458191fa"
+    },
+    {
+      "claim_id": "C-B17-014",
+      "sha256": "d48ca22d0b26926f0fd587c8136a26ab21399c727a342f003d905e882ad49ec2"
+    },
+    {
+      "claim_id": "C-B17-015",
+      "sha256": "0637b9c8091f475d74cf6c1ec46f44a26a4f0ba3d82f6505baa2c92bea440f99"
+    },
+    {
+      "claim_id": "C-B17-016",
+      "sha256": "ae42243f829bf781a0a7e42494f8bb1f8afca366e4771063592ce9260d91772c"
+    },
+    {
+      "claim_id": "C-B17-017",
+      "sha256": "19694512ba0725763a71aa8639c1abe002c0823fe968ae8e124ae3faccb4cd45"
+    },
+    {
+      "claim_id": "C-B17-018",
+      "sha256": "268e91f6fef4ad68fd509091f9ba7de269be80c1d178396c657c1b927551c9c9"
+    },
+    {
+      "claim_id": "C-B17-019",
+      "sha256": "b0155dfb9e8908502071d7b679953026b126e534ea8c44246f35ca40f2d9b9d6"
+    },
+    {
+      "claim_id": "C-B17-020",
+      "sha256": "1d6d4120be35ac549a75adf292a1d922826d4a3a51514b5a7c649209b133d7e3"
+    },
+    {
+      "claim_id": "C-B17-021",
+      "sha256": "fe01a73fbfacc4dd8d245b91380a4cc2a3d4f8d1f343a520338c770685290f57"
+    },
+    {
+      "claim_id": "C-B17-022",
+      "sha256": "d0627f0b89071011c04602435d90b2703119adb111bbb6b6acc5fbe13b34f70d"
+    },
+    {
+      "claim_id": "C-B17-023",
+      "sha256": "3a558a637c90d86056d4b03a94eaca0cf0744ca065ae22d525f8c7668042aa8e"
+    },
+    {
+      "claim_id": "C-B17-024",
+      "sha256": "036bd8bc9452d5404187b8adefc93c1a7649aa058f1fe7d010a86ea68ce92c73"
+    },
+    {
+      "claim_id": "C-B17-025",
+      "sha256": "de1ab3f70cb140bc57787552f8bdedf7d5b99c1b284fec1ac2f41c7e9b0a22c8"
+    },
+    {
+      "claim_id": "C-B17-026",
+      "sha256": "4dd7e562f391375ae63a4c5d00db29655fa0211541f2ea3519bf28055d1a2e95"
+    },
+    {
+      "claim_id": "C-B17-027",
+      "sha256": "0120fbff1c5139f94abd3cd1e64576f90670ff03d2b9a1b8cf69db81f29c52f1"
+    },
+    {
+      "claim_id": "C-B17-028",
+      "sha256": "9087cbda24e489953a8c92cc139fc5112503c7264d6026b9b3c81863cc68703a"
+    },
+    {
+      "claim_id": "C-B17-029",
+      "sha256": "ba0ecb1d73b4b1f51292ea8d491dba692ab32db7b593a9966ba739813fdc45cb"
+    },
+    {
+      "claim_id": "C-B17-030",
+      "sha256": "28076f05515f8bd2d2f4e843db7fa915be828a706d57fb29d5bade88f0020c94"
+    },
+    {
+      "claim_id": "C-B17-031",
+      "sha256": "d995419314cb7d080afa06c2861f012d82aa99a5ee5a54404fd3e628c3b2bff5"
+    },
+    {
+      "claim_id": "C-B17-032",
+      "sha256": "7ec6999fa6ba8a0bd3ee4769138fe5442c29a89f3b0d520f2402b113ec392195"
+    },
+    {
+      "claim_id": "C-B17-033",
+      "sha256": "058399d6026c3ce36cbb5a655aef579cba62398a90bd41f8daf33a8d345d573a"
+    },
+    {
+      "claim_id": "C-B17-034",
+      "sha256": "2c83c5415d1d3fca86b2b28afc8a3e788fac97eaaccf7098d6eaa3da1b49804f"
+    },
+    {
+      "claim_id": "C-B17-035",
+      "sha256": "1d1f989f540cc580cf31fb783a1ab5b1ab4fc7b262ee92c41794850e25bfe7ce"
+    }
+  ],
+  "remaining_limits": [
+    "全241種の評価原票を取得・照合したものではない。",
+    "IUCN原票の未取得、個別変更理由、原資料内部差、効果検証の不足は初回記録どおり継続。",
+    "今回の再確認は修正箇所と影響範囲の確認であり、新たな原資料や実証結果を加えていない。"
+  ]
+}

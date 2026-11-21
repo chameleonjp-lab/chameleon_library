@@ -1,0 +1,33 @@
+{
+  "stage": "初稿固定前のローカル構造・入力・限定計算確認",
+  "command": "python scripts/validate_research.py --json",
+  "checked_at_utc": "2026-11-21T16:18:30.933992+00:00",
+  "base_commit": "b5e7f348b8dff8195689290a03101d928e75143c",
+  "validator_summary": {
+    "errors": 0,
+    "warnings": 79,
+    "information": 5,
+    "json_files": 385,
+    "outline_questions": 150,
+    "record_definitions": 1233,
+    "taxon_index_records": 241,
+    "reference_occurrences": 7051,
+    "archive_reference_occurrences": 59,
+    "relative_links": 626
+  },
+  "batch_issues": [],
+  "checks": {
+    "all_35_claims_important": true,
+    "sources_referenced_exist": true,
+    "all_claims_covered_by_questions": true,
+    "raw_sha_match": true,
+    "fixed_species": true,
+    "forest_loss_rounds_76_8": true,
+    "density_effort_5550": true,
+    "zoo_births_304": true
+  },
+  "warning_note": "79件は基点の既存25件と固定管理初稿の履歴リンク54件。B17追加警告なし。",
+  "research_complete": false,
+  "independent_review_complete": false,
+  "limitations": "構造検査と原資料hash・公表集約値の検算。科学的正しさ・全文取得・未解決の解消を認定しない。"
+}
