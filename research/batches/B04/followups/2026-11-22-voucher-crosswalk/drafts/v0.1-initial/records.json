@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "batch": "B04",
+  "version": "0.1",
+  "base_commit": "6c5535ef6ec68beeba9d921969b2494223cbfc1a",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-22",
+  "scope": "U-B04-009の標本対応を追加調査。既存14票は削除しない。",
+  "new_sources": [
+    {
+      "id": "S-B04-029",
+      "authors": [
+        "Carnegie Museums",
+        "Mariana Marques"
+      ],
+      "title": "CM Herps Collection — CM 47496–47520 occurrence records",
+      "year": 2026,
+      "publication": "Carnegie Museums, GBIF occurrence dataset",
+      "doi": "10.15468/lxe6h4",
+      "url": "https://www.gbif.org/dataset/76dd8f0d-2daa-4a69-9fcd-55e04230334a",
+      "access": "公開APIの該当25登録と提供元の原綴り項目",
+      "location": "datasetKey指定のcatalogNumber検索、および各occurrenceのverbatim応答。各URLはvoucher-crosswalk.json。",
+      "checked_at": "2026-11-22",
+      "publication_cutoff": "2026-11-20",
+      "publication_date": "公開メタデータは2026-08-27。個別登録modifiedは2017-08-15。",
+      "cutoff_caveat": "閲覧は11月22日。11月20日の保存版を取得したわけではない。後日観測した台帳として日時を保持。",
+      "limitations": "登録学名とGBIF自動解釈名は別欄。同定者・同定日・採集地が不足。論文の測定個体とは未対応。",
+      "rights": "各提供元原綴り応答のlicenseはCC0 1.0。公開物は必要な事実の自作対応表のみ。原応答の丸ごと複製はなし。",
+      "independent_studies": 0
+    }
+  ],
+  "new_claims": [
+    {
+      "id": "C-B04-048",
+      "q": "Q09-04",
+      "sources": [
+        "S-B04-019"
+      ],
+      "kind": "原著公開脚注",
+      "claim": "Wever1968の脚注は、C. J. McCoyが同定を確認したことと、代表標本をCarnegie MuseumのCM47496–47520に保管したことを記す。",
+      "location": "出版社の要旨ページ、謝辞脚注‡",
+      "limits": "代表標本という表現であり、全25番号が2種の生理実験へ使われたとは書かれていない。",
+      "status": "条件付き",
+      "independent_studies": 1,
+      "study_count_note": "既存S019の追加閲覧。同じ研究を追加研究として数えない。"
+    },
+    {
+      "id": "C-B04-049",
+      "q": "Q09-04",
+      "sources": [
+        "S-B04-029"
+      ],
+      "kind": "公開標本登録の対応",
+      "claim": "指定番号の25公開登録を番号ごとに取得した。提供元の学名はCHAMAELEO CHAMAELEON CALCARIFERが3、CHAMAELEO HOHNELIIが8、CHAMAELEO SENEGALENSISが8、CHAMAELEO DILEPIS DILEPISが6登録だった。",
+      "location": "voucher-crosswalk.jsonの25行、提供元scientificNameの集計",
+      "limits": "件数は公開登録数。現行の受理種数、実験の個体数、再同定済み標本数ではない。",
+      "status": "条件付き",
+      "independent_studies": 0
+    },
+    {
+      "id": "C-B04-050",
+      "q": "Q09-04",
+      "sources": [
+        "S-B04-019",
+        "S-B04-029"
+      ],
+      "kind": "原著と台帳の対応に関する留保",
+      "claim": "25登録はいずれも記録者欄がAUDITORY RESEARCH LABORATORYで、採集地は不明。同定者・同定日を示す欄は取得した登録にない。公開原綴り4群を原著題名の2種へ個体別に割り当てる根拠は今回得られなかった。",
+      "location": "提供元原綴りのrecordedBy、locality、identifiedBy、dateIdentifiedとWever1968題名・要旨",
+      "limits": "欄がないことは同定が行われなかった証拠ではない。別実験・比較標本・歴史的分類の可能性を決めつけない。",
+      "status": "条件付き",
+      "independent_studies": null,
+      "study_count_note": "既存研究と標本台帳の照合。独立した生理実験は増えていない。"
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B04-057",
+      "date": "2026-11-22",
+      "q": "Q09-04",
+      "sources": [
+        "S-B04-019"
+      ],
+      "query": "Wever1968 original abstract specimen footnote CM47496–47520",
+      "urls": [
+        "https://onlinelibrary.wiley.com/doi/abs/10.1002/jez.1401680403"
+      ],
+      "result": "公開脚注に代表標本の範囲を発見。本文の全測定条件は未取得。",
+      "method": "通常Web調査"
+    },
+    {
+      "id": "L-B04-058",
+      "date": "2026-11-22",
+      "q": "Q09-04",
+      "sources": [
+        "S-B04-029"
+      ],
+      "query": "CM 47496 47520 chameleon / Carnegie museum herpetology collection",
+      "urls": [
+        "https://www.gbif.org/dataset/76dd8f0d-2daa-4a69-9fcd-55e04230334a",
+        "https://carnegiemnh.org/explore/amphibians-reptiles/"
+      ],
+      "result": "完全一致の一般検索では標本ページを見つけられなかった。博物館公開データセットを特定。",
+      "method": "通常Web調査"
+    },
+    {
+      "id": "L-B04-059",
+      "date": "2026-11-22",
+      "q": "Q09-04",
+      "sources": [
+        "S-B04-029"
+      ],
+      "query": "GBIF occurrence/search datasetKey+catalogNumber 47496…47520, then occurrence/key/verbatim",
+      "urls": [
+        "https://api.gbif.org/v1/occurrence/search?datasetKey=76dd8f0d-2daa-4a69-9fcd-55e04230334a&catalogNumber=47496&limit=20"
+      ],
+      "result": "25番号各1件。最初の集計でverbatimのfieldsという存在しない入れ子を参照し空欄となったため、公開応答の実際のトップレベル語彙URLキーで全25件を再取得した。原綴りと自動解釈名を分離。",
+      "method": "公的な公開データAPIを直接取得、既知のURLのみ、読取専用"
+    },
+    {
+      "id": "L-B04-060",
+      "date": "2026-11-22",
+      "q": "Q09-04",
+      "sources": [
+        "S-B04-019"
+      ],
+      "query": "Wever1969 ear chameleon hohnelii jacksoni round window",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/5388194/",
+        "https://doi.org/10.1002/jez.1401710306",
+        "https://doi.org/10.1002/jez.1401710102"
+      ],
+      "result": "1969年はround window論文とhohnelii/jacksoni論文を区別する必要がある。出版社本文は取得不可。今回その研究の新しい感度値や標本対応は採用しない。",
+      "method": "通常Web検索・書誌照合"
+    }
+  ],
+  "issue_updates": [
+    {
+      "issue_id": "U-B04-009",
+      "question_ids": [
+        "Q09-04"
+      ],
+      "source_ids": [
+        "S-B04-019",
+        "S-B04-029"
+      ],
+      "claim_ids": [
+        "C-B04-048",
+        "C-B04-049",
+        "C-B04-050"
+      ],
+      "status_before": "未解決",
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "progress": "原著脚注の保管番号から25公開登録を対応させ、原綴り4群・採集地不明を確認。",
+      "remaining": "測定個体と比較標本の区別、種別閾値、刺激校正、標本の再同定、1968/1969各論文と個体番号の対応。",
+      "next": "Wever1968 pp.423–436、1969 DOI2件のMethods・標本表とARL番号を公開範囲で照合。外部連絡は承認なしにしない。"
+    }
+  ],
+  "closed_issue_ids": [],
+  "additional_readings": [
+    {
+      "source_id": "S-B04-019",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/jez.1401680403",
+      "scope": "要旨と代表標本の脚注のみ。全文取得ではない。",
+      "checked_at": "2026-11-22"
+    }
+  ],
+  "independent_studies_added": 0,
+  "next_ids": {
+    "source": "S-B04-030",
+    "claim": "C-B04-051",
+    "search": "L-B04-061",
+    "unresolved": "U-B04-015"
+  },
+  "scientific_completion": false
+}
