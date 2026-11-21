@@ -1,0 +1,74 @@
+{
+  "batch": "B11",
+  "author": "B11担当AI /root/b07_research",
+  "date": "2026-11-22",
+  "completed_utc": "2026-11-21T16:32:47.131044+00:00",
+  "independent_reviewer": "root",
+  "initial_manifest_sha256": "b5ea1064ece408f3d06495cf4f16f02105636b3ac1557c20803ec0ab95f886a7",
+  "frozen_initial_edited": false,
+  "existing_independent_reviews_edited": false,
+  "protected_review_hashes": [
+    {
+      "path": "reviews/independent-root-claim-coverage.json",
+      "sha256": "1ced088951cf553018112022b5676b312145662e26ed5928aefee5a05b35a1d1"
+    },
+    {
+      "path": "reviews/independent-root-review.json",
+      "sha256": "7fd61e99a966e571e7b78d214962fdc7261902333fe1ff9ebb2e08bb91e589c5"
+    },
+    {
+      "path": "reviews/independent-root-review.md",
+      "sha256": "3030b0c263cd6a120f6971bf044c129e9801e072177ef475830bd8cc735bc281"
+    },
+    {
+      "path": "reviews/independent-root-source-audit.json",
+      "sha256": "321d5e33e100ed9acc42cd8d66bdd0d03c8f68efd784665da72271b6fc2dc5a1"
+    }
+  ],
+  "responses": [
+    {
+      "finding_id": "R-B11-ROOT-001",
+      "action": "語構成はWord History > Etymology、perhapsはDid you know?第1段落と分け、S006/C002/閲覧監査/報告/証拠/検索を修正。",
+      "status": "修正済み・別担当AI再確認待ち",
+      "claim_ids": [
+        "C-B11-002"
+      ]
+    },
+    {
+      "finding_id": "R-B11-ROOT-002",
+      "action": "VIII.51のchamaeleonemを本文の活用形、chamaeleonを見出し語と区別。C001/H002/比較表/報告/証拠を修正。植物の§45にはChamaeleonemとchamaeleonの両形があることも明記。",
+      "status": "修正済み・別担当AI再確認待ち",
+      "claim_ids": [
+        "C-B11-001"
+      ]
+    },
+    {
+      "finding_id": "R-B11-ROOT-003",
+      "action": "H003の動物用の定型文を削除。植物の記述、植物種未確定、動物T番号は非適用とした。C003の植物という主張を維持。",
+      "status": "修正済み・別担当AI再確認待ち",
+      "claim_ids": [
+        "C-B11-003"
+      ]
+    },
+    {
+      "finding_id": "R-B11-ROOT-004",
+      "action": "印刷pp11–12とp36を画像で再確認。布自体の白色と別色の布という限定を削除。動物が白っぽくなった初回、異なる色の物、後日の反復で再現しない結果を分け、試行回数・温度未確定を維持。C023/S012/歴史/比較/報告/証拠/反証/閲覧監査/検索を修正。",
+      "status": "修正済み・別担当AI再確認待ち",
+      "claim_ids": [
+        "C-B11-023"
+      ]
+    }
+  ],
+  "recheck_log": "L-B11-025",
+  "new_claims": 0,
+  "new_sources": 0,
+  "new_unresolved": 0,
+  "unresolved_closed": 0,
+  "claims_for_recheck": [
+    "C-B11-001",
+    "C-B11-002",
+    "C-B11-003",
+    "C-B11-023"
+  ],
+  "limits": "修正の作成者自己確認と別担当AI再確認を分ける。既存の重要主張全33件のレビューを引き継ぎ、残る原史料不足は閉じない。"
+}
