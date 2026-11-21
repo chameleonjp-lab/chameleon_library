@@ -1,0 +1,82 @@
+{
+  "reviewer": "取りまとめAI /root（追補初稿の執筆担当とは別）",
+  "date": "2026-11-21",
+  "human_scholarly_peer_review": false,
+  "frozen_initial": [
+    {
+      "file": "README.md",
+      "matches": true
+    },
+    {
+      "file": "records.json",
+      "matches": true
+    },
+    {
+      "file": "handoff.md",
+      "matches": true
+    }
+  ],
+  "important_claim_coverage": [
+    {
+      "claim_id": "C-B02-132",
+      "source_ids": [
+        "S-B02-057"
+      ],
+      "range": "Karsten2008 Results pp.8980–8981、Methods pp.8983–8984。公開再掲誌面の文章を原著書誌・表示DOIと照合。",
+      "check": "雄1.36±0.11、雌1.26±0.65 mm/日、両性1.86%、原著n=24/3、平均±1SEの記述を照合。日付との相関n163/112と分ける。",
+      "result": "修正後対応。個体ID・区間との対応は未確認。"
+    },
+    {
+      "claim_id": "C-B02-133",
+      "source_ids": [
+        "S-B02-057",
+        "S-B02-056"
+      ],
+      "range": "2008原著のResults/Methods、2017原著XMLのCapture-mark-recapture Methods/Results。",
+      "check": "2017年は初捕獲と再捕獲間の幼体の成長。雄n13・雌n12のmean±SD表記を再読。2008年のSEと同じばらつき指標として比べない。",
+      "result": "限定した比較と対応。区間・開始サイズ・百分率式の再現は未実施。"
+    },
+    {
+      "claim_id": "C-B02-134",
+      "source_ids": [
+        "S-B02-072"
+      ],
+      "range": "2021原著pp.437–439、Analysis of growth patterns、Growth rate。",
+      "check": "その期の最初の孵化個体の発見日をday zeroとし、log(SVL)を経過日へ回帰すること、2013–14/2017–18と2015の著者の比較を照合。",
+      "result": "集団の傾きであり各個体の既知日齢の実測ではない、という制限と対応。"
+    },
+    {
+      "claim_id": "C-B02-135",
+      "source_ids": [
+        "S-B02-056",
+        "S-B02-072"
+      ],
+      "range": "2017原著Fig.1Bと捕獲記録、2021 Fig.2とTable2。",
+      "check": "2015-10-12〜12-17、Kirindy、n142が一致。2017本文は142捕獲のうち再捕獲2件と記載。2021の行と同じIDかは未確認。",
+      "result": "独立な2群として加算しない保留と対応。異なる研究期間の全資料が同一だとはしていない。"
+    }
+  ],
+  "findings": [
+    {
+      "id": "B02-GR1",
+      "severity": "中",
+      "claim_ids": [
+        "C-B02-132"
+      ],
+      "initial_problem": "初稿が2008年原著の再捕群n24/3を無条件にユニークな個体数として表現した。取得した方法だけでは独立個体IDと測定区間の対応を確定できない。",
+      "fix": "原著のn表示として転記し、個体ID・測定区間の未確認を明記。比較表・本文も更新。",
+      "recheck": "原著ResultsとMethods、現行records/READMEを読み直し、nの限定と未解決の継承を確認。",
+      "resolved_for_wording": true,
+      "scientific_issue_closed": false
+    }
+  ],
+  "recheck_result": "4重要主張を取得した原資料の範囲で照合。1指摘の表現を修正後に再確認。U040は部分前進のまま、閉票0。",
+  "bibliography_check": "2021年原著の表紙で4著者・2021-08-15・Salamandra57(3):435–443を確認。DOIを推測で補わない。",
+  "additional_limits": [
+    "2008誌面は公開再掲テキストで確認。原表・補足の全体と個体ごとの成長率は再現していない。",
+    "2021本文674に対し段階内訳73+421+181=675。Table2成人欄30+55+1+0+44+50=180を確認し、不一致を推測訂正しない。",
+    "2026動物園資料は既存B08の資料への対応にとどめ、野外成長の新しい観測として加算しない。"
+  ],
+  "branch_note": "既存マージ済PR#5の支線名と区別するため、今回の支線はresearch/B02-growth-followup-20261121へ変更。初稿と既存IDは保持。",
+  "scientific_completion": false
+}

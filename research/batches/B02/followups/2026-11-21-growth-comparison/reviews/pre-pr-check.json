@@ -1,0 +1,34 @@
+{
+  "command": "python scripts/validate_research.py --json",
+  "checked_at_utc": "2026-11-21T12:11:44.183335+00:00",
+  "summary": {
+    "errors": 0,
+    "warnings": 21,
+    "information": 5,
+    "json_files": 262,
+    "outline_questions": 150,
+    "record_definitions": 904,
+    "taxon_index_records": 241,
+    "reference_occurrences": 5380,
+    "archive_reference_occurrences": 59,
+    "relative_links": 335
+  },
+  "batch_effective_counts": {
+    "S": 72,
+    "C": 135,
+    "L": 101,
+    "U": 52,
+    "F": 19,
+    "M": 26,
+    "Q": 5
+  },
+  "limitations": [
+    "原著の科学的正しさ、全文閲覧、統計の再現、未解決事項の解消は判定しません。",
+    "外部URLの到達確認はしません。相対リンクとMarkdown見出しをローカルで確認します。",
+    "台帳間の完全な科学的対応ではなく、認識したJSON記録のID・参照・質問・件数を確認します。",
+    "凍結稿・レビュー記録の重複IDは別集計し、現行の新規記録として数えません。"
+  ],
+  "fixed_initial_verified": 3,
+  "initial_mismatches": 0,
+  "scientific_completion": false
+}
