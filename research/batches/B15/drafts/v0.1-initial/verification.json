@@ -1,0 +1,38 @@
+{
+  "stage": "初稿固定前のローカル構造検証",
+  "command": "python scripts/validate_research.py --json",
+  "checked_at_utc": "2026-11-21T17:13:54.882692+00:00",
+  "base_commit": "9f92f2a04164e15e2e5f9cf560a61f847c736db0",
+  "validator_summary": {
+    "errors": 0,
+    "warnings": 79,
+    "information": 5,
+    "json_files": 735,
+    "outline_questions": 150,
+    "record_definitions": 2142,
+    "taxon_index_records": 241,
+    "reference_occurrences": 13080,
+    "archive_reference_occurrences": 87,
+    "relative_links": 905
+  },
+  "batch_issues": [],
+  "checks": {
+    "formal_10_question_titles_match": true,
+    "important_claim_count_43": true,
+    "all_claims_referenced_by_questions": true,
+    "all_claim_sources_exist": true,
+    "all_figure_sources_exist": true,
+    "all_figure_claims_exist": true,
+    "source_files_12_hashes_match": true,
+    "fixed_taxon_names_match": true,
+    "fixed_taxon_scope_10": true,
+    "farfan_group_rates_round_match": true,
+    "proposal_source_claim_files_unchanged_in_main": true,
+    "raw_primary_files_not_in_repo": true,
+    "only_b15_uncommitted": true
+  },
+  "warning_note": "79件は既存25件と固定管理初稿の履歴リンク54件。B15追加警告なし。",
+  "research_complete": false,
+  "independent_review_complete": false,
+  "limitations": "構造・参照・原資料hash・公表集約値の検算。科学的な全主張の独立確認は後の工程。未取得本文や未解決を解消した証明ではない。"
+}

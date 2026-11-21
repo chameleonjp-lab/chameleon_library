@@ -1,0 +1,184 @@
+{
+  "author": "/root/b16_trade",
+  "at_utc": "2026-11-21T17:28:45.086161+00:00",
+  "review": "reviews/independent-root-review.json",
+  "frozen_manifest_sha256": "7d04500a15d088f32e632f2839243435170a614bafadb0cbaa6368ec1c311490",
+  "frozen_files_unchanged": 29,
+  "responses": [
+    {
+      "finding_id": "B15-R01",
+      "action": "探索1時間（6名の班）と日別率の方法別平均をC007/Q/本文/証拠/比較/図案へ明記。値を変更しない。",
+      "old_claim": "同論文の1探索時間あたり捕獲数の平均は、昼の速め0.10、昼の遅い探索1.45、夜の遅い探索5.48だった。これはその調査の発見しやすさの指標で、密度や個体の活動量そのものではない。",
+      "new_claim": "同論文で、6名の班の探索1時間あたりの捕獲数を日ごとに求め、方法別に平均した値は、昼の速め0.10、昼の遅い探索1.45、夜の遅い探索5.48だった。これはその調査の発見しやすさの指標で、密度や個体の活動量そのものではない。",
+      "recheck": "root待ち"
+    },
+    {
+      "finding_id": "B15-R02",
+      "action": "月齢軸の中央値、約2か月齢から収容、収容後経過期間でないことをC035/Q/本文/証拠/比較/図案へ明記。8.2/9.5は不変。",
+      "old_claim": "KirindyのF. labordiを保護した屋外囲いで育てた実験は雄20・雌20で、生存期間中央値は雄8.2か月・雌9.5か月だった。逃走4個体と卵詰まりで死亡した3雌は解析で打切り扱いだった。",
+      "new_claim": "KirindyのF. labordiを約2か月齢から保護した屋外囲いで育てた実験は雄20・雌20で、月齢を横軸にした生存曲線の中央値は雄8.2か月齢・雌9.5か月齢だった。逃走4個体と卵詰まりで死亡した3雌は解析で打切り扱いだった。",
+      "recheck": "root待ち"
+    }
+  ],
+  "new_reading": {
+    "search_id": "L-B15-028",
+    "source_id": "S-B15-014",
+    "raw_pdf_sha256": "731cba4fe46b66dacc239cc50f54dc11988368b44fc4fca40fad5073e5f5a121",
+    "read_scope": "公開PDF p.2 Results / Experimental field enclosures、p.3 Fig.2画像・横軸・caption、p.4 Experimental housing。表題・著者・誌号・DOI・版表示を照合。原著の全参考文献/補足/個体データの再確認ではない。",
+    "version_note": "誌面形式の公開PDF5頁。表紙のPublished欄はxx xx xxxxというプレースホルダー。日付を補完せず、表題・著者・2017年/7:11397・DOIで同一論文を照合した。",
+    "not_read": "個体別日付・死亡/打切り原データ、補足、全参考文献"
+  },
+  "unresolved_update": {
+    "id": "U-B15-013",
+    "status": "部分前進・継続",
+    "closed": false
+  },
+  "scientific_claims_changed": [
+    "C-B15-007",
+    "C-B15-035"
+  ],
+  "unchanged_scientific_claims": 41,
+  "comparison_excluded_fields": [
+    "review_status"
+  ],
+  "counts_current": {
+    "questions": 10,
+    "sources": 20,
+    "claims": 43,
+    "searches": 28,
+    "unresolved": 16,
+    "comparisons": 8,
+    "figures": 6
+  },
+  "next_search_id": "L-B15-029",
+  "changed_files": [
+    {
+      "path": "sources.json",
+      "before_sha256": "834403710ef6b73ffd01ec69f725bef4879b3a209396b0ff84cf518b3adc98cf",
+      "after_sha256": "30e70aac6549a4c4a623ef32ed2aa648645c5ca11955f2c048fce30cf0dd294a"
+    },
+    {
+      "path": "02-comparison-tables.md",
+      "before_sha256": "4a76f11f2054450aabbe2004abfae7596a2d770ed08200e649f6ed759aebb0d6",
+      "after_sha256": "da565b5e9de346cdb02ef721087f3dfa221e9fc0af2933cc7fc8d6cacb7ee04b"
+    },
+    {
+      "path": "project-state.json",
+      "before_sha256": "98759ec0cf576c7b84bfdfbee4f849a6f10c31eb8005bf2b6b17a428a8a466e8",
+      "after_sha256": "24a8ba06807b6df87b9af05e73c4b00ce9ecb2eb0402ee29f6fe6a828ec1bd3b"
+    },
+    {
+      "path": "search-log.json",
+      "before_sha256": "125c19375d089635a70359d14f9ae12900f2671105885db5e23ad24bc93266cc",
+      "after_sha256": "30a001daeb87a2a813ec55d7423ea2403d2e88c829f059102fd51a32cceecfbb"
+    },
+    {
+      "path": "study-comparisons.json",
+      "before_sha256": "d3fd10644c237ebad5b60b71d72ea01e3990e86d13b1d6910e761e51a2be60ed",
+      "after_sha256": "44ddcc38ec741fe4286d1d920e40967ee5496fd9b754cb8b267e28a49f618dcf"
+    },
+    {
+      "path": "01-report.md",
+      "before_sha256": "fd125df91dc726f6f97fd35a0ead04ce8d94c13995eb1195272792ef2d594a9e",
+      "after_sha256": "efe27b63b2d178016d1ffa43ebb17df00c6a1b63e0f55a5be5307e27607b6d36"
+    },
+    {
+      "path": "claims.json",
+      "before_sha256": "622d7c0a3dbe732f708e54cd56ebbd64a728592afb9965e46cae624f4d607207",
+      "after_sha256": "020f93f7bdf04f1d2dc2391e3e283b829ace05ca81e02c340c858e21f666747f"
+    },
+    {
+      "path": "08-next-searches.md",
+      "before_sha256": "ac99ee6919403ef2bfa51608c49c14fce52c36e47c147a8a6dd1b60b87204c7e",
+      "after_sha256": "065b3cca34bdc24d150ed540d10c8d1dde1b5711fe72aaa1d49341454baadf8d"
+    },
+    {
+      "path": "unresolved.json",
+      "before_sha256": "15e64e23fcf83680a6098d3965ea12f397dfca5a30a197d003453abe85ecec27",
+      "after_sha256": "8cca2bf478a61fde735a038720c2a849a784a3daf91c06edd363cec6c5d1d6c4"
+    },
+    {
+      "path": "figure-designs.json",
+      "before_sha256": "fd70bef375f887a08d2e45ed85007ed05be54cff8141f28a0f4d6b67180cb77d",
+      "after_sha256": "a17d74417c2a4955469c0cd16fa0afc6331a50a713df306e27de02b8258465da"
+    },
+    {
+      "path": "09-handoff.md",
+      "before_sha256": "adc26fb2d74b01d5256f8da314e225a64700d8f6db84f5b2e46b20538a0a27b1",
+      "after_sha256": "e7a27d4256bf1fda427f976811dd7e382259cb0507b3b5d6843f7ea743b79a3d"
+    },
+    {
+      "path": "evidence.md",
+      "before_sha256": "b5d73a3fd02e933a860f700c5a27d3e22a4bd822a9444b54735c13101b605c06",
+      "after_sha256": "0e15eadc74f3c8e42fa39fff5fba8cb9bcfed92404c244482dcbf4039042013b"
+    },
+    {
+      "path": "README.md",
+      "before_sha256": "45897fabbe0dd2fb4b5bbf2dc50f2566eb7889f2cc53f4bd707be8224d720797",
+      "after_sha256": "43bbe8beb314a437738616a93c620e3d4307300dc68ca9f53be039f132d8c415"
+    },
+    {
+      "path": "questions.json",
+      "before_sha256": "433956ff4501b52eea6b0e69315c8c48953d08bf49d3244b4de05238495f4649",
+      "after_sha256": "d12e940033adfeddb64af61aad8132539d5f73613466dfabd9b7160e0124ca7a"
+    },
+    {
+      "path": "07-review-guide.md",
+      "before_sha256": "547c2c89d2d1f6eed43dfcf15c080c7f5f127175010c06f16c1555b199751fc4",
+      "after_sha256": "f584e23f04f5a259b2e24c3c963905b28b3b4ebbe3022f7f4697fd903e2b5bd2"
+    },
+    {
+      "path": "04-figure-plan.md",
+      "before_sha256": "1be44a80d3eb28dad54a47e48199bd4d5015792de2a8d72b768bc46571a3f23e",
+      "after_sha256": "0ae2f265f3a8d4cac509047609c685d833c2585a2f722c279d6a76698dee4396"
+    },
+    {
+      "path": "06-input-audit.md",
+      "before_sha256": "a250834e7621f9861f0af1d0f6eda57a278c8d447148102a9c1bcd57f5376287",
+      "after_sha256": "616432d4e204464ff11038f3abc1ccfa38b635096ab7d6f17f95556ae21c7f9a"
+    },
+    {
+      "path": "WORKING-NOTES.md",
+      "before_sha256": "615c51d2b12c3e5ee5746ef06586c8f11d64d3809c6fc58c0c309e8ef18a75f6",
+      "after_sha256": "2e874ca2f131c204501bbc56223fc9b7bf0e099c0d9612477fde7359f865f783"
+    },
+    {
+      "path": "data/download-audit.json",
+      "before_sha256": "da7e083e7f14b37e9fd4242bb3c290a9438b28584c6a3a4268c387cd70d52062",
+      "after_sha256": "c9453d257651133f40db89b86dd300f7b6d8ccb76ac69357a6bc4737fba378be"
+    },
+    {
+      "path": "data/source-read-audit.json",
+      "before_sha256": "258fa2d7aa7139820bf08c958aac46cd86cc6857260efa89c93124b41419a811",
+      "after_sha256": "2d7057dd8677b48ed1625f45c5d09edee47c87495531fc7a7438058200c67de1"
+    },
+    {
+      "path": "data/target-records.json",
+      "before_sha256": "03e06c85d38362cdc8385bb5f319324075531524d299b0203d7362175a9e6abe",
+      "after_sha256": "c2efb272811a9cc9601e31311788b011e1868536700d9c680c6118eb600f24d3"
+    },
+    {
+      "path": "data/derived-calculations.json",
+      "before_sha256": "9e1d4dcad0ad0b77bcc53c26f13d0852fd3bbf2f81b74046d8b816205a66ad77",
+      "after_sha256": "977bfcce4ace423bc2dbe7d68a15e6c0a7b2e504376cc3f39fb086b932bf00d7"
+    }
+  ],
+  "recheck_status": "rootによる変更影響確認待ち",
+  "post_response_validation": {
+    "summary": {
+      "errors": 0,
+      "warnings": 79,
+      "information": 5,
+      "json_files": 756,
+      "outline_questions": 150,
+      "record_definitions": 2143,
+      "taxon_index_records": 241,
+      "reference_occurrences": 13083,
+      "archive_reference_occurrences": 87,
+      "relative_links": 924
+    },
+    "batch_issues": [],
+    "verification_sha256": "9a111a69ffdbe6095f0179e54c453929f3a58cb6cccfbef7522b924919604a5f",
+    "all_checks_true": true
+  }
+}

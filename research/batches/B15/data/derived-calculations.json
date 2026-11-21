@@ -1,0 +1,60 @@
+{
+  "source_ids": [
+    "S-B15-003"
+  ],
+  "claim_ids": [
+    "C-B15-007"
+  ],
+  "input_location": "原表はrepo外 primary-b15/farfan2011-rg.txtのTable I。公開repoに原表全セルを再配布しない。",
+  "input_sha256": "9d7e3ace2ff8d1cc9baf1ec87fe556ea10e4c526347cce2b1a1d299a579fa460",
+  "groups": [
+    {
+      "group": "a",
+      "source_locations": "Table I, rows labelled (a)",
+      "rows": 5,
+      "calculation": "各日の捕獲数/当該探索時間を計算し、その方法の行数で単純平均",
+      "mean_daily_rate_per_search_hour": 0.10004290004290003,
+      "rounded_two_decimals": 0.1,
+      "derived_total_captures": 4,
+      "derived_total_team_search_hours": 39.05,
+      "pooled_rate_for_contrast_only": 0.10243277848911653,
+      "meaning": "探索チームの時間であり、6名を掛けた延べ人時ではない。",
+      "unit": "捕獲個体数 / 6名班の探索1時間"
+    },
+    {
+      "group": "b",
+      "source_locations": "Table I, rows labelled (b)",
+      "rows": 3,
+      "calculation": "各日の捕獲数/当該探索時間を計算し、その方法の行数で単純平均",
+      "mean_daily_rate_per_search_hour": 1.4506604506604508,
+      "rounded_two_decimals": 1.45,
+      "derived_total_captures": 26,
+      "derived_total_team_search_hours": 18.0,
+      "pooled_rate_for_contrast_only": 1.4444444444444444,
+      "meaning": "探索チームの時間であり、6名を掛けた延べ人時ではない。",
+      "unit": "捕獲個体数 / 6名班の探索1時間"
+    },
+    {
+      "group": "c",
+      "source_locations": "Table I, rows labelled (c)",
+      "rows": 3,
+      "calculation": "各日の捕獲数/当該探索時間を計算し、その方法の行数で単純平均",
+      "mean_daily_rate_per_search_hour": 5.476190476190476,
+      "rounded_two_decimals": 5.48,
+      "derived_total_captures": 24,
+      "derived_total_team_search_hours": 4.4,
+      "pooled_rate_for_contrast_only": 5.454545454545454,
+      "meaning": "探索チームの時間であり、6名を掛けた延べ人時ではない。",
+      "unit": "捕獲個体数 / 6名班の探索1時間"
+    }
+  ],
+  "rounding_matches_published": true,
+  "cannot_estimate": [
+    "個体群密度",
+    "統計的な検出確率",
+    "全種の最適人数",
+    "昼夜だけの因果効果"
+  ],
+  "conditions": "11日/11区間、6名チーム、Málagaの2008年7月無風日。日と場所が方法に重なる。",
+  "computed_at_utc": "2026-11-21T17:13:03.010551+00:00"
+}

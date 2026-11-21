@@ -1,0 +1,85 @@
+{
+  "project": "カメレオンライブラリー",
+  "repository": "https://github.com/chameleonjp-lab/chameleon_library",
+  "batch": "B15",
+  "version": "0.3-reviewed",
+  "research_date": "2026-11-21",
+  "timezone": "Etc/UTC",
+  "local_japan_date": "2026-11-22",
+  "edition_cutoff": "2026-11-20",
+  "initial_base_commit": "b5e7f348b8dff8195689290a03101d928e75143c",
+  "base_commit": "a1d567a0ddcf362a400bb9ed33dda9ff44e26958",
+  "work_branch": "research/B15-observation-welfare-20261122",
+  "is_complete": false,
+  "deliverable_stage": "初稿固定・独立AI全43C照合・2点修正・修正後再確認済み。Draft PR提出前。",
+  "counts": {
+    "questions": 10,
+    "sources": 20,
+    "claims": 43,
+    "searches": 28,
+    "unresolved": 16,
+    "comparisons": 8,
+    "figures": 6
+  },
+  "next_ids": {
+    "S": "S-B15-021",
+    "C": "C-B15-044",
+    "L": "L-B15-029",
+    "U": "U-B15-017",
+    "M": "M-B15-009"
+  },
+  "chapter_figure_next_ids": {
+    "CH26": "F-CH26-04",
+    "CH27": "F-CH27-04"
+  },
+  "question_statuses": {
+    "Q26-01": "限定的回答",
+    "Q26-02": "限定的回答",
+    "Q26-03": "限定的回答",
+    "Q26-04": "調査中",
+    "Q26-05": "限定的回答",
+    "Q27-01": "調査中",
+    "Q27-02": "限定的回答",
+    "Q27-03": "限定的回答",
+    "Q27-04": "限定的回答",
+    "Q27-05": "限定的回答"
+  },
+  "publication": {
+    "state": "未提出",
+    "draft": true,
+    "merged": false,
+    "pr_number": null
+  },
+  "classification": {
+    "accepted_species": 241,
+    "genera": 12,
+    "changed": false,
+    "explicitly_crosswalked_taxa": 10
+  },
+  "independent_ai_review": {
+    "status": "初回全43重要C照合と修正後の影響確認を完了。全43Cを現在の制限内で支持。",
+    "important_claims": 43,
+    "reviewed": 43,
+    "human_peer_review": false,
+    "frozen_files": 29,
+    "frozen_manifest_sha256": "7d04500a15d088f32e632f2839243435170a614bafadb0cbaa6368ec1c311490",
+    "reviewer": "/root",
+    "findings_total": 2,
+    "corrections_applied": 2,
+    "recheck_complete": true,
+    "review_files": [
+      "reviews/independent-root-review.json",
+      "reviews/author-response.json",
+      "reviews/independent-root-recheck.json"
+    ],
+    "findings_resolved": 2,
+    "recheck_date_jst": "2026-11-22"
+  },
+  "limits": [
+    "通常Web検索と原著/公式資料の調査。Deep Researchではない。",
+    "全10Qのうち限定的回答8・調査中2。全種・全飼育条件の完了ではない。",
+    "資料20件/原著11本/整理上10研究系列。厳密な独立データ数は未確定。",
+    "原資料・第三者原表は公開repoへ複製しない。"
+  ],
+  "updated_at": "2026-11-21T17:41:55.655951+00:00"
+}
