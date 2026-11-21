@@ -25,13 +25,16 @@ from urllib.parse import unquote, urlsplit
 TABLES = {"S": "sources.json", "C": "claims.json", "L": "search-log.json",
           "U": "unresolved.json", "F": "figure-designs.json", "M": "study-comparisons.json",
           "H": "history-records.json", "Q": "questions.json"}
-COUNTS = {"sources": "S", "claims": "C", "searches": "L", "unresolved": "U",
+COUNTS = {"sources": "S", "claims": "C", "searches": "L", "search_records": "L", "unresolved": "U",
           "figures": "F", "comparisons": "M", "histories": "H", "questions": "Q"}
 ADDITIONS = {"new_sources": "S", "new_claims": "C", "new_searches": "L",
              "new_unresolved": "U", "new_figures": "F", "new_comparisons": "M",
-             "new_history_records": "H"}
+             "new_history_records": "H", "search_records": "L"}
+NEXT_PREFIXES = {"source": "S", "claim": "C", "search": "L", "unresolved": "U",
+                 "figure": "F", "comparison": "M", "history": "H"}
 RECORD_ID = re.compile(r"([SCLUFMH])-(B\d{2}(?:-\d{2})*)-(\d{3,})\Z")
-ID_IN_TEXT = re.compile(r"(?<![\w-])(?:[SCLUFMH]-B\d{2}(?:-\d{2})*-\d{3,}|T\d{4,}|Q\d{2}[-_]\d{2})(?![\w-])")
+CHAPTER_FIGURE_ID = re.compile(r"F-CH(\d{2})-(\d{2,})\Z")
+ID_IN_TEXT = re.compile(r"(?<![\w-])(?:[SCLUFMH]-B\d{2}(?:-\d{2})*-\d{3,}|F-CH\d{2}-\d{2,}|T\d{4,}|Q\d{2}[-_]\d{2})(?![\w-])")
 QUESTION_ID = re.compile(r"Q\d{2}-\d{2}\Z")
 QUESTION_STATES = {"未着手", "調査中", "回答あり", "限定的回答", "調べても不明", "確認待ち"}
 
@@ -53,6 +56,14 @@ def strict_json(text):
 
 def sha256(data):
     return hashlib.sha256(data).hexdigest()
+
+
+def next_identifier(prefix, batch, identifiers, chapter=None):
+    start = f"F-CH{chapter:02}-" if chapter is not None else f"{prefix}-{batch}-"
+    numbers = [int(value[len(start):]) for value in identifiers
+               if value.startswith(start) and value[len(start):].isdigit()]
+    width = 2 if chapter is not None else 3
+    return start + f"{max(numbers, default=0) + 1:0{width}}"
 
 
 def without_code_blocks(text):
@@ -184,6 +195,12 @@ class Validator:
             location = {"path": path, "index": index, "section": section}
             if prefix == "Q":
                 okay = isinstance(record_id, str) and QUESTION_ID.fullmatch(record_id) and record_id in self.questions
+            elif prefix == "F" and isinstance(record_id, str) and (figure := CHAPTER_FIGURE_ID.fullmatch(record_id)):
+                chapter = int(figure.group(1))
+                if chapter not in self.policy.get("batch_chapters", {}).get(batch, []):
+                    self.issue("error", "figure_outside_batch", path, "図表IDの掲載章が担当範囲外です。", id=record_id, batch=batch, chapter=chapter)
+                    continue
+                okay = int(figure.group(2)) > 0
             else:
                 match = RECORD_ID.fullmatch(record_id) if isinstance(record_id, str) else None
                 okay = match and match.group(1) == prefix and match.group(2) == batch and int(match.group(3)) > 0
@@ -297,13 +314,29 @@ class Validator:
         for field, count in state.get("counts", {}).items():
             if field in COUNTS and count != counts.get(COUNTS[field], 0):
                 self.issue("error", "count_mismatch", path, "宣言件数がこの版の実記録件数と一致しません。", field=field, declared=count, observed=counts.get(COUNTS[field], 0))
-        for prefix, declared in state.get("next_ids", {}).items():
+        declarations = [(field, NEXT_PREFIXES.get(field, field), declared)
+                        for field, declared in state.get("next_ids", {}).items()]
+        numbering = state.get("numbering", {})
+        if not isinstance(numbering, dict):
+            self.issue("error", "invalid_record_shape", path, "採番情報はオブジェクトである必要があります。", field="numbering")
+        else:
+            if "next_search_candidate" in numbering:
+                declarations.append(("numbering.next_search_candidate", "L", numbering["next_search_candidate"]))
+            if "reserved_search_id" in numbering:
+                reserved = numbering["reserved_search_id"]
+                match = RECORD_ID.fullmatch(reserved) if isinstance(reserved, str) else None
+                if not match or match.group(1) != "L" or match.group(2) != batch or int(match.group(3)) < 1:
+                    self.issue("error", "invalid_reference", path, "予約した検索番号の書式・担当範囲が一致しません。", field="numbering.reserved_search_id", id=reserved)
+        for field, prefix, declared in declarations:
             if prefix not in TABLES or prefix == "Q":
                 continue
-            numbers = [int(value.rsplit("-", 1)[1]) for value in identifiers if value.startswith(prefix + "-" + batch + "-")]
-            expected = f"{prefix}-{batch}-{max(numbers, default=0) + 1:03}"
+            figure = CHAPTER_FIGURE_ID.fullmatch(declared) if prefix == "F" and isinstance(declared, str) else None
+            chapter = int(figure.group(1)) if figure else None
+            if chapter is not None and chapter not in self.policy.get("batch_chapters", {}).get(batch, []):
+                self.issue("error", "figure_outside_batch", path, "次の図表IDの掲載章が担当範囲外です。", id=declared, batch=batch, chapter=chapter)
+            expected = next_identifier(prefix, batch, identifiers, chapter)
             if declared != expected:
-                self.issue("error", "next_id_mismatch", path, "次のIDが、この版までの最大番号の次ではありません。", prefix=prefix, declared=declared, expected=expected)
+                self.issue("error", "next_id_mismatch", path, "次のIDが、この版までの最大番号の次ではありません。", field=field, prefix=prefix, declared=declared, expected=expected)
 
     def collect_records(self):
         root = self.root / "research/batches"
@@ -349,7 +382,7 @@ class Validator:
                 for field, prefix in ADDITIONS.items():
                     if field in content:
                         rows = self.register_rows(path, content[field], prefix, batch, field)
-                        additions[prefix] = len(rows)
+                        additions[prefix] = additions.get(prefix, 0) + len(rows)
                         if prefix not in effective and archive.get("verified"):
                             effective[prefix] = archive["catalog_counts"].get(prefix, 0)
                         effective[prefix] += len(rows)
@@ -359,11 +392,17 @@ class Validator:
                 followups.append({"path": path, "new_records": additions,
                                   "issue_updates": len(content.get("issue_updates", [])),
                                   "closed_issue_ids": content.get("closed_issue_ids", [])})
-            next_ids = {prefix: f"{prefix}-{batch}-{max([int(value.rsplit('-', 1)[1]) for value in own_ids if value.startswith(prefix + '-' + batch + '-')], default=0) + 1:03}"
-                        for prefix in effective if prefix != "Q"}
+            next_ids = {prefix: next_identifier(prefix, batch, own_ids) for prefix in effective if prefix != "Q"}
+            figure_chapters = sorted({int(match.group(1)) for value in own_ids if (match := CHAPTER_FIGURE_ID.fullmatch(value))})
+            chapter_figure_next_ids = {f"CH{chapter:02}": next_identifier("F", batch, own_ids, chapter) for chapter in figure_chapters}
+            if figure_chapters and not any(value.startswith(f"F-{batch}-") for value in own_ids):
+                next_ids.pop("F", None)
+                if len(figure_chapters) == 1:
+                    next_ids["F"] = chapter_figure_next_ids[f"CH{figure_chapters[0]:02}"]
             self.batches[batch] = {"coverage": ("legacy_schema_with_verified_archive" if archive.get("verified") else "partial_records_unavailable") if partial else "structured_records",
                                    "baseline_counts": dict(baseline), "followups": followups,
                                    "effective_counts": dict(effective), "next_ids": next_ids,
+                                   "chapter_figure_next_ids": chapter_figure_next_ids,
                                    "archived_catalog_counts": archive.get("catalog_counts", {}),
                                    "effective_count_scope": "認識した現行台帳・追補の種類を集計。直下の基礎台帳が欠ける種類はSHA確認済み元台帳の件数を足す。元台帳自体を現行の新規IDとして再登録しない。",
                                    "research_completion_inferred": False}
@@ -409,17 +448,17 @@ class Validator:
         else:
             self.issue("error", "missing_reference", path, "現行台帳に存在しないIDへの参照です。", id=record_id, field=field)
 
-    def walk_references(self, value, path, field=""):
+    def walk_references(self, value, path, field="", skipped_fields=()):
         if isinstance(value, dict):
             for key, item in value.items():
-                if key in {"next_ids", "baseline_snapshot", "original_result_text"}:
+                if key in {"next_ids", "baseline_snapshot", "original_result_text"} or field + "/" + key in skipped_fields:
                     continue
                 if key.startswith("Q") and re.fullmatch(r"Q\d{2}[-_]\d{2}", key):
                     self.check_reference(key, path, field + "/" + key)
-                self.walk_references(item, path, field + "/" + key)
+                self.walk_references(item, path, field + "/" + key, skipped_fields)
         elif isinstance(value, list):
             for index, item in enumerate(value):
-                self.walk_references(item, path, field + f"/{index}")
+                self.walk_references(item, path, field + f"/{index}", skipped_fields)
         elif isinstance(value, str):
             for match in ID_IN_TEXT.finditer(value):
                 self.check_reference(match.group(), path, field)
@@ -431,7 +470,7 @@ class Validator:
                 # Validate declared fields themselves, not just ID-looking substrings.
                 reference_fields = {"q_ids": "Q", "question_ids": "Q", "source_ids": "S", "claim_ids": "C",
                                     "selected_source_ids": "S", "unresolved_ids": "U", "priority_unresolved_ids": "U",
-                                    "attempts": "L"}
+                                    "figure_ids": "F", "figure_id": "F", "attempts": "L"}
                 if prefix in {"C", "U", "F", "M", "Q"}:
                     reference_fields.update({"q": "Q", "question_id": "Q", "q_id": "Q", "sources": "S", "s": "S"})
                 if prefix == "L":
@@ -450,11 +489,14 @@ class Validator:
                             valid = isinstance(record_id, str) and QUESTION_ID.fullmatch(record_id)
                         else:
                             match = RECORD_ID.fullmatch(record_id) if isinstance(record_id, str) else None
-                            valid = match and match.group(1) == expected_prefix
+                            valid = (match and match.group(1) == expected_prefix) or (expected_prefix == "F" and isinstance(record_id, str) and CHAPTER_FIGURE_ID.fullmatch(record_id))
                         if not valid:
                             self.issue("error", "invalid_question" if expected_prefix == "Q" else "invalid_reference", path,
                                        "参照欄の型または番号の書式が一致しません。", field=field, id=record_id, record=row.get("id"))
-                self.walk_references(row, path, f"/{index}")
+                # This exact followup field was checked as a candidate above; every
+                # other numbering value, including reserved_search_id, stays a reference.
+                skipped_fields = {f"/{index}/numbering/next_search_candidate"} if prefix == "followup" else set()
+                self.walk_references(row, path, f"/{index}", skipped_fields)
                 if prefix in {"C", "U", "F", "M", "Q"}:
                     question_values = [row.get("id")] if prefix == "Q" and "id" in row else []
                     for field in ("q_ids", "q", "q_id", "question_ids", "question_id"):
@@ -625,7 +667,7 @@ class Validator:
         def visit(value, path, pointer=""):
             if isinstance(value, dict):
                 record_id = value.get("id", value.get("q_id"))
-                if isinstance(record_id, str) and (RECORD_ID.fullmatch(record_id) or QUESTION_ID.fullmatch(record_id)):
+                if isinstance(record_id, str) and (RECORD_ID.fullmatch(record_id) or CHAPTER_FIGURE_ID.fullmatch(record_id) or QUESTION_ID.fullmatch(record_id)):
                     definitions[record_id].append({"path": path, "pointer": pointer})
                 for key, item in value.items():
                     visit(item, path, pointer + "/" + key)

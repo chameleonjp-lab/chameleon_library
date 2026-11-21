@@ -1,5 +1,7 @@
 # 共通検査の結果と再実行方法
 
+本書の数値はPR #8の初回整備時点を保存する。後続の形式対応では37試験へ増え、B04・B05・両追補の併用検査を実施した。現在の追加結果は[integration-summary.md](integration-summary.md)と[validation-vrev009.md](validation-vrev009.md)を参照する。
+
 2026年11月21日、Python標準ライブラリだけで動く共通検査を実行した。結果は **`pass_with_limits`（阻害エラー0件、注意15件）**。この表示は、対象にした記録の構造・参照・保存状態を確認できたという意味である。原著の正しさ、研究の完了、書籍への採用を確定した意味ではない。
 
 実行時刻、全ファイルの件数、注意の位置、過去のID重複、旧URLの分類、確認したSHAは [validation-result.json](validation-result.json) を正本とする。JSONは再実行時点の値になる。自動検査の設定は [validation-policy.json](../../validation-policy.json) に保存している。

@@ -107,6 +107,98 @@ class ValidationTests(unittest.TestCase):
         self.assertEqual(status, 1)
         self.assertTrue({"count_mismatch", "next_id_mismatch"} <= {issue["code"] for issue in result["issues"]}, result)
 
+    def test_template_chapter_figures_and_existing_batch_figures_keep_their_ids(self):
+        for record_id, next_id in [("F-CH09-01", "F-CH09-02"), ("F-B04-001", "F-B04-002")]:
+            with self.subTest(record_id=record_id):
+                self.write_json(self.batch + "figure-designs.json", [{"id": record_id, "q": "Q09-01", "sources": ["S-B04-001"]}])
+                self.write_json(self.batch + "drafts/v1/figure-designs.json", [{"id": record_id, "q": "Q09-01"}])
+                self.write_json(self.batch + "project-state.json", {"counts": {"figures": 1}, "next_ids": {"figure": next_id}})
+                status, result = self.run_validation()
+                self.assertEqual(status, 0, result)
+                self.assertEqual(result["batches"]["B04"]["baseline_counts"]["F"], 1)
+                self.assertEqual(result["batches"]["B04"]["next_ids"]["F"], next_id)
+                self.assertEqual(result["historical_ids"]["definitions_also_present_in_current"], 1)
+
+    def test_chapter_figure_ownership_and_next_number_are_checked(self):
+        self.write_json(self.batch + "figure-designs.json", [{"id": "F-CH10-01", "q": "Q09-01"}])
+        self.assert_fails_with("figure_outside_batch")
+        self.write_json(self.batch + "figure-designs.json", [{"id": "F-CH09-01", "q": "Q09-01"}])
+        self.write_json(self.batch + "project-state.json", {"counts": {"figures": 1}, "next_ids": {"figure": "F-CH09-01"}})
+        self.assert_fails_with("next_id_mismatch")
+
+    def test_chapter_figure_references_cannot_be_missing_or_malformed(self):
+        self.write_json(self.batch + "figure-designs.json", [{"id": "F-CH09-01", "q": "Q09-01"}])
+        for reference, code in [("F-CH09-99", "missing_reference"), ("F-CH09-XYZ", "invalid_reference")]:
+            with self.subTest(reference=reference):
+                self.write_json(self.batch + "claims.json", [{"id": "C-B04-001", "q": "Q09-01", "sources": ["S-B04-001"], "figure_ids": [reference]}])
+                self.assert_fails_with(code)
+
+    def search_records_followup_fixture(self):
+        record = {"new_searches": [{"id": "L-B04-001"}],
+                  "search_records": [{"id": "L-B04-002", "question_ids": ["Q09-01"], "sources": ["S-B04-001"]}],
+                  "counts": {"search_records": 2},
+                  "numbering": {"reserved_search_id": "L-B04-002", "next_search_candidate": "L-B04-003"}}
+        path = self.batch + "followups/2026-11-22/records.json"
+        self.write_json(path, record)
+        return path, record
+
+    def test_search_records_alias_preserves_frozen_and_observed_main_boundaries(self):
+        path, record = self.search_records_followup_fixture()
+        self.write_json(self.batch + "followups/2026-11-22/drafts/v1/records.json", record)
+        self.management_fixture()
+        progress_path = "docs/research/progress.json"
+        progress = json.loads((self.root / progress_path).read_text())
+        progress["batches"][0]["record_counts"]["searches"] = 0
+        self.write_json(progress_path, progress)
+        status, result = self.run_validation()
+        self.assertEqual(status, 0, result)
+        self.assertEqual(result["batches"]["B04"]["effective_counts"]["L"], 2)
+        self.assertEqual(result["batches"]["B04"]["followups"][0]["new_records"]["L"], 2)
+        self.assertEqual(result["batches"]["B04"]["next_ids"]["L"], "L-B04-003")
+        subprocess.run(["git", "add", self.batch + "followups"], cwd=self.root, check=True)
+        subprocess.run(["git", "-c", "user.name=Fixture", "-c", "user.email=fixture@example.invalid", "commit", "-qm", "search followup and frozen copy"], cwd=self.root, check=True)
+        observed = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=self.root, text=True).strip()
+        for path in ("docs/research/question-register.json", progress_path):
+            document = json.loads((self.root / path).read_text())
+            document["observed_main"] = observed
+            if "batches" in document:
+                document["batches"][0]["record_counts"]["searches"] = 2
+            self.write_json(path, document)
+        status, result = self.run_validation()
+        self.assertEqual(status, 0, result)
+        self.assertEqual(len(result["batches"]["B04"]["followups"]), 1)
+
+    def test_search_candidate_is_validated_and_other_numbering_fields_remain_references(self):
+        path, original = self.search_records_followup_fixture()
+        for field, value, code in [("next_search_candidate", "L-B04-002", "next_id_mismatch"),
+                                   ("next_search_candidate", "L-B04-XYZ", "next_id_mismatch"),
+                                   ("reserved_search_id", "L-B04-999", "missing_reference"),
+                                   ("reserved_search_id", "L-B04-XYZ", "invalid_reference"),
+                                   ("note", "L-B04-999", "missing_reference")]:
+            with self.subTest(field=field, value=value):
+                record = json.loads(json.dumps(original))
+                record["numbering"][field] = value
+                self.write_json(path, record)
+                self.assert_fails_with(code)
+
+    def test_search_records_alias_rejects_duplicate_ids_and_nonarray_input(self):
+        path, record = self.search_records_followup_fixture()
+        record["search_records"][0]["id"] = "L-B04-001"
+        self.write_json(path, record)
+        self.assert_fails_with("duplicate_id")
+        record["search_records"] = {}
+        self.write_json(path, record)
+        self.assert_fails_with("invalid_record_shape")
+
+    def test_search_count_and_next_id_aliases_are_not_silently_ignored(self):
+        path, record = self.search_records_followup_fixture()
+        record["counts"]["search_records"] = 3
+        record["next_ids"] = {"search": "L-B04-002"}
+        self.write_json(path, record)
+        status, result = self.run_validation()
+        self.assertEqual(status, 1, result)
+        self.assertTrue({"count_mismatch", "next_id_mismatch"} <= {issue["code"] for issue in result["issues"]}, result)
+
     def test_broken_relative_link_and_current_legacy_url_are_rejected(self):
         self.write("README.md", "[Missing](absent.md)\nhttps://github.com/chameleonjp-lab/odoleon\n")
         status, result = self.run_validation()

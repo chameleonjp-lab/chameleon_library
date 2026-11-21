@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "chameleonjp-lab/chameleon_library",
-  "observed_main": "78bf621eb552798218d3da98fbc38748a27f6f5a",
+  "observed_main": "47e94326bb0717c80f3c41b2845c5d215762899b",
   "question_definition": "docs/research/01-book-outline.md",
   "initial_question_count": 150,
   "note": "mainの回答状態と未マージのproposalを分ける。回答ありは執筆受入済みを意味しない。",
@@ -374,9 +374,11 @@
       "main_status": "未着手",
       "evidence_path": null,
       "proposal": {
-        "status": "調査中",
+        "status": "限定的回答",
+        "stage": "引継ぎ可能",
         "branch": "research/B04-senses-20261121",
-        "pr": null
+        "pr": null,
+        "note": "独立AI照合と修正後再確認済み。科学的完了・B19受入ではない。"
       }
     },
     {
@@ -387,9 +389,11 @@
       "main_status": "未着手",
       "evidence_path": null,
       "proposal": {
-        "status": "調査中",
+        "status": "限定的回答",
+        "stage": "引継ぎ可能",
         "branch": "research/B04-senses-20261121",
-        "pr": null
+        "pr": null,
+        "note": "独立AI照合と修正後再確認済み。科学的完了・B19受入ではない。"
       }
     },
     {
@@ -400,9 +404,11 @@
       "main_status": "未着手",
       "evidence_path": null,
       "proposal": {
-        "status": "調査中",
+        "status": "限定的回答",
+        "stage": "引継ぎ可能",
         "branch": "research/B04-senses-20261121",
-        "pr": null
+        "pr": null,
+        "note": "独立AI照合と修正後再確認済み。科学的完了・B19受入ではない。"
       }
     },
     {
@@ -413,9 +419,11 @@
       "main_status": "未着手",
       "evidence_path": null,
       "proposal": {
-        "status": "調査中",
+        "status": "限定的回答",
+        "stage": "引継ぎ可能",
         "branch": "research/B04-senses-20261121",
-        "pr": null
+        "pr": null,
+        "note": "独立AI照合と修正後再確認済み。科学的完了・B19受入ではない。"
       }
     },
     {
@@ -426,9 +434,11 @@
       "main_status": "未着手",
       "evidence_path": null,
       "proposal": {
-        "status": "調査中",
+        "status": "限定的回答",
+        "stage": "引継ぎ可能",
         "branch": "research/B04-senses-20261121",
-        "pr": null
+        "pr": null,
+        "note": "独立AI照合と修正後再確認済み。科学的完了・B19受入ではない。"
       }
     },
     {
@@ -439,9 +449,11 @@
       "main_status": "未着手",
       "evidence_path": null,
       "proposal": {
-        "status": "調査中",
+        "status": "限定的回答",
+        "stage": "引継ぎ可能",
         "branch": "research/B05-feeding-20261121",
-        "pr": null
+        "pr": 9,
+        "note": "独立AI照合と修正後再確認済み。科学的完了・B19受入ではない。"
       }
     },
     {
@@ -452,9 +464,11 @@
       "main_status": "未着手",
       "evidence_path": null,
       "proposal": {
-        "status": "調査中",
+        "status": "限定的回答",
+        "stage": "引継ぎ可能",
         "branch": "research/B05-feeding-20261121",
-        "pr": null
+        "pr": 9,
+        "note": "独立AI照合と修正後再確認済み。科学的完了・B19受入ではない。"
       }
     },
     {
@@ -465,9 +479,11 @@
       "main_status": "未着手",
       "evidence_path": null,
       "proposal": {
-        "status": "調査中",
+        "status": "限定的回答",
+        "stage": "引継ぎ可能",
         "branch": "research/B05-feeding-20261121",
-        "pr": null
+        "pr": 9,
+        "note": "独立AI照合と修正後再確認済み。科学的完了・B19受入ではない。"
       }
     },
     {
@@ -478,9 +494,11 @@
       "main_status": "未着手",
       "evidence_path": null,
       "proposal": {
-        "status": "調査中",
+        "status": "限定的回答",
+        "stage": "引継ぎ可能",
         "branch": "research/B05-feeding-20261121",
-        "pr": null
+        "pr": 9,
+        "note": "独立AI照合と修正後再確認済み。科学的完了・B19受入ではない。"
       }
     },
     {
@@ -491,9 +509,11 @@
       "main_status": "未着手",
       "evidence_path": null,
       "proposal": {
-        "status": "調査中",
+        "status": "限定的回答",
+        "stage": "引継ぎ可能",
         "branch": "research/B05-feeding-20261121",
-        "pr": null
+        "pr": 9,
+        "note": "独立AI照合と修正後再確認済み。科学的完了・B19受入ではない。"
       }
     },
     {
@@ -1396,5 +1416,6 @@
       "evidence_path": null,
       "proposal": null
     }
-  ]
+  ],
+  "updated_at": "2026-11-21T19:08:31.298220+09:00"
 }

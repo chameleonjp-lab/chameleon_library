@@ -638,6 +638,29 @@
       ],
       "minimal_fix": "追補内の履歴対象を現行集計・観測main集計から外す。SHA確認済み元台帳を不足する基礎件数/最大IDの補助と重複ID検査へ使い、新規現行記録には二重登録しない。",
       "observed_after_fix": "実B05+B00feeding copyはerrors0、現行追補1件、S293/C522/L29・次S294/C523/L030。既知S-B00-001再発行はduplicate_id。30試験全通過。"
+    },
+    {
+      "id": "VREV-009",
+      "severity": "重要",
+      "priority": "P1",
+      "title": "正本の章図表番号とsenses追補の検索欄を認識しない",
+      "reported_by": "rootの実B04/B05統合確認、実装担当が正本と照合",
+      "status": "resolved_and_independently_rechecked",
+      "initial_reproduction": "同じ実統合資料に旧コードを適用すると10エラー。F-CH09形式6件をinvalid_idとして排除し図表件数0、search_recordsのL030を登録せずL030/L031の参照を拒否。",
+      "minimal_fix": "正本F-CH形式を担当章・一意性・参照・次番号の検査へ加える。search_recordsをL追加欄として明示し、numbering.next_search_candidateだけを次候補として検査、reserved_search_idは通常参照として残す。既存形式は再採番しない。",
+      "recheck_cases": [
+        "original integration, prior validator",
+        "actual B04+B05+two B00 followups, revised validator",
+        "B04 defines chapter-10 figure",
+        "nonexistent chapter figure reference",
+        "senses reuses next search ID",
+        "senses reserved ID is nonexistent",
+        "duplicate search_records",
+        "search_records not an array",
+        "protected existing B03 scientific claim changed"
+      ],
+      "observed_after_fix": "実B04+B05とB00 feeding/sensesで0エラー・21警告。B04図表6/次F-CH09-07、B00検索30/次L031、追補2件。7負例は期待するエラー。37試験成功。",
+      "remaining_limits": "構造と番号の確認。科学的正しさ・B19受入・外部原著の到達は検査していない。"
     }
   ],
   "positive_checks": [
@@ -2604,5 +2627,596 @@
       "returncode": 0,
       "output": "test_archive_id_style_can_be_declared_without_renumbering_original (test_validate_research.ValidationTests.test_archive_id_style_can_be_declared_without_renumbering_original) ... ok\ntest_archive_manifest_change_cannot_hide_modified_record (test_validate_research.ValidationTests.test_archive_manifest_change_cannot_hide_modified_record) ... ok\ntest_broken_relative_link_and_current_legacy_url_are_rejected (test_validate_research.ValidationTests.test_broken_relative_link_and_current_legacy_url_are_rejected) ... ok\ntest_claim_reference_fields_reject_missing_or_malformed_values (test_validate_research.ValidationTests.test_claim_reference_fields_reject_missing_or_malformed_values) ... ok\ntest_current_id_reuse_in_followup_is_rejected (test_validate_research.ValidationTests.test_current_id_reuse_in_followup_is_rejected) ... ok\ntest_declared_count_and_next_id_are_checked_against_records (test_validate_research.ValidationTests.test_declared_count_and_next_id_are_checked_against_records) ... ok\ntest_duplicate_json_key_is_rejected_instead_of_silently_overwritten (test_validate_research.ValidationTests.test_duplicate_json_key_is_rejected_instead_of_silently_overwritten) ... ok\ntest_every_accepted_question_alias_checks_batch_ownership (test_validate_research.ValidationTests.test_every_accepted_question_alias_checks_batch_ownership) ... ok\ntest_followup_uses_archived_base_count_and_cannot_reissue_archived_id (test_validate_research.ValidationTests.test_followup_uses_archived_base_count_and_cannot_reissue_archived_id) ... ok\ntest_frozen_followup_is_not_counted_in_worktree_or_observed_main (test_validate_research.ValidationTests.test_frozen_followup_is_not_counted_in_worktree_or_observed_main) ... ok\ntest_future_namespace_and_frozen_copy_do_not_create_current_duplicates (test_validate_research.ValidationTests.test_future_namespace_and_frozen_copy_do_not_create_current_duplicates) ... ok\ntest_historical_url_occurrences_are_counted_even_on_the_same_line (test_validate_research.ValidationTests.test_historical_url_occurrences_are_counted_even_on_the_same_line) ... ok\ntest_incomplete_questions_cannot_be_marked_research_complete (test_validate_research.ValidationTests.test_incomplete_questions_cannot_be_marked_research_complete) ... ok\ntest_legacy_question_alias_is_not_accepted_in_new_records (test_validate_research.ValidationTests.test_legacy_question_alias_is_not_accepted_in_new_records) ... ok\ntest_main_observation_is_required_consistent_and_available (test_validate_research.ValidationTests.test_main_observation_is_required_consistent_and_available) ... ok\ntest_management_registry_cannot_double_count_a_question (test_validate_research.ValidationTests.test_management_registry_cannot_double_count_a_question) ... ok\ntest_manifest_cannot_mask_an_evidence_change (test_validate_research.ValidationTests.test_manifest_cannot_mask_an_evidence_change) ... ok\ntest_metadata_permission_does_not_allow_scientific_state_changes (test_validate_research.ValidationTests.test_metadata_permission_does_not_allow_scientific_state_changes) ... ok\ntest_missing_id_in_verified_archive_is_an_error (test_validate_research.ValidationTests.test_missing_id_in_verified_archive_is_an_error) ... ok\ntest_missing_reference_is_rejected (test_validate_research.ValidationTests.test_missing_reference_is_rejected) ... ok\ntest_modified_archived_record_is_not_trusted (test_validate_research.ValidationTests.test_modified_archived_record_is_not_trusted) ... ok\ntest_observed_legacy_main_counts_combine_verified_archive_and_merged_followup (test_validate_research.ValidationTests.test_observed_legacy_main_counts_combine_verified_archive_and_merged_followup) ... ok\ntest_proposal_does_not_change_main_question_status (test_validate_research.ValidationTests.test_proposal_does_not_change_main_question_status) ... ok\ntest_proposed_batch_and_followup_do_not_change_observed_main (test_validate_research.ValidationTests.test_proposed_batch_and_followup_do_not_change_observed_main) ... ok\ntest_proposed_records_cannot_advance_main_state_counts_or_paths (test_validate_research.ValidationTests.test_proposed_records_cannot_advance_main_state_counts_or_paths) ... ok\ntest_question_outside_registered_outline_is_rejected (test_validate_research.ValidationTests.test_question_outside_registered_outline_is_rejected) ... ok\ntest_reviewed_markdown_hash_detects_later_unintended_changes (test_validate_research.ValidationTests.test_reviewed_markdown_hash_detects_later_unintended_changes) ... ok\ntest_unapproved_change_to_existing_evidence_is_rejected (test_validate_research.ValidationTests.test_unapproved_change_to_existing_evidence_is_rejected) ... ok\ntest_unrecognized_followup_shape_is_an_error (test_validate_research.ValidationTests.test_unrecognized_followup_shape_is_an_error) ... ok\ntest_verified_archive_resolves_reference_without_becoming_current_record (test_validate_research.ValidationTests.test_verified_archive_resolves_reference_without_becoming_current_record) ... ok\n\n----------------------------------------------------------------------\nRan 30 tests in 3.019s\n\nOK\n"
     }
-  }
+  },
+  "integration_schema_recheck_vrev009": {
+    "checked_at_utc": "2026-11-21T10:08:09.288494+00:00",
+    "root_head": "9f56eaa8339c3738bfa49a30ef2c2b1919106bf3",
+    "integration_head": "9f56eaa8339c3738bfa49a30ef2c2b1919106bf3",
+    "files": [
+      {
+        "path": "scripts/validate_research.py",
+        "sha256": "0239586967abdbca8871ae1db51aa0c1a879cdf8577e3865ea913f5257bd186a"
+      },
+      {
+        "path": "tests/test_validate_research.py",
+        "sha256": "51b7695e336ea54574c4c4918e69b71c13edcb4ffb6b34ff84d60f04c5f682f7"
+      },
+      {
+        "path": "docs/research/validation-policy.json",
+        "sha256": "0736bad24248896ed5c93efaaaaa8c9101d5559083ce576f00e2af50815cec52"
+      },
+      {
+        "path": ".github/workflows/research-validation.yml",
+        "sha256": "2ddf7b46cc75e5f1322c9dd1b0533da0c8406c0a03801c12a6ab195433c7c180"
+      }
+    ],
+    "workflow_hash_scope": "SHA採取のみ。今回のVREV-009ではcheckout参照先の来歴を再照会していない。",
+    "test_command": "PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s tests -v",
+    "existing_test_count": 37,
+    "existing_tests_passed": true,
+    "existing_test_runtime_seconds": 3.972,
+    "cases": [
+      {
+        "name": "original integration, prior validator",
+        "exit_code": 1,
+        "summary": {
+          "errors": 10,
+          "warnings": 21,
+          "information": 5,
+          "json_files": 253,
+          "outline_questions": 150,
+          "record_definitions": 886,
+          "taxon_index_records": 241,
+          "reference_occurrences": 5218,
+          "archive_reference_occurrences": 58,
+          "relative_links": 317
+        },
+        "error_codes": {
+          "invalid_id": 6,
+          "count_mismatch": 1,
+          "missing_reference": 3
+        },
+        "errors": [
+          {
+            "severity": "error",
+            "code": "invalid_id",
+            "path": "research/batches/B04/figure-designs.json",
+            "message": "記録の番号が書式・担当範囲と一致しません。",
+            "detail": {
+              "id": "F-CH09-01",
+              "index": 0,
+              "section": null
+            }
+          },
+          {
+            "severity": "error",
+            "code": "invalid_id",
+            "path": "research/batches/B04/figure-designs.json",
+            "message": "記録の番号が書式・担当範囲と一致しません。",
+            "detail": {
+              "id": "F-CH09-02",
+              "index": 1,
+              "section": null
+            }
+          },
+          {
+            "severity": "error",
+            "code": "invalid_id",
+            "path": "research/batches/B04/figure-designs.json",
+            "message": "記録の番号が書式・担当範囲と一致しません。",
+            "detail": {
+              "id": "F-CH09-03",
+              "index": 2,
+              "section": null
+            }
+          },
+          {
+            "severity": "error",
+            "code": "invalid_id",
+            "path": "research/batches/B04/figure-designs.json",
+            "message": "記録の番号が書式・担当範囲と一致しません。",
+            "detail": {
+              "id": "F-CH09-04",
+              "index": 3,
+              "section": null
+            }
+          },
+          {
+            "severity": "error",
+            "code": "invalid_id",
+            "path": "research/batches/B04/figure-designs.json",
+            "message": "記録の番号が書式・担当範囲と一致しません。",
+            "detail": {
+              "id": "F-CH09-05",
+              "index": 4,
+              "section": null
+            }
+          },
+          {
+            "severity": "error",
+            "code": "invalid_id",
+            "path": "research/batches/B04/figure-designs.json",
+            "message": "記録の番号が書式・担当範囲と一致しません。",
+            "detail": {
+              "id": "F-CH09-06",
+              "index": 5,
+              "section": null
+            }
+          },
+          {
+            "severity": "error",
+            "code": "count_mismatch",
+            "path": "research/batches/B04/project-state.json",
+            "message": "宣言件数がこの版の実記録件数と一致しません。",
+            "detail": {
+              "field": "figures",
+              "declared": 6,
+              "observed": 0
+            }
+          },
+          {
+            "severity": "error",
+            "code": "missing_reference",
+            "path": "research/batches/B00/followups/2026-11-21-senses/records.json",
+            "message": "現行台帳に存在しないIDへの参照です。",
+            "detail": {
+              "id": "L-B00-030",
+              "field": "/0/search_records/0/id"
+            }
+          },
+          {
+            "severity": "error",
+            "code": "missing_reference",
+            "path": "research/batches/B00/followups/2026-11-21-senses/records.json",
+            "message": "現行台帳に存在しないIDへの参照です。",
+            "detail": {
+              "id": "L-B00-030",
+              "field": "/0/numbering/reserved_search_id"
+            }
+          },
+          {
+            "severity": "error",
+            "code": "missing_reference",
+            "path": "research/batches/B00/followups/2026-11-21-senses/records.json",
+            "message": "現行台帳に存在しないIDへの参照です。",
+            "detail": {
+              "id": "L-B00-031",
+              "field": "/0/numbering/next_search_candidate"
+            }
+          }
+        ]
+      },
+      {
+        "name": "actual B04+B05+two B00 followups, revised validator",
+        "exit_code": 0,
+        "summary": {
+          "errors": 0,
+          "warnings": 21,
+          "information": 5,
+          "json_files": 253,
+          "outline_questions": 150,
+          "record_definitions": 893,
+          "taxon_index_records": 241,
+          "reference_occurrences": 5302,
+          "archive_reference_occurrences": 59,
+          "relative_links": 317
+        },
+        "error_codes": {},
+        "errors": []
+      },
+      {
+        "name": "B04 defines chapter-10 figure",
+        "exit_code": 1,
+        "summary": {
+          "errors": 2,
+          "warnings": 21,
+          "information": 5,
+          "json_files": 253,
+          "outline_questions": 150,
+          "record_definitions": 892,
+          "taxon_index_records": 241,
+          "reference_occurrences": 5289,
+          "archive_reference_occurrences": 59,
+          "relative_links": 317
+        },
+        "error_codes": {
+          "figure_outside_batch": 1,
+          "count_mismatch": 1
+        },
+        "errors": [
+          {
+            "severity": "error",
+            "code": "figure_outside_batch",
+            "path": "research/batches/B04/figure-designs.json",
+            "message": "図表IDの掲載章が担当範囲外です。",
+            "detail": {
+              "id": "F-CH10-01",
+              "batch": "B04",
+              "chapter": 10
+            }
+          },
+          {
+            "severity": "error",
+            "code": "count_mismatch",
+            "path": "research/batches/B04/project-state.json",
+            "message": "宣言件数がこの版の実記録件数と一致しません。",
+            "detail": {
+              "field": "figures",
+              "declared": 6,
+              "observed": 5
+            }
+          }
+        ]
+      },
+      {
+        "name": "nonexistent chapter figure reference",
+        "exit_code": 1,
+        "summary": {
+          "errors": 1,
+          "warnings": 21,
+          "information": 5,
+          "json_files": 253,
+          "outline_questions": 150,
+          "record_definitions": 893,
+          "taxon_index_records": 241,
+          "reference_occurrences": 5303,
+          "archive_reference_occurrences": 59,
+          "relative_links": 317
+        },
+        "error_codes": {
+          "missing_reference": 1
+        },
+        "errors": [
+          {
+            "severity": "error",
+            "code": "missing_reference",
+            "path": "research/batches/B04/claims.json",
+            "message": "現行台帳に存在しないIDへの参照です。",
+            "detail": {
+              "id": "F-CH09-99",
+              "field": "/0/figure_ids/0"
+            }
+          }
+        ]
+      },
+      {
+        "name": "senses reuses next search ID",
+        "exit_code": 1,
+        "summary": {
+          "errors": 1,
+          "warnings": 21,
+          "information": 5,
+          "json_files": 253,
+          "outline_questions": 150,
+          "record_definitions": 893,
+          "taxon_index_records": 241,
+          "reference_occurrences": 5302,
+          "archive_reference_occurrences": 59,
+          "relative_links": 317
+        },
+        "error_codes": {
+          "next_id_mismatch": 1
+        },
+        "errors": [
+          {
+            "severity": "error",
+            "code": "next_id_mismatch",
+            "path": "research/batches/B00/followups/2026-11-21-senses/records.json",
+            "message": "次のIDが、この版までの最大番号の次ではありません。",
+            "detail": {
+              "field": "numbering.next_search_candidate",
+              "prefix": "L",
+              "declared": "L-B00-030",
+              "expected": "L-B00-031"
+            }
+          }
+        ]
+      },
+      {
+        "name": "senses reserved ID is nonexistent",
+        "exit_code": 1,
+        "summary": {
+          "errors": 1,
+          "warnings": 21,
+          "information": 5,
+          "json_files": 253,
+          "outline_questions": 150,
+          "record_definitions": 893,
+          "taxon_index_records": 241,
+          "reference_occurrences": 5302,
+          "archive_reference_occurrences": 59,
+          "relative_links": 317
+        },
+        "error_codes": {
+          "missing_reference": 1
+        },
+        "errors": [
+          {
+            "severity": "error",
+            "code": "missing_reference",
+            "path": "research/batches/B00/followups/2026-11-21-senses/records.json",
+            "message": "現行台帳に存在しないIDへの参照です。",
+            "detail": {
+              "id": "L-B00-031",
+              "field": "/0/numbering/reserved_search_id"
+            }
+          }
+        ]
+      },
+      {
+        "name": "duplicate search_records",
+        "exit_code": 1,
+        "summary": {
+          "errors": 1,
+          "warnings": 21,
+          "information": 5,
+          "json_files": 253,
+          "outline_questions": 150,
+          "record_definitions": 894,
+          "taxon_index_records": 241,
+          "reference_occurrences": 5320,
+          "archive_reference_occurrences": 61,
+          "relative_links": 317
+        },
+        "error_codes": {
+          "duplicate_id": 1
+        },
+        "errors": [
+          {
+            "severity": "error",
+            "code": "duplicate_id",
+            "path": "research/batches/B00/followups/2026-11-21-senses/records.json",
+            "message": "現行の台帳で同じIDを再定義しています。",
+            "detail": {
+              "id": "L-B00-030",
+              "first": {
+                "path": "research/batches/B00/followups/2026-11-21-senses/records.json",
+                "index": 0,
+                "section": "search_records"
+              },
+              "second": {
+                "path": "research/batches/B00/followups/2026-11-21-senses/records.json",
+                "index": 1,
+                "section": "search_records"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "search_records not an array",
+        "exit_code": 1,
+        "summary": {
+          "errors": 3,
+          "warnings": 21,
+          "information": 5,
+          "json_files": 253,
+          "outline_questions": 150,
+          "record_definitions": 892,
+          "taxon_index_records": 241,
+          "reference_occurrences": 5284,
+          "archive_reference_occurrences": 57,
+          "relative_links": 317
+        },
+        "error_codes": {
+          "invalid_record_shape": 1,
+          "next_id_mismatch": 1,
+          "missing_reference": 1
+        },
+        "errors": [
+          {
+            "severity": "error",
+            "code": "invalid_record_shape",
+            "path": "research/batches/B00/followups/2026-11-21-senses/records.json",
+            "message": "台帳の記録は配列である必要があります。",
+            "detail": {
+              "section": "search_records"
+            }
+          },
+          {
+            "severity": "error",
+            "code": "next_id_mismatch",
+            "path": "research/batches/B00/followups/2026-11-21-senses/records.json",
+            "message": "次のIDが、この版までの最大番号の次ではありません。",
+            "detail": {
+              "field": "numbering.next_search_candidate",
+              "prefix": "L",
+              "declared": "L-B00-031",
+              "expected": "L-B00-030"
+            }
+          },
+          {
+            "severity": "error",
+            "code": "missing_reference",
+            "path": "research/batches/B00/followups/2026-11-21-senses/records.json",
+            "message": "現行台帳に存在しないIDへの参照です。",
+            "detail": {
+              "id": "L-B00-030",
+              "field": "/0/numbering/reserved_search_id"
+            }
+          }
+        ]
+      },
+      {
+        "name": "protected existing B03 scientific claim changed",
+        "exit_code": 1,
+        "summary": {
+          "errors": 1,
+          "warnings": 21,
+          "information": 5,
+          "json_files": 253,
+          "outline_questions": 150,
+          "record_definitions": 893,
+          "taxon_index_records": 241,
+          "reference_occurrences": 5302,
+          "archive_reference_occurrences": 59,
+          "relative_links": 317
+        },
+        "error_codes": {
+          "protected_file_changed": 1
+        },
+        "errors": [
+          {
+            "severity": "error",
+            "code": "protected_file_changed",
+            "path": "research/batches/B03/claims.json",
+            "message": "変更を許可していない既存資料のSHAが変わっています。",
+            "detail": {
+              "baseline_sha256": "bcd64411c6c7c44ad2e83d2f171b373c21961043ae802ca7caec64d3880b1933",
+              "current_sha256": "c3c19ff78640f676454f65b32c24bfec3211c5a3a9d3cbeb66826ba52cc9cf41"
+            }
+          }
+        ]
+      }
+    ],
+    "normal_batch_summaries": {
+      "B00": {
+        "coverage": "legacy_schema_with_verified_archive",
+        "baseline_counts": {},
+        "followups": [
+          {
+            "path": "research/batches/B00/followups/2026-11-21-feeding/records.json",
+            "new_records": {
+              "S": 0,
+              "C": 0,
+              "L": 1
+            },
+            "issue_updates": 1,
+            "closed_issue_ids": []
+          },
+          {
+            "path": "research/batches/B00/followups/2026-11-21-senses/records.json",
+            "new_records": {
+              "S": 0,
+              "C": 0,
+              "L": 1
+            },
+            "issue_updates": 1,
+            "closed_issue_ids": []
+          }
+        ],
+        "effective_counts": {
+          "S": 293,
+          "C": 522,
+          "L": 30
+        },
+        "next_ids": {
+          "S": "S-B00-294",
+          "C": "C-B00-523",
+          "L": "L-B00-031"
+        },
+        "chapter_figure_next_ids": {},
+        "archived_catalog_counts": {
+          "S": 293,
+          "C": 522,
+          "Q": 10,
+          "L": 28,
+          "U": 19
+        },
+        "effective_count_scope": "認識した現行台帳・追補の種類を集計。直下の基礎台帳が欠ける種類はSHA確認済み元台帳の件数を足す。元台帳自体を現行の新規IDとして再登録しない。",
+        "research_completion_inferred": false
+      },
+      "B04": {
+        "coverage": "structured_records",
+        "baseline_counts": {
+          "S": 25,
+          "C": 40,
+          "L": 47,
+          "U": 14,
+          "F": 6,
+          "Q": 5
+        },
+        "followups": [],
+        "effective_counts": {
+          "S": 25,
+          "C": 40,
+          "L": 47,
+          "U": 14,
+          "F": 6,
+          "Q": 5
+        },
+        "next_ids": {
+          "S": "S-B04-026",
+          "C": "C-B04-041",
+          "L": "L-B04-048",
+          "U": "U-B04-015",
+          "F": "F-CH09-07"
+        },
+        "chapter_figure_next_ids": {
+          "CH09": "F-CH09-07"
+        },
+        "archived_catalog_counts": {},
+        "effective_count_scope": "認識した現行台帳・追補の種類を集計。直下の基礎台帳が欠ける種類はSHA確認済み元台帳の件数を足す。元台帳自体を現行の新規IDとして再登録しない。",
+        "research_completion_inferred": false
+      },
+      "B05": {
+        "coverage": "structured_records",
+        "baseline_counts": {
+          "S": 14,
+          "C": 34,
+          "L": 29,
+          "U": 14,
+          "F": 4,
+          "Q": 5
+        },
+        "followups": [],
+        "effective_counts": {
+          "S": 14,
+          "C": 34,
+          "L": 29,
+          "U": 14,
+          "F": 4,
+          "Q": 5
+        },
+        "next_ids": {
+          "S": "S-B05-015",
+          "C": "C-B05-035",
+          "L": "L-B05-030",
+          "U": "U-B05-015",
+          "F": "F-B05-005"
+        },
+        "chapter_figure_next_ids": {},
+        "archived_catalog_counts": {},
+        "effective_count_scope": "認識した現行台帳・追補の種類を集計。直下の基礎台帳が欠ける種類はSHA確認済み元台帳の件数を足す。元台帳自体を現行の新規IDとして再登録しない。",
+        "research_completion_inferred": false
+      }
+    },
+    "management_summary": {
+      "checked": true,
+      "observed_main": "78bf621eb552798218d3da98fbc38748a27f6f5a",
+      "main_batches": [
+        "B00",
+        "B01",
+        "B02",
+        "B03"
+      ],
+      "verified_archive_supplements": [
+        "B00",
+        "B01"
+      ],
+      "question_rows": 150,
+      "batch_rows": 20,
+      "owned_question_count": 150,
+      "main_status_counts": {
+        "確認待ち": 3,
+        "回答あり": 12,
+        "限定的回答": 25,
+        "未着手": 110
+      },
+      "proposal_used_for_main_status": false,
+      "states_compared_to_structured_evidence": 40,
+      "limits": "mainの状態・件数・存在は記録した観測コミットのGit履歴と照合。既存の旧形式バッチはSHA確認済み原物で補助。作業木の提案はmainへ加算せず、別途構造を検査。原著の科学的正しさや観測後のGitHub状態は判定しません。"
+    },
+    "mutation_scope": "元統合木を別ディレクトリへ複製。実装/方針はrootの固定版をコピーし、負例は別コピーの対象JSONだけに順に加えて戻した。原作業木と科学資料は変更しない。",
+    "remaining_blocking_findings": [],
+    "reviewer_changed_implementation": false,
+    "prior_review_preservation": {
+      "prior_json_sha256": "57a013b449aeb9c35db503773c069321fdb73ce4c57dc76f1ab1fdc53a214347",
+      "prior_markdown_sha256": "86ccca0577810e669fd3702540c33a9e281295fb4b100f144c8f16ea8d0f9244",
+      "original_initial_snapshot_preserved": true,
+      "findings_001_to_008_preserved": true
+    },
+    "conclusion": "VREV-009の修正を独立再確認した。追加の探索試験は広げない。過去の科学レビューや章の受入を更新するものではない。"
+  },
+  "latest_recheck_id": "VREV-009"
 }
