@@ -1,0 +1,305 @@
+{
+  "schema_version": "1.0",
+  "batch": "B02",
+  "kind": "literature-followup",
+  "research_date": "2026-11-21",
+  "edition_cutoff": "2026-11-20",
+  "classification": {
+    "accepted_species": 241,
+    "genera": 12,
+    "taxon_ids": [
+      "T0001",
+      "T0241"
+    ],
+    "changed": false
+  },
+  "new_sources": [
+    {
+      "id": "S-B02-070",
+      "title": "Photonic crystals cause active colour change in chameleons",
+      "authors": "Teyssier, J. ほか",
+      "year": 2015,
+      "doi": "10.1038/ncomms7368",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4366488/",
+      "range": "In-vivo photometry and skin structure / Function of D-iridophores",
+      "access": "本文の該当節",
+      "scope": "Furcifer pardalis：成体雄5、成体雌4、幼体4の皮膚組織を検討。細胞構造の観察範囲に限定。"
+    },
+    {
+      "id": "S-B02-071",
+      "title": "Correction: A new twist in the evolution of chameleons uncovers an extremely specialized optic nerve morphology",
+      "authors": "Collins, E. ほか",
+      "year": 2026,
+      "doi": "10.1038/s41598-026-37237-z",
+      "url": "https://www.nature.com/articles/s41598-026-37237-z",
+      "range": "Correction本文とFig.4説明",
+      "access": "訂正文全文",
+      "scope": "2025年原著のHTML版Fig.4のラベル・色表示を修正した通知。比率・標本数を訂正したものではない。"
+    }
+  ],
+  "additional_readings": [
+    "S-B02-001",
+    "S-B02-022",
+    "S-B02-029",
+    "S-B02-030",
+    "S-B02-054",
+    "S-B02-062"
+  ],
+  "new_claims": [
+    {
+      "id": "C-B02-124",
+      "q": [
+        "Q06-03"
+      ],
+      "s": [
+        "S-B02-030"
+      ],
+      "text": "Lugerら（2021）の枝間横断実験で原著Methodsが列挙した成功記録は、木175、塩化ビニル13、紙やすり139、合計327回である。",
+      "scope": "Chamaeleo calyptratus 9個体（雄5・雌4）、飼育下室内試験。成功横断の回数であり、失敗を含む総試行回数・327個体・独立反復数ではない。",
+      "support": "裏付けあり（数の加算と原著の定義）",
+      "decision": "範囲を明記して採用",
+      "issue": "U-B02-018"
+    },
+    {
+      "id": "C-B02-125",
+      "q": [
+        "Q06-03"
+      ],
+      "s": [
+        "S-B02-029"
+      ],
+      "text": "Lugerら（2021）の正式版公開Synopsisは、骨形状と筋配置を組み替えた4つの多体力学モデルで先端型筋配置のモデルが効率的と述べる。",
+      "scope": "計算モデルであり、生体の筋活動・尾の実測保持力や自然選択上の優位を直接実証しない。個別筋の最低効率組合せは著者稿の記述間の食い違いを保留する。",
+      "support": "条件付き（正式版の公開Synopsisのみ）",
+      "decision": "モデルの比較結果に限って採用",
+      "issue": "U-B02-017"
+    },
+    {
+      "id": "C-B02-126",
+      "q": [
+        "Q06-01",
+        "Q06-05"
+      ],
+      "s": [
+        "S-B02-062"
+      ],
+      "text": "Collinsら（2025）のlength-to-distance ratioは、視交叉から眼球強膜接合部までの曲がった視神経経路長を、同じ両端点を結ぶ直線距離で割る定義である。",
+      "scope": "同研究のMethods・Fig.5C。網膜面積・眼球直径・脳長を分母とする指標とは同一視しない。個別比の原表と31データセット対34種の数え方は未確定。",
+      "support": "裏付けあり（定義のみ）",
+      "decision": "定義を採用し、元データ再計算は保留",
+      "issue": "U-B02-043"
+    },
+    {
+      "id": "C-B02-127",
+      "q": [
+        "Q06-01",
+        "Q06-05"
+      ],
+      "s": [
+        "S-B02-062",
+        "S-B02-071"
+      ],
+      "text": "Collinsらの2026年訂正はHTML版の図4のラベル・色表示に関するものであり、PDF版は影響を受けなかったと記される。",
+      "scope": "2026年1月27日の訂正文。比率の定義、標本数、種同定の不一致を解消したとは解釈しない。",
+      "support": "裏付けあり（訂正の対象）",
+      "decision": "出典の版管理に採用",
+      "issue": "U-B02-043"
+    },
+    {
+      "id": "C-B02-128",
+      "q": [
+        "Q06-05"
+      ],
+      "s": [
+        "S-B02-054"
+      ],
+      "text": "Frýdlováら（2019）のResultsには総数150本と群別38・46・67本が併記され、群別合計は151本となる。",
+      "scope": "異なる部類の骨の報告数。カメレオン科の対象は46本と記され、42個体に成長軟骨ありとの記述もあるが、対象の一対一対応と総数不一致は原資料に照らし保留。",
+      "support": "裏付けあり（原文の不一致の存在）",
+      "decision": "不一致として記録。151を著者の訂正値として採用しない",
+      "issue": "U-B02-035"
+    },
+    {
+      "id": "C-B02-129",
+      "q": [
+        "Q06-01",
+        "Q06-04"
+      ],
+      "s": [
+        "S-B02-001"
+      ],
+      "text": "Leaveyらの頭部解剖図譜はオンラインで2025年11月15日に初出、2026年巻号に掲載され、雄1・雌1の成体標本を扱う。",
+      "scope": "Chamaeleo calyptratusの頭部2標本。顎筋の形態差は記述するが、野外の繁殖成功・生体咬合力・肺の共通構造は測っていない。",
+      "support": "裏付けあり（書誌・Methods）",
+      "decision": "版と試料数を明記して採用",
+      "issue": "U-B02-014"
+    },
+    {
+      "id": "C-B02-130",
+      "q": [
+        "Q06-01"
+      ],
+      "s": [
+        "S-B02-070"
+      ],
+      "text": "Teyssierら（2015）はFurcifer pardalisの皮膚の虹色素胞（iridophore）を組織学・電子顕微鏡で確認し、異なる構造を持つ二層について報告している。",
+      "scope": "対象の種・性・発達段階の範囲に限定。これだけで全科の細胞種一覧、脱皮周期、神経支配を確定しない。",
+      "support": "裏付けあり（対象種の細胞観察）",
+      "decision": "「カメレオンの皮膚細胞研究がない」という言い方を退け、B03へ引継ぎ",
+      "issue": "U-B02-045"
+    },
+    {
+      "id": "C-B02-131",
+      "q": [
+        "Q06-02"
+      ],
+      "s": [
+        "S-B02-022"
+      ],
+      "text": "カメレオンの四肢筋骨格の比較論文Molnarらの正式刊行年は2017年（Journal of Morphology 278:1241–1261）である。",
+      "scope": "書誌の訂正。論文にない個体数・骨格・能力の比較値はここから補わない。",
+      "support": "裏付けあり（書誌）",
+      "decision": "2019年論文とする混同を修正",
+      "issue": null
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B02-089",
+      "topic": "Luger2021枝間横断",
+      "q": "Do substrate roughness and gap distance impact gap-bridging strategies in arboreal chameleons 327",
+      "url": "https://backoffice.biblio.ugent.be/download/8694312/8694313",
+      "result": "正式論文PDFのテキスト抽出・Methods pp.33–34で成功横断175、13、139と対象雄5雌4を照合。図版ページの目視取得はこの環境で失敗。"
+    },
+    {
+      "id": "L-B02-090",
+      "topic": "Luger2021多体力学",
+      "q": "Regional Patterning in Tail Vertebral Form and Function in Chameleons 2021 DOI 10.1093/icb/icab125",
+      "url": "https://academic.oup.com/icb/article/61/2/455/6296421",
+      "result": "正式版のSynopsisを確認。四つのモデル、先端型筋配置、最低効率筋に関する限定文を確認。本文は購読案内のみ。"
+    },
+    {
+      "id": "L-B02-091",
+      "topic": "Collins2025視神経・訂正",
+      "q": "A new twist in the evolution of chameleons optic nerve length-to-distance ratio correction",
+      "url": "https://www.nature.com/articles/s41598-025-20357-3",
+      "result": "原著Results・Morphometricsと2026-01-27訂正を確認。分母は直線距離、訂正は図4表示。31データセット対34種は保留。"
+    },
+    {
+      "id": "L-B02-092",
+      "topic": "Frýdlová2019成長軟骨",
+      "q": "Universality indeterminate growth chameleons 150 38 46 67 42",
+      "url": "https://www.nature.com/articles/s41598-019-54573-5",
+      "result": "原著Resultsを確認。150と内訳の151、カメレオン46・軟骨確認42の記載を照合。"
+    },
+    {
+      "id": "L-B02-093",
+      "topic": "Leavey2025/2026頭部アトラス",
+      "q": "3D anatomical atlas Chamaeleo calyptratus Leavey published 15 November 2025",
+      "url": "https://anatomypubs.onlinelibrary.wiley.com/doi/full/10.1002/ar.70077",
+      "result": "オンライン初出2025年11月15日、刊行巻号2026年、Methodsで成体雄1雌1を確認。"
+    },
+    {
+      "id": "L-B02-094",
+      "topic": "Molnar2017四肢比較",
+      "q": "Comparative musculoskeletal anatomy chameleon limbs Molnar 2017 doi",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28517034/",
+      "result": "2017年の正式刊行年、Journal of Morphology 278(9):1241–1261とDOIを確認。"
+    },
+    {
+      "id": "L-B02-095",
+      "topic": "Teyssier2015皮膚細胞",
+      "q": "Photonic crystals cause active colour change in chameleons iridophores",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4366488/",
+      "result": "原著の皮膚組織・TEM節を確認。F. pardalis成体雄5、雌4、幼体4を記録。"
+    }
+  ],
+  "issue_updates": [
+    {
+      "id": "U-B02-018",
+      "state": "継続（部分前進）",
+      "new_fact": "327は原著Methodsに記載の成功横断175+13+139の合計。失敗含む総試行とは別。",
+      "pending": "Supplementary Table 2、本文の雌到達距離、雄25 mm紙やすりの8/5回と80/20%の対応、訂正の有無。"
+    },
+    {
+      "id": "U-B02-017",
+      "state": "継続（部分前進）",
+      "new_fact": "正式版公開Synopsisで先端型筋配置モデルの効率を確認。",
+      "pending": "特定筋の最も非効率な組合せについて著者稿AbstractとResults/Discussionが食い違う。正式版本文・図表・モデル入力が必要。"
+    },
+    {
+      "id": "U-B02-043",
+      "state": "継続（部分前進）",
+      "new_fact": "比の分母は視交叉から強膜接合部までの直線距離と原著Methodsで確認。2026年訂正は図4表示。",
+      "pending": "原表の個々の数値、31データセットとResultsの34種、標本の旧綴りを照合。"
+    },
+    {
+      "id": "U-B02-035",
+      "state": "継続（不一致確認）",
+      "new_fact": "原著Resultsの総150と38+46+67=151の違いを確認。カメレオン46本と42存在の記載を確認。",
+      "pending": "個体別Table 1・訂正の有無・群別合計の集計範囲を照合。原数を上書きしない。"
+    },
+    {
+      "id": "U-B02-045",
+      "state": "継続（範囲限定で前進）",
+      "new_fact": "F. pardalisの皮膚の虹色素胞の観察はTeyssierら2015が原著で示しており「皮膚細胞研究がない」は誤り。",
+      "pending": "種別脱皮間隔、齢差、周期の縦断研究、Irish1988の本文は未確認。"
+    },
+    {
+      "id": "U-B02-015",
+      "state": "継続",
+      "new_fact": "尾の骨・筋の計算モデルの発表を尾神経の直接記録と混同しない。",
+      "pending": "神経走行・感覚受容器・筋電図を測定した一次研究をさらに探索。『存在しない』とは断定しない。"
+    },
+    {
+      "id": "U-B02-016",
+      "state": "継続",
+      "new_fact": "AH0133／BOR21128の地域・現行種はこの照合で特定できない。",
+      "pending": "標本所在館・カタログ・採集地・採集年・旧同定・分類改訂の標本リストを照合。"
+    },
+    {
+      "id": "U-B02-030",
+      "state": "継続",
+      "new_fact": "古い装飾機能論文を未読のまま確定扱いしない。",
+      "pending": "Parcher1974の原著と操作条件・旧Calummaの地域・標本を確認。"
+    },
+    {
+      "id": "U-B02-031",
+      "state": "継続",
+      "new_fact": "Rand1961は現在の検証では書誌の確認に留まる。",
+      "pending": "原著全文、集団・標本・行動の直接根拠。"
+    },
+    {
+      "id": "U-B02-032",
+      "state": "継続",
+      "new_fact": "爬虫類一般の保存収縮値をカメレオン全種の補正式にしない。",
+      "pending": "同一個体の固定前・固定後寸法、液・期間・計測者・器官を対応。"
+    }
+  ],
+  "closed_issue_ids": [],
+  "next_ids": {
+    "S": "S-B02-072",
+    "C": "C-B02-132",
+    "L": "L-B02-096",
+    "U": "U-B02-053",
+    "F": "F-B02-020",
+    "M": "M-B02-027"
+  },
+  "question_status": {
+    "Q06_01": "限定的回答",
+    "Q06_02": "限定的回答",
+    "Q06_03": "限定的回答",
+    "Q06_04": "限定的回答",
+    "Q06_05": "限定的回答"
+  },
+  "verification": {
+    "source_kind": "public original excerpt + formal correction",
+    "independent_scholarly_peer_review": false,
+    "replicated_experiments": false,
+    "replicated_statistical_analysis": false,
+    "confirmed_additions": [
+      "175+13+139=327",
+      "38+46+67=151"
+    ]
+  }
+}
