@@ -1,0 +1,25 @@
+{
+  "purpose": "初期入力の記録を保持し、管理PR後の入力との差を別に確認する。",
+  "date_utc": "2026-11-21T15:37:31.389434+00:00",
+  "initial_base_commit": "6c5535ef6ec68beeba9d921969b2494223cbfc1a",
+  "integration_base_commit": "b5e7f348b8dff8195689290a03101d928e75143c",
+  "initial_input_audit_preserved": true,
+  "fixed_draft_preserved": true,
+  "changes": [
+    {
+      "path": "docs/research/00-research-plan.md",
+      "initial_sha256": "1ac8f941ab844568e4c6b6bd00e2eac0cd711e05bd25b17351f8523e3ee13051",
+      "integration_sha256": "5dddb48a9d4392219a95d2c2aebcd13a5aa055f9a0a6c3fd0d9fa687408ed6d6",
+      "difference_review": "既存バッチと次の着手先の進捗文のみ。正規Q、分類、情報締切、科学資料、調査の受入条件に変更なし。",
+      "accepted_for_integration": true
+    },
+    {
+      "path": "docs/research/04-deep-research-prompts.md",
+      "initial_sha256": "0daff9992a422ef2d25885cb025af7223fcea5578c2e507c441e109ce0b1da4c",
+      "integration_sha256": "af23c19f4e11a3d4d176d5f9c74579fb53febdd26ba94a0686e176cd60dd05bb",
+      "difference_review": "既存バッチと次の着手先の進捗文のみ。正規Q、分類、情報締切、科学資料、調査の受入条件に変更なし。",
+      "accepted_for_integration": true
+    }
+  ],
+  "scope": "git diff初期base..integrationを担当者が確認。初期の閲覧記録を最新mainで読んだことには置換しない。"
+}

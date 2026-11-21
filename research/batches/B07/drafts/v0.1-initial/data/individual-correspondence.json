@@ -1,0 +1,251 @@
+[
+  {
+    "source_id": "S-B07-001",
+    "study_group": "Drown-2022-antipredator",
+    "sample": {
+      "animals_enrolled": 27,
+      "animals_analyzed": 26,
+      "sex": "雄",
+      "exclusion": "健康状態が悪化した1個体を除外",
+      "behavior_design": "2植生条件×2模型×4反復＝16試行/個体。実データの全行数は未監査。",
+      "performance": "咬合4試行、走行15試行の各最大値を使用"
+    },
+    "individual_identifiers_available": "全個体IDの対応表は未取得",
+    "inference": "論文内の個体・試行の反復を区別。論文間の総個体数を計算しない。"
+  },
+  {
+    "source_id": "S-B07-002",
+    "study_group": "Luger-gap-2018-2019",
+    "sample": {
+      "animals": 9,
+      "male": 5,
+      "female": 4,
+      "age": "成体、1歳以上",
+      "successful_trials": 327,
+      "successful_by_surface": {
+        "wood": 175,
+        "PVC": 13,
+        "sandpaper": 139
+      },
+      "all_attempts": null
+    },
+    "individual_identifiers_available": "全個体IDの対応表は未取得",
+    "inference": "論文内の個体・試行の反復を区別。論文間の総個体数を計算しない。"
+  },
+  {
+    "source_id": "S-B07-003",
+    "study_group": "Cuadrado-Spain-1993-1998",
+    "sample": {
+      "tagged_males": 34,
+      "years": {
+        "1993": 22,
+        "1995": 6,
+        "1996": 6
+      },
+      "stable_territory_males": 15,
+      "removal_pairs": 10,
+      "sham_pairs": 9,
+      "removal_year": 1998
+    },
+    "individual_identifiers_available": "全個体IDの対応表は未取得",
+    "inference": "論文内の個体・試行の反復を区別。論文間の総個体数を計算しない。"
+  },
+  {
+    "source_id": "S-B07-004",
+    "study_group": "StuartFox-2008-predator-model",
+    "sample": {
+      "animals": 16,
+      "male": 8,
+      "female": 8,
+      "stage": "成体",
+      "design": "各個体に鳥とヘビの模型、提示順を均等化"
+    },
+    "individual_identifiers_available": "全個体IDの対応表は未取得",
+    "inference": "論文内の個体・試行の反復を区別。論文間の総個体数を計算しない。"
+  },
+  {
+    "source_id": "S-B07-005",
+    "study_group": "Lustig-avoidance-2006-2009",
+    "sample": {
+      "narrow_pole_animals": 24,
+      "wide_pole_animals": 17,
+      "unique_animals_across_groups": null,
+      "no_threat_control_animals": 4,
+      "moving_threat_control_animals": 2
+    },
+    "individual_identifiers_available": "全個体IDの対応表は未取得",
+    "inference": "論文内の個体・試行の反復を区別。論文間の総個体数を計算しない。"
+  },
+  {
+    "source_id": "S-B07-006",
+    "study_group": "Eckhardt-Kirindy-2013-2015",
+    "sample": {
+      "unique_wild_animals": null,
+      "captive_animals": 40,
+      "captive_male": 20,
+      "captive_female": 20,
+      "captive_males_with_coccidiosis_and_death": 2,
+      "unit_warning": "糞・血液・外部寄生の試料/観察数は同じ個体に反復。Table1の種別計と雌雄計、本文の感染試料数が一致しない。"
+    },
+    "individual_identifiers_available": "全個体IDの対応表は未取得",
+    "inference": "論文内の個体・試行の反復を区別。論文間の総個体数を計算しない。"
+  },
+  {
+    "source_id": "S-B07-008",
+    "study_group": "Ballen-juvenile-2011-2012",
+    "sample": {
+      "social_male_animals": 22,
+      "social_female_animals": 13,
+      "male_contests": 15,
+      "female_contests": 11,
+      "feeding_recordings": 769,
+      "feeding_unique_animals": null,
+      "warning": "769は映像記録、35は社会試験個体。個体は複数対戦に再使用。"
+    },
+    "individual_identifiers_available": "全個体IDの対応表は未取得",
+    "inference": "論文内の個体・試行の反復を区別。論文間の総個体数を計算しない。"
+  },
+  {
+    "source_id": "S-B07-009",
+    "study_group": "Ligon-contest-2011",
+    "sample": {
+      "animals": 10,
+      "sex_stage": "成体雄",
+      "contests": 45,
+      "both_display_subset": 17,
+      "body_patches": 28,
+      "photo_interval_s": 4
+    },
+    "individual_identifiers_available": "全個体IDの対応表は未取得",
+    "inference": "論文内の個体・試行の反復を区別。論文間の総個体数を計算しない。"
+  },
+  {
+    "source_id": "S-B07-010",
+    "study_group": "Ligon-painted-contests-2016",
+    "sample": {
+      "animals_total": 36,
+      "painted_animals": 27,
+      "contests": 54,
+      "definitive_contests": 27,
+      "both_definitive_trials_animals": 7,
+      "observer_agreement_mean": 0.85,
+      "observer_agreement_median": 0.92
+    },
+    "individual_identifiers_available": "全個体IDの対応表は未取得",
+    "inference": "論文内の個体・試行の反復を区別。論文間の総個体数を計算しない。"
+  },
+  {
+    "source_id": "S-B07-011",
+    "study_group": "Denny-2023-I-II",
+    "sample": {
+      "animals": 11,
+      "C_calyptratus_adult_male": 4,
+      "C_calyptratus_adult_female": 2,
+      "C_calyptratus_juvenile": 4,
+      "C_gracilis_adult_female": 1,
+      "trials_reported": 82,
+      "vibrations_reported": 398,
+      "warning": "異種試行16/17の既存不一致、Table1合算とDiscussionの個体別総数の不一致を保留。"
+    },
+    "individual_identifiers_available": "CM1/CM2/CM3/CM5等は公開表にあるが全対照未取得",
+    "inference": "論文内の個体・試行の反復を区別。論文間の総個体数を計算しない。"
+  },
+  {
+    "source_id": "S-B07-012",
+    "study_group": "KerenRotem-whitebadge-2008-2013",
+    "sample": {
+      "animals": 172,
+      "pair_trials": 121,
+      "male_male_trials": 36,
+      "male_female_trials": 60,
+      "female_female_trials": 25,
+      "pattern_subset": 22,
+      "pattern_male": 11,
+      "pattern_female": 11,
+      "repeat_photo_interval_h": 24
+    },
+    "individual_identifiers_available": "全個体IDの対応表は未取得",
+    "inference": "論文内の個体・試行の反復を区別。論文間の総個体数を計算しない。"
+  },
+  {
+    "source_id": "S-B07-013",
+    "study_group": "StuartFox-tournament-36-107",
+    "sample": {
+      "animals": 36,
+      "sex": "雄",
+      "contests": 107,
+      "unit_warning": "各雄が平均約6相手と対戦。107個体ではない。"
+    },
+    "individual_identifiers_available": "全個体IDの対応表は未取得",
+    "inference": "論文内の個体・試行の反復を区別。論文間の総個体数を計算しない。"
+  },
+  {
+    "source_id": "S-B07-014",
+    "study_group": "StantonJones-Stellenbosch-2024-2025",
+    "sample": {
+      "animals": 38,
+      "female": 17,
+      "male": 19,
+      "sex_unknown": 2,
+      "radio_tagged": 12,
+      "observation_hours": 171.1,
+      "period_days_each": 10,
+      "observation_session_minutes": "60–180"
+    },
+    "individual_identifiers_available": "全個体IDの対応表は未取得",
+    "inference": "論文内の個体・試行の反復を区別。論文間の総個体数を計算しない。"
+  },
+  {
+    "source_id": "S-B07-015",
+    "study_group": "Edmonds-Mandraka-2023",
+    "sample": {
+      "events": 2,
+      "chameleons": 2,
+      "date": "2023-12-23",
+      "stage": "成体",
+      "sex": null
+    },
+    "individual_identifiers_available": "全個体IDの対応表は未取得",
+    "inference": "論文内の個体・試行の反復を区別。論文間の総個体数を計算しない。"
+  },
+  {
+    "source_id": "S-B07-016",
+    "study_group": "Mohanty-cosleep-2021",
+    "sample": {
+      "events": 2,
+      "animals": 4,
+      "sex": null,
+      "stage": "外見上の大きさから成体と推測、捕獲測定なし"
+    },
+    "individual_identifiers_available": "全個体IDの対応表は未取得",
+    "inference": "論文内の個体・試行の反復を区別。論文間の総個体数を計算しない。"
+  },
+  {
+    "source_id": "S-B07-017",
+    "study_group": "Whiting-Hawaii-Kenya-2006",
+    "sample": {
+      "individuals_by_color_state_Hawaii_Kenya": {
+        "dominant": [
+          34,
+          35
+        ],
+        "courtship": [
+          25,
+          32
+        ],
+        "bird_model": [
+          56,
+          23
+        ],
+        "snake_model": [
+          59,
+          38
+        ]
+      },
+      "unique_total": null,
+      "warning": "同個体が複数状態へ参加。条件別nを足さない。"
+    },
+    "individual_identifiers_available": "全個体IDの対応表は未取得",
+    "inference": "論文内の個体・試行の反復を区別。論文間の総個体数を計算しない。"
+  }
+]

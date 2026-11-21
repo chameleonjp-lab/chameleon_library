@@ -1,0 +1,838 @@
+[
+  {
+    "id": "S-B07-001",
+    "authors": [
+      "Rachel M. Drown",
+      "Andrea L. Liebl",
+      "Christopher V. Anderson"
+    ],
+    "year": 2022,
+    "title": "The functional basis for variable antipredatory behavioral strategies in the chameleon Chamaeleo calyptratus",
+    "journal": "Journal of Experimental Biology 225(10):jeb242955",
+    "doi": "10.1242/jeb.242955",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9167576/",
+    "type": "原論文",
+    "access": "原著本文を取得し該当節を確認",
+    "range": "Europe PMC公開XMLのMethods（animals, behavioural trials, bite/sprint/colour）、Results、Discussion、図説明。補足生データ未照合。",
+    "sample": {
+      "animals_enrolled": 27,
+      "animals_analyzed": 26,
+      "sex": "雄",
+      "exclusion": "健康状態が悪化した1個体を除外",
+      "behavior_design": "2植生条件×2模型×4反復＝16試行/個体。実データの全行数は未監査。",
+      "performance": "咬合4試行、走行15試行の各最大値を使用"
+    },
+    "conditions": "C. calyptratus（T0103）。フロリダ移入個体と商業繁殖の幼体。開けた枝組み/密なScheffleraの室内環境、鳥/ヘビ模型。体サイズ・年齢・由来が完全に分離されていない。",
+    "direct_evidence": "行動と体サイズ、相対咬合力、相対走行性能、植生との関係を調べた。模型種別の効果は検出されず、揺れる歩きと落下は各5回未満と報告。",
+    "limitations": "性能の無作為操作ではなく関連の解析。模型反応であり捕食成功・生存は測定していない。走行は観察者による追い立て。",
+    "unread_scope": "記載した閲覧範囲以外の補足・原記録は未確認。",
+    "date_checked": "2026-11-21",
+    "publication_cutoff": "2026-11-20",
+    "adoption": "制限を明記して採用",
+    "prior_ids": [
+      "S-B02-045"
+    ],
+    "independence": "別バッチの同じ論文を独立追試として加算しない。個体総数を論文間で単純合算しない。",
+    "correction_check": "掲載頁・書誌と追加検索の閲覧範囲をsearch-log.jsonに記録。訂正の不存在を保証しない。",
+    "rights": "書誌、リンク、自作要約、最小限の照合計算だけを保存。原著PDF、画像、第三者の原データは同梱しない。",
+    "retrieval_paths": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9167576/fullTextXML"
+    ],
+    "taxon_ids": [
+      "T0103"
+    ],
+    "study_group": "Drown-2022-antipredator"
+  },
+  {
+    "id": "S-B07-002",
+    "authors": [
+      "Allison M. Luger",
+      "Vincent Vermeylen",
+      "Anthony Herrel",
+      "Dominique Adriaens"
+    ],
+    "year": 2021,
+    "title": "Do substrate roughness and gap distance impact gap-bridging strategies in arboreal chameleons?",
+    "journal": "Belgian Journal of Zoology 151:31–45",
+    "doi": "10.26496/bjz.2021.83",
+    "url": "https://backoffice.biblio.ugent.be/download/8694312/8694313",
+    "type": "原論文",
+    "access": "公開原著PDFの本文・方法・結果を確認",
+    "range": "出版社版PDFのMethods、Results、Discussion、図表。Supplementary Tableの全試行原記録は未照合。",
+    "sample": {
+      "animals": 9,
+      "male": 5,
+      "female": 4,
+      "age": "成体、1歳以上",
+      "successful_trials": 327,
+      "successful_by_surface": {
+        "wood": 175,
+        "PVC": 13,
+        "sandpaper": 139
+      },
+      "all_attempts": null
+    },
+    "conditions": "C. calyptratus（T0103）、市販由来、Ghentの室内26°C。2018年3月–2019年5月。径9/25mm、木/PVC/P100紙やすり、間隔0.5–2.0倍（雌雄別の平均肩–腰長が基準）。",
+    "direct_evidence": "長い間隔で尾を巻き付ける動作を記述。最大の成功例は紙やすりの1.75倍条件。2.0倍は成功なし。",
+    "limitations": "成功試行のみを解析し失敗試行を除外。成功率や尾使用の因果効果は算出できない。雄の間隔列に平均130mmと整合しない13mmという記載があり自動補正しない。",
+    "unread_scope": "記載した閲覧範囲以外の補足・原記録は未確認。",
+    "date_checked": "2026-11-21",
+    "publication_cutoff": "2026-11-20",
+    "adoption": "制限を明記して採用",
+    "prior_ids": [
+      "S-B02-030"
+    ],
+    "independence": "別バッチの同じ論文を独立追試として加算しない。個体総数を論文間で単純合算しない。",
+    "correction_check": "掲載頁・書誌と追加検索の閲覧範囲をsearch-log.jsonに記録。訂正の不存在を保証しない。",
+    "rights": "書誌、リンク、自作要約、最小限の照合計算だけを保存。原著PDF、画像、第三者の原データは同梱しない。",
+    "taxon_ids": [
+      "T0103"
+    ],
+    "study_group": "Luger-gap-2018-2019",
+    "related_versions": [
+      "bioRxiv 10.1101/2020.08.21.260596は同研究の前版で独立追試ではない。"
+    ]
+  },
+  {
+    "id": "S-B07-003",
+    "authors": [
+      "Mariano Cuadrado"
+    ],
+    "year": 2001,
+    "title": "Mate guarding and social mating system in male common chameleons (Chamaeleo chamaeleon)",
+    "journal": "Journal of Zoology 255(4):425–435",
+    "doi": "10.1017/S0952836901001510",
+    "url": "https://www.cambridge.org/core/journals/journal-of-zoology/article/abs/mate-guarding-and-social-mating-system-in-male-common-chameleons-chamaeleo-chamaeleon/679A14EED0D82995E67AA49CA1288A1E",
+    "type": "原論文",
+    "access": "著者公開版の本文抽出と出版社要旨を確認",
+    "range": "ResearchGate著者公開全文のMethods（追跡/除去実験）、Results（territory、mate guarding）、Figure3説明。原位置座標・個体別全記録は未確認。",
+    "sample": {
+      "tagged_males": 34,
+      "years": {
+        "1993": 22,
+        "1995": 6,
+        "1996": 6
+      },
+      "stable_territory_males": 15,
+      "removal_pairs": 10,
+      "sham_pairs": 9,
+      "removal_year": 1998
+    },
+    "conditions": "C. chamaeleon（T0104）、スペインCádizの約4haの庭園。1993/1995/1996年夏の雄を追跡。発信機1.8g（体重の10%未満）。単独時1日2回、雌の近くでは日中毎時。",
+    "direct_evidence": "一定の場所を守る雄と雌について移動する雄を区別。安定した区域を持つ15雄の2次元最小凸多角形は244±52m²（平均±標準誤差）。除去10組のうち6組で2日以内に別雄が出現。",
+    "limitations": "区域計算は一時的遠出を除き樹上の高さを含まない。雌・全34雄の平均ではない。観察日数のn=37と追跡34雄に不一致がありこの日数の推定は不採用。除去は雄の存在への操作で体格自体の無作為操作・父性判定ではない。",
+    "unread_scope": "記載した閲覧範囲以外の補足・原記録は未確認。",
+    "date_checked": "2026-11-21",
+    "publication_cutoff": "2026-11-20",
+    "adoption": "制限を明記して採用",
+    "prior_ids": [],
+    "independence": "別バッチの同じ論文を独立追試として加算しない。個体総数を論文間で単純合算しない。",
+    "correction_check": "掲載頁・書誌と追加検索の閲覧範囲をsearch-log.jsonに記録。訂正の不存在を保証しない。",
+    "rights": "書誌、リンク、自作要約、最小限の照合計算だけを保存。原著PDF、画像、第三者の原データは同梱しない。",
+    "retrieval_paths": [
+      "https://www.researchgate.net/publication/231944899_Mate_guarding_and_social_mating_system_in_male_common_chameleons_Chamaeleo_chamaeleon"
+    ],
+    "taxon_ids": [
+      "T0104"
+    ],
+    "study_group": "Cuadrado-Spain-1993-1998"
+  },
+  {
+    "id": "S-B07-004",
+    "authors": [
+      "Devi Stuart-Fox",
+      "Adnan Moussalli",
+      "Martin J. Whiting"
+    ],
+    "year": 2008,
+    "title": "Predator-specific camouflage in chameleons",
+    "journal": "Biology Letters 4:326–329",
+    "doi": "10.1098/rsbl.2008.0173",
+    "url": "https://devistuartfox.com/wp-content/uploads/2013/06/stuart-fox_moussalli_whiting-2008-biol-lett_predator-specific-camouflage.pdf",
+    "type": "原論文",
+    "access": "著者公開の原著PDFを確認",
+    "range": "本文Methods、Results、Discussionと図説明。視覚モデルを再計算してはいない。",
+    "sample": {
+      "animals": 16,
+      "male": 8,
+      "female": 8,
+      "stage": "成体",
+      "design": "各個体に鳥とヘビの模型、提示順を均等化"
+    },
+    "conditions": "B. taeniabronchum（T0017）。南アフリカで夜間採集し翌日試験。鳥（fiscal shrike）・ヘビ（boomslang）の模型、反射光と視覚モデル。",
+    "direct_evidence": "鳥模型のときは背景との色差が小さかった。16個体は両模型で枝の反対側へ回り、体を平たくする程度の模型間差は検出されなかった。",
+    "limitations": "ヘビ視覚は別のヘビ由来の感度、鳥も代理入力を用いる。実際の捕食者の発見・攻撃・捕獲率は測っていない。行動全体が捕食者別に違うとの結論ではない。",
+    "unread_scope": "記載した閲覧範囲以外の補足・原記録は未確認。",
+    "date_checked": "2026-11-21",
+    "publication_cutoff": "2026-11-20",
+    "adoption": "制限を明記して採用",
+    "prior_ids": [
+      "S-B03-003"
+    ],
+    "independence": "別バッチの同じ論文を独立追試として加算しない。個体総数を論文間で単純合算しない。",
+    "correction_check": "掲載頁・書誌と追加検索の閲覧範囲をsearch-log.jsonに記録。訂正の不存在を保証しない。",
+    "rights": "書誌、リンク、自作要約、最小限の照合計算だけを保存。原著PDF、画像、第三者の原データは同梱しない。",
+    "taxon_ids": [
+      "T0017"
+    ],
+    "study_group": "StuartFox-2008-predator-model"
+  },
+  {
+    "id": "S-B07-005",
+    "authors": [
+      "Avichai Lustig",
+      "Hadas Ketter-Katz",
+      "Gadi Katzir"
+    ],
+    "year": 2012,
+    "title": "Visually Guided Avoidance in the Chameleon (Chamaeleo chameleon): Response Patterns and Lateralization",
+    "journal": "PLoS ONE 7:e37875",
+    "doi": "10.1371/journal.pone.0037875",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3369868/",
+    "type": "原論文",
+    "access": "原著XMLの本文を確認",
+    "range": "Methods、Results、controls、Discussion、図説明。動画と元追跡点は未解析。",
+    "sample": {
+      "narrow_pole_animals": 24,
+      "wide_pole_animals": 17,
+      "unique_animals_across_groups": null,
+      "no_threat_control_animals": 4,
+      "moving_threat_control_animals": 2
+    },
+    "conditions": "原著名Chamaeleo chameleonをT0104 C. chamaeleonへ表記対応。イスラエル、2006–2009年。頭幅より細い/太い垂直棒を回し、約120cm先の実験者を脅威として使う。",
+    "direct_evidence": "棒の回転に合わせて脅威と反対側へ位置を修正。脅威を遮る対照では修正が消え、棒を動かさず模型の頭部を動かす小標本の対照でも追従。",
+    "limitations": "24と17を足して41個体としない。全群の個体重複は未確定。自然の捕食者による生存試験ではない。左右の偏りはこの課題の反応。",
+    "unread_scope": "記載した閲覧範囲以外の補足・原記録は未確認。",
+    "date_checked": "2026-11-21",
+    "publication_cutoff": "2026-11-20",
+    "adoption": "制限を明記して採用",
+    "prior_ids": [],
+    "independence": "別バッチの同じ論文を独立追試として加算しない。個体総数を論文間で単純合算しない。",
+    "correction_check": "掲載頁・書誌と追加検索の閲覧範囲をsearch-log.jsonに記録。訂正の不存在を保証しない。",
+    "rights": "書誌、リンク、自作要約、最小限の照合計算だけを保存。原著PDF、画像、第三者の原データは同梱しない。",
+    "taxon_ids": [
+      "T0104"
+    ],
+    "study_group": "Lustig-avoidance-2006-2009",
+    "retrieval_paths": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3369868/fullTextXML"
+    ],
+    "related_prior_ids": [
+      "S-B04-007",
+      "S-B04-008"
+    ]
+  },
+  {
+    "id": "S-B07-006",
+    "authors": [
+      "Falk Eckhardt",
+      "Christina Strube",
+      "Karina A. Mathes",
+      "Frank Mutschmann",
+      "Hauke Thiesler",
+      "Cornelia Kraus",
+      "Peter M. Kappeler"
+    ],
+    "year": 2019,
+    "title": "Parasite burden in a short-lived chameleon, Furcifer labordi",
+    "journal": "International Journal for Parasitology: Parasites and Wildlife 10:231–240",
+    "doi": "10.1016/j.ijppaw.2019.09.010",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812308/",
+    "type": "原論文",
+    "access": "原著XMLの本文・表を確認",
+    "range": "Methods、Results、Discussion、Tables1–6。表の数値整合を自作検算。補足元標本台帳未取得。",
+    "sample": {
+      "unique_wild_animals": null,
+      "captive_animals": 40,
+      "captive_male": 20,
+      "captive_female": 20,
+      "captive_males_with_coccidiosis_and_death": 2,
+      "unit_warning": "糞・血液・外部寄生の試料/観察数は同じ個体に反復。Table1の種別計と雌雄計、本文の感染試料数が一致しない。"
+    },
+    "conditions": "Kirindy森林、2013年11月–2014年7月、2015年1–7月、2015年10–12月。F. labordi（T0120）と原著のF. cf. nicosiai（現行T0125への確定同定はしない）。捕獲・袋内排糞等の試料、血液は5g未満や産卵直前雌を除く。",
+    "direct_evidence": "野外個体の季節に伴う寄生検出の変化と、保護ケージ個体との差を報告。ケージ雄2個体はコクシジウムの検出・体重減少を伴って約5か月齢で死亡。",
+    "limitations": "寄生虫検出は感染による野外死の確定ではない。ケージは食物・水・捕食・社会/繁殖条件も一緒に変わる。表と本文の分母が未解消なため率・総個体数を再計算して採用しない。",
+    "unread_scope": "記載した閲覧範囲以外の補足・原記録は未確認。",
+    "date_checked": "2026-11-21",
+    "publication_cutoff": "2026-11-20",
+    "adoption": "制限を明記して採用",
+    "prior_ids": [],
+    "independence": "2017年の生活史資料（S-B08-011）と調査地域・時期・飼育比較系列が重なる。個体IDの完全対応は未確定で独立した生活史追試に数えない。",
+    "correction_check": "掲載頁・書誌と追加検索の閲覧範囲をsearch-log.jsonに記録。訂正の不存在を保証しない。",
+    "rights": "書誌、リンク、自作要約、最小限の照合計算だけを保存。原著PDF、画像、第三者の原データは同梱しない。",
+    "taxon_ids": [
+      "T0120"
+    ],
+    "taxa_original": [
+      "Furcifer labordi",
+      "Furcifer cf. nicosiai"
+    ],
+    "study_group": "Eckhardt-Kirindy-2013-2015",
+    "related_prior_ids": [
+      "S-B08-011"
+    ],
+    "retrieval_paths": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6812308/fullTextXML"
+    ]
+  },
+  {
+    "id": "S-B07-007",
+    "authors": [
+      "Liran Sagi",
+      "Akiva Topper",
+      "Oded Keynan",
+      "Amos Bouskila",
+      "Oren Kolodny"
+    ],
+    "year": 2026,
+    "title": "Extensive chameleon mortality in mechanized harvest of grapes suggests that wildlife biodiversity in the agricultural matrix may be a double-edged sword",
+    "journal": "Global Ecology and Conservation 65:e04038",
+    "doi": "10.1016/j.gecco.2025.e04038",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2351989425006407",
+    "type": "原論文",
+    "access": "要旨と書誌のみ",
+    "range": "出版社の要旨・検索表示と著者所属大学の書誌/要旨。全文Methods・Results・補足未取得。",
+    "sample": {
+      "sampling_nights": 4,
+      "reptile_records": 105,
+      "chameleon_share_reported": "69%",
+      "raw_chameleon_count": null,
+      "vineyard_population_denominator": null
+    },
+    "conditions": "中規模ワイナリーの処理残渣を4夜探索した研究。要旨の範囲ではカメレオンの正確な種、全個体の生死判定手順、調査年を確定しない。",
+    "direct_evidence": "爬虫類105例の69%がカメレオンと報告。機械収穫による死亡問題の一次研究として存在を確認。",
+    "limitations": "69%は検出爬虫類に占める割合で、畑にいたカメレオンの死亡率ではない。要旨だけで原数72/73や種、死因診断を補わない。自然死因とも分ける。",
+    "unread_scope": "本文・方法・補足・原データは未読。DOIに2025を含むが刊行年は2026。",
+    "date_checked": "2026-11-21",
+    "publication_cutoff": "2026-11-20",
+    "adoption": "要旨で確認できる範囲だけ採用",
+    "prior_ids": [],
+    "independence": "別バッチの同じ論文を独立追試として加算しない。個体総数を論文間で単純合算しない。",
+    "correction_check": "掲載頁・書誌と追加検索の閲覧範囲をsearch-log.jsonに記録。訂正の不存在を保証しない。",
+    "rights": "書誌、リンク、自作要約、最小限の照合計算だけを保存。原著PDF、画像、第三者の原データは同梱しない。",
+    "retrieval_paths": [
+      "https://cris.huji.ac.il/en/publications/extensive-chameleon-mortality-in-mechanized-harvest-of-grapes-sug/",
+      "https://ratio.huji.ac.il/publications/extensive-chameleon-mortality-mechanized-harvest-grapes-suggests-wildlife"
+    ],
+    "publication_date": "2026-01",
+    "taxon_ids": [],
+    "study_group": "Sagi-vineyard-2026"
+  },
+  {
+    "id": "S-B07-008",
+    "authors": [
+      "Cissy Ballen",
+      "Richard Shine",
+      "Mats Olsson"
+    ],
+    "year": 2014,
+    "title": "Effects of early social isolation on the behaviour and performance of juvenile lizards, Chamaeleo calyptratus",
+    "journal": "Animal Behaviour 88:1–6",
+    "doi": "10.1016/j.anbehav.2013.11.010",
+    "url": "https://d47239b3-d0bf-4a74-98e0-2d377d9cb721.filesusr.com/ugd/d0a6b6_a8cff3946849442bbed63c6387a72d89.pdf",
+    "type": "原論文",
+    "access": "著者研究室が公開した原著PDFの全文該当箇所を確認",
+    "range": "Methods、Tables1–2、Results、Discussion、図説明。卵塊/餌課題全個体の対応表は未確認。",
+    "sample": {
+      "social_male_animals": 22,
+      "social_female_animals": 13,
+      "male_contests": 15,
+      "female_contests": 11,
+      "feeding_recordings": 769,
+      "feeding_unique_animals": null,
+      "warning": "769は映像記録、35は社会試験個体。個体は複数対戦に再使用。"
+    },
+    "conditions": "C. calyptratus（T0103）幼体。孵化後を単独/4個体飼育へ分け、約2か月後に同じ性・近い体格で対面。Sydney、2011–2012。給餌課題は孵化直後・30日・60日。飼育容器の形/高さも異なる。",
+    "direct_evidence": "単独育ちでは降参行動が多く、色が暗く鈍い。群れ育ちでは餌への反応時間が短いと報告。攻撃行動の群差は検出されなかった。実験者の接近で色が変わり安静色を取得できなかったと著者が明記。",
+    "limitations": "早期経験の影響と、特定の相手の認識や連合学習の実証は別。餌の遅延をMethodsは発射試行まで、Results/図は捕獲までと表現し終点が不一致。給餌解析の全個体数不明。",
+    "unread_scope": "記載した閲覧範囲以外の補足・原記録は未確認。",
+    "date_checked": "2026-11-21",
+    "publication_cutoff": "2026-11-20",
+    "adoption": "制限を明記して採用",
+    "prior_ids": [],
+    "independence": "別バッチの同じ論文を独立追試として加算しない。個体総数を論文間で単純合算しない。",
+    "correction_check": "掲載頁・書誌と追加検索の閲覧範囲をsearch-log.jsonに記録。訂正の不存在を保証しない。",
+    "rights": "書誌、リンク、自作要約、最小限の照合計算だけを保存。原著PDF、画像、第三者の原データは同梱しない。",
+    "taxon_ids": [
+      "T0103"
+    ],
+    "study_group": "Ballen-juvenile-2011-2012",
+    "retrieval_paths": [
+      "https://ballenlab.com/publications/"
+    ]
+  },
+  {
+    "id": "S-B07-009",
+    "authors": [
+      "Russell A. Ligon",
+      "Kevin J. McGraw"
+    ],
+    "year": 2013,
+    "title": "Chameleons communicate with complex colour changes during contests: different body regions convey different information",
+    "journal": "Biology Letters 9(6):20130892",
+    "doi": "10.1098/rsbl.2013.0892",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871380/",
+    "type": "原論文",
+    "access": "著者公開PDFの本文・補足の該当箇所を確認",
+    "range": "本文Methods、Results、Discussion。補足の飼育・対戦手順・写真校正の節。全写真・原数値は未再解析。",
+    "sample": {
+      "animals": 10,
+      "sex_stage": "成体雄",
+      "contests": 45,
+      "both_display_subset": 17,
+      "body_patches": 28,
+      "photo_interval_s": 4
+    },
+    "conditions": "C. calyptratus（T0103）、Florida由来、Arizona State Universityの室内。2011年3–5月、総当たり対戦と撮影。紫外光を除く撮影/視覚モデルの条件。",
+    "direct_evidence": "縞の最大の明るさは接近の指標、頭部の明るさは勝敗の指標と関連。部位と観察項目を分けている。",
+    "limitations": "色を操作していない相関研究。17は対戦の部分集合で17個体ではない。人の感情や全種共通の色辞典を検証していない。",
+    "unread_scope": "記載した閲覧範囲以外の補足・原記録は未確認。",
+    "date_checked": "2026-11-21",
+    "publication_cutoff": "2026-11-20",
+    "adoption": "制限を明記して採用",
+    "prior_ids": [
+      "S-B03-005"
+    ],
+    "independence": "別バッチの同じ論文を独立追試として加算しない。個体総数を論文間で単純合算しない。",
+    "correction_check": "掲載頁・書誌と追加検索の閲覧範囲をsearch-log.jsonに記録。訂正の不存在を保証しない。",
+    "rights": "書誌、リンク、自作要約、最小限の照合計算だけを保存。原著PDF、画像、第三者の原データは同梱しない。",
+    "taxon_ids": [
+      "T0103"
+    ],
+    "study_group": "Ligon-contest-2011",
+    "retrieval_paths": [
+      "https://03e7555a-9a73-43bb-a602-6b63da6f93bc.filesusr.com/ugd/bef93c_993d2d0b7d8a4ab5b19db78b61821613.pdf"
+    ]
+  },
+  {
+    "id": "S-B07-010",
+    "authors": [
+      "Russell A. Ligon",
+      "Kevin J. McGraw"
+    ],
+    "year": 2016,
+    "title": "Social costs enforce honesty of a dynamic signal of motivation",
+    "journal": "Proceedings of the Royal Society B 283:20161873",
+    "doi": "10.1098/rspb.2016.1873",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5095389/",
+    "type": "原論文",
+    "access": "著者公開PDFの本文を確認",
+    "range": "Methods（塗色、対戦、観察者）、Results、Tables1–2、Discussion。別添補足の全表・原対戦データ未解析。",
+    "sample": {
+      "animals_total": 36,
+      "painted_animals": 27,
+      "contests": 54,
+      "definitive_contests": 27,
+      "both_definitive_trials_animals": 7,
+      "observer_agreement_mean": 0.85,
+      "observer_agreement_median": 0.92
+    },
+    "conditions": "C. calyptratus（T0103）成体雄。明/暗に塗色し各雄2回、未塗色の未対面相手と対戦。塗色順を均等化し2–8日間隔。24時間以上回復後に試験。",
+    "direct_evidence": "色と実際の攻撃行動が食い違う条件で受ける身体的攻撃が多かった。両処置で勝敗が定まった7雄は2対戦で攻撃有無の分類が一致。",
+    "limitations": "色は操作したが攻撃行動自体は無作為に操作していない。「honesty」は色と行動の一致を指す操作上の名称。観察者一致0.85/0.92は動物の長期的な性格の再現性ではない。",
+    "unread_scope": "記載した閲覧範囲以外の補足・原記録は未確認。",
+    "date_checked": "2026-11-21",
+    "publication_cutoff": "2026-11-20",
+    "adoption": "制限を明記して採用",
+    "prior_ids": [
+      "S-B03-019"
+    ],
+    "independence": "別バッチの同じ論文を独立追試として加算しない。個体総数を論文間で単純合算しない。",
+    "correction_check": "掲載頁・書誌と追加検索の閲覧範囲をsearch-log.jsonに記録。訂正の不存在を保証しない。",
+    "rights": "書誌、リンク、自作要約、最小限の照合計算だけを保存。原著PDF、画像、第三者の原データは同梱しない。",
+    "taxon_ids": [
+      "T0103"
+    ],
+    "study_group": "Ligon-painted-contests-2016",
+    "retrieval_paths": [
+      "https://03e7555a-9a73-43bb-a602-6b63da6f93bc.filesusr.com/ugd/bef93c_26fd388f100d4f20898a207953ea3d01.pdf"
+    ]
+  },
+  {
+    "id": "S-B07-011",
+    "authors": [
+      "Kathryn L. Denny",
+      "Steve Huskey",
+      "Christopher V. Anderson",
+      "Michael E. Smith"
+    ],
+    "year": 2023,
+    "title": "Communication via Biotremors in the Veiled Chameleon (Chamaeleo calyptratus): Part II—Social Contexts",
+    "journal": "Integrative and Comparative Biology 63(2):498–514",
+    "doi": "10.1093/icb/icad084",
+    "url": "https://academic.oup.com/icb/article/63/2/498/7208015",
+    "type": "原論文",
+    "access": "出版社索引の方法・結果・表・考察を部分確認",
+    "range": "出版社本文索引のExperimental design、Table1、Results、Discussion、PubMed要旨。17頁の連続した全本文と全補足は未取得。",
+    "sample": {
+      "animals": 11,
+      "C_calyptratus_adult_male": 4,
+      "C_calyptratus_adult_female": 2,
+      "C_calyptratus_juvenile": 4,
+      "C_gracilis_adult_female": 1,
+      "trials_reported": 82,
+      "vibrations_reported": 398,
+      "warning": "異種試行16/17の既存不一致、Table1合算とDiscussionの個体別総数の不一致を保留。"
+    },
+    "conditions": "商業由来個体を対面。2本の離れた棒で視覚のみ、共通の棒で視覚と振動経路を設ける。C. calyptratus T0103と原著同定C. gracilis（T0106対応暫定）。",
+    "direct_evidence": "求愛や優劣を伴う対面場面に振動を記録。多数の発生が一部雄に偏る。振動の伝達と特定の意味を受け手が読み取ることは別。",
+    "limitations": "82反復試行/398信号を独立個体に換算しない。個体別数値の矛盾の原因は未確定で割合の採用を保留。Part Iと共通系列。",
+    "unread_scope": "全本文・Supplemental Table1の全個体対照・原振動データは未取得。",
+    "date_checked": "2026-11-21",
+    "publication_cutoff": "2026-11-20",
+    "adoption": "制限を明記して採用",
+    "prior_ids": [
+      "S-B04-016"
+    ],
+    "independence": "Part I/IIの共通個体ID・体重があるため別の独立追試にしない。全個体履歴は未照合。",
+    "correction_check": "掲載頁・書誌と追加検索の閲覧範囲をsearch-log.jsonに記録。訂正の不存在を保証しない。",
+    "rights": "書誌、リンク、自作要約、最小限の照合計算だけを保存。原著PDF、画像、第三者の原データは同梱しない。",
+    "taxon_ids": [
+      "T0103"
+    ],
+    "study_group": "Denny-2023-I-II",
+    "related_prior_ids": [
+      "S-B04-015",
+      "U-B04-010",
+      "U-B04-011"
+    ]
+  },
+  {
+    "id": "S-B07-012",
+    "authors": [
+      "Tammy Keren-Rotem",
+      "Uri Roll",
+      "Amos Bouskila",
+      "Eli Geffen"
+    ],
+    "year": 2018,
+    "title": "The contextual separation of lateral white line patterns in chameleons",
+    "journal": "Royal Society Open Science 5:171235",
+    "doi": "10.1098/rsos.171235",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5792910/",
+    "type": "原論文",
+    "access": "原著本文・XMLの方法と結果を確認",
+    "range": "Materials and Methods、Results、Discussion、Tables1–2。写真輪郭の全元データは再解析していない。",
+    "sample": {
+      "animals": 172,
+      "pair_trials": 121,
+      "male_male_trials": 36,
+      "male_female_trials": 60,
+      "female_female_trials": 25,
+      "pattern_subset": 22,
+      "pattern_male": 11,
+      "pattern_female": 11,
+      "repeat_photo_interval_h": 24
+    },
+    "conditions": "C. chamaeleon（T0104）、イスラエルMaharal川流域、2008–2013年5–11月。捕獲翌日に2.5mのFicusの試験木で単独20分と2個体20分。繁殖期は9–10月と定義。",
+    "direct_evidence": "白い側線模様の出現は性・季節・社会場面と関係。22個体の24時間間隔写真では個体内の模様類似が個体間より高い。",
+    "limitations": "個体識別に使える情報が模様にあることと、相手がそれを用いて個体を認識することは別。著者も後者を直接検証していないと明記。短期捕獲後の試験。",
+    "unread_scope": "記載した閲覧範囲以外の補足・原記録は未確認。",
+    "date_checked": "2026-11-21",
+    "publication_cutoff": "2026-11-20",
+    "adoption": "制限を明記して採用",
+    "prior_ids": [],
+    "independence": "別バッチの同じ論文を独立追試として加算しない。個体総数を論文間で単純合算しない。",
+    "correction_check": "掲載頁・書誌と追加検索の閲覧範囲をsearch-log.jsonに記録。訂正の不存在を保証しない。",
+    "rights": "書誌、リンク、自作要約、最小限の照合計算だけを保存。原著PDF、画像、第三者の原データは同梱しない。",
+    "taxon_ids": [
+      "T0104"
+    ],
+    "study_group": "KerenRotem-whitebadge-2008-2013",
+    "retrieval_paths": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5792910/fullTextXML"
+    ]
+  },
+  {
+    "id": "S-B07-013",
+    "authors": [
+      "Devi Stuart-Fox"
+    ],
+    "year": 2006,
+    "title": "Testing game theory models: fighting ability and decision rules in chameleon contests",
+    "journal": "Proceedings of the Royal Society B 273:1555–1561",
+    "doi": "10.1098/rspb.2006.3468",
+    "url": "https://devistuartfox.com/wp-content/uploads/2013/06/stuart-fox-2006-prslb-game-theory.pdf",
+    "type": "原論文",
+    "access": "原著PDFの方法・結果・考察を確認",
+    "range": "pp.1555–1561本文、特にp.1557の方法・モデル定義、結果とモデル限界。元対戦データは未再解析。",
+    "sample": {
+      "animals": 36,
+      "sex": "雄",
+      "contests": 107,
+      "unit_warning": "各雄が平均約6相手と対戦。107個体ではない。"
+    },
+    "conditions": "B. pumilum（T0015）、南アフリカStellenbosch野外採集、室温28°Cの試験場。直前2試合の勝利数を含むモデル。",
+    "direct_evidence": "複数の争いモデルを行動の時間構造と比較。累積的に受けるコストの閾値モデルが候補として残ったが、その全予測が支持されたわけではない。",
+    "limitations": "前勝敗を含む当てはまりは学習機構や意識的判断の直接測定ではない。経験条件を無作為に割り付けた試験ではない。 Resultsには112対戦という別記載もあり、107との関係は未確認。主張の107はMethodsの解析対象として限定する。",
+    "unread_scope": "記載した閲覧範囲以外の補足・原記録は未確認。",
+    "date_checked": "2026-11-21",
+    "publication_cutoff": "2026-11-20",
+    "adoption": "制限を明記して採用",
+    "prior_ids": [],
+    "independence": "MethodsでStuart-Fox et al.の関連論文（Multiple signals in chameleon contests: designing and analysing animal contests as a tournament）と同じ107対戦と明記。新規独立データではなく再解析。",
+    "correction_check": "掲載頁・書誌と追加検索の閲覧範囲をsearch-log.jsonに記録。訂正の不存在を保証しない。",
+    "rights": "書誌、リンク、自作要約、最小限の照合計算だけを保存。原著PDF、画像、第三者の原データは同梱しない。",
+    "taxon_ids": [
+      "T0015"
+    ],
+    "study_group": "StuartFox-tournament-36-107"
+  },
+  {
+    "id": "S-B07-014",
+    "authors": [
+      "Wade K. Stanton-Jones",
+      "Krystal A. Tolley",
+      "Jody M. Barends",
+      "Graham J. Alexander"
+    ],
+    "year": 2025,
+    "title": "A multi-index approach to assessing foraging mode: a case study using chameleons",
+    "journal": "Current Zoology（2025-09-17オンライン先行、巻号は2026）",
+    "doi": "10.1093/cz/zoaf065",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13500167/",
+    "type": "原論文",
+    "access": "原著XMLの方法・結果を確認",
+    "range": "Materials and methods、Results、Table1、Discussion。元個体別時系列は未再解析。",
+    "sample": {
+      "animals": 38,
+      "female": 17,
+      "male": 19,
+      "sex_unknown": 2,
+      "radio_tagged": 12,
+      "observation_hours": 171.1,
+      "period_days_each": 10,
+      "observation_session_minutes": "60–180"
+    },
+    "conditions": "B. pumilum（T0015）、Stellenboschの公園、2024年4月と2025年2月。発信機12個体、他は体表マーク等で追跡。2–4人の観察者が5–10mから双眼鏡で観察。",
+    "direct_evidence": "移動を採餌、体温調節、個体間接触、一般的歩行に分ける。著者は人や犬への反応が目立たないと記す。",
+    "limitations": "移動時間の割合は移動距離/行動範囲/出生地からの分散ではない。人に慣れたという説明は対照実験を伴わない観察上の判断。通年・全天候・全属ではない。",
+    "unread_scope": "記載した閲覧範囲以外の補足・原記録は未確認。",
+    "date_checked": "2026-11-21",
+    "publication_cutoff": "2026-11-20",
+    "adoption": "制限を明記して採用",
+    "prior_ids": [
+      "S-B06-005"
+    ],
+    "independence": "別バッチの同じ論文を独立追試として加算しない。個体総数を論文間で単純合算しない。",
+    "correction_check": "掲載頁・書誌と追加検索の閲覧範囲をsearch-log.jsonに記録。訂正の不存在を保証しない。",
+    "rights": "書誌、リンク、自作要約、最小限の照合計算だけを保存。原著PDF、画像、第三者の原データは同梱しない。",
+    "taxon_ids": [
+      "T0015"
+    ],
+    "study_group": "StantonJones-Stellenbosch-2024-2025",
+    "publication_date": "2025-09-17",
+    "retrieval_paths": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13500167/fullTextXML"
+    ]
+  },
+  {
+    "id": "S-B07-015",
+    "authors": [
+      "Devin A. Edmonds",
+      "Samina S. Sam-Edmonds"
+    ],
+    "year": 2024,
+    "title": "Predation on the chameleons Calumma crypticum Raxworthy and Nussbaum, 2006 and C. gastrotaenia (Boulenger, 1888) by the snake Compsophis infralineatus (Günther, 1882) near Mandraka, Madagascar",
+    "journal": "Herpetology Notes 17:327–328",
+    "doi": null,
+    "url": "https://www.biotaxa.org/hn/article/view/85200/80490",
+    "type": "原論文",
+    "access": "公開原著2頁の本文・写真説明を確認",
+    "range": "本文2頁、Figure1説明。外部動画は未閲覧。",
+    "sample": {
+      "events": 2,
+      "chameleons": 2,
+      "date": "2023-12-23",
+      "stage": "成体",
+      "sex": null
+    },
+    "conditions": "マダガスカルMandraka付近の雨夜。C. gastrotaenia（T0066）1とC. crypticum（T0060）1をCompsophis infralineatusが捕らえていた。精密座標は本成果へ転載しない。",
+    "direct_evidence": "1例は頭からのみ込まれている途中、他例は生きた個体が逃れようとしながらヘビが付着していた。",
+    "limitations": "前者の1.5時間後不在は著者の嚥下完了推測であり完了を連続観察していない。後者も最終生死を未観察。2例から捕食率や確定死亡数を算出しない。",
+    "unread_scope": "記載した閲覧範囲以外の補足・原記録は未確認。",
+    "date_checked": "2026-11-21",
+    "publication_cutoff": "2026-11-20",
+    "adoption": "制限を明記して採用",
+    "prior_ids": [],
+    "independence": "別バッチの同じ論文を独立追試として加算しない。個体総数を論文間で単純合算しない。",
+    "correction_check": "掲載頁・書誌と追加検索の閲覧範囲をsearch-log.jsonに記録。訂正の不存在を保証しない。",
+    "rights": "書誌、リンク、自作要約、最小限の照合計算だけを保存。原著PDF、画像、第三者の原データは同梱しない。",
+    "taxon_ids": [
+      "T0060",
+      "T0066"
+    ],
+    "study_group": "Edmonds-Mandraka-2023",
+    "publication_date": "2024-05-16"
+  },
+  {
+    "id": "S-B07-016",
+    "authors": [
+      "Nitya P. Mohanty",
+      "Krishna Murthy",
+      "B. R. Ansil",
+      "Ashwin Viswanathan"
+    ],
+    "year": 2024,
+    "title": "Co-sleeping in the Indian Chameleon, Chamaeleo zeylanicus Laurenti, 1768",
+    "journal": "Herpetology Notes 17:679–681",
+    "doi": null,
+    "url": "https://www.researchgate.net/publication/385205461_Co-sleeping_in_the_Indian_Chameleon_Chamaeleo_zeylanicus_Laurenti_1768",
+    "type": "原論文",
+    "access": "著者公開版の本文抽出を確認",
+    "range": "本文pp.679–681と図説明の公開抽出。原写真や全調査台帳は未再解析。",
+    "sample": {
+      "events": 2,
+      "animals": 4,
+      "sex": null,
+      "stage": "外見上の大きさから成体と推測、捕獲測定なし"
+    },
+    "conditions": "C. zeylanicus（T0112）、インドKarnatakaの2地点、2021年7月1/17日午前0時半頃。2個体が5cm未満/接触しうる距離で静止。",
+    "direct_evidence": "別々の2夜・2地点で近接して休む個体対を記録。",
+    "limitations": "睡眠は姿勢・静止からの推定で生理的記録なし。性別・血縁・継続性不明。場所不足、配偶関連など代替説明を除けず友情や共同生活を示さない。",
+    "unread_scope": "記載した閲覧範囲以外の補足・原記録は未確認。",
+    "date_checked": "2026-11-21",
+    "publication_cutoff": "2026-11-20",
+    "adoption": "制限を明記して採用",
+    "prior_ids": [],
+    "independence": "別バッチの同じ論文を独立追試として加算しない。個体総数を論文間で単純合算しない。",
+    "correction_check": "掲載頁・書誌と追加検索の閲覧範囲をsearch-log.jsonに記録。訂正の不存在を保証しない。",
+    "rights": "書誌、リンク、自作要約、最小限の照合計算だけを保存。原著PDF、画像、第三者の原データは同梱しない。",
+    "taxon_ids": [
+      "T0112"
+    ],
+    "study_group": "Mohanty-cosleep-2021",
+    "publication_date": "2024-10-24"
+  },
+  {
+    "id": "S-B07-017",
+    "authors": [
+      "Martin J. Whiting",
+      "Brenden S. Holland",
+      "J. Scott Keogh",
+      "Daniel W. A. Noble",
+      "Katrina J. Rankin",
+      "Devi Stuart-Fox"
+    ],
+    "year": 2022,
+    "title": "Invasive chameleons released from predation display more conspicuous colors",
+    "journal": "Science Advances 8(19):eabn2415",
+    "doi": "10.1126/sciadv.abn2415",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9094656/",
+    "type": "原論文",
+    "access": "原著XMLの方法・結果・考察を確認",
+    "range": "Materials and Methods（採集、行動、色測定、視覚モデル）、Results、Discussion。補足全体・元スペクトル未再解析。",
+    "sample": {
+      "individuals_by_color_state_Hawaii_Kenya": {
+        "dominant": [
+          34,
+          35
+        ],
+        "courtship": [
+          25,
+          32
+        ],
+        "bird_model": [
+          56,
+          23
+        ],
+        "snake_model": [
+          59,
+          38
+        ]
+      },
+      "unique_total": null,
+      "warning": "同個体が複数状態へ参加。条件別nを足さない。"
+    },
+    "conditions": "原著T. jacksonii xantholophusを固定T0218 T. jacksonii内の亜種表記として保持。Hawaii/OahuとKenyaの野外採集成体雄、2006年の異なる繁殖季節。捕獲翌日から対面/模型試験。",
+    "direct_evidence": "社会相手と模型への反応色を測り、現地の背景と代理視覚による見つけやすさを比較。Hawaiiの色がより目立つ傾向。",
+    "limitations": "無作為移殖・共通環境飼育・捕食率の直接計測ではない。遺伝と環境/可塑性を分けきれないと著者も述べる。ここから捕食者が全くいない/色で生存が下がると断定しない。",
+    "unread_scope": "記載した閲覧範囲以外の補足・原記録は未確認。",
+    "date_checked": "2026-11-21",
+    "publication_cutoff": "2026-11-20",
+    "adoption": "制限を明記して採用",
+    "prior_ids": [
+      "S-B03-020"
+    ],
+    "independence": "別バッチの同じ論文を独立追試として加算しない。個体総数を論文間で単純合算しない。",
+    "correction_check": "掲載頁・書誌と追加検索の閲覧範囲をsearch-log.jsonに記録。訂正の不存在を保証しない。",
+    "rights": "書誌、リンク、自作要約、最小限の照合計算だけを保存。原著PDF、画像、第三者の原データは同梱しない。",
+    "taxon_ids": [
+      "T0218"
+    ],
+    "study_group": "Whiting-Hawaii-Kenya-2006",
+    "retrieval_paths": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9094656/fullTextXML"
+    ]
+  },
+  {
+    "id": "S-B07-018",
+    "authors": [
+      "Animal Behaviour Group, La Trobe University"
+    ],
+    "year": 2017,
+    "title": "Cryptic walking of chameleons",
+    "journal": "研究室による研究紹介、2017-08-15",
+    "doi": null,
+    "url": "https://www.abg.eriophora.com.au/2017/08/15/cryptic-walking-of-chameleons/",
+    "type": "研究室の一次的研究紹介",
+    "access": "紹介記事の短い本文を確認",
+    "range": "紹介記事2段落。査読論文の方法・統計は未取得。",
+    "sample": {
+      "animals": 1,
+      "sex": "雌",
+      "trials": null
+    },
+    "conditions": "C. calyptratus（T0103）、揺れる植物と風刺激の研究紹介。",
+    "direct_evidence": "揺れる動きに視覚・風の刺激が関わると紹介。",
+    "limitations": "1個体の研究紹介で方法/対照/試行数が不明。葉への擬態が捕食を防ぐという実証には使用しない。",
+    "unread_scope": "記載した閲覧範囲以外の補足・原記録は未確認。",
+    "date_checked": "2026-11-21",
+    "publication_cutoff": "2026-11-20",
+    "adoption": "原著探索の候補として保留",
+    "prior_ids": [
+      "S-B04-025"
+    ],
+    "independence": "別バッチの同じ論文を独立追試として加算しない。個体総数を論文間で単純合算しない。",
+    "correction_check": "掲載頁・書誌と追加検索の閲覧範囲をsearch-log.jsonに記録。訂正の不存在を保証しない。",
+    "rights": "書誌、リンク、自作要約、最小限の照合計算だけを保存。原著PDF、画像、第三者の原データは同梱しない。",
+    "taxon_ids": [
+      "T0103"
+    ],
+    "study_group": "Simms-crypticwalking-introduction"
+  },
+  {
+    "id": "S-B07-019",
+    "authors": [
+      "Torben B. Larsen"
+    ],
+    "year": 1992,
+    "title": "A chameleon as predator of butterflies and its avoidance of known aposematic species",
+    "journal": "Tropical Lepidoptera 3(2):101–104",
+    "doi": null,
+    "url": "https://abdb-africa.org/library/bibliography/2177.pdf",
+    "type": "原論文",
+    "access": "B04の閲覧記録を引継ぎ、B07の再取得は403で未読",
+    "range": "B04のS-B04-018を照合。B07で原文を再確認済みとはしない。",
+    "sample": {
+      "predator_animals_reported_in_B04": 1,
+      "butterfly_presentations_reported_in_B04": 396,
+      "warning": "数字はB04の引継ぎ情報でありB07本文の新規主張に使用しない。"
+    },
+    "conditions": "原著C. dilepis、Botswanaの成体雌1。現行T0105の範囲への対応は未確定。",
+    "direct_evidence": "蝶の捕獲/拒否の歴史的観察の候補。",
+    "limitations": "提示後の拒否と学習、視覚・味・経験の対照をB07で確認できず。証拠主張の根拠には採用しない。",
+    "unread_scope": "B07では原著全文を未読。B04の記録を原著閲覧に読み替えない。",
+    "date_checked": "2026-11-21",
+    "publication_cutoff": "2026-11-20",
+    "adoption": "原文再取得まで保留",
+    "prior_ids": [
+      "S-B04-018"
+    ],
+    "independence": "別バッチの同じ論文を独立追試として加算しない。個体総数を論文間で単純合算しない。",
+    "correction_check": "掲載頁・書誌と追加検索の閲覧範囲をsearch-log.jsonに記録。訂正の不存在を保証しない。",
+    "rights": "書誌、リンク、自作要約、最小限の照合計算だけを保存。原著PDF、画像、第三者の原データは同梱しない。",
+    "taxon_ids": [],
+    "study_group": "Larsen-butterflies-1991"
+  }
+]
