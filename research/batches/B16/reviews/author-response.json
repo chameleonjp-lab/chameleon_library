@@ -1,0 +1,44 @@
+{
+  "author": "B16担当AI",
+  "fixed_at_utc": "2026-11-21T15:39:54.930788+00:00",
+  "fixed_draft_untouched": true,
+  "fixed_manifest_json_sha256": "03a54061108d85c1e57e44e07608e96a407afbb63071ffe5afb3e84332bdf54a",
+  "findings": [
+    {
+      "id": "IR-B16-01",
+      "author_status": "修正済み・独立再確認待ち",
+      "changes": [
+        "C027を日本が締約国となった日と表現し、S019のみを直接根拠とした。",
+        "本文、Q回答、図設計、資料/検索記録を同じ表現へ更新した。",
+        "S019の3（1）締約国数と5（2）我が国の貢献を再閲覧し、参照箇所を特定した。"
+      ],
+      "source_urls": [
+        "https://www.mofa.go.jp/mofaj/gaiko/kankyo/jyoyaku/wasntn.html"
+      ]
+    },
+    {
+      "id": "IR-B16-02",
+      "author_status": "修正済み・独立再確認待ち",
+      "changes": [
+        "C032の参照を2011属履歴とAC32旧名注記に分割した。",
+        "旧名の直接根拠をAC32 Annex Table9 資料内頁59 脚注53と明記した。",
+        "S025、検索L019の再確認履歴、evidence.mdへ同じ取得範囲を記録した。"
+      ],
+      "source_urls": [
+        "https://cites.org/sites/default/files/eng/resources/pub/checklist11/History_of_CITES_listings.pdf",
+        "https://cites.org/sites/default/files/documents/E-AC32-15-01.pdf"
+      ]
+    }
+  ],
+  "new_sources_or_claims_added": false,
+  "counts_preserved": {
+    "S": 26,
+    "C": 34,
+    "L": 24,
+    "U": 11,
+    "Q": 5,
+    "F": 4
+  },
+  "note": "初稿と独立レビュー記録は変更しない。原資料の閲覧範囲や法的確認範囲を広げた扱いにはしない。",
+  "subsequent_independent_recheck": "independent-root-recheck.json"
+}
