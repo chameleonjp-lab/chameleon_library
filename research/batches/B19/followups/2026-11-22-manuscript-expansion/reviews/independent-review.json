@@ -1,0 +1,1027 @@
+{
+  "reviewer": "独立AI reviewer /root/b16_trade",
+  "review_date_utc": "2026-11-21T15:28:24.557162+00:00",
+  "review_type": "固定初稿への独立AIレビュー。人間の学術査読ではない。",
+  "scope": {
+    "important_claims": 48,
+    "reviewed_claims": 48,
+    "CH09_new_claims": 7,
+    "CH10_all_claims": 41,
+    "new_paragraphs_reviewed": 17,
+    "CH09_previous_paragraphs": {
+      "count": 9,
+      "text_unchanged": true,
+      "source_full_reread": false
+    }
+  },
+  "verdict": "4件を修正して再確認する。照合した主要数値の誤記は認めないが、範囲・Q追跡・段落対応・用語説明に修正が必要。",
+  "findings": [
+    {
+      "id": "IR-B19-01",
+      "severity": "medium",
+      "location": "CH09-intake.json C-B04-041〜047",
+      "claim_ids": [
+        "C-B04-041",
+        "C-B04-042",
+        "C-B04-043",
+        "C-B04-044",
+        "C-B04-045",
+        "C-B04-046",
+        "C-B04-047"
+      ],
+      "finding": "今回追加採否7件のquestion_idsがnull。元追補records.jsonのnew_claimsには各Qが存在する。",
+      "evidence": "元票はC041 Q09-02/05、C042–043 Q09-03/05、C044–045 Q09-04/05、C046 Q09-04、C047 Q09-03。",
+      "requested_change": "既存元票からquestion_idsをそのまま移し、Qと採否の追跡を回復する。原著主張の変更は不要。"
+    },
+    {
+      "id": "IR-B19-02",
+      "severity": "medium",
+      "location": "CH10-intake.json / CH10-paragraph-map.json / references.md, CH10-P003",
+      "claim_ids": [
+        "C-B05-036"
+      ],
+      "finding": "C-B05-036は質点と速度成分を使う出力モデルの主張だが、対応付けたP003には1+1個体13+25記録とX線の説明だけがあり、モデルの記述がない。",
+      "evidence": "de Groot 2004 §3(d), pp.766–767はsingle massと速度成分の計算を説明。P003が実際に述べる標本・記録数はC-B05-035の範囲。",
+      "requested_change": "C036を本文への採用候補と実際の掲載から分け、P003の対応から外すか、必要なモデル説明を限定して追加する。採否台帳・段落表・referencesを一致させる。"
+    },
+    {
+      "id": "IR-B19-03",
+      "severity": "medium",
+      "location": "CH10-P006〜P008, source-access.json S-B05-003",
+      "claim_ids": [
+        "C-B05-014",
+        "C-B05-015",
+        "C-B05-016",
+        "C-B05-017",
+        "C-B05-018"
+      ],
+      "finding": "2016年研究の最大値を説明する本文に、採用した映像の体温20–25℃という条件が落ちている。原著Methodsおよび既存C015の条件欄にはある。",
+      "evidence": "Anderson 2016 Methods: body temperature measured orally after every feeding; only 20–25°C feeding sequences used.",
+      "requested_change": "P006で「体温20〜25℃の条件を満たす採食記録」など短く明記し、source-accessの確認範囲にも含める。一般飼育推奨には広げない。"
+    },
+    {
+      "id": "IR-B19-04",
+      "severity": "low",
+      "location": "CH10-P008",
+      "claim_ids": [
+        "C-B05-018",
+        "C-B05-019"
+      ],
+      "finding": "「吻端」「総排出口」と、物理量としての「出力」の説明が、一般向け本文の初出では不足している。数値や研究解釈の誤記ではない。",
+      "evidence": "P008は頭胴長を定義する際にさらに未説明の解剖用語を使う。出力も速度・加速度とは別の量だが意味を説明せず計算手段へ進む。",
+      "requested_change": "まず口先・排せつ口・尾を含まない長さを平易に説明してから頭胴長と呼ぶ。出力には「どれだけ短い時間にエネルギーを渡せるかを表す量」のような説明を付ける。"
+    }
+  ],
+  "claim_coverage": [
+    {
+      "claim_id": "C-B04-041",
+      "chapter": "CH09",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "修正を要する箇所あり",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": [
+        "IR-B19-01"
+      ]
+    },
+    {
+      "claim_id": "C-B04-042",
+      "chapter": "CH09",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "修正を要する箇所あり",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": [
+        "IR-B19-01"
+      ]
+    },
+    {
+      "claim_id": "C-B04-043",
+      "chapter": "CH09",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        12
+      ],
+      "review_result": "修正を要する箇所あり",
+      "reviewed_scope": "Methods p.146、Fig.5 p.149、Visual Acuity p.149。外眼径12/10、Fig.5 10/10、眼軸成体雄1/幼体1を別に確認。",
+      "primary_source_rechecked": [
+        "S-B04-009"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": [
+        "IR-B19-01"
+      ]
+    },
+    {
+      "claim_id": "C-B04-044",
+      "chapter": "CH09",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "修正を要する箇所あり",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": [
+        "IR-B19-01"
+      ]
+    },
+    {
+      "claim_id": "C-B04-045",
+      "chapter": "CH09",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "修正を要する箇所あり",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": [
+        "IR-B19-01"
+      ]
+    },
+    {
+      "claim_id": "C-B04-046",
+      "chapter": "CH09",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        13
+      ],
+      "review_result": "修正を要する箇所あり",
+      "reviewed_scope": "出版社要旨と脚注を今回直接閲覧。二つの原著種名と内耳電位の測定を確認。100–10000/200–600の値は本文に採用していない。",
+      "primary_source_rechecked": [
+        "S-B04-019"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": [
+        "IR-B19-01"
+      ]
+    },
+    {
+      "claim_id": "C-B04-047",
+      "chapter": "CH09",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        10,
+        11
+      ],
+      "review_result": "修正を要する箇所あり",
+      "reviewed_scope": "pp.43–47の要旨・方法・結果・考察。3種8成体、300–400nm反射、小標本で統計比較なしを確認。受け手選択試験は確認範囲にない。",
+      "primary_source_rechecked": [
+        "S-B04-027"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": [
+        "IR-B19-01"
+      ]
+    },
+    {
+      "claim_id": "C-B05-001",
+      "chapter": "CH10",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        1
+      ],
+      "review_result": "限定的な採用を維持可",
+      "reviewed_scope": "pp.3255–3257、Results。段階を分ける記述として限定採用。神経切断や全筋の新しい一般則を追加しない。",
+      "primary_source_rechecked": [
+        "S-B05-004"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-002",
+      "chapter": "CH10",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-003",
+      "chapter": "CH10",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        1,
+        11
+      ],
+      "review_result": "限定的な採用を維持可",
+      "reviewed_scope": "Methods、Results、Fig.8/Table1。本文は筋と舌先形態・保持の関係と装置条件に限定。旧名の現行種再同定はしていない。",
+      "primary_source_rechecked": [
+        "S-B05-004"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-004",
+      "chapter": "CH10",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-005",
+      "chapter": "CH10",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-006",
+      "chapter": "CH10",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        2
+      ],
+      "review_result": "限定的な採用を維持可",
+      "reviewed_scope": "Abstract、§2、§3、Discussion/Conclusions。形態・撮影・計算の支持と、鞘のひずみを直接試験していない限界が一致。",
+      "primary_source_rechecked": [
+        "S-B05-001"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-007",
+      "chapter": "CH10",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-008",
+      "chapter": "CH10",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        4
+      ],
+      "review_result": "限定的な採用を維持可",
+      "reviewed_scope": "Results/Discussion、Table2。低温の両運動の変化と相対的な温度依存の違いを確認。",
+      "primary_source_rechecked": [
+        "S-B05-002"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-009",
+      "chapter": "CH10",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-010",
+      "chapter": "CH10",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-011",
+      "chapter": "CH10",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        4
+      ],
+      "review_result": "限定的な採用を維持可",
+      "reviewed_scope": "Methods: 4個体×各温度10＋1個体×各温度5、3温度=135。個体5と記録135を分離。",
+      "primary_source_rechecked": [
+        "S-B05-002"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-012",
+      "chapter": "CH10",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        5
+      ],
+      "review_result": "限定的な採用を維持可",
+      "reviewed_scope": "Table2本文・脚注。15℃3.4、35℃4.4 m/sは各個体の12.5cm予測値の平均。生データ単純平均でない。",
+      "primary_source_rechecked": [
+        "S-B05-002"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-013",
+      "chapter": "CH10",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "2010本文34.4とTable2の69±12 W/kgの差を再確認。採用値を選ばない保留を支持。",
+      "primary_source_rechecked": [
+        "S-B05-002"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-014",
+      "chapter": "CH10",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        6
+      ],
+      "review_result": "修正を要する箇所あり",
+      "reviewed_scope": "ResultsとTable1画像。55個体279採食、20分類群9属。未記載ラベルを含むため分類群とした判断を支持。",
+      "primary_source_rechecked": [
+        "S-B05-003"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": [
+        "IR-B19-03"
+      ]
+    },
+    {
+      "claim_id": "C-B05-015",
+      "chapter": "CH10",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        6
+      ],
+      "review_result": "修正を要する箇所あり",
+      "reviewed_scope": "Methods/Kinematic and dynamic analyses、Table1脚注。個体最大値と温度条件20–25℃を確認。IR-B19-03。",
+      "primary_source_rechecked": [
+        "S-B05-003"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": [
+        "IR-B19-03"
+      ]
+    },
+    {
+      "claim_id": "C-B05-016",
+      "chapter": "CH10",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        7
+      ],
+      "review_result": "修正を要する箇所あり",
+      "reviewed_scope": "Table1原図R. spinosus行、Fig1説明。2590m/s²を確認。14040W/kgは本文で採用せず、最大値を種の恒常値にしていない。",
+      "primary_source_rechecked": [
+        "S-B05-003"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": [
+        "IR-B19-03"
+      ]
+    },
+    {
+      "claim_id": "C-B05-017",
+      "chapter": "CH10",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        7
+      ],
+      "review_result": "修正を要する箇所あり",
+      "reviewed_scope": "Table1原図Rieppeleon brevicaudatus行の5.41m/s。最大加速度の種と区別している。",
+      "primary_source_rechecked": [
+        "S-B05-003"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": [
+        "IR-B19-03"
+      ]
+    },
+    {
+      "claim_id": "C-B05-018",
+      "chapter": "CH10",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        8
+      ],
+      "review_result": "修正を要する箇所あり",
+      "reviewed_scope": "Resultsの最大2.5SVL、Methodsの投射距離定義。尾を含まない頭胴長であることが正しい。IR-B19-03/04。",
+      "primary_source_rechecked": [
+        "S-B05-003"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": [
+        "IR-B19-03",
+        "IR-B19-04"
+      ]
+    },
+    {
+      "claim_id": "C-B05-019",
+      "chapter": "CH10",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        8
+      ],
+      "review_result": "修正を要する箇所あり",
+      "reviewed_scope": "2010/2016方法。映像位置→速度・加速度→出力という算出と質量補正を直接測定と分ける。IR-B19-04。",
+      "primary_source_rechecked": [
+        "S-B05-002",
+        "S-B05-003"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": [
+        "IR-B19-04"
+      ]
+    },
+    {
+      "claim_id": "C-B05-020",
+      "chapter": "CH10",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        9
+      ],
+      "review_result": "限定的な採用を維持可",
+      "reviewed_scope": "本文粘度測定、Fig1画像。3標本の粘液と鋼球移動による間接推定を確認。7系列を7個体としていない。",
+      "primary_source_rechecked": [
+        "S-B05-005"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-021",
+      "chapter": "CH10",
+      "author_decision": "現段階では掲載見送り",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-022",
+      "chapter": "CH10",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        10
+      ],
+      "review_result": "限定的な採用を維持可",
+      "reviewed_scope": "本文式2–4と接触面積・粘液厚・粘度を扱うモデル説明。保持を説明し得るという条件付き記述を支持。",
+      "primary_source_rechecked": [
+        "S-B05-005"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-023",
+      "chapter": "CH10",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        11
+      ],
+      "review_result": "限定的な採用を維持可",
+      "reviewed_scope": "p.3257方法、p.3261 Fig8/Table1原図・刺激結果。麻酔3個体、開管/封管と刺激の条件、約70%がこの装置比較に限定されている。",
+      "primary_source_rechecked": [
+        "S-B05-004"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-024",
+      "chapter": "CH10",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        12
+      ],
+      "review_result": "限定的な採用を維持可",
+      "reviewed_scope": "Herrelの管・刺激比較とBrauの粘性モデルを別に再読。直ちに相互否定にしない編集判断を支持。",
+      "primary_source_rechecked": [
+        "S-B05-004",
+        "S-B05-005"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-025",
+      "chapter": "CH10",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "Table1原図のN合計56とFの誤差自由度45を確認。原因未確定のまま数字を統一しない。",
+      "primary_source_rechecked": [
+        "S-B05-004"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-026",
+      "chapter": "CH10",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-027",
+      "chapter": "CH10",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-028",
+      "chapter": "CH10",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-029",
+      "chapter": "CH10",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        13
+      ],
+      "review_result": "限定的な採用を維持可",
+      "reviewed_scope": "p.3256の少なくとも各個体5成功撮影を確認。成功選択の解析から野外成功率を計算しない記述を支持。S-B05-009は今回原著再読なし。",
+      "primary_source_rechecked": [
+        "S-B05-004"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-030",
+      "chapter": "CH10",
+      "author_decision": "現段階では掲載見送り",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-031",
+      "chapter": "CH10",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-032",
+      "chapter": "CH10",
+      "author_decision": "現段階では掲載見送り",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-033",
+      "chapter": "CH10",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-034",
+      "chapter": "CH10",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-035",
+      "chapter": "CH10",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        3
+      ],
+      "review_result": "限定的な採用を維持可",
+      "reviewed_scope": "§2(b) pp.764–765付近の高速撮影方法。C.pardalis1個体13記録、C.melleri1個体25記録、同じmelleriをX線で撮影。",
+      "primary_source_rechecked": [
+        "S-B05-001"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-036",
+      "chapter": "CH10",
+      "author_decision": "条件を付ければ執筆可能",
+      "actual_paragraphs": [
+        3
+      ],
+      "review_result": "修正を要する箇所あり",
+      "reviewed_scope": "§3(d) pp.766–767のsingle mass/velocity modelは確認。科学的主張の出典は存在するが、P003の実際の文章との対応がない。IR-B19-02。",
+      "primary_source_rechecked": [
+        "S-B05-001"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": [
+        "IR-B19-02"
+      ]
+    },
+    {
+      "claim_id": "C-B05-037",
+      "chapter": "CH10",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-038",
+      "chapter": "CH10",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "2010早期版本文/表の差を同じく確認。本文数値を保留する判断を支持。",
+      "primary_source_rechecked": [
+        "S-B05-002"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-039",
+      "chapter": "CH10",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-040",
+      "chapter": "CH10",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "元Cの主張・制限と今回の採否理由を照合。原著全体は今回未再取得で、本文へ広げない判断のみ確認。",
+      "primary_source_rechecked": [],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B05-041",
+      "chapter": "CH10",
+      "author_decision": "重要な根拠が不足し、追加調査が必要",
+      "actual_paragraphs": [],
+      "review_result": "保留・見送りの判断を維持可",
+      "reviewed_scope": "Herrelの古いC.fischeri標本を現在の種へ新規確定しない判断を支持。旧名の全原著・現標本は未再同定。",
+      "primary_source_rechecked": [
+        "S-B05-004"
+      ],
+      "source_validation_limit": "原著や補足の全読了・現物標本の再同定を認定しない。採用した文の範囲だけを検討。",
+      "finding_ids": []
+    }
+  ],
+  "paragraph_coverage": [
+    {
+      "paragraph_id": "CH09-P010",
+      "claim_ids": [
+        "C-B04-047"
+      ],
+      "source_ids": [
+        "S-B04-027"
+      ],
+      "reviewed": "文章全体と対応する原著の該当範囲を照合",
+      "finding_ids": [
+        "IR-B19-01"
+      ],
+      "not_claimed": "元データ再解析・補足の全確認・新規実験ではない。"
+    },
+    {
+      "paragraph_id": "CH09-P011",
+      "claim_ids": [
+        "C-B04-047"
+      ],
+      "source_ids": [
+        "S-B04-027"
+      ],
+      "reviewed": "文章全体と対応する原著の該当範囲を照合",
+      "finding_ids": [
+        "IR-B19-01"
+      ],
+      "not_claimed": "元データ再解析・補足の全確認・新規実験ではない。"
+    },
+    {
+      "paragraph_id": "CH09-P012",
+      "claim_ids": [
+        "C-B04-043"
+      ],
+      "source_ids": [
+        "S-B04-009"
+      ],
+      "reviewed": "文章全体と対応する原著の該当範囲を照合",
+      "finding_ids": [
+        "IR-B19-01"
+      ],
+      "not_claimed": "元データ再解析・補足の全確認・新規実験ではない。"
+    },
+    {
+      "paragraph_id": "CH09-P013",
+      "claim_ids": [
+        "C-B04-046"
+      ],
+      "source_ids": [
+        "S-B04-019"
+      ],
+      "reviewed": "文章全体と対応する原著の該当範囲を照合",
+      "finding_ids": [
+        "IR-B19-01"
+      ],
+      "not_claimed": "元データ再解析・補足の全確認・新規実験ではない。"
+    },
+    {
+      "paragraph_id": "CH10-P001",
+      "claim_ids": [
+        "C-B05-001",
+        "C-B05-003"
+      ],
+      "source_ids": [
+        "S-B05-004"
+      ],
+      "reviewed": "文章全体と対応する原著の該当範囲を照合",
+      "finding_ids": [],
+      "not_claimed": "元データ再解析・補足の全確認・新規実験ではない。"
+    },
+    {
+      "paragraph_id": "CH10-P002",
+      "claim_ids": [
+        "C-B05-006"
+      ],
+      "source_ids": [
+        "S-B05-001"
+      ],
+      "reviewed": "文章全体と対応する原著の該当範囲を照合",
+      "finding_ids": [],
+      "not_claimed": "元データ再解析・補足の全確認・新規実験ではない。"
+    },
+    {
+      "paragraph_id": "CH10-P003",
+      "claim_ids": [
+        "C-B05-035",
+        "C-B05-036"
+      ],
+      "source_ids": [
+        "S-B05-001"
+      ],
+      "reviewed": "文章全体と対応する原著の該当範囲を照合",
+      "finding_ids": [
+        "IR-B19-02"
+      ],
+      "not_claimed": "元データ再解析・補足の全確認・新規実験ではない。"
+    },
+    {
+      "paragraph_id": "CH10-P004",
+      "claim_ids": [
+        "C-B05-008",
+        "C-B05-011"
+      ],
+      "source_ids": [
+        "S-B05-002"
+      ],
+      "reviewed": "文章全体と対応する原著の該当範囲を照合",
+      "finding_ids": [],
+      "not_claimed": "元データ再解析・補足の全確認・新規実験ではない。"
+    },
+    {
+      "paragraph_id": "CH10-P005",
+      "claim_ids": [
+        "C-B05-012"
+      ],
+      "source_ids": [
+        "S-B05-002"
+      ],
+      "reviewed": "文章全体と対応する原著の該当範囲を照合",
+      "finding_ids": [],
+      "not_claimed": "元データ再解析・補足の全確認・新規実験ではない。"
+    },
+    {
+      "paragraph_id": "CH10-P006",
+      "claim_ids": [
+        "C-B05-014",
+        "C-B05-015"
+      ],
+      "source_ids": [
+        "S-B05-003"
+      ],
+      "reviewed": "文章全体と対応する原著の該当範囲を照合",
+      "finding_ids": [
+        "IR-B19-03"
+      ],
+      "not_claimed": "元データ再解析・補足の全確認・新規実験ではない。"
+    },
+    {
+      "paragraph_id": "CH10-P007",
+      "claim_ids": [
+        "C-B05-016",
+        "C-B05-017"
+      ],
+      "source_ids": [
+        "S-B05-003"
+      ],
+      "reviewed": "文章全体と対応する原著の該当範囲を照合",
+      "finding_ids": [
+        "IR-B19-03"
+      ],
+      "not_claimed": "元データ再解析・補足の全確認・新規実験ではない。"
+    },
+    {
+      "paragraph_id": "CH10-P008",
+      "claim_ids": [
+        "C-B05-018",
+        "C-B05-019"
+      ],
+      "source_ids": [
+        "S-B05-002",
+        "S-B05-003"
+      ],
+      "reviewed": "文章全体と対応する原著の該当範囲を照合",
+      "finding_ids": [
+        "IR-B19-03",
+        "IR-B19-04"
+      ],
+      "not_claimed": "元データ再解析・補足の全確認・新規実験ではない。"
+    },
+    {
+      "paragraph_id": "CH10-P009",
+      "claim_ids": [
+        "C-B05-020"
+      ],
+      "source_ids": [
+        "S-B05-005"
+      ],
+      "reviewed": "文章全体と対応する原著の該当範囲を照合",
+      "finding_ids": [],
+      "not_claimed": "元データ再解析・補足の全確認・新規実験ではない。"
+    },
+    {
+      "paragraph_id": "CH10-P010",
+      "claim_ids": [
+        "C-B05-022"
+      ],
+      "source_ids": [
+        "S-B05-005"
+      ],
+      "reviewed": "文章全体と対応する原著の該当範囲を照合",
+      "finding_ids": [],
+      "not_claimed": "元データ再解析・補足の全確認・新規実験ではない。"
+    },
+    {
+      "paragraph_id": "CH10-P011",
+      "claim_ids": [
+        "C-B05-003",
+        "C-B05-023"
+      ],
+      "source_ids": [
+        "S-B05-004"
+      ],
+      "reviewed": "文章全体と対応する原著の該当範囲を照合",
+      "finding_ids": [],
+      "not_claimed": "元データ再解析・補足の全確認・新規実験ではない。"
+    },
+    {
+      "paragraph_id": "CH10-P012",
+      "claim_ids": [
+        "C-B05-024"
+      ],
+      "source_ids": [
+        "S-B05-004",
+        "S-B05-005"
+      ],
+      "reviewed": "文章全体と対応する原著の該当範囲を照合",
+      "finding_ids": [],
+      "not_claimed": "元データ再解析・補足の全確認・新規実験ではない。"
+    },
+    {
+      "paragraph_id": "CH10-P013",
+      "claim_ids": [
+        "C-B05-029"
+      ],
+      "source_ids": [
+        "S-B05-004"
+      ],
+      "reviewed": "文章全体と対応する原著の該当範囲を照合",
+      "finding_ids": [],
+      "not_claimed": "元データ再解析・補足の全確認・新規実験ではない。"
+    }
+  ],
+  "inputs": {
+    "CH09-intake.json": "45dca8ee9a61581a52cf0ba75023f76292ea7f22857001ce0ef16b905090348f",
+    "CH10-intake.json": "dea5c6bdff27af057f940b6f744085de05c24c7135c68b488577e27fd0c9875c",
+    "CH09-manuscript.md": "264ad2eb7ce42f5ae7c70a61f4c89329f152e460dcd681ef80ab8f76737f11e1",
+    "CH10-manuscript.md": "28ef26e5522bef8334f8660bbdc6a0dbd5c5c130a0f8839c0f4cf672ef990d22",
+    "CH09-paragraph-map.json": "5f5b004ab984575f57feb2385eef573ea0c372c59146492c83508da81054492a",
+    "CH10-paragraph-map.json": "5293db62702ba6d0ee05fea627940367b32749554701f177b523c1fd3250a38e",
+    "source-access.json": "ba844a63784dea26725692763737a438236590366c6481936ba4cb3cf0fd6e23",
+    "references.md": "54c59c68c3ee8ee78342d971b8ecddb57eb7aa0deae6059455f2eaafdbba1928"
+  },
+  "frozen_initial_unchanged": true,
+  "primary_pdf_inputs": [
+    {
+      "name": "levari2017.pdf",
+      "sha256": "1d0b16e2e2e754f859d28a6454a21dee068f7238235299ab21a401b2b7d3de71",
+      "scope": "上記claim_coverageに示す該当節。全論文の全主張を精読したとはしない。"
+    },
+    {
+      "name": "gehring2007.pdf",
+      "sha256": "9a10880fe15ff6114391e25401c94e9bd74f3dd87f4fe0145f16c1f69e618234",
+      "scope": "上記claim_coverageに示す該当節。全論文の全主張を精読したとはしない。"
+    },
+    {
+      "name": "degroot2004.pdf",
+      "sha256": "172737a20236e5418a5904a6efd061c5e0fb8a48a3cd9bfda75c0e9f0adebe10",
+      "scope": "上記claim_coverageに示す該当節。全論文の全主張を精読したとはしない。"
+    },
+    {
+      "name": "anderson2016.pdf",
+      "sha256": "d31be953194153f645e2ac2ea60cd4fbe0b24b0bca3dc0c31a1bd8761adeed3f",
+      "scope": "上記claim_coverageに示す該当節。全論文の全主張を精読したとはしない。"
+    },
+    {
+      "name": "herrel2000.pdf",
+      "sha256": "2ed6213948b2c5bc790d2c36218badd696eb74d7eb7264045af7294d24361a25",
+      "scope": "上記claim_coverageに示す該当節。全論文の全主張を精読したとはしない。"
+    },
+    {
+      "name": "brau2016.pdf",
+      "sha256": "b3dca0186bce0263f1680189f80ba0b93f85c7bb31f9f2bae818935e35269eae",
+      "scope": "上記claim_coverageに示す該当節。全論文の全主張を精読したとはしない。"
+    }
+  ],
+  "web_retrievals": [
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/jez.1401680403",
+      "access": "要旨・脚注を直接閲覧",
+      "used_for": "C-B04-046/CH09-P013"
+    },
+    {
+      "url": "https://scispace.com/pdf/ballistic-tongue-projection-in-chameleons-maintains-high-1y9fdnrkig.pdf",
+      "access": "Web取得PDFのResults/Table2/Methods/Discussion。shell取得は0byteで失敗し、読了に数えない。",
+      "used_for": "S-B05-002に基づくCの対象範囲"
+    }
+  ],
+  "limitations": [
+    "保留Cについて原著を全面再読したとはしない。",
+    "旧CH09の9段落は保存・参照の照合だけ。",
+    "現行B04/B05の未解決票を閉じる判断はしていない。",
+    "補足・元映像・統計モデルの再解析は未実施。"
+  ]
+}
