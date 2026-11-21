@@ -1,0 +1,147 @@
+{
+  "draft": "v0.1-initial",
+  "frozen_at": "2026-11-21T16:08:27.002917+00:00",
+  "base_commit": "b5e7f348b8dff8195689290a03101d928e75143c",
+  "files": [
+    {
+      "path": "00-scope-and-method.md",
+      "sha256": "631aba98c5c52a982bcd078c22503eb1103f1a861427b47c3800e2c4f1224918",
+      "bytes": 1921
+    },
+    {
+      "path": "01-sources.md",
+      "sha256": "b583d2c471753ff80a4e6725752ddf710d06dbfc06dfbc46d17096f5de01ccb1",
+      "bytes": 8745
+    },
+    {
+      "path": "02-story-records.md",
+      "sha256": "e8187bab7d46d940c83e7cdba58ecbffac68687d847c1cdf884a6b8cb89788cb",
+      "bytes": 8472
+    },
+    {
+      "path": "03-comparison-and-counterevidence.md",
+      "sha256": "3173930fbaa25eafe398c6d9ad6acc07f6ce1aecc688426db8613fce5447b9d5",
+      "bytes": 2908
+    },
+    {
+      "path": "04-questions-and-gaps.md",
+      "sha256": "191a9189849fd07bfd37417f7053c8b323305bd279d1a85662e515a827c0ec30",
+      "bytes": 5327
+    },
+    {
+      "path": "05-figure-designs.md",
+      "sha256": "eba021317b613c67e3e89a2440343b4441f1e04413bf6c757762311128266f51",
+      "bytes": 1616
+    },
+    {
+      "path": "06-handoff.md",
+      "sha256": "ba61d62809db019db0b9f8bf944ffa1e275cb0b820bede499d603c878b4646a9",
+      "bytes": 1666
+    },
+    {
+      "path": "07-verification.md",
+      "sha256": "ff34b717f064a37c5360bdc85154657f1312c411cbd54788195271cf0c902e91",
+      "bytes": 697
+    },
+    {
+      "path": "README.md",
+      "sha256": "cba80d2bd498330274e6a83eb4ebb0c3fd486ecaafe2450fe45568d8f7280a5d",
+      "bytes": 839
+    },
+    {
+      "path": "claims.json",
+      "sha256": "4a105a462d3f2c32a2fee49b99b70be0c60102809588bb328d132fd01c4b1bf5",
+      "bytes": 48764
+    },
+    {
+      "path": "data/animal-term-crosswalk.json",
+      "sha256": "d29c8f9dec202dfb88a5589df515a84afa1231b0c8f8ada19f289e5be4e5f22d",
+      "bytes": 4478
+    },
+    {
+      "path": "data/edition-and-translation-links.json",
+      "sha256": "1b561fcdd2145f1aa830c0c1d4c5accf32f965390292778b1f31d8a585f380a0",
+      "bytes": 2319
+    },
+    {
+      "path": "data/exploration-scope.json",
+      "sha256": "c8d78670d68f6f34bb0cf515244255b20dedd652d02d5d691e37a0927a921b20",
+      "bytes": 6885
+    },
+    {
+      "path": "data/question-targets.json",
+      "sha256": "1df92396c9d84595ca71f37e243d5df9f58264641a969c733ba89bb68c40eaaa",
+      "bytes": 12770
+    },
+    {
+      "path": "data/source-read-audit.json",
+      "sha256": "c3ab2f0a1660e56b7656ef12c8352eee42891ee2a21c9173c18fd22f5561c034",
+      "bytes": 5553
+    },
+    {
+      "path": "evidence.md",
+      "sha256": "59d9234462a593108138ccbfb6767fdf72c417e158f34e51217d2d09e544926a",
+      "bytes": 21153
+    },
+    {
+      "path": "figure-designs.json",
+      "sha256": "286fde2cfea2c3ca2af64dac440b5d1f5a418202c7e5db832603eb61345db955",
+      "bytes": 3363
+    },
+    {
+      "path": "history-records.json",
+      "sha256": "d63b1ca8cbb88e188c8d95541759ea365d9b924afa9afb5984e2983c2097bcde",
+      "bytes": 23888
+    },
+    {
+      "path": "input-audit.json",
+      "sha256": "cb7c7ca8d6b937e558bd251547de783e52007f018cf25e70fffe6d4b032cf6be",
+      "bytes": 2124
+    },
+    {
+      "path": "project-state.json",
+      "sha256": "9eb9d3b8c28c899711b8ddee5f29268748998d1084e1a048068a01b27cfd42a6",
+      "bytes": 1562
+    },
+    {
+      "path": "questions.json",
+      "sha256": "db1006810e1e44762ab2bf5a66fbe003ea49f1b8acda21cfe9b9afda63654e94",
+      "bytes": 8341
+    },
+    {
+      "path": "report.md",
+      "sha256": "a0f98aea5d110be9eaf1d4c4b4df50c2326aaf012dd19b8209e4a6a3d4dc78c9",
+      "bytes": 11149
+    },
+    {
+      "path": "search-log.json",
+      "sha256": "4e514abb0f36086feb0e2937e17c669db05f586609e035d8615f104a54533ffb",
+      "bytes": 15562
+    },
+    {
+      "path": "sources.json",
+      "sha256": "96ec77198535cd9a296376829df5c32bbcea3042c92832595fe7302b4548f290",
+      "bytes": 19960
+    },
+    {
+      "path": "study-comparisons.json",
+      "sha256": "1369cd15161b0abb4e707dc99805cebaadd32f23b38c3a13e5c9acf1c3c2111c",
+      "bytes": 3340
+    },
+    {
+      "path": "unresolved.json",
+      "sha256": "6a530dc1bc6ab544daff2731c603b282861cf5c0ed4227dce38147637558ea6e",
+      "bytes": 11565
+    },
+    {
+      "path": "verification.json",
+      "sha256": "66a1af361ba793d06b0d8efaa50142d5c5598902a7f5e32fe24abda84b4c9730",
+      "bytes": 1104
+    }
+  ],
+  "important_claims": 26,
+  "all_question_states": {
+    "調査中": 5
+  },
+  "immutability": "初稿の原記録。レビュー修正は現行稿に行い、この複製とmanifestを変更しない。"
+}
