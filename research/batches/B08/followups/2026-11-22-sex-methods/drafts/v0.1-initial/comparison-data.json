@@ -1,0 +1,51 @@
+{
+  "source_id": "S-B08-015",
+  "location": "Supplementary Figure S13E p.19",
+  "reading": "印字された性別数。元の個体データの再配布ではない。",
+  "rows": [
+    {
+      "temperature_C": 24,
+      "initial_eggs_methods": 49,
+      "phenotype_male": 22,
+      "phenotype_female": 27,
+      "genotype_male": 22,
+      "genotype_female": 27
+    },
+    {
+      "temperature_C": 26,
+      "initial_eggs_methods": 47,
+      "phenotype_male": 21,
+      "phenotype_female": 26,
+      "genotype_male": 21,
+      "genotype_female": 26
+    },
+    {
+      "temperature_C": 28,
+      "initial_eggs_methods": 48,
+      "phenotype_male": 27,
+      "phenotype_female": 20,
+      "genotype_male": 24,
+      "genotype_female": 23
+    },
+    {
+      "temperature_C": 30,
+      "initial_eggs_methods": 48,
+      "phenotype_male": 22,
+      "phenotype_female": 25,
+      "genotype_male": 20,
+      "genotype_female": 27
+    }
+  ],
+  "calculation": {
+    "initial_eggs": 192,
+    "phenotype_scored": 190,
+    "genotype_scored": 190,
+    "male_count_difference": [
+      0,
+      0,
+      3,
+      2
+    ]
+  },
+  "limits": "差は集計値。死亡個体や判定不一致個体の個別IDを復元していない。"
+}

@@ -1,0 +1,211 @@
+{
+  "reviewer": "B16担当AI（B08追補の作成担当とは別）",
+  "checked_at_utc": "2026-11-21T15:38:17.636726+00:00",
+  "review_type": "固定初稿への独立AIレビュー。人間の学術査読ではない。",
+  "frozen_manifest_sha256": "d7016031981f8400a9071458a08986d5898ff56eed0a7f3b2a445761f5bf30eb",
+  "important_claims_total": 5,
+  "important_claims_checked": 5,
+  "coverage": [
+    {
+      "claim_id": "C-B08-028",
+      "result": "表現と参照箇所の修正を推奨",
+      "source_ids": [
+        "S-B08-005"
+      ],
+      "checked_scope": "2016 PDF p.548 Materials and Methods: Egg Incubation / Statistical Analyses、pp.548–549 Results、Fig.2。178卵・4クラッチ・81孵化、25/28℃、産卵後12時間以内、標準化、固定効果・ランダム要因・交互作用と生存の偏りを照合。",
+      "finding_ids": [
+        "IR-B08-01",
+        "IR-B08-02"
+      ]
+    },
+    {
+      "claim_id": "C-B08-029",
+      "result": "記載範囲で支持",
+      "source_ids": [
+        "S-B08-015"
+      ],
+      "checked_scope": "公式XML Methods: Environment and sex determination。3雌、192卵、最初28℃、70日で4温度へ分割、160日解剖、49/47/48/48、外形を2担当が独立判定し不一致再評価、遺伝子判定担当の盲検化を照合。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B08-030",
+      "result": "記載範囲で支持",
+      "source_ids": [
+        "S-B08-015"
+      ],
+      "checked_scope": "補足PDF p.19 S13Eを画像で読み、4群の雄雌・外形/遺伝子の全16印字数を自作表と照合。開始192、性別190、28℃差3・30℃差2を再計算。本文は5 genotypic females assessed as phenotypic malesと記す。外形誤判定を著者の解釈として記す点も支持。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B08-031",
+      "result": "記載範囲で支持",
+      "source_ids": [
+        "S-B08-015"
+      ],
+      "checked_scope": "補足PDF p.19 S13F/Gと全キャプションを画像・抽出文字で照合。Fは解剖時最終卵重、平均±標準偏差、28℃雄側が重い、p≤0.0283 T-test。Gは性別の変化率t-test、非有意。160日はMethodsと対応。値や検定の詳細を補っていない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B08-032",
+      "result": "限定した比較判断として支持",
+      "source_ids": [
+        "S-B08-005",
+        "S-B08-015"
+      ],
+      "checked_scope": "2016 Statistical AnalysesとResults、2024 Methods/Environmental impact本文/S13E–Gを比較。初期と最終の重さ・標準化・モデルを同一視していない。2024の全解析不存在を主張せず、著者結論と編集上の比較留保を区別。",
+      "finding_ids": [
+        "IR-B08-02"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "IR-B08-01",
+      "severity": "medium",
+      "claim_ids": [
+        "C-B08-028"
+      ],
+      "locations": [
+        "records.json new_claims C-B08-028 claim/locations"
+      ],
+      "problem": "「母体・クラッチをランダム効果」は母体とクラッチという別々の2効果を入れたように読める。原文はclutch (female) identity as a random factorで、一つの識別情報として記す。また独立したSex identification見出しはなく、性判定の説明はEgg Incubation末尾にある。",
+      "requested_change": "「クラッチ（母体）の識別情報をランダム要因として」等、一つの対応情報であると読める表現へ変更。参照はp.548 Egg Incubation末尾とStatistical Analyses、必要に応じpp.548–549 Resultsとする。",
+      "evidence": "Ballen2016出版版PDF p.548 Methods、DOI 10.1670/15-003。"
+    },
+    {
+      "id": "IR-B08-02",
+      "severity": "low",
+      "claim_ids": [
+        "C-B08-028",
+        "C-B08-032"
+      ],
+      "locations": [
+        "report.md 2016年実験の導入および分析比較"
+      ],
+      "problem": "一般向け報告でクラッチが未説明のまま登場し、後半には交互作用も説明なしで出る。数値や比較結論の誤りではないが、母体ごとのまとまりと分析の違いを読み手が追いにくい。",
+      "requested_change": "初出で「一度に産まれた卵のまとまり（クラッチ）」と短く説明する。交互作用は「卵重と性の関係が温度によって変わること」などの平易な説明を添える。技術台帳の数式・分析名まで削除する必要はない。",
+      "evidence": "Ballen2016 p.548 Statistical Analyses / p.549 interaction resultsと、本追補の一般向けreport。"
+    }
+  ],
+  "frozen_files": [
+    {
+      "path": "drafts/v0.1-initial/input-audit.json",
+      "sha256_expected": "8287aec1f5f4c5ebfb0b1fd966e213d4f903e3ddd6b13a2e4858d6a283c84a90",
+      "sha256_actual": "8287aec1f5f4c5ebfb0b1fd966e213d4f903e3ddd6b13a2e4858d6a283c84a90",
+      "matches": true
+    },
+    {
+      "path": "drafts/v0.1-initial/comparison.md",
+      "sha256_expected": "fef6bd8422a12b3a9179c0caa023447e2356c282b7b907f36db1222b44324e61",
+      "sha256_actual": "fef6bd8422a12b3a9179c0caa023447e2356c282b7b907f36db1222b44324e61",
+      "matches": true
+    },
+    {
+      "path": "drafts/v0.1-initial/records.json",
+      "sha256_expected": "0cd2cb4b948c96a61543e8c8fee98674d3f174aacac3c3d7f2842addfa30e771",
+      "sha256_actual": "0cd2cb4b948c96a61543e8c8fee98674d3f174aacac3c3d7f2842addfa30e771",
+      "matches": true
+    },
+    {
+      "path": "drafts/v0.1-initial/report.md",
+      "sha256_expected": "e9a153cc2b3c48d226b2fbea10baa8b27a78211276f247d6ffd69f8d6fe26e53",
+      "sha256_actual": "e9a153cc2b3c48d226b2fbea10baa8b27a78211276f247d6ffd69f8d6fe26e53",
+      "matches": true
+    },
+    {
+      "path": "drafts/v0.1-initial/question-followup.json",
+      "sha256_expected": "54979a75758f2dfb2613d9408ac70bb49666a7d31d2f1ab9754e3b94e4be5433",
+      "sha256_actual": "54979a75758f2dfb2613d9408ac70bb49666a7d31d2f1ab9754e3b94e4be5433",
+      "matches": true
+    },
+    {
+      "path": "drafts/v0.1-initial/README.md",
+      "sha256_expected": "76063ac69f8d095739bf7c71dddf49751bebb54b547d831013630a3805a3b7d2",
+      "sha256_actual": "76063ac69f8d095739bf7c71dddf49751bebb54b547d831013630a3805a3b7d2",
+      "matches": true
+    },
+    {
+      "path": "drafts/v0.1-initial/handoff.md",
+      "sha256_expected": "b6ff46c3b9306e7b7ee00b16eaa5837ff6525c82f79b42b921528f1af5b44ad5",
+      "sha256_actual": "b6ff46c3b9306e7b7ee00b16eaa5837ff6525c82f79b42b921528f1af5b44ad5",
+      "matches": true
+    },
+    {
+      "path": "drafts/v0.1-initial/comparison-data.json",
+      "sha256_expected": "66e5f1e37855d14e50f6556793ca86690ef836ca9e00c94cce5beb7bbae6837b",
+      "sha256_actual": "66e5f1e37855d14e50f6556793ca86690ef836ca9e00c94cce5beb7bbae6837b",
+      "matches": true
+    }
+  ],
+  "frozen_files_unchanged": true,
+  "existing_inputs_checks": [
+    {
+      "path": "research/batches/B08/sources.json",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B08/claims.json",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B08/questions.json",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B08/unresolved.json",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B08/search-log.json",
+      "matches": true
+    }
+  ],
+  "private_source_digest_checks": [
+    {
+      "description": "ballen2016.pdf",
+      "matches": true
+    },
+    {
+      "description": "shylo2024.xml",
+      "matches": true
+    },
+    {
+      "description": "shylo2024-supp.zip",
+      "matches": true
+    },
+    {
+      "description": "shylo2024-supplement1.pdf",
+      "matches": true
+    }
+  ],
+  "numeric_recheck": {
+    "S13E_all_16_sex_counts_match": true,
+    "initial_eggs": 192,
+    "phenotype_scored": 190,
+    "genotype_scored": 190,
+    "male_count_differences": [
+      0,
+      0,
+      3,
+      2
+    ],
+    "p_value_as_printed": "≤0.0283",
+    "individual_records_reconstructed": false
+  },
+  "scope_limits": [
+    "2016原著の上記方法・結果と2024公式XMLの該当節、補足S13を確認した。",
+    "補足ZIPの全xlsx/docx・個体別原表・母体別割付を読んだ意味ではない。",
+    "Andrews2005原著の新規取得や査読後版の網羅検索は実施していない。正式出版版の不存在を証明しない。",
+    "comparison.mdのRAD-seq再利用は2024 Methods: Sex chromosome analysisのpreviously published dataとPRJNA429428記載を確認。新温度実験の独立性と区別する方針を支持。"
+  ],
+  "counts_recheck": {
+    "new_sources": 0,
+    "new_claims": 5,
+    "new_searches": 5,
+    "new_unresolved": 0,
+    "independent_studies_added": 0,
+    "unresolved_closed": 0,
+    "unresolved_existing_retained": 15
+  },
+  "verdict": "方法の表現と平易な導入を修正後、限定的回答の追補として再確認する。研究上の未解決やQの状態を完了へ上げない。"
+}
