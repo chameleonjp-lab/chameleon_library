@@ -5,7 +5,7 @@
   "date": "2026-11-21",
   "edition_cutoff": "2026-11-20",
   "base_commit": "f186882c4a9ae2c200139d076ee5ff72f647d937",
-  "version": "v0.2-revised",
+  "version": "v0.2-reviewed",
   "classification": {
     "species": 241,
     "genera": 12,
@@ -760,8 +760,11 @@
   },
   "scientifically_complete": false,
   "review": {
-    "status": "独立レビュー指摘1件を反映、別担当による修正再確認待ち",
-    "scope": "固定初稿の7主張、6票、計算、取得範囲",
-    "reviewer": "B05追補担当（別AI）"
+    "status": "別担当が7主張・6票を確認、指摘1件を現行版で修正し再確認済み",
+    "scope": "原文に到達した範囲と限界はreview記録に従う。研究完了や全原データの検証を意味しない。",
+    "reviewer": "B05追補担当（別AI）",
+    "frozen_commit": "034705baf65d7237470cbdd9e6dc80a59b016cab",
+    "revised_commit": "259f0b558754d470c2dd6c31b436df292579a336",
+    "independent_record": "reviews/independent-review.md"
   }
 }
