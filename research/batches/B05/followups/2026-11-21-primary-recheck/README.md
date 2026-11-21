@@ -17,3 +17,5 @@
 [比較・数値の条件](comparisons.md)、[資料・主張・検索の機械可読台帳](records.json)、[検索経路](search.md)、[14票の引継ぎ](handoff.md)、[算術の記録](calculations.json)に分けて保存した。現在の記述の対象は調査資料で、B19の書籍本文受入には進んでいない。
 
 別担当が7主張を原著の読めた範囲へ照合した。咀嚼・輸送の周期の選択基準と早期公開版のページ表示を追記し、修正後の確認を終えた。範囲と限界は[独立確認](reviews/independent-review.md)を参照する。
+
+提出先は[Draft PR #14](https://github.com/chameleonjp-lab/chameleon_library/pull/14)。[公開状態の取得記録](publication.json)を保存した。マージ状態と科学的な完了は別に扱う。
