@@ -1,0 +1,392 @@
+{
+  "reviewer": "/root/b07_research (B14担当・B19色稿の執筆者とは別)",
+  "review_date": "2026-11-22",
+  "timezone": "Asia/Tokyo",
+  "review_kind": "独立AIレビュー。人間の査読ではない。",
+  "cutoff": "2026-11-20",
+  "draft_manifest_sha256": "0f8737999f83af738824ce101f05eca0c3b2067ae045b8462e6fc7c534ed1016",
+  "frozen_count": 16,
+  "frozen": [
+    {
+      "path": "CH07-CH08-intake.json",
+      "recorded_sha256": "48bf9c99cf3028e1a8fcb7a561c21c5f06f4f6a8426d269db74f5c822f8a1446",
+      "fixed_sha256": "48bf9c99cf3028e1a8fcb7a561c21c5f06f4f6a8426d269db74f5c822f8a1446",
+      "current_sha256_before_review": "48bf9c99cf3028e1a8fcb7a561c21c5f06f4f6a8426d269db74f5c822f8a1446",
+      "frozen_matches": true,
+      "current_equals_frozen": true
+    },
+    {
+      "path": "CH07-manuscript.md",
+      "recorded_sha256": "68923a9c2836a5940e118bb85a732324fa8729145c6d7f1bb31c2d5c02600720",
+      "fixed_sha256": "68923a9c2836a5940e118bb85a732324fa8729145c6d7f1bb31c2d5c02600720",
+      "current_sha256_before_review": "68923a9c2836a5940e118bb85a732324fa8729145c6d7f1bb31c2d5c02600720",
+      "frozen_matches": true,
+      "current_equals_frozen": true
+    },
+    {
+      "path": "CH07-paragraph-map.json",
+      "recorded_sha256": "7ddbf81c549fea98ad2bb588ea5103a59e127db6bf219cbb1b22be69214cfd22",
+      "fixed_sha256": "7ddbf81c549fea98ad2bb588ea5103a59e127db6bf219cbb1b22be69214cfd22",
+      "current_sha256_before_review": "7ddbf81c549fea98ad2bb588ea5103a59e127db6bf219cbb1b22be69214cfd22",
+      "frozen_matches": true,
+      "current_equals_frozen": true
+    },
+    {
+      "path": "CH08-manuscript.md",
+      "recorded_sha256": "bc64dcd7dea237a4ed5279ced349ffc01992337ba89e13d135200534a9d2e1c7",
+      "fixed_sha256": "bc64dcd7dea237a4ed5279ced349ffc01992337ba89e13d135200534a9d2e1c7",
+      "current_sha256_before_review": "bc64dcd7dea237a4ed5279ced349ffc01992337ba89e13d135200534a9d2e1c7",
+      "frozen_matches": true,
+      "current_equals_frozen": true
+    },
+    {
+      "path": "CH08-paragraph-map.json",
+      "recorded_sha256": "3af5a3ed6cf70290150b93101aa0c15d133314a24e136606547287fce0ce398f",
+      "fixed_sha256": "3af5a3ed6cf70290150b93101aa0c15d133314a24e136606547287fce0ce398f",
+      "current_sha256_before_review": "3af5a3ed6cf70290150b93101aa0c15d133314a24e136606547287fce0ce398f",
+      "frozen_matches": true,
+      "current_equals_frozen": true
+    },
+    {
+      "path": "README.md",
+      "recorded_sha256": "e9b474791a79bc00868c893bcac0114e938ab47855641f2b923410d5f9378140",
+      "fixed_sha256": "e9b474791a79bc00868c893bcac0114e938ab47855641f2b923410d5f9378140",
+      "current_sha256_before_review": "e9b474791a79bc00868c893bcac0114e938ab47855641f2b923410d5f9378140",
+      "frozen_matches": true,
+      "current_equals_frozen": true
+    },
+    {
+      "path": "chapter-overlap.md",
+      "recorded_sha256": "c2dea0eae6dd540ab86d4e0685d5169aaf8dfd1beecb8581f71ee801c9713a5e",
+      "fixed_sha256": "c2dea0eae6dd540ab86d4e0685d5169aaf8dfd1beecb8581f71ee801c9713a5e",
+      "current_sha256_before_review": "c2dea0eae6dd540ab86d4e0685d5169aaf8dfd1beecb8581f71ee801c9713a5e",
+      "frozen_matches": true,
+      "current_equals_frozen": true
+    },
+    {
+      "path": "figure-plan.md",
+      "recorded_sha256": "033734f0250974508f701ddf62d20637743c5839efcae37145a88b47b204a71e",
+      "fixed_sha256": "033734f0250974508f701ddf62d20637743c5839efcae37145a88b47b204a71e",
+      "current_sha256_before_review": "033734f0250974508f701ddf62d20637743c5839efcae37145a88b47b204a71e",
+      "frozen_matches": true,
+      "current_equals_frozen": true
+    },
+    {
+      "path": "handoff.md",
+      "recorded_sha256": "2c5b71806afbbef737fd35995fa54df2e8c46aafdec3727559673b8875b6b84e",
+      "fixed_sha256": "2c5b71806afbbef737fd35995fa54df2e8c46aafdec3727559673b8875b6b84e",
+      "current_sha256_before_review": "2c5b71806afbbef737fd35995fa54df2e8c46aafdec3727559673b8875b6b84e",
+      "frozen_matches": true,
+      "current_equals_frozen": true
+    },
+    {
+      "path": "input-audit.json",
+      "recorded_sha256": "ecc19b73bbdf3119b8de431c16b73d515c38a519bd7204da2f6d368155852768",
+      "fixed_sha256": "ecc19b73bbdf3119b8de431c16b73d515c38a519bd7204da2f6d368155852768",
+      "current_sha256_before_review": "ecc19b73bbdf3119b8de431c16b73d515c38a519bd7204da2f6d368155852768",
+      "frozen_matches": true,
+      "current_equals_frozen": true
+    },
+    {
+      "path": "manuscript-state.json",
+      "recorded_sha256": "d2071315acd1eb2832d40e87078d40b3faed5fea20a7627b6157702f1f850c11",
+      "fixed_sha256": "d2071315acd1eb2832d40e87078d40b3faed5fea20a7627b6157702f1f850c11",
+      "current_sha256_before_review": "d2071315acd1eb2832d40e87078d40b3faed5fea20a7627b6157702f1f850c11",
+      "frozen_matches": true,
+      "current_equals_frozen": true
+    },
+    {
+      "path": "question-status.json",
+      "recorded_sha256": "91c28f742d585457d2ec0150e0c44ce11e4848540d740e1abdd0bf858351b88c",
+      "fixed_sha256": "91c28f742d585457d2ec0150e0c44ce11e4848540d740e1abdd0bf858351b88c",
+      "current_sha256_before_review": "91c28f742d585457d2ec0150e0c44ce11e4848540d740e1abdd0bf858351b88c",
+      "frozen_matches": true,
+      "current_equals_frozen": true
+    },
+    {
+      "path": "records.json",
+      "recorded_sha256": "4565e3f71fa8d353b67d268dacc40151c15b6532458e85080d096d285d27471b",
+      "fixed_sha256": "4565e3f71fa8d353b67d268dacc40151c15b6532458e85080d096d285d27471b",
+      "current_sha256_before_review": "4565e3f71fa8d353b67d268dacc40151c15b6532458e85080d096d285d27471b",
+      "frozen_matches": true,
+      "current_equals_frozen": true
+    },
+    {
+      "path": "references.md",
+      "recorded_sha256": "33c167361fce6c9ba13cdccfb2a1c99dc5bc6c87520bb569d793c00057a82e44",
+      "fixed_sha256": "33c167361fce6c9ba13cdccfb2a1c99dc5bc6c87520bb569d793c00057a82e44",
+      "current_sha256_before_review": "33c167361fce6c9ba13cdccfb2a1c99dc5bc6c87520bb569d793c00057a82e44",
+      "frozen_matches": true,
+      "current_equals_frozen": true
+    },
+    {
+      "path": "source-access.json",
+      "recorded_sha256": "38941d2cd0a7045383f51eebe5a4d2aff8ad3a640406285705dd92658e8c2533",
+      "fixed_sha256": "38941d2cd0a7045383f51eebe5a4d2aff8ad3a640406285705dd92658e8c2533",
+      "current_sha256_before_review": "38941d2cd0a7045383f51eebe5a4d2aff8ad3a640406285705dd92658e8c2533",
+      "frozen_matches": true,
+      "current_equals_frozen": true
+    },
+    {
+      "path": "verification.json",
+      "recorded_sha256": "b2ebc45ba28164f2a77e10a72fccaceaf22464a77fafc5b607ca7f9a3f1475ed",
+      "fixed_sha256": "b2ebc45ba28164f2a77e10a72fccaceaf22464a77fafc5b607ca7f9a3f1475ed",
+      "current_sha256_before_review": "b2ebc45ba28164f2a77e10a72fccaceaf22464a77fafc5b607ca7f9a3f1475ed",
+      "frozen_matches": true,
+      "current_equals_frozen": true
+    }
+  ],
+  "input_count": 45,
+  "inputs": [
+    {
+      "path": "docs/research/01-book-outline.md",
+      "sha256": "416341f499a26cde6f954a2d4d9e9c4d7ad7f039b4788ccb9b8d7348584d4415",
+      "matches": true
+    },
+    {
+      "path": "docs/research/02-research-batches.md",
+      "sha256": "731b573672972f10f747da7663e7c1dc1a60a6db4d8ec1d61382f95f48729623",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B03/sources.json",
+      "sha256": "90466ceb6f26d927cec82823efedfa995ecf368b3fb0777d4ad03952f1bdda7e",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B03/claims.json",
+      "sha256": "bcd64411c6c7c44ad2e83d2f171b373c21961043ae802ca7caec64d3880b1933",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B03/questions.json",
+      "sha256": "2c13f6c01ce92eefdccc7fc8fe6c6530832a8f6486da3fe625743cdb64d7fe1a",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B03/unresolved.json",
+      "sha256": "0ae5511f8af52d8f6ae31211c19b84fb377221a1937fb2ad4800c60f901efad1",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B03/followups/2026-11-21-fluorescence/records.json",
+      "sha256": "744af5b39fa0c2d047508e2cb6252b799d3223b7fa9d15a183a38ca8ed1e8ebe",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/CH09-intake.json",
+      "sha256": "628ff53947ea605f995055cef1863905d7988eb25503a87219f098bdb41844bf",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/CH09-manuscript.md",
+      "sha256": "264ad2eb7ce42f5ae7c70a61f4c89329f152e460dcd681ef80ab8f76737f11e1",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/CH09-paragraph-map.json",
+      "sha256": "5f5b004ab984575f57feb2385eef573ea0c372c59146492c83508da81054492a",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/CH10-intake.json",
+      "sha256": "9a33b6920a46cbc978edc63e825563c463069e5d69d331cc5223776ca233d598",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/CH10-manuscript.md",
+      "sha256": "ee5cdb9e0d87a152e7232fd6fecb67dd5370f5e8231070ff3e4543e2c40dcb23",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/CH10-paragraph-map.json",
+      "sha256": "21028064d42f739947becd6f0809727af63d0a9b0f8c7616f9dfd231570783bb",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/README.md",
+      "sha256": "0f54af6d25b915940eef12f56e702ebcafefd1beb718784590ac7b5694e68a05",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/drafts/v0.1-initial/CH09-intake.json",
+      "sha256": "45dca8ee9a61581a52cf0ba75023f76292ea7f22857001ce0ef16b905090348f",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/drafts/v0.1-initial/CH09-manuscript.md",
+      "sha256": "264ad2eb7ce42f5ae7c70a61f4c89329f152e460dcd681ef80ab8f76737f11e1",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/drafts/v0.1-initial/CH09-paragraph-map.json",
+      "sha256": "5f5b004ab984575f57feb2385eef573ea0c372c59146492c83508da81054492a",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/drafts/v0.1-initial/CH10-intake.json",
+      "sha256": "dea5c6bdff27af057f940b6f744085de05c24c7135c68b488577e27fd0c9875c",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/drafts/v0.1-initial/CH10-manuscript.md",
+      "sha256": "28ef26e5522bef8334f8660bbdc6a0dbd5c5c130a0f8839c0f4cf672ef990d22",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/drafts/v0.1-initial/CH10-paragraph-map.json",
+      "sha256": "5293db62702ba6d0ee05fea627940367b32749554701f177b523c1fd3250a38e",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/drafts/v0.1-initial/README.md",
+      "sha256": "df5b563946b1b8e406ae0ddd91bcae2c34ccaf942273c632d11fe48223c6a2f8",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/drafts/v0.1-initial/figure-plan.md",
+      "sha256": "26bb50614203f8e7044876c82ad5f0db99d1eb70f42570524f9b3f3c14064376",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/drafts/v0.1-initial/handoff.md",
+      "sha256": "977161d54c988d0339e4cc7b931be7ed68083e27d1a123ddcac3bd6fc31f75df",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/drafts/v0.1-initial/input-audit.json",
+      "sha256": "3c2ff6266dc0db229cadbcc11fbfa5eeb7d0277d8c4c1dd0539ed90ec4672111",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/drafts/v0.1-initial/manuscript-state.json",
+      "sha256": "a7d241e0a822e1604c2d8e1f78ddac81b953c682faba40bf7239a10ca464b9af",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/drafts/v0.1-initial/question-status.json",
+      "sha256": "b956f66251eeb6a899bba11b0fc83e63d1f2e0da2e53efa45e718acdb33063c2",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/drafts/v0.1-initial/records.json",
+      "sha256": "ea409a0f1c86e1973c5a636b76d63c137967ae6b80239d2a8e5b2eac3ebbef8b",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/drafts/v0.1-initial/references.md",
+      "sha256": "54c59c68c3ee8ee78342d971b8ecddb57eb7aa0deae6059455f2eaafdbba1928",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/drafts/v0.1-initial/source-access.json",
+      "sha256": "ba844a63784dea26725692763737a438236590366c6481936ba4cb3cf0fd6e23",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/drafts/v0.1-manifest.json",
+      "sha256": "e25d6ed50ee03b96f5b79b9402552d56f4476ae3d2da9c0be4773be43f600778",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/figure-plan.md",
+      "sha256": "26bb50614203f8e7044876c82ad5f0db99d1eb70f42570524f9b3f3c14064376",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/handoff.md",
+      "sha256": "91bdfc0449151556c17abb161af97e21376eab88234a3b6a6e4468795ad17d13",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/input-audit.json",
+      "sha256": "3c2ff6266dc0db229cadbcc11fbfa5eeb7d0277d8c4c1dd0539ed90ec4672111",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/manuscript-state.json",
+      "sha256": "904912e34b83956c7c0e11e96047c8c73eefa5460e9ed46dd20e654e55817a9a",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/question-status.json",
+      "sha256": "b956f66251eeb6a899bba11b0fc83e63d1f2e0da2e53efa45e718acdb33063c2",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/records.json",
+      "sha256": "1088c624144de43e10a9d9a24f303032e72aa1186eacddc11f26671b969ad1ad",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/references.md",
+      "sha256": "99a1cbc718e9d4c7dfad9faafbc8cf3bff9c64fd93d86af94e0583f99f95f470",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/reviews/author-fixes.json",
+      "sha256": "46c99d28086402305ebb5ac1e784afe73c53606bbc08a2ee8bf8d99e99cc71b6",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/reviews/author-mechanical-fix.md",
+      "sha256": "cec84d4c5d49967388f94cb13bc2003583c9f5595bbe192baf9a2da86264131c",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/reviews/final-local-validation.json",
+      "sha256": "30403fb36233ac478336a20bb3c88212760b7311d114a3a5fd2ed3711643632a",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/reviews/independent-recheck.json",
+      "sha256": "c1cdb171466175741965c9c86a370b600d5c31717b37a1cc61dcc9efc39cf2eb",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/reviews/independent-recheck.md",
+      "sha256": "6679cbaad5219ba32b3d116d7a092f22022530b1c1d95860d5da091326667fb3",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/reviews/independent-review.json",
+      "sha256": "89d2eedece3cf6895cfebccb3368358e406fae3955dd441bebea835a9619ac76",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/reviews/independent-review.md",
+      "sha256": "7666886a639e8385396858c830cc0dfb03361bfe84c36534e23108654ac19b17",
+      "matches": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/source-access.json",
+      "sha256": "a804d322cac1cb6ffd694eafba5ad9851d12b61f241b4dba2a23857fc126b44b",
+      "matches": true
+    }
+  ],
+  "old_manuscript_files_covered": 38,
+  "paragraph_count": 30,
+  "intake_count": 71,
+  "draft_decision_counts": {
+    "条件を付ければ執筆可能": 39,
+    "重要な根拠が不足し、追加調査が必要": 32
+  },
+  "unlisted_paragraph_sources": [
+    "S-B03-007",
+    "S-B03-009",
+    "S-B03-010",
+    "S-B03-018",
+    "S-B03-020",
+    "S-B03-023",
+    "S-B03-026"
+  ],
+  "sleep_source_in_paragraph_map": [
+    "CH08-P009",
+    "CH08-P010",
+    "CH08-P015"
+  ],
+  "paragraph_claim_reciprocity_ok": true,
+  "author_files_modified_by_reviewer": false,
+  "fixed_files_modified_by_reviewer": false,
+  "full_scientific_completion": false
+}
