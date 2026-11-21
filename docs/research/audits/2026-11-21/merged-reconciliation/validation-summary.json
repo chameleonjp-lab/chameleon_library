@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-11-21T15:06:28.718837+00:00",
+  "method": "python scripts/validate_research.py --output <scratch>/management-pr-validation.json; python -m unittest discover -s tests",
+  "errors": 0,
+  "warnings": 79,
+  "json_files": 370,
+  "tests": {
+    "run": 37,
+    "passed": 37
+  },
+  "warning_scope": {
+    "start_existing_warnings": 25,
+    "frozen_management_copy_relative_link_warnings": 54
+  },
+  "verdict": "機械検査の対象では阻害エラーなし。科学的完了や原著の全面再確認を意味しない。",
+  "independent_recheck": "reviews/independent-management-recheck.json"
+}

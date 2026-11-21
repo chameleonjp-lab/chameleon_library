@@ -2,7 +2,7 @@
 
 カメレオンの進化、体の仕組み、生態、種類、歴史、文化、人との関係を、出典まで確かめられる日本語の本にまとめる調査プロジェクトです。正規リポジトリは [chameleonjp-lab/chameleon_library](https://github.com/chameleonjp-lab/chameleon_library) です。過去の資料には旧称 odoleon が残ります。
 
-**現在、mainにはB00〜B05の調査資料があります。本の本文と全体の検証は未完了です。** 6部30章・初期150問・本文約21万字という計画を維持します。資料数やPRのマージ数は、調査の完成度とは別に扱います。
+**mainにはB00〜B06・B08の65問の回答記録と、B19の第9章限定稿があります。科学的な調査と本全体は未完了です。** 6部30章・初期150問・本文約21万字という計画を維持します。資料数やPRのマージ数は、調査の完成度とは別に扱います。
 
 ## ここから読む
 
@@ -14,10 +14,12 @@
 | 基礎・分類／進化・分布 | [B00](research/batches/B00/README.md)・[B01](research/batches/B01/README.md) |
 | 体の構造／色の仕組みと使い方 | [B02と追補](research/batches/B02/README.md)・[B03](research/batches/B03/README.md) |
 | 眼と感覚／舌と捕食機構 | [B04](research/batches/B04/README.md)・[B05](research/batches/B05/README.md) |
+| 環境と生理／繁殖と生活史 | [B06](research/batches/B06/README.md)・[B08](research/batches/B08/README.md) |
+| 書籍の限定稿と受入判断 | [B19](research/batches/B19/README.md) |
 
 ## 前提と現在の区切り
 
-mainの確認基点は `f186882c4a9ae2c200139d076ee5ff72f647d937`。2026年11月21日21時15分51秒（日本時間）のGitHub照合では、PR #1〜#11はマージ済み、管理#12と研究#13〜#19の8件は下書き（Draft）として公開中でした。[提出後の取得記録](docs/research/audits/2026-11-21/submitted-research/github-observed-after-submission.json)に各PRとmainの版があります。取り込まれた50問の記録は、回答あり12問、限定的回答35問、確認待ち3問です。残るB06〜B18の100問はこのmain時点では未着手です。その後の専用PRで調査が進みました。B06では第11・12章の10問、B08では第15章の5問に限定的な回答をまとめました。B19では第9章の9段落・2,152字まで原稿を作り、第9章全体の受入と残る29章の執筆は未完です。 [進捗表の提案欄](docs/research/07-progress.md)と[今回の実行記録](docs/research/audits/2026-11-21/submitted-research/work-log.md)から読めます。50/150は回答記録のある範囲であり、執筆や科学的検証の完成率ではありません。
+mainの確認基点は `6c5535ef6ec68beeba9d921969b2494223cbfc1a`。2026-11-21T23:53:29+09:00（日本時間）の再照合で、PR #1〜#19はすべてマージ済み、開始時の未マージPRは0件でした。[今回の取得記録](docs/research/audits/2026-11-21/merged-reconciliation/github-observed.json)。回答記録がある65問の内訳は、回答あり12、限定的回答50、確認待ち3です。未着手85問を残します。第9章は9段落・2,152字の限定稿があり、章全体の受入と全30章の照合は未完です。現在の状態は[進捗](docs/research/07-progress.md)、次の作業は[引継ぎ](docs/research/08-next-actions.md)で管理します。
 
 B00の採用分類は2026年11月20日取得版の241種・12属、T0001〜T0241です。本の仮情報締切日は2026年11月20日を維持します。全種の原記載・自然分布が確定したという意味ではありません。
 
