@@ -33,10 +33,14 @@
     "Q15-05": "限定的回答"
   },
   "publication": {
-    "state": "未提出",
+    "state": "Draft PR提出済み・未マージ（観測時点）",
     "draft": true,
     "merged": false,
-    "pr_number": null
+    "pr_number": 16,
+    "pr_url": "https://github.com/chameleonjp-lab/chameleon_library/pull/16",
+    "branch": "research/B08-life-history-20261121",
+    "checked_at_utc": "2026-11-21T12:07:53Z",
+    "observation_record": "publication.json"
   },
   "classification": {
     "accepted_species": 241,
@@ -56,5 +60,11 @@
     "addressed": 4,
     "human_peer_review": false,
     "record": "reviews/scientific-recheck.json"
+  },
+  "publication_before_submission": {
+    "state": "未提出",
+    "draft": true,
+    "merged": false,
+    "pr_number": null
   }
 }
