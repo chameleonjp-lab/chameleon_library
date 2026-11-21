@@ -1,0 +1,43 @@
+{
+  "batch": "B11",
+  "date": "2026-11-22",
+  "checked_utc": "2026-11-21T16:33:54.737635+00:00",
+  "reviewer": "root（別担当AI）",
+  "human_peer_review": false,
+  "initial_important_claims_reviewed": 33,
+  "recheck_scope": "初回全33重要Cレビューを引き継ぎ、指摘4件と関連S/H/比較/報告を原文・原画像に照合。全原著を新たに再読した意味ではない。",
+  "results": [
+    {
+      "finding_id": "R-B11-ROOT-001",
+      "result": "修正を確認・解消",
+      "detail": "Word History > EtymologyとDid you know?をC002/S006で区別。"
+    },
+    {
+      "finding_id": "R-B11-ROOT-002",
+      "result": "修正を確認・解消",
+      "detail": "C001/H002に原文活用形chamaeleonemと見出し語chamaeleonを分けて記録。"
+    },
+    {
+      "finding_id": "R-B11-ROOT-003",
+      "result": "修正を確認・解消",
+      "detail": "H003は植物であること、植物種同定未確定、動物T番号非適用を明記。"
+    },
+    {
+      "finding_id": "R-B11-ROOT-004",
+      "result": "修正を確認・解消",
+      "detail": "C023は布自体の白色を削除し、異なる色の物と後日の反復失敗を記録。pp11–12画像とp36画像のlinge froidに対応。"
+    }
+  ],
+  "substantive_claim_changes": [
+    "C-B11-001",
+    "C-B11-002",
+    "C-B11-003",
+    "C-B11-023"
+  ],
+  "frozen_initial_files": 24,
+  "all_frozen_hashes_match": true,
+  "initial_manifest_sha256": "b5ea1064ece408f3d06495cf4f16f02105636b3ac1557c20803ec0ab95f886a7",
+  "previous_review_files_unchanged": true,
+  "scientific_complete": false,
+  "publication_readiness": "限定調査のDraft PR提出可。研究全体の完了ではない。"
+}

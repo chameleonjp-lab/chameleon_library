@@ -1,0 +1,137 @@
+{
+  "purpose": "独立した個体・実験と、同じ史料の別版・図の部位の混同を防ぐ自作対応表。",
+  "historical_units": [
+    {
+      "label": "Aristotle II.11",
+      "sources": [
+        "S-B11-001",
+        "S-B11-002"
+      ],
+      "animals": null,
+      "observers": null,
+      "independence": "同じ作品の原語と訳。"
+    },
+    {
+      "label": "Pliny VIII",
+      "sources": [
+        "S-B11-003",
+        "S-B11-004"
+      ],
+      "animals": null,
+      "independence": "同じ作品の校訂版と翻訳。Aristotleとの引用経路も未確定。"
+    },
+    {
+      "label": "Alciato poem",
+      "sources": [
+        "S-B11-009",
+        "S-B11-010"
+      ],
+      "animals": null,
+      "independence": "同じ詩の別版。図に出る動物を実験個体に数えない。"
+    },
+    {
+      "label": "Perrault main animal",
+      "sources": [
+        "S-B11-012"
+      ],
+      "animals": 1,
+      "observation_stages": [
+        "生体の色と給餌",
+        "同じ個体の死後解剖",
+        "説明用の部位図"
+      ],
+      "taxon_id": null,
+      "trials": null,
+      "independence": "複数所蔵コピーは同じ著作。部位数・試行数は個体数ではない。"
+    },
+    {
+      "label": "Louvre drawing and print",
+      "sources": [
+        "S-B11-013",
+        "S-B11-014"
+      ],
+      "animals": null,
+      "independence": "作品どうしの制作関係も個体対応も未確定。"
+    }
+  ],
+  "modern_units": [
+    {
+      "source_id": "S-B11-015",
+      "study_group": "DiazTrainor2015",
+      "sample": {
+        "animals_or_embryos_total": null,
+        "reason": "比較に用いた本文範囲で全体の分母を確定しない。"
+      },
+      "prior_ids": [
+        "S-B02-021",
+        "S-B01-059",
+        "S-B00-010"
+      ],
+      "independence": "同一研究の他バッチ利用。独立研究を追加で発見した数には加えない。"
+    },
+    {
+      "source_id": "S-B11-016",
+      "study_group": "Teyssier2015",
+      "sample": {
+        "histology_TEM": {
+          "adult_males": 5,
+          "females": 4,
+          "juveniles": 4,
+          "total": 13
+        },
+        "all_experiment_denominators": "実験ごとに別。13をすべての実験のnに使わない。"
+      },
+      "prior_ids": [
+        "S-B03-001",
+        "S-B02-070",
+        "S-B00-014"
+      ],
+      "independence": "他バッチと同一研究。原著の再利用であり独立研究の追加ではない。"
+    },
+    {
+      "source_id": "S-B11-017",
+      "study_group": "KetterKatz2015",
+      "sample": {
+        "animals": 13,
+        "single_only": 6,
+        "diverging_only": 2,
+        "both": 5,
+        "final_analyses": "7個体等の部分群があり、図・解析別に異なる。"
+      },
+      "prior_ids": [
+        "S-B04-006",
+        "S-B00-016"
+      ],
+      "independence": "B04等と同一研究。補足を読了した扱いにはしない。"
+    },
+    {
+      "source_id": "S-B11-018",
+      "study_group": "Herrel2000-prehension",
+      "sample": {
+        "high_speed_animals": 28,
+        "original_name_groups": 7,
+        "counts_by_original_name": {
+          "Chamaeleo jacksonii": 5,
+          "Chamaeleo oustaleti": 5,
+          "Chamaeleo pardalis": 5,
+          "Chamaeleo fischeri": 5,
+          "Chamaeleo melleri": 2,
+          "Chamaeleo calyptratus": 1,
+          "Rhampholeon spectrum": 5
+        },
+        "successful_feedings": "各個体で少なくとも5回",
+        "total_trials": null,
+        "Xray_subsample": {
+          "C. fischeri": 1,
+          "C. pardalis": 2
+        },
+        "EMG": "準備2個体、解析は1個体の3系列。全体nと混同しない。"
+      },
+      "prior_ids": [
+        "S-B05-004"
+      ],
+      "independence": "B05と同一研究。今回は給餌の実在の比較に限定する。"
+    }
+  ],
+  "date_checked": "2026-11-22"
+}

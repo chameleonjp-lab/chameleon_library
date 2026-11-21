@@ -1,0 +1,214 @@
+{
+  "batch": "B11",
+  "date_checked": "2026-11-22",
+  "timezone": "Asia/Tokyo",
+  "completed_utc": "2026-11-21T16:28:53.356343+00:00",
+  "author": "B11担当AI /root/b07_research",
+  "reviewer": "root（別担当AI）",
+  "human_peer_review": false,
+  "reviewed_version": "v0.1-initial",
+  "manifest_path": "drafts/v0.1-initial/manifest.json",
+  "manifest_sha256": "b5ea1064ece408f3d06495cf4f16f02105636b3ac1557c20803ec0ab95f886a7",
+  "frozen_files": 24,
+  "all_frozen_hashes_match": true,
+  "manifest_checks": [
+    {
+      "path": "README.md",
+      "sha256": "b3a63897a089a52b2f21dbdd5a7f246f656bc0bd0368d061f4e63f5ab3f1e63f",
+      "match": true
+    },
+    {
+      "path": "claims.json",
+      "sha256": "6158abc956a04e34f7564ce8089f6a29ee11a7c147a48ec07b2dde9d4a74ca87",
+      "match": true
+    },
+    {
+      "path": "comparisons.md",
+      "sha256": "47554e4675a1294c4e104c9fa8f28fae53aaf70f4078cda573622f7d19d58103",
+      "match": true
+    },
+    {
+      "path": "counterevidence.md",
+      "sha256": "fe216ae38ea818a6ad9051a4fb82a32aa80aa1f48e33e24a89829ba2135d6bbe",
+      "match": true
+    },
+    {
+      "path": "data/cross-batch-reuse.json",
+      "sha256": "c5d4d367a98c6a18ff4b9762d112f33a73b6fbac67af1592d2e631161b0bd289",
+      "match": true
+    },
+    {
+      "path": "data/derived-checks.json",
+      "sha256": "3712fb7b27bb0ae26e494325a0d127ab97a4b82acc15d719e0e5a07f53ae0fb6",
+      "match": true
+    },
+    {
+      "path": "data/edition-and-image-audit.json",
+      "sha256": "259ab3313f13b1b8e9a118ebb795f8250e62b40c0db2a865593fdd76175509b7",
+      "match": true
+    },
+    {
+      "path": "data/individual-and-study-correspondence.json",
+      "sha256": "70604e73cb3760f4cb820b9c166e31fc9fb7e6f33cf0fa0ad5640bf7c8ec89e0",
+      "match": true
+    },
+    {
+      "path": "data/verify_b11.py",
+      "sha256": "41b638a6f9e09e7d2a65b49898da883201bb8119966a84ec4ee5f8c2bb72af69",
+      "match": true
+    },
+    {
+      "path": "evidence.md",
+      "sha256": "81eb60d0d463e7af5a877d00ee61ca19b8d9f4ff4cfb59fb0bdd35c6a1a5c2c4",
+      "match": true
+    },
+    {
+      "path": "figure-designs.json",
+      "sha256": "19ddb669259e84debbf7a2085d2d4b02ab65cb2983d8d9043f0172f08ab932cb",
+      "match": true
+    },
+    {
+      "path": "handoff.json",
+      "sha256": "46972da2cab15e07e43d7b2b8e016b76e4d0cb402b01c992e153c99c9dc67e1c",
+      "match": true
+    },
+    {
+      "path": "handoff.md",
+      "sha256": "d003b9f1a4cfd158a9536d24d460fc8b8bdf255fa7f8f34747007554d0491340",
+      "match": true
+    },
+    {
+      "path": "history-records.json",
+      "sha256": "c53217bdb8c649c3a38aa8978ce8a57056b5de931463b60122de5221d5332d28",
+      "match": true
+    },
+    {
+      "path": "input-audit.json",
+      "sha256": "9fd68ffc313779c36731b526def7f8094c5381e18a4a964454eec9d1d3b673fe",
+      "match": true
+    },
+    {
+      "path": "input-audit.md",
+      "sha256": "c125dc923405723ef9c8a38980a01ce1922e81c83458b5729b3ba40074d81a96",
+      "match": true
+    },
+    {
+      "path": "questions.json",
+      "sha256": "0aaf07a22040c56fcbfe38791385893c1d75eaa830d2d65e79d14fce3f601dda",
+      "match": true
+    },
+    {
+      "path": "report.md",
+      "sha256": "0486ebc23cd9c133329025eade9a5fab5f339201b020679700032e48ed0c058a",
+      "match": true
+    },
+    {
+      "path": "search-log.json",
+      "sha256": "a8524fb3c0f6e39d88614c9d0d034c14ef0825e2f0b7c54d5e54e4fbf384eafb",
+      "match": true
+    },
+    {
+      "path": "sources.json",
+      "sha256": "25d963a842cb98dda0c7c6dc5dd492047d8eb456147b5abcb42923f56acecc94",
+      "match": true
+    },
+    {
+      "path": "study-comparisons.json",
+      "sha256": "faeb4aa0ee3bbf71868a2b3db7464fbd4af6f2bd5800e81ce8eb3c10bc79b8f5",
+      "match": true
+    },
+    {
+      "path": "unresolved.json",
+      "sha256": "ef0550c046dc9bb594845bc2fbe3c407e32690b64da23e4128e1218dd7ff5ed5",
+      "match": true
+    },
+    {
+      "path": "verification.json",
+      "sha256": "9f807f6392cc37e86eb863dbe46a19968a96e14d6af0e905627ec2c7315a9bc1",
+      "match": true
+    },
+    {
+      "path": "verification.md",
+      "sha256": "26096ec7e086465e615ba621f08423f7e2ddc3143952f7363605db96816c2a31",
+      "match": true
+    }
+  ],
+  "important_claims": 33,
+  "reviewed_claims": 33,
+  "findings": [
+    {
+      "id": "R-B11-ROOT-001",
+      "severity": "low",
+      "claim_ids": [
+        "C-B11-002"
+      ],
+      "source_ids": [
+        "S-B11-006"
+      ],
+      "targets": [
+        "exact_locations",
+        "sources.json"
+      ],
+      "problem": "命名の動機をperhaps付きで説明する文はDid you know?にあり、Word Historyだけという箇所指定では再現できない。",
+      "required_change": "語構成はWord History、推測の留保はDid you know?と分ける。資料題名と関連表の箇所も合わせる。"
+    },
+    {
+      "id": "R-B11-ROOT-002",
+      "severity": "low",
+      "claim_ids": [
+        "C-B11-001"
+      ],
+      "source_ids": [
+        "S-B11-003"
+      ],
+      "targets": [
+        "C-B11-001",
+        "H-B11-002"
+      ],
+      "problem": "引用箇所のラテン語実形はchamaeleonem。原語欄のchamaeleonは見出し語と未区別。",
+      "required_change": "原文の活用形chamaeleonemと見出し語chamaeleonを区別。Hレコードと比較表等も合わせる。"
+    },
+    {
+      "id": "R-B11-ROOT-003",
+      "severity": "medium",
+      "claim_ids": [
+        "C-B11-003"
+      ],
+      "source_ids": [
+        "S-B11-005"
+      ],
+      "targets": [
+        "H-B11-003 modern_identification"
+      ],
+      "problem": "植物を扱う記録なのに現代同定欄がカメレオンらしい動物の定型文になっている。C003本文は正しい。",
+      "required_change": "植物の記述で、現代植物種の同定は未確定、動物のT番号は適用しないとする。"
+    },
+    {
+      "id": "R-B11-ROOT-004",
+      "severity": "medium",
+      "claim_ids": [
+        "C-B11-023"
+      ],
+      "source_ids": [
+        "S-B11-012"
+      ],
+      "targets": [
+        "C-B11-023",
+        "report.md",
+        "comparisons.md",
+        "関連台帳"
+      ],
+      "problem": "pp11–12原画像は布の色を白と明記せず、別の色も物と記している。白い布・別の色の布という日本語は実験条件を追加してしまう。p36は冷たい布と記す。",
+      "required_change": "布で包むと一度白っぽくなった、異なる色の物へ置き包んでもその色を写さず、白っぽくなる結果も後の反復で再現しなかったと記す。布の色と動物の色を分け、回数・温度未確定を維持する。"
+    }
+  ],
+  "result": "重要主張全件を検証。4件を修正して再確認するまでPR提出を保留。科学的な全体完了・人間の学術査読ではない。",
+  "method": "通常Web検索・公式/大学の電子本文・原刊画像/公開原著PDF/XMLを照合。AI著者の要約のみを根拠にしない。Deep Research未使用。",
+  "limits": [
+    "アリストテレス古代原本・すべての写本異同を調べていない。",
+    "1531原版の刷と丁付、Initiale写本の原画像、版画署名を未確認。",
+    "古典個体は現代種への同定未確定。",
+    "現代原著の公開本文を比較した範囲であり、全補足・公開データの再解析ではない。"
+  ],
+  "author_files_modified": false
+}
