@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "baseline_commit": "78bf621eb552798218d3da98fbc38748a27f6f5a",
+  "executed_in": "independent scratch copies produced by git archive",
+  "original_worktree_modified": false,
+  "legacy_runs": [
+    {
+      "batch": "B02",
+      "script": "research/batches/B02/verify_records.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"schema_version\": \"1.0\",\n  \"result\": \"pass\",\n  \"counts\": {\n    \"S\": 69,\n    \"C\": 123,\n    \"L\": 88,\n    \"U\": 52,\n    \"F\": 19,\n    \"M\": 26\n  },\n  \"checks_run\": 2099,\n  \"checks_passed\": 2099,\n  \"errors\": [],\n  \"warnings\": [],\n  \"scope_note\": \"ID・参照・固定分類・初稿保存・レビュー記録の構造検証。原著の科学的正しさや全文閲覧を機械的に証明しない。\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "batch": "B03",
+      "script": "research/batches/B03/validate_records.py",
+      "exit_code": 0,
+      "stdout": "{\n  \"passed\": true,\n  \"passed_count\": 41,\n  \"failed_count\": 0,\n  \"failures\": []\n}\n",
+      "stderr": "",
+      "isolated_from_B02": true
+    }
+  ],
+  "side_effect_probe": {
+    "description": "B02 and B03 legacy scripts both overwrite their own verification.json. Sequential execution in one copy changed B02 verification and caused B03 protected-input failure. Independent clean runs are the baseline.",
+    "runs": [
+      {
+        "batch": "B02",
+        "script": "research/batches/B02/verify_records.py",
+        "exit_code": 0,
+        "stdout": "{\n  \"schema_version\": \"1.0\",\n  \"result\": \"pass\",\n  \"counts\": {\n    \"S\": 69,\n    \"C\": 123,\n    \"L\": 88,\n    \"U\": 52,\n    \"F\": 19,\n    \"M\": 26\n  },\n  \"checks_run\": 2099,\n  \"checks_passed\": 2099,\n  \"errors\": [],\n  \"warnings\": [],\n  \"scope_note\": \"ID・参照・固定分類・初稿保存・レビュー記録の構造検証。原著の科学的正しさや全文閲覧を機械的に証明しない。\"\n}\n",
+        "stderr": ""
+      },
+      {
+        "batch": "B03",
+        "script": "research/batches/B03/validate_records.py",
+        "exit_code": 1,
+        "stdout": "{\n  \"passed\": false,\n  \"passed_count\": 40,\n  \"failed_count\": 1,\n  \"failures\": [\n    {\n      \"check\": \"B00–B02 unchanged\",\n      \"passed\": false,\n      \"detail\": {\n        \"protected_files\": 106,\n        \"changed\": [\n          \"research/batches/B02/verification.json\"\n        ]\n      }\n    }\n  ]\n}\n",
+        "stderr": ""
+      }
+    ]
+  },
+  "limits": [
+    "元論文の正しさ・科学的再現・調査完了を検査したものではない。",
+    "既存verification.jsonを更新せず、実行結果はこの別監査に残す。"
+  ]
+}

@@ -1,0 +1,1346 @@
+[
+  {
+    "claim_id": "DV-C001",
+    "question_ids": [
+      "Q05-01",
+      "Q05-05"
+    ],
+    "claim": "カメレオンの前足と後足は5本の指を異なる組合せで束ねる。外見の2分割を2本指と説明しない。",
+    "evidence": [
+      {
+        "source_id": "DV014",
+        "locator": "Fig.1; Methods; Figs15/18"
+      }
+    ],
+    "taxon_ids": [
+      "T0103"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "C.calyptratusの発生系列と8属の比較標本。補足標本数未確認",
+      "sex_stage": "胚・成体標本",
+      "environment": "飼育胚26°C"
+    },
+    "method": "染色・組織切片・電子顕微鏡・microCT",
+    "method_uncertainty": [
+      "比較の全種で全個体の指・骨数を検証したわけではない。"
+    ],
+    "evidence_state": "裏付けあり",
+    "importance": "高",
+    "importance_reason": "手足の形の基本説明に必要。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C002",
+    "question_ids": [
+      "Q05-01",
+      "Q05-03",
+      "Q05-05"
+    ],
+    "claim": "手首・足首の独立した骨要素には属間の違いがあり、胚の骨の前段階や癒合を追うと、消失・再獲得の見かけが変わる。",
+    "evidence": [
+      {
+        "source_id": "DV014",
+        "locator": "pp.15–17 comparative anatomy; pp.19–23 Discussion"
+      }
+    ],
+    "taxon_ids": [
+      "T0103"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "8属の標本比較、Palleonは他論文3D画像",
+      "sex_stage": "胚と成体",
+      "fitness": "未測定"
+    },
+    "method": "発生・比較解剖",
+    "method_uncertainty": [
+      "骨数増加が握力を増すことはこの論文では直接測定していない。",
+      "原著のhigher/basalを「進歩した／原始的な動物」と言い換えない。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C003",
+    "question_ids": [
+      "Q05-01",
+      "Q05-05"
+    ],
+    "claim": "2014年のBradypodion実験では前足の引き離し力が細い試験棒で大きかったが、尾の力と走力は同じ一律の差を示さなかった。",
+    "evidence": [
+      {
+        "source_id": "DV002",
+        "locator": "Methods performance; Results performance tables"
+      }
+    ],
+    "taxon_ids": [
+      "T0011",
+      "T0018"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "採集171（85雌86雄）、5形態群7地点。解析数は変動",
+      "unknown_taxa": [
+        "Type A",
+        "Type B",
+        "Type C"
+      ],
+      "temperature": "28–32°Cで自発的体温調節後、外気で測定",
+      "substrate": "直径4.0/9.25mm; 前足は水平、尾は垂直に引く",
+      "sex_stage": "雌雄を別解析、野外採集"
+    },
+    "method": "力変換器の反復測定、個体最大値、体サイズ補正",
+    "method_uncertainty": [
+      "後足の力を測っていない。温度を完全に同値へ固定した試験ではない。",
+      "引く方向と棒の太さの範囲に依存する。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C004",
+    "question_ids": [
+      "Q05-01",
+      "Q05-03"
+    ],
+    "claim": "環境の大分類が同じでも、実際に利用する枝径と手足の大きさは一致しないことがある。2025年のfynbos2群ではtaeniabronchumの手足が大きく、groendalの手足が小さかった。",
+    "evidence": [
+      {
+        "source_id": "DV012",
+        "locator": "Morphology results; Habitat results; Discussion paragraphs3–4; Tables2/5/10"
+      }
+    ],
+    "taxon_ids": [
+      "T0017",
+      "T0020"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "形態232（111雌121雄）; 夜間使用枝300記録（142/86/72）",
+      "unknown_taxa": [
+        "Bradypodion “groendal”"
+      ],
+      "stage": "吻端肛門長36mm未満を除外",
+      "environment": "Eastern Cape,野外"
+    },
+    "method": "性別・サイズ補正形態比較＋利用枝と利用可能枝の比較",
+    "method_uncertainty": [
+      "夜間の休息枝。風の強さによる選択は逸話的説明で未測定。",
+      "形態・利用枝の関連は移植実験による適応の証明ではない。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C005",
+    "question_ids": [
+      "Q05-01",
+      "Q05-03",
+      "Q05-05"
+    ],
+    "claim": "尾椎の比較では、樹上性群に多数の遠位尾椎がある傾向と、地上性でも残る系統由来の形態の両方が見られた。",
+    "evidence": [
+      {
+        "source_id": "DV013",
+        "locator": "§2.1–2.4, §3.1–3.3, §4.1–4.3, Table1"
+      }
+    ],
+    "taxon_ids": [
+      "T0001",
+      "T0014",
+      "T0015",
+      "T0048",
+      "T0084",
+      "T0103",
+      "T0109",
+      "T0127",
+      "T0142",
+      "T0160",
+      "T0191",
+      "T0199",
+      "T0224"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "13種各1標本を列挙。T.melleri除外。縮小解析はさらに2種除外",
+      "sex_stage": "本文で性・成熟度を確認できず",
+      "environment": "保存標本"
+    },
+    "method": "microCT・26標識点の三次元形態・系統補正多変量比較",
+    "method_uncertainty": [
+      "握力、筋収縮、耐荷重の直接測定ではない。",
+      "尾の根元と先端の椎骨を交換可能な標本として扱えない。",
+      "少数個体、外れ値除外、末端解像度制約。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C006",
+    "question_ids": [
+      "Q05-01",
+      "Q05-05"
+    ],
+    "claim": "頭飾りの高さは咬合力と同じ指標ではない。B.pumilumでは体サイズ補正後、頭幅と咬合力の関連が残る一方、頭飾り高さの関連は明確でなかった。",
+    "evidence": [
+      {
+        "source_id": "DV003",
+        "locator": "Results; Fig.1E/F; Table3"
+      }
+    ],
+    "taxon_ids": [
+      "T0015"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "105成体。開放環境24雌33雄、閉鎖環境23雌25雄",
+      "temperature": "25±2°C",
+      "measurement": "5回の最大咬合力、5mm咬み板"
+    },
+    "method": "形態と咬合力の回帰、サイズ補正",
+    "method_uncertainty": [
+      "頭飾りを操作しておらず、頭幅が直接原因であることまでは示さない。"
+    ],
+    "evidence_state": "裏付けあり",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C007",
+    "question_ids": [
+      "Q05-01",
+      "Q05-02",
+      "Q05-05"
+    ],
+    "claim": "B.pumilumの雄の争いでは相対的な頭飾り高さが勝敗と関連したが、同じデータで体長・体重に有意な関係は検出されなかった。",
+    "evidence": [
+      {
+        "source_id": "DV004",
+        "locator": "pp.1267–1268 Tables1/3; Results Predictors of fighting ability"
+      }
+    ],
+    "taxon_ids": [
+      "T0015"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "36成体雄、107対戦; 雌比較20",
+      "environment": "Stellenbosch野外採集、単独飼育後の実験",
+      "temperature": "試行28°C",
+      "effect": "casque係数0.61±0.28SE, P=.028; standardized .51"
+    },
+    "method": "対戦履歴を含むBradley–Terryモデル",
+    "method_uncertainty": [
+      "107独立個体ではない。",
+      "体サイズ極小の雄は除外。頭飾り操作なし、経験項は未測定能力と交絡しうる。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C008",
+    "question_ids": [
+      "Q05-01",
+      "Q05-02",
+      "Q05-05"
+    ],
+    "claim": "F.labordiでは雄同士の勝敗に大きな体サイズと相対的に短い鼻突起が、交尾成立に体サイズと鼻突起幅が関連した。長さがすべての場面で有利ではない。",
+    "evidence": [
+      {
+        "source_id": "DV005",
+        "locator": "pp.1082–1083; Tables1–3"
+      }
+    ],
+    "taxon_ids": [
+      "T0120"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "雄同士26組; 交尾成立解析21組（成功13/不成功8）",
+      "environment": "Ranobe屋外中立囲い,2003-12-20–2004-02-06",
+      "sex_stage": "成体、野外採集翌日",
+      "duration": "各30分"
+    },
+    "method": "体サイズ残差、対の差のロジスティック回帰、候補モデル比較",
+    "method_uncertainty": [
+      "26組に対して多数候補モデル。最良モデルだけで機構や生涯適応度を断定しない。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C009",
+    "question_ids": [
+      "Q05-02",
+      "Q05-05"
+    ],
+    "claim": "F.verrucosusでは大きい雄が争いに勝ちやすく、交尾成立には背中の数えた突起数や頭飾り高さが関連したが、争いの標本は7組と少ない。",
+    "evidence": [
+      {
+        "source_id": "DV005",
+        "locator": "pp.1083–1084; Tables4–5"
+      }
+    ],
+    "taxon_ids": [
+      "T0133"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "雄同士7組; 交尾成立解析18組（9成功/9不成功）",
+      "effect": "争いで吻端肛門長1mm差のオッズ比1.18,95%区間1.03–1.57",
+      "count_definition": "背中の高い突起だけを数える。小突起を除外"
+    },
+    "method": "体サイズと残差形態を使うモデル比較",
+    "method_uncertainty": [
+      "突起数は全突起の解剖学的総数ではなく年齢の影響を受けうる。",
+      "年齢・経験説は解釈。年齢を操作・追跡していない。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C010",
+    "question_ids": [
+      "Q05-01",
+      "Q05-05"
+    ],
+    "claim": "Calumma nasutum群の柔らかな鼻先の突起を、一律に接触戦闘の武器と呼ぶ根拠はない。",
+    "evidence": [
+      {
+        "source_id": "DV010",
+        "locator": "pp.461–462 Function and evolution of rostral appendages"
+      }
+    ],
+    "taxon_ids": [
+      "T0065",
+      "T0074",
+      "T0082",
+      "T0087"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "分類比較標本と生体の観察、機能操作実験なし",
+      "trait": "皮膚主体の曲がる突起",
+      "sex_stage": "主に成体雄の突起比較"
+    },
+    "method": "構造の記載と既存機能仮説の吟味",
+    "method_uncertainty": [
+      "Parcher1974の切除実験は本調査未読。",
+      "信号・迷彩・捕食者への効果の相対的重要性は不明。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "形の呼び名が機能の証拠にすり替わるのを防ぐ。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C011",
+    "question_ids": [
+      "Q05-02"
+    ],
+    "claim": "性別による体サイズと形の違いは同じ方向とは限らない。B.pumilumでは雌が体長で大きくても、雄が相対的に長い尾と大きな頭飾りをもつ。",
+    "evidence": [
+      {
+        "source_id": "DV004",
+        "locator": "Table1 Sexual dimorphism"
+      }
+    ],
+    "taxon_ids": [
+      "T0015"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "36雄20雌",
+      "effect": "平均吻端肛門長:雄78.1±1.0mm,雌84.7±1.4mm（SE）",
+      "stage": "成体、特定集団"
+    },
+    "method": "体長と体長補正形態の性差比較",
+    "method_uncertainty": [
+      "標本で小さい雄を除外しているため野外の性差の大きさを過小評価しうる。"
+    ],
+    "evidence_state": "裏付けあり",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C012",
+    "question_ids": [
+      "Q05-02",
+      "Q05-05"
+    ],
+    "claim": "C.calyptratusでは40–43日齢の精巣除去後も雄らしい大きさと頭飾り成長が続き、処置後の雄の生殖腺由来アンドロゲンが必須という仮説は支持されなかった。",
+    "evidence": [
+      {
+        "source_id": "DV006",
+        "locator": "Methods; Results Figs1–3; Discussion"
+      }
+    ],
+    "taxon_ids": [
+      "T0103"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "初期5群各8=40; 成長解析7/6/7/7/6=33",
+      "stage": "40–43日齢処置、89週齢まで",
+      "temperature": "周囲23–26°C,日光浴部約34°C",
+      "environment": "飼育、単独、2血縁母由来"
+    },
+    "method": "去勢・ホルモン補充・偽手術の長期介入",
+    "method_uncertainty": [
+      "出生前・処置前の効果、性染色体、卵巣作用を分離していない。",
+      "非有意は効果ゼロの証明ではない。卵巣ホルモン説は未検証。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C013",
+    "question_ids": [
+      "Q05-02",
+      "Q05-05"
+    ],
+    "claim": "同研究では成体時点の頭長と頭飾りの関係が似ていても、成長中の傾きは雌雄で異なった。成体比率だけでは成長機構を説明できない。",
+    "evidence": [
+      {
+        "source_id": "DV006",
+        "locator": "Results Head shape lines187–190; Discussion lines217–223"
+      }
+    ],
+    "taxon_ids": [
+      "T0103"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "上記33個体",
+      "repeated_measures": "急成長期2週ごと、その後4週ごと",
+      "result": "去勢雄の成長関係は対照雄と差を検出せず; 対照雌は傾きが低い"
+    },
+    "method": "反復測定混合モデルと成体比較",
+    "method_uncertainty": [
+      "頭長は本研究の代理変数。吻端肛門長の成長を直接観測したと書かない。"
+    ],
+    "evidence_state": "裏付けあり",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C014",
+    "question_ids": [
+      "Q05-02",
+      "Q05-05"
+    ],
+    "claim": "大きさや能力と防御行動の関連は確認できても、生存への効果は別の試験を要する。C.calyptratusの模型試験では大きさ・相対咬合力と威嚇、相対走力と逃走に関連が見られた。",
+    "evidence": [
+      {
+        "source_id": "DV007",
+        "locator": "Methods; Results Tables1–2"
+      }
+    ],
+    "taxon_ids": [
+      "T0103"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "27雄のうち健康理由で1除外、26解析",
+      "size": "吻端肛門長3.4–22.6cm,1.26–166g",
+      "trials": "各16回、開放/閉鎖植生×鳥/蛇模型×4反復",
+      "performance_temperature": "31.7°Cで1時間馴化"
+    },
+    "method": "反復行動試験＋能力測定、混合モデル",
+    "method_uncertainty": [
+      "幼体と大きい個体の供給元が異なる。",
+      "模型試験は死亡回避効果の直接測定ではない。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C015",
+    "question_ids": [
+      "Q05-02",
+      "Q05-04"
+    ],
+    "claim": "B.nanaの成熟判定は見た目の小ささだけによらず、雄の発達した交尾器と雌の体内卵を用いた。ただし雄1雌1である。",
+    "evidence": [
+      {
+        "source_id": "DV008",
+        "locator": "Taxonomy; Table1; Fig3; Discussion"
+      }
+    ],
+    "taxon_ids": [
+      "T0040"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "雄ホロタイプ1、雌パラタイプ1",
+      "measurements": "雄SVL13.5mm,尾8.1mm;雌SVL19.2mm,尾9.7mm",
+      "site": "Sorata,2012採集",
+      "stage": "雄発達交尾器、雌CTで発達卵2を確認"
+    },
+    "method": "標本・交尾器・CT観察",
+    "method_uncertainty": [
+      "2個体から平均・性差の分布を推定しない。",
+      "本文尾長比の性別取り違え疑いがある。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "極小化と幼体の取り違えを避ける。",
+    "editorial_decision": "成熟根拠と実測値を採用。順位はQ01-01〜03へ保留。",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C016",
+    "question_ids": [
+      "Q05-01",
+      "Q05-02",
+      "Q05-05"
+    ],
+    "claim": "小型種で雄の交尾器が相対的に大きい傾向が報告されたが、雌との大きさの適合が原因かは未検証である。",
+    "evidence": [
+      {
+        "source_id": "DV008",
+        "locator": "genital allometry; Fig5; Discussion; Methods"
+      }
+    ],
+    "taxon_ids": [
+      "T0040"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "4属52種97成体雄、解析は種平均",
+      "effect": "相対交尾器長と体長Spearman R=-.358,P=.0085",
+      "B_nana": "交尾器長/SVL18.5%"
+    },
+    "method": "比較形態と順位相関",
+    "method_uncertainty": [
+      "系統補正なし。",
+      "比率に分母として体サイズを使うため共通成分の影響を評価する必要がある。",
+      "雌の生殖器構造・機械的適合を測定していない。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C017",
+    "question_ids": [
+      "Q05-03"
+    ],
+    "claim": "現生種の環境と系統からの2013年復元は閉鎖林の地表利用を祖先状態として支持したが、地表状態の支持は樹形によって変わる。森林性と樹上性は同じ属性ではない。",
+    "evidence": [
+      {
+        "source_id": "DV015",
+        "locator": "§2(a), §3(b), Fig2; Supplement Tables S9/S10 Node1"
+      }
+    ],
+    "taxon_ids": [],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "6遺伝子174系統単位; 本研究は代替樹形も比較",
+      "habitat_coding": "支持面4状態、植生6状態を別解析",
+      "time": "2013年時点の種概念",
+      "root_support": "補足の無制約/制約樹:地表0.98/0.73;森林1.0/1.0"
+    },
+    "method": "尤度祖先状態復元",
+    "method_uncertainty": [
+      "化石の直接の生活観察ではない。現在種の符号化・樹形・遷移モデルに依存。",
+      "補足原表画像未照合。本文はunequivocalと記すが地表0.73の条件もあるため、全設定で確定とはしない。",
+      "当時のBrookesiaは現行Palleonを含みうる。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "地上性=砂漠、森林性=大木の枝という誤解を避ける。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C018",
+    "question_ids": [
+      "Q05-03",
+      "Q05-05"
+    ],
+    "claim": "広域比較は頭部・体幹の11形質が繰り返し現れ失われたと推定したが、165種で全形質の戦闘機能を実証した研究ではない。",
+    "evidence": [
+      {
+        "source_id": "DV016",
+        "locator": "Data collection; Gains and losses; Discussion"
+      }
+    ],
+    "taxon_ids": [],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "165種、雌雄11有無形質、図鑑由来",
+      "analysis": "尤度復元と100確率的写像、10反復を比較",
+      "traits": "著者がweapons sensu latoとまとめた形質"
+    },
+    "method": "既存形態データの系統比較",
+    "method_uncertainty": [
+      "原著の一部のみ読解。補足・系統の全感度解析未確認。",
+      "DV010は柔らかな鼻突起を武器と一括する機能解釈に留保を示す。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "数値的な獲得回数・絶対年代は詳細再確認まで保留。反復進化と機能分類の注意を採用。",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C019",
+    "question_ids": [
+      "Q05-03",
+      "Q05-04"
+    ],
+    "claim": "Calummaの大きな後頭葉をもつ形態群は、2026年の核ゲノム規模解析で単一の祖先群にまとまらなかった。似た形から近縁関係を直接決められない。",
+    "evidence": [
+      {
+        "source_id": "DV011",
+        "locator": "§3.1, §3.7, Fig2"
+      }
+    ],
+    "taxon_ids": [
+      "T0061",
+      "T0058",
+      "T0080"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "全体77試料=Calumma71＋Furcifer6,1643遺伝領域,8135SNP",
+      "comparison": "全体解析と別の種系統推定"
+    },
+    "method": "ddRADseq由来の系統推定",
+    "method_uncertainty": [
+      "非単系統だけから、後頭葉の獲得・喪失の全順序は確定しない。"
+    ],
+    "evidence_state": "裏付けあり",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C020",
+    "question_ids": [
+      "Q05-03"
+    ],
+    "claim": "B.pumilumの環境型は、2009年のND2の集団構造では外見に対応する二つの単位にならず、地理的近さの関係が強かった。",
+    "evidence": [
+      {
+        "source_id": "DV003",
+        "locator": "Genetic methods/results; Table1; Fig2"
+      }
+    ],
+    "taxon_ids": [
+      "T0015"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "ND2 43個体,502bp,14地点;27新規+16既存",
+      "result": "距離による構造r=.71,P<.01"
+    },
+    "method": "SAMOVA・ネットワーク・距離相関",
+    "method_uncertainty": [
+      "mtDNA1領域だけで遺伝子交流の有無・全系統独立性を確定しない。",
+      "環境型の遺伝性をこの研究で共通環境実験したわけではない。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C021",
+    "question_ids": [
+      "Q05-03",
+      "Q05-04",
+      "Q05-05"
+    ],
+    "claim": "2025年のventrale複合群の形態・環境・遺伝の一致は生態的種分化モデルに整合するが、現在の遺伝子流動と祖先由来の共有を分離しきれていない。",
+    "evidence": [
+      {
+        "source_id": "DV012",
+        "locator": "Population genetics results; Discussion"
+      }
+    ],
+    "taxon_ids": [
+      "T0017",
+      "T0020"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "ND2 42;マイクロサテライト18座位（taeniabronchum2座位増幅せず）;総数本文144/内訳143",
+      "unknown_taxa": [
+        "groendal"
+      ],
+      "morphology": "232個体"
+    },
+    "method": "多座位群分け・形態比較・環境比較",
+    "method_uncertainty": [
+      "STRUCTURE/DAPCは3群、Genelandは5群。ventrale内は距離による差でも説明可能。",
+      "受精・雑種適応度・接触域の密な調査・選択係数を測っていない。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C022",
+    "question_ids": [
+      "Q05-04"
+    ],
+    "claim": "種を分ける判断と、どの歴史的学名を当てるかは別の作業である。2025年のタイプDNAはnasutumの名をA1へ結びつけ、旧K系統をhofreiteriとして記載した。",
+    "evidence": [
+      {
+        "source_id": "DV010",
+        "locator": "pp.451–452 Molecular and morphological identity; Fig1/Table1"
+      }
+    ],
+    "taxon_ids": [
+      "T0082",
+      "T0074"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "1836年名の雄レクトタイプ1＋A1比較3標本",
+      "DNA": "16S381bp（欠損約79bpを含む）、ND2 77bp;連結樹A1支持97%",
+      "name": "旧文献nasutumの全個体ではなく、Prötzel2020のK系統に限定"
+    },
+    "method": "歴史標本DNA＋現生比較形態",
+    "method_uncertainty": [
+      "A1内の最も近い集団の支持65%は種名対応97%より弱い。",
+      "2020年原著は今回全再読せず、2025年の再評価を根拠とする。"
+    ],
+    "evidence_state": "裏付けあり",
+    "importance": "高",
+    "importance_reason": "旧学名の一括置換による誤対応を防ぐ。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C023",
+    "question_ids": [
+      "Q05-04"
+    ],
+    "claim": "gallus複合群の2025年改訂は、mtDNAと形態での部分改訂であり、核遺伝子による全種境界の検証は未完了である。",
+    "evidence": [
+      {
+        "source_id": "DV010",
+        "locator": "p.459 Species delimitation and reliance on mtDNA and morphology; p.463"
+      }
+    ],
+    "taxon_ids": [
+      "T0065",
+      "T0082",
+      "T0087",
+      "T0074"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "ND2距離74ingroup配列378bp;16S距離20ingroup配列481bp",
+      "issue": "新規核配列の再現不良・汚染疑いで不使用"
+    },
+    "method": "複数ミトコンドリア領域＋形態比較",
+    "method_uncertainty": [
+      "2つのmtDNA遺伝子は独立した核遺伝子と同等ではない。",
+      "遺伝距離の閾値だけで別種を決めない。A3等保留群あり。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C024",
+    "question_ids": [
+      "Q05-04"
+    ],
+    "claim": "Nadzikambiaの2026年研究は、6山地の遺伝的構造と地理に基づき4新種を認めた一方、全種を単独で識別する外部形態を得ていない。",
+    "evidence": [
+      {
+        "source_id": "DV009",
+        "locator": "Methods; Morphology results; Discussion"
+      }
+    ],
+    "taxon_ids": [
+      "T0160",
+      "T0161",
+      "T0162",
+      "T0163",
+      "T0164",
+      "T0165"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "ingroup31（新規18）+outgroup2;形態46保存標本",
+      "markers": "mtDNA16S/ND2/ND4＋核RAG1",
+      "sex_stage": "量的形態は雌のみ;雄各山1–3または不在",
+      "effect": "形態MANOVA Pillai=.83,P=.066;MANCOVA P=.162"
+    },
+    "method": "遺伝子系統・mPTP・距離・形態・山地分布の総合",
+    "method_uncertainty": [
+      "形態検定の非有意は同一の証明ではない。",
+      "同所交雑・生殖隔離を直接試験していない。",
+      "核の位相推定の閾値0.5による不確かさを保持。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C025",
+    "question_ids": [
+      "Q05-04"
+    ],
+    "claim": "Nadzikambiaでは追加標本により、従来使われた交尾器形態差の一部が安定した識別点でないと判明した。少数標本の差を種固有の差にしない。",
+    "evidence": [
+      {
+        "source_id": "DV009",
+        "locator": "Morphology results; Discussion; revised hemipenial comparison"
+      }
+    ],
+    "taxon_ids": [
+      "T0160",
+      "T0164"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "追加baylissi雄2の左右計4交尾器を含む",
+      "unit": "4交尾器は4個体ではない"
+    },
+    "method": "追加標本による診断形質の再点検",
+    "method_uncertainty": [
+      "形質が変異することは2種の同一種化を直接意味しない。"
+    ],
+    "evidence_state": "裏付けあり",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C026",
+    "question_ids": [
+      "Q05-04"
+    ],
+    "claim": "C.brevicorne複合群の核とmtDNAの不一致の一部では過去の遺伝子交流を支持する共有過剰が得られたが、すべての不一致を交雑と断定できない。",
+    "evidence": [
+      {
+        "source_id": "DV011",
+        "locator": "§2.11; §3.4; Fig5; FigS3の本文説明"
+      }
+    ],
+    "taxon_ids": [
+      "T0058",
+      "T0060",
+      "T0085"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "全体77試料を使用するABBA–BABA;枝群ごとに別フィルタ",
+      "effect": "BRE7/peltierorum fb=.205, BRE7/BRE5b=.299等",
+      "geography": "接触域の広い未調査範囲あり"
+    },
+    "method": "核系統・mt系統・群分け・過剰アレル共有検定",
+    "method_uncertainty": [
+      "交雑の時期・方向・現行交雑率の直接観察ではない。",
+      "祖先多型や系統推定誤差等も候補。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C027",
+    "question_ids": [
+      "Q05-04"
+    ],
+    "claim": "C.maltheのMA1–MA3では核とmtDNAが一致しなかったが、ABBA–BABA解析は交雑の兆候を検出せず、著者は祖先多型の残存やmt系統推定誤りも候補にした。",
+    "evidence": [
+      {
+        "source_id": "DV011",
+        "locator": "§3.4末段落; §3.6"
+      }
+    ],
+    "taxon_ids": [
+      "T0080",
+      "T0077"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "全体77試料に対する検定;malthe群のSTRUCTURE19試料5212SNP",
+      "result": "検出なしは過去交雑の完全排除ではない"
+    },
+    "method": "discordanceと遺伝子共有検定の照合",
+    "method_uncertainty": [
+      "標本設計・検出力に依存。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "要旨だけだと交雑仮説を全群に広げやすい。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C028",
+    "question_ids": [
+      "Q05-04"
+    ],
+    "claim": "C.brevicorne/crypticumは形態・遺伝子・名称の対応が未解決であり、2026年論文は新たな全面分類を確定していない。",
+    "evidence": [
+      {
+        "source_id": "DV011",
+        "locator": "§3.5; Fig5; §3.7"
+      }
+    ],
+    "taxon_ids": [
+      "T0058",
+      "T0060"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "核複合群25試料5027SNP;BPP6036領域",
+      "result": "BPP5または6群;形態BRE5大雄3 vs他地域雄16",
+      "type_problem": "crypticum模式産地のRADseqなし、非タイプmtDNA1のみ"
+    },
+    "method": "複数解析と歴史タイプ配列の照合",
+    "method_uncertainty": [
+      "Anjozorobeで異なる核群と形態が同所的だが小標本。単一種案も完全排除はできないと著者が述べる。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "B00受理2名を維持し、旧地域群の同定を保留。gularis復活を独自採用しない。",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C029",
+    "question_ids": [
+      "Q05-04"
+    ],
+    "claim": "BPPがmalthe群を3群に分けても、著者はMA2＋MA3をC.krystalaeに含め、SorataのMA3は暫定扱いとした。解析の群数はそのまま種数ではない。",
+    "evidence": [
+      {
+        "source_id": "DV011",
+        "locator": "§3.6; Fig6; §4"
+      }
+    ],
+    "taxon_ids": [
+      "T0080",
+      "T0077"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "BPP本文22試料6840領域;MA3の雄保存標本1",
+      "name": "maltheタイプはMA1;krystalaeのタイプはMA2",
+      "result": "BPP各事前値で3群PP1;著者の命名判断は2種"
+    },
+    "method": "核ゲノム・核3遺伝子・mtDNA・形態・地理の統合",
+    "method_uncertainty": [
+      "BPPは集団構造を種仮説として出す場合がある。",
+      "MA2/MA3の同一種性を永続的に確定したわけではない。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C030",
+    "question_ids": [
+      "Q05-03",
+      "Q05-04",
+      "Q05-05"
+    ],
+    "claim": "C.jejyとC.peltierorumは外見が大きく違うが、核とmtDNAで浅い姉妹関係を示す。著者の急速な形態進化という説明は、年代や選択を直接測ったものではない。",
+    "evidence": [
+      {
+        "source_id": "DV011",
+        "locator": "§3.1; §3.4; §3.7"
+      }
+    ],
+    "taxon_ids": [
+      "T0075",
+      "T0085"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "研究内の両種標本、種別nは補足未再集計",
+      "geography": "著者の既知範囲では異所的"
+    },
+    "method": "系統・形態の不一致の比較",
+    "method_uncertainty": [
+      "浅い枝だけで種の同一化をしない。",
+      "形態差が性選択で生じたという部分は仮説。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C031",
+    "question_ids": [
+      "Q05-03",
+      "Q05-05"
+    ],
+    "claim": "似た環境型に似た頭飾りがあることは収斂の候補となるが、全形質・雌雄が同じ方向へ変化するとは限らない。",
+    "evidence": [
+      {
+        "source_id": "DV012",
+        "locator": "Morphology results; Discussion paragraphs3–4"
+      },
+      {
+        "source_id": "DV003",
+        "locator": "Results/Discussion"
+      }
+    ],
+    "taxon_ids": [
+      "T0015",
+      "T0017",
+      "T0020"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sex_stage": "雌雄を別解析",
+      "traits": "頭飾り、手足、尾で別パターン"
+    },
+    "method": "環境型と多変量形態の比較",
+    "method_uncertainty": [
+      "形態群の重なり、サイズ補正法、同じ指標の異なる定義に注意。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C032",
+    "question_ids": [
+      "Q05-05"
+    ],
+    "claim": "現在の機能を測ること、繁殖・生存への影響を測ること、その形の進化原因を推定することは、それぞれ異なる証拠を必要とする。",
+    "evidence": [
+      {
+        "source_id": "DV003",
+        "locator": "Discussion: bite forceとfight/fitness未検証"
+      },
+      {
+        "source_id": "DV007",
+        "locator": "Methods/Results"
+      },
+      {
+        "source_id": "DV017",
+        "locator": "Introduction lines134–136; Discussion lines230–236"
+      }
+    ],
+    "taxon_ids": [],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "scope": "この章の証拠分類規則",
+      "example": "模型威嚇、咬合力、交尾成立、系統復元を別欄で扱う"
+    },
+    "method": "複数原著の測定範囲を比較した編集判断",
+    "method_uncertainty": [],
+    "evidence_state": "裏付けあり",
+    "importance": "最重要",
+    "importance_reason": "章全体の因果の言い過ぎを抑える。",
+    "editorial_decision": "冒頭・締めと比較図で明示。",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C033",
+    "question_ids": [
+      "Q05-05"
+    ],
+    "claim": "Bradypodionの色変化比較は、背景の色の多様性より社会的信号の見えやすさとの関係を支持したが、迷彩の機能自体を否定していない。",
+    "evidence": [
+      {
+        "source_id": "DV017",
+        "locator": "Methods lines240–272; Discussion lines230–236"
+      }
+    ],
+    "taxon_ids": [],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "21系統=当時14記載種＋7形態遺伝系統;1集団平均5.5±2.6成体雄",
+      "measure": "優位/服従色の差、反射スペクトルと視覚モデル",
+      "scope": "色変化の詳細はB03"
+    },
+    "method": "系統比較・行動条件下の色測定",
+    "method_uncertainty": [
+      "捕食率を直接測っていない。雌の色変化や全属への外挿はしない。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "機能と進化要因の違いの短い補助例のみ。",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C034",
+    "question_ids": [
+      "Q05-01",
+      "Q05-02",
+      "Q05-05"
+    ],
+    "claim": "2009年pumilumでは開放環境雄のサイズ当たり咬合力が高い一方、2014年の別のBradypodion放散では形態群間のサイズ補正咬合力差を検出しなかった。",
+    "evidence": [
+      {
+        "source_id": "DV003",
+        "locator": "Fig1D; Table2"
+      },
+      {
+        "source_id": "DV001",
+        "locator": "Results Ecomorphological differences"
+      }
+    ],
+    "taxon_ids": [
+      "T0015",
+      "T0011",
+      "T0018"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "comparison": "同一種の環境型と複数形態群の比較は対象が異なる",
+      "temperature": "2009:25±2°C;2014:28–32°C自己調節後外気",
+      "analysis": "体サイズ補正・斜率の扱いが異なる"
+    },
+    "method": "別研究間の範囲比較",
+    "method_uncertainty": [
+      "同じ対象の直接的再現失敗ではない。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "「開放環境では常に噛む力が強い」という普遍則を避ける。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C035",
+    "question_ids": [
+      "Q05-02"
+    ],
+    "claim": "2014年の4形態群では雌の大きさによる絶対咬合力と、閉鎖環境2群での雄の相対咬合力の優位を区別する必要がある。",
+    "evidence": [
+      {
+        "source_id": "DV001",
+        "locator": "Results Sexual dimorphism; Ecomorphological differences"
+      }
+    ],
+    "taxon_ids": [
+      "T0011",
+      "T0018"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "sample": "155個体79雄76雌;TypeA/B含む",
+      "effect": "relative雄優位thamnobates P=.004,TypeB P=.003;開放2群非有意",
+      "absolute": "雌の絶対優位は全群有意ではない"
+    },
+    "method": "性別・環境型ごとの体サイズ補正",
+    "method_uncertainty": [
+      "自然選択と性選択の相対強度は本研究で直接測定していない。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "条件を添えて本文採用",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C036",
+    "question_ids": [
+      "Q05-04"
+    ],
+    "claim": "地方型・環境型・遺伝子の系統群・受理種は同じ分類単位ではない。旧nasutumや旧maltheというラベルだけで現行TIDへ再割当しない。",
+    "evidence": [
+      {
+        "source_id": "DV010",
+        "locator": "pp.451–452"
+      },
+      {
+        "source_id": "DV011",
+        "locator": "§3.5–3.6"
+      },
+      {
+        "source_id": "DV012",
+        "locator": "Study group"
+      }
+    ],
+    "taxon_ids": [
+      "T0082",
+      "T0074",
+      "T0080",
+      "T0077",
+      "T0017",
+      "T0020"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "editorial": "B00固定241種12属、名称の採用基準を保持",
+      "required_mapping": "論文年・標本番号・採集地・性/齢・系統番号"
+    },
+    "method": "一次改訂に基づく記録対応ルール",
+    "method_uncertainty": [],
+    "evidence_state": "裏付けあり",
+    "importance": "最重要",
+    "importance_reason": "図鑑・古い機能研究を現行名に安全に結びつける。",
+    "editorial_decision": "比較表・図注に原著の研究単位も記す。",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C037",
+    "question_ids": [
+      "Q05-01",
+      "Q05-03"
+    ],
+    "claim": "Brookesiaの小型化の回数と原因は確定しない。最小級の種が姉妹種でないことだけでは、独立小型化と大型への逆戻りを一意に分けられない。",
+    "evidence": [
+      {
+        "source_id": "DV008",
+        "locator": "Discussion on miniaturization, p.10"
+      }
+    ],
+    "taxon_ids": [
+      "T0040"
+    ],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "data": "既存分子系統と体サイズ比較",
+      "ecology": "nanaの詳細な微小生息場所・食性等は乏しい"
+    },
+    "method": "系統分布の解釈",
+    "method_uncertainty": [
+      "体サイズの祖先状態の全感度解析はない。"
+    ],
+    "evidence_state": "条件付き",
+    "importance": "高",
+    "importance_reason": "一般化しやすい説明の適用範囲を定める。",
+    "editorial_decision": "小さい体の機能の一般論をnanaに当てはめない。",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  },
+  {
+    "claim_id": "DV-C038",
+    "question_ids": [
+      "Q05-05"
+    ],
+    "claim": "文献数と独立した証拠数を区別する。2014年の咬合力研究と運動研究は調査系列が重なり、同じDNAの別解析も独立標本を増やさない。",
+    "evidence": [
+      {
+        "source_id": "DV001",
+        "locator": "Methods Sampling"
+      },
+      {
+        "source_id": "DV002",
+        "locator": "Methods"
+      },
+      {
+        "source_id": "DV009",
+        "locator": "Methods"
+      },
+      {
+        "source_id": "DV011",
+        "locator": "§2.4–2.12"
+      }
+    ],
+    "taxon_ids": [],
+    "taxon_mapping_note": "B00固定受理名。旧名・未記載集団の一括再割当は行わない。",
+    "conditions": {
+      "scope": "本報告の資料集計",
+      "units": "個体・対戦・器官・遺伝子座・解析反復を別管理"
+    },
+    "method": "原著方法の照合",
+    "method_uncertainty": [],
+    "evidence_state": "裏付けあり",
+    "importance": "最重要",
+    "importance_reason": "見かけの反復の多さで確信度を上げない。",
+    "editorial_decision": "claimsと比較表に母集団・標本単位を併記。",
+    "date_checked": "2026-11-20",
+    "book_cutoff": "2026-11-20"
+  }
+]

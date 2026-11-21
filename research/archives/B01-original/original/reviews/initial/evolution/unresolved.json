@@ -1,0 +1,190 @@
+[
+  {
+    "issue_key": "EV-U001",
+    "title": "Tolley2013の8較正点・補足S3未照合",
+    "why_it_matters": "主本文から個別化石・節点・min/max・全パラメータを確定できない。",
+    "source_keys": [
+      "EV001",
+      "EV002"
+    ],
+    "next_action": "出版社補足の取得または公開保存版を確認し、化石名・標本ID・年代根拠・priorを1行ずつ記録。配列/樹のDryadと補足S3を混同しない。",
+    "priority": "高",
+    "status": "未解決",
+    "b00_unresolved_ids": [
+      "U-B00-017"
+    ],
+    "date_checked": "2026-11-20"
+  },
+  {
+    "issue_key": "EV-U002",
+    "title": "Scarpetta2025/2026の較正表に化石名と標本番号の不一致",
+    "why_it_matters": "C.andrusoviとKNM-RU18340が同じ行。EV003のCalumma holotypeと整合せず、節点配置や年代に影響しうる。",
+    "source_keys": [
+      "EV010",
+      "EV003",
+      "EV007"
+    ],
+    "next_action": "補足入力設定・dataarchive・出版社の訂正履歴で、印刷表だけか計算設定にも及ぶか検証。確認前に全面誤りと断定しない。",
+    "priority": "高",
+    "status": "未解決",
+    "b00_unresolved_ids": [],
+    "date_checked": "2026-11-20"
+  },
+  {
+    "issue_key": "EV-U003",
+    "title": "Tolley2013のAbstract Oligoceneと本文47Ma/MiddleEoceneの不一致",
+    "why_it_matters": "図版や後続論文で年代・地質時代が混在する。",
+    "source_keys": [
+      "EV001",
+      "EV003"
+    ],
+    "next_action": "正式訂正の有無と元樹・Supplementaryfiguresを再確認。本文値を使う場合も注記を保持。",
+    "priority": "高",
+    "status": "未解決",
+    "b00_unresolved_ids": [],
+    "date_checked": "2026-11-20"
+  },
+  {
+    "issue_key": "EV-U004",
+    "title": "Florio2016のminimum18Ma説明と若い事後区間の関係",
+    "why_it_matters": "hardminimumを使ったと読者が誤解する可能性。",
+    "source_keys": [
+      "EV011"
+    ],
+    "next_action": "公開BEAST入力の較正分布を確認し、平均・offset・sdと、節点指定を採録。",
+    "priority": "高",
+    "status": "未解決",
+    "b00_unresolved_ids": [],
+    "date_checked": "2026-11-20"
+  },
+  {
+    "issue_key": "EV-U005",
+    "title": "C.caroliquarti・C.andrusovi・C.pfeiliの再検討本文",
+    "why_it_matters": "種診断の有効性と較正化石の確かさを決める核心部分が要旨または書誌まで。",
+    "source_keys": [
+      "EV007",
+      "EV021",
+      "EV022",
+      "EV023"
+    ],
+    "next_action": "公開著者稿・機関保存版など正規経路で原著を取得し、各タイプIDとdiagnosis/nomenclaturalconclusionを照合。",
+    "priority": "高",
+    "status": "未解決",
+    "b00_unresolved_ids": [
+      "U-B00-018"
+    ],
+    "date_checked": "2026-11-20"
+  },
+  {
+    "issue_key": "EV-U006",
+    "title": "Rusinga1992原著・地質測年原著の未読",
+    "why_it_matters": "旧鑑定を2020論文経由で読んでおり、化石の約18Maも地質研究の引用に依存。",
+    "source_keys": [
+      "EV003",
+      "EV020"
+    ],
+    "next_action": "1992原著とSupplementary§1refs7,10–12の地質原著を読み、産地記録と年代誤差を分離。",
+    "priority": "高",
+    "status": "未解決",
+    "b00_unresolved_ids": [],
+    "date_checked": "2026-11-20"
+  },
+  {
+    "issue_key": "EV-U007",
+    "title": "世界の化石記録の完全台帳は未作成",
+    "why_it_matters": "一部の欧州名・若いマダガスカル記録が未検証。最古/唯一の断定を支えられない。",
+    "source_keys": [
+      "EV021",
+      "EV022",
+      "EV023"
+    ],
+    "next_action": "ドイツ語・仏語原著、博物館記録を種名・同義名・標本番号で追跡。各候補を確認/除外/保留に分ける。",
+    "priority": "高",
+    "status": "未解決",
+    "b00_unresolved_ids": [
+      "U-B00-018"
+    ],
+    "date_checked": "2026-11-20"
+  },
+  {
+    "issue_key": "EV-U008",
+    "title": "2026年までの広域系統樹の全比較は未完",
+    "why_it_matters": "5種ゲノム外群だけでは全12属間の関係を独立に検証できない。",
+    "source_keys": [
+      "EV001",
+      "EV010",
+      "EV012",
+      "EV017"
+    ],
+    "next_action": "Welt&Raxworthy2022、Titleetal2024、広域squamate原著と付表のChamaeleonidaeを確認。属内2026CalummaはCH04担当から統合。",
+    "priority": "高",
+    "status": "未解決",
+    "b00_unresolved_ids": [],
+    "date_checked": "2026-11-20"
+  },
+  {
+    "issue_key": "EV-U009",
+    "title": "旧種概念と現行TIDを全配列で照合していない",
+    "why_it_matters": "2002/2013/2020の同じ名前が、現在の狭義種を指すとは限らない。",
+    "source_keys": [
+      "EV001",
+      "EV003",
+      "EV006",
+      "EV011",
+      "EV017"
+    ],
+    "next_action": "B00namechanges、標本番号、GenBank、採集地を照らして個別対応。語の一括置換を避ける。",
+    "priority": "高",
+    "status": "未解決",
+    "b00_unresolved_ids": [
+      "U-B00-017"
+    ],
+    "date_checked": "2026-11-20"
+  },
+  {
+    "issue_key": "EV-U010",
+    "title": "報道更新と正式訂正・撤回の調査範囲",
+    "why_it_matters": "1機関の記事更新は確認したが、全媒体・全出版社手続の有無は確定できない。",
+    "source_keys": [
+      "EV004",
+      "EV005",
+      "EV015",
+      "EV016"
+    ],
+    "next_action": "必要に応じ報道媒体ごとの旧URL/現在本文/追記日を照合。検索で見つからないことを未訂正・未撤回の断定へ変えない。",
+    "priority": "中",
+    "status": "未解決",
+    "b00_unresolved_ids": [],
+    "date_checked": "2026-11-20"
+  },
+  {
+    "issue_key": "EV-U011",
+    "title": "島への移動経路・海流モデル原著の未読",
+    "why_it_matters": "化石は過去分布を示すが、海流・陸橋・漂流可能性の各仮定は別証拠。",
+    "source_keys": [
+      "EV001",
+      "EV003",
+      "EV006"
+    ],
+    "next_action": "Ali&Huber2010、Samondsetal2012など元の地理・海流解析の時代区分と仮定をCH05と分担して確認。",
+    "priority": "中",
+    "status": "未解決",
+    "b00_unresolved_ids": [],
+    "date_checked": "2026-11-20"
+  },
+  {
+    "issue_key": "EV-U012",
+    "title": "アジア・南アフリカ・ギリシャ化石の本文未取得",
+    "why_it_matters": "暫定同定、標本数、タイプ、年代誤差を要旨から補えない。",
+    "source_keys": [
+      "EV013",
+      "EV014",
+      "EV019"
+    ],
+    "next_action": "各原著図と比較材料・層序を取得後に化石表の精度を上げる。",
+    "priority": "中",
+    "status": "未解決",
+    "b00_unresolved_ids": [],
+    "date_checked": "2026-11-20"
+  }
+]

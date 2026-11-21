@@ -46,6 +46,8 @@ B03の次番号はS-B03-030、C-B03-068、L-B03-121、U-B03-020、F-B03-011。�
 
 今回の提出版には29資料・67重要主張・120検索/閲覧記録・19未解決票・10図表設計がある。全10問は限定的回答。独立AIレビューの指摘を修正して再確認したが、原著未取得を解消したことにはならない。レビュー前の表現を再利用するときは、必ず現行版と照合する。
 
-## 提出先
+## 提出先と現在の再開点
 
-[PR #7](https://github.com/chameleonjp-lab/odoleon/pull/7)、ブランチ `research/B03-color-followup-20261121`。再開時はPRの最新状態を確認する。未マージならこのブランチ、マージ済みならmainの現行資料を読む。既存PR #6の作業版へ戻って今回の修正を失わない。原著の確認待ちがあるため今回のPRは下書きのまま。
+[PR #7](https://github.com/chameleonjp-lab/chameleon_library/pull/7)は2026年11月21日16:07:29（日本時間）にマージ済み。再開時は正規リポジトリの最新mainと未マージPRを確認し、mainから新しい作業ブランチを作る。PR #6や#7の古い作業版へ戻って修正を失わない。
+
+提出当時の下書き状態は`github-verification.json`と`09-verification.md`に保存した。科学的な確認待ちはマージ後も残る。全体の実行順序は[現在の後続対応](../../../docs/research/08-next-actions.md)、GitHub実状態の根拠は[観測記録](../../../docs/research/audits/2026-11-21/github-observed.json)を参照する。

@@ -1,0 +1,351 @@
+{
+  "reviewer": "/root/b01_distribution",
+  "review_created_at_utc": "2026-11-20T15:02:22.167015+00:00",
+  "book_cutoff_date_jst": "2026-11-20",
+  "scope": "追加8主張の短い独立照合。原稿の変更なし。本文未取得の資料を全文確認済みへ格上げしない。",
+  "inputs": [
+    {
+      "path": "research/root/claims.json",
+      "sha256_at_review": "736dd4cab2cc2ccd6b3746835018714acf3fcb2f1b79b037bdb1e59a4779b914"
+    },
+    {
+      "path": "research/evolution/additional-anatolia.json",
+      "sha256_at_review": "e0b53cdf06a07991a89f1eac27a52685bad1d602ce675b03d8f5f3b2f243efcc"
+    }
+  ],
+  "overall_decision": "8件とも現行の限定を維持して採用可。この閲覧範囲で修正必須の誤りは確認しなかった。",
+  "summary": {
+    "claims_checked": 8,
+    "required_corrections": 0,
+    "editorial_notes": 2,
+    "source_records_used": 3,
+    "manuscript_files_changed": 0,
+    "full_text_upgrade": false
+  },
+  "source_access": [
+    {
+      "source_key": "S-B01-073",
+      "url": "https://www.researchgate.net/publication/236088052_Large_scale_phylogeny_of_chameleons_suggests_African_origins_and_rapid_Eocene_radiation",
+      "access_result": "著者公開補足の抽出テキストを前回レビューに続き再照合",
+      "read_scope": "全文の該当箇所（抽出テキスト）",
+      "checked": "較正節の8項目、S3、S4 node1、S6bと外群条件、Fig.S10説明文",
+      "not_checked": "原PDF画像、元解析の再実行、各較正化石の現在の再同定・年代評価。S9/S10の表は本点検対象外。",
+      "dependency": "S-B01-001/S-B01-001/S-B01-001と同じTolley2013の補足。独立した追加研究とは数えない。"
+    },
+    {
+      "source_key": "S-B01-074",
+      "url": "https://esj.ne.jp/meeting/abst/62/T18-4.html",
+      "access_result": "学会公式ページを直接開いて短い要旨全体を確認",
+      "read_scope": "要旨",
+      "checked": "T18-4の本文・題名・著者・大会年",
+      "not_checked": "対応する査読論文本文、方法の詳細、個体数、統計。"
+    },
+    {
+      "source_key": "S-B01-075",
+      "url": "https://www.researchgate.net/publication/367464920_The_Antiquity_of_Asian_Chameleons-First_Potential_Chamaeleonidae_and_Associated_Squamate_Fauna_from_the_Lower_and_Middle_Miocene_of_Anatolia",
+      "access_result": "著者公開ページの要旨を直接確認。No full-text availableと表示",
+      "read_scope": "要旨",
+      "checked": "Abstract行35–38の4主張",
+      "not_checked": "本文、診断、方法、図、補足、個体数・標本番号。オンライン公開日の書誌再照合も本点検には含めない。",
+      "publisher_attempt": {
+        "url": "https://www.tandfonline.com/doi/abs/10.1080/02724634.2022.2160644",
+        "result": "403",
+        "web_ref": "turn374462708view2"
+      },
+      "dependency": "4主張と3産地記録は同一論文に基づく。独立した4研究・3研究と数えない。"
+    }
+  ],
+  "issues": [],
+  "claim_checks": [
+    {
+      "claim_key": "C-B01-142",
+      "question_ids": [
+        "Q03-04"
+      ],
+      "claim_as_reviewed": "Tolley2013補足で列挙・表化された8較正点はカメレオン科外の鱗竜類化石に基づく。表の中央値・95%区間は年代の事前分布で、分岐年代の事後結果ではない。",
+      "status": "条件付き採用を維持（著者公開補足の該当テキストを再照合）",
+      "evidence_checked": [
+        {
+          "source_key": "S-B01-073",
+          "locator": "Calibrations for Bayesian divergence-dating analyses: Calibration nodes 1–8; Table S3 caption and all 8 rows; 公開抽出行7940–8067",
+          "read_scope": "全文の該当箇所（著者公開ファイルのテキスト抽出）",
+          "url": "https://www.researchgate.net/publication/236088052_Large_scale_phylogeny_of_chameleons_suggests_African_origins_and_rapid_Eocene_radiation"
+        }
+      ],
+      "findings": [
+        "列挙された8点とS3の8行を確認。記載された化石の帰属はカメレオン科外である。",
+        "S3は事前分布の表であり、中央値と95%区間を分岐年代の事後結果へ読み替えない。"
+      ],
+      "limitations": [
+        "原PDF画像と出版社版との全行同一性は未確認。導入の抽出に18 nodesと出るため、原著の誤記だとは断定しない。",
+        "各較正化石の現在の同定・年代は独立再評価していない。表の8行を数えた確認である。"
+      ],
+      "issue": [],
+      "fix": [],
+      "editorial_note": null,
+      "adopted_decision": "現在の条件を添えた採用を維持。S3未取得という旧記述の改善根拠にできる。"
+    },
+    {
+      "claim_key": "C-B01-143",
+      "question_ids": [
+        "Q03-04"
+      ],
+      "claim_as_reviewed": "同じTolley2013の補足S4 node1でも、分割条件により平均64.9Ma（55.0–75.0）、62.8Ma（55.4–71.8）、66.14Ma（61.9–70.5）となる。括弧内は同表の95% HPD。",
+      "status": "条件付き採用を維持（数値と列見出しを再照合）",
+      "evidence_checked": [
+        {
+          "source_key": "S-B01-073",
+          "locator": "Table S4 caption, column headings, node 1; 公開抽出行8071–8098",
+          "read_scope": "全文の該当箇所（著者公開ファイルのテキスト抽出）",
+          "url": "https://www.researchgate.net/publication/236088052_Large_scale_phylogeny_of_chameleons_suggests_African_origins_and_rapid_Eocene_radiation"
+        }
+      ],
+      "findings": [
+        "遺伝子座別64.9（55.0–75.0）、コドン位置別62.8（55.4–71.8）、第1・第2位置をまとめ第3位置を分けた条件66.14（61.9–70.5）が、平均と95% HPDとして記載される。単位はMa。"
+      ],
+      "limitations": [
+        "S4の系統樹画像とnode 1の位置を独立照合していない。確認対象は表のnode 1の数値と列対応。",
+        "解析や化石較正の再実行はしていない。末尾の桁数は歴史的な確実さを意味せず、この区間があらゆる不確実性を含むとも確認していない。"
+      ],
+      "issue": [],
+      "fix": [],
+      "editorial_note": null,
+      "adopted_decision": "条件別の推定幅の比較として維持。図中節点の最終対応に関する留保を残す。"
+    },
+    {
+      "claim_key": "C-B01-144",
+      "question_ids": [
+        "Q03-05",
+        "Q04-02"
+      ],
+      "claim_as_reviewed": "Tolley2013補足S6bのnode1はアフリカ起源に対してDEC1.0、likelihood0.86、外群をAfrica+AsiaとしたBBM0.96などとなり、条件が異なればすべて0.95を超えるわけではない。",
+      "status": "条件付き採用を維持（表・外群条件・図説明を再照合）",
+      "evidence_checked": [
+        {
+          "source_key": "S-B01-073",
+          "locator": "Table S6 caption and b), node 1; outgroup coding 3; Fig. S10 caption; 公開抽出行8817–8835、8906–9017、9053–9062",
+          "read_scope": "全文の該当箇所（著者公開ファイルのテキスト抽出）",
+          "url": "https://www.researchgate.net/publication/236088052_Large_scale_phylogeny_of_chameleons_suggests_African_origins_and_rapid_Eocene_radiation"
+        }
+      ],
+      "findings": [
+        "node 1のDEC 1.0、Likelihood 0.86、BBM 3の0.96を確認。BBM 3は外群をAfrica and Asiaとする列である。",
+        "0.86は0.95未満であり、全設定が0.95を超えるという解釈は表と合わない。"
+      ],
+      "limitations": [
+        "Fig. S10の説明文は読んだが図画像の節点位置は未照合。表のnode 1と図の特定の枝を画像から認定していない。",
+        "異なる解析の数値を単一の総合確率へまとめない。同じデータ・系統樹を用いた解析を独立研究とは数えない。",
+        "海流に関する事前の制約と海流に合う結果を、完全に独立した二重の証拠として扱わない。"
+      ],
+      "issue": [],
+      "fix": [],
+      "editorial_note": null,
+      "adopted_decision": "現在の限定採用を維持。S6bに書かれた条件差を述べる。"
+    },
+    {
+      "claim_key": "C-B01-145",
+      "question_ids": [
+        "Q05-01",
+        "Q05-02",
+        "Q05-05"
+      ],
+      "claim_as_reviewed": "2015年の日本語講演要旨にはF. rhinoceratusの鼻突起を伸ばした対面実験の報告があるが、この要旨だけでは個体数・対照条件・統計を検証できない。",
+      "status": "条件付き採用を維持（学会の公開要旨を確認）",
+      "evidence_checked": [
+        {
+          "source_key": "S-B01-074",
+          "locator": "日本生態学会第62回全国大会・企画集会T18-4、題名・著者・末段; 公開行0–12",
+          "read_scope": "要旨（公開された短い要旨全体）",
+          "url": "https://esj.ne.jp/meeting/abst/62/T18-4.html"
+        }
+      ],
+      "findings": [
+        "2015年講演要旨に、F. rhinoceratusの雄の突起を人為的に伸ばし、より大型の通常雄と対面させた報告がある。",
+        "要旨には個体数、試行回数、詳しい対照処理、割り付け、検定方法や統計量の記載がない。"
+      ],
+      "limitations": [
+        "公開要旨の確認であり、査読論文本文を読んだ確認ではない。対応する論文版の有無は本点検では調べていない。",
+        "対面相手の条件は書かれている。「対照条件の記載が一切ない」とは言わず、詳しい実験対照の妥当性を要旨から検証できないとする。",
+        "寿命、因果関係、全Furcifer種への適用をこの要旨だけで確定しない。性は雄。個体の成長段階や飼育・実験管理の詳細は不明。"
+      ],
+      "issue": [],
+      "fix": [],
+      "editorial_note": "C-B01-145の「対照条件を検証できない」は維持可能。ただし要旨に対面相手の説明もない、という意味へ強めない。",
+      "adopted_decision": "研究の存在と追跡先の採用を維持。機能の確定や一般化を見送る現行判断は適切。"
+    },
+    {
+      "claim_key": "C-B01-146",
+      "question_ids": [
+        "Q03-02"
+      ],
+      "claim_as_reviewed": "Sabuncubeli（前期中新世MN3）、Dededağ（前期中新世MN4）、Paşalar（中期中新世MN5）の歯のある単離骨がカメレオン科候補として報告された。",
+      "status": "条件付き採用を維持（著者公開要旨の範囲）",
+      "evidence_checked": [
+        {
+          "source_key": "S-B01-075",
+          "locator": "Abstract, first two sentences; 公開行35",
+          "read_scope": "要旨",
+          "url": "https://www.researchgate.net/publication/367464920_The_Antiquity_of_Asian_Chameleons-First_Potential_Chamaeleonidae_and_Associated_Squamate_Fauna_from_the_Lower_and_Middle_Miocene_of_Anatolia"
+        }
+      ],
+      "findings": [
+        "Sabuncubeli/MN3、Dededağ/MN4、Paşalar/MN5と、歯のある単離骨のカメレオン科への暫定帰属を要旨で確認した。"
+      ],
+      "limitations": [
+        "本文、診断、図、標本番号、標本数、個体数、数値年代は未確認。3産地は3種・3個体・3本の独立研究を意味しない。",
+        "性と個々の成長段階は不明。現生種のT番号へ割り当てない。"
+      ],
+      "issue": [],
+      "fix": [],
+      "editorial_note": null,
+      "adopted_decision": "化石候補として維持。科への同定を確定記録へ引き上げない。"
+    },
+    {
+      "claim_key": "C-B01-147",
+      "question_ids": [
+        "Q03-02",
+        "Q03-05"
+      ],
+      "claim_as_reviewed": "著者は同定が正しい場合に、アナトリア初・アジア最古のカメレオン化石記録になるとする。",
+      "status": "条件付き採用を維持（著者公開要旨の範囲）",
+      "evidence_checked": [
+        {
+          "source_key": "S-B01-075",
+          "locator": "Abstract, conditional statement on fossil record; 公開行36",
+          "read_scope": "要旨",
+          "url": "https://www.researchgate.net/publication/367464920_The_Antiquity_of_Asian_Chameleons-First_Potential_Chamaeleonidae_and_Associated_Squamate_Fauna_from_the_Lower_and_Middle_Miocene_of_Anatolia"
+        }
+      ],
+      "findings": [
+        "同定が正しい場合に限るという条件と、アナトリア唯一・アジア最古という著者の記述を確認。"
+      ],
+      "limitations": [
+        "当該論文の要旨における著者の判断であり、2026年時点の全化石記録を独立に網羅確認したものではない。",
+        "科への帰属の妥当性を本文・標本から検証していない。"
+      ],
+      "issue": [],
+      "fix": [],
+      "editorial_note": "要旨の実際の表現はアナトリアでonly、アジアでoldest。原文にさらに寄せる場合は「著者は、同定が正しければアナトリアで唯一、かつアジア最古の記録になるとする」と書ける。修正必須とは判断しない。",
+      "adopted_decision": "「初」の要約は実質上維持可能。「最古確定」としない。"
+    },
+    {
+      "claim_key": "C-B01-148",
+      "question_ids": [
+        "Q03-02"
+      ],
+      "claim_as_reviewed": "産地間の形態差について、著者は種内変異や成長に伴う違いを除外できないとする。",
+      "status": "維持（著者が留保を記したことを要旨で確認）",
+      "evidence_checked": [
+        {
+          "source_key": "S-B01-075",
+          "locator": "Abstract, statement on differences and variation; 公開行37前半",
+          "read_scope": "要旨",
+          "url": "https://www.researchgate.net/publication/367464920_The_Antiquity_of_Asian_Chameleons-First_Potential_Chamaeleonidae_and_Associated_Squamate_Fauna_from_the_Lower_and_Middle_Miocene_of_Anatolia"
+        }
+      ],
+      "findings": [
+        "産地間の違いに対し、限られた材料では種内変異と成長に伴う違いを除外できない、と要旨に明記される。"
+      ],
+      "limitations": [
+        "留保が書かれていることの確認であり、どちらの変異が実際の原因かを検証したものではない。",
+        "本文の形態比較と成長段階の判定は未確認。"
+      ],
+      "issue": [],
+      "fix": [],
+      "editorial_note": null,
+      "adopted_decision": "「裏付けあり」は著者の留保の存在に限って維持。複数種の確定を見送る判断を保つ。"
+    },
+    {
+      "claim_key": "C-B01-149",
+      "question_ids": [
+        "Q03-05"
+      ],
+      "claim_as_reviewed": "著者はSabuncubeliと中央ヨーロッパMN3記録の時間的一致を、Burdigalian期にアフリカ・アラビアからアナトリアとバルカンを経た陸橋経由の欧州への拡大仮説と結びつける。",
+      "status": "条件付き採用を維持（著者の推論を要旨で確認）",
+      "evidence_checked": [
+        {
+          "source_key": "S-B01-075",
+          "locator": "Abstract, final biogeographic argument; 公開行37後半–38",
+          "read_scope": "要旨",
+          "url": "https://www.researchgate.net/publication/367464920_The_Antiquity_of_Asian_Chameleons-First_Potential_Chamaeleonidae_and_Associated_Squamate_Fauna_from_the_Lower_and_Middle_Miocene_of_Anatolia"
+        }
+      ],
+      "findings": [
+        "要旨はMN3の時間的一致を、Burdigalian期にAfro-ArabiaからAnatoliaとBalkansを経るGomphotherium Landbridgeの仮説へ結びつける。"
+      ],
+      "limitations": [
+        "直接観察された移動ではなく著者の地理的推論。陸橋の地史原典と本文の根拠全体は未読。",
+        "カメレオン科全体のアジア起源を示す結果ではない。時期の数値換算を追加していない。",
+        "ResearchGateで要旨の後に現れる別論文の引用文・要旨を、本論文の本文として採用していない。"
+      ],
+      "issue": [],
+      "fix": [],
+      "editorial_note": null,
+      "adopted_decision": "推論であることを添えて維持。化石の暫定帰属の条件も残す。"
+    }
+  ],
+  "search_and_access_log": [
+    {
+      "action": "open",
+      "targets": [
+        "https://esj.ne.jp/meeting/abst/62/T18-4.html",
+        "https://www.researchgate.net/publication/367464920_The_Antiquity_of_Asian_Chameleons-First_Potential_Chamaeleonidae_and_Associated_Squamate_Fauna_from_the_Lower_and_Middle_Miocene_of_Anatolia",
+        "https://www.tandfonline.com/doi/abs/10.1080/02724634.2022.2160644"
+      ],
+      "refs": [
+        "turn374462708view0",
+        "turn374462708view1",
+        "turn374462708view2"
+      ],
+      "outcome": "学会要旨とAnatolia要旨を取得。出版社は403。"
+    },
+    {
+      "action": "reopen and find",
+      "targets": [
+        "turn994502266view0",
+        "turn381627344view3",
+        "turn381627344view4"
+      ],
+      "patterns": [
+        "Table S3.",
+        "64.9",
+        "0.86",
+        "18 nodes"
+      ],
+      "refs": [
+        "turn741350964view0",
+        "turn741350964view1",
+        "turn741350964view2",
+        "turn741350964view3"
+      ],
+      "outcome": "既読の著者公開補足の数値・表説明を再照合。"
+    },
+    {
+      "action": "open targeted text",
+      "url": "https://www.researchgate.net/publication/236088052_Large_scale_phylogeny_of_chameleons_suggests_African_origins_and_rapid_Eocene_radiation",
+      "linenos": [
+        7940,
+        8752
+      ],
+      "refs": [
+        "turn536924809view0",
+        "turn536924809view1"
+      ],
+      "outcome": "8較正項目、S3、S4、S6bの外群説明、Fig.S10説明を確認。原PDF画像は未取得。"
+    }
+  ],
+  "validation": {
+    "expected_claim_keys": [
+      "C-B01-142",
+      "C-B01-143",
+      "C-B01-144",
+      "C-B01-145",
+      "C-B01-146",
+      "C-B01-147",
+      "C-B01-148",
+      "C-B01-149"
+    ],
+    "all_claims_have_required_fields": true,
+    "original_manuscripts_edited_by_reviewer": false
+  }
+}

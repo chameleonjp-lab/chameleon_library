@@ -1,0 +1,1166 @@
+[
+  {
+    "claim_key": "EV-C001",
+    "question_ids": [
+      "Q03-01"
+    ],
+    "claim": "読んだ分子研究では、アガマ科がカメレオン科の最近縁の現生科として位置づけられる。",
+    "evidence": [
+      {
+        "source_key": "EV012",
+        "locator": "Abstract"
+      }
+    ],
+    "support": "裏付けあり",
+    "importance": "高",
+    "importance_reason": "科の比較の出発点になる。",
+    "editorial_decision": "採用。ただし現生アガマが直接祖先という表現にしない。",
+    "taxon_scope": "Iguania/Acrodonta",
+    "taxon_ids": [],
+    "sample_size": "イグアナ類47種＋外群29種",
+    "sex": "区別した集計を今回確認していない",
+    "life_stage": "区別した集計を今回確認していない",
+    "region": "複数地域／本文参照",
+    "method": "29核領域、連結解析等",
+    "uncertainty": "本担当は要旨のみ。全節点支持値は未確認。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C002",
+    "question_ids": [
+      "Q03-01",
+      "Q03-04"
+    ],
+    "claim": "Tolley2013は広い174分類単位6領域と、深い関係の25分類単位13領域を別々に解析した。",
+    "evidence": [
+      {
+        "source_key": "EV001",
+        "locator": "§2(a–c)"
+      }
+    ],
+    "support": "裏付けあり",
+    "importance": "高",
+    "importance_reason": "分類単位数・個体数・領域数の混同を防ぐ。",
+    "editorial_decision": "採用。174を2026年全種数としない。",
+    "taxon_scope": "Chamaeleonidae、2013年の分類範囲",
+    "taxon_ids": [],
+    "sample_size": "174taxa/6loci/5054bp;25chameleontaxa/13loci/14089bp",
+    "sex": "区別した集計を今回確認していない",
+    "life_stage": "区別した集計を今回確認していない",
+    "region": "複数地域／本文参照",
+    "method": "mt16S/ND2/ND4; nuclearRAG1/CMOS/PRLR；13領域側はさらにAKAP9/BACH1/BACH2/BDNF/MSH6/NKTR/REV3L",
+    "uncertainty": "全標本補足表は未照合。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C003",
+    "question_ids": [
+      "Q03-01"
+    ],
+    "claim": "Tolley2013の各解析では当時のBrookesia群が他のカメレオンの姉妹群となる。",
+    "evidence": [
+      {
+        "source_key": "EV001",
+        "locator": "§3(a)"
+      }
+    ],
+    "support": "条件付き",
+    "importance": "高",
+    "importance_reason": "最初の分岐を説明する。",
+    "editorial_decision": "旧属範囲を保って採用。現在のBrookesia単独へ置換しない。",
+    "taxon_scope": "Brookesia sensu Tolley2013、現在Palleonを含む",
+    "taxon_ids": [
+      "T0166",
+      "T0167"
+    ],
+    "sample_size": null,
+    "sex": "区別した集計を今回確認していない",
+    "life_stage": "区別した集計を今回確認していない",
+    "region": "複数地域／本文参照",
+    "method": "Bayesian/ML/relaxed-clock",
+    "uncertainty": "枝全体の旧属概念と現在の属を一対一にしない。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C004",
+    "question_ids": [
+      "Q03-01"
+    ],
+    "claim": "Calumma＋FurciferのまとまりはTolley2013の13領域BEASTではPP1.0だが、他手法では強い支持ではない。",
+    "evidence": [
+      {
+        "source_key": "EV001",
+        "locator": "§3(a)"
+      }
+    ],
+    "support": "条件付き",
+    "importance": "高",
+    "importance_reason": "一本の確定樹で過大表示しない。",
+    "editorial_decision": "手法間の支持差を注記して採用。",
+    "taxon_scope": "Calumma/Furcifer、2013年標本範囲",
+    "taxon_ids": [],
+    "sample_size": null,
+    "sex": "区別した集計を今回確認していない",
+    "life_stage": "区別した集計を今回確認していない",
+    "region": "複数地域／本文参照",
+    "method": "BEAST対MrBayes/RAxML",
+    "uncertainty": "PPは解析条件内の指標。系統制約を与えた解析も別途存在。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C005",
+    "question_ids": [
+      "Q03-01"
+    ],
+    "claim": "RhampholeonがCalumma＋Furciferに最も近い関係はTolley2013のBEASTではPP0.95だが他手法で得られない。",
+    "evidence": [
+      {
+        "source_key": "EV001",
+        "locator": "§3(a)"
+      }
+    ],
+    "support": "条件付き",
+    "importance": "高",
+    "importance_reason": "深い属間分岐の弱点を明示する。",
+    "editorial_decision": "不確実な枝として扱う。",
+    "taxon_scope": "Rhampholeon/Calumma/Furcifer",
+    "taxon_ids": [],
+    "sample_size": null,
+    "sex": "区別した集計を今回確認していない",
+    "life_stage": "区別した集計を今回確認していない",
+    "region": "複数地域／本文参照",
+    "method": "複数系統推定法の比較",
+    "uncertainty": "支持の強さと異なる樹形を区別。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C006",
+    "question_ids": [
+      "Q03-01"
+    ],
+    "claim": "Palleonの2013年新属論文は旧Brookesia nasus・B. lolontanyを別属へ移し、その姉妹位置の支持に留保を示す。",
+    "evidence": [
+      {
+        "source_key": "EV017",
+        "locator": "p.237導入・Content"
+      }
+    ],
+    "support": "裏付けあり",
+    "importance": "高",
+    "importance_reason": "現行12属と旧論文の対応に必要。",
+    "editorial_decision": "属新設と分岐位置の確実性を分けて採用。",
+    "taxon_scope": "Palleon nasus/P. lolontany",
+    "taxon_ids": [
+      "T0166",
+      "T0167"
+    ],
+    "sample_size": null,
+    "sex": "区別した集計を今回確認していない",
+    "life_stage": "区別した集計を今回確認していない",
+    "region": "複数地域／本文参照",
+    "method": "形態・骨格と先行分子研究の比較",
+    "uncertainty": "新規独立分子解析ではない。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C007",
+    "question_ids": [
+      "Q03-01",
+      "Q03-04"
+    ],
+    "claim": "Scarpetta2025/2026のゲノム側カメレオンは5種、広いsupermatrix側は205分類単位であり、全205を同一密度のゲノムで解析したのではない。",
+    "evidence": [
+      {
+        "source_key": "EV010",
+        "locator": "Data Assembly; Divergence Time Estimation"
+      }
+    ],
+    "support": "裏付けあり",
+    "importance": "高",
+    "importance_reason": "最新研究の対象範囲を誇張しない。",
+    "editorial_decision": "採用。科全体のゲノム改訂とは呼ばない。",
+    "taxon_scope": "4新規Chamaeleonidae＋Palleon配列;supermatrix別",
+    "taxon_ids": [
+      "T0103",
+      "T0109",
+      "T0148",
+      "T0167",
+      "T0218"
+    ],
+    "sample_size": "5chameleon genome-scale tips;205chameleon supermatrix tips",
+    "sex": "区別した集計を今回確認していない",
+    "life_stage": "区別した集計を今回確認していない",
+    "region": "複数地域／本文参照",
+    "method": "RELEC/AHE/UCE/TreeofLife、別の広域行列",
+    "uncertainty": "Palleon nassusという原著綴りはB00のnasusと別記録。全標本ID未照合。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C008",
+    "question_ids": [
+      "Q03-02",
+      "Q03-03"
+    ],
+    "claim": "KNM-RU18340はCalumma benovskyiの完模式標本として2020年1月10日に記載された。",
+    "evidence": [
+      {
+        "source_key": "EV003",
+        "locator": "Systematic palaeontology;Holotype;出版日欄"
+      }
+    ],
+    "support": "裏付けあり",
+    "importance": "高",
+    "importance_reason": "年・標本・化石名の核となる。",
+    "editorial_decision": "採用。2015/2019の新種としない。",
+    "taxon_scope": "化石Calumma benovskyi；現生TIDなし",
+    "taxon_ids": [],
+    "sample_size": 1,
+    "sex": "不明",
+    "life_stage": "確定採録していない",
+    "region": "Kenya,RusingaIsland,R107",
+    "method": "μCT・形態比較",
+    "uncertainty": "",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C009",
+    "question_ids": [
+      "Q03-02"
+    ],
+    "claim": "KNM-RU18340の産出層は付着母岩などからHiwegi層最下部が有力で、補足は同層を約18Maとする。",
+    "evidence": [
+      {
+        "source_key": "EV003",
+        "locator": "Supplementary Data1 §1 Geological setting,PDFpp2–3"
+      }
+    ],
+    "support": "条件付き",
+    "importance": "高",
+    "importance_reason": "直接測年と層序上の推定を分ける。",
+    "editorial_decision": "約18Ma、産出層推定を明記して採用。",
+    "taxon_scope": "化石Calumma benovskyi",
+    "taxon_ids": [],
+    "sample_size": 1,
+    "sex": "不明",
+    "life_stage": "不明",
+    "region": "R107、RusingaIsland",
+    "method": "位置・母岩、既報K–Ar/40Ar39Ar/磁気層序・岩相層序との照合",
+    "uncertainty": "採集層が確実に層準記録された標本ではない。測年原著未読。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C010",
+    "question_ids": [
+      "Q03-02",
+      "Q03-03"
+    ],
+    "claim": "2020年のRusinga研究は43形質・現生23分類単位＋化石と、形態計測27現生種＋化石を別に用いる。",
+    "evidence": [
+      {
+        "source_key": "EV003",
+        "locator": "Methods:Phylogenetic analysis;Geometric morphometric analyses"
+      }
+    ],
+    "support": "裏付けあり",
+    "importance": "中",
+    "importance_reason": "証拠の範囲・独立性を明らかにする。",
+    "editorial_decision": "採用。標本数と種数を混同しない。",
+    "taxon_scope": "Chamaeleonidae sampled taxa",
+    "taxon_ids": [],
+    "sample_size": "23extanttaxa+morphologicalfossil;27extantspecies+fossilforGM",
+    "sex": "区別した集計を今回確認していない",
+    "life_stage": "区別した集計を今回確認していない",
+    "region": "複数地域／本文参照",
+    "method": "TNT parsimony、43landmarksの形態計測",
+    "uncertainty": "全比較標本番号と性・齢は補足未集計。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C011",
+    "question_ids": [
+      "Q03-02"
+    ],
+    "claim": "Chamaeleo intermediusのKNM-FT3833はFort Ternanの地表採集品で、約14Maの泥流層からの由来が推定された。",
+    "evidence": [
+      {
+        "source_key": "EV008",
+        "locator": "pp9–10, type/locality/geology"
+      }
+    ],
+    "support": "条件付き",
+    "importance": "高",
+    "importance_reason": "有名化石の年代・発見条件を正確にする。",
+    "editorial_decision": "採用。14Maを化石の直接測年値としない。",
+    "taxon_scope": "化石Chamaeleo intermedius、現生TIDなし",
+    "taxon_ids": [],
+    "sample_size": 1,
+    "sex": "不明",
+    "life_stage": "不明",
+    "region": "Kenya,FortTernan",
+    "method": "天然の型の形態観察、地質の比較",
+    "uncertainty": "1968年surfacefind。元の正確な層不明。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C012",
+    "question_ids": [
+      "Q03-02",
+      "Q03-03"
+    ],
+    "claim": "Hillenius1978はC. intermediusを現生群の特徴の組合せとして論じるが、カメレオン全体の祖先とはしない。",
+    "evidence": [
+      {
+        "source_key": "EV008",
+        "locator": "pp13–14 Discussion"
+      }
+    ],
+    "support": "裏付けあり",
+    "importance": "中",
+    "importance_reason": "missinglinkという古い表現の誤読を防ぐ。",
+    "editorial_decision": "直接祖先の図に使わない。",
+    "taxon_scope": "化石C.intermediusと旧Chamaeleo概念",
+    "taxon_ids": [],
+    "sample_size": 1,
+    "sex": "不明",
+    "life_stage": "不明",
+    "region": "Kenya",
+    "method": "外部形態の比較",
+    "uncertainty": "",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C013",
+    "question_ids": [
+      "Q03-02",
+      "Q03-03"
+    ],
+    "claim": "C. caroliquartiのタイプ歯骨は2010年の再検討で二つの形態を含み、固有診断形質の不足が指摘された。",
+    "evidence": [
+      {
+        "source_key": "EV007",
+        "locator": "Abstract英語・仏語"
+      }
+    ],
+    "support": "条件付き",
+    "importance": "高",
+    "importance_reason": "名前の有効性と化石の存在を区別する。",
+    "editorial_decision": "要旨の範囲で採用。現生種への同義化は行わない。",
+    "taxon_scope": "化石Chamaeleo caroliquarti",
+    "taxon_ids": [],
+    "sample_size": "歯骨2形態、標本総数未確認",
+    "sex": "不明",
+    "life_stage": "不明",
+    "region": "CentralEurope",
+    "method": "タイプ歯骨と現生比較",
+    "uncertainty": "原著本文未読。nomen dubiumの定式文と全タイプ番号未確認。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C014",
+    "question_ids": [
+      "Q03-02"
+    ],
+    "claim": "C. andrusoviはDolniceの前期中新世Ottnangian MN4資料から2010年に記載された。",
+    "evidence": [
+      {
+        "source_key": "EV007",
+        "locator": "Abstract"
+      }
+    ],
+    "support": "条件付き",
+    "importance": "高",
+    "importance_reason": "較正化石の原記載と産地を追えるようにする。",
+    "editorial_decision": "要旨の確認範囲で採用。KNM-RU18340をタイプ番号として付けない。",
+    "taxon_scope": "化石Chamaeleo andrusovi",
+    "taxon_ids": [],
+    "sample_size": "未確認",
+    "sex": "不明",
+    "life_stage": "不明",
+    "region": "Dolnice,CzechRepublic",
+    "method": "頭骨の形態診断",
+    "uncertainty": "本文のタイプ番号、層の絶対年代未照合。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C015",
+    "question_ids": [
+      "Q03-02"
+    ],
+    "claim": "Aliveriの頭骨屋根はC. cf. andrusoviに暫定帰属され、歯のある骨は科の未同定資料として扱われた。",
+    "evidence": [
+      {
+        "source_key": "EV019",
+        "locator": "Abstract"
+      }
+    ],
+    "support": "条件付き",
+    "importance": "中",
+    "importance_reason": "暫定同定を確定した種分布に変えない。",
+    "editorial_decision": "cf.とindet.を保持して採用。",
+    "taxon_scope": "化石Chamaeleonidae",
+    "taxon_ids": [],
+    "sample_size": "要旨では未確認",
+    "sex": "不明",
+    "life_stage": "不明",
+    "region": "Aliveri,Evia,Greece",
+    "method": "形態比較",
+    "uncertainty": "全文未読。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C016",
+    "question_ids": [
+      "Q03-02"
+    ],
+    "claim": "Haritalyangarの約9Maの2種の骨片はカメレオン候補で、著者自身が帰属を暫定としている。",
+    "evidence": [
+      {
+        "source_key": "EV014",
+        "locator": "Abstract"
+      }
+    ],
+    "support": "条件付き",
+    "importance": "高",
+    "importance_reason": "アジア化石の確実性を過大にしない。",
+    "editorial_decision": "候補記号で採用。アジア起源の確証にはしない。",
+    "taxon_scope": "化石Chamaeleonidae? 未命名",
+    "taxon_ids": [],
+    "sample_size": "左鱗状骨片＋頭頂骨突起候補；個体数不明",
+    "sex": "不明",
+    "life_stage": "不明",
+    "region": "Haritalyangar,NorthIndia,NagriFormation",
+    "method": "断片頭骨の形態比較",
+    "uncertainty": "要旨のみ。標本番号・診断画像未読。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C017",
+    "question_ids": [
+      "Q03-02"
+    ],
+    "claim": "Langebaanwegの形態計測は少なくとも二つの形態を示唆するが、類似した現生属がすべて当地にいた証明にはならない。",
+    "evidence": [
+      {
+        "source_key": "EV013",
+        "locator": "Abstract"
+      }
+    ],
+    "support": "条件付き",
+    "importance": "中",
+    "importance_reason": "類似と系統帰属を区別する。",
+    "editorial_decision": "科レベルの断片記録と比較上の留保として採用。",
+    "taxon_scope": "化石Chamaeleonidae fragments",
+    "taxon_ids": [],
+    "sample_size": "本文未読のため不明",
+    "sex": "不明",
+    "life_stage": "不明",
+    "region": "Langebaanweg EQuarry,SouthAfrica",
+    "method": "microCT、幾何学的形態計測",
+    "uncertainty": "本文・標本表未入手。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C018",
+    "question_ids": [
+      "Q03-03"
+    ],
+    "claim": "2016年に幹カメレオン候補とされた琥珀のJZC Bu154は2020年に両生類Yaksha perettiiの幼体へ再同定された。",
+    "evidence": [
+      {
+        "source_key": "EV004",
+        "locator": "Abstract"
+      },
+      {
+        "source_key": "EV005",
+        "locator": "Systematic Palaeontology;SupplementaryS2.3,S3"
+      }
+    ],
+    "support": "裏付けあり",
+    "importance": "高",
+    "importance_reason": "白亜紀化石の誤った根拠を除く。",
+    "editorial_decision": "歴史経緯は残し、カメレオン化石・較正から除外。",
+    "taxon_scope": "Yaksha perettii、Albanerpetontidae、現生TIDなし",
+    "taxon_ids": [],
+    "sample_size": "再同定対象1標本、研究全体はholotype/paratype/referredmaterial",
+    "sex": "不明",
+    "life_stage": "幼体",
+    "region": "Myanmar,Kachinamber",
+    "method": "成体等とのCT形態比較、複数形態行列",
+    "uncertainty": "アルバネルペトン類の両生類内の細かい位置は解析間で異なる。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C019",
+    "question_ids": [
+      "Q03-03"
+    ],
+    "claim": "Yakshaの成体完模式標本GRS-Ref-060829と、2016年の幼体JZC Bu154は別標本である。",
+    "evidence": [
+      {
+        "source_key": "EV005",
+        "locator": "Systematic Palaeontology"
+      }
+    ],
+    "support": "裏付けあり",
+    "importance": "高",
+    "importance_reason": "旧標本と新標本を同じものとして描かない。",
+    "editorial_decision": "標本番号と段階を図注で明示。",
+    "taxon_scope": "Yaksha perettii",
+    "taxon_ids": [],
+    "sample_size": 2,
+    "sex": "不明",
+    "life_stage": "成体＋幼体",
+    "region": "Myanmaramber",
+    "method": "標本登録・形態比較",
+    "uncertainty": "",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C020",
+    "question_ids": [
+      "Q03-03"
+    ],
+    "claim": "Anqingosaurus brevicephalus IVPPV4452は2016年再検討でカメレオン科にもその幹系統にも含められず、有鱗類内で位置未定とされた。",
+    "evidence": [
+      {
+        "source_key": "EV009",
+        "locator": "pp258–261 Anqingosaurus節、特にRemarks"
+      }
+    ],
+    "support": "裏付けあり",
+    "importance": "高",
+    "importance_reason": "古第三紀の旧候補を現在の化石根拠としない。",
+    "editorial_decision": "カメレオン化石表から除外し、再同定表へ。",
+    "taxon_scope": "Anqingosaurus brevicephalus、現生TIDなし",
+    "taxon_ids": [],
+    "sample_size": 1,
+    "sex": "不明",
+    "life_stage": "不明",
+    "region": "Anhui,China,QianshanBasin",
+    "method": "X-rayCT、歯・頭骨比較",
+    "uncertainty": "他科への位置は未確定。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C021",
+    "question_ids": [
+      "Q03-02",
+      "Q03-03"
+    ],
+    "claim": "Anqingosaurusの同標本はWanghudun層下部・前期暁新世として2016年論文に記載される。",
+    "evidence": [
+      {
+        "source_key": "EV009",
+        "locator": "Table1;Systematic locality/horizon"
+      }
+    ],
+    "support": "裏付けあり",
+    "importance": "中",
+    "importance_reason": "二次サイトの古い年代区分を避ける。",
+    "editorial_decision": "再同定図に地質年代として採用。数値幅を作らない。",
+    "taxon_scope": "Anqingosaurus brevicephalus",
+    "taxon_ids": [],
+    "sample_size": 1,
+    "sex": "不明",
+    "life_stage": "不明",
+    "region": "Wangdawu,Huangpu,Qianshan",
+    "method": "産地・地層の再整理",
+    "uncertainty": "原始採集記録と測年の原著は未読。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C022",
+    "question_ids": [
+      "Q03-03"
+    ],
+    "claim": "1992年にRhampholeonに近い可能性が示されたKNM-RU18340は、2020年に内部の骨も調べてCalummaへ配属された。",
+    "evidence": [
+      {
+        "source_key": "EV003",
+        "locator": "Taxonomic allocation of KNM-RU18340"
+      }
+    ],
+    "support": "裏付けあり",
+    "importance": "高",
+    "importance_reason": "同一化石によって起源の議論が変わる例。",
+    "editorial_decision": "1992年の内容は2020年が再検討した記述として紹介。",
+    "taxon_scope": "化石C.benovskyi；旧Rhampholeon?概念",
+    "taxon_ids": [],
+    "sample_size": 1,
+    "sex": "不明",
+    "life_stage": "不明",
+    "region": "Kenya",
+    "method": "旧型・写真と新microCTの比較",
+    "uncertainty": "EV020原著本文未読。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C023",
+    "question_ids": [
+      "Q03-03",
+      "Q03-05"
+    ],
+    "claim": "C. benovskyiがCalumma内に置かれる結果は複数解析で保たれるが、直近の姉妹はC. brevicorne側とC. nasutum側で変わる。",
+    "evidence": [
+      {
+        "source_key": "EV003",
+        "locator": "Phylogenetic analysis;Fig3a,b"
+      }
+    ],
+    "support": "条件付き",
+    "importance": "高",
+    "importance_reason": "属への帰属と属内位置の強さを分ける。",
+    "editorial_decision": "祖先全種の直接祖先として図示しない。",
+    "taxon_scope": "化石Calumma；比較現生名は2020年の標本概念",
+    "taxon_ids": [
+      "T0058",
+      "T0082"
+    ],
+    "sample_size": "23現生分類単位＋化石",
+    "sex": "区別した集計を今回確認していない",
+    "life_stage": "区別した集計を今回確認していない",
+    "region": "複数地域／本文参照",
+    "method": "形態のみのparsimonyとEV001を固定した解析",
+    "uncertainty": "TIDは比較名の参照であり2020年C.nasutum標本をB00狭義種へ再同定したものではない。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C024",
+    "question_ids": [
+      "Q03-03",
+      "Q03-05"
+    ],
+    "claim": "C. benovskyiは前期中新世アフリカにCalumma系統がいた証拠だが、全Calummaの直接祖先とする結果ではない。",
+    "evidence": [
+      {
+        "source_key": "EV003",
+        "locator": "Discussion:The origin of chameleons?"
+      }
+    ],
+    "support": "裏付けあり",
+    "importance": "高",
+    "importance_reason": "化石の実証範囲を示す。",
+    "editorial_decision": "過去のアフリカ分布は採用、直接祖先は不採用。",
+    "taxon_scope": "Calumma lineage",
+    "taxon_ids": [],
+    "sample_size": 1,
+    "sex": "不明",
+    "life_stage": "不明",
+    "region": "Africa",
+    "method": "化石形態＋系統位置",
+    "uncertainty": "最初の起源地・移動方向は別推定。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C025",
+    "question_ids": [
+      "Q03-03"
+    ],
+    "claim": "FloridaMuseumのWorld’s oldest chameleon記事には再同定の編集注が追記されている。",
+    "evidence": [
+      {
+        "source_key": "EV015",
+        "locator": "題名・冒頭Editor’s note"
+      }
+    ],
+    "support": "裏付けあり",
+    "importance": "中",
+    "importance_reason": "古い報道の修正状況を実物で確認する。",
+    "editorial_decision": "当該1記事に限って採用。全媒体へ一般化しない。",
+    "taxon_scope": "報道記録",
+    "taxon_ids": [],
+    "sample_size": "旧記事1本",
+    "sex": "対象外",
+    "life_stage": "対象外",
+    "region": "公式ウェブ記事",
+    "method": "公式記事の閲覧",
+    "uncertainty": "追記日を独立確定できず。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C026",
+    "question_ids": [
+      "Q03-03"
+    ],
+    "claim": "今回の検索で正式撤回の確認は得ておらず、Daza2016→2020を「撤回」と断定しない。",
+    "evidence": [
+      {
+        "source_key": "EV004",
+        "locator": "原著書誌"
+      },
+      {
+        "source_key": "EV005",
+        "locator": "再同定論文"
+      }
+    ],
+    "support": "不明",
+    "importance": "中",
+    "importance_reason": "再同定と撤回という出版上の別行為を混同しない。",
+    "editorial_decision": "「再同定」と表現し撤回有無の断定を見送る。",
+    "taxon_scope": "出版経緯",
+    "taxon_ids": [],
+    "sample_size": null,
+    "sex": "対象外",
+    "life_stage": "対象外",
+    "region": "対象外",
+    "method": "原著・後続原著・訂正検索",
+    "uncertainty": "検索で見つからないことは不在の証明ではない。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C027",
+    "question_ids": [
+      "Q03-04"
+    ],
+    "claim": "Tolley2013の約90Maはアガマ側との系統分岐、約65±10Maは現生カメレオン間の初期分岐であり、同一節点ではない。",
+    "evidence": [
+      {
+        "source_key": "EV001",
+        "locator": "§3(a),Fig1,§4"
+      }
+    ],
+    "support": "条件付き",
+    "importance": "高",
+    "importance_reason": "起源年代の数字の混同を防ぐ。",
+    "editorial_decision": "節点名と推定値を一緒に掲載。化石の実測年代としない。",
+    "taxon_scope": "Chamaeleonidae stem/crown",
+    "taxon_ids": [],
+    "sample_size": null,
+    "sex": "区別した集計を今回確認していない",
+    "life_stage": "区別した集計を今回確認していない",
+    "region": "複数地域／本文参照",
+    "method": "fossil-calibrated relaxed clock",
+    "uncertainty": "90Maの事後区間と8較正全項目未照合。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C028",
+    "question_ids": [
+      "Q03-04"
+    ],
+    "claim": "Tolley2013の較正は8節点と化石に基づくずらした対数正規分布を使い、古い側の裾を長く認める。",
+    "evidence": [
+      {
+        "source_key": "EV001",
+        "locator": "§2(c)"
+      }
+    ],
+    "support": "裏付けあり",
+    "importance": "高",
+    "importance_reason": "年代が較正の置き方に依存することを説明。",
+    "editorial_decision": "主本文の条件を採用し、個別8化石リストは未確認にする。",
+    "taxon_scope": "広域Squamata＋Sphenodon",
+    "taxon_ids": [],
+    "sample_size": null,
+    "sex": "区別した集計を今回確認していない",
+    "life_stage": "区別した集計を今回確認していない",
+    "region": "複数地域／本文参照",
+    "method": "7squamatenodes＋lepidosaurroot;shiftedlognormalprior",
+    "uncertainty": "S3未取得。化石の95%HPD若い側を約1%若く置く説明があるが全設定は未確認。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C029",
+    "question_ids": [
+      "Q03-04"
+    ],
+    "claim": "Florio2016はF. oustaleti89個体とF. verrucosus40個体の計129個体を4領域で比較した。",
+    "evidence": [
+      {
+        "source_key": "EV011",
+        "locator": "Sample collection;Moleculardata"
+      }
+    ],
+    "support": "裏付けあり",
+    "importance": "中",
+    "importance_reason": "年代比較の対象範囲を示す。",
+    "editorial_decision": "採用。内部クレードを現在の正式種として自動採用しない。",
+    "taxon_scope": "F.oustaleti/F.verrucosus sensu2016",
+    "taxon_ids": [
+      "T0126",
+      "T0133"
+    ],
+    "sample_size": 129,
+    "sex": "区別した集計を今回確認していない",
+    "life_stage": "区別した集計を今回確認していない",
+    "region": "Madagascar",
+    "method": "ND2/ND4/RAG1/CMOS",
+    "uncertainty": "全個体の最新分類への再同定未実施。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C030",
+    "question_ids": [
+      "Q03-04"
+    ],
+    "claim": "巨大Furcifer2種群間の分岐は化石基準5.6Ma（3.7–7.8）とND2速度基準8.5Ma（6.6–10.4）で異なる。",
+    "evidence": [
+      {
+        "source_key": "EV011",
+        "locator": "Divergencetimeestimates;Table2"
+      }
+    ],
+    "support": "条件付き",
+    "importance": "高",
+    "importance_reason": "同じ研究の条件変更で年代が動く具体例。",
+    "editorial_decision": "二つの値・区間・基準をセットで掲載し平均しない。",
+    "taxon_scope": "F.oustaleti/F.verrucosus clades",
+    "taxon_ids": [
+      "T0126",
+      "T0133"
+    ],
+    "sample_size": 129,
+    "sex": "区別した集計を今回確認していない",
+    "life_stage": "区別した集計を今回確認していない",
+    "region": "Madagascar",
+    "method": "fossil calibration versus0.65%perlineageperMyrND2rate",
+    "uncertainty": "区間は原著表示を保持。正しい方が決まったという研究ではない。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C031",
+    "question_ids": [
+      "Q03-04"
+    ],
+    "claim": "Florio2016は化石minimum18Maと記述する一方、Chamaeleo推定区間12.8–20.8Maを報告するため、厳密な下限の実装は入力で確認が必要である。",
+    "evidence": [
+      {
+        "source_key": "EV011",
+        "locator": "Methods;Table2"
+      }
+    ],
+    "support": "不明",
+    "importance": "高",
+    "importance_reason": "最小年代という語を厳密な境界と即断しない。",
+    "editorial_decision": "不整合候補として保留し、入力ファイル確認を課題にする。",
+    "taxon_scope": "Chamaeleo calibration",
+    "taxon_ids": [],
+    "sample_size": null,
+    "sex": "区別した集計を今回確認していない",
+    "life_stage": "区別した集計を今回確認していない",
+    "region": "複数地域／本文参照",
+    "method": "lognormalpriorと事後結果の照合",
+    "uncertainty": "概念説明か設定誤記かを本文だけで決めない。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C032",
+    "question_ids": [
+      "Q03-04"
+    ],
+    "claim": "Scarpetta2025/2026 Table1のC. andrusoviとKNM-RU18,340の組合せは、同番号をCalumma benovskyiとする2020原著と整合しない。",
+    "evidence": [
+      {
+        "source_key": "EV010",
+        "locator": "Table1,MRCAChamaeleoandTrioceros行"
+      },
+      {
+        "source_key": "EV003",
+        "locator": "Holotype/Systematicpalaeontology"
+      }
+    ],
+    "support": "裏付けあり",
+    "importance": "高",
+    "importance_reason": "誤った較正情報の再利用を防ぐ。",
+    "editorial_decision": "当該行の採用を保留。研究全体の計算誤りと断定しない。",
+    "taxon_scope": "化石Chamaeleoandrusovi対Calummabenovskyi",
+    "taxon_ids": [],
+    "sample_size": null,
+    "sex": "対象外",
+    "life_stage": "対象外",
+    "region": "CzechRepublic対Kenya",
+    "method": "標本番号と原記載の照合",
+    "uncertainty": "印刷表だけか実際の計算にも及ぶか未確認。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C033",
+    "question_ids": [
+      "Q03-04",
+      "Q03-05"
+    ],
+    "claim": "Tolley2013の要旨は後のマダガスカル移動をOligocene、本文は約47Ma/Middle Eoceneとしており、内部に表現の不一致がある。",
+    "evidence": [
+      {
+        "source_key": "EV001",
+        "locator": "Abstract;§3(b);§4"
+      }
+    ],
+    "support": "裏付けあり",
+    "importance": "高",
+    "importance_reason": "後続引用に伝わった年代混乱を放置しない。",
+    "editorial_decision": "本文の数値・区分を記し、要旨の不一致も注記。",
+    "taxon_scope": "Calumma/Furcifer lineage",
+    "taxon_ids": [],
+    "sample_size": null,
+    "sex": "区別した集計を今回確認していない",
+    "life_stage": "区別した集計を今回確認していない",
+    "region": "複数地域／本文参照",
+    "method": "同一原著内の照合",
+    "uncertainty": "正式訂正文は今回確認できない。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C034",
+    "question_ids": [
+      "Q03-04",
+      "Q03-05"
+    ],
+    "claim": "系統の分岐時刻を、海を渡った正確な時刻として扱うことはできない。",
+    "evidence": [
+      {
+        "source_key": "EV001",
+        "locator": "§2(d),§3(b),Fig1"
+      }
+    ],
+    "support": "条件付き",
+    "importance": "高",
+    "importance_reason": "年表の図示を誤らない。",
+    "editorial_decision": "移動は枝の途中の推定として示す。",
+    "taxon_scope": "African/Malagasylineages",
+    "taxon_ids": [],
+    "sample_size": null,
+    "sex": "区別した集計を今回確認していない",
+    "life_stage": "区別した集計を今回確認していない",
+    "region": "複数地域／本文参照",
+    "method": "祖先分布と年代樹の組合せに基づく編集上の解釈",
+    "uncertainty": "海上移動そのものの直接記録ではない。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C035",
+    "question_ids": [
+      "Q03-05"
+    ],
+    "claim": "Raxworthy2002は52分類単位の解析でマダガスカル起源を優先し、事象最少数は島起源5、アフリカ起源6となった。",
+    "evidence": [
+      {
+        "source_key": "EV006",
+        "locator": "Table1;Fig1;pp784–786"
+      }
+    ],
+    "support": "条件付き",
+    "importance": "高",
+    "importance_reason": "旧仮説の根拠と僅差を公平に示す。",
+    "editorial_decision": "確率に変えず条件付きの歴史的仮説として紹介。",
+    "taxon_scope": "Chamaeleonidae sensu2002",
+    "taxon_ids": [],
+    "sample_size": "52chameleontaxa",
+    "sex": "区別した集計を今回確認していない",
+    "life_stage": "区別した集計を今回確認していない",
+    "region": "複数地域／本文参照",
+    "method": "parsimony、mtDNA＋形態等",
+    "uncertainty": "当時の分類・標本範囲。絶滅と移動の数え方に依存。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C036",
+    "question_ids": [
+      "Q03-05"
+    ],
+    "claim": "Tolley2013は複数の祖先分布法・多くの条件でアフリカ起源を支持したが、外側系統をAsiaまたはLaurasiaと置く一部の条件では曖昧となった。",
+    "evidence": [
+      {
+        "source_key": "EV001",
+        "locator": "§2(d);§3(b)"
+      }
+    ],
+    "support": "条件付き",
+    "importance": "高",
+    "importance_reason": "強い結論の例外条件を同時に示す。",
+    "editorial_decision": "アフリカ起源を主要な説明とし、全条件で確定とはしない。",
+    "taxon_scope": "Chamaeleonidae",
+    "taxon_ids": [],
+    "sample_size": null,
+    "sex": "区別した集計を今回確認していない",
+    "life_stage": "区別した集計を今回確認していない",
+    "region": "複数地域／本文参照",
+    "method": "DEC/Lagrange,Mesquite likelihood,RASP/BBM;6outgroupcodings",
+    "uncertainty": "海域・範囲分割・外群分布をモデル化。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C037",
+    "question_ids": [
+      "Q03-05"
+    ],
+    "claim": "2002年と2013年は海上移動の重要性で共通するが、起点・方向・回数を同じには結論しない。",
+    "evidence": [
+      {
+        "source_key": "EV006",
+        "locator": "Table1,Discussion"
+      },
+      {
+        "source_key": "EV001",
+        "locator": "§3(b),§4"
+      }
+    ],
+    "support": "裏付けあり",
+    "importance": "高",
+    "importance_reason": "対立を全面否定と誤読しない。",
+    "editorial_decision": "比較表で一致点と相違点を分けて採用。",
+    "taxon_scope": "世界のカメレオン",
+    "taxon_ids": [],
+    "sample_size": null,
+    "sex": "区別した集計を今回確認していない",
+    "life_stage": "区別した集計を今回確認していない",
+    "region": "複数地域／本文参照",
+    "method": "原研究間の比較",
+    "uncertainty": "同じ解析条件による直接的な再現比較ではない。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C038",
+    "question_ids": [
+      "Q03-05"
+    ],
+    "claim": "C. benovskyiはアフリカ起源説と整合するが、その1化石だけで科全体の起源地・漂流路・逆向き移動の不在は決まらない。",
+    "evidence": [
+      {
+        "source_key": "EV003",
+        "locator": "Discussion:Theoriginofchameleons?;Isthealternativescenariopossible?"
+      }
+    ],
+    "support": "条件付き",
+    "importance": "高",
+    "importance_reason": "化石が示す地域と起源の因果を分ける。",
+    "editorial_decision": "過去分布は直接証拠、方向は著者の推定として紹介。",
+    "taxon_scope": "Calumma lineage",
+    "taxon_ids": [],
+    "sample_size": 1,
+    "sex": "不明",
+    "life_stage": "不明",
+    "region": "Africa–Madagascar",
+    "method": "形態・年代・海流研究を合わせた推論",
+    "uncertainty": "海流の原シミュレーション研究・古地形研究は本担当未読。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C039",
+    "question_ids": [
+      "Q03-05"
+    ],
+    "claim": "起源仮説の差には標本範囲、旧属概念、樹形、地域区分、絶滅・移動の数え方、年代条件の差が関わる。",
+    "evidence": [
+      {
+        "source_key": "EV006",
+        "locator": "Methods;Table1"
+      },
+      {
+        "source_key": "EV001",
+        "locator": "§2–3"
+      },
+      {
+        "source_key": "EV017",
+        "locator": "p237"
+      }
+    ],
+    "support": "条件付き",
+    "importance": "高",
+    "importance_reason": "意見の違いだけで片づけず研究条件を説明。",
+    "editorial_decision": "本担当の比較・解釈として明記。",
+    "taxon_scope": "研究設計比較",
+    "taxon_ids": [],
+    "sample_size": null,
+    "sex": "区別した集計を今回確認していない",
+    "life_stage": "区別した集計を今回確認していない",
+    "region": "複数地域／本文参照",
+    "method": "原著方法の比較",
+    "uncertainty": "各条件の寄与を数値分解した再解析はしていない。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C040",
+    "question_ids": [
+      "Q03-02"
+    ],
+    "claim": "本調査の化石一覧は網羅表ではなく、未読の欧州原記載・再検討・若いマダガスカル資料を残す。",
+    "evidence": [
+      {
+        "source_key": "EV021",
+        "locator": "書誌候補"
+      },
+      {
+        "source_key": "EV022",
+        "locator": "書誌候補"
+      },
+      {
+        "source_key": "EV023",
+        "locator": "書誌候補"
+      }
+    ],
+    "support": "不明",
+    "importance": "高",
+    "importance_reason": "検索の終点を知識の境界と取り違えない。",
+    "editorial_decision": "未読候補をfossil-recordsに分離。",
+    "taxon_scope": "候補全体",
+    "taxon_ids": [],
+    "sample_size": null,
+    "sex": "対象外",
+    "life_stage": "対象外",
+    "region": "主にEurope/Madagascar",
+    "method": "検索・原著アクセスの成否記録",
+    "uncertainty": "未調査・未取得の記録を不在としない。",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C041",
+    "question_ids": [
+      "Q03-02"
+    ],
+    "claim": "Kutch2021/2022論文は今回読んだ対象記載で新しい確定カメレオン化石を示しておらず、化石表へ加えない。",
+    "evidence": [
+      {
+        "source_key": "EV024",
+        "locator": "Abstract;Introduction"
+      }
+    ],
+    "support": "裏付けあり",
+    "importance": "低",
+    "importance_reason": "関連検索で見つかった別科の化石を混ぜない。",
+    "editorial_decision": "除外理由を検索台帳に記す。",
+    "taxon_scope": "MioceneIndianlizards",
+    "taxon_ids": [],
+    "sample_size": null,
+    "sex": "不明",
+    "life_stage": "不明",
+    "region": "Kutch,India",
+    "method": "対象科の確認",
+    "uncertainty": "",
+    "date_checked": "2026-11-20"
+  },
+  {
+    "claim_key": "EV-C042",
+    "question_ids": [
+      "Q03-03"
+    ],
+    "claim": "再同定で特定の古い化石証拠が失われても、分子モデルが推定する古い系統の存在まで直ちに反証されたとは言えない。",
+    "evidence": [
+      {
+        "source_key": "EV005",
+        "locator": "再同定結果"
+      },
+      {
+        "source_key": "EV009",
+        "locator": "AnqingosaurusRemarks"
+      },
+      {
+        "source_key": "EV001",
+        "locator": "年代推定Methods"
+      }
+    ],
+    "support": "条件付き",
+    "importance": "高",
+    "importance_reason": "化石とモデルの証拠の種類を区別。",
+    "editorial_decision": "本担当の論理的整理として明記。",
+    "taxon_scope": "Cretaceous/Paleoceneclaims",
+    "taxon_ids": [],
+    "sample_size": null,
+    "sex": "区別した集計を今回確認していない",
+    "life_stage": "区別した集計を今回確認していない",
+    "region": "複数地域／本文参照",
+    "method": "異なる証拠の射程の比較",
+    "uncertainty": "化石欠如を系統の不在としない。",
+    "date_checked": "2026-11-20"
+  }
+]
