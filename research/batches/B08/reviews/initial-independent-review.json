@@ -1,0 +1,367 @@
+{
+  "reviewer": "B05追補担当（B08著者とは別のAI）",
+  "date": "2026-11-21",
+  "scope": "独立した通常Web検索・一次本文／要旨・正式書誌の照合。必要に応じ同じ公開原著XMLを閲覧して件数を再集計。未読全文・全補足・生データ再解析は対象外。",
+  "snapshot": "drafts/v0.1-initial",
+  "manifest_sha256": "eb1ca20aeb7bc55e5bc22c84f589f778f974136235bb1538586c4703402cf7fd",
+  "frozen_files_checked": 20,
+  "frozen_claims_sha256": "2447073eed3624191daf894459b15293016aa53793972b41089042438e2985ec",
+  "claims_reviewed": [
+    {
+      "claim_id": "C-B08-001",
+      "source_ids": [
+        "S-B08-001"
+      ],
+      "verdict": "掲載範囲に対応",
+      "review_note": "刊行原著の採材記載とXML表1。2種15個体、核型の雌雄差を照合。",
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4541320/fullTextXML"
+      ]
+    },
+    {
+      "claim_id": "C-B08-002",
+      "source_ids": [
+        "S-B08-002"
+      ],
+      "verdict": "要修正 R2・R4",
+      "review_note": "Nielsen原著方法2.1と追加検証の記載。24＋13、32きょうだい・フロリダ由来5。1回の産卵との対応は明示なし。第2著者は原著の頭文字。",
+      "urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/jeb.13242"
+      ]
+    },
+    {
+      "claim_id": "C-B08-003",
+      "source_ids": [
+        "S-B08-003"
+      ],
+      "verdict": "掲載範囲に対応",
+      "review_note": "刊行原著の本文表示とXMLの表1を加算。13種、雄13・雌14の27。7種が対象属で遺伝子別例外がある。",
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10901801/fullTextXML"
+      ]
+    },
+    {
+      "claim_id": "C-B08-004",
+      "source_ids": [
+        "S-B08-004"
+      ],
+      "verdict": "要旨まで対応",
+      "review_note": "Andrews2005原著の要旨。5クラッチ、3温度いずれも1対1からの有意差を認めず。実験記録や全表は未確認。",
+      "urls": [
+        "https://doi.org/10.1670/33-05N.1"
+      ]
+    },
+    {
+      "claim_id": "C-B08-005",
+      "source_ids": [
+        "S-B08-005"
+      ],
+      "verdict": "掲載範囲に対応",
+      "review_note": "出版版PDF p.548。53＋42＋43＋40卵、孵化30＋51。過去データの再解析とは別の新実験。",
+      "urls": [
+        "https://d47239b3-d0bf-4a74-98e0-2d377d9cb721.filesusr.com/ugd/d0a6b6_7f58378a24ca458c893928904f566877.pdf"
+      ]
+    },
+    {
+      "claim_id": "C-B08-006",
+      "source_ids": [
+        "S-B08-005"
+      ],
+      "verdict": "原著には対応・関連証拠の補足 R1",
+      "review_note": "出版版PDF pp.548–550・図2。新実験と旧データ再解析で交互作用はP=0.01/0.03、28℃で卵重との向きは逆。新実験の死亡による選択を排除できない。反対方向の2024年研究を質問にも反映する必要。",
+      "urls": [
+        "https://d47239b3-d0bf-4a74-98e0-2d377d9cb721.filesusr.com/ugd/d0a6b6_7f58378a24ca458c893928904f566877.pdf"
+      ]
+    },
+    {
+      "claim_id": "C-B08-007",
+      "source_ids": [
+        "S-B08-006"
+      ],
+      "verdict": "要旨まで対応・書誌 R4",
+      "review_note": "著者所属機関が収録した元論文要旨。6母親とその子を解析、全6組に複数父性。本文は未確認。著者欄に2名の誤り。",
+      "urls": [
+        "https://pure.uj.ac.za/en/publications/multiple-paternity-and-sperm-storage-in-the-cape-dwarf-chameleon-/"
+      ]
+    },
+    {
+      "claim_id": "C-B08-008",
+      "source_ids": [
+        "S-B08-006"
+      ],
+      "verdict": "要旨まで対応",
+      "review_note": "同じ要旨で46雌、74%、出産後2雌を確認。貯蔵期間を測定したとはいえない。",
+      "urls": [
+        "https://pure.uj.ac.za/en/publications/multiple-paternity-and-sperm-storage-in-the-cape-dwarf-chameleon-/"
+      ]
+    },
+    {
+      "claim_id": "C-B08-009",
+      "source_ids": [
+        "S-B08-007"
+      ],
+      "verdict": "掲載範囲に対応",
+      "review_note": "原著の本文p.288。卵生・胎生の定義、実際の出産と解剖の証拠順位。",
+      "urls": [
+        "https://www.researchgate.net/profile/Daniel-Hughes-3/publication/335709411_Evolutionary_origins_of_viviparity_in_Chamaeleonidae/links/5e33037e299bf1cdb9ff2b52/Evolutionary-origins-of-viviparity-in-Chamaeleonidae.pdf"
+      ]
+    },
+    {
+      "claim_id": "C-B08-010",
+      "source_ids": [
+        "S-B08-007"
+      ],
+      "verdict": "掲載範囲に対応",
+      "review_note": "原著表1・本文pp.288–289。174種の6遺伝子データで作られた4樹形、少なくとも3回は推定。",
+      "urls": [
+        "https://www.researchgate.net/profile/Daniel-Hughes-3/publication/335709411_Evolutionary_origins_of_viviparity_in_Chamaeleonidae/links/5e33037e299bf1cdb9ff2b52/Evolutionary-origins-of-viviparity-in-Chamaeleonidae.pdf"
+      ]
+    },
+    {
+      "claim_id": "C-B08-011",
+      "source_ids": [
+        "S-B08-013"
+      ],
+      "verdict": "掲載範囲に対応",
+      "review_note": "出版版PDF pp.84–85。DFH 975の左右6ずつ、段階35、膜の石灰化なし。今回、図5の画像から独立に胚を数えていない。",
+      "urls": [
+        "https://amphibian-reptile-conservation.org/pdfs/Volume/Vol_12_no_2/ARC_12_2_%5BGeneral_Section%5D_83-89_e160_low_res.pdf"
+      ]
+    },
+    {
+      "claim_id": "C-B08-012",
+      "source_ids": [
+        "S-B08-008"
+      ],
+      "verdict": "要旨まで対応",
+      "review_note": "2004年の原著要旨で40日25℃から後の4条件と、発生再開についての著者の解釈を確認。本文の卵数・湿度の較正は未確認。",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/15286942/"
+      ]
+    },
+    {
+      "claim_id": "C-B08-013",
+      "source_ids": [
+        "S-B08-009"
+      ],
+      "verdict": "要旨まで対応",
+      "review_note": "2007年の原著要旨。全体として分化・質量増加・付属膜の成長が25℃で遅い。28・30℃間の有意な差は報告されない。",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/17890118/"
+      ]
+    },
+    {
+      "claim_id": "C-B08-014",
+      "source_ids": [
+        "S-B08-010"
+      ],
+      "verdict": "表現の限定 R3",
+      "review_note": "2008年の原著要旨と公開本文のDiscussion該当段落。Ranobeで孵化後4〜5か月、卵内8〜9か月は季節からの推定。個々の卵の追跡期間とは扱えない。",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18591659/"
+      ]
+    },
+    {
+      "claim_id": "C-B08-015",
+      "source_ids": [
+        "S-B08-011"
+      ],
+      "verdict": "掲載範囲に対応",
+      "review_note": "2017年のResults・採捕方法。初捕獲と次の再捕獲で頭胴長を比較。雄13・雌12の日成長平均と標準偏差が対応。",
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5595997/fullTextXML"
+      ]
+    },
+    {
+      "claim_id": "C-B08-016",
+      "source_ids": [
+        "S-B08-011"
+      ],
+      "verdict": "掲載範囲に対応",
+      "review_note": "Discussion、Fig.1。79・105日は季節最初の孵化個体発見と最初の成体発見の差。",
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5595997/fullTextXML"
+      ]
+    },
+    {
+      "claim_id": "C-B08-017",
+      "source_ids": [
+        "S-B08-011"
+      ],
+      "verdict": "掲載範囲に対応",
+      "review_note": "Results。3雌（再捕獲された成体雌の4.6%）で5週以上間隔、さらに別に手首の擦過痕を観察。複数産卵は推定。",
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5595997/fullTextXML"
+      ]
+    },
+    {
+      "claim_id": "C-B08-018",
+      "source_ids": [
+        "S-B08-013"
+      ],
+      "verdict": "掲載範囲に対応",
+      "review_note": "2018年の原著p.85。12は1母体の胚数であり、代表的な出生数へ外挿できない。",
+      "urls": [
+        "https://amphibian-reptile-conservation.org/pdfs/Volume/Vol_12_no_2/ARC_12_2_%5BGeneral_Section%5D_83-89_e160_low_res.pdf"
+      ]
+    },
+    {
+      "claim_id": "C-B08-019",
+      "source_ids": [
+        "S-B08-011"
+      ],
+      "verdict": "掲載範囲に対応",
+      "review_note": "2017年のResults・Methods・Fig.2。雄20雌20の野外囲い、雌9.5/雄8.2か月の中央値、雌11.5/雄16か月の最大。逃走雄2雌2・卵詰まり死3雌を打切り。",
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5595997/fullTextXML"
+      ]
+    },
+    {
+      "claim_id": "C-B08-020",
+      "source_ids": [
+        "S-B08-011"
+      ],
+      "verdict": "掲載範囲に対応",
+      "review_note": "2017年のResults。前年季節から生き延びた別の雌を10月29日に野外で見つけ、以後飼育し翌年3月まで。出生からの日齢は推定。",
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5595997/fullTextXML"
+      ]
+    },
+    {
+      "claim_id": "C-B08-021",
+      "source_ids": [
+        "S-B08-012"
+      ],
+      "verdict": "掲載範囲に対応",
+      "review_note": "2026年Methods。飼育出生、出生初日死亡除外、種別99パーセンタイル超除外、性別解析に10年超の12記録の除外。二つの外れ値基準の対応は不明のままでよい。",
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13650796/fullTextXML"
+      ]
+    },
+    {
+      "claim_id": "C-B08-022",
+      "source_ids": [
+        "S-B08-012"
+      ],
+      "verdict": "掲載範囲に対応",
+      "review_note": "2026年原著Table 6。2種の4区分で平均、95%信用区間、個体数を突合し一致。",
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13650796/fullTextXML"
+      ]
+    },
+    {
+      "claim_id": "C-B08-023",
+      "source_ids": [
+        "S-B08-012"
+      ],
+      "verdict": "掲載範囲に対応",
+      "review_note": "Table 6表題・Methods。7種の性別推定、初日死亡等除外後の上位5%指標。最大寿命ではない。",
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13650796/fullTextXML"
+      ]
+    },
+    {
+      "claim_id": "C-B08-024",
+      "source_ids": [
+        "S-B08-014"
+      ],
+      "verdict": "要旨まで対応・関連証拠 R1",
+      "review_note": "2018年の原著要旨。5クラッチ・5温度処理、卵サイズを考慮した解析で性との関連。2016年との実試料の独立性は未確認。",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/29682910/"
+      ]
+    },
+    {
+      "claim_id": "C-B08-025",
+      "source_ids": [
+        "S-B08-011"
+      ],
+      "verdict": "掲載範囲に対応",
+      "review_note": "2017年Results。881・439・142は各期間の捕獲記録の分母で、それぞれ98・33・2が再捕獲。固有個体総数とは区別。",
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5595997/fullTextXML"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "R1",
+      "severity": "中",
+      "targets": [
+        "Q15-01",
+        "C-B08-002",
+        "C-B08-006",
+        "C-B08-024",
+        "U-B08-001"
+      ],
+      "finding": "遺伝的な性と温度・卵重を照合した締切前プレプリントが抜けていた。",
+      "required": "原著の条件と版を明示し、過去の相関を全否定せず、反対方向の結果を併記。",
+      "links": [
+        "https://doi.org/10.1101/2024.09.03.611012"
+      ]
+    },
+    {
+      "id": "R2",
+      "severity": "中",
+      "targets": [
+        "C-B08-002"
+      ],
+      "finding": "siblingsから同一クラッチ（同腹）を確定している。",
+      "required": "きょうだいと記し、クラッチの一致を確定しない。",
+      "links": [
+        "https://doi.org/10.1111/jeb.13242"
+      ]
+    },
+    {
+      "id": "R3",
+      "severity": "低",
+      "targets": [
+        "C-B08-014"
+      ],
+      "finding": "Ranobeの8〜9か月の根拠は季節の産卵・孵化時期からの推定。",
+      "required": "個別卵の直接追跡とは区別し、推定と明記。",
+      "links": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2449350/"
+      ]
+    },
+    {
+      "id": "R4",
+      "severity": "中",
+      "targets": [
+        "S-B08-002",
+        "S-B08-006"
+      ],
+      "finding": "2資料の著者3名の表記を訂正する必要。",
+      "required": "Nielsen論文の第2著者は原著表記J. L. Banks。Tolley論文の第2・3著者はLucas F. ChaukeとJennifer C. Jackson。",
+      "links": [
+        "https://epublications.marquette.edu/bio_fac/602/",
+        "https://pure.uj.ac.za/en/publications/multiple-paternity-and-sperm-storage-in-the-cape-dwarf-chameleon-/"
+      ]
+    }
+  ],
+  "question_states": {
+    "Q15-01": "限定的回答",
+    "Q15-02": "限定的回答",
+    "Q15-03": "限定的回答",
+    "Q15-04": "限定的回答",
+    "Q15-05": "限定的回答"
+  },
+  "unresolved_ids": [
+    "U-B08-001",
+    "U-B08-002",
+    "U-B08-003",
+    "U-B08-004",
+    "U-B08-005",
+    "U-B08-006",
+    "U-B08-007",
+    "U-B08-008",
+    "U-B08-009",
+    "U-B08-010",
+    "U-B08-011",
+    "U-B08-012",
+    "U-B08-013",
+    "U-B08-014"
+  ],
+  "scientific_completion": false,
+  "human_peer_review": false
+}

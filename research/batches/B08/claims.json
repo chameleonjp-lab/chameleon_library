@@ -1,0 +1,598 @@
+[
+  {
+    "id": "C-B08-001",
+    "q": "Q15-01",
+    "sources": [
+      "S-B08-001"
+    ],
+    "claim": "染色体を比べたF. pardalisは雄7・雌6、F. oustaletiは雄1・雌1で、雌に特有の染色体構成を報告した。",
+    "taxa_original": [
+      "Furcifer pardalis",
+      "Furcifer oustaleti"
+    ],
+    "conditions": "飼育15個体の血液標本。前者は雄22・雌21染色体、後者は雌雄22。",
+    "evidence_type": "実測・観察",
+    "exact_locations": [
+      "Sampling; Table 1; Results"
+    ],
+    "limitations": "属全種や性を決める遺伝子そのものの証明ではない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-002",
+    "q": "Q15-01",
+    "sources": [
+      "S-B08-002"
+    ],
+    "claim": "C. calyptratusでは、雄に対応する遺伝子標識を調べた結果が、雄XY・雌XXの仕組みを支持した。",
+    "taxa_original": [
+      "Chamaeleo calyptratus"
+    ],
+    "conditions": "探索24個体=12雄+12雌、追加検証13個体=8雄+5雌、計37個体。32個体は著者がきょうだいと記載し、単一クラッチかは補足未確認。残る5個体は移入地由来。",
+    "evidence_type": "実測・観察",
+    "exact_locations": [
+      "Methods 2.1–2.3; Results"
+    ],
+    "limitations": "5標識は5個体ではない。温度による性逆転を試した実験ではない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-003",
+    "q": "Q15-01",
+    "sources": [
+      "S-B08-003"
+    ],
+    "claim": "2024年研究はFurciferの7種で共通する性染色体領域を支持したが、一部の遺伝子・種の組合せは期待値と異なった。",
+    "taxa_original": [
+      "Furcifer spp."
+    ],
+    "conditions": "全試料は13種27個体。Furcifer以外6種の比較を含む。",
+    "evidence_type": "実測と比較推定",
+    "exact_locations": [
+      "Methods Table 1; Results qPCR; Figure 4説明"
+    ],
+    "limitations": "科全体に同じ仕組みがあるとはしない。補足の遺伝子別値は未照合。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-004",
+    "q": "Q15-01",
+    "sources": [
+      "S-B08-004"
+    ],
+    "claim": "Andrews2005の要旨は、5クラッチの卵を25・28・30°Cで調べ、各温度の性比が1対1から有意に離れなかったと報告する。",
+    "taxa_original": [
+      "Chamaeleo calyptratus"
+    ],
+    "conditions": "原著要旨のみ。",
+    "evidence_type": "要旨に記載された実験結果",
+    "exact_locations": [
+      "原著Abstract"
+    ],
+    "limitations": "卵数・表・死亡の内訳は未読。温度が全条件で無関係という断定はしない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-005",
+    "q": "Q15-01",
+    "sources": [
+      "S-B08-005"
+    ],
+    "claim": "Ballen2016は4クラッチ178卵の新実験と、Andrews2005のデータ再解析を組み合わせた。新実験で孵化したのは81個体だった。",
+    "taxa_original": [
+      "Chamaeleo calyptratus"
+    ],
+    "conditions": "2010–2011年シドニー飼育卵、25/28°Cへクラッチ内で配分。",
+    "evidence_type": "実測・再解析",
+    "exact_locations": [
+      "p.548 Methods and Results"
+    ],
+    "limitations": "178卵・81孵化個体・4クラッチを分離し、過去データの再利用を新実験と数えない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-006",
+    "q": "Q15-01",
+    "sources": [
+      "S-B08-005"
+    ],
+    "claim": "卵重と温度の組合せを入れた解析は性との関係を示した。一方、新実験だけでは死亡の偏りを排除できないと本文は述べる。",
+    "taxa_original": [
+      "Chamaeleo calyptratus"
+    ],
+    "conditions": "新実験P=0.01、2005年再解析P=0.03。28°Cの卵重と性の対応方向は2実験で異なる。",
+    "evidence_type": "統計的関連・再解析",
+    "exact_locations": [
+      "pp.548–550; Figure 2説明"
+    ],
+    "limitations": "未孵化胚の遺伝的な性を確かめた結果ではない。遺伝的仕組みとの両立・性逆転の機序は未解明。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-007",
+    "q": "Q15-01",
+    "sources": [
+      "S-B08-006"
+    ],
+    "claim": "B. pumilumの6母子組の遺伝子比較は、各組で父親が複数いることを示したと要旨に記載される。",
+    "taxa_original": [
+      "Bradypodion pumilum"
+    ],
+    "conditions": "組織を調べた46雌とは別の解析単位。",
+    "evidence_type": "要旨に記載された実測・遺伝推定",
+    "exact_locations": [
+      "Abstract"
+    ],
+    "limitations": "産仔総数・父親推定法・母集団への一般化は本文確認待ち。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-008",
+    "q": "Q15-01",
+    "sources": [
+      "S-B08-006"
+    ],
+    "claim": "46雌の組織調査では74%で輸卵管後部に精子が見つかったが、長期保存を最終的に証明したとは著者らは述べていない。",
+    "taxa_original": [
+      "Bradypodion pumilum"
+    ],
+    "conditions": "要旨は出産後の2雌にも精子を記す。74%から正確な個体数を逆算しない。",
+    "evidence_type": "要旨に記載された組織観察",
+    "exact_locations": [
+      "Abstract"
+    ],
+    "limitations": "長期保存の機能・期間と、精子が存在したことは別。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-009",
+    "q": "Q15-02",
+    "sources": [
+      "S-B08-007"
+    ],
+    "claim": "Hughes・Blackburnは卵生を卵を産むこと、胎生を生きた子を産むこととして整理し、「卵胎生」という語の使い方が文献間で不統一だと指摘した。",
+    "taxa_original": [
+      "Chamaeleonidae"
+    ],
+    "conditions": "野外出産、飼育出産、発達した体内胚などを信頼度の順で分類。",
+    "evidence_type": "定義・文献整理",
+    "exact_locations": [
+      "p.288 Methods"
+    ],
+    "limitations": "子への栄養供給や胎盤の機能を名称だけで決めない。全時代の用語を一律置換しない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-010",
+    "q": "Q15-02",
+    "sources": [
+      "S-B08-007"
+    ],
+    "claim": "胎生の成立が少なくとも3回という結果は、既存の6遺伝子174種系統樹に繁殖様式を対応させた祖先状態の推定である。",
+    "taxa_original": [
+      "Chamaeleonidae"
+    ],
+    "conditions": "4つの系統樹とモデルを比較。2019年オンライン、2020年巻号。",
+    "evidence_type": "モデルによる推定",
+    "exact_locations": [
+      "pp.285 Table 1; pp.288–289 Methods and Results"
+    ],
+    "limitations": "174種は研究時点の範囲。冷涼地が原因という解釈を直接実験の証明としない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-011",
+    "q": "Q15-02",
+    "sources": [
+      "S-B08-013"
+    ],
+    "claim": "T. conirostratusの雌1標本DFH 975に、発達段階35の胚12個体があり、左右の輸卵管に6ずつ入っていた。石灰化した卵殻を認めないことなどが胎生の根拠に使われた。",
+    "taxa_original": [
+      "Trioceros conirostratus"
+    ],
+    "conditions": "ウガンダMorongole、採集後の器官観察。",
+    "evidence_type": "実測・形態からの判定",
+    "exact_locations": [
+      "pp.84–85 Methods and Results; Fig.5参照（画像未照合）"
+    ],
+    "limitations": "出産の直接目撃ではない。標本で接する膜の記述だけで栄養移送量は決まらない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-012",
+    "q": "Q15-03",
+    "sources": [
+      "S-B08-008"
+    ],
+    "claim": "C. calyptratusの胚の発生再開は、調べた条件では水分処理より温度処理との関係を示したと原著要旨は報告する。",
+    "taxa_original": [
+      "Chamaeleo calyptratus"
+    ],
+    "conditions": "最初の40日間は25°C・乾燥側、その後に2×2の温度/水分処理。",
+    "evidence_type": "要旨に記載された実験結果",
+    "exact_locations": [
+      "Abstract"
+    ],
+    "limitations": "全処理温度・母数・図表が未取得。水分が発生全体や生存に無関係とはしない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-013",
+    "q": "Q15-03",
+    "sources": [
+      "S-B08-009"
+    ],
+    "claim": "25・28・30°CのC. calyptratus胚を比べた研究では、25°Cで発生が最も遅く、28と30°Cの速度差は認めなかったと要旨に記載される。",
+    "taxa_original": [
+      "Chamaeleo calyptratus"
+    ],
+    "conditions": "実験の温度範囲に限る。",
+    "evidence_type": "要旨に記載された実験結果",
+    "exact_locations": [
+      "Abstract"
+    ],
+    "limitations": "高温ほど常に早いとは一般化できない。孵化率・安全な飼育温度へ変換しない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-014",
+    "q": "Q15-03",
+    "sources": [
+      "S-B08-010"
+    ],
+    "claim": "RanobeのF. labordiでは、孵化後4〜5か月、卵で8〜9か月という生活史が報告される。卵内期間は主な産卵期2月と孵化期11月からの推定で、各卵を8〜9か月追跡した実測値ではない。",
+    "taxa_original": [
+      "Furcifer labordi"
+    ],
+    "conditions": "マダガスカル南西部の当該調査地・季節。",
+    "evidence_type": "要旨の野外生活史報告・季節の間隔からの卵内期間推定",
+    "exact_locations": [
+      "原著Abstract; 独立レビューで追加到達したDiscussionの産卵期と孵化期の説明"
+    ],
+    "limitations": "B02の既収録研究を再読。方法と個体追跡の数は未確認。全個体・全地域の固定寿命とはしない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-015",
+    "q": "Q15-04",
+    "sources": [
+      "S-B08-011"
+    ],
+    "claim": "Kirindyの若いF. labordiの個体追跡で、日あたり成長値は雄13個体0.76±0.48 mm、雌12個体0.55±0.27 mmだった。",
+    "taxa_original": [
+      "Furcifer labordi"
+    ],
+    "conditions": "平均±標準偏差、初捕獲と再捕獲の体長差。",
+    "evidence_type": "実測に基づく計算",
+    "exact_locations": [
+      "Results Capture-mark-recapture; Methods同項"
+    ],
+    "limitations": "体長は吻端から総排泄口まで。成体・別地域・全日齢へ同じ速度を外挿しない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-016",
+    "q": "Q15-04",
+    "sources": [
+      "S-B08-011"
+    ],
+    "claim": "同研究で最初の孵化個体の確認から最初の成体確認までの日数は、雄79日・雌105日とされた。",
+    "taxa_original": [
+      "Furcifer labordi"
+    ],
+    "conditions": "調査地での季節的な初認日同士の差。",
+    "evidence_type": "観察日差からの推定",
+    "exact_locations": [
+      "Discussionのmaturation; Figure 1説明"
+    ],
+    "limitations": "既知の孵化日から同一個体を成熟まで追跡した年齢と同一視しない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-017",
+    "q": "Q15-04",
+    "sources": [
+      "S-B08-011"
+    ],
+    "claim": "複数回繁殖の可能性は、妊娠状態で再捕獲された3雌と、手首の擦過痕などから推定されている。",
+    "taxa_original": [
+      "Furcifer labordi"
+    ],
+    "conditions": "3雌は再捕獲された成体雌の4.6%。前回の妊娠記録から5週以上を置いた再観察。",
+    "evidence_type": "観察に基づく推定",
+    "exact_locations": [
+      "Results Capture-mark-recapture"
+    ],
+    "limitations": "すべての産卵・孵化を直接確認した成功回数ではない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-018",
+    "q": "Q15-04",
+    "sources": [
+      "S-B08-013"
+    ],
+    "claim": "T. conirostratusで確認した12胚は1母体の記録で、種の平均産仔数や最大値を示さない。",
+    "taxa_original": [
+      "Trioceros conirostratus"
+    ],
+    "conditions": "DFH 975。2018年研究の発達中の胚。",
+    "evidence_type": "観察の適用範囲",
+    "exact_locations": [
+      "p.85 Results"
+    ],
+    "limitations": "Hughes2020の比較表にも同じ研究が使われるので独立記録を二重加算しない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-019",
+    "q": "Q15-05",
+    "sources": [
+      "S-B08-011"
+    ],
+    "claim": "保護した野外飼育条件のF. labordiは雄20・雌20で、生存期間中央値は雄8.2か月・雌9.5か月、観察最大は雄16か月・雌11.5か月だった。",
+    "taxa_original": [
+      "Furcifer labordi"
+    ],
+    "conditions": "若い個体を個別の屋外囲いで飼育。逃走4個体と卵詰まりで死亡した3雌は生存解析で打切り。",
+    "evidence_type": "観察・生存解析",
+    "exact_locations": [
+      "Results Experimental field enclosures; Methods同項; Figure 2"
+    ],
+    "limitations": "全死亡を含む野外平均寿命ではない。打切りの扱いを付さず中央値だけを使わない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-020",
+    "q": "Q15-05",
+    "sources": [
+      "S-B08-011"
+    ],
+    "claim": "前の季節から生き残っていた別の雌は、再発見後に飼育して推定16か月まで生存した。",
+    "taxa_original": [
+      "Furcifer labordi"
+    ],
+    "conditions": "2015-10-29に野外で再発見、その後飼育、2016年3月まで。",
+    "evidence_type": "観察と年齢推定",
+    "exact_locations": [
+      "Results Capture-mark-recapture"
+    ],
+    "limitations": "16か月全期間を野外で確認した記録でも、上記40個体の雌最大値でもない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-021",
+    "q": "Q15-05",
+    "sources": [
+      "S-B08-012"
+    ],
+    "claim": "2026年の動物園記録研究は1980〜2024年の飼育出生個体について生存を推定し、出生当日死を除外した。",
+    "taxa_original": [
+      "Chamaeleonidae"
+    ],
+    "conditions": "出生・離脱日の不確実性と打切りを扱う。種ごとの99パーセンタイルより長い記録の除外、雌雄別解析では10年超12記録の除外を記載。",
+    "evidence_type": "記録と統計モデル",
+    "exact_locations": [
+      "Methods pp.544–558掲載版; Tables 5–6 notes"
+    ],
+    "limitations": "各除外条件の重なりや表5/6の母数差は元データ・補足未照合。すべての出生を含む単純平均ではない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-022",
+    "q": "Q15-05",
+    "sources": [
+      "S-B08-012"
+    ],
+    "claim": "同研究の表6では、C. calyptratusのモデル平均は雄2.8年・雌1.9年、F. pardalisは雄3.0年・雌2.1年である。",
+    "taxa_original": [
+      "Chamaeleo calyptratus",
+      "Furcifer pardalis"
+    ],
+    "conditions": "前者雄1017/雌1061、後者雄1036/雌844。95%信用区間はそれぞれ2.6–3.0/1.8–2.0年、2.9–3.1/2.0–2.2年。",
+    "evidence_type": "モデルによる推定",
+    "exact_locations": [
+      "Table 6"
+    ],
+    "limitations": "登録施設と除外条件を伴う推定。家庭飼育・野外・期待される適正寿命には直接置換しない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-023",
+    "q": "Q15-05",
+    "sources": [
+      "S-B08-012"
+    ],
+    "claim": "表6の「長く生きた上位5%の到達年齢」は、最大寿命や平均寿命とは異なる指標として掲載されている。",
+    "taxa_original": [
+      "Chamaeleonidae"
+    ],
+    "conditions": "7種の雌雄別推定。",
+    "evidence_type": "指標の定義",
+    "exact_locations": [
+      "Methods; Table 6列名・注"
+    ],
+    "limitations": "生存モデルの外れ値除外があるため、最長記録の探索に利用しない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-024",
+    "q": "Q15-01",
+    "sources": [
+      "S-B08-014"
+    ],
+    "claim": "2018年のC. calyptratus研究も、卵重を考慮したときの温度と性の関係を要旨で報告している。",
+    "taxa_original": [
+      "Chamaeleo calyptratus"
+    ],
+    "conditions": "5クラッチ5温度処理。",
+    "evidence_type": "要旨に記載された統計的関連",
+    "exact_locations": [
+      "Abstract"
+    ],
+    "limitations": "本文未取得。2005/2016年データとの重複は未確定のため、独立した追加検証と数えない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-025",
+    "q": "Q15-05",
+    "sources": [
+      "S-B08-011"
+    ],
+    "claim": "2017年の野外捕獲数881・439・142は、再捕獲を含む季節別の記録数である。",
+    "taxa_original": [
+      "Furcifer labordi"
+    ],
+    "conditions": "原著は対応する再捕獲件数98・33・2を記載。",
+    "evidence_type": "原著の母数区分",
+    "exact_locations": [
+      "Results Capture-mark-recapture"
+    ],
+    "limitations": "これらをそのまま固有個体数として合計しない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "記載範囲を限定した候補。章受入は別工程。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-026",
+    "q": "Q15-01",
+    "sources": [
+      "S-B08-015"
+    ],
+    "claim": "Shyloほか2024の査読前版は、温度4群で性比の有意差を認めず、温度・卵重による性の説明を総合的には支持しないと結論した。28°Cだけでは雄の卵が重いという差も報告している。",
+    "taxa_original": [
+      "Chamaeleo calyptratus"
+    ],
+    "conditions": "異なる3雌の192卵。産卵後70日まで28°C、その後24/26/28/30°Cへ49/47/48/48卵を配分し160日まで。非生存卵は2/192。",
+    "evidence_type": "査読前原著の実験・統計的解釈",
+    "exact_locations": [
+      "Results Environmental impact on sex determination; Methods Environment and sex determination"
+    ],
+    "limitations": "温度と卵重の交互作用を扱う旧研究と解析の仕方が同一とは限らない。補足全値・全モデルの再解析未了。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "反対方向の実験報告として併記。査読前と範囲を明示。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  },
+  {
+    "id": "C-B08-027",
+    "q": "Q15-01",
+    "sources": [
+      "S-B08-015"
+    ],
+    "claim": "同査読前版は胚の外形による性と遺伝子標識による性を別々に判定し、不一致だった5個体を、外形で雄と見誤った可能性が高いと解釈した。",
+    "taxa_original": [
+      "Chamaeleo calyptratus"
+    ],
+    "conditions": "外形は2担当で合意後、遺伝子判定はその結果を知らない担当が実施。5個体は外形雄・遺伝的雌。",
+    "evidence_type": "査読前原著の実験・統計的解釈",
+    "exact_locations": [
+      "Methods Environment and sex determination; Results同項"
+    ],
+    "limitations": "5個体が温度で性逆転したことを証明した結果ではない。機序や全系統への外挿をしない。",
+    "importance": "重要",
+    "status": "条件付き",
+    "adoption": "反対方向の実験報告として併記。査読前と範囲を明示。",
+    "date_checked": "2026-11-21",
+    "review_status": "独立AIが原資料の取得範囲に照合済み・条件付き"
+  }
+]

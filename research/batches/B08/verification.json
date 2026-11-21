@@ -1,0 +1,61 @@
+{
+  "stage": "指摘修正・独立再確認済み",
+  "scientific_complete": false,
+  "human_peer_review": false,
+  "important_claims": 27,
+  "reviewed_claims": 27,
+  "initial_findings": 4,
+  "findings_addressed": 4,
+  "independent_review": "reviews/independent-review.md",
+  "independent_recheck": "reviews/scientific-recheck.json",
+  "scientific_content_matches_recheck": {
+    "claims.json": {
+      "expected": "28fb1a9a58849b9e74bd9421d71b8f838c3db0d9c096bfeb6691dc1a2154242a",
+      "observed": "28fb1a9a58849b9e74bd9421d71b8f838c3db0d9c096bfeb6691dc1a2154242a",
+      "matches": true
+    },
+    "sources.json": {
+      "expected": "d69ac91b64ae153eaf5f424017c9b5269371b031ad0f887bcf68888537494f7e",
+      "observed": "d69ac91b64ae153eaf5f424017c9b5269371b031ad0f887bcf68888537494f7e",
+      "matches": true
+    },
+    "questions.json": {
+      "expected": "98a127e430a88254b221df403ce350ac00daa3f303b405e91b8005a61bfc62f9",
+      "observed": "98a127e430a88254b221df403ce350ac00daa3f303b405e91b8005a61bfc62f9",
+      "matches": true
+    },
+    "unresolved.json": {
+      "expected": "e3a45a3c41b0c342d7fc0cf7531350950965971612f86f2bdb8b3c185f043299",
+      "observed": "e3a45a3c41b0c342d7fc0cf7531350950965971612f86f2bdb8b3c185f043299",
+      "matches": true
+    },
+    "search-log.json": {
+      "expected": "43c1e295ae139f222cffa4b22098452d8f8f687d846de93a00577556c8ea9fa4",
+      "observed": "43c1e295ae139f222cffa4b22098452d8f8f687d846de93a00577556c8ea9fa4",
+      "matches": true
+    }
+  },
+  "structural_checks": {
+    "command": "python scripts/validate_research.py --json",
+    "checked_at_utc": "2026-11-21T12:01:59.039115+00:00",
+    "status": "pass_with_limits",
+    "summary": {
+      "errors": 0,
+      "warnings": 21,
+      "information": 5,
+      "json_files": 282,
+      "outline_questions": 150,
+      "record_definitions": 979,
+      "taxon_index_records": 241,
+      "reference_occurrences": 5647,
+      "archive_reference_occurrences": 59,
+      "relative_links": 368
+    },
+    "frozen_initial_files": 20,
+    "frozen_initial_mismatches": [],
+    "latest_base_original_files_modified": 0,
+    "latest_base_original_files_deleted": 0,
+    "relative_link_fix": "検証文書から固定稿manifestへ向かう現行相対リンク1件を修正し、errors=0へ再確認。固定稿は未変更。"
+  },
+  "source_access_limit": "一次要旨のみの4資料、方法冒頭のみの1資料、本文の一部だけの1資料を含む。本文・補足の全確認は未完。"
+}
