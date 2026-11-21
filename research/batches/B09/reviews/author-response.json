@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-21T15:31:57.512503+00:00",
+  "review_input": "reviews/independent-b07-review.json",
+  "reviewed_initial_manifest_sha256": "32bb1353ff180616e21eb2e33ae0a092d88c7bc145980f86eca42cd334a7bd90",
+  "version": "v0.2-review-revision",
+  "frozen_draft_modified": false,
+  "responses": [
+    {
+      "finding_id": "R-B09-B07-001",
+      "claim_id": "C-B09-011",
+      "decision": "受入",
+      "action": "原XMLを再読し、Methods46とTable3合計43を分離。S/C/報告/根拠/質問の未解決参照を更新。U018と自作算術表を追加。",
+      "remaining": "対象標本と除外理由は未解決のまま。",
+      "status": "修正済み・独立再確認待ち"
+    },
+    {
+      "finding_id": "R-B09-B07-002",
+      "claim_id": "C-B09-031",
+      "decision": "受入",
+      "action": "実在するdata/b10-representative-candidates.jsonへ参照修正。30件のTID/名・12属を再照合。",
+      "remaining": "種別紹介の未確認欄は維持。",
+      "status": "修正済み・独立再確認待ち"
+    }
+  ],
+  "editorial_additions": [
+    "地域28件と旧名14件の読み物版対応表。既存JSONだけから生成し、新しい分布を足していない。"
+  ],
+  "next_step": "別AIによる2修正箇所の再確認、構造検査、commit、最新mainへrebase。"
+}

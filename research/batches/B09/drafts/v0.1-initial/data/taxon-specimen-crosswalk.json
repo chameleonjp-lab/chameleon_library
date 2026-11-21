@@ -1,0 +1,242 @@
+[
+  {
+    "mapping_id": "X-B09-001",
+    "original_name_or_concept": "Chamaeleon nasutus / Calumma nasutum lectotype",
+    "adopted_taxa": [
+      {
+        "taxon_id": "T0082",
+        "name": "Calumma nasutum"
+      }
+    ],
+    "change_type": "名前を担う標本の再解析",
+    "mapping_scope": "MNHN型とA1群",
+    "voucher_or_series": "MNHN-RA-1994.610（旧MNHN-RA-6643C）",
+    "source_ids": [
+      "S-B09-002"
+    ],
+    "limits": "全旧記録を一括転記しない",
+    "is_blanket_one_to_one": false
+  },
+  {
+    "mapping_id": "X-B09-002",
+    "original_name_or_concept": "Calumma nasutum sensu Prötzel2020 / clade K",
+    "adopted_taxa": [
+      {
+        "taxon_id": "T0074",
+        "name": "Calumma hofreiteri"
+      }
+    ],
+    "change_type": "旧適用名を新種へ対応",
+    "mapping_scope": "K群と標本が一致する範囲",
+    "voucher_or_series": "ZSM454/2010等",
+    "source_ids": [
+      "S-B09-002"
+    ],
+    "limits": "全旧記録を一括転記しない",
+    "is_blanket_one_to_one": false
+  },
+  {
+    "mapping_id": "X-B09-003",
+    "original_name_or_concept": "Calumma gallusの北方記録 / A4",
+    "adopted_taxa": [
+      {
+        "taxon_id": "T0087",
+        "name": "Calumma pinocchio"
+      }
+    ],
+    "change_type": "旧種概念の一部を分離",
+    "mapping_scope": "Vohimana等の原著に照合できる標本",
+    "voucher_or_series": "ZSM137/2016等",
+    "source_ids": [
+      "S-B09-002"
+    ],
+    "limits": "全旧記録を一括転記しない",
+    "is_blanket_one_to_one": false
+  },
+  {
+    "mapping_id": "X-B09-004",
+    "original_name_or_concept": "Brookesia nasus",
+    "adopted_taxa": [
+      {
+        "taxon_id": "T0167",
+        "name": "Palleon nasus"
+      }
+    ],
+    "change_type": "属移動",
+    "mapping_scope": "分類総覧での旧組合せ",
+    "voucher_or_series": "歴史型と全引用の現物は未確認",
+    "source_ids": [
+      "S-B09-001"
+    ],
+    "limits": "全旧記録を一括転記しない",
+    "is_blanket_one_to_one": false
+  },
+  {
+    "mapping_id": "X-B09-005",
+    "original_name_or_concept": "Calumma tigris",
+    "adopted_taxa": [
+      {
+        "taxon_id": "T0001",
+        "name": "Archaius tigris"
+      }
+    ],
+    "change_type": "属移動・系統再評価",
+    "mapping_scope": "セーシェルの種",
+    "voucher_or_series": "今回未確認",
+    "source_ids": [
+      "S-B09-007"
+    ],
+    "limits": "分子論文要旨は確認。全試料は未確認",
+    "is_blanket_one_to_one": false
+  },
+  {
+    "mapping_id": "X-B09-006",
+    "original_name_or_concept": "Chamaeleo pumilus pumilus",
+    "adopted_taxa": [
+      {
+        "taxon_id": "T0015",
+        "name": "Bradypodion pumilum"
+      }
+    ],
+    "change_type": "旧組合せ",
+    "mapping_scope": "Burrage1973の研究対象候補",
+    "voucher_or_series": "今回未確認",
+    "source_ids": [
+      "S-B09-001",
+      "S-B09-013"
+    ],
+    "limits": "他の旧Bradypodion集団へ広げず、元標本の照合を残す",
+    "is_blanket_one_to_one": false
+  },
+  {
+    "mapping_id": "X-B09-007",
+    "original_name_or_concept": "Chamaeleo jacksonii",
+    "adopted_taxa": [
+      {
+        "taxon_id": "T0218",
+        "name": "Trioceros jacksonii"
+      }
+    ],
+    "change_type": "旧組合せ",
+    "mapping_scope": "Hawaiʻiの原著と行政頁",
+    "voucher_or_series": "今回未確認",
+    "source_ids": [
+      "S-B09-001",
+      "S-B09-009",
+      "S-B09-010"
+    ],
+    "limits": "種レベルの対応。亜種・導入元の全試料を今回確定しない",
+    "is_blanket_one_to_one": false
+  },
+  {
+    "mapping_id": "X-B09-008",
+    "original_name_or_concept": "Nadzikambia baylissi sensu Conradie2016 in part",
+    "adopted_taxa": [
+      {
+        "taxon_id": "T0162",
+        "name": "Nadzikambia franklinae"
+      }
+    ],
+    "change_type": "旧概念の一部を分離",
+    "mapping_scope": "Mount Namuli標本",
+    "voucher_or_series": "PEM R21165等",
+    "source_ids": [
+      "S-B09-005"
+    ],
+    "limits": "全旧記録を一括転記しない",
+    "is_blanket_one_to_one": false
+  },
+  {
+    "mapping_id": "X-B09-009",
+    "original_name_or_concept": "Nadzikambia aff. baylissi sensu Bayliss2024 in part",
+    "adopted_taxa": [
+      {
+        "taxon_id": "T0163",
+        "name": "Nadzikambia goodallae"
+      }
+    ],
+    "change_type": "未確定群を記載",
+    "mapping_scope": "Ribáuèに接続する試料",
+    "voucher_or_series": "今回未確認",
+    "source_ids": [
+      "S-B09-005"
+    ],
+    "limits": "同じ旧表記でも山を確かめる。名前だけの機械変換はしない",
+    "is_blanket_one_to_one": false
+  },
+  {
+    "mapping_id": "X-B09-010",
+    "original_name_or_concept": "Nadzikambia aff. baylissi sensu Bayliss2024 in part",
+    "adopted_taxa": [
+      {
+        "taxon_id": "T0161",
+        "name": "Nadzikambia evanescens"
+      }
+    ],
+    "change_type": "未確定群を記載",
+    "mapping_scope": "Inagoに接続する試料",
+    "voucher_or_series": "今回未確認",
+    "source_ids": [
+      "S-B09-005"
+    ],
+    "limits": "同じ旧表記でも山を確かめる。名前だけの機械変換はしない",
+    "is_blanket_one_to_one": false
+  },
+  {
+    "mapping_id": "X-B09-011",
+    "original_name_or_concept": "Nadzikambia aff. baylissi sensu Bayliss2024 in part",
+    "adopted_taxa": [
+      {
+        "taxon_id": "T0165",
+        "name": "Nadzikambia nubila"
+      }
+    ],
+    "change_type": "未確定群を記載",
+    "mapping_scope": "Chiperoneに接続する試料",
+    "voucher_or_series": "今回未確認",
+    "source_ids": [
+      "S-B09-005"
+    ],
+    "limits": "同じ旧表記でも山を確かめる。名前だけの機械変換はしない",
+    "is_blanket_one_to_one": false
+  },
+  {
+    "mapping_id": "X-B09-012",
+    "original_name_or_concept": "Vohimana Calumma nasutum group",
+    "adopted_taxa": [],
+    "change_type": "複合群のまま保持",
+    "mapping_scope": "候補複数・単一Tへ未対応",
+    "voucher_or_series": "今回未確認",
+    "source_ids": [
+      "S-B09-016"
+    ],
+    "limits": "受理種名nasutumの現行Tへ観察数を転記しない",
+    "is_blanket_one_to_one": false
+  },
+  {
+    "mapping_id": "X-B09-013",
+    "original_name_or_concept": "Vohimana Brookesia superciliaris group",
+    "adopted_taxa": [],
+    "change_type": "複合群のまま保持",
+    "mapping_scope": "superciliaris/therezieniの可能性",
+    "voucher_or_series": "今回未確認",
+    "source_ids": [
+      "S-B09-016"
+    ],
+    "limits": "群を種数へ足さない",
+    "is_blanket_one_to_one": false
+  },
+  {
+    "mapping_id": "X-B09-014",
+    "original_name_or_concept": "Kinyongia fischeri / AH0133、Nadzikambia baylissi / BOR21128（旧尾骨研究）",
+    "adopted_taxa": [],
+    "change_type": "旧研究標本の現行対応待ち",
+    "mapping_scope": "B01/B02からの継承留保",
+    "voucher_or_series": "今回未確認",
+    "source_ids": [
+      "S-B09-014"
+    ],
+    "limits": "原本文・標本産地を今回未再確認。固定Tへ割当てない",
+    "is_blanket_one_to_one": false
+  }
+]

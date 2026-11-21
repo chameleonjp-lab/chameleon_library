@@ -1,0 +1,95 @@
+{
+  "definitions": {
+    "svl": "吻端から総排出口までの長さ（頭胴長）",
+    "tail": "尾だけの長さ",
+    "total": "頭胴部と尾を合わせた長さ",
+    "mass": "重量の基準・計測器・個体単位が必要"
+  },
+  "records": [
+    {
+      "taxon_id": "T0040",
+      "source_id": "S-B09-003",
+      "sample": "ZSM1660/2012",
+      "sex": "雄",
+      "stage": "成体（発達した交接器で判断）",
+      "n": 1,
+      "svl_mm": 13.5,
+      "tail_mm": 8.1,
+      "total_mm": 21.6,
+      "mass_g": null,
+      "statistic": "単一タイプ標本の測定",
+      "setting": "保存標本",
+      "location": "Table1",
+      "adoption": "測定部位と成熟判定を添えて採用"
+    },
+    {
+      "taxon_id": "T0040",
+      "source_id": "S-B09-003",
+      "sample": "UADBA-R/FGZC3752",
+      "sex": "雌",
+      "stage": "成体（CTで発育中の卵）",
+      "n": 1,
+      "svl_mm": 19.2,
+      "tail_mm": 9.7,
+      "total_mm": 28.9,
+      "mass_g": null,
+      "statistic": "単一パラタイプの測定",
+      "setting": "保存標本",
+      "location": "Table1/Fig5",
+      "adoption": "雄と別行で採用"
+    },
+    {
+      "taxon_id": "T0040",
+      "source_id": "S-B09-004",
+      "sample": "個体別データ/保存標本なし",
+      "sex": "雄",
+      "stage": "著者は成体と分類",
+      "n": 4,
+      "svl_mm": 12.5,
+      "tail_mm": 10.4,
+      "total_mm": 22.8,
+      "mass_g": null,
+      "statistic": "表は平均/最小/最大を特定していない",
+      "setting": "野外生体・放逐",
+      "location": "Table1/2、Fig2",
+      "adoption": "記録更新へ使用保留。12.5+10.4=22.9と記載22.8の差を未解決に残す"
+    },
+    {
+      "taxon_id": "T0040",
+      "source_id": "S-B09-004",
+      "sample": "個体別データ/保存標本なし",
+      "sex": "雌",
+      "stage": "著者は成体・抱卵と分類",
+      "n": 1,
+      "svl_mm": 16.3,
+      "tail_mm": 12.7,
+      "total_mm": 29.0,
+      "mass_g": null,
+      "statistic": "雌1個体の掲載値",
+      "setting": "野外生体・放逐",
+      "location": "Table1/2",
+      "adoption": "保存標本と測定時の条件を分離"
+    },
+    {
+      "taxon_id": "T0040",
+      "source_id": "S-B09-004",
+      "sample": "個体別データ/保存標本なし",
+      "sex": "未記載",
+      "stage": "孵化幼体",
+      "n": 2,
+      "svl_mm": 6.0,
+      "tail_mm": 4.0,
+      "total_mm": 10.0,
+      "mass_g": null,
+      "statistic": "表の統計量未記載",
+      "setting": "野外生体・放逐",
+      "location": "Table1/2、Fig2",
+      "adoption": "成体最小順位へ入れない。Fig2の重さ0.06gを個体当たりと確定しない"
+    }
+  ],
+  "not_ranked": [
+    "全241種の最小/最大順位",
+    "Calumma parsoniiとFurcifer oustaletiの最大頭胴長・全長・体重比較"
+  ],
+  "source_originals_published": false
+}

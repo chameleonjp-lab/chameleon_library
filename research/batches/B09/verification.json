@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-21T15:39:54.442329+00:00",
+  "phase": "v0.2-reviewed・最新main統合後",
+  "existing_validator": {
+    "command": "python scripts/validate_research.py --repo .",
+    "status": "pass_with_limits",
+    "errors": 0,
+    "warnings": 79,
+    "b09_issues": 0,
+    "baseline_warning_note": "既存25件と管理固定稿の歴史参照54件。B09による新規警告なし。"
+  },
+  "unit_tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "tests": 37,
+    "result": "OK",
+    "ran_after_rebase": true
+  },
+  "scoped_checks": {
+    "questions": 20,
+    "claim_ids_unique": true,
+    "source_ids_unique": true,
+    "all_claim_q_s_refs_valid": true,
+    "fixed_species": 241,
+    "fixed_genera": 12,
+    "genus_count_sum": 241,
+    "b10_candidates": 30,
+    "b10_genera": 12,
+    "b10_taxon_id_name_pairs": true,
+    "distribution_taxon_id_name_pairs": true,
+    "important_claims": 32,
+    "question_text_matches_canonical": true,
+    "all_20_questions_have_scope_status": true,
+    "crosswalk_taxon_id_name_pairs": true,
+    "source_count": 18,
+    "search_log_count": 19,
+    "unresolved_count": 18,
+    "review_coverage_all_important_claims": true,
+    "no_original_pdf_xml_in_repository": true
+  },
+  "limits": "構造・照合の検査であり、科学的な正しさや全Q調査完了を保証しない。初回確認分の独立AIレビューと別AI再確認は別記録。未取得資料の取得範囲は拡張していない。",
+  "initial_verification": {
+    "date": "2026-11-21T15:20:45.511008+00:00",
+    "phase": "v0.1初稿固定前",
+    "existing_validator": {
+      "command": "python scripts/validate_research.py --repo .",
+      "status": "pass_with_limits",
+      "errors": 0,
+      "warnings": 25,
+      "b09_issues": 0
+    },
+    "unit_tests": {
+      "command": "python -m unittest discover -s tests -v",
+      "tests": 37,
+      "result": "OK"
+    },
+    "scoped_checks": {
+      "questions": 20,
+      "claim_ids_unique": true,
+      "source_ids_unique": true,
+      "all_claim_q_s_refs_valid": true,
+      "fixed_species": 241,
+      "fixed_genera": 12,
+      "genus_count_sum": 241,
+      "b10_candidates": 30,
+      "b10_genera": 12,
+      "b10_taxon_id_name_pairs": true,
+      "distribution_taxon_id_name_pairs": true,
+      "important_claims": 32,
+      "question_text_matches_canonical": true,
+      "all_20_questions_have_scope_status": true,
+      "crosswalk_taxon_id_name_pairs": true,
+      "source_count": 18,
+      "search_log_count": 19,
+      "unresolved_count": 18,
+      "review_coverage_all_important_claims": true,
+      "no_original_pdf_xml_in_repository": true
+    },
+    "limits": "構造・照合の検査であり、科学的な正しさや全Q調査完了を保証しない。独立AIレビュー前。"
+  },
+  "independent_review": {
+    "all_important_claims": 32,
+    "reviewed": 32,
+    "findings": 2,
+    "independently_rechecked_revisions": 2,
+    "open_review_findings": 0,
+    "frozen_files": 28,
+    "frozen_hashes_all_match": true
+  },
+  "pre_integration_validator": {
+    "command": "python scripts/validate_research.py --repo .",
+    "status": "pass_with_limits",
+    "errors": 0,
+    "warnings": 25,
+    "b09_issues": 0,
+    "json_files": 400
+  },
+  "integration_audit": "integration-audit.json",
+  "reviewed_scientific_content_hashes_match": 32,
+  "whitespace_check": {
+    "command": "git -c core.whitespace=-blank-at-eol,-blank-at-eof diff --cached --check",
+    "result": "OK before commit",
+    "note": "通常のdiff --checkではMarkdownの意図した行末2空白と末尾空行だけが報告された。固定稿は改変していない。"
+  }
+}
