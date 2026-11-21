@@ -30,9 +30,14 @@
   "whole_manuscript_check_complete": false,
   "human_peer_review": false,
   "publication": {
-    "state": "提出準備",
+    "state": "Draft PR提出済み・未マージ（観測時点）",
     "draft": true,
-    "merged": false
+    "merged": false,
+    "pr_number": 17,
+    "pr_url": "https://github.com/chameleonjp-lab/chameleon_library/pull/17",
+    "branch": "research/B19-intake-20261121",
+    "checked_at_utc": "2026-11-21T12:07:53Z",
+    "observation_record": "publication.json"
   },
   "next_ids": {
     "L": "L-B19-012",
@@ -42,5 +47,10 @@
     "species": 241,
     "genera": 12,
     "changed": false
+  },
+  "publication_before_submission": {
+    "state": "提出準備",
+    "draft": true,
+    "merged": false
   }
 }

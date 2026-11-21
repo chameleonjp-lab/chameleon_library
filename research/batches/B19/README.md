@@ -7,3 +7,5 @@
 CH09は今回の9段落に限る条件付き執筆。CH09全体と全30章の受入は未完である。初稿との差は[編集記録](review-actions.md)に保存した。
 
 [独立レビュー](reviews/independent-review.md)で4指摘を修正後に再確認した。[未解決事項](unresolved.json)と[引継ぎ](08-handoff.md)を残す。これは全章の完成や原著全体の確認を意味しない。
+
+提出先は[Draft PR #17](https://github.com/chameleonjp-lab/chameleon_library/pull/17)。[公開状態の取得記録](publication.json)を保存した。マージ状態と科学的な完了は別に扱う。
