@@ -1,0 +1,473 @@
+{
+  "reviewer": "別作業担当AI / B12担当 /root/b09_regions",
+  "review_type": "独立AI資料照合。人間の学術査読ではない。",
+  "reviewed_at_utc": "2026-11-21T16:47:43.735083+00:00",
+  "subject": "B18 v0.1-initial",
+  "manifest_path": "drafts/v0.1-manifest.json",
+  "manifest_sha256": "d501f5964923e834f03e6eb1f17a4ee2c959f02ac993a1860b54d155cce27f63",
+  "frozen_file_count": 24,
+  "full_important_claim_coverage": "27/27",
+  "method": "固定初稿の全重要主張について、原PDF・XMLの該当本文、数値表・重要図の画像、公式または著者公開Web資料を独立に照合した。通常のWeb調査でありDeep Researchを使用した記録ではない。原資料はrepo外の既取得ファイルも使用し、Web再取得に失敗した場合を区別した。",
+  "decision": "全27重要主張の内容は現在の限定内で支持。参照表記2件と補助図案1件を直し、該当箇所を再確認する。",
+  "counts": {
+    "sources_in_B18": 8,
+    "claims": 27,
+    "important_claims": 27,
+    "scientific_content_supported_with_limits": 27,
+    "minor_claim_reference_fixes": 2,
+    "ancillary_figure_fixes": 1,
+    "findings": 3,
+    "critical": 0,
+    "major": 0,
+    "minor": 3
+  },
+  "findings": [
+    {
+      "id": "R-B18-B12-001",
+      "severity": "minor",
+      "category": "根拠箇所の頁番号",
+      "claim_ids": [
+        "C-B18-021"
+      ],
+      "files": [
+        "claims.json",
+        "03-claims.md"
+      ],
+      "source_ids": [
+        "S-B18-006",
+        "S-B18-007"
+      ],
+      "problem": "C021の本文根拠はKim 2021主論文PDF p.4にあるが、exact_locationsと対応する主張一覧がp.6としている。主張の温度条件・機器の限定は原著が支持する。",
+      "evidence_location": "S006 PDF p.4、Performance of ATACSの周囲温度に関する段落。本文抽出とp.4画像で25.5°C超と−20°Cを確認。S007 PDF pp.15–17、Note 3/Figs 9・11の本文説明も確認。",
+      "suggested_revision": "主論文の頁をp.4へ直す。補足との対応は残し、生体の適温へ転用しない限定を維持する。",
+      "acceptance": "claims.jsonと03-claims.mdのC021から、当該本文p.4へたどれる。",
+      "status": "著者修正待ち"
+    },
+    {
+      "id": "R-B18-B12-002",
+      "severity": "minor",
+      "category": "図案の根拠対応",
+      "claim_ids": [],
+      "figure_ids": [
+        "F-CH30-02"
+      ],
+      "files": [
+        "figure-designs.json",
+        "07-figures.md"
+      ],
+      "source_ids": [
+        "S-B05-005",
+        "S-B05-003",
+        "S-B18-001",
+        "S-B18-006",
+        "S-B18-008"
+      ],
+      "problem": "F-CH30-02には粘度、投射距離、温度応答、反復と独立試料の具体例があるが、出典欄は編集計画S008だけである。数値の意味を示す原著との対応が不足している。",
+      "evidence_location": "F-CH30-02 design/sources; 対応するC002・003・008・019と各原著。",
+      "suggested_revision": "図案の出典へ各例を支えるS-B05-005、S-B05-003、S-B18-001、S-B18-006を加える。補足の情報を使うならS-B18-007も対応させ、必要に応じてC番号を添える。",
+      "acceptance": "JSONと図案本文の両方で各科学例の原著へたどれ、編集計画だけが実測例の根拠にならない。",
+      "status": "著者修正待ち"
+    },
+    {
+      "id": "R-B18-B12-003",
+      "severity": "minor",
+      "category": "著者名の表記",
+      "claim_ids": [
+        "C-B18-005"
+      ],
+      "files": [
+        "claims.json",
+        "03-claims.md"
+      ],
+      "source_ids": [
+        "S-B06-011"
+      ],
+      "problem": "C005のexact_locationsはBennett et al. 2004としているが、当該論文はAlbert F. Bennettの単著である。",
+      "evidence_location": "S-B06-011原PDF p.1の著者表示と既存sources.jsonのauthors欄。MethodsとTables 1–2の比較内容は支持される。",
+      "suggested_revision": "Bennett (2004)またはBennett 2004へ直す。共通台帳の修正は必要ない。",
+      "acceptance": "claims.jsonと03-claims.mdで単著の表記になる。",
+      "status": "著者修正待ち"
+    }
+  ],
+  "verification": {
+    "manifest_matches": true,
+    "frozen_files": [
+      {
+        "path": "01-report.md",
+        "sha256": "26dabea412880698a31be3e8f1ef8ec0e138587c11d6a803a9ebfcd6e04dea57",
+        "matches": true
+      },
+      {
+        "path": "02-sources.md",
+        "sha256": "e3dd94b8cc151482a074ac5d5e0a60ed1104df3a5470ec9a97e24c46e906aa90",
+        "matches": true
+      },
+      {
+        "path": "03-claims.md",
+        "sha256": "88b198c355a6f747ccd03d7e97c98574c6a5e21c8ea9ae7dd5609361a52d10cf",
+        "matches": true
+      },
+      {
+        "path": "04-search-log.md",
+        "sha256": "7e53a47c71ed9df22ecf22a9e5a75d4ce37f43dfbee2b2104c0629cdf67381c3",
+        "matches": true
+      },
+      {
+        "path": "05-comparisons.md",
+        "sha256": "9a7e472083d934c9766d87ae2e413533398b4bb2d2beb19e70a2381f62eaed30",
+        "matches": true
+      },
+      {
+        "path": "06-unresolved.md",
+        "sha256": "42bc4c8a70f6b0a26142c74a521bbc5126f9579a954318be57531c51c0d6657c",
+        "matches": true
+      },
+      {
+        "path": "07-figures.md",
+        "sha256": "bcad2d60a81631d4f734a9b1a3704441d01cb2a3b6c6610bb0a4ae166911e58d",
+        "matches": true
+      },
+      {
+        "path": "08-handoff.md",
+        "sha256": "2378f4b21dde742beee915179fa44853d2d9d5bc8131315de80b1b19a6be45ea",
+        "matches": true
+      },
+      {
+        "path": "09-verification.md",
+        "sha256": "cf8df99fecf3a594376fdaccae4108dbfba2b2d4ac2bc417a6bca0c0af655b5a",
+        "matches": true
+      },
+      {
+        "path": "README.md",
+        "sha256": "dede90ed307a1374b35462260d8407638aa1e9908a6c0cb0b326c5b81d0c45bc",
+        "matches": true
+      },
+      {
+        "path": "claims.json",
+        "sha256": "f2faea6dd4267fed48d25ae568155f5ec4b827cb181a34bfd54df06ebde5de80",
+        "matches": true
+      },
+      {
+        "path": "data/dimension-check.json",
+        "sha256": "ee718217378cf2e56a1465c34f8954eea3f387d10bce6e14c76630719561179b",
+        "matches": true
+      },
+      {
+        "path": "data/suction-trials.json",
+        "sha256": "0c61d8f55a28c971951a810e65611b96d556b5fdb6fe20839aeb8d00b9560321",
+        "matches": true
+      },
+      {
+        "path": "data/unresolved-map.json",
+        "sha256": "c71883f70698e95cb6717804b0cd04a2c07f87f59469d2cf74d01289b498b886",
+        "matches": true
+      },
+      {
+        "path": "evidence.md",
+        "sha256": "8d3ef382166a0b93f9693ce99e3eae6a4b15c4485bb84dc6439972a2bd9d1f72",
+        "matches": true
+      },
+      {
+        "path": "figure-designs.json",
+        "sha256": "5f63a3727f230d08ecf646f49800b7865a8ce0eaa3d7236c6c7a92bbf201ca6a",
+        "matches": true
+      },
+      {
+        "path": "input-audit.json",
+        "sha256": "1a2a39fef20b5d1185681f3f283b9fcbcb0d9c3dd080faa6b475e4ed6f8eaf78",
+        "matches": true
+      },
+      {
+        "path": "project-state.json",
+        "sha256": "90bd81151ac21578fceb9886dac0af1796dd0f762fa68e1cd894f67c06de760d",
+        "matches": true
+      },
+      {
+        "path": "questions.json",
+        "sha256": "7d7fade893329feaf4b4a05bd7fe31925c4b1636f0dc37dd5bf77d2b2a63e193",
+        "matches": true
+      },
+      {
+        "path": "search-log.json",
+        "sha256": "1d6e6fa9af080262f81a3029bcaea3484d1e902e45e9bdb4fd1b610753d3092b",
+        "matches": true
+      },
+      {
+        "path": "sources.json",
+        "sha256": "98b697ab919a7458592a6a340f220539ec7feffdda028d14be4024fca9103012",
+        "matches": true
+      },
+      {
+        "path": "study-comparisons.json",
+        "sha256": "214c4dc660c8a002e986128abb6a9ba6c4769190d414f97798e3585eb85bc39c",
+        "matches": true
+      },
+      {
+        "path": "unresolved.json",
+        "sha256": "1cd0af148868bda19870728bef89b63616537040a5d223030851f8a91b178a93",
+        "matches": true
+      },
+      {
+        "path": "verification.json",
+        "sha256": "4107c503dc3689d380040b30a8efb019637aeb2cd4491bc60eefbbcb011dfcf1",
+        "matches": true
+      }
+    ],
+    "repository_inputs": [
+      {
+        "path": "docs/research/00-research-plan.md",
+        "sha256": "5dddb48a9d4392219a95d2c2aebcd13a5aa055f9a0a6c3fd0d9fa687408ed6d6",
+        "matches": true
+      },
+      {
+        "path": "docs/research/01-book-outline.md",
+        "sha256": "416341f499a26cde6f954a2d4d9e9c4d7ad7f039b4788ccb9b8d7348584d4415",
+        "matches": true
+      },
+      {
+        "path": "docs/research/02-research-batches.md",
+        "sha256": "731b573672972f10f747da7663e7c1dc1a60a6db4d8ec1d61382f95f48729623",
+        "matches": true
+      },
+      {
+        "path": "docs/research/03-evidence-templates.md",
+        "sha256": "bddeebf7798fd4639dae87f6ad3308910768ec51f4e57966ab628919c9f0d296",
+        "matches": true
+      },
+      {
+        "path": "docs/research/progress.json",
+        "sha256": "1446aabd030b4424245517d29470043e7f3c7254db8c608c72f404e909d58a6d",
+        "matches": true
+      },
+      {
+        "path": "docs/research/question-register.json",
+        "sha256": "0ba056ca4c15058f8fb893c40d69c32e6ea721f725bf6b590499abe212b51c19",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B02/claims.json",
+        "sha256": "50ede508e55614e22eda52a9ac28ef37707a1dfc8262baf6206d8a0bb28317ae",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B02/sources.json",
+        "sha256": "e8959781d966a40d015ee9093be86d5a62bc60f3afbd5b54ca2d6475f23e0a49",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B02/unresolved.json",
+        "sha256": "44b4f35fd267f2e8cfed4b90478af2c4853ebfa23bb90679e557a5acf82f36ee",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B02/questions.json",
+        "sha256": "3cbf31b5e062e7a227efe47a60dd591ff893b9ace397842c5068627a4bb99df6",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B03/claims.json",
+        "sha256": "bcd64411c6c7c44ad2e83d2f171b373c21961043ae802ca7caec64d3880b1933",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B03/sources.json",
+        "sha256": "90466ceb6f26d927cec82823efedfa995ecf368b3fb0777d4ad03952f1bdda7e",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B03/unresolved.json",
+        "sha256": "0ae5511f8af52d8f6ae31211c19b84fb377221a1937fb2ad4800c60f901efad1",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B03/questions.json",
+        "sha256": "2c13f6c01ce92eefdccc7fc8fe6c6530832a8f6486da3fe625743cdb64d7fe1a",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B04/claims.json",
+        "sha256": "7526a00466c4f21a226f00f32cd2fb42664819eaf43d1cd76a70f5feba9486c6",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B04/sources.json",
+        "sha256": "a686e41522290fb31dd48de2e4abbe266bb412185a97314e676adb086c197a4e",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B04/unresolved.json",
+        "sha256": "155ece47483bf7a594a6dec72a3048371b8d818a748bee3d279135d4d6e4ac7c",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B04/questions.json",
+        "sha256": "d8d5154495c67cb6faee6e89bd7108884c7e241b44973da33b20668abcb48525",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B05/claims.json",
+        "sha256": "ed60eb0e515e194928aab1474145750918726ba0aabd73e2541127895155be23",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B05/sources.json",
+        "sha256": "ae6c197f46e3f2113dba77aef693f490505c27eac8fc1536077b0cdde0bd0525",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B05/unresolved.json",
+        "sha256": "8b07de1c393e6a7cf3840be2a90fc4cd42289062bd1db1079f939a603e837207",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B05/questions.json",
+        "sha256": "a50554bd538b3e035544294ba1aa0f5af8aeb24c916ceabcbbdf095e2f3aefa7",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B06/claims.json",
+        "sha256": "584f174c18e07cfa8a8e2cb083a23b38c005370880dedd20826f2a8ca70e7155",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B06/sources.json",
+        "sha256": "610892319e9da4858577fbe5f05ab0df98c88429247baa344380ddd5e7ef0fab",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B06/unresolved.json",
+        "sha256": "1125effb69c0f572b241a19f41bcbdfaa8e835b472a3b2bff2f39d9f80d3c431",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B06/questions.json",
+        "sha256": "b21bbbf8249ecb1d30dcf6125925230ed979ef1e1c232d373312527830004501",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B08/claims.json",
+        "sha256": "37c5a1f010d8080d17e6d5f853409d18aaa148bd1c0ac92064f6c9425a80a09b",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B08/sources.json",
+        "sha256": "0eb3795e097fb137bfa45f81dabcb5ac069510684c7dfa51c4ec5617e83dd59b",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B08/unresolved.json",
+        "sha256": "8e065f2f6466d18b1f6205548d776e06524ae8ae90836af5458c73fc163b233d",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B08/questions.json",
+        "sha256": "9fb9fe3525406a22310ce0b274da22454757a9ecafdee8e1808dfde6b5d82fdb",
+        "matches": true
+      },
+      {
+        "path": "research/batches/B19/unresolved.json",
+        "sha256": "ae6af7f9bc97f6bbbaf915fc54b3dc77e29b611218e949b5f0e05d18eca37379",
+        "matches": true
+      }
+    ],
+    "B18_raw_files": [
+      {
+        "path": "/workspace/scratch/b22cdf937b08/primary-b18/hatakeyama2013.pdf",
+        "sha256": "42b6f5b4f33c30f63bfa486e963e1ab2a71077bd81dcb2df891bc550f457cd09",
+        "bytes": 522026,
+        "sha256_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": "/workspace/scratch/b22cdf937b08/primary-b18/chou2015.pdf",
+        "sha256": "7e20b113926d4b4bb8e131d9b4d5eb366ad34bfee8ecf293a3d052410d01f642",
+        "bytes": 1924821,
+        "sha256_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": "/workspace/scratch/b22cdf937b08/primary-b18/chou2015.xml",
+        "sha256": "2353c1d9e4b8a0ed53c97f898c421ac9251d34fcdbe550e3e622c7249e848a4d",
+        "bytes": 108140,
+        "sha256_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": "/workspace/scratch/b22cdf937b08/primary-b18/chou2015-supp-1.pdf",
+        "sha256": "3822889bfd8f20dc3b41a3a09fb30533bee93a1830f556254dd847186951a05b",
+        "bytes": 457031,
+        "sha256_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": "/workspace/scratch/b22cdf937b08/primary-b18/dong2019.pdf",
+        "sha256": "0b50bf865a65026b55621558495fe5de38eb6a4994edb2de72aa0888c02a1806",
+        "bytes": 7226439,
+        "sha256_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": "/workspace/scratch/b22cdf937b08/primary-b18/kim2021.pdf",
+        "sha256": "e5f24b993772a59f936464646481ca4e992954e7c5b87d96481e5b19ed49f30e",
+        "bytes": 7283212,
+        "sha256_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": "/workspace/scratch/b22cdf937b08/primary-b18/kim2021.xml",
+        "sha256": "a9d00bd7338d71683d03f4273eb4d83579afda8fad645d3fc46d1841238a2a3a",
+        "bytes": 109688,
+        "sha256_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": "/workspace/scratch/b22cdf937b08/primary-b18/kim2021-supp-1.pdf",
+        "sha256": "bfd1127e2278f60d53a45844758f2beb11845e97fa9aa299c90c0a3713d6f1a3",
+        "bytes": 2783270,
+        "sha256_matches": true,
+        "bytes_match": true
+      }
+    ],
+    "fixed_question_register_status_counts": {
+      "確認待ち": 3,
+      "回答あり": 12,
+      "限定的回答": 50,
+      "未着手": 85
+    },
+    "fixed_species_count": 241,
+    "fixed_genus_count": 12,
+    "fixed_taxon_id_range": [
+      "T0001",
+      "T0241"
+    ],
+    "formal_B18_question_ids": [
+      "Q30-01",
+      "Q30-02",
+      "Q30-03",
+      "Q30-04",
+      "Q30-05"
+    ],
+    "all_formal_questions_compared_with_outline": true,
+    "current_Q_states": "調査中3、限定的回答2。5問を全面解決とはしない。"
+  },
+  "preserved_unresolved": "未取得の2019補足・動画、独立装置数、2015圧力/色の対応、2019図寸法/本文23%の対応、全環境・知覚・製品としての性能、全書横断の未探索を維持する。",
+  "not_performed": "生データ全再解析、機器製作、全動画視聴、人間の学術査読。参照元B03/B04/B05/B06/B08の全主張を再レビューした記録ではない。",
+  "author_materials_untouched": "固定初稿と現行本文・台帳は未編集。新規レビュー4ファイルのみ保存。",
+  "structural_check": {
+    "checked_at_utc": "2026-11-21T16:47:48.920502+00:00",
+    "summary": {
+      "errors": 0,
+      "warnings": 79,
+      "information": 5,
+      "json_files": 401,
+      "outline_questions": 150,
+      "record_definitions": 1214,
+      "taxon_index_records": 241,
+      "reference_occurrences": 6972,
+      "archive_reference_occurrences": 59,
+      "relative_links": 636
+    },
+    "B18_issues": 0,
+    "limits": "対象とした機械検査で阻害エラーがないこと。研究完了・科学的正しさ・外部URL到達を意味しません。"
+  }
+}

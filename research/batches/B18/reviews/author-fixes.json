@@ -1,0 +1,50 @@
+{
+  "author": "root",
+  "date": "2026-11-22",
+  "reviewer": "B12担当AI",
+  "findings": [
+    {
+      "review_id": "R-B18-B12-001",
+      "severity": "minor",
+      "targets": [
+        "C-B18-021"
+      ],
+      "fix": "主論文の根拠頁をp.6からp.4 Performance of ATACSに修正。補足参照と科学内容は維持。",
+      "files": [
+        "claims.json",
+        "03-claims.md"
+      ],
+      "recheck": "別担当へ依頼"
+    },
+    {
+      "review_id": "R-B18-B12-002",
+      "severity": "minor",
+      "targets": [
+        "F-CH30-02"
+      ],
+      "fix": "科学例に原著S-B05-005/003・S-B18-001/006/007と重要C002/003/008/019を対応。編集資料だけの出典を解消。",
+      "files": [
+        "figure-designs.json",
+        "07-figures.md"
+      ],
+      "recheck": "別担当へ依頼"
+    },
+    {
+      "review_id": "R-B18-B12-003",
+      "severity": "minor",
+      "targets": [
+        "C-B18-005"
+      ],
+      "fix": "Bennett単著を示す表記に修正。",
+      "files": [
+        "claims.json",
+        "03-claims.md"
+      ],
+      "recheck": "別担当へ依頼"
+    }
+  ],
+  "frozen_files_modified": false,
+  "past_reviews_modified": false,
+  "recheck_result": "3件とも別担当が解消確認。重要主張の内容・条件・制限・出典は維持。",
+  "submission_base_commit": "68d5c8a4a9c018b67494f95248b9ae1a684bde4b"
+}

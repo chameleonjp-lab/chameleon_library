@@ -1,0 +1,583 @@
+{
+  "reviewer": "別作業担当AI / B12担当 /root/b09_regions",
+  "review_type": "独立AI資料照合。人間の学術査読ではない。",
+  "reviewed_at_utc": "2026-11-21T16:47:43.735083+00:00",
+  "subject": "B18 v0.1-initial",
+  "manifest_path": "drafts/v0.1-manifest.json",
+  "manifest_sha256": "d501f5964923e834f03e6eb1f17a4ee2c959f02ac993a1860b54d155cce27f63",
+  "frozen_file_count": 24,
+  "full_important_claim_coverage": "27/27",
+  "method": "固定初稿の全重要主張について、原PDF・XMLの該当本文、数値表・重要図の画像、公式または著者公開Web資料を独立に照合した。通常のWeb調査でありDeep Researchを使用した記録ではない。原資料はrepo外の既取得ファイルも使用し、Web再取得に失敗した場合を区別した。",
+  "hash_spec": {
+    "excluded_top_level_fields": [
+      "date_checked",
+      "review_status",
+      "independent_review",
+      "source_recheck",
+      "recheck"
+    ],
+    "serialization": "json.dumps(record_without_exclusions, ensure_ascii=False, sort_keys=True); default separators; UTF-8; no final newline"
+  },
+  "counts": {
+    "important_claims": 27,
+    "reviewed": 27,
+    "scientific_content_supported_with_limits": 27,
+    "supported_without_reference_fix": 25,
+    "minor_reference_fix_recommended": 2
+  },
+  "records": [
+    {
+      "claim_id": "C-B18-001",
+      "importance": "重要",
+      "frozen_record_sha256": "9cc17276d9ff2846a84f6a21b7be8700816a48893295e99cb72fb7cb2e4274b4",
+      "scientific_content_sha256": "2a09bc9d9380a908b93173d0c52fd15bd38f501374cc9d199d86717ddaf36529",
+      "source_ids": [
+        "S-B03-006"
+      ],
+      "independent_checked_locations": "S-B03-006 PDF pp.3,5–6; Methods, Tables 1–2, pattern Results, Discussion",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "C. dilepisに対する試験背景の結果と約21分という制限を確認。一部の色・明るさへの対応と、試した模様で支持が得られなかった結果を分け、全種へ広げていない。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-002",
+      "importance": "重要",
+      "frozen_record_sha256": "1c4cee2cb75ff01d51bdf77a7ceb3b87de29fefc845bace8b480784ae9a1f6ff",
+      "scientific_content_sha256": "8cbf82e5f5a13bf796079cafb622e4d894b64c8b75fa5dfcdd0ba9061aab846b",
+      "source_ids": [
+        "S-B05-005"
+      ],
+      "independent_checked_locations": "S-B05-005 PDF pp.1–2; viscosity paragraph, Fig.1 caption",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "転がる球からの粘度推定0.4±0.1 Pa sと別文献の人唾液約10^-3 Pa sの比である。直接同条件比較でも力の比でもない。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-003",
+      "importance": "重要",
+      "frozen_record_sha256": "e357608371b94568cc4b6cc59ec32071ae86f7abfe3ea996c4b1f1c7869e862a",
+      "scientific_content_sha256": "5af3aa1ba3b4d699ae766d2ec6092bacff6985a1908c21de4e045b28ba977f49",
+      "source_ids": [
+        "S-B05-003"
+      ],
+      "independent_checked_locations": "S-B05-003 PDF p.2 Results/Discussion, p.5 Methods",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "最大値の分母は頭胴長で、距離は下顎先端から舌先まで。最大値、個体ごとの試行、解剖学的長さ、全種平均を入れ替えていない。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-004",
+      "importance": "重要",
+      "frozen_record_sha256": "55a10fac59c41709e12c21d2907fec04f5feb06b51f0b69faeae4e8891764874",
+      "scientific_content_sha256": "28ae5a4e1dca22ef4cf0d1b0630ccdf981ccfbf993d11d8fd811eb74c18db117",
+      "source_ids": [
+        "S-B04-021"
+      ],
+      "independent_checked_locations": "S-B04-021 PDF p.1, pp.5–6 Discussion",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "蛍光の観察と視覚・行動機能を分ける。原著自身が視覚モデルと行動試験を今後の課題としており、自然での利用を実証済みとしない限定は妥当。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-005",
+      "importance": "重要",
+      "frozen_record_sha256": "79829a8a62a69533f36820f985c53aad29cfaf2fe6b6d8220e24f39eb8a6ec02",
+      "scientific_content_sha256": "559c5b36cd563f20b6ef7201641af2eaf49d8f5d8b1f1f9cfb7a9a9cfa4ece16",
+      "source_ids": [
+        "S-B06-011"
+      ],
+      "independent_checked_locations": "S-B06-011 PDF p.1著者、pp.2–4 Methods/Tables 1–2",
+      "verdict": "内容は現在の限定範囲で支持・参照表記の軽微修正を推奨",
+      "finding_ids": [
+        "R-B18-B12-003"
+      ],
+      "assessment": "野外腹腔内の定時記録、温度勾配内で選んだ体温、加温・冷却中の立ち直り反応を失う限界は別測定。飼育推奨への変換を避ける内容は支持。単著のためet al.のみ修正を要する。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-006",
+      "importance": "重要",
+      "frozen_record_sha256": "238292bb26151b0af10b69142efc3bbd0ca3ba68a159f707814f99f7e4d42614",
+      "scientific_content_sha256": "30d30f765c01c478dfccd993e1a7403edff0d0022928392e21041a25899495cf",
+      "source_ids": [
+        "S-B08-005",
+        "S-B08-015"
+      ],
+      "independent_checked_locations": "S-B08-005 PDF pp.2–3/印刷pp.548–549; S-B08-015 XML Methods/Environmental impact, 補足PDF p.19 Fig.S13E–G",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "Ballenは4クラッチ178卵・81孵化・初期重量と外見判定。Shylo査読前v1は3母192卵、70日後群分け、160日目重量、190の判定表。補足図の画像とMethodsで時点・対象・判定方法の違いを照合した。再解析と補足を独立した新研究へ数えていない。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-007",
+      "importance": "重要",
+      "frozen_record_sha256": "56308a9032c10d2b501806067aa7227bd3d99e6d5435684c9ad8573452016413",
+      "scientific_content_sha256": "5a503ba96d73861b0a1bb50cbe644a489e25b150c231a6a02dc67e016ab78381",
+      "source_ids": [
+        "S-B18-001"
+      ],
+      "independent_checked_locations": "S-B18-001 PDF pp.2–3, Figs 2–4本文・画像",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "1.55 gは先端、対象約16 g、0.70 m時系列の接触0.075秒・回収0.550秒を確認。材質試験0.72 mと分け、実演1系列を平均にしていない。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-008",
+      "importance": "重要",
+      "frozen_record_sha256": "95e77949549f895e7bad609493f880d43a2154ea5a87460d4358a267450eb057",
+      "scientific_content_sha256": "7f6b30c432b40c1854d03469d16164f272f331c1fd1efd9cefc5995b6341a708",
+      "source_ids": [
+        "S-B18-001"
+      ],
+      "independent_checked_locations": "S-B18-001 PDF pp.3–4; Fig.5全13行画像; data/suction-trials.json",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "13条件の各5または10試行を照合し115試行を再加算。穴あき5/10、凸半径16 mm 0/5、19 mm 10/10を確認。判定は付着保持であり、115独立製作物ではなく条件別の反復。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-009",
+      "importance": "重要",
+      "frozen_record_sha256": "d1f6cc3eb5241d228b149e6da725b83d1d0adf0de8c22f66dcfc20375bf0aadd",
+      "scientific_content_sha256": "15e0dc759da00cf2b132494c2ba5af808f96c0065f672ebd0ae4d5acb8bad2d9",
+      "source_ids": [
+        "S-B18-001"
+      ],
+      "independent_checked_locations": "S-B18-001 PDF p.2 §1.1–1.2, p.4 Conclusion",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "受動的な先端と、サーボ・弾性帯を使う装置全体を分ける。10 mは今後の課題。吸着と粘着を一つの実証機序に単純化していない。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-010",
+      "importance": "重要",
+      "frozen_record_sha256": "9a3edee19867d23b47f5b2a2e3783b1bf24a643ff1ebaba7583a813f66ac2863",
+      "scientific_content_sha256": "bb138b73457b1be199ee3106a0ab4cb029b2184dced49ceb36f4adf839e9383c",
+      "source_ids": [
+        "S-B18-002"
+      ],
+      "independent_checked_locations": "S-B18-002 PDF pp.6–9 Fig.6a/Methods; pp.6–8画像",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "圧力センサー、回路、P3HTの電気による色変化のつながりを確認。生体の結晶機構や臨床研究の結果へ変換していない。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-011",
+      "importance": "重要",
+      "frozen_record_sha256": "96d304c833f2b72e34149f2eabb1add7c42ec9e8ef44639f75036eff6a81e03e",
+      "scientific_content_sha256": "2ca03794e2907a3f0f10bbf7b44769bf2a7e478cac0c377c8f386adab0722a0c",
+      "source_ids": [
+        "S-B18-002"
+      ],
+      "independent_checked_locations": "S-B18-002 PDF p.7本文/Fig.6e–f画像",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "200 kPaで7秒、10 kPaで37秒は圧力を保持して色が飽和する例。部品の電圧切替時間や全条件の上限、装置の独立数とは分けられている。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-012",
+      "importance": "重要",
+      "frozen_record_sha256": "7828e9879942a975b3a7423460721d4cf2755d948d97ff2b513545523df36aef",
+      "scientific_content_sha256": "104b3b65531be292d117fae874cda0b6aa9f2570de3034754de5d56d6c9b2803",
+      "source_ids": [
+        "S-B18-002"
+      ],
+      "independent_checked_locations": "S-B18-002 PDF p.6 Fig.6b説明, p.7本文, p.8 Fig.7画像・説明",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "加圧時の550 nm中性吸収増加の説明と、暗赤から青灰・淡青への説明を別々に確認。本文内の対応差を未解決にし、配線・条件差を推測で解消していない。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-013",
+      "importance": "重要",
+      "frozen_record_sha256": "637af40f61acb9ca3eace771213acb2e36db7834785ce22df783f82abb65d5e9",
+      "scientific_content_sha256": "d5d5c9b715249e363f5d79e4d04fb42b33976d2d635a0fcbfc900ce09bc8aea6",
+      "source_ids": [
+        "S-B18-002",
+        "S-B18-003"
+      ],
+      "independent_checked_locations": "S-B18-002 PDF p.6 Fig.6c; S-B18-003 PDF pp.1–3, Fig.S2説明",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "追加電圧なし6時間の色保持と、圧力センサー300回超の反復は異なる部品・測定。全システム無消費電力、300独立装置という主張を避ける。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-014",
+      "importance": "重要",
+      "frozen_record_sha256": "f59dbd20d334ae1604010c5d6cac63e72174caa27f81d45b16d695b211c48588",
+      "scientific_content_sha256": "552c98904e685ab2a2f4bc923dd608eff2a0f55f1ec62239218acc97ac148c24",
+      "source_ids": [
+        "S-B18-004"
+      ],
+      "independent_checked_locations": "S-B18-004 PDF pp.2–4/印刷pp.9919–9921, Fig.1, Methods",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "反応性ゲルに光学粒子を含め、支持ゲル内で区画を分ける構造と計算・製作試験を確認。生体の神経制御を再現した証拠にはしない。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-015",
+      "importance": "重要",
+      "frozen_record_sha256": "42f2549869b09f44202e1b70ed44a553e6b3173e8595d9bfdea92e1d9761432f",
+      "scientific_content_sha256": "184c613b47ddfa97f86b9e136855d151e246ea01007ae6d84c009044016caa3c",
+      "source_ids": [
+        "S-B18-004"
+      ],
+      "independent_checked_locations": "S-B18-004 PDF p.5/印刷p.9922本文, PDF p.3/印刷p.9920 Fig.2i画像",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "シャーレ2枚で面内変形のみという条件を確認。図中30.48→25.23 mmと33.61→33.89 mmを独立読取・再計算。初期寸法分母で約17.22%減/0.83%増となり、本文23%との関係は未解決を維持。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-016",
+      "importance": "重要",
+      "frozen_record_sha256": "014a93878f930f93df19cb570ee4ddbf87c38131e6711a9141569227b78c3d1c",
+      "scientific_content_sha256": "961a90d8f2a848c1038099f71fb6b0c9cb5da9b882b7fddfe2c5291467fddb6b",
+      "source_ids": [
+        "S-B18-004"
+      ],
+      "independent_checked_locations": "S-B18-004 PDF pp.6–8/印刷pp.9923–9925, Fig.5画像・Methods",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "魚形・葉形の日光10分、6周期、誤差棒の3独立試験を分離。6–7月午後1–3時という試験条件を確認し、知覚上の隠蔽効果や長期製品耐久へ外挿していない。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-017",
+      "importance": "重要",
+      "frozen_record_sha256": "dbddb088d98c046c03023392bb0b144967bd390ffaf356356c64d0c5c46be5e3",
+      "scientific_content_sha256": "fcb2eed9023f57ebd5e91fff0d80308aabcf1e808c5da2c911382fb28a34ff10",
+      "source_ids": [
+        "S-B18-006"
+      ],
+      "independent_checked_locations": "S-B18-006 PDF pp.2–4 Results/Figs 1–2, p.9 Methods",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "熱に応じる液晶と銀細線ヒーターの層構造を確認。加熱制御による試作品の仕組みとして限定されている。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-018",
+      "importance": "重要",
+      "frozen_record_sha256": "6a9791bec626237cf2479eb3ddc792c1946f52f327201a6a59164e15cd6b2c69",
+      "scientific_content_sha256": "bf81d75fd9afa82e951853345e289a3e00b7190c66ba9862cc285776bf8ebc66",
+      "source_ids": [
+        "S-B18-006",
+        "S-B18-007"
+      ],
+      "independent_checked_locations": "S-B18-006 PDF pp.7–9 Fig.4/Discussion末段; S-B18-007 PDF pp.43–44 Fig.29–30説明",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "最終走行実演は色対応。適切な模様認識法がないため追加模様ヒーターを最終実演から除くDiscussionを確認。別の模様実演と将来の自動認識を区別している。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-019",
+      "importance": "重要",
+      "frozen_record_sha256": "7f58628768b6ef33ba5da240d3315a653afa33c0ec91428bb2e3a866519df491",
+      "scientific_content_sha256": "2b96895c4507487ea134f1c5d8052824b001a75ce92581a9be07029729c5e998",
+      "source_ids": [
+        "S-B18-006",
+        "S-B18-007"
+      ],
+      "independent_checked_locations": "S-B18-006 PDF p.4 Performance of ATACS; S-B18-007 PDF pp.9–10 Note 2/Fig.5説明",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "能動制御RGB 0.44/0.45/0.46秒と定電圧3.04/3.44/3.52秒は特性時間。定常到達までには別の過程があり、画像認識・全身動作の時間ではない。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-020",
+      "importance": "重要",
+      "frozen_record_sha256": "17dddbea477e4e8ae45f2f6854bdb66a520072fb3f7980cc8a968ef4c87f58c2",
+      "scientific_content_sha256": "f7019f2e7d684cf2c5247445e98464ab91d081ba7e4b0b9fe68261317ad1bf28",
+      "source_ids": [
+        "S-B18-006",
+        "S-B18-007"
+      ],
+      "independent_checked_locations": "S-B18-006 PDF p.6 Fig.3f本文, p.9 Characterizations; S-B18-007 PDF pp.34–36 Note 6/Fig.24説明",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "色ヒストグラム・空間周波数解析とS字の画像上面積差という測定内容を確認。人・捕食者による実際の発見率や生存率の直接測定ではない。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-021",
+      "importance": "重要",
+      "frozen_record_sha256": "0609ea35c5383622bec72eeb9f2f84a9eee7d974e503d5d3abcf9973699638dc",
+      "scientific_content_sha256": "1967eb791165c0cb785fe5cfe2e7f49f2e2be63152f9c0eef79907e6a6d7c2b6",
+      "source_ids": [
+        "S-B18-006",
+        "S-B18-007"
+      ],
+      "independent_checked_locations": "S-B18-006 PDF p.4本文・画像; S-B18-007 PDF pp.15–17 Note 3/Figs 9・11説明",
+      "verdict": "内容は現在の限定範囲で支持・参照表記の軽微修正を推奨",
+      "finding_ids": [
+        "R-B18-B12-001"
+      ],
+      "assessment": "加熱のみ、周囲25.5°C超の色域制限、−20°Cでの温度むらは支持される。主論文の指定はp.6でなくp.4へ修正が必要。液晶試作品の条件に限定している。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-022",
+      "importance": "重要",
+      "frozen_record_sha256": "2d841884ddcabf734c4a7df2113a793f76a2967a2a086d7da058c8849fc38b2d",
+      "scientific_content_sha256": "a1800a8cab431b2c7285b6138ff5fb4ec6dc4d972523c0b052e356d09303eff0",
+      "source_ids": [
+        "S-B18-006"
+      ],
+      "independent_checked_locations": "S-B18-006 PDF p.4電力・電池容量の段落",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "20°C、青の19.4 mW/cm²、100 cm²、2500 mAh・1.2 Vからの約92分は計算例。走行や認識も含む実測継続時間とは扱っていない。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-023",
+      "importance": "重要",
+      "frozen_record_sha256": "9cb8a60bdb22d3bd968aeea43672319a96366369c8bf7265c1866c6924f4eef5",
+      "scientific_content_sha256": "cdfcc7bd0f233bc54e4e1826a362ddbe942e642a889f304752bee2a1bda2b036",
+      "source_ids": [
+        "S-B18-001",
+        "S-B18-002",
+        "S-B18-004",
+        "S-B18-006"
+      ],
+      "independent_checked_locations": "S-B18-001/002/004/006のResults/Discussion/Conclusion; study-comparisons.json",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "4件それぞれで実験した材料・部品・統合試作と将来用途を区別。研究4件は独立製作物4機という意味ではなく、市場全体の不存在も主張していない。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-024",
+      "importance": "重要",
+      "frozen_record_sha256": "806f1fcb25b1694f2fdd08a1b15752e76480a772730d8cea37e2436fa6850166",
+      "scientific_content_sha256": "8022a1b7b4b682e110fe67b8aa905015297e8d1e15a3c4da0b10d7d02906072f",
+      "source_ids": [
+        "S-B18-008"
+      ],
+      "independent_checked_locations": "固定入力docs/research/01-book-outline.md CH30; 02-research-batches.md B18",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "創作における観察・誇張・独自設定の区分は明示的な編集提案であり、実験結果や特定文化の信念として提示していない。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-025",
+      "importance": "重要",
+      "frozen_record_sha256": "350042a5374e6d305323bbee4c0aae9e7a9abe03202b9f81fc9164876f64059a",
+      "scientific_content_sha256": "b5aacbcc0239c060dad5f02bab90c8c8197935570ee8eb3e3b2b24c11666854d",
+      "source_ids": [
+        "S-B18-008"
+      ],
+      "independent_checked_locations": "固定入力00-research-plan.md/progress.json; B00/species-index.json",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "仮の情報締切2026-11-20、241件・12属の固定台帳を確認。将来の分類候補と現在採用版を区別し、永続的な世界の種数としていない。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-026",
+      "importance": "重要",
+      "frozen_record_sha256": "19ab068a8d812d1a1fd1ce9b2576925b47f48a46569df635f506f4a1594016ee",
+      "scientific_content_sha256": "bfe8fe42c2c54a050a1df3a536ace0e9ab604d0b34aa5d1ab65fe88312962fa2",
+      "source_ids": [
+        "S-B18-008"
+      ],
+      "independent_checked_locations": "固定入力00-research-plan.md; 02-research-batches.md B19; 03-evidence-templates.md",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "資料から主張・質問・対象・段落・再確認へ影響を追い、固定記録を残す編集手順として妥当。全章の科学的確認済みという宣言にはしていない。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    },
+    {
+      "claim_id": "C-B18-027",
+      "importance": "重要",
+      "frozen_record_sha256": "e5ce6977f4a83d2529ca2b40aa67f19693cc8a23a227ac195900450de08255c6",
+      "scientific_content_sha256": "21fee17c8cd4db2327e701bcbc7c2bf7a764d65e8e812768ad9960a6b250aa0f",
+      "source_ids": [
+        "S-B18-008"
+      ],
+      "independent_checked_locations": "固定入力b5e7f3 docs/research/question-register.json/progress.json",
+      "verdict": "現在の限定範囲で支持",
+      "finding_ids": [],
+      "assessment": "正式150問のmain_statusを再集計し回答あり12、限定的回答50、確認待ち3、未着手85を確認。65を科学的完成数にしない時点付き記述である。",
+      "scope_tests": {
+        "original_source_scope_checked": true,
+        "number_unit_denominator_checked": "該当値・単位を確認。数値のない編集提案は該当なし。",
+        "observation_inference_plan_distinguished": true,
+        "generalization_limit_checked": true
+      },
+      "untested": "全原データの再解析、未取得の補足・動画、機器の再製作、専門家による学術査読は行っていない。"
+    }
+  ]
+}
