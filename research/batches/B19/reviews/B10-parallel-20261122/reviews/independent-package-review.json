@@ -1,0 +1,75 @@
+{
+  "reviewer": "/root/b07_research（B07/B11/B14担当AI）",
+  "reviewed_at_utc": "2026-11-21T18:19:58.102450+00:00",
+  "review_kind": "監査ZIPの梱包と別版との比較説明の独立確認",
+  "human_peer_review": false,
+  "deep_research_used": false,
+  "independence_scope": "梱包・比較の作成者はrootで、この担当は作成していない。B10前半の既存科学レビューと同じ担当AIであり、この梱包確認を新しい独立した科学研究・科学レビューとして加算しない。",
+  "review_target": {
+    "root_relative": "research/batches/B19/reviews/B10-parallel-20261122",
+    "snapshot": "drafts/v0.1-initial.json",
+    "snapshot_sha256": "979c3031352b202875bcdb38bb67e7518e955be6e3b7085337c9d517d49ad4fb",
+    "zip_sha256": "0ff297f9d36b2c0bda603b14ffb8f17c3fc2053c3139ef8bc714aeb687cc0dea",
+    "author_final_file_list_sha256": "3140baf69d56bd6c54a291db0cc999ab83f5a8516b452f05915a43dd2e7db10f",
+    "original_B10_initial_sha256": "c822667d584ab1181cf60ffd24cdcb18a642736f1a6331754eadf20cb95b8a9c",
+    "main_base": "302260adbc433c4a853d3c30e30006c76fc6095c",
+    "external_comparison_head": "6ee3489e7d908dc5096f863fb1aea51bf91a1ef6"
+  },
+  "authority_scope": "検査記録だけをreviewsに追加。梱包作者の本文・対応表・ZIP・固定稿、元B10の本文・レビュー、外部PR37を編集していない。commit・push・PR操作は行わない。",
+  "decision": "監査束の保存と比較説明を、明記された制限内で支持する。修正要求なし。",
+  "findings": [],
+  "findings_count": 0,
+  "summary": {
+    "checks_passed": 34,
+    "checks_failed": 0,
+    "zip_files": 100,
+    "uncompressed_bytes": 2623911,
+    "compressed_bytes": 557617,
+    "original_frozen_files_preserved": 37,
+    "original_review_files_preserved": 24,
+    "readable_copies_checked": 2,
+    "source_catalogue_rows_checked": 37,
+    "counterpart_rows_checked": 37,
+    "matched_sources_by_doi_or_title": 20,
+    "same_number_same_publication": 1,
+    "canonical_record_increase": {
+      "S": 0,
+      "C": 0,
+      "L": 0,
+      "U": 0
+    }
+  },
+  "positive_decisions": [
+    "元IDはZIP内部の版に結びつけ、外部PR37の同番号へ自動的に合流させていない。",
+    "現行台帳の定義数と全ID集合は監査フォルダを含めても変わらず、本文字数も加算していない。",
+    "原著の数値対応を未解決のまま示し、比較対象の全科学主張を独立確認したとは書いていない。",
+    "資料が対応しないことを研究の不存在とせず、取得範囲・版・独立性の再確認が必要な候補として残している。"
+  ],
+  "limits": [
+    "20件は資料対応の件数で、20の独立した実験・データという意味ではない。",
+    "別PRの比較は指定headに固定。最新head・現在のPR状態を判定していない。",
+    "原記載24種、最新世界保全評価30種など、保存版の科学的な不足は解消していない。",
+    "出版社ページの今回の再取得は403。比較に必要な原著箇所は既取得XMLから確認し、取得範囲を拡張したと偽っていない。"
+  ],
+  "checks_file": "independent-package-checks.json",
+  "handoff": "固定したZIP・科学初稿・既存レビューを保持したまま、作成者は現行の梱包工程表示とこの独立確認への参照を更新できる。このレビュー自体を変更せず、さらに修正が生じた場合は別の再確認記録を作る。",
+  "post_creation_validation": {
+    "command": "python scripts/validate_research.py --output /workspace/scratch/b22cdf937b08/b10-audit-independent-final.json",
+    "checked_at_utc": "2026-11-21T18:20:18.841675+00:00",
+    "exit_code": 0,
+    "summary": {
+      "errors": 0,
+      "warnings": 79,
+      "information": 5,
+      "json_files": 862,
+      "outline_questions": 150,
+      "record_definitions": 2311,
+      "taxon_index_records": 241,
+      "reference_occurrences": 14264,
+      "archive_reference_occurrences": 92,
+      "relative_links": 1354
+    },
+    "audit_folder_issues": [],
+    "raw_output_sha256": "c513878ee146b7506a95a12b4428b624bcd254f8d9cbf4c72dcedf647acf64b2"
+  }
+}
