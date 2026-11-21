@@ -1,0 +1,180 @@
+{
+  "reviewer": "/root/b16_trade",
+  "scope": "C033〜043全11重要C",
+  "frozen_manifest_sha256": "aec4882f3ec0e0810227955834b17929b12b9f66b21e8814f82a77e9b56371c0",
+  "records": [
+    {
+      "claim_id": "C-B09-033",
+      "important": true,
+      "question_id": "Q18-03",
+      "verdict": "支持",
+      "source_ids": [
+        "S-B09-019"
+      ],
+      "location_checked": "印刷p.99 Methods、Introduction末尾",
+      "confirmed": "1994-11〜1995-10が201 mm、1995-11〜1996-10が917 mm。調査は各年9〜11月。非実験比較であることを著者が明記。",
+      "limits_or_action": "雨量・餌の因果効果を確定しないという限界は適切。図案だけR02で期間を明確化する。",
+      "frozen_claim_sha256": "9b346f768fd5e442c4b81aaf4973936180799768842f0ae417339faaad7767e7",
+      "finding_ids": [],
+      "checked_at_utc": "2026-11-21T17:22:48.420190+00:00"
+    },
+    {
+      "claim_id": "C-B09-034",
+      "important": true,
+      "question_id": "Q18-03",
+      "verdict": "支持",
+      "source_ids": [
+        "S-B09-019"
+      ],
+      "location_checked": "印刷p.100 Results / Fig.2、PDF3枚目画像",
+      "confirmed": "65巣/53巣、1995-09-25〜11-07、1996-09-19〜10-28と一致。平均日の年差は原著の検定。",
+      "limits_or_action": "巣数を全個体数としない。別地域の繁殖暦へ広げない。",
+      "frozen_claim_sha256": "55c2fb6db5ca5e4c70285bcc5453244970f473109d5b7470379ae778a8c5b6e2",
+      "finding_ids": [],
+      "checked_at_utc": "2026-11-21T17:22:48.420190+00:00"
+    },
+    {
+      "claim_id": "C-B09-035",
+      "important": true,
+      "question_id": "Q18-03",
+      "verdict": "支持",
+      "source_ids": [
+        "S-B09-019"
+      ],
+      "location_checked": "印刷p.102 Mortality of nesting females、PDF5枚目画像",
+      "confirmed": "1995は抱卵雌84中14死亡、内訳は猫1・車2・外傷なし11。1996は50中2で車1・蛇1。",
+      "limits_or_action": "11例の死因は著者の仮定であり病理診断ではない。発見死亡を見逃し補正済み生存率としない。",
+      "frozen_claim_sha256": "b7eb78642e086fd2a207a946e8ca21bff21e987bfe91c3abbbce4c309c7675dc",
+      "finding_ids": [],
+      "checked_at_utc": "2026-11-21T17:22:48.420190+00:00"
+    },
+    {
+      "claim_id": "C-B09-036",
+      "important": true,
+      "question_id": "Q18-03",
+      "verdict": "支持",
+      "source_ids": [
+        "S-B09-019"
+      ],
+      "location_checked": "印刷p.100 Methods、p.101 Table1、p.102 Table2、PDF3〜5枚目画像",
+      "confirmed": "卵数の29/25クラッチは19+5+5、24+1と方法記載にも対応。Table2の卵寸法/質量19/35とは測定対象が違う。ACM式の向き、トンネルn23/53、BMA SD59.8等を画像で再確認。",
+      "limits_or_action": "原著内部の値を想定で直さずU019に残す判断を支持。表のn/自由度から正しい値を決められない。",
+      "frozen_claim_sha256": "86e9b2fce298479df71907decb60d27b499d41c455b1914b44f15c58cbc53be1",
+      "finding_ids": [],
+      "checked_at_utc": "2026-11-21T17:22:48.420190+00:00"
+    },
+    {
+      "claim_id": "C-B09-037",
+      "important": true,
+      "question_id": "Q18-03",
+      "verdict": "支持",
+      "source_ids": [
+        "S-B09-020"
+      ],
+      "location_checked": "XML/PMC Methods Study site、Results第1〜2段落、Fig.2説明、Discussion",
+      "confirmed": "月2夜、1081個体・1549観察、年齢別1289/231/27を確認。単純和1547で差2。Methods2009-05〜2021-06と図/Discussion2009〜2020の差を保持。",
+      "limits_or_action": "2件を欠測や除外と断定していない。CSV未取得のため個体ID単位では未確認。",
+      "frozen_claim_sha256": "341de7ae27162955e5f6af4c9ff9bf4a752b5eed0bff8e76414a4ca34de3e293",
+      "finding_ids": [],
+      "checked_at_utc": "2026-11-21T17:22:48.420190+00:00"
+    },
+    {
+      "claim_id": "C-B09-038",
+      "important": true,
+      "question_id": "Q18-03",
+      "verdict": "支持",
+      "source_ids": [
+        "S-B09-020"
+      ],
+      "location_checked": "XML/PMC Methods Age classification、Results",
+      "confirmed": "幼体として捕獲した713個体、うち9個体の1〜2歳での再捕。残りは日付・SVL・尾長・体重・頭長・性を使う分類計算。5分割交差検証と反復更新は方法に記される。",
+      "limits_or_action": "713個体の孵化日を直接観察した意味にしない。分類誤りの生存推定への影響を再解析していない点を保持。",
+      "frozen_claim_sha256": "27a0fc11f17a2b637498ca9aeb02f5bfb7d76c38e440fff3c2c1adc94a4e6f52",
+      "finding_ids": [],
+      "checked_at_utc": "2026-11-21T17:22:48.420190+00:00"
+    },
+    {
+      "claim_id": "C-B09-039",
+      "important": true,
+      "question_id": "Q18-03",
+      "verdict": "軽微修正",
+      "source_ids": [
+        "S-B09-020"
+      ],
+      "location_checked": "XML/PMC Methods Survival and population estimate、Results、Discussion冒頭、Fig.3説明",
+      "confirmed": "0.19%（奇数年0.07%・偶数年0.3%）はモデル推定。月内閉鎖/月間開放、捕獲確率や移出入のパラメータを含む。Discussionは1000 hatchlingsから2回目の繁殖期へ残る意味を明記。",
+      "limits_or_action": "値は一致するが、起点を「孵化時から」とC039/reportへ追記するR01。最初の繁殖期に達した個体を分母にしない。",
+      "frozen_claim_sha256": "ca40666a9ccc02fd37e528870128a4b1d921364c39c4b7b0dd322dae1bebedf2",
+      "finding_ids": [
+        "B09-SEASON-R01"
+      ],
+      "checked_at_utc": "2026-11-21T17:22:48.420190+00:00"
+    },
+    {
+      "claim_id": "C-B09-040",
+      "important": true,
+      "question_id": "Q18-03",
+      "verdict": "支持",
+      "source_ids": [
+        "S-B09-020"
+      ],
+      "location_checked": "XML/PMC Results Fig.4前後・Fig.5直前、Discussionの冬の観察率",
+      "confirmed": "著者は冬の推定個体数の急減を、遭遇確率が低いことによる図上のartifactと説明する。",
+      "limits_or_action": "冬に未発見の個体をすべて死亡としない説明は支持。活動・隠れ場所・密度の区別を維持。",
+      "frozen_claim_sha256": "56c9546ce2929eb29289c3bf68cd8bfb2a2fc50b676cdc40d70e874d71ddbff9",
+      "finding_ids": [],
+      "checked_at_utc": "2026-11-21T17:22:48.420190+00:00"
+    },
+    {
+      "claim_id": "C-B09-041",
+      "important": true,
+      "question_id": "Q18-03",
+      "verdict": "支持",
+      "source_ids": [
+        "S-B09-020"
+      ],
+      "location_checked": "XML/PMC Discussion冒頭と最終段落",
+      "confirmed": "奇偶出生年群の時間的分離を論じる一方、実際の混合は交配行動でも変わり、遺伝解析は将来課題と明記。",
+      "limits_or_action": "要旨の強い分離表現をそのまま遺伝的交流ゼロや新種成立へ広げない判断を支持。",
+      "frozen_claim_sha256": "ae8890b71995c2669a32826dec6269b534ca81dd6ccf2e79af6039591955588d",
+      "finding_ids": [],
+      "checked_at_utc": "2026-11-21T17:22:48.420190+00:00"
+    },
+    {
+      "claim_id": "C-B09-042",
+      "important": true,
+      "question_id": "Q18-03",
+      "verdict": "支持",
+      "source_ids": [
+        "S-B09-021"
+      ],
+      "location_checked": "Dryad公式ページ README / Description of the data and file structure",
+      "confirmed": "NAの理由は測定上の制約、後に導入された変数、同月再捕時の再測定回避の3種。2025-05-13版、3ファイル目録を確認。",
+      "limits_or_action": "CSVは独立クリックでも403。各行の欠測原因、ID、MARK出力を再解析したとはしない。目録とREADMEのCSV名の差も保持。",
+      "frozen_claim_sha256": "fcad85365e7b8469c251fe244e1957206e2430552a9cc2924e38b619bd994e7d",
+      "finding_ids": [],
+      "checked_at_utc": "2026-11-21T17:22:48.420190+00:00"
+    },
+    {
+      "claim_id": "C-B09-043",
+      "important": true,
+      "question_id": "Q18-03",
+      "verdict": "支持",
+      "source_ids": [
+        "S-B09-019",
+        "S-B09-020"
+      ],
+      "location_checked": "両原著のMethodsと今回の採用範囲",
+      "confirmed": "スペインの2年比較とネゲブの長期再捕は地域・期間・亜種名・方法が異なる。島や全乾燥/北縁地域を統一条件で比較したものではない。",
+      "limits_or_action": "調査範囲からの妥当な制限。固定T0104への名称対応は標本の再同定を意味しない。",
+      "frozen_claim_sha256": "435c45fd4117ff8cdfc186df8cbc659830e39977c1bb0b9eebeae288aae1a982",
+      "finding_ids": [],
+      "checked_at_utc": "2026-11-21T17:22:48.420190+00:00"
+    }
+  ],
+  "counts": {
+    "covered": 11,
+    "supported": 10,
+    "minor_clarification": 1
+  }
+}

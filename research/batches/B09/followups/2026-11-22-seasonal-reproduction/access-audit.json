@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-22",
+  "question_id": "Q18-03",
+  "status": "限定的回答",
+  "source_access": {
+    "S-B09-019": "本文pp.99–104、Methods/Results/Discussion、表1/2、図1〜4の照合。pp.100〜102は画像確認。",
+    "S-B09-020": "PMC/原文XML全文、Methods/Results/Discussion/Table1と図説明を読んだ。元解析を再実行していない。",
+    "S-B09-021": "目録・2025-05-13版表示・READMEのページ表示。CSV/ZIP/READMEファイルは未取得。"
+  },
+  "calculations": [
+    {
+      "expression": "1289+231+27",
+      "result": 1547,
+      "reported_total_observations": 1549,
+      "difference": 2,
+      "interpretation": "公開本文の報告数の単純加算。除外や欠測の2件を特定したものではない。"
+    }
+  ],
+  "cutoff": "2026-11-20",
+  "raw_materials_published": false,
+  "observed_original_names": [
+    "Chamaeleo chamaeleon",
+    "Chamaeleo chamaeleon musae"
+  ],
+  "accepted_species_id": "T0104",
+  "specimen_identity_confirmed": false,
+  "geographic_gaps": [
+    "島嶼の季節・繁殖の直接比較",
+    "アラビア・アジア",
+    "Sinai2013原著本文"
+  ]
+}

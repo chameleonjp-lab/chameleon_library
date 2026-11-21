@@ -1,0 +1,94 @@
+{
+  "reviewer": "/root/b16_trade",
+  "reviewed_at_utc": "2026-11-21T17:22:48.420190+00:00",
+  "sources": [
+    {
+      "source_id": "S-B09-019",
+      "url": "https://www.thebhs.org/publications/the-herpetological-journal/volume-12-number-3-july-2002/1683-02-reproduction-of-chamaeleo-chamaeleon-under-contrasting-environmental-conditions/file",
+      "identity": "Díaz-Paniagua, Cuadrado, Blázquez, Mateo; The Herpetological Journal 12:99–104 (2002)",
+      "read_scope": "原著本文pp.99–103、p.104文献・受理日。Methods/Results/Discussion、Table1/2、Fig1〜4説明。印刷pp.100〜102は原画像も独立閲覧。",
+      "file": "diaz2002.pdf",
+      "bytes": 1318225,
+      "sha256": "25be3ddf63250be93e5daae0f0ddc69eb24f50dc8ebfef99fe3478d51e3eda8b",
+      "web_reference": "turn658150502view0",
+      "limitations": "元データと正誤表は未取得。全参考文献を個別に再読したわけではない。"
+    },
+    {
+      "source_id": "S-B09-020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12188629/",
+      "identity": "Sagi & Bouskila; Ecology 106(6):e70144; DOI 10.1002/ecy.70144; 2025-06-25",
+      "read_scope": "XML front、Methods全節、Results全節、Discussion全節、Table1、Fig2〜5説明、PMC書誌と要旨。未提供の解析コードは実行しない。",
+      "file": "sagi2025xml.xml",
+      "bytes": 98148,
+      "sha256": "81af9990a96e9850a5012e991db4f57d1a3c177ea7187fe723c2cf47a187eaaf",
+      "web_reference": "turn813076631view1",
+      "limitations": "CSV/ZIP未取得。年齢分類やMARKの再計算、個票の完全性検査はしていない。図の誤差を画像から数値化していない。"
+    },
+    {
+      "source_id": "S-B09-021",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.v9s4mw758",
+      "identity": "同論文のDryad dataset DOI 10.5061/dryad.v9s4mw758; 2025-05-13版",
+      "read_scope": "公式公開ページの版、3ファイル目録、README表示、変数説明とNA理由。",
+      "web_reference": "turn813076631view0",
+      "independent_download_attempt": {
+        "url": "https://datadryad.org/downloads/file_stream/4066315",
+        "status": "403 Forbidden",
+        "web_reference": "turn658150502view1"
+      },
+      "limitations": "README表示は読めたがREADMEファイル自体は未取得。CSV/ZIPも取得・再解析していない。"
+    }
+  ],
+  "image_checks": [
+    {
+      "path": "/workspace/scratch/b22cdf937b08/primary-b09-season/diaz2002-page3.png",
+      "sha256": "4db18a59e41cf1cb903b72285bf4479ff1079b2f2cc8cc2a6c2a2193ad1f5024",
+      "read": true
+    },
+    {
+      "path": "/workspace/scratch/b22cdf937b08/primary-b09-season/diaz2002-page4.png",
+      "sha256": "86b48dc7a629369575a74f7e216ac4347d8807840a211c98053a1c20dfe25180",
+      "read": true
+    },
+    {
+      "path": "/workspace/scratch/b22cdf937b08/primary-b09-season/diaz2002-page5.png",
+      "sha256": "6d47d5181a04d9fb84c263b87c7abfba25f68cf38f2a282108ce4d2e102a2fca",
+      "read": true
+    }
+  ],
+  "independence": {
+    "documents": 3,
+    "new_regional_research_groups": 2,
+    "same_study_dataset": [
+      "S-B09-020",
+      "S-B09-021"
+    ],
+    "note": "追加2群はスペイン1995/96とネゲブの別地域調査。S019と同地旧論文の個体独立性は未確定。S020/021を2研究に分けていない。B17-S017のブドウ収穫調査は別の期間・亜種記載であることを台帳で確認したが、全研究の個体ID照合ではない。"
+  },
+  "taxon_mapping": {
+    "fixed_id": "T0104",
+    "accepted_name": "Chamaeleo chamaeleon",
+    "original_names": [
+      "Chamaeleo chamaeleon",
+      "Chamaeleo chamaeleon musae"
+    ],
+    "scope": "原著の亜種表記を保持した種単位の名称対応。原標本再同定なし。"
+  },
+  "calculations": [
+    {
+      "expression": "1289+231+27",
+      "result": 1547,
+      "reported_total": 1549,
+      "difference": 2,
+      "missing_rows_identified": false
+    },
+    {
+      "expression": "19+5+5 / 24+1",
+      "result": [
+        29,
+        25
+      ],
+      "interpretation": "S019 Methodsのクラッチ数の構成。表2の卵寸法等19/35とは別。"
+    }
+  ],
+  "raw_materials_published": false
+}
