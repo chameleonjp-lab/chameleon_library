@@ -1,0 +1,1883 @@
+{
+  "reviewer": "/root/b07_research（B07/B11/B14担当AI）",
+  "reviewed_at_utc": "2026-11-21T18:19:58.102450+00:00",
+  "review_kind": "監査ZIPの梱包と別版との比較説明の独立確認",
+  "human_peer_review": false,
+  "deep_research_used": false,
+  "independence_scope": "梱包・比較の作成者はrootで、この担当は作成していない。B10前半の既存科学レビューと同じ担当AIであり、この梱包確認を新しい独立した科学研究・科学レビューとして加算しない。",
+  "review_target": {
+    "root_relative": "research/batches/B19/reviews/B10-parallel-20261122",
+    "snapshot": "drafts/v0.1-initial.json",
+    "snapshot_sha256": "979c3031352b202875bcdb38bb67e7518e955be6e3b7085337c9d517d49ad4fb",
+    "zip_sha256": "0ff297f9d36b2c0bda603b14ffb8f17c3fc2053c3139ef8bc714aeb687cc0dea",
+    "author_final_file_list_sha256": "3140baf69d56bd6c54a291db0cc999ab83f5a8516b452f05915a43dd2e7db10f",
+    "original_B10_initial_sha256": "c822667d584ab1181cf60ffd24cdcb18a642736f1a6331754eadf20cb95b8a9c",
+    "main_base": "302260adbc433c4a853d3c30e30006c76fc6095c",
+    "external_comparison_head": "6ee3489e7d908dc5096f863fb1aea51bf91a1ef6"
+  },
+  "authority_scope": "検査記録だけをreviewsに追加。梱包作者の本文・対応表・ZIP・固定稿、元B10の本文・レビュー、外部PR37を編集していない。commit・push・PR操作は行わない。",
+  "checks": [
+    {
+      "check": "監査初稿のSHA256",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ZIPのSHA256",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "著者の最終100ファイル一覧SHA256",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "監査初稿の12埋込ファイルを保持",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ZIPの100ファイル・重複なし",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ZIPとmanifestと著者一覧のファイル集合",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ZIPのCRC検査",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ZIP全展開容量",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ZIPのパスが元B10の内側",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ZIPの100ファイル全bytes/SHAが三者一致",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "第三者原資料を含まないファイル形式・内容確認",
+      "passed": true,
+      "detail": {
+        "extensions": {
+          ".md": 33,
+          ".json": 67
+        },
+        "embedded_raw_signatures": [],
+        "method_limit": "自作ファイル一覧と原資料の置き場の区別、全UTF-8/JSON解析、原PDF/XML/画像の署名・埋込データの不在を確認。第三者の元PDF等は格納していない。"
+      }
+    },
+    {
+      "check": "元B10初稿manifestのSHA256",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "元B10固定37ファイルの全ハッシュ",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "元B10のレビュー24ファイルのバイト保護",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "全56Cの科学レビューと4指摘の再確認記録を保存",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "保存版のS/C/L/U/F/M/Q件数",
+      "passed": true,
+      "detail": {
+        "sources": 37,
+        "claims": 56,
+        "searches": 39,
+        "unresolved": 27,
+        "figures": 4,
+        "comparisons": 6,
+        "questions": 5
+      }
+    },
+    {
+      "check": "120対象票と5問の状態を保持",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "計測11票と生活史6票",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "選定30種12属",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "閲覧用資料目録37件の書誌と取得範囲",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "別headの37資料を全件再照合",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "資料対応20件・同番号同出版物1件",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "対応なしの別版17資料を消していない",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "比較の閲覧表37行がJSONと一致",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "外部PRの版と件数",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "120対150は票の作り方の違い",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "閲覧用2稿のハッシュと説明・リンクだけの変更",
+      "passed": true,
+      "detail": [
+        {
+          "copy": "research-report.md",
+          "byte_hashes_match": true,
+          "only_note_and_relative_link_changes": true,
+          "links_transformed": 5
+        },
+        {
+          "copy": "species-profiles.md",
+          "byte_hashes_match": true,
+          "only_note_and_relative_link_changes": true,
+          "links_transformed": 0
+        }
+      ]
+    },
+    {
+      "check": "現行台帳の全番号集合が監査束有無で不変",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "現行定義2311と全batch集計が不変",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "mainのS/C/L/Uへ追加0と明示",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "既存tracked原稿の変更なし・新規は監査フォルダ内",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "梱包作者の14ファイルをレビュー中未編集",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "通常のverify_bundle.pyの実行",
+      "passed": true,
+      "detail": {
+        "result": "pass",
+        "files": 100,
+        "zip_sha256": "0ff297f9d36b2c0bda603b14ffb8f17c3fc2053c3139ef8bc714aeb687cc0dea",
+        "method": "スクリプトを先に読み、通常のpython3で実行した。内容はファイルを読んで照合する処理のみ。"
+      }
+    },
+    {
+      "check": "比較で触れた原著XMLの識別",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "summary": {
+    "passed": 34,
+    "failed": 0
+  },
+  "zip_entries": [
+    {
+      "path": "research/batches/B10/00-scope-and-method.md",
+      "bytes": 1631,
+      "sha256": "1aa518ff3197d55120f4b0d4c2316acde74f78e32846dca2f40ca52760a3678e",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/01-selection.md",
+      "bytes": 5363,
+      "sha256": "c3cc2eb67e58a0f00217645c7c95d295ebc590a538839735d1d37fe1f2783e4e",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/02-species-profiles.md",
+      "bytes": 90760,
+      "sha256": "3b7689a7d5a69c0076c25227f8d91178befbce224be327c39618c6e02b999cb0",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/03-comparisons.md",
+      "bytes": 5916,
+      "sha256": "9a0875a734f7089e062a793e197821020b45db3e1eccf4488dafb0ef0bdbe8c7",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/04-questions.md",
+      "bytes": 6683,
+      "sha256": "008f70c4d6ccd54e00d5235d6a6dba1f05696ac97b7cbc9e6d6c5932392534f2",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/05-figures.md",
+      "bytes": 2095,
+      "sha256": "6491f4e662214dc21cb118dd38c0f0d397222e60af30bc84c79bb2219bb2a420",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/06-handoff.md",
+      "bytes": 2542,
+      "sha256": "a55844f94965cb3a073d7774d3930e765c6a48e6dd0f10c26853bc938db67133",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/07-verification.md",
+      "bytes": 1159,
+      "sha256": "b85dc34bad7656d20a725516a2abb6102ef9bf5df57ce73c1ac9f387cdfef1d3",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/README.md",
+      "bytes": 1483,
+      "sha256": "d54dc74190572dc204027c117356b2239027bad403adbd58fd2bf380aae27c11",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/claims.json",
+      "bytes": 130221,
+      "sha256": "7175a5cd1791ea10a9d6e6e81985e4e115b12ad5bd233f3fae9383785071946c",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/data/conservation-records.json",
+      "bytes": 21543,
+      "sha256": "416eacfd83b9e196f29719e1b51f92fc934e24a0557625fa9cccbdc16db60d93",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/data/cross-batch-input-audit.json",
+      "bytes": 4564,
+      "sha256": "7095a65855b1fcd3797e88f5ee5784c64733115e955063254e112c49d4882713",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/data/distribution-origin-records.json",
+      "bytes": 39959,
+      "sha256": "72d8144637b51d57780d25f34428333d54656f2f2b7b9a57821ac5f1b697e7b2",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/data/life-history-records.json",
+      "bytes": 2923,
+      "sha256": "e97087386cfa9ccb6dfc958ce6af42c73ba94454d2a929079662b220d848ee1e",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/data/measurement-records.json",
+      "bytes": 7241,
+      "sha256": "e6b9b5123ff1a8c16c81399f92aeab9c33fd540388a8d46f88d65f70fe3f73b1",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/data/original-description-crosswalk.json",
+      "bytes": 34638,
+      "sha256": "4287824824d47c7cb702df4458f2ef1106f162ce88f3f66ef8f10f529271f8c0",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/data/profile-lengths.json",
+      "bytes": 5343,
+      "sha256": "fa88e16333b29caa8cfdbca40c9befb90fd12f544313b559399b4b4917219d6b",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/data/question-target-records.json",
+      "bytes": 161277,
+      "sha256": "62ed24c1d56ce26956ffd5eadae97d1ea59e70ddf80916142ed2561b4d3cab69",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/data/research-overlap.json",
+      "bytes": 19054,
+      "sha256": "047c00c2129cf298f35cfc19bb8d8961eff666b0e491dc7efaccaccc183ce521",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/data/review-scope.json",
+      "bytes": 39099,
+      "sha256": "64491fb97d8260fa62f40e3f5499b977d94a47e08ceebb8424b5811ef88fa6fc",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/data/selected-species.json",
+      "bytes": 25212,
+      "sha256": "887cffc6cc4ea3150fa5623605cbc7a800d6106ded31650e91caed900d924851",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/data/selection-bias.json",
+      "bytes": 1308,
+      "sha256": "bd021ace208aacac55bfcacef4fee4c49a5f14e2d4b0bd08095a79bfec307f60",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/data/source-file-map.json",
+      "bytes": 57963,
+      "sha256": "d07fc1e077a38b6dbcd34072af4f5f7df7c984c3b06a81d1cbc949acfffea7f7",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/data/source-read-audit.json",
+      "bytes": 34895,
+      "sha256": "c84c78b20b5d421792b93b59ddb5a8d6efe87f298b82eb08575618582efd5450",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/data/species-profiles.json",
+      "bytes": 134098,
+      "sha256": "348e2a26b3d2c90c283f0d45e78f422429f6278b6a4c47a338c7637bcd4b638c",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/00-scope-and-method.md",
+      "bytes": 1631,
+      "sha256": "1aa518ff3197d55120f4b0d4c2316acde74f78e32846dca2f40ca52760a3678e",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/01-selection.md",
+      "bytes": 5363,
+      "sha256": "c3cc2eb67e58a0f00217645c7c95d295ebc590a538839735d1d37fe1f2783e4e",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/02-species-profiles.md",
+      "bytes": 90427,
+      "sha256": "3ed3ee08a94618dcb888808d81e32c0fe38a834e7574da06c81ae8f60b066dc3",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/03-comparisons.md",
+      "bytes": 5916,
+      "sha256": "9a0875a734f7089e062a793e197821020b45db3e1eccf4488dafb0ef0bdbe8c7",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/04-questions.md",
+      "bytes": 6399,
+      "sha256": "efa3fe53619cfcdfc87ebc51961dd79dc76bb02cda4725690dc00a12097d651c",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/05-figures.md",
+      "bytes": 2095,
+      "sha256": "6491f4e662214dc21cb118dd38c0f0d397222e60af30bc84c79bb2219bb2a420",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/06-handoff.md",
+      "bytes": 1805,
+      "sha256": "0c86a70ab67320a9427591ca35d68a9d2491e8507b86b6ee94bc41656dd862fa",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/07-verification.md",
+      "bytes": 1159,
+      "sha256": "b85dc34bad7656d20a725516a2abb6102ef9bf5df57ce73c1ac9f387cdfef1d3",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/README.md",
+      "bytes": 1139,
+      "sha256": "14243f7efbf20c73e85196dc4c0f6c0279807605513d802f8550946ad9063ea0",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/claims.json",
+      "bytes": 108052,
+      "sha256": "06e03bbd196bf766fa17898225ed31ec6391838bd0f651247b64b98b15f2317f",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/data/conservation-records.json",
+      "bytes": 21543,
+      "sha256": "416eacfd83b9e196f29719e1b51f92fc934e24a0557625fa9cccbdc16db60d93",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/data/cross-batch-input-audit.json",
+      "bytes": 4564,
+      "sha256": "7095a65855b1fcd3797e88f5ee5784c64733115e955063254e112c49d4882713",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/data/distribution-origin-records.json",
+      "bytes": 39844,
+      "sha256": "cf0b55c29d03956fc307ff16b40990f492c6f21b4e55e0916d1e7cfc017dabf0",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/data/life-history-records.json",
+      "bytes": 2923,
+      "sha256": "e97087386cfa9ccb6dfc958ce6af42c73ba94454d2a929079662b220d848ee1e",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/data/measurement-records.json",
+      "bytes": 7241,
+      "sha256": "e6b9b5123ff1a8c16c81399f92aeab9c33fd540388a8d46f88d65f70fe3f73b1",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/data/original-description-crosswalk.json",
+      "bytes": 34596,
+      "sha256": "49fdfdf3f54332ab72c99c6c015ce181d12ce85834462b493b0af2b9fea59387",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/data/profile-lengths.json",
+      "bytes": 5343,
+      "sha256": "79b7b1069e23c7916984fd379f041733885de5783c844ef4cdf5ae552bc33294",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/data/question-target-records.json",
+      "bytes": 152381,
+      "sha256": "54d1fb3cf3f5f898533e4aa1705b5007d0a1707796bbd418e3526c20a6b6c405",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/data/research-overlap.json",
+      "bytes": 19054,
+      "sha256": "047c00c2129cf298f35cfc19bb8d8961eff666b0e491dc7efaccaccc183ce521",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/data/review-scope.json",
+      "bytes": 34581,
+      "sha256": "577ca7e7463916aecc327d32f634c98c21ed80060352211b2bdf82396f9d1103",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/data/selected-species.json",
+      "bytes": 25212,
+      "sha256": "887cffc6cc4ea3150fa5623605cbc7a800d6106ded31650e91caed900d924851",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/data/selection-bias.json",
+      "bytes": 1308,
+      "sha256": "bd021ace208aacac55bfcacef4fee4c49a5f14e2d4b0bd08095a79bfec307f60",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/data/source-file-map.json",
+      "bytes": 54605,
+      "sha256": "a0bc6903d95069d16dbd4b9f4d38780a6a5424fc0bfab795273d31f2c34612b1",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/data/source-read-audit.json",
+      "bytes": 31692,
+      "sha256": "795a067364e949288c404fbeb232bc8638e82b3da28f6867211cc4c38e74f476",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/data/species-profiles.json",
+      "bytes": 131453,
+      "sha256": "87282aa3dc3a7d9299b1263cd85ee11fccb8cc8581d6bbd8ee838b122a7bb90c",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/evidence.md",
+      "bytes": 48885,
+      "sha256": "161f5aa7b048f094f82c11a367d6e596de84afe28de975354fb4d3d3009329b3",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/figure-designs.json",
+      "bytes": 4306,
+      "sha256": "ad8c3e333c76e558542d0d037b259c667d2ba640e2bfb347c270639fddfce493",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/input-audit.json",
+      "bytes": 9220,
+      "sha256": "0f4c1e6a5698ac364432511e083eafabe527e0e2efc37b30007f757d0914a55d",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/manifest.json",
+      "bytes": 6267,
+      "sha256": "c822667d584ab1181cf60ffd24cdcb18a642736f1a6331754eadf20cb95b8a9c",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/project-state.json",
+      "bytes": 1642,
+      "sha256": "4cb694222dc0863098193524e92da047948439e85434bba26049dbde0e6a6701",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/questions.json",
+      "bytes": 14320,
+      "sha256": "533fe5660816474643057f981da015609af77f3ef90a6a72c6e8cc7f70b417fd",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/report.md",
+      "bytes": 7336,
+      "sha256": "b9d6733cf6ddfecd65d1470bd096489bfd72642e4d6bd528558d946ca3812e71",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/search-log.json",
+      "bytes": 66114,
+      "sha256": "a9dc2dbca0d728839694bd5258cd1e5af6ce3e5544d90a605f39fff038a5a25f",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/source-register.md",
+      "bytes": 43850,
+      "sha256": "ee5f6576cc7593b8fcde539a21691a87b515b87346b75796873be0c5a0a71deb",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/sources.json",
+      "bytes": 105090,
+      "sha256": "28fb00c647cc36616bf407aeb78acd1bac7895276aded514dd84872f181d2599",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/study-comparisons.json",
+      "bytes": 5237,
+      "sha256": "cf8f96d6e199c482a506ddfa9e3cd4e922ff42acee0021931f95c1d7934c5ec9",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/unresolved.json",
+      "bytes": 27019,
+      "sha256": "4aece652ea971180afb8a8aa2c8b6af565496edc4960a09fde943dfcde8e8352",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-initial/verification.json",
+      "bytes": 4127,
+      "sha256": "cee8649f9e425c1ccdeeff7a1b2b208fddd2608a09cc8e70e22ccbf7209d8963",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/drafts/v0.1-manifest.json",
+      "bytes": 6267,
+      "sha256": "c822667d584ab1181cf60ffd24cdcb18a642736f1a6331754eadf20cb95b8a9c",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "fixed_initial"
+    },
+    {
+      "path": "research/batches/B10/evidence.md",
+      "bytes": 52643,
+      "sha256": "c02c65063a516474d72fa0029e720a96e9fe27a2e9791c24eea8bd9b119df368",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/figure-designs.json",
+      "bytes": 4306,
+      "sha256": "ad8c3e333c76e558542d0d037b259c667d2ba640e2bfb347c270639fddfce493",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/input-audit.json",
+      "bytes": 9220,
+      "sha256": "0f4c1e6a5698ac364432511e083eafabe527e0e2efc37b30007f757d0914a55d",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/project-state.json",
+      "bytes": 2121,
+      "sha256": "3df3c152d502a8b4dbe38a47bd79d58bb14094aea27257f20db82c269a13e7f1",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/questions.json",
+      "bytes": 14948,
+      "sha256": "0d0ec6fa5b74a4d6cd50fa7434df4bf438e7ecb0be30af41600d7d9ff7456bfe",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/report.md",
+      "bytes": 8053,
+      "sha256": "a51d909208fede3affcb252a74714f0749e1ab77a4282532427a5dd07bc7b53b",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/reviews/author-fixes-followup.json",
+      "bytes": 2789,
+      "sha256": "75fa2b502286d3b868c4524e49179225bc46b75cab78896ef0321c696aa96936",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/author-fixes-followup.md",
+      "bytes": 503,
+      "sha256": "e95745b70249981f4340e548889893c602827496548237ba6372eb0fefa2ae0f",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/author-fixes.json",
+      "bytes": 9287,
+      "sha256": "a276c64af52b772d060995335f656266816e68d6ba75e604e4a800c5f20e8024",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/author-fixes.md",
+      "bytes": 952,
+      "sha256": "689d3f4b3db580fe8a056b1ac8f5155962e3b7c4dee63a9edb4da7515edfe6c3",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/finalization-audit.json",
+      "bytes": 5478,
+      "sha256": "5d0e1a7aecd7d7e8cbd2381f0334adc4ba549ccb1f5f7ceb56b9af6957e3263b",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/finalization-audit.md",
+      "bytes": 642,
+      "sha256": "4847d208b70af23dfb26f66bdd40dec61068f5ff43404437774d03e47a76589f",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/independent-part1-claim-coverage.json",
+      "bytes": 25094,
+      "sha256": "5b8656885ce7644da8f6d582e4a5294d2bfc8683a8d3c49c465f3643c47c5d72",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/independent-part1-recheck.json",
+      "bytes": 14279,
+      "sha256": "3c5aa76bcb8866b9f81f4e6fcb712e64e6dadc501fe664d04329cf67dfac3fda",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/independent-part1-recheck.md",
+      "bytes": 2439,
+      "sha256": "9691ef72e97f4bbb1e7ea461db77315c856b4ef32d68d1a6deae516c398a551c",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/independent-part1-review.json",
+      "bytes": 7389,
+      "sha256": "94d08885a47288b95cbe85393fe6549d4c3e8525b6712d58101539e923957cc8",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/independent-part1-review.md",
+      "bytes": 6137,
+      "sha256": "34c75e1794c9b7d00277e3452648196b5e22a8c9ef51c5c01a47bafd4237f43f",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/independent-part1-source-audit.json",
+      "bytes": 54038,
+      "sha256": "b71e570b8626386ae17792e6108e853cf829cc5292f79bb23fc19458a1999f01",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/independent-part1-verification.json",
+      "bytes": 15059,
+      "sha256": "a04572aab68d78f53a014c07319c335d20a8b501e22f977495e9a41f95c4aed9",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/independent-part2-claim-coverage.json",
+      "bytes": 21495,
+      "sha256": "733ef15e314a3e41e9203d60b415ca3440aaec24f19f730400750da4d0e278de",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/independent-part2-data-audit.json",
+      "bytes": 21807,
+      "sha256": "5d637ccfd8bca1c4a75dc471bac029df97b3d12b71fe2e50108aaed281715cdb",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/independent-part2-recheck.json",
+      "bytes": 39538,
+      "sha256": "f2c638ad7e455d0ee2bfea4435c6571247007b088ce914988c91cd3b23b222fa",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/independent-part2-recheck.md",
+      "bytes": 2722,
+      "sha256": "59a093a896fe154105ecd2e41d3516f766a4d65938c48b5ae746ddf01aea0ab5",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/independent-part2-review.json",
+      "bytes": 3082,
+      "sha256": "368c9c18b159d1516426359119359849b642d84b8d871afa52c4212f7dd54ddb",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/independent-part2-review.md",
+      "bytes": 4801,
+      "sha256": "eeb63b7b53322affbbdf73eede143ad820a7bc70e8a9e6576cddb8bc54541314",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/independent-part2-source-audit.json",
+      "bytes": 27800,
+      "sha256": "e6ddb2a161b50c4a031d4e2d21df17f3d535a9027d4c8785bb267b2a7a813e6a",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/independent-root-structural-review.json",
+      "bytes": 21887,
+      "sha256": "95771026276a15bfb2f329ac90e81472753e9618f1dbf9f97858f82de9a95919",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/independent-root-structural-review.md",
+      "bytes": 761,
+      "sha256": "ddc6fe1ac0b73c948212654094559efe4a7dd53223c541ae479e3f71b388c6ee",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/review-request.json",
+      "bytes": 1937,
+      "sha256": "bbd77c36b8c3c9f0938a036fedf7c0dfa9dc1245df1f554b3e9ca0a53cdd7f6d",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/reviews/review-request.md",
+      "bytes": 6592,
+      "sha256": "0a60c7d0a828a4e5ee0ee4aafa63a093d7e3bdcabe1af5aced99588e2143ceb4",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "review_history"
+    },
+    {
+      "path": "research/batches/B10/search-log.json",
+      "bytes": 68096,
+      "sha256": "dadb699ae406e8e5cb8ed16111d7d6d009090dee73d01e9baea60f36d72551be",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/source-register.md",
+      "bytes": 44930,
+      "sha256": "faa17e367c840111c77c28c69ec132fec2b759f4a0e8877ed3b5115de837bef4",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/sources.json",
+      "bytes": 108545,
+      "sha256": "704545f0c59bd3d12c3b7b02279e98c326c3782227b7994c961b5265994a389f",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/study-comparisons.json",
+      "bytes": 5237,
+      "sha256": "cf8f96d6e199c482a506ddfa9e3cd4e922ff42acee0021931f95c1d7934c5ec9",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/unresolved.json",
+      "bytes": 28201,
+      "sha256": "075fe175bfebcc2153122c54a2dcf73c6dea16fe87add502b474ee0322f5e295",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    },
+    {
+      "path": "research/batches/B10/verification.json",
+      "bytes": 4127,
+      "sha256": "cee8649f9e425c1ccdeeff7a1b2b208fddd2608a09cc8e70e22ccbf7209d8963",
+      "matches_bundle_manifest": true,
+      "matches_author_final_list": true,
+      "matches_author_original_file": true,
+      "scope": "revised_research"
+    }
+  ],
+  "original_fixed_37_checks": [
+    {
+      "path": "00-scope-and-method.md",
+      "sha256": "1aa518ff3197d55120f4b0d4c2316acde74f78e32846dca2f40ca52760a3678e",
+      "matches": true
+    },
+    {
+      "path": "01-selection.md",
+      "sha256": "c3cc2eb67e58a0f00217645c7c95d295ebc590a538839735d1d37fe1f2783e4e",
+      "matches": true
+    },
+    {
+      "path": "02-species-profiles.md",
+      "sha256": "3ed3ee08a94618dcb888808d81e32c0fe38a834e7574da06c81ae8f60b066dc3",
+      "matches": true
+    },
+    {
+      "path": "03-comparisons.md",
+      "sha256": "9a0875a734f7089e062a793e197821020b45db3e1eccf4488dafb0ef0bdbe8c7",
+      "matches": true
+    },
+    {
+      "path": "04-questions.md",
+      "sha256": "efa3fe53619cfcdfc87ebc51961dd79dc76bb02cda4725690dc00a12097d651c",
+      "matches": true
+    },
+    {
+      "path": "05-figures.md",
+      "sha256": "6491f4e662214dc21cb118dd38c0f0d397222e60af30bc84c79bb2219bb2a420",
+      "matches": true
+    },
+    {
+      "path": "06-handoff.md",
+      "sha256": "0c86a70ab67320a9427591ca35d68a9d2491e8507b86b6ee94bc41656dd862fa",
+      "matches": true
+    },
+    {
+      "path": "07-verification.md",
+      "sha256": "b85dc34bad7656d20a725516a2abb6102ef9bf5df57ce73c1ac9f387cdfef1d3",
+      "matches": true
+    },
+    {
+      "path": "README.md",
+      "sha256": "14243f7efbf20c73e85196dc4c0f6c0279807605513d802f8550946ad9063ea0",
+      "matches": true
+    },
+    {
+      "path": "claims.json",
+      "sha256": "06e03bbd196bf766fa17898225ed31ec6391838bd0f651247b64b98b15f2317f",
+      "matches": true
+    },
+    {
+      "path": "data/conservation-records.json",
+      "sha256": "416eacfd83b9e196f29719e1b51f92fc934e24a0557625fa9cccbdc16db60d93",
+      "matches": true
+    },
+    {
+      "path": "data/cross-batch-input-audit.json",
+      "sha256": "7095a65855b1fcd3797e88f5ee5784c64733115e955063254e112c49d4882713",
+      "matches": true
+    },
+    {
+      "path": "data/distribution-origin-records.json",
+      "sha256": "cf0b55c29d03956fc307ff16b40990f492c6f21b4e55e0916d1e7cfc017dabf0",
+      "matches": true
+    },
+    {
+      "path": "data/life-history-records.json",
+      "sha256": "e97087386cfa9ccb6dfc958ce6af42c73ba94454d2a929079662b220d848ee1e",
+      "matches": true
+    },
+    {
+      "path": "data/measurement-records.json",
+      "sha256": "e6b9b5123ff1a8c16c81399f92aeab9c33fd540388a8d46f88d65f70fe3f73b1",
+      "matches": true
+    },
+    {
+      "path": "data/original-description-crosswalk.json",
+      "sha256": "49fdfdf3f54332ab72c99c6c015ce181d12ce85834462b493b0af2b9fea59387",
+      "matches": true
+    },
+    {
+      "path": "data/profile-lengths.json",
+      "sha256": "79b7b1069e23c7916984fd379f041733885de5783c844ef4cdf5ae552bc33294",
+      "matches": true
+    },
+    {
+      "path": "data/question-target-records.json",
+      "sha256": "54d1fb3cf3f5f898533e4aa1705b5007d0a1707796bbd418e3526c20a6b6c405",
+      "matches": true
+    },
+    {
+      "path": "data/research-overlap.json",
+      "sha256": "047c00c2129cf298f35cfc19bb8d8961eff666b0e491dc7efaccaccc183ce521",
+      "matches": true
+    },
+    {
+      "path": "data/review-scope.json",
+      "sha256": "577ca7e7463916aecc327d32f634c98c21ed80060352211b2bdf82396f9d1103",
+      "matches": true
+    },
+    {
+      "path": "data/selected-species.json",
+      "sha256": "887cffc6cc4ea3150fa5623605cbc7a800d6106ded31650e91caed900d924851",
+      "matches": true
+    },
+    {
+      "path": "data/selection-bias.json",
+      "sha256": "bd021ace208aacac55bfcacef4fee4c49a5f14e2d4b0bd08095a79bfec307f60",
+      "matches": true
+    },
+    {
+      "path": "data/source-file-map.json",
+      "sha256": "a0bc6903d95069d16dbd4b9f4d38780a6a5424fc0bfab795273d31f2c34612b1",
+      "matches": true
+    },
+    {
+      "path": "data/source-read-audit.json",
+      "sha256": "795a067364e949288c404fbeb232bc8638e82b3da28f6867211cc4c38e74f476",
+      "matches": true
+    },
+    {
+      "path": "data/species-profiles.json",
+      "sha256": "87282aa3dc3a7d9299b1263cd85ee11fccb8cc8581d6bbd8ee838b122a7bb90c",
+      "matches": true
+    },
+    {
+      "path": "evidence.md",
+      "sha256": "161f5aa7b048f094f82c11a367d6e596de84afe28de975354fb4d3d3009329b3",
+      "matches": true
+    },
+    {
+      "path": "figure-designs.json",
+      "sha256": "ad8c3e333c76e558542d0d037b259c667d2ba640e2bfb347c270639fddfce493",
+      "matches": true
+    },
+    {
+      "path": "input-audit.json",
+      "sha256": "0f4c1e6a5698ac364432511e083eafabe527e0e2efc37b30007f757d0914a55d",
+      "matches": true
+    },
+    {
+      "path": "project-state.json",
+      "sha256": "4cb694222dc0863098193524e92da047948439e85434bba26049dbde0e6a6701",
+      "matches": true
+    },
+    {
+      "path": "questions.json",
+      "sha256": "533fe5660816474643057f981da015609af77f3ef90a6a72c6e8cc7f70b417fd",
+      "matches": true
+    },
+    {
+      "path": "report.md",
+      "sha256": "b9d6733cf6ddfecd65d1470bd096489bfd72642e4d6bd528558d946ca3812e71",
+      "matches": true
+    },
+    {
+      "path": "search-log.json",
+      "sha256": "a9dc2dbca0d728839694bd5258cd1e5af6ce3e5544d90a605f39fff038a5a25f",
+      "matches": true
+    },
+    {
+      "path": "source-register.md",
+      "sha256": "ee5f6576cc7593b8fcde539a21691a87b515b87346b75796873be0c5a0a71deb",
+      "matches": true
+    },
+    {
+      "path": "sources.json",
+      "sha256": "28fb00c647cc36616bf407aeb78acd1bac7895276aded514dd84872f181d2599",
+      "matches": true
+    },
+    {
+      "path": "study-comparisons.json",
+      "sha256": "cf8f96d6e199c482a506ddfa9e3cd4e922ff42acee0021931f95c1d7934c5ec9",
+      "matches": true
+    },
+    {
+      "path": "unresolved.json",
+      "sha256": "4aece652ea971180afb8a8aa2c8b6af565496edc4960a09fde943dfcde8e8352",
+      "matches": true
+    },
+    {
+      "path": "verification.json",
+      "sha256": "cee8649f9e425c1ccdeeff7a1b2b208fddd2608a09cc8e70e22ccbf7209d8963",
+      "matches": true
+    }
+  ],
+  "source_counterpart_37_checks": [
+    {
+      "bundle_source_id": "S-B10-001",
+      "pr37_source_ids_independently_matched": [],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": []
+    },
+    {
+      "bundle_source_id": "S-B10-002",
+      "pr37_source_ids_independently_matched": [],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": []
+    },
+    {
+      "bundle_source_id": "S-B10-003",
+      "pr37_source_ids_independently_matched": [
+        "S-B10-004"
+      ],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": [
+        "DOI一致"
+      ]
+    },
+    {
+      "bundle_source_id": "S-B10-004",
+      "pr37_source_ids_independently_matched": [
+        "S-B10-005"
+      ],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": [
+        "題名一致（DOI未収録を含む）"
+      ]
+    },
+    {
+      "bundle_source_id": "S-B10-005",
+      "pr37_source_ids_independently_matched": [
+        "S-B10-003"
+      ],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": [
+        "DOI一致"
+      ]
+    },
+    {
+      "bundle_source_id": "S-B10-006",
+      "pr37_source_ids_independently_matched": [
+        "S-B10-007"
+      ],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": [
+        "題名一致（DOI未収録を含む）"
+      ]
+    },
+    {
+      "bundle_source_id": "S-B10-007",
+      "pr37_source_ids_independently_matched": [
+        "S-B10-021"
+      ],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": [
+        "DOI一致"
+      ]
+    },
+    {
+      "bundle_source_id": "S-B10-008",
+      "pr37_source_ids_independently_matched": [
+        "S-B10-022"
+      ],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": [
+        "題名一致（DOI未収録を含む）"
+      ]
+    },
+    {
+      "bundle_source_id": "S-B10-009",
+      "pr37_source_ids_independently_matched": [],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": []
+    },
+    {
+      "bundle_source_id": "S-B10-010",
+      "pr37_source_ids_independently_matched": [
+        "S-B10-020"
+      ],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": [
+        "題名一致（DOI未収録を含む）"
+      ]
+    },
+    {
+      "bundle_source_id": "S-B10-011",
+      "pr37_source_ids_independently_matched": [],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": []
+    },
+    {
+      "bundle_source_id": "S-B10-012",
+      "pr37_source_ids_independently_matched": [],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": []
+    },
+    {
+      "bundle_source_id": "S-B10-013",
+      "pr37_source_ids_independently_matched": [
+        "S-B10-025"
+      ],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": [
+        "題名一致（DOI未収録を含む）"
+      ]
+    },
+    {
+      "bundle_source_id": "S-B10-014",
+      "pr37_source_ids_independently_matched": [
+        "S-B10-026"
+      ],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": [
+        "DOI一致"
+      ]
+    },
+    {
+      "bundle_source_id": "S-B10-015",
+      "pr37_source_ids_independently_matched": [
+        "S-B10-036"
+      ],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": [
+        "DOI一致"
+      ]
+    },
+    {
+      "bundle_source_id": "S-B10-016",
+      "pr37_source_ids_independently_matched": [
+        "S-B10-030"
+      ],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": [
+        "題名一致（DOI未収録を含む）"
+      ]
+    },
+    {
+      "bundle_source_id": "S-B10-017",
+      "pr37_source_ids_independently_matched": [
+        "S-B10-031"
+      ],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": [
+        "DOI一致"
+      ]
+    },
+    {
+      "bundle_source_id": "S-B10-018",
+      "pr37_source_ids_independently_matched": [
+        "S-B10-011"
+      ],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": [
+        "DOI一致"
+      ]
+    },
+    {
+      "bundle_source_id": "S-B10-019",
+      "pr37_source_ids_independently_matched": [
+        "S-B10-014"
+      ],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": [
+        "DOI一致"
+      ]
+    },
+    {
+      "bundle_source_id": "S-B10-020",
+      "pr37_source_ids_independently_matched": [
+        "S-B10-006"
+      ],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": [
+        "DOI一致"
+      ]
+    },
+    {
+      "bundle_source_id": "S-B10-021",
+      "pr37_source_ids_independently_matched": [],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": []
+    },
+    {
+      "bundle_source_id": "S-B10-022",
+      "pr37_source_ids_independently_matched": [
+        "S-B10-009"
+      ],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": [
+        "DOI一致"
+      ]
+    },
+    {
+      "bundle_source_id": "S-B10-023",
+      "pr37_source_ids_independently_matched": [],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": []
+    },
+    {
+      "bundle_source_id": "S-B10-024",
+      "pr37_source_ids_independently_matched": [],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": []
+    },
+    {
+      "bundle_source_id": "S-B10-025",
+      "pr37_source_ids_independently_matched": [],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": []
+    },
+    {
+      "bundle_source_id": "S-B10-026",
+      "pr37_source_ids_independently_matched": [
+        "S-B10-008"
+      ],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": [
+        "題名一致（DOI未収録を含む）"
+      ]
+    },
+    {
+      "bundle_source_id": "S-B10-027",
+      "pr37_source_ids_independently_matched": [
+        "S-B10-027"
+      ],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": true,
+      "match_reason": [
+        "DOI一致"
+      ]
+    },
+    {
+      "bundle_source_id": "S-B10-028",
+      "pr37_source_ids_independently_matched": [],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": []
+    },
+    {
+      "bundle_source_id": "S-B10-029",
+      "pr37_source_ids_independently_matched": [],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": []
+    },
+    {
+      "bundle_source_id": "S-B10-030",
+      "pr37_source_ids_independently_matched": [
+        "S-B10-017"
+      ],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": [
+        "題名一致（DOI未収録を含む）"
+      ]
+    },
+    {
+      "bundle_source_id": "S-B10-031",
+      "pr37_source_ids_independently_matched": [],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": []
+    },
+    {
+      "bundle_source_id": "S-B10-032",
+      "pr37_source_ids_independently_matched": [],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": []
+    },
+    {
+      "bundle_source_id": "S-B10-033",
+      "pr37_source_ids_independently_matched": [],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": []
+    },
+    {
+      "bundle_source_id": "S-B10-034",
+      "pr37_source_ids_independently_matched": [],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": []
+    },
+    {
+      "bundle_source_id": "S-B10-035",
+      "pr37_source_ids_independently_matched": [
+        "S-B10-024"
+      ],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": [
+        "DOI一致"
+      ]
+    },
+    {
+      "bundle_source_id": "S-B10-036",
+      "pr37_source_ids_independently_matched": [],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": []
+    },
+    {
+      "bundle_source_id": "S-B10-037",
+      "pr37_source_ids_independently_matched": [],
+      "matches_recorded_mapping": true,
+      "metadata_match": true,
+      "same_numeric_id_same_publication": false,
+      "match_reason": []
+    }
+  ],
+  "same_number_same_publication_ids": [
+    "S-B10-027"
+  ],
+  "external_input_hashes": {
+    "sources.json": "8b98a374671c26bff6869fbc9812c305a987390b94530635420bc560944925a5",
+    "claims.json": "8d3b84f7826440fc6db9d68f7000b4cf758da5f385b79549ce52cd4cea3e954f",
+    "questions.json": "5a978cf69dafd5540836cd71370138ab53094894988c831c3b641399dea8cfde",
+    "data/question-target-coverage.json": "ab8cde6ddf1b4b49e6df187be1d7642ad40a4f23135ec406ef014d40b33d2aa1"
+  },
+  "record_count_isolation": {
+    "baseline_summary": {
+      "errors": 0,
+      "warnings": 79,
+      "information": 5,
+      "json_files": 853,
+      "outline_questions": 150,
+      "record_definitions": 2311,
+      "taxon_index_records": 241,
+      "reference_occurrences": 14264,
+      "archive_reference_occurrences": 92,
+      "relative_links": 1339
+    },
+    "current_summary": {
+      "errors": 0,
+      "warnings": 79,
+      "information": 5,
+      "json_files": 860,
+      "outline_questions": 150,
+      "record_definitions": 2311,
+      "taxon_index_records": 241,
+      "reference_occurrences": 14264,
+      "archive_reference_occurrences": 92,
+      "relative_links": 1352
+    },
+    "batches_identical": true,
+    "canonical_id_sets_identical": true,
+    "canonical_records_added": [],
+    "canonical_records_removed": [],
+    "baseline_B19": {
+      "coverage": "structured_records",
+      "baseline_counts": {
+        "L": 11,
+        "U": 4
+      },
+      "followups": [
+        {
+          "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/records.json",
+          "new_records": {
+            "S": 0,
+            "C": 0,
+            "L": 10,
+            "U": 2
+          },
+          "issue_updates": 3,
+          "closed_issue_ids": []
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion-color/records.json",
+          "new_records": {
+            "S": 0,
+            "C": 0,
+            "L": 12,
+            "U": 2
+          },
+          "issue_updates": 2,
+          "closed_issue_ids": []
+        }
+      ],
+      "effective_counts": {
+        "L": 33,
+        "U": 8,
+        "S": 0,
+        "C": 0
+      },
+      "next_ids": {
+        "L": "L-B19-034",
+        "U": "U-B19-009",
+        "S": "S-B19-001",
+        "C": "C-B19-001"
+      },
+      "chapter_figure_next_ids": {},
+      "archived_catalog_counts": {},
+      "effective_count_scope": "認識した現行台帳・追補の種類を集計。直下の基礎台帳が欠ける種類はSHA確認済み元台帳の件数を足す。元台帳自体を現行の新規IDとして再登録しない。",
+      "research_completion_inferred": false
+    },
+    "current_B19": {
+      "coverage": "structured_records",
+      "baseline_counts": {
+        "L": 11,
+        "U": 4
+      },
+      "followups": [
+        {
+          "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/records.json",
+          "new_records": {
+            "S": 0,
+            "C": 0,
+            "L": 10,
+            "U": 2
+          },
+          "issue_updates": 3,
+          "closed_issue_ids": []
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion-color/records.json",
+          "new_records": {
+            "S": 0,
+            "C": 0,
+            "L": 12,
+            "U": 2
+          },
+          "issue_updates": 2,
+          "closed_issue_ids": []
+        }
+      ],
+      "effective_counts": {
+        "L": 33,
+        "U": 8,
+        "S": 0,
+        "C": 0
+      },
+      "next_ids": {
+        "L": "L-B19-034",
+        "U": "U-B19-009",
+        "S": "S-B19-001",
+        "C": "C-B19-001"
+      },
+      "chapter_figure_next_ids": {},
+      "archived_catalog_counts": {},
+      "effective_count_scope": "認識した現行台帳・追補の種類を集計。直下の基礎台帳が欠ける種類はSHA確認済み元台帳の件数を足す。元台帳自体を現行の新規IDとして再登録しない。",
+      "research_completion_inferred": false
+    },
+    "method": "同一作業treeで通常のValidatorと、この監査フォルダのファイルだけを入力一覧から除いたValidatorを比較。ファイルや検査方針は変更しない。",
+    "meaning": "保管・比較資料の追加で現行のS/C/L/Uなどが新規登録されないことを確認する。原著の科学的再解析ではない。"
+  },
+  "primary_comparison_check": {
+    "doi": "10.3897/vz.76.e178403",
+    "url": "https://vertebrate-zoology.arphahub.com/article/178403/",
+    "read_file_outside_repo": "/workspace/scratch/b22cdf937b08/b09-evidence-temp/nadzi2026.xml",
+    "sha256": "12900c406b6cb900621191d0f9a6086ce2bd4c209e8d8179b9f335d3bdf6a5cb",
+    "read_scope": [
+      "Morphological analysisの46標本",
+      "Table3の種別n（11+8+7+5+7+5=43）",
+      "N. franklinae Paratypesの6標本と5番号の列挙",
+      "Description of holotypeの158.1 mm",
+      "Table5の列・158.4 mm",
+      "Natural historyの雌の卵・夜間枝高・採集標高"
+    ],
+    "finding": "比較文が記す原著内の対応差を直接確認した。表の数値を読むことと、本文の対象との違いを解決することを分ける扱いは妥当。科学的な矛盾を推測で修正していない。",
+    "scope_limit": "外部PR37の全58主張・全原著の科学レビューではない。比較が触れたC041/C042/C058の現行文面と上記原著箇所だけを照合。別資料で同じ数を採った研究を独立な証拠に増やさない。",
+    "web_access_this_review": "出版社HTMLを通常Webで開いたが403。既取得公開原著XMLの識別値を照合して上記箇所を読み直した。今回Webで全文を再取得したとは記録しない。",
+    "web_failed_ref": "turn224929574view0"
+  },
+  "existing_initial_validation": {
+    "summary": {
+      "errors": 0,
+      "warnings": 79,
+      "information": 5,
+      "json_files": 860,
+      "outline_questions": 150,
+      "record_definitions": 2311,
+      "taxon_index_records": 241,
+      "reference_occurrences": 14264,
+      "archive_reference_occurrences": 92,
+      "relative_links": 1352
+    },
+    "status": "pass_with_limits",
+    "new_audit_path_issues": []
+  },
+  "post_creation_validation": {
+    "command": "python scripts/validate_research.py --output /workspace/scratch/b22cdf937b08/b10-audit-independent-final.json",
+    "checked_at_utc": "2026-11-21T18:20:18.841675+00:00",
+    "exit_code": 0,
+    "summary": {
+      "errors": 0,
+      "warnings": 79,
+      "information": 5,
+      "json_files": 862,
+      "outline_questions": 150,
+      "record_definitions": 2311,
+      "taxon_index_records": 241,
+      "reference_occurrences": 14264,
+      "archive_reference_occurrences": 92,
+      "relative_links": 1354
+    },
+    "audit_folder_issues": [],
+    "raw_output_sha256": "c513878ee146b7506a95a12b4428b624bcd254f8d9cbf4c72dcedf647acf64b2"
+  }
+}

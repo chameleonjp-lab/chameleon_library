@@ -1,0 +1,77 @@
+{
+  "created_at": "2026-11-21T18:12:48+00:00",
+  "base_main": "302260adbc433c4a853d3c30e30006c76fc6095c",
+  "edition_cutoff": "2026-11-20",
+  "kind": "B19の章受入前レビュー資料・別版B10の保存",
+  "canonical_B10_records_registered": false,
+  "canonical_record_increase": {
+    "S": 0,
+    "C": 0,
+    "L": 0,
+    "U": 0
+  },
+  "bundle_record_counts": {
+    "sources": 37,
+    "claims": 56,
+    "searches": 39,
+    "unresolved": 27,
+    "figures": 4,
+    "comparisons": 6,
+    "questions": 5
+  },
+  "bundle_question_states": [
+    {
+      "question_id": "Q20-01",
+      "status": "限定的回答",
+      "scope": "ZIP内の調査版。現行mainの正規B10質問台帳とは別。"
+    },
+    {
+      "question_id": "Q20-02",
+      "status": "調査中",
+      "scope": "ZIP内の調査版。現行mainの正規B10質問台帳とは別。"
+    },
+    {
+      "question_id": "Q20-03",
+      "status": "調査中",
+      "scope": "ZIP内の調査版。現行mainの正規B10質問台帳とは別。"
+    },
+    {
+      "question_id": "Q20-04",
+      "status": "調査中",
+      "scope": "ZIP内の調査版。現行mainの正規B10質問台帳とは別。"
+    },
+    {
+      "question_id": "Q20-05",
+      "status": "限定的回答",
+      "scope": "ZIP内の調査版。現行mainの正規B10質問台帳とは別。"
+    }
+  ],
+  "bundle_question_target_states": {
+    "調査中": 66,
+    "限定的回答": 53,
+    "未着手": 1
+  },
+  "bundle_next_ids": {
+    "source": "S-B10-038",
+    "claim": "C-B10-057",
+    "search": "L-B10-040",
+    "unresolved": "U-B10-028",
+    "comparison": "M-B10-007",
+    "figure": "F-CH20-05"
+  },
+  "bundle_next_ids_scope": "ZIP内だけの続番。現行B10やPR37で次に使える番号ではない。",
+  "original_frozen_manifest_sha256": "c822667d584ab1181cf60ffd24cdcb18a642736f1a6331754eadf20cb95b8a9c",
+  "fixed_initial_files": 37,
+  "important_claims_independently_reviewed": 56,
+  "source_bundle_scientific_review": "二つの別AI担当が28件ずつ担当し4指摘を修正・再確認。取りまとめAIが30種・120対象・出典参照・分類・計測の構造を追加点検。人間の学術査読ではない。",
+  "book_manuscript_characters_added": 0,
+  "scientifically_complete": false,
+  "external_parallel_pr": {
+    "number": 37,
+    "head_sha": "6ee3489e7d908dc5096f863fb1aea51bf91a1ef6",
+    "treated_as_merged": false,
+    "id_compatibility_unresolved": true
+  },
+  "zip": "B10-parallel-research-preserved.zip",
+  "zip_sha256": "0ff297f9d36b2c0bda603b14ffb8f17c3fc2053c3139ef8bc714aeb687cc0dea"
+}
