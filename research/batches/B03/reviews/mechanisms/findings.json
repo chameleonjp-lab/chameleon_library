@@ -1,0 +1,224 @@
+[
+  {
+    "local_id": "MECH-R01",
+    "severity": "medium",
+    "claim_ids": [
+      "C-B03-005"
+    ],
+    "file_locations": [
+      {
+        "path": "research/batches/B03/drafts/v1.0-initial/details/01-skin-and-control.md",
+        "line": 57
+      }
+    ],
+    "problem": "比較表の『摘出した単一細胞の撮影』は、細胞自体を皮膚から分離した操作と読める。原著は雄の白い縞から直径2 mmの皮膚試料を取り、チャンバー内で皮膚中の個々のS虹色素胞を撮影している。単離細胞の実験とは書かれていない。claims.jsonの236→944 mOsmという値そのものは合っている。",
+    "primary_evidence": [
+      {
+        "source_id": "S-B03-001",
+        "url": "https://www.nature.com/articles/ncomms7368",
+        "supp_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms7368/MediaObjects/41467_2015_BFncomms7368_MOESM1492_ESM.pdf",
+        "access": "原著本文照合",
+        "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/teyssier2015.pdf",
+        "location": "Methods: Single-cell videography（本文PDF p.6）",
+        "note": "fresh skin samplesを使った観察。細胞単離の手順は記載されない。",
+        "page": "Methods: Single-cell videography（本文PDF p.6）",
+        "figure": null
+      }
+    ],
+    "required_fix": "現行の詳細表を『摘出した皮膚内の単一細胞の撮影』等に変更し、皮膚操作と単一細胞の追跡を区別する。固定初稿とbaseline_snapshotは変更しない。",
+    "verification_limit": "本文Methodsを照合した。補足動画本体は未視聴であり、動画の独立した時間解析や細胞追跡はしていない。"
+  },
+  {
+    "local_id": "MECH-R02",
+    "severity": "medium",
+    "claim_ids": [
+      "C-B03-001",
+      "C-B03-030"
+    ],
+    "file_locations": [
+      {
+        "path": "research/batches/B03/drafts/v1.0-initial/sources.json",
+        "line": 17,
+        "json_path": "S-B03-001.scope"
+      },
+      {
+        "path": "research/batches/B03/drafts/v1.0-initial/02-sources.md",
+        "line": 15
+      }
+    ],
+    "problem": "資料カードの現行scopeに『結晶測定Nは細胞・結晶数』が残り、C030および本文の『細胞数ではない』という整理と矛盾する。補足Table1の括弧は結晶測定に使った結晶数であり、総細胞数を示さない。",
+    "primary_evidence": [
+      {
+        "source_id": "S-B03-001",
+        "url": "https://www.nature.com/articles/ncomms7368",
+        "supp_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms7368/MediaObjects/41467_2015_BFncomms7368_MOESM1492_ESM.pdf",
+        "access": "原著本文照合",
+        "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/teyssier2015.pdf",
+        "location": "Supplementary Table1（補足PDF p.4、原表画像）／Methods: Nanocrystal measurements（本文PDF p.5）",
+        "note": "12行の括弧内数、直径合計1325・間隔合計1198を確認。",
+        "page": "Supplementary Table1（補足PDF p.4、原表画像）／Methods: Nanocrystal measurements（本文PDF p.5）",
+        "figure": null
+      }
+    ],
+    "required_fix": "S001の現行scopeと生成された02-sources.mdを『直径1325・間隔1198は結晶の測定数。細胞総数・個体別細胞数は未記載』へ統一する。保存用baseline_snapshotの旧文は改変しない。",
+    "verification_limit": "補足原表の画像、本文Methodsと転記ファイルを照合した。生の結晶座標や個体別細胞台帳は未取得。"
+  },
+  {
+    "local_id": "MECH-R03",
+    "severity": "low",
+    "claim_ids": [
+      "C-B03-006",
+      "C-B03-036",
+      "C-B03-038",
+      "C-B03-039",
+      "C-B03-040",
+      "C-B03-041"
+    ],
+    "file_locations": [
+      {
+        "path": "research/batches/B03/drafts/v1.0-initial/figure-designs.json",
+        "json_path": "F-B03-001.sources / F-B03-002.sources / F-B03-004.sources"
+      },
+      {
+        "path": "research/batches/B03/drafts/v1.0-initial/06-figure-designs.md",
+        "line": 11
+      },
+      {
+        "path": "research/batches/B03/drafts/v1.0-initial/06-figure-designs.md",
+        "line": 23
+      },
+      {
+        "path": "research/batches/B03/drafts/v1.0-initial/06-figure-designs.md",
+        "line": 47
+      }
+    ],
+    "problem": "図案の関連主張と出典欄が十分に対応しない。F001にはC040・041があるのにS015・016がない。F002のC006は2025研究も含むのにS012がない。F004には共有個体のC036と蚊のC038・039があるのにS018・014がない。図案の出典欄だけでは各主張を原著へ追えない。",
+    "primary_evidence": [
+      {
+        "source_id": "S-B03-012",
+        "url": "https://karger.com/sxd/article-pdf/doi/10.1159/000548930/4455404/000548930.pdf",
+        "access": "原著本文照合",
+        "ref": "turn663370255view0 / turn355776223view0",
+        "location": "Methods・Discussion（PDF pp.6–11）",
+        "note": "C006後半の出典。",
+        "page": "Methods・Discussion（PDF pp.6–11）",
+        "figure": null
+      },
+      {
+        "source_id": "S-B03-018",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7021717/fullTextXML",
+        "access": "原著本文照合",
+        "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/bauerova2020.xml",
+        "location": "Materials and Methods・Table1",
+        "note": "C036の2020側の照合先。",
+        "page": "Materials and Methods・Table1",
+        "figure": null
+      },
+      {
+        "source_id": "S-B03-014",
+        "url": "https://www.ryancarney.com/_files/ugd/9006a7_288b44202e2b43609666914a85c67402.pdf",
+        "access": "原著本文照合",
+        "local": "/workspace/scratch/6b091d4109fb/b03_work/mechanisms/cache/garcia2023.pdf",
+        "location": "Methods and Results / Discussion（pp.355–356）",
+        "note": "C038・039の吸血結果と仮説の出典。",
+        "page": "Methods and Results / Discussion（pp.355–356）",
+        "figure": null
+      },
+      {
+        "source_id": "S-B03-015",
+        "url": "https://epubs.icar.org.in/index.php/IJVA/article/view/59528",
+        "access": "要旨の範囲だけ照合",
+        "ref": "turn974312475view5 / turn923783074view0",
+        "location": "出版社Abstract",
+        "note": "C040の限定した記載。",
+        "page": "出版社Abstract",
+        "figure": null
+      },
+      {
+        "source_id": "S-B03-016",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/jmor.1051970108",
+        "access": "要旨の範囲だけ照合",
+        "ref": "turn424499354view0 / turn884275192search0",
+        "location": "出版社Abstract",
+        "note": "C041の要旨範囲の根拠。",
+        "page": "出版社Abstract",
+        "figure": null
+      }
+    ],
+    "required_fix": "図に実際に含める主張へclaim_idsを絞るか、それぞれに必要な出典をsources/sourceと06-figure-designs.mdへ加える。未取得の結果を模式図で埋めない。",
+    "verification_limit": "これは出典対応の指摘であり、まだ作成されていない図の実画像の誤りを主張するものではない。"
+  },
+  {
+    "local_id": "MECH-R04",
+    "severity": "low",
+    "claim_ids": [
+      "C-B03-037"
+    ],
+    "file_locations": [
+      {
+        "path": "research/batches/B03/drafts/v1.0-initial/unresolved.json",
+        "line": 596,
+        "json_path": "U-B03-019.resolved_part"
+      },
+      {
+        "path": "research/batches/B03/drafts/v1.0-initial/05-unresolved.md",
+        "line": 229
+      }
+    ],
+    "problem": "U019の『原著・公開補足の記述差を記録』は、公開補足まで照合したと読める。しかしS013は独立補足ファイルを未読と記し、確認された差は本文Resultsのstripeと本文Fig4のheadである。C037自体はこの差と保留を正しく述べている。",
+    "primary_evidence": [
+      {
+        "source_id": "S-B03-013",
+        "url": "https://03e7555a-9a73-43bb-a602-6b63da6f93bc.filesusr.com/ugd/bef93c_11b27419dcb74fb6abb60cc6c9199af2.pdf",
+        "access": "原著本文照合",
+        "local": "/workspace/scratch/6b091d4109fb/b03_work/behavior/evidence/BEH03.pdf",
+        "location": "advance PDF p.7 Results・p.8 Fig.4（両頁の画像も確認）",
+        "note": "本文はstripe、図の軸・説明はhead。Supplementary Table8の実ファイルは今回も未取得。",
+        "page": "advance PDF p.7 Results・p.8 Fig.4（両頁の画像も確認）",
+        "figure": null
+      }
+    ],
+    "required_fix": "U019の解消部分を『原著本文ResultsとFig4の部位名不一致を確認。補足表8・元データは未照合』等へ改め、05-unresolved.mdにも反映する。",
+    "verification_limit": "本文と図の差は確認したが、どちらが正しいかは確定していない。出版社ページは要旨表示、Dryadの指定DOIは今回取得不能で、補足・データを読んだとは扱わない。"
+  },
+  {
+    "local_id": "MECH-R05",
+    "severity": "low",
+    "claim_ids": [
+      "C-B03-041"
+    ],
+    "file_locations": [
+      {
+        "path": "research/batches/B03/drafts/v1.0-initial/unresolved.json",
+        "line": 416,
+        "json_path": "U-B03-012.next[0]"
+      },
+      {
+        "path": "research/batches/B03/drafts/v1.0-initial/05-unresolved.md",
+        "line": 145
+      }
+    ],
+    "problem": "U012.next[0]にはU-B02-047がまだ残る。同じ票のrouting_correctionは、U047が神経制御票との混同でありU004へ接続すると明記する。B02原票でもU045は脱皮、U047はOkeloの方法未読であり、現行の次作業指示が訂正方針と食い違う。",
+    "primary_evidence": [
+      {
+        "url": "repo:research/batches/B02/unresolved.json",
+        "page": "U-B02-045（1252行付近）／U-B02-047（1323行付近）",
+        "figure": null,
+        "access": "原票を読み取り確認",
+        "note": "U045は脱皮、U047は神経制御。B02は編集していない。"
+      },
+      {
+        "source_id": "S-B03-016",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/jmor.1051970108",
+        "access": "要旨の範囲だけ照合",
+        "ref": "turn424499354view0 / turn884275192search0",
+        "location": "出版社Abstract",
+        "note": "U012/C041が扱うのは脱皮段階と表皮形態。",
+        "page": "出版社Abstract",
+        "figure": null
+      }
+    ],
+    "required_fix": "現行U012.next[0]と05-unresolved.mdから誤接続のU-B02-047を除き、U047への接続はU004に残す。B02本体と初稿保存は変更しない。",
+    "verification_limit": "科学結果を否定する指摘ではなく、未解決課題の引継ぎ先の整合性を確認したもの。"
+  }
+]

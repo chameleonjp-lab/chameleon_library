@@ -1,0 +1,294 @@
+{
+  "reviewer": "b03_review_mechanisms",
+  "phase": "修正後の再検証",
+  "separate_from_initial_review": true,
+  "verified_at_utc": "2026-11-21 06:01:06 UTC",
+  "verified_date_jst": "2026-11-21",
+  "target": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/",
+  "scope": "MECH-R01〜MECH-R05の修正箇所と、それに直接関係するJSON・Markdownのみ",
+  "overall_status": "5件すべて修正済み",
+  "fixed_count": 5,
+  "remaining_count": 0,
+  "new_errors_detected": [],
+  "rechecks": [
+    {
+      "finding_id": "MECH-R01",
+      "status": "修正済み",
+      "checked_files": [
+        {
+          "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/details/01-skin-and-control.md",
+          "relative_path": "details/01-skin-and-control.md",
+          "sha256": "ed873d3c4f92cdccd5586dcfb18ca4187e943d2648ae40fe430a445b693ea73d",
+          "bytes": 26709
+        },
+        {
+          "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/claims.json",
+          "relative_path": "claims.json",
+          "sha256": "91009193ec032d569ab033591bf160edd52301688e8efba18772bf4abf44086a",
+          "bytes": 89774
+        }
+      ],
+      "locations": [
+        "details/01-skin-and-control.md:57",
+        "claims.json:C-B03-005"
+      ],
+      "result": "表は『摘出した皮膚内の単一細胞の撮影』へ修正され、旧表現はない。C005の反射測定236→1416と単一細胞動画236→944の区別も保たれた。",
+      "residual_issues": [],
+      "new_errors": [],
+      "verification_limit": "本文の表現と台帳の一致を再検証した。補足動画の視聴や原著実験の再解析は実施していない。"
+    },
+    {
+      "finding_id": "MECH-R02",
+      "status": "修正済み",
+      "checked_files": [
+        {
+          "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/sources.json",
+          "relative_path": "sources.json",
+          "sha256": "0f4d31d08cbebde75f311eed901f9be630df9d12518f3a79dc0e0e576091aeb2",
+          "bytes": 140628
+        },
+        {
+          "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/02-sources.md",
+          "relative_path": "02-sources.md",
+          "sha256": "b4ce656f255822f056cfda8207b9dcf3f0e07cf1dd48bd99791fc7e72292d648",
+          "bytes": 73847
+        },
+        {
+          "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/claims.json",
+          "relative_path": "claims.json",
+          "sha256": "91009193ec032d569ab033591bf160edd52301688e8efba18772bf4abf44086a",
+          "bytes": 89774
+        }
+      ],
+      "locations": [
+        "sources.json:S-B03-001.scope・sample",
+        "02-sources.md:15–17",
+        "claims.json:C-B03-030"
+      ],
+      "result": "現行scopeと資料カードは直径1325・間隔1198を結晶測定数とし、細胞総数未記載を明記する。C030とsample内の数も一致した。",
+      "residual_issues": [],
+      "new_errors": [],
+      "verification_limit": "保存用baseline_snapshotの旧表現は現行記載と区別した。元の結晶測定値から平均・標準偏差を再計算していない。"
+    },
+    {
+      "finding_id": "MECH-R03",
+      "status": "修正済み",
+      "checked_files": [
+        {
+          "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/sources.json",
+          "relative_path": "sources.json",
+          "sha256": "0f4d31d08cbebde75f311eed901f9be630df9d12518f3a79dc0e0e576091aeb2",
+          "bytes": 140628
+        },
+        {
+          "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/claims.json",
+          "relative_path": "claims.json",
+          "sha256": "91009193ec032d569ab033591bf160edd52301688e8efba18772bf4abf44086a",
+          "bytes": 89774
+        },
+        {
+          "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/figure-designs.json",
+          "relative_path": "figure-designs.json",
+          "sha256": "4a1cc10499edd80fbb523c86a7893dec6fe2f0473d08f5989ef44b6c9bb226d1",
+          "bytes": 9010
+        },
+        {
+          "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/06-figure-designs.md",
+          "relative_path": "06-figure-designs.md",
+          "sha256": "0eb5d6d0164512535d396098c8c84d190b6359dae3ea60e85406469f475b7b92",
+          "bytes": 7058
+        }
+      ],
+      "locations": [
+        "figure-designs.json:F-B03-001・002・004",
+        "06-figure-designs.md:5–27・41–51"
+      ],
+      "result": "F001のC040/041、F002のC006、F004のC038/039はJSONとMDの図の範囲から外れた。これらのC自体はclaims.jsonに残る。残った全Cの出典集合を図のsourcesが含み、source文字列・sources配列・MDが一致する。F004にはS018も追加された。",
+      "residual_issues": [],
+      "new_errors": [],
+      "verification_limit": "図案と参照関係の再検証であり、まだ作成されていない図の実画像を検査したものではない。"
+    },
+    {
+      "finding_id": "MECH-R04",
+      "status": "修正済み",
+      "checked_files": [
+        {
+          "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/sources.json",
+          "relative_path": "sources.json",
+          "sha256": "0f4d31d08cbebde75f311eed901f9be630df9d12518f3a79dc0e0e576091aeb2",
+          "bytes": 140628
+        },
+        {
+          "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/unresolved.json",
+          "relative_path": "unresolved.json",
+          "sha256": "daff8711c34d716bf7839dea284cb0158c95c5cb42e51e5d1097f687cff02072",
+          "bytes": 30504
+        },
+        {
+          "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/05-unresolved.md",
+          "relative_path": "05-unresolved.md",
+          "sha256": "a1af643c16b1f0c97338647433bf3d5e40c3d4e1373f955e8ffbbbce42d9699f",
+          "bytes": 17839
+        }
+      ],
+      "locations": [
+        "unresolved.json:U-B03-019.resolved_part・status",
+        "05-unresolved.md:225–235",
+        "sources.json:S-B03-013.unread_sections"
+      ],
+      "result": "U019の解消部分は本文ResultsとFig4の部位名差に限定され、補足Table8とDryad原データは未読、原因は未解消と明記された。MDも同じ内容で、状態は確認待ちを維持する。",
+      "residual_issues": [],
+      "new_errors": [],
+      "verification_limit": "headとstripeのどちらが正しいかを解決したわけではない。独立補足・元データ未取得という初回レビューの制限を維持する。"
+    },
+    {
+      "finding_id": "MECH-R05",
+      "status": "修正済み",
+      "checked_files": [
+        {
+          "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/unresolved.json",
+          "relative_path": "unresolved.json",
+          "sha256": "daff8711c34d716bf7839dea284cb0158c95c5cb42e51e5d1097f687cff02072",
+          "bytes": 30504
+        },
+        {
+          "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/05-unresolved.md",
+          "relative_path": "05-unresolved.md",
+          "sha256": "a1af643c16b1f0c97338647433bf3d5e40c3d4e1373f955e8ffbbbce42d9699f",
+          "bytes": 17839
+        }
+      ],
+      "locations": [
+        "unresolved.json:U-B03-012.next・priorIDs・prior_ids・routing_correction／U-B03-004.priorIDs",
+        "05-unresolved.md:137–149・41–51"
+      ],
+      "result": "U012は脱皮のU045を引き継ぎ、U047は神経制御のU004へ接続するとの案内に変わった。旧い二票の併記は現行nextにない。JSONのpriorIDs/prior_idsとMDの引継ぎ訂正も整合する。U004側のU047接続は残っている。",
+      "residual_issues": [],
+      "new_errors": [],
+      "verification_limit": "U012内にU047という文字列があること自体を残存誤りとはしない。別票への接続先を明示する文脈を確認した。B02本体は今回再読・編集していない。"
+    }
+  ],
+  "verification_checks": {
+    "MECH-R01": {
+      "corrected_phrase": true,
+      "old_phrase_absent": true,
+      "osmotic_conditions_preserved": true
+    },
+    "MECH-R02": {
+      "scope_in_md": true,
+      "current_scope_does_not_count_cells": true,
+      "numbers_preserved": true,
+      "claim_limit_preserved": true
+    },
+    "MECH-R03": {
+      "F-B03-001": {
+        "missing_sources": [],
+        "all_sources_exist": true,
+        "string_and_array_agree": true,
+        "removed_from_fig": true,
+        "removed_claims_still_exist": true,
+        "md_matches": true
+      },
+      "F-B03-002": {
+        "missing_sources": [],
+        "all_sources_exist": true,
+        "string_and_array_agree": true,
+        "removed_from_fig": true,
+        "removed_claims_still_exist": true,
+        "md_matches": true
+      },
+      "F-B03-004": {
+        "missing_sources": [],
+        "all_sources_exist": true,
+        "string_and_array_agree": true,
+        "removed_from_fig": true,
+        "removed_claims_still_exist": true,
+        "md_matches": true
+      }
+    },
+    "MECH-R04": {
+      "resolved_part_matches_md": true,
+      "explicit_unread": true,
+      "not_marked_resolved": true,
+      "source_limit_preserved": true
+    },
+    "MECH-R05": {
+      "next_matches_md": true,
+      "old_route_absent": true,
+      "U012_routes_to_045": true,
+      "U004_routes_to_047": true,
+      "redirect_explained_in_md": true
+    }
+  },
+  "verified_files": [
+    {
+      "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/details/01-skin-and-control.md",
+      "relative_path": "details/01-skin-and-control.md",
+      "sha256": "ed873d3c4f92cdccd5586dcfb18ca4187e943d2648ae40fe430a445b693ea73d",
+      "bytes": 26709
+    },
+    {
+      "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/sources.json",
+      "relative_path": "sources.json",
+      "sha256": "0f4d31d08cbebde75f311eed901f9be630df9d12518f3a79dc0e0e576091aeb2",
+      "bytes": 140628
+    },
+    {
+      "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/02-sources.md",
+      "relative_path": "02-sources.md",
+      "sha256": "b4ce656f255822f056cfda8207b9dcf3f0e07cf1dd48bd99791fc7e72292d648",
+      "bytes": 73847
+    },
+    {
+      "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/claims.json",
+      "relative_path": "claims.json",
+      "sha256": "91009193ec032d569ab033591bf160edd52301688e8efba18772bf4abf44086a",
+      "bytes": 89774
+    },
+    {
+      "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/figure-designs.json",
+      "relative_path": "figure-designs.json",
+      "sha256": "4a1cc10499edd80fbb523c86a7893dec6fe2f0473d08f5989ef44b6c9bb226d1",
+      "bytes": 9010
+    },
+    {
+      "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/06-figure-designs.md",
+      "relative_path": "06-figure-designs.md",
+      "sha256": "0eb5d6d0164512535d396098c8c84d190b6359dae3ea60e85406469f475b7b92",
+      "bytes": 7058
+    },
+    {
+      "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/unresolved.json",
+      "relative_path": "unresolved.json",
+      "sha256": "daff8711c34d716bf7839dea284cb0158c95c5cb42e51e5d1097f687cff02072",
+      "bytes": 30504
+    },
+    {
+      "path": "/workspace/scratch/6b091d4109fb/odoleon-b03-followup/research/batches/B03/05-unresolved.md",
+      "relative_path": "05-unresolved.md",
+      "sha256": "a1af643c16b1f0c97338647433bf3d5e40c3d4e1373f955e8ffbbbce42d9699f",
+      "bytes": 17839
+    }
+  ],
+  "input_files_stable_during_recheck": true,
+  "initial_review_files_unchanged": [
+    {
+      "path": "/workspace/scratch/6b091d4109fb/b03_work/reviews/mechanisms/findings.json",
+      "sha256": "2ee5800e65e4945b0fd40b345dc2a8d8ee5d33387b414b97d0d83f65c603aee5"
+    },
+    {
+      "path": "/workspace/scratch/6b091d4109fb/b03_work/reviews/mechanisms/claim-coverage.json",
+      "sha256": "833bd6062dfaaa0b7d36439d305b7143790b5a53fdf663bcc2fb4643c7ff275b"
+    },
+    {
+      "path": "/workspace/scratch/6b091d4109fb/b03_work/reviews/mechanisms/review.md",
+      "sha256": "914b91005c1c859699713d5f16f5f961d373f1f8b09371e1aa2c71fbf49e9f54"
+    }
+  ],
+  "repository_files_edited": false,
+  "limitations": [
+    "初回レビューで照合した原著の範囲を前提に、今回の修正反映と整合性を確認した。原著・補足・生データを新たに取得した再調査ではない。",
+    "B03全体や他担当の指摘の受入れ判定ではない。未取得の原著本文・補足、未再現の統計、未確定の波長分母・部位名は解決扱いにしない。",
+    "本記録は記載した各ファイルのSHA-256に対応する。以後同じファイルが変わった場合、その変更内容は本再検証の対象外。"
+  ]
+}

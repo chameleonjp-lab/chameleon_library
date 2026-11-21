@@ -3,7 +3,7 @@
   "batch": "B03",
   "research_date": "2026-11-21",
   "timezone": "Asia/Tokyo",
-  "version": "0.2-initial-limited",
+  "version": "1.0-followup-reviewed",
   "is_complete": false,
   "edition_cutoff": "2026-11-20",
   "plan_version": "1.0",
@@ -19,11 +19,11 @@
   },
   "counts": {
     "questions": 10,
-    "sources": 11,
-    "claims": 28,
-    "searches": 12,
-    "unresolved": 13,
-    "figures": 9
+    "sources": 29,
+    "claims": 67,
+    "searches": 120,
+    "unresolved": 19,
+    "figures": 10
   },
   "question_statuses": {
     "Q07-01": "限定的回答",
@@ -38,18 +38,74 @@
     "Q08-05": "限定的回答"
   },
   "next_ids": {
-    "S": "S-B03-012",
-    "C": "C-B03-029",
-    "L": "L-B03-013",
-    "U": "U-B03-014",
-    "F": "F-B03-010"
+    "S": "S-B03-030",
+    "C": "C-B03-068",
+    "L": "L-B03-121",
+    "U": "U-B03-020",
+    "F": "F-B03-011"
   },
   "limitations": [
-    "Deep Research出力は依頼文の再掲であり、研究報告ではなかった",
-    "補足・原著Methods・独立学術査読が未完了",
-    "全241種の調査ではない",
-    "一部論文は要旨または検索本文のみの閲覧",
-    "書籍本文の執筆は未着手"
+    "Okelo/Nissar/Irish/Bowmaker/Barends等の本文・補足の未取得を資料ごとに残す",
+    "独立したAI担当レビューと人間の学術査読を区別する",
+    "全241種の網羅調査ではない",
+    "原著の統計解析は再実行していない",
+    "書籍本文は未執筆"
   ],
-  "base_prior_data_unchanged": true
+  "base_prior_data_unchanged": true,
+  "deliverable_stage": "追加調査・初稿固定・独立AI検証・修正・再検証済み（全10問は限定的回答）",
+  "base_commit": "8f7e4a53765c09b79594d40dcb9a2b52c7014942",
+  "work_branch": "research/B03-color-followup-20261121",
+  "prior_pr": {
+    "number": 6,
+    "state": "merged",
+    "merged_at": "2026-11-21T05:12:53Z"
+  },
+  "pr_policy": {
+    "draft_required": true,
+    "reason": "原著方法・補足・重要なデータ不一致の確認待ちが残る",
+    "auto_merge": false,
+    "main_direct_write": false
+  },
+  "change_counts": {
+    "sources_added": 18,
+    "sources_existing_reading_updated": 11,
+    "claims_added": 39,
+    "claims_existing_audited": 28,
+    "searches_added": 108,
+    "unresolved_added": 6,
+    "unresolved_existing_updated": 13,
+    "unresolved_fully_resolved": 0,
+    "figures_added": 1,
+    "figures_existing_updated": 9
+  },
+  "next_review_id": "R-B03-027",
+  "deliverable_ready": true,
+  "independent_review": {
+    "completed": true,
+    "reviewers": 3,
+    "important_claims_covered": 67,
+    "individual_review_records": 68,
+    "independent_findings": 11,
+    "distinct_independent_findings": 10,
+    "additional_locator_correction": 1,
+    "fixes_rechecked": true,
+    "human_academic_peer_review": false,
+    "all_original_full_texts_verified": false
+  },
+  "source_access_counts": {
+    "全文の該当箇所": 23,
+    "要旨のみ": 5,
+    "一部": 1
+  },
+  "unresolved_status_counts": {
+    "部分解消": 11,
+    "未解消": 2,
+    "確認待ち": 6
+  },
+  "publication": {
+    "state": "GitHub登録前",
+    "planned_draft": true,
+    "prior_pr": 6
+  },
+  "completed_at_utc": "2026-11-21T06:05:55.290670+00:00"
 }

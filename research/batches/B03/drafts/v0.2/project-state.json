@@ -1,0 +1,55 @@
+{
+  "project": "odoleon",
+  "batch": "B03",
+  "research_date": "2026-11-21",
+  "timezone": "Asia/Tokyo",
+  "version": "0.2-initial-limited",
+  "is_complete": false,
+  "edition_cutoff": "2026-11-20",
+  "plan_version": "1.0",
+  "classification": {
+    "source": "B00取得版 The Reptile Database",
+    "accepted_species": 241,
+    "genera": 12,
+    "taxon_id_range": [
+      "T0001",
+      "T0241"
+    ],
+    "changed": false
+  },
+  "counts": {
+    "questions": 10,
+    "sources": 11,
+    "claims": 28,
+    "searches": 12,
+    "unresolved": 13,
+    "figures": 9
+  },
+  "question_statuses": {
+    "Q07-01": "限定的回答",
+    "Q07-02": "限定的回答",
+    "Q07-03": "限定的回答",
+    "Q07-04": "限定的回答",
+    "Q07-05": "限定的回答",
+    "Q08-01": "限定的回答",
+    "Q08-02": "限定的回答",
+    "Q08-03": "限定的回答",
+    "Q08-04": "限定的回答",
+    "Q08-05": "限定的回答"
+  },
+  "next_ids": {
+    "S": "S-B03-012",
+    "C": "C-B03-029",
+    "L": "L-B03-013",
+    "U": "U-B03-014",
+    "F": "F-B03-010"
+  },
+  "limitations": [
+    "Deep Research出力は依頼文の再掲であり、研究報告ではなかった",
+    "補足・原著Methods・独立学術査読が未完了",
+    "全241種の調査ではない",
+    "一部論文は要旨または検索本文のみの閲覧",
+    "書籍本文の執筆は未着手"
+  ],
+  "base_prior_data_unchanged": true
+}

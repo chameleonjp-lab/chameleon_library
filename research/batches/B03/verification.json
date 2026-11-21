@@ -1,0 +1,232 @@
+{
+  "checked_at": "2026-11-21T06:05:55.423202+00:00",
+  "timezone_display": "Asia/Tokyo",
+  "checks": [
+    {
+      "check": "S IDs unique and consecutive",
+      "passed": true,
+      "detail": "29 records"
+    },
+    {
+      "check": "C IDs unique and consecutive",
+      "passed": true,
+      "detail": "67 records"
+    },
+    {
+      "check": "L IDs unique and consecutive",
+      "passed": true,
+      "detail": "120 records"
+    },
+    {
+      "check": "U IDs unique and consecutive",
+      "passed": true,
+      "detail": "19 records"
+    },
+    {
+      "check": "F IDs unique and consecutive",
+      "passed": true,
+      "detail": "10 records"
+    },
+    {
+      "check": "ten question identifiers",
+      "passed": true,
+      "detail": "Q07-01–Q08-05"
+    },
+    {
+      "check": "question states",
+      "passed": true,
+      "detail": "Controlled vocabulary"
+    },
+    {
+      "check": "source access and formal bibliography",
+      "passed": true,
+      "detail": "No unread methods inferred"
+    },
+    {
+      "check": "DOI de-duplication",
+      "passed": true,
+      "detail": "Same DOI has one S ID; reading history may have multiple entries"
+    },
+    {
+      "check": "claim references and locations",
+      "passed": true,
+      "detail": "Every claim has existing Q/S and source locator"
+    },
+    {
+      "check": "claim judgement fields",
+      "passed": true,
+      "detail": "Conditions, importance/reason, evidence status, adoption"
+    },
+    {
+      "check": "question claim links",
+      "passed": true,
+      "detail": "Question ledgers link to existing evidence"
+    },
+    {
+      "check": "unresolved next steps",
+      "passed": true,
+      "detail": "All open records have material, next task and owner"
+    },
+    {
+      "check": "figure links",
+      "passed": true,
+      "detail": "Measured/model/schematic/unknown distinctions present"
+    },
+    {
+      "check": "figure sources cover linked claims",
+      "passed": true,
+      "detail": "Every plotted claim traces to its original sources"
+    },
+    {
+      "check": "question sources cover linked claims",
+      "passed": true,
+      "detail": "Question summaries retain the sources of each linked claim"
+    },
+    {
+      "check": "fixed project assumptions",
+      "passed": true,
+      "detail": "No change to B00 cutoff/classification/ID range"
+    },
+    {
+      "check": "count sources",
+      "passed": true,
+      "detail": "29"
+    },
+    {
+      "check": "count claims",
+      "passed": true,
+      "detail": "67"
+    },
+    {
+      "check": "count questions",
+      "passed": true,
+      "detail": "10"
+    },
+    {
+      "check": "count searches",
+      "passed": true,
+      "detail": "120"
+    },
+    {
+      "check": "count unresolved",
+      "passed": true,
+      "detail": "19"
+    },
+    {
+      "check": "count figures",
+      "passed": true,
+      "detail": "10"
+    },
+    {
+      "check": "next identifiers",
+      "passed": true,
+      "detail": "Continue existing sequences"
+    },
+    {
+      "check": "draft PR policy",
+      "passed": true,
+      "detail": "Open research remains; no automatic merge"
+    },
+    {
+      "check": "preserved old S IDs",
+      "passed": true,
+      "detail": "No legacy ID removed or reused for a different record"
+    },
+    {
+      "check": "preserved old C IDs",
+      "passed": true,
+      "detail": "No legacy ID removed or reused for a different record"
+    },
+    {
+      "check": "preserved old U IDs",
+      "passed": true,
+      "detail": "No legacy ID removed or reused for a different record"
+    },
+    {
+      "check": "preserved old F IDs",
+      "passed": true,
+      "detail": "No legacy ID removed or reused for a different record"
+    },
+    {
+      "check": "B00–B02 unchanged",
+      "passed": true,
+      "detail": {
+        "protected_files": 106,
+        "changed": []
+      }
+    },
+    {
+      "check": "frozen v0.2",
+      "passed": true,
+      "detail": {
+        "files": 15,
+        "changed": []
+      }
+    },
+    {
+      "check": "frozen v1.0-initial",
+      "passed": true,
+      "detail": {
+        "files": 34,
+        "changed": []
+      }
+    },
+    {
+      "check": "original v0.1 unchanged",
+      "passed": true,
+      "detail": "Compared to input audit"
+    },
+    {
+      "check": "S001 crystal count arithmetic",
+      "passed": true,
+      "detail": "Independent sums of transcribed counts; not reanalysis of measurements"
+    },
+    {
+      "check": "S006 published file hashes",
+      "passed": true,
+      "detail": "Recorded hashes compared to Figshare; no statistic refit"
+    },
+    {
+      "check": "S006 sampling units",
+      "passed": true,
+      "detail": "Rows are not independent animals"
+    },
+    {
+      "check": "S002 lineage transcription arithmetic",
+      "passed": true,
+      "detail": "21 original lineage/population rows; 116 males; no automatic current species assignment"
+    },
+    {
+      "check": "specimen crosswalk",
+      "passed": true,
+      "detail": "13 catalogue-ID links only; no old-name wholesale replacement"
+    },
+    {
+      "check": "independent review coverage",
+      "passed": true,
+      "detail": "Every important claim has a recorded reading scope and review outcome"
+    },
+    {
+      "check": "all saved JSON parse",
+      "passed": true,
+      "detail": {
+        "files": 60,
+        "errors": []
+      }
+    },
+    {
+      "check": "review fixes rechecked",
+      "passed": true,
+      "detail": "Independent findings rechecked; source-level unresolved work remains open"
+    }
+  ],
+  "passed": true,
+  "passed_count": 41,
+  "failed_count": 0,
+  "limits": [
+    "Document consistency and elementary arithmetic only",
+    "Authors’ statistical analyses were not reproduced",
+    "Unobtained original methods remain unverified",
+    "GitHub readback/mergeability are recorded separately after publication"
+  ]
+}
