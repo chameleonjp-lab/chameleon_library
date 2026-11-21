@@ -1,0 +1,131 @@
+{
+  "source_id": "S-B16-009",
+  "edition_cutoff": "2026-11-20",
+  "edition_status": "次版候補。締切時点の固定版未確認。",
+  "recorded_at_utc": "2026-11-21T15:08:38.828973+00:00",
+  "recorded_at_jst": "2026-11-22T00:08:38.828973+09:00",
+  "query": {
+    "years": [
+      2020,
+      2024
+    ],
+    "taxonomy": "CITES",
+    "taxon": "Chamaeleonidae",
+    "taxon_concept_id": 243,
+    "importer": "JP",
+    "importer_api_id": 244,
+    "exporters": "all",
+    "term": "LIV/live",
+    "term_api_id": 57,
+    "source": "all, retaining blank",
+    "purpose": "all, retaining blank",
+    "units": "all retrieved; accept only verified number units for calculation",
+    "report": "comparative tabulation",
+    "reexports": "include; retain Origin",
+    "reporters": "importer and exporter in separate columns"
+  },
+  "public_endpoint_discovery": "公開trade.cites.orgトップページが配布するcites_trade JavaScript内の読取用API/ダウンロード先を確認。認証・個人データ・非公開領域は使用しない。",
+  "filters": [
+    [
+      "filters[time_range_start]",
+      "2020"
+    ],
+    [
+      "filters[time_range_end]",
+      "2024"
+    ],
+    [
+      "filters[exporters_ids][]",
+      "all_exp"
+    ],
+    [
+      "filters[importers_ids][]",
+      "244"
+    ],
+    [
+      "filters[sources_ids][]",
+      "all_sou"
+    ],
+    [
+      "filters[purposes_ids][]",
+      "all_pur"
+    ],
+    [
+      "filters[terms_ids][]",
+      "57"
+    ],
+    [
+      "filters[taxon_concepts_ids][]",
+      "243"
+    ],
+    [
+      "filters[selection_taxon]",
+      "taxonomic_cascade"
+    ],
+    [
+      "filters[report_type]",
+      "comptab"
+    ],
+    [
+      "filters[csv_separator]",
+      "comma"
+    ]
+  ],
+  "retrieval_urls": [
+    "https://trade.cites.org/en/cites_trade/exports/download.json?filters%5Btime_range_start%5D=2020&filters%5Btime_range_end%5D=2024&filters%5Bexporters_ids%5D%5B%5D=all_exp&filters%5Bimporters_ids%5D%5B%5D=244&filters%5Bsources_ids%5D%5B%5D=all_sou&filters%5Bpurposes_ids%5D%5B%5D=all_pur&filters%5Bterms_ids%5D%5B%5D=57&filters%5Btaxon_concepts_ids%5D%5B%5D=243&filters%5Bselection_taxon%5D=taxonomic_cascade&filters%5Breport_type%5D=comptab&filters%5Bcsv_separator%5D=comma",
+    "https://trade.cites.org/en/cites_trade/shipments?filters%5Btime_range_start%5D=2020&filters%5Btime_range_end%5D=2024&filters%5Bexporters_ids%5D%5B%5D=all_exp&filters%5Bimporters_ids%5D%5B%5D=244&filters%5Bsources_ids%5D%5B%5D=all_sou&filters%5Bpurposes_ids%5D%5B%5D=all_pur&filters%5Bterms_ids%5D%5B%5D=57&filters%5Btaxon_concepts_ids%5D%5B%5D=243&filters%5Bselection_taxon%5D=taxonomic_cascade&filters%5Breport_type%5D=comptab&filters%5Bcsv_separator%5D=comma",
+    "https://trade.cites.org/en/cites_trade/exports/download?filters%5Btime_range_start%5D=2020&filters%5Btime_range_end%5D=2024&filters%5Bexporters_ids%5D%5B%5D=all_exp&filters%5Bimporters_ids%5D%5B%5D=244&filters%5Bsources_ids%5D%5B%5D=all_sou&filters%5Bpurposes_ids%5D%5B%5D=all_pur&filters%5Bterms_ids%5D%5B%5D=57&filters%5Btaxon_concepts_ids%5D%5B%5D=243&filters%5Bselection_taxon%5D=taxonomic_cascade&filters%5Breport_type%5D=comptab&filters%5Bcsv_separator%5D=comma"
+  ],
+  "lookup_urls": [
+    "https://trade.cites.org/api/v1/auto_complete_taxon_concepts?locale=en&taxonomy=CITES&taxon_concept_query=Chamaeleonidae&visibility=cites_trade",
+    "https://trade.cites.org/api/v1/geo_entities?geo_entity_types_set=4&locale=en",
+    "https://trade.cites.org/api/v1/terms?locale=en"
+  ],
+  "inputs": [
+    {
+      "name": "japan-comptab.csv",
+      "bytes": 38468,
+      "sha256": "86c536dc007230bc0a4efab51f2da55fab7755e488c5d123c0e94edf956b5dff",
+      "storage": "原資料は一時作業領域のみ。公開repoには保存しない。"
+    },
+    {
+      "name": "japan-comptab.json",
+      "bytes": 115672,
+      "sha256": "743fa40aae9b303fcc4b3cb45cd626b8103eaa0d5085ceb147d3f395770abbcb",
+      "storage": "原資料は一時作業領域のみ。公開repoには保存しない。"
+    },
+    {
+      "name": "japan-count.json",
+      "bytes": 52,
+      "sha256": "91c082c3ad1ab5681f37bc96074cfeb4484d55523b937ccb50b6f8d5c54c8a82",
+      "storage": "原資料は一時作業領域のみ。公開repoには保存しない。"
+    },
+    {
+      "name": "taxon-query.json",
+      "bytes": 357,
+      "sha256": "827d6d1404753d93be8d9442777258652fa8a81bc517f87b91362560655ce579",
+      "storage": "原資料は一時作業領域のみ。公開repoには保存しない。"
+    },
+    {
+      "name": "geo.json",
+      "bytes": 21254,
+      "sha256": "dcfdf1df91536dbab0774e5b5ce3a68b6101a9cb3ea393432809d7a6ff969fdf",
+      "storage": "原資料は一時作業領域のみ。公開repoには保存しない。"
+    },
+    {
+      "name": "terms.json",
+      "bytes": 4837,
+      "sha256": "b8297141c7895f1e28821ac11d36293085133bc18b8a039814eb0e4882a56151",
+      "storage": "原資料は一時作業領域のみ。公開repoには保存しない。"
+    }
+  ],
+  "calculation_script": "scripts/aggregate_trade.py",
+  "reproduction_command": "python research/batches/B16/scripts/aggregate_trade.py <separately_obtained.csv> --json-export <separately_obtained.json> --count-response <separately_obtained-count.json>",
+  "reproduction_limit": "将来の同じURLは更新後データを返し得る。SHA256が異なる場合は別版。原入力を公開できないので、このrepo単独で元版を再取得できるとは保証しない。",
+  "not_done": [
+    "国別年次報告の提出履歴の全照合",
+    "許可発行量/実量の国別確認",
+    "shipment-levelデータからの匿名許可対応",
+    "個別法的履歴・原物同定の確認"
+  ]
+}

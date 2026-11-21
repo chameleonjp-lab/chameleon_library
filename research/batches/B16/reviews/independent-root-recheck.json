@@ -1,0 +1,29 @@
+{
+  "reviewer": "root（初稿作成者とは別のAI）",
+  "checked_at_utc": "2026-11-21T15:41:43.292371+00:00",
+  "initial_review": "independent-root-review.json",
+  "important_claims": 34,
+  "initial_claim_coverage": 34,
+  "changed_claims_rechecked": [
+    "C-B16-027",
+    "C-B16-032"
+  ],
+  "findings": [
+    {
+      "id": "IR-B16-01",
+      "resolved": true,
+      "recheck": "C027と報告・質問の表現は締約国となった日へ統一され、出典は当該日付を記載するS019に限定。S003を1980年の直接根拠から除外。"
+    },
+    {
+      "id": "IR-B16-02",
+      "resolved": true,
+      "recheck": "2011年表の属履歴とAC32 Annex Table9脚注53の旧名記述を別に示した。未取得全文・個別履歴の制限を維持。"
+    }
+  ],
+  "remaining_findings": 0,
+  "frozen_files_checked": 26,
+  "frozen_files_unchanged": true,
+  "human_peer_review": false,
+  "scientifically_complete": false,
+  "verdict": "取得範囲を限定した5問の調査成果として提出可。個別取引の法的可否や全種履歴を確認済みとする判定ではない。"
+}

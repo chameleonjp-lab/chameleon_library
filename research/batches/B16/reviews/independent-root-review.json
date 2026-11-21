@@ -1,0 +1,451 @@
+{
+  "reviewer": "root（B16初稿作成者とは別のAI）",
+  "checked_at_utc": "2026-11-21T15:35:54.174122+00:00",
+  "review_type": "固定初稿への独立AI検証。人間の学術査読ではない。",
+  "frozen_manifest_sha256": "03a54061108d85c1e57e44e07608e96a407afbb63071ffe5afb3e84332bdf54a",
+  "fixed_files_checked": 26,
+  "fixed_files_unchanged": true,
+  "important_claims_total": 34,
+  "important_claims_checked": 34,
+  "coverage": [
+    {
+      "claim_id": "C-B16-001",
+      "source_ids": [
+        "S-B16-002",
+        "S-B16-003"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "原条約Art.I(c,d)をUNTS原文で確認。国境取引と国内売買を区別。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-002",
+      "source_ids": [
+        "S-B16-002",
+        "S-B16-003"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "原条約Art.IV(2,4,5)、生存影響・適法取得・輸送・輸入書類の原文確認。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-003",
+      "source_ids": [
+        "S-B16-002",
+        "S-B16-003"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "原条約Art.III(3)(c)、通常経路の主として商業目的でない条件を確認。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-004",
+      "source_ids": [
+        "S-B16-002",
+        "S-B16-003",
+        "S-B16-008"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "Art.VII(4,5)原文とConf.10.16(Rev.CoP19)の公式検索収録本文。全例外や個体の可否は未確認。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-005",
+      "source_ids": [
+        "S-B16-004",
+        "S-B16-005"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "オランダ官報Tractatenblad2026-100のChamaeleonidae全欄、12属とB.perarmata例外を確認。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-006",
+      "source_ids": [
+        "S-B16-004",
+        "S-B16-005",
+        "S-B16-006"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "B00固定241種12属を変更せず、法的履歴の個別確認とはしていない制限を確認。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-007",
+      "source_ids": [
+        "S-B16-012",
+        "S-B16-026",
+        "S-B16-017"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "経産省公式案内・FAQの検索収録本文で生体II/III事前確認を確認。直接本文403・例外未読という制限を維持。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-008",
+      "source_ids": [
+        "S-B16-014",
+        "S-B16-016"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "環境省公式Excelを別途取得しK603/L603/M603/N603を確認。37665を日付系で確認。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-009",
+      "source_ids": [
+        "S-B16-015",
+        "S-B16-014"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "環境省登録制度の概要・対象となる個体等を確認。輸出入文書との区別を支持。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-010",
+      "source_ids": [
+        "S-B16-001"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "CITES Guide §2–3とAnnex1で比較表の集計単位を確認。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-011",
+      "source_ids": [
+        "S-B16-001"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "Guide比較表と報告差の説明、同じ移動を両側加算しないことを確認。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-012",
+      "source_ids": [
+        "S-B16-001"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "Guide Annex1/2のNARと旧空欄、生体LIVと単位を確認。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-013",
+      "source_ids": [
+        "S-B16-001",
+        "S-B16-007"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "Guide Annex3のpurpose T/S/Pとsourceを別項目として確認。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-014",
+      "source_ids": [
+        "S-B16-001",
+        "S-B16-007"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "Guide年次報告期限と不完全・遅延について確認。全提出状況を取得済みとしない。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-015",
+      "source_ids": [
+        "S-B16-001"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "Guide §4の発行許可と実使用、未使用、年差等を確認。原因の個別割当をしていない。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-016",
+      "source_ids": [
+        "S-B16-001",
+        "S-B16-003"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "Guide Annex1 Origin空欄が未報告も含むこと、原条約再輸出定義を確認。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-017",
+      "source_ids": [
+        "S-B16-001"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "Guide §3.2の大きい側の利用、gross/netと比較表の相違を確認。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-018",
+      "source_ids": [
+        "S-B16-001",
+        "S-B16-007"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "Guide Annex3 W/Rの定義を確認。Rを野外採取ゼロとしない。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-019",
+      "source_ids": [
+        "S-B16-007",
+        "S-B16-008",
+        "S-B16-001"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "Guide Annex3 C/Fと公式検索で取得したConf.10.16 para2(ii)A–Cの繁殖群条件を照合。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-020",
+      "source_ids": [
+        "S-B16-001",
+        "S-B16-010"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "Guide §4.2 Source Iは押収後の合法・許可取引という説明を確認。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-021",
+      "source_ids": [
+        "S-B16-001",
+        "S-B16-022",
+        "S-B16-023"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "Guide収録対象の限界と、別報告の存在・取得範囲から数量推定を見送る判断を確認。UNODCの全分析を今回再読した意味ではない。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-022",
+      "source_ids": [
+        "S-B16-001",
+        "S-B16-007",
+        "S-B16-008"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "上記条約/コード定義から、個体監査や保全効果を保証しない範囲制限を確認。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-023",
+      "source_ids": [
+        "S-B16-020"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "Carpenter2004著者掲載原文§2/Table1/§3.2の845013、1977–2001、輸入側を確認。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-024",
+      "source_ids": [
+        "S-B16-020",
+        "S-B16-001"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "Carpenter2004 §2とGuide FAQの報告側の包括性の違いを比較。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-025",
+      "source_ids": [
+        "S-B16-020"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "同2004 §3.1の日本3.2%、歴史期間と丸めを確認。普及率へ換算しない。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-026",
+      "source_ids": [
+        "S-B16-020",
+        "S-B16-021",
+        "S-B16-009"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "2005出版社の方法抜粋はUNEP-WCMC比較表・輸入側報告と記す。2004と資料系統の重なり、独立性未確定の範囲を確認。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-027",
+      "source_ids": [
+        "S-B16-019",
+        "S-B16-003"
+      ],
+      "result": "修正推奨",
+      "checked_scope": "外務省は1980-11-04に締約国、経産省は同日に発効と記す。加入手続との語の区別と原資料対応を修正推奨。京都1992は外務省で確認。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": [
+        "IR-B16-01"
+      ]
+    },
+    {
+      "claim_id": "C-B16-028",
+      "source_ids": [
+        "S-B16-018"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "税関2026-08-08の0106.20-031行とNO/KGを確認。トカゲ亜目全体からカメレオン数を取り出さない。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-029",
+      "source_ids": [
+        "S-B16-001",
+        "S-B16-018",
+        "S-B16-019",
+        "S-B16-020"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "制度史と人気/飼育史の因果を分け、未取得の受容史料を補ったことにしない方針を確認。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-030",
+      "source_ids": [
+        "S-B16-009",
+        "S-B16-001"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "取得時刻/ハッシュ、締切版未確認による次版候補扱いを確認。CSV再計算が保存JSONと完全一致。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-031",
+      "source_ids": [
+        "S-B16-009",
+        "S-B16-006"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "CSVの53ラベル/属止まり2ラベルを再集計し、種数と呼ばない制限を確認。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-032",
+      "source_ids": [
+        "S-B16-024",
+        "S-B16-025"
+      ],
+      "result": "修正推奨",
+      "checked_scope": "2011属履歴とAC32 Table9脚注53の役割が違う。参照箇所を分けると旧名の根拠を追いやすい。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": [
+        "IR-B16-02"
+      ]
+    },
+    {
+      "claim_id": "C-B16-033",
+      "source_ids": [
+        "S-B16-011",
+        "S-B16-001"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "公式TradeView Methodsの対象物再分類・単位換算を確認し、同じ加工段階としない制限を支持。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    },
+    {
+      "claim_id": "C-B16-034",
+      "source_ids": [
+        "S-B16-001",
+        "S-B16-007"
+      ],
+      "result": "現状の制限内で支持",
+      "checked_scope": "Guide Annex3 source Dの附属書I動物・商業繁殖・登録施設の定義を確認。",
+      "not_claimed": "未取得原著・補足・法令例外・各取引実物を全確認した意味ではない。",
+      "finding_ids": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "IR-B16-01",
+      "severity": "medium",
+      "claim_ids": [
+        "C-B16-027"
+      ],
+      "locations": [
+        "claims.json",
+        "03-claims.md",
+        "01-report.md"
+      ],
+      "problem": "1980年11月4日を単に条約加入の日とする表現は、原資料の締約国となった日・日本についての発効日と、加入/批准の手続日を混同し得る。S003の1976年刊条約原文では1980年の日本の手続を裏付けられない。",
+      "requested_change": "日本について条約が発効した日、または締約国となった日と表現する。根拠はS019の締約国数/我が国の貢献、必要なら既存S001 Annex4のentry into forceを用い、S003を1980年の直接根拠としない。",
+      "evidence_urls": [
+        "https://www.mofa.go.jp/mofaj/gaiko/kankyo/jyoyaku/wasntn.html",
+        "https://www.meti.go.jp/policy/external_economy/trade_control/02_exandim/06_washington/cites_about.html"
+      ]
+    },
+    {
+      "id": "IR-B16-02",
+      "severity": "low",
+      "claim_ids": [
+        "C-B16-032"
+      ],
+      "locations": [
+        "claims.json exact_locations",
+        "evidence.md"
+      ],
+      "problem": "2011履歴表の該当行という参照と、spinosus旧名を直接説明するAC32脚注の役割が一つにまとめられ、どちらで旧名を照合したかを追いにくい。",
+      "requested_change": "2011年表はBradypodion spp.等の属の掲載履歴、旧名Bradypodion spinosumの直接の参照はAC32 Annex Table9脚注53と分ける。未取得全文や個別Species+履歴の限界は維持する。",
+      "evidence_urls": [
+        "https://cites.org/sites/default/files/eng/resources/pub/checklist11/History_of_CITES_listings.pdf",
+        "https://cites.org/sites/default/files/documents/E-AC32-15-01.pdf"
+      ]
+    }
+  ],
+  "calculation_recheck": {
+    "input_sha_matches": true,
+    "comparative_rows": 363,
+    "distinct_taxon_labels": 53,
+    "genus_labels": [
+      "Calumma spp.",
+      "Furcifer spp."
+    ],
+    "importer_sum": 49040,
+    "exporter_sum": 48611,
+    "both_reporters_added": false,
+    "original_csv_json_equal": true,
+    "saved_aggregate_exact_equal": true,
+    "query_count_endpoint_total": 2071,
+    "query_count_is_not_claimed_to_be_rows_or_animals": true,
+    "edition_quarantine_preserved": true
+  },
+  "verdict": "2点修正後に限定的回答として再確認する。科学的・法的網羅性の完了ではない。",
+  "classification_recheck": {
+    "all_241_T_name_pairs_match_fixed_B00": true,
+    "all_51_observed_name_pairs_match_fixed_B00": true,
+    "spreadsheet_date_37665": "2003-02-13"
+  }
+}
