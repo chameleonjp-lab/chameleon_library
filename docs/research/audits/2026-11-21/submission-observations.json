@@ -1,6 +1,6 @@
 {
   "repository": "chameleonjp-lab/chameleon_library",
-  "observed_at": "2026-11-21T10:11:22.050Z",
+  "observed_at": "2026-11-21T10:16:56.800Z",
   "observed_main": "47e94326bb0717c80f3c41b2845c5d215762899b",
   "pull_requests": [
     {
@@ -28,6 +28,32 @@
       "merged": false,
       "merged_at": null,
       "merge_commit_sha": null
+    },
+    {
+      "number": 10,
+      "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/10",
+      "head": "maintenance/research-followup-20261121",
+      "head_sha": "bfa94bc7d17810f0f9dc5318a4ded300091f460f",
+      "base": "main",
+      "base_sha": "47e94326bb0717c80f3c41b2845c5d215762899b",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "merged_at": null,
+      "merge_commit_sha": null
+    },
+    {
+      "number": 11,
+      "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/11",
+      "head": "research/B04-senses-20261121",
+      "head_sha": "c601e80d73e3465c35cfd3d6a1a8d78c35ca473b",
+      "base": "main",
+      "base_sha": "47e94326bb0717c80f3c41b2845c5d215762899b",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "merged_at": null,
+      "merge_commit_sha": null
     }
   ],
   "workflow_observations": [
@@ -42,7 +68,53 @@
       "head_sha": "9852b865dc98dbd7bce8dbe16ea7b21edc66eae6",
       "run_id": 44892680267,
       "conclusion": "success"
+    },
+    {
+      "pr": 9,
+      "head_sha": "d368b67c934572a05dd50e9e7eec81e33ab24f8d",
+      "run_id": 44892802832,
+      "conclusion": "success"
+    },
+    {
+      "pr": 10,
+      "head_sha": "bfa94bc7d17810f0f9dc5318a4ded300091f460f",
+      "run_id": 44893255589,
+      "conclusion": "success"
+    },
+    {
+      "pr": 11,
+      "head_sha": "634dd3d7d37152ad803347e5bf0f3654a6cb63c0",
+      "run_id": 44893391758,
+      "conclusion": "success"
     }
   ],
-  "note": "取得時点の観測。PRのマージと科学的調査完了を区別する。PR #1〜#7の初回照合はgithub-observed.jsonに保持。"
+  "note": "取得時点の観測。PRのマージと科学的調査完了を区別する。PR #1〜#7の初回照合はgithub-observed.jsonに保持。",
+  "previous_observations": [
+    {
+      "number": 8,
+      "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/8",
+      "head": "maintenance/research-management-20261121",
+      "head_sha": "4081f65af332ef01fe591998e3659c1249a362ee",
+      "base": "main",
+      "base_sha": "78bf621eb552798218d3da98fbc38748a27f6f5a",
+      "state": "closed",
+      "draft": false,
+      "merged": true,
+      "merged_at": "2026-11-21T09:59:36Z",
+      "merge_commit_sha": "47e94326bb0717c80f3c41b2845c5d215762899b"
+    },
+    {
+      "number": 9,
+      "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/9",
+      "head": "research/B05-feeding-20261121",
+      "head_sha": "d368b67c934572a05dd50e9e7eec81e33ab24f8d",
+      "base": "main",
+      "base_sha": "47e94326bb0717c80f3c41b2845c5d215762899b",
+      "state": "open",
+      "draft": true,
+      "merged": false,
+      "merged_at": null,
+      "merge_commit_sha": null
+    }
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "chameleonjp-lab/chameleon_library",
-  "updated_at": "2026-11-21T19:08:31.298220+09:00",
+  "updated_at": "2026-11-21T19:16:57.857881+09:00",
   "observed_main": "47e94326bb0717c80f3c41b2845c5d215762899b",
   "edition_cutoff": "2026-11-20",
   "classification": {
@@ -94,7 +94,7 @@
             "issue": "U-B00-012",
             "state": "部分前進・継続",
             "owner": "B04",
-            "pr": null
+            "pr": 11
           }
         ],
         "new_sources": 0,
@@ -381,10 +381,10 @@
           "限定的回答": 5
         },
         "branch": "research/B04-senses-20261121",
-        "pr": null,
-        "pr_url": null,
-        "publication_state": "Draft PR提出準備",
-        "entry": null,
+        "pr": 11,
+        "pr_url": "https://github.com/chameleonjp-lab/chameleon_library/pull/11",
+        "publication_state": "Draft PR・未マージ",
+        "entry": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B04-senses-20261121/research/batches/B04/README.md",
         "record_counts": {
           "sources": 25,
           "claims": 40,
@@ -410,7 +410,8 @@
           "固定初稿・独立照合・修正と再確認",
           "引継ぎ・機械検証記録"
         ],
-        "note": "資料総数は全文確認件数や独立研究数ではない。mainには未反映。"
+        "note": "資料総数は全文確認件数や独立研究数ではない。mainには未反映。",
+        "dependency_pr": 10
       }
     },
     {

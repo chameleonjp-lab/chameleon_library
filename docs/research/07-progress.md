@@ -14,7 +14,7 @@ GitHub確認日：2026年11月21日（日本時間）。確認したmain：`47e9
 | [B01](../../research/batches/B01/README.md) 進化・分布・多様性 | CH03・CH04・CH05 / 15 | 限定的回答6 / 回答あり9 | 76/152/102/47 | [#3](https://github.com/chameleonjp-lab/chameleon_library/pull/3) マージ済み | — |
 | [B02](../../research/batches/B02/README.md) 体の構造 | CH06 / 5 | 限定的回答5 | 71/131/95/52 | [#5](https://github.com/chameleonjp-lab/chameleon_library/pull/5) マージ済み、[#4](https://github.com/chameleonjp-lab/chameleon_library/pull/4) マージ済み | — |
 | [B03](../../research/batches/B03/README.md) 色の仕組みと使い方 | CH07・CH08 / 10 | 限定的回答10 | 29/67/120/19 | [#7](https://github.com/chameleonjp-lab/chameleon_library/pull/7) マージ済み、[#6](https://github.com/chameleonjp-lab/chameleon_library/pull/6) マージ済み | — |
-| B04 眼と感覚 | CH09 / 5 | 未着手5 | 0/0/0/0 | 提出準備 | 5問限定的回答。25資料/40主張/47検索/14未解決。独立照合と7指摘の再確認済み。 |
+| B04 眼と感覚 | CH09 / 5 | 未着手5 | 0/0/0/0 | [#11](https://github.com/chameleonjp-lab/chameleon_library/pull/11) Draft | 5問限定的回答。25資料/40主張/47検索/14未解決。独立照合と7指摘の再確認済み。 |
 | B05 舌と捕食機構 | CH10 / 5 | 未着手5 | 0/0/0/0 | [#9](https://github.com/chameleonjp-lab/chameleon_library/pull/9) Draft | 5問限定的回答。14資料/34主張/29検索/14未解決。独立照合と3指摘の再確認済み。 |
 | B06 環境と生理 | CH11・CH12 / 10 | 未着手10 | 0/0/0/0 | なし | — |
 | B07 行動と生存 | CH13・CH14 / 10 | 未着手10 | 0/0/0/0 | なし | — |
@@ -46,3 +46,7 @@ B04を先に始め、B00の基盤が使えるB05〜B08・B16、歴史・文化�
 管理整備の[PR #8](https://github.com/chameleonjp-lab/chameleon_library/pull/8)はマージ済み。B04・B05の各5問は、読めた範囲を明記した限定的回答である。両方が取り込まれた場合でも、本全体の調査が完了した意味にはならない。現存40問と提案10問を合わせても、B06〜B18の100問、既存の未解決票、B19の受入が残る。
 
 原著全文を読めた数と資料総数は区別し、内訳をprogress.jsonの提案欄へ残す。B00の追補は同じ原著の追加読解であり、新しい研究を増やしていない。両追補の採用後の検索番号はL031以降を確認する。
+
+## 提出したPRの取り込み順
+
+管理整備#8はマージ済み。[管理追補#10](https://github.com/chameleonjp-lab/chameleon_library/pull/10)を先に取り込み、その後に[B04 #11](https://github.com/chameleonjp-lab/chameleon_library/pull/11)を確認する。B04は同じ管理追補の履歴を含むため、この順序で共通ファイルを重複して扱わずに済む。[B05 #9](https://github.com/chameleonjp-lab/chameleon_library/pull/9)は独立している。両調査はDraftであり、資料の保存と研究完了を分ける。現在の状態は各PR画面が正本である。

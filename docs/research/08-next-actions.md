@@ -48,3 +48,7 @@ B02の`10-followup-prompt.md`と追補の`07-next-roadmap.md`は、その作成�
 本の仮情報締切は2026年11月20日、採用分類はB00取得版の241種・12属です。締切後の発表は次版候補へ分けます。調査日が締切後でも、締切前の原著を新しく確認することはできます。
 
 有料資料の購入、研究者への連絡、追加料金が生じる実行、破壊的変更は自動で行いません。公開する成果は自作の説明・書誌・判断記録を基本とし、第三者の原資料は利用条件が確認できる範囲に限ります。
+
+## 6. 今回の提出先から再開する
+
+管理整備#8はマージ済み。管理追補は[#10](https://github.com/chameleonjp-lab/chameleon_library/pull/10)、B04は[#11](https://github.com/chameleonjp-lab/chameleon_library/pull/11)、B05は[#9](https://github.com/chameleonjp-lab/chameleon_library/pull/9)。#10→#11の順で確認し、#9は独立して扱える。新しい実行では各PRの最新状態とmainを取り直し、マージされた資料だけをmainの件数へ反映する。両調査の未解決14票ずつとB00追補を読み、既存番号を再利用せず続ける。
