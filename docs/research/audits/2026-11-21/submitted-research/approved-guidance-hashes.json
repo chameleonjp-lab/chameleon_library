@@ -1,0 +1,17 @@
+{
+  "review": "independent-review-v2.json",
+  "root_review": "management-review.md",
+  "scope": "既存許可リストの現行README2件の照合値だけを更新。他の承認値・履歴保護・検査範囲を変更しない。",
+  "updates": [
+    {
+      "path": "README.md",
+      "previous_approved_sha256": "8772a15302434475f16da5a9c12f4c16faaa21e7a0d8bd7425069436ae42959c",
+      "approved_sha256": "be43fb11a7067b4ade8258caf1b07362b30f7ee443a13bcc583829f9b107130a"
+    },
+    {
+      "path": "docs/research/README.md",
+      "previous_approved_sha256": "079ae9f67b4f8ecaecbda3ca762336413ef374c09c637486e538d65bd588da91",
+      "approved_sha256": "006ef6a25525c88f3af9cf82200f8b66b4d529262e962017a812878be99e67e4"
+    }
+  ]
+}

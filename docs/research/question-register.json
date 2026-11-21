@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "chameleonjp-lab/chameleon_library",
-  "observed_main": "47e94326bb0717c80f3c41b2845c5d215762899b",
+  "observed_main": "f186882c4a9ae2c200139d076ee5ff72f647d937",
   "question_definition": "docs/research/01-book-outline.md",
   "initial_question_count": 150,
   "note": "mainの回答状態と未マージのproposalを分ける。回答ありは執筆受入済みを意味しない。",
@@ -274,7 +274,14 @@
       "question_text": "身体の計測、発生、成長、雌雄差を比較する際、標本や測定位置の違いをどう扱うか。",
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B02/01-report.md",
-      "proposal": null
+      "proposal": {
+        "stage": "追補の修正後再確認済み",
+        "status": "限定的回答",
+        "branch": "research/B02-growth-followup-20261121",
+        "pr": 18,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B02-growth-followup-20261121/research/batches/B02/followups/2026-11-21-growth-comparison/records.json"
+      }
     },
     {
       "question_id": "Q07-01",
@@ -319,7 +326,14 @@
       "question_text": "写真の照明・加工、人と他の動物の見え方、紫外線や蛍光は、色の説明に何を加えるか。",
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B03/01-report.md",
-      "proposal": null
+      "proposal": {
+        "stage": "追補の修正後再確認済み",
+        "status": "限定的回答",
+        "branch": "research/B03-followup-20261121",
+        "pr": 19,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B03-followup-20261121/research/batches/B03/followups/2026-11-21-fluorescence/records.json"
+      }
     },
     {
       "question_id": "Q08-01",
@@ -371,14 +385,15 @@
       "chapter_id": "CH09",
       "owner_batch": "B04",
       "question_text": "眼の構造、焦点を合わせる仕組み、視野は何によって測定されているか。",
-      "main_status": "未着手",
-      "evidence_path": null,
+      "main_status": "限定的回答",
+      "evidence_path": "research/batches/B04/questions.json",
       "proposal": {
+        "stage": "追補の修正後再確認済み",
         "status": "限定的回答",
-        "stage": "引継ぎ可能",
-        "branch": "research/B04-senses-20261121",
-        "pr": 11,
-        "note": "独立AI照合と修正後再確認済み。科学的完了・B19受入ではない。"
+        "branch": "research/B04-followup-20261121",
+        "pr": 13,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B04-followup-20261121/research/batches/B04/followups/2026-11-21-primary-recheck/records.json"
       }
     },
     {
@@ -386,14 +401,15 @@
       "chapter_id": "CH09",
       "owner_batch": "B04",
       "question_text": "左右の眼は探索、獲物の追跡、捕食、逃避の際にどのように動き、どの程度協調するか。",
-      "main_status": "未着手",
-      "evidence_path": null,
+      "main_status": "限定的回答",
+      "evidence_path": "research/batches/B04/questions.json",
       "proposal": {
+        "stage": "追補の修正後再確認済み",
         "status": "限定的回答",
-        "stage": "引継ぎ可能",
-        "branch": "research/B04-senses-20261121",
-        "pr": 11,
-        "note": "独立AI照合と修正後再確認済み。科学的完了・B19受入ではない。"
+        "branch": "research/B04-followup-20261121",
+        "pr": 13,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B04-followup-20261121/research/batches/B04/followups/2026-11-21-primary-recheck/records.json"
       }
     },
     {
@@ -401,14 +417,15 @@
       "chapter_id": "CH09",
       "owner_batch": "B04",
       "question_text": "距離、動き、色、紫外線などの見え方には、どの種でどのような証拠があるか。",
-      "main_status": "未着手",
-      "evidence_path": null,
+      "main_status": "限定的回答",
+      "evidence_path": "research/batches/B04/questions.json",
       "proposal": {
+        "stage": "追補の修正後再確認済み",
         "status": "限定的回答",
-        "stage": "引継ぎ可能",
-        "branch": "research/B04-senses-20261121",
-        "pr": 11,
-        "note": "独立AI照合と修正後再確認済み。科学的完了・B19受入ではない。"
+        "branch": "research/B04-followup-20261121",
+        "pr": 13,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B04-followup-20261121/research/batches/B04/followups/2026-11-21-primary-recheck/records.json"
       }
     },
     {
@@ -416,14 +433,15 @@
       "chapter_id": "CH09",
       "owner_batch": "B04",
       "question_text": "音、振動、におい、味、触覚など、視覚以外の感覚はどこまで研究されているか。",
-      "main_status": "未着手",
-      "evidence_path": null,
+      "main_status": "限定的回答",
+      "evidence_path": "research/batches/B04/questions.json",
       "proposal": {
+        "stage": "追補の修正後再確認済み",
         "status": "限定的回答",
-        "stage": "引継ぎ可能",
-        "branch": "research/B04-senses-20261121",
-        "pr": 11,
-        "note": "独立AI照合と修正後再確認済み。科学的完了・B19受入ではない。"
+        "branch": "research/B04-followup-20261121",
+        "pr": 13,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B04-followup-20261121/research/batches/B04/followups/2026-11-21-primary-recheck/records.json"
       }
     },
     {
@@ -431,14 +449,15 @@
       "chapter_id": "CH09",
       "owner_batch": "B04",
       "question_text": "行動実験から知覚を推定するとき、どの代替説明と測定上の限界を確認すべきか。",
-      "main_status": "未着手",
-      "evidence_path": null,
+      "main_status": "限定的回答",
+      "evidence_path": "research/batches/B04/questions.json",
       "proposal": {
+        "stage": "追補の修正後再確認済み",
         "status": "限定的回答",
-        "stage": "引継ぎ可能",
-        "branch": "research/B04-senses-20261121",
-        "pr": 11,
-        "note": "独立AI照合と修正後再確認済み。科学的完了・B19受入ではない。"
+        "branch": "research/B04-followup-20261121",
+        "pr": 13,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B04-followup-20261121/research/batches/B04/followups/2026-11-21-primary-recheck/records.json"
       }
     },
     {
@@ -446,14 +465,15 @@
       "chapter_id": "CH10",
       "owner_batch": "B05",
       "question_text": "舌を狙い、伸ばし、獲物を保持し、戻して飲み込む各段階はどの器官で支えられるか。",
-      "main_status": "未着手",
-      "evidence_path": null,
+      "main_status": "限定的回答",
+      "evidence_path": "research/batches/B05/questions.json",
       "proposal": {
+        "stage": "追補の修正後再確認済み",
         "status": "限定的回答",
-        "stage": "引継ぎ可能",
-        "branch": "research/B05-feeding-20261121",
-        "pr": 9,
-        "note": "独立AI照合と修正後再確認済み。科学的完了・B19受入ではない。"
+        "branch": "research/B05-followup-20261121",
+        "pr": 14,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B05-followup-20261121/research/batches/B05/followups/2026-11-21-primary-recheck/records.json"
       }
     },
     {
@@ -461,14 +481,15 @@
       "chapter_id": "CH10",
       "owner_batch": "B05",
       "question_text": "力を蓄えて放つ仕組みと、筋肉の働きはどの実験・計算で検証されるか。",
-      "main_status": "未着手",
-      "evidence_path": null,
+      "main_status": "限定的回答",
+      "evidence_path": "research/batches/B05/questions.json",
       "proposal": {
+        "stage": "追補の修正後再確認済み",
         "status": "限定的回答",
-        "stage": "引継ぎ可能",
-        "branch": "research/B05-feeding-20261121",
-        "pr": 9,
-        "note": "独立AI照合と修正後再確認済み。科学的完了・B19受入ではない。"
+        "branch": "research/B05-followup-20261121",
+        "pr": 14,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B05-followup-20261121/research/batches/B05/followups/2026-11-21-primary-recheck/records.json"
       }
     },
     {
@@ -476,14 +497,15 @@
       "chapter_id": "CH10",
       "owner_batch": "B05",
       "question_text": "舌の長さ、届く距離、速度、加速度、力を、体の大きさや温度の違いを保って比較できるか。",
-      "main_status": "未着手",
-      "evidence_path": null,
+      "main_status": "限定的回答",
+      "evidence_path": "research/batches/B05/questions.json",
       "proposal": {
+        "stage": "追補の修正後再確認済み",
         "status": "限定的回答",
-        "stage": "引継ぎ可能",
-        "branch": "research/B05-feeding-20261121",
-        "pr": 9,
-        "note": "独立AI照合と修正後再確認済み。科学的完了・B19受入ではない。"
+        "branch": "research/B05-followup-20261121",
+        "pr": 14,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B05-followup-20261121/research/batches/B05/followups/2026-11-21-primary-recheck/records.json"
       }
     },
     {
@@ -491,14 +513,15 @@
       "chapter_id": "CH10",
       "owner_batch": "B05",
       "question_text": "獲物の保持には粘液、形、接触、引き戻しがどう関わり、それぞれの根拠は何か。",
-      "main_status": "未着手",
-      "evidence_path": null,
+      "main_status": "限定的回答",
+      "evidence_path": "research/batches/B05/questions.json",
       "proposal": {
+        "stage": "追補の修正後再確認済み",
         "status": "限定的回答",
-        "stage": "引継ぎ可能",
-        "branch": "research/B05-feeding-20261121",
-        "pr": 9,
-        "note": "独立AI照合と修正後再確認済み。科学的完了・B19受入ではない。"
+        "branch": "research/B05-followup-20261121",
+        "pr": 14,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B05-followup-20261121/research/batches/B05/followups/2026-11-21-primary-recheck/records.json"
       }
     },
     {
@@ -506,14 +529,15 @@
       "chapter_id": "CH10",
       "owner_batch": "B05",
       "question_text": "成功率、届く範囲、失敗、幼体と成体、種間差から、この能力の制約をどう説明できるか。",
-      "main_status": "未着手",
-      "evidence_path": null,
+      "main_status": "限定的回答",
+      "evidence_path": "research/batches/B05/questions.json",
       "proposal": {
+        "stage": "追補の修正後再確認済み",
         "status": "限定的回答",
-        "stage": "引継ぎ可能",
-        "branch": "research/B05-feeding-20261121",
-        "pr": 9,
-        "note": "独立AI照合と修正後再確認済み。科学的完了・B19受入ではない。"
+        "branch": "research/B05-followup-20261121",
+        "pr": 14,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B05-followup-20261121/research/batches/B05/followups/2026-11-21-primary-recheck/records.json"
       }
     },
     {
@@ -523,7 +547,14 @@
       "question_text": "各種が利用する森林、低木、草地、乾燥地、地表などの場所を、どの観察で確認できるか。",
       "main_status": "未着手",
       "evidence_path": null,
-      "proposal": null
+      "proposal": {
+        "stage": "限定的回答・修正後再確認済み",
+        "status": "限定的回答",
+        "branch": "research/B06-environment-20261121",
+        "pr": 15,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B06-environment-20261121/research/batches/B06/questions.json"
+      }
     },
     {
       "question_id": "Q11-02",
@@ -532,7 +563,14 @@
       "question_text": "高さ、枝の太さ、植生、日当たり、湿度などの細かな環境をどのように選ぶか。",
       "main_status": "未着手",
       "evidence_path": null,
-      "proposal": null
+      "proposal": {
+        "stage": "限定的回答・修正後再確認済み",
+        "status": "限定的回答",
+        "branch": "research/B06-environment-20261121",
+        "pr": 15,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B06-environment-20261121/research/batches/B06/questions.json"
+      }
     },
     {
       "question_id": "Q11-03",
@@ -541,7 +579,14 @@
       "question_text": "1日の探索、採食、日光の利用、休息、睡眠には、種・性・季節でどのような違いがあるか。",
       "main_status": "未着手",
       "evidence_path": null,
-      "proposal": null
+      "proposal": {
+        "stage": "限定的回答・修正後再確認済み",
+        "status": "限定的回答",
+        "branch": "research/B06-environment-20261121",
+        "pr": 15,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B06-environment-20261121/research/batches/B06/questions.json"
+      }
     },
     {
       "question_id": "Q11-04",
@@ -550,7 +595,14 @@
       "question_text": "雨季・乾季、気温、繁殖の時期によって活動と見つかりやすさはどう変わるか。",
       "main_status": "未着手",
       "evidence_path": null,
-      "proposal": null
+      "proposal": {
+        "stage": "限定的回答・修正後再確認済み",
+        "status": "限定的回答",
+        "branch": "research/B06-environment-20261121",
+        "pr": 15,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B06-environment-20261121/research/batches/B06/questions.json"
+      }
     },
     {
       "question_id": "Q11-05",
@@ -559,7 +611,14 @@
       "question_text": "夜の観察地点、昼の活動場所、捕獲されやすさの違いは、生態の説明をどのように偏らせるか。",
       "main_status": "未着手",
       "evidence_path": null,
-      "proposal": null
+      "proposal": {
+        "stage": "限定的回答・修正後再確認済み",
+        "status": "限定的回答",
+        "branch": "research/B06-environment-20261121",
+        "pr": 15,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B06-environment-20261121/research/batches/B06/questions.json"
+      }
     },
     {
       "question_id": "Q12-01",
@@ -568,7 +627,14 @@
       "question_text": "野生では何を食べるか。直接観察、胃内容物、排出物などで、わかることと偏りはどう違うか。",
       "main_status": "未着手",
       "evidence_path": null,
-      "proposal": null
+      "proposal": {
+        "stage": "限定的回答・修正後再確認済み",
+        "status": "限定的回答",
+        "branch": "research/B06-environment-20261121",
+        "pr": 15,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B06-environment-20261121/research/batches/B06/questions.json"
+      }
     },
     {
       "question_id": "Q12-02",
@@ -577,7 +643,14 @@
       "question_text": "獲物の選択、餌の量、季節、体サイズ、植物などの摂取について、どの範囲で証拠があるか。",
       "main_status": "未着手",
       "evidence_path": null,
-      "proposal": null
+      "proposal": {
+        "stage": "限定的回答・修正後再確認済み",
+        "status": "限定的回答",
+        "branch": "research/B06-environment-20261121",
+        "pr": 15,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B06-environment-20261121/research/batches/B06/questions.json"
+      }
     },
     {
       "question_id": "Q12-03",
@@ -586,7 +659,14 @@
       "question_text": "どのように水を得て、体内の水分を保つか。種・地域・季節で何が違うか。",
       "main_status": "未着手",
       "evidence_path": null,
-      "proposal": null
+      "proposal": {
+        "stage": "限定的回答・修正後再確認済み",
+        "status": "限定的回答",
+        "branch": "research/B06-environment-20261121",
+        "pr": 15,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B06-environment-20261121/research/batches/B06/questions.json"
+      }
     },
     {
       "question_id": "Q12-04",
@@ -595,7 +675,14 @@
       "question_text": "体温、代謝、呼吸、活動と休息は、環境の温度や体の大きさとどう関係するか。",
       "main_status": "未着手",
       "evidence_path": null,
-      "proposal": null
+      "proposal": {
+        "stage": "限定的回答・修正後再確認済み",
+        "status": "限定的回答",
+        "branch": "research/B06-environment-20261121",
+        "pr": 15,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B06-environment-20261121/research/batches/B06/questions.json"
+      }
     },
     {
       "question_id": "Q12-05",
@@ -604,7 +691,14 @@
       "question_text": "光や紫外線、栄養と体の調節について、野外研究・飼育実験・経験的推奨をどう区別するか。",
       "main_status": "未着手",
       "evidence_path": null,
-      "proposal": null
+      "proposal": {
+        "stage": "限定的回答・修正後再確認済み",
+        "status": "限定的回答",
+        "branch": "research/B06-environment-20261121",
+        "pr": 15,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B06-environment-20261121/research/batches/B06/questions.json"
+      }
     },
     {
       "question_id": "Q13-01",
@@ -703,7 +797,14 @@
       "question_text": "性の決まり方、成熟、交尾、受精、精子の保持などは、どの種でどこまで調べられているか。染色体・環境などの説明を実証と推測に分けられるか。",
       "main_status": "未着手",
       "evidence_path": null,
-      "proposal": null
+      "proposal": {
+        "stage": "限定的回答・修正後再確認済み",
+        "status": "限定的回答",
+        "branch": "research/B08-life-history-20261121",
+        "pr": 16,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B08-life-history-20261121/research/batches/B08/questions.json"
+      }
     },
     {
       "question_id": "Q15-02",
@@ -712,7 +813,14 @@
       "question_text": "卵を産む種と体内で育った子を産む種の違いは何か。文献ごとの「卵胎生」「胎生」の定義は一致するか。",
       "main_status": "未着手",
       "evidence_path": null,
-      "proposal": null
+      "proposal": {
+        "stage": "限定的回答・修正後再確認済み",
+        "status": "限定的回答",
+        "branch": "research/B08-life-history-20261121",
+        "pr": 16,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B08-life-history-20261121/research/batches/B08/questions.json"
+      }
     },
     {
       "question_id": "Q15-03",
@@ -721,7 +829,14 @@
       "question_text": "卵・胚の発生、発生が遅くなる期間、孵化・出産は、温度・季節・環境とどう関係するか。",
       "main_status": "未着手",
       "evidence_path": null,
-      "proposal": null
+      "proposal": {
+        "stage": "限定的回答・修正後再確認済み",
+        "status": "限定的回答",
+        "branch": "research/B08-life-history-20261121",
+        "pr": 16,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B08-life-history-20261121/research/batches/B08/questions.json"
+      }
     },
     {
       "question_id": "Q15-04",
@@ -730,7 +845,14 @@
       "question_text": "子の数、成長、成熟までの時間、繁殖回数、生存率には、種・地域・雌雄でどのような幅があるか。",
       "main_status": "未着手",
       "evidence_path": null,
-      "proposal": null
+      "proposal": {
+        "stage": "限定的回答・修正後再確認済み",
+        "status": "限定的回答",
+        "branch": "research/B08-life-history-20261121",
+        "pr": 16,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B08-life-history-20261121/research/batches/B08/questions.json"
+      }
     },
     {
       "question_id": "Q15-05",
@@ -739,7 +861,14 @@
       "question_text": "寿命は卵からか孵化からか、野外か飼育か。短命・長寿という説明は平均・最大・観察期間のどれか。",
       "main_status": "未着手",
       "evidence_path": null,
-      "proposal": null
+      "proposal": {
+        "stage": "限定的回答・修正後再確認済み",
+        "status": "限定的回答",
+        "branch": "research/B08-life-history-20261121",
+        "pr": 16,
+        "main_status_change": false,
+        "evidence_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/research/B08-life-history-20261121/research/batches/B08/questions.json"
+      }
     },
     {
       "question_id": "Q16-01",
@@ -1417,5 +1546,20 @@
       "proposal": null
     }
   ],
-  "updated_at": "2026-11-21T19:16:57.857881+09:00"
+  "updated_at": "2026-11-21T21:16:42+09:00",
+  "proposal_updated_at": "2026-11-21T21:16:42+09:00",
+  "proposal_observation": {
+    "observed_at": "2026-11-21T12:15:51Z",
+    "evidence_path": "docs/research/audits/2026-11-21/submitted-research/github-observed-after-submission.json",
+    "open_draft_prs": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ]
+  }
 }

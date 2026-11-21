@@ -71,5 +71,15 @@
     "tree_sha": "2959a83520aef2c8f4f8c406f3ca21f42b23e750",
     "same_tree_verified": true
   },
-  "integration_main": "47e94326bb0717c80f3c41b2845c5d215762899b"
+  "integration_main": "47e94326bb0717c80f3c41b2845c5d215762899b",
+  "publication_context": "publicationは初回提出時の観測を保存したもの。現在の案内はcurrent_publication_observationを参照する。",
+  "current_publication_observation": {
+    "observed_at": "2026-11-21T12:07:53Z",
+    "number": 9,
+    "pr_url": "https://github.com/chameleonjp-lab/chameleon_library/pull/9",
+    "merged": true,
+    "merged_at": "2026-11-21T11:22:33Z",
+    "observed_main": "f186882c4a9ae2c200139d076ee5ff72f647d937",
+    "current_guidance": "docs/research/progress.json"
+  }
 }

@@ -1,0 +1,114 @@
+{
+  "checked_at": "2026-11-21T20:37:14+09:00",
+  "observed_main": "f186882c4a9ae2c200139d076ee5ff72f647d937",
+  "batches": [
+    {
+      "batch": "B00",
+      "question_states": {
+        "確認待ち": 3,
+        "回答あり": 3,
+        "限定的回答": 4
+      },
+      "counts": {
+        "sources": 293,
+        "claims": 522,
+        "searches": 30,
+        "unresolved": 19,
+        "figures": null
+      },
+      "count_limits": "元台帳を再集計。293資料中241件は同一データベースの種ページ。検索は元28件＋取り込み済み追補2件。未解決19票を維持。"
+    },
+    {
+      "batch": "B01",
+      "question_states": {
+        "限定的回答": 6,
+        "回答あり": 9
+      },
+      "counts": {
+        "sources": 76,
+        "claims": 152,
+        "searches": 102,
+        "unresolved": 47,
+        "figures": 18
+      },
+      "count_limits": "資料76・主張152・未解決47・図18は復旧JSONから再集計。検索102は元成果の保存済み申告値で、検索台帳が公開保管対象外のため今回の個別再計数はできない。"
+    },
+    {
+      "batch": "B02",
+      "question_states": {
+        "限定的回答": 5
+      },
+      "counts": {
+        "sources": 71,
+        "claims": 131,
+        "searches": 95,
+        "unresolved": 52,
+        "figures": 19
+      },
+      "count_limits": "v1.1 69資料/123主張/88検索に2026-11-21追補2/8/7を加えた値。未解決52票は0件解消。"
+    },
+    {
+      "batch": "B03",
+      "question_states": {
+        "限定的回答": 10
+      },
+      "counts": {
+        "sources": 29,
+        "claims": 67,
+        "searches": 120,
+        "unresolved": 19,
+        "figures": 10
+      },
+      "count_limits": "現在台帳と取り込み済み追補を再計数。"
+    },
+    {
+      "batch": "B04",
+      "question_states": {
+        "限定的回答": 5
+      },
+      "counts": {
+        "sources": 25,
+        "claims": 40,
+        "searches": 47,
+        "unresolved": 14,
+        "figures": 6
+      },
+      "count_limits": "現在台帳と取り込み済み追補を再計数。"
+    },
+    {
+      "batch": "B05",
+      "question_states": {
+        "限定的回答": 5
+      },
+      "counts": {
+        "sources": 14,
+        "claims": 34,
+        "searches": 29,
+        "unresolved": 14,
+        "figures": 4
+      },
+      "count_limits": "現在台帳と取り込み済み追補を再計数。"
+    }
+  ],
+  "main_question_status_counts": {
+    "確認待ち": 3,
+    "回答あり": 12,
+    "限定的回答": 35,
+    "未着手": 100
+  },
+  "record_totals": {
+    "sources": 508,
+    "claims": 946,
+    "searches": 423,
+    "unresolved": 165
+  },
+  "totals_limits": "検索の合計はB01の元申告102件を含む。S件数は同じ原著をバッチ間で重複排除した研究数ではない。未解決票数は科学的不明の独立数ではない。",
+  "old_management_observed_main": "47e94326bb0717c80f3c41b2845c5d215762899b",
+  "classification_unchanged": {
+    "species": 241,
+    "genera": 12,
+    "taxon_ids": "T0001〜T0241",
+    "source": "B00 2026-11-20取得版"
+  },
+  "science_status_changed_by_this_management_task": false
+}
