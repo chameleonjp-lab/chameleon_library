@@ -1,0 +1,4077 @@
+{
+  "observed_main": "6dcf4125033b68b701e249ffefe08ce70841f27a",
+  "zip_sha256": "0ff297f9d36b2c0bda603b14ffb8f17c3fc2053c3139ef8bc714aeb687cc0dea",
+  "zip_files": 100,
+  "zip_crc_error": null,
+  "pr37_comparison_commit": "6ee3489e7d908dc5096f863fb1aea51bf91a1ef6",
+  "pr37_sources_unchanged_in_current_main": true,
+  "previous_37_source_mapping_preserved": true,
+  "legacy_record_counts": {
+    "S": 37,
+    "C": 56,
+    "L": 39,
+    "U": 27
+  },
+  "numeric_ids_that_exist_in_both_origins": 142,
+  "current_scientific_records_added_by_this_audit": 0,
+  "legacy_sources_with_same_B10_publication": 20,
+  "legacy_sources_with_publication_candidate_in_any_batch": 31,
+  "mappings": [
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-001",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-001",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-001",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-001",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-002",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-002",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-002",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-002",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B01-048",
+          "record_path": "research/archives/B01-original/original/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B09-001",
+          "record_path": "research/batches/B09/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-003",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-003",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-003",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-003",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B00-018",
+          "record_path": "research/archives/B00-original/original/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B01-056",
+          "record_path": "research/archives/B01-original/original/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B02-047",
+          "record_path": "research/batches/B02/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B09-003",
+          "record_path": "research/batches/B09/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B10-004",
+          "record_path": "research/batches/B10/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B14-011",
+          "record_path": "research/batches/B14/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-004",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-004",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-004",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-004",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B09-004",
+          "record_path": "research/batches/B09/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        },
+        {
+          "source_id": "S-B10-005",
+          "record_path": "research/batches/B10/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-005",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-005",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-005",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-005",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B10-003",
+          "record_path": "research/batches/B10/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-006",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-006",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-006",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-006",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B00-025",
+          "record_path": "research/archives/B00-original/original/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        },
+        {
+          "source_id": "S-B01-045",
+          "record_path": "research/archives/B01-original/original/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        },
+        {
+          "source_id": "S-B02-049",
+          "record_path": "research/batches/B02/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        },
+        {
+          "source_id": "S-B03-029",
+          "record_path": "research/batches/B03/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        },
+        {
+          "source_id": "S-B09-002",
+          "record_path": "research/batches/B09/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        },
+        {
+          "source_id": "S-B10-007",
+          "record_path": "research/batches/B10/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-007",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-007",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-007",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-007",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B00-027",
+          "record_path": "research/archives/B00-original/original/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B01-041",
+          "record_path": "research/archives/B01-original/original/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B09-005",
+          "record_path": "research/batches/B09/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B10-021",
+          "record_path": "research/batches/B10/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-008",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-008",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-008",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-008",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B00-029",
+          "record_path": "research/archives/B00-original/original/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        },
+        {
+          "source_id": "S-B01-017",
+          "record_path": "research/archives/B01-original/original/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        },
+        {
+          "source_id": "S-B10-022",
+          "record_path": "research/batches/B10/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-009",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-009",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-009",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-009",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-010",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-010",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-010",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-010",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B05-017",
+          "record_path": "research/batches/B05/followups/2026-11-21-primary-recheck/records.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B10-020",
+          "record_path": "research/batches/B10/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-011",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-011",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-011",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-011",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-012",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-012",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-012",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-012",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-013",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-013",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-013",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-013",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B10-025",
+          "record_path": "research/batches/B10/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-014",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-014",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-014",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-014",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B10-026",
+          "record_path": "research/batches/B10/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-015",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-015",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-015",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-015",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B10-036",
+          "record_path": "research/batches/B10/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-016",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-016",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-016",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-016",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B10-030",
+          "record_path": "research/batches/B10/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-017",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-017",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-017",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-017",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B10-031",
+          "record_path": "research/batches/B10/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-018",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-018",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-018",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-018",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B01-036",
+          "record_path": "research/archives/B01-original/original/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B09-006",
+          "record_path": "research/batches/B09/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B10-011",
+          "record_path": "research/batches/B10/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-019",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-019",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-019",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-019",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B00-031",
+          "record_path": "research/archives/B00-original/original/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B01-018",
+          "record_path": "research/archives/B01-original/original/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B09-007",
+          "record_path": "research/batches/B09/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B10-014",
+          "record_path": "research/batches/B10/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-020",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-020",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-020",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-020",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B10-006",
+          "record_path": "research/batches/B10/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B15-023",
+          "record_path": "research/batches/B15/followups/2026-11-22-observation-book/records.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-021",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-021",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-021",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-021",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B02-057",
+          "record_path": "research/batches/B02/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B08-010",
+          "record_path": "research/batches/B08/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-022",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-022",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-022",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-022",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B02-056",
+          "record_path": "research/batches/B02/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B08-011",
+          "record_path": "research/batches/B08/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B10-009",
+          "record_path": "research/batches/B10/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B15-014",
+          "record_path": "research/batches/B15/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B15-034",
+          "record_path": "research/batches/B15/followups/2026-11-22-observation-book/records.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-023",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-023",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-023",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-023",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B09-010",
+          "record_path": "research/batches/B09/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B17-016",
+          "record_path": "research/batches/B17/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-024",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-024",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-024",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-024",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B09-012",
+          "record_path": "research/batches/B09/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-025",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-025",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-025",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-025",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B01-027",
+          "record_path": "research/archives/B01-original/original/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B09-008",
+          "record_path": "research/batches/B09/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-026",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-026",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-026",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-026",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B01-069",
+          "record_path": "research/archives/B01-original/original/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        },
+        {
+          "source_id": "S-B06-001",
+          "record_path": "research/batches/B06/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        },
+        {
+          "source_id": "S-B09-016",
+          "record_path": "research/batches/B09/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        },
+        {
+          "source_id": "S-B10-008",
+          "record_path": "research/batches/B10/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        },
+        {
+          "source_id": "S-B15-002",
+          "record_path": "research/batches/B15/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        },
+        {
+          "source_id": "S-B15-024",
+          "record_path": "research/batches/B15/followups/2026-11-22-observation-book/records.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-027",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-027",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-027",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-027",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B00-017",
+          "record_path": "research/archives/B00-original/original/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B05-003",
+          "record_path": "research/batches/B05/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B09-015",
+          "record_path": "research/batches/B09/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B10-027",
+          "record_path": "research/batches/B10/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-028",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-028",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-028",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-028",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B00-014",
+          "record_path": "research/archives/B00-original/original/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B02-070",
+          "record_path": "research/batches/B02/followups/2026-11-21/records.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B03-001",
+          "record_path": "research/batches/B03/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B11-016",
+          "record_path": "research/batches/B11/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B14-007",
+          "record_path": "research/batches/B14/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-029",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-029",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-029",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-029",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B01-029",
+          "record_path": "research/archives/B01-original/original/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B09-011",
+          "record_path": "research/batches/B09/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-030",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-030",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-030",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-030",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B06-010",
+          "record_path": "research/batches/B06/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        },
+        {
+          "source_id": "S-B09-013",
+          "record_path": "research/batches/B09/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        },
+        {
+          "source_id": "S-B10-017",
+          "record_path": "research/batches/B10/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-031",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-031",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-031",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-031",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B17-006",
+          "record_path": "research/batches/B17/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-032",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-032",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-032",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-032",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B16-004",
+          "record_path": "research/batches/B16/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-033",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-033",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-033",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-033",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B16-005",
+          "record_path": "research/batches/B16/sources.json",
+          "match": "title-candidate",
+          "edition_identity_confirmed": false
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-034",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-034",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-034",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-034",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-035",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-035",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-035",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-035",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B01-042",
+          "record_path": "research/archives/B01-original/original/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B10-024",
+          "record_path": "research/batches/B10/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        },
+        {
+          "source_id": "S-B17-007",
+          "record_path": "research/batches/B17/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-036",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-036",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-036",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-036",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [
+        {
+          "source_id": "S-B08-005",
+          "record_path": "research/batches/B08/sources.json",
+          "match": "DOI",
+          "edition_identity_confirmed": true
+        }
+      ],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "S",
+      "legacy_id": "S-B10-037",
+      "legacy_qualified_id": "PR39-B10-parallel::S-B10-037",
+      "legacy_path_in_zip": "research/batches/B10/sources.json",
+      "current_same_numeric_id": "S-B10-037",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::S-B10-037",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-001",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-001",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-001",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-001",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-001",
+          "current_publication_candidates": []
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-002",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-002",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-002",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-002",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-001",
+          "current_publication_candidates": []
+        },
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-002",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B01-048",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-001",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-003",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-003",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-003",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-003",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-001",
+          "current_publication_candidates": []
+        },
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-003",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B00-018",
+              "record_path": "research/archives/B00-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B01-056",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B02-047",
+              "record_path": "research/batches/B02/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-003",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-004",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B14-011",
+              "record_path": "research/batches/B14/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        },
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-005",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B10-003",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        },
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-006",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B00-025",
+              "record_path": "research/archives/B00-original/original/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B01-045",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B02-049",
+              "record_path": "research/batches/B02/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B03-029",
+              "record_path": "research/batches/B03/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B09-002",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B10-007",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            }
+          ]
+        },
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-007",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B00-027",
+              "record_path": "research/archives/B00-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B01-041",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-005",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-021",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        },
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-009",
+          "current_publication_candidates": []
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-004",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-004",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-004",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-004",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-019",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B00-031",
+              "record_path": "research/archives/B00-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B01-018",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-007",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-014",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-005",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-005",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-005",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-005",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-002",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B01-048",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-001",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        },
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-030",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B06-010",
+              "record_path": "research/batches/B06/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B09-013",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B10-017",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-006",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-006",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-006",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-006",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-002",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B01-048",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-001",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        },
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-011",
+          "current_publication_candidates": []
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-007",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-007",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-007",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-007",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-012",
+          "current_publication_candidates": []
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-008",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-008",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-008",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-008",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-003",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B00-018",
+              "record_path": "research/archives/B00-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B01-056",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B02-047",
+              "record_path": "research/batches/B02/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-003",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-004",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B14-011",
+              "record_path": "research/batches/B14/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-009",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-009",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-009",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-009",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-004",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B09-004",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B10-005",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-010",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-010",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-010",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-010",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-005",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B10-003",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-011",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-011",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-011",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-011",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-005",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B10-003",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-012",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-012",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-012",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-012",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-020",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B10-006",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B15-023",
+              "record_path": "research/batches/B15/followups/2026-11-22-observation-book/records.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-013",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-013",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-013",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-013",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-026",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B01-069",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B06-001",
+              "record_path": "research/batches/B06/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B09-016",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B10-008",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B15-002",
+              "record_path": "research/batches/B15/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B15-024",
+              "record_path": "research/batches/B15/followups/2026-11-22-observation-book/records.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-014",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-014",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-014",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-014",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-001",
+          "current_publication_candidates": []
+        },
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-002",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B01-048",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-001",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-015",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-015",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-015",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-015",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-006",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B00-025",
+              "record_path": "research/archives/B00-original/original/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B01-045",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B02-049",
+              "record_path": "research/batches/B02/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B03-029",
+              "record_path": "research/batches/B03/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B09-002",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B10-007",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-016",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-016",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-016",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-016",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-006",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B00-025",
+              "record_path": "research/archives/B00-original/original/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B01-045",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B02-049",
+              "record_path": "research/batches/B02/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B03-029",
+              "record_path": "research/batches/B03/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B09-002",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B10-007",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-017",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-017",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-017",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-017",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-006",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B00-025",
+              "record_path": "research/archives/B00-original/original/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B01-045",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B02-049",
+              "record_path": "research/batches/B02/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B03-029",
+              "record_path": "research/batches/B03/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B09-002",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B10-007",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            }
+          ]
+        },
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-026",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B01-069",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B06-001",
+              "record_path": "research/batches/B06/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B09-016",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B10-008",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B15-002",
+              "record_path": "research/batches/B15/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B15-024",
+              "record_path": "research/batches/B15/followups/2026-11-22-observation-book/records.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-018",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-018",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-018",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-018",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-006",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B00-025",
+              "record_path": "research/archives/B00-original/original/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B01-045",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B02-049",
+              "record_path": "research/batches/B02/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B03-029",
+              "record_path": "research/batches/B03/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B09-002",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B10-007",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            }
+          ]
+        },
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-026",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B01-069",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B06-001",
+              "record_path": "research/batches/B06/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B09-016",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B10-008",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B15-002",
+              "record_path": "research/batches/B15/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B15-024",
+              "record_path": "research/batches/B15/followups/2026-11-22-observation-book/records.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-019",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-019",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-019",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-019",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-036",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B08-005",
+              "record_path": "research/batches/B08/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-020",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-020",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-020",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-020",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-029",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B01-029",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-011",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-021",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-021",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-021",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-021",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-025",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B01-027",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-008",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-022",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-022",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-022",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-022",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-024",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B09-012",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-023",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-023",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-023",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-023",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-002",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B01-048",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-001",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        },
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-017",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B10-031",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-024",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-024",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-024",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-024",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-028",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B00-014",
+              "record_path": "research/archives/B00-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B02-070",
+              "record_path": "research/batches/B02/followups/2026-11-21/records.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B03-001",
+              "record_path": "research/batches/B03/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B11-016",
+              "record_path": "research/batches/B11/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B14-007",
+              "record_path": "research/batches/B14/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-025",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-025",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-025",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-025",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-037",
+          "current_publication_candidates": []
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-026",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-026",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-026",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-026",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-021",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B02-057",
+              "record_path": "research/batches/B02/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B08-010",
+              "record_path": "research/batches/B08/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-027",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-027",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-027",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-027",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-022",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B02-056",
+              "record_path": "research/batches/B02/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B08-011",
+              "record_path": "research/batches/B08/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-009",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B15-014",
+              "record_path": "research/batches/B15/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B15-034",
+              "record_path": "research/batches/B15/followups/2026-11-22-observation-book/records.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-028",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-028",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-028",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-028",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-022",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B02-056",
+              "record_path": "research/batches/B02/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B08-011",
+              "record_path": "research/batches/B08/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-009",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B15-014",
+              "record_path": "research/batches/B15/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B15-034",
+              "record_path": "research/batches/B15/followups/2026-11-22-observation-book/records.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-029",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-029",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-029",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-029",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-018",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B01-036",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-006",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-011",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-030",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-030",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-030",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-030",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-018",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B01-036",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-006",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-011",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-031",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-031",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-031",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-031",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-018",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B01-036",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-006",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-011",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-032",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-032",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-032",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-032",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-010",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B05-017",
+              "record_path": "research/batches/B05/followups/2026-11-21-primary-recheck/records.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-020",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-033",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-033",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-033",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-033",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-002",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B01-048",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-001",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        },
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-009",
+          "current_publication_candidates": []
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-034",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-034",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-034",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-034",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-010",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B05-017",
+              "record_path": "research/batches/B05/followups/2026-11-21-primary-recheck/records.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-020",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            }
+          ]
+        },
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-027",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B00-017",
+              "record_path": "research/archives/B00-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B05-003",
+              "record_path": "research/batches/B05/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-015",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-027",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-035",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-035",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-035",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-035",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-007",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B00-027",
+              "record_path": "research/archives/B00-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B01-041",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-005",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-021",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-036",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-036",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-036",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-036",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-007",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B00-027",
+              "record_path": "research/archives/B00-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B01-041",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-005",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-021",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-037",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-037",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-037",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-037",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-007",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B00-027",
+              "record_path": "research/archives/B00-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B01-041",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-005",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-021",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-038",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-038",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-038",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-038",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-007",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B00-027",
+              "record_path": "research/archives/B00-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B01-041",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-005",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-021",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-039",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-039",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-039",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-039",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-007",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B00-027",
+              "record_path": "research/archives/B00-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B01-041",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-005",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-021",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-040",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-040",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-040",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-040",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-007",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B00-027",
+              "record_path": "research/archives/B00-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B01-041",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-005",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-021",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-041",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-041",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-041",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-041",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-008",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B00-029",
+              "record_path": "research/archives/B00-original/original/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B01-017",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            },
+            {
+              "source_id": "S-B10-022",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-042",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-042",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-042",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-042",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-013",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B10-025",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-043",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-043",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-043",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-043",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-014",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B10-026",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-044",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-044",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-044",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-044",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-035",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B01-042",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-024",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B17-007",
+              "record_path": "research/batches/B17/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-045",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-045",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-045",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-045",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-035",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B01-042",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-024",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B17-007",
+              "record_path": "research/batches/B17/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-046",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-046",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-046",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-046",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-001",
+          "current_publication_candidates": []
+        },
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-027",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B00-017",
+              "record_path": "research/archives/B00-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B05-003",
+              "record_path": "research/batches/B05/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-015",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-027",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-047",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-047",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-047",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-047",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-023",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B09-010",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B17-016",
+              "record_path": "research/batches/B17/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-048",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-048",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-048",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-048",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-015",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B10-036",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-049",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-049",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-049",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-049",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-016",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B10-030",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-050",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-050",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-050",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-050",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-001",
+          "current_publication_candidates": []
+        },
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-032",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B16-004",
+              "record_path": "research/batches/B16/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            }
+          ]
+        },
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-033",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B16-005",
+              "record_path": "research/batches/B16/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-051",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-051",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-051",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-051",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-031",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B17-006",
+              "record_path": "research/batches/B17/sources.json",
+              "match": "title-candidate",
+              "edition_identity_confirmed": false
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-052",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-052",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-052",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-052",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-034",
+          "current_publication_candidates": []
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-053",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-053",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-053",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-053",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-001",
+          "current_publication_candidates": []
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-054",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-054",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-054",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-054",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-001",
+          "current_publication_candidates": []
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-055",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-055",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-055",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-055",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-027",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B00-017",
+              "record_path": "research/archives/B00-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B05-003",
+              "record_path": "research/batches/B05/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-015",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-027",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "C",
+      "legacy_id": "C-B10-056",
+      "legacy_qualified_id": "PR39-B10-parallel::C-B10-056",
+      "legacy_path_in_zip": "research/batches/B10/claims.json",
+      "current_same_numeric_id": "C-B10-056",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::C-B10-056",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。",
+      "legacy_sources": [
+        {
+          "qualified_source": "PR39-B10-parallel::S-B10-003",
+          "current_publication_candidates": [
+            {
+              "source_id": "S-B00-018",
+              "record_path": "research/archives/B00-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B01-056",
+              "record_path": "research/archives/B01-original/original/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B02-047",
+              "record_path": "research/batches/B02/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B09-003",
+              "record_path": "research/batches/B09/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B10-004",
+              "record_path": "research/batches/B10/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            },
+            {
+              "source_id": "S-B14-011",
+              "record_path": "research/batches/B14/sources.json",
+              "match": "DOI",
+              "edition_identity_confirmed": true
+            }
+          ]
+        }
+      ],
+      "scientific_claim_equivalence_confirmed": false
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-001",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-001",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-001",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-001",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-002",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-002",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-002",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-002",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-003",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-003",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-003",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-003",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-004",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-004",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-004",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-004",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-005",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-005",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-005",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-005",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-006",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-006",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-006",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-006",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-007",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-007",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-007",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-007",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-008",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-008",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-008",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-008",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-009",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-009",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-009",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-009",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-010",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-010",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-010",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-010",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-011",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-011",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-011",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-011",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-012",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-012",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-012",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-012",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-013",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-013",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-013",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-013",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-014",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-014",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-014",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-014",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-015",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-015",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-015",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-015",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-016",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-016",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-016",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-016",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-017",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-017",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-017",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-017",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-018",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-018",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-018",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-018",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-019",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-019",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-019",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-019",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-020",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-020",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-020",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-020",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-021",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-021",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-021",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-021",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-022",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-022",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-022",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-022",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-023",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-023",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-023",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-023",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-024",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-024",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": "L-B10-024",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::L-B10-024",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-025",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-025",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": null,
+      "current_qualified_id": null,
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-026",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-026",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": null,
+      "current_qualified_id": null,
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-027",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-027",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": null,
+      "current_qualified_id": null,
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-028",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-028",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": null,
+      "current_qualified_id": null,
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-029",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-029",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": null,
+      "current_qualified_id": null,
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-030",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-030",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": null,
+      "current_qualified_id": null,
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-031",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-031",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": null,
+      "current_qualified_id": null,
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-032",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-032",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": null,
+      "current_qualified_id": null,
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-033",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-033",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": null,
+      "current_qualified_id": null,
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-034",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-034",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": null,
+      "current_qualified_id": null,
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-035",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-035",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": null,
+      "current_qualified_id": null,
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-036",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-036",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": null,
+      "current_qualified_id": null,
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-037",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-037",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": null,
+      "current_qualified_id": null,
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-038",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-038",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": null,
+      "current_qualified_id": null,
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "L",
+      "legacy_id": "L-B10-039",
+      "legacy_qualified_id": "PR39-B10-parallel::L-B10-039",
+      "legacy_path_in_zip": "research/batches/B10/search-log.json",
+      "current_same_numeric_id": null,
+      "current_qualified_id": null,
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-001",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-001",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-001",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-001",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-002",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-002",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-002",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-002",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-003",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-003",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-003",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-003",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-004",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-004",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-004",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-004",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-005",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-005",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-005",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-005",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-006",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-006",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-006",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-006",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-007",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-007",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-007",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-007",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-008",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-008",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-008",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-008",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-009",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-009",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-009",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-009",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-010",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-010",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-010",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-010",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-011",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-011",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-011",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-011",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-012",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-012",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-012",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-012",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-013",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-013",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-013",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-013",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-014",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-014",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-014",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-014",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-015",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-015",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-015",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-015",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-016",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-016",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-016",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-016",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-017",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-017",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-017",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-017",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-018",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-018",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-018",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-018",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-019",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-019",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-019",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-019",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-020",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-020",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-020",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-020",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-021",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-021",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-021",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-021",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-022",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-022",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-022",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-022",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-023",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-023",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-023",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-023",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-024",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-024",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-024",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-024",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-025",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-025",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": "U-B10-025",
+      "current_qualified_id": "main@6dcf4125033b68b701e249ffefe08ce70841f27a::U-B10-025",
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-026",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-026",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": null,
+      "current_qualified_id": null,
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    },
+    {
+      "kind": "U",
+      "legacy_id": "U-B10-027",
+      "legacy_qualified_id": "PR39-B10-parallel::U-B10-027",
+      "legacy_path_in_zip": "research/batches/B10/unresolved.json",
+      "current_same_numeric_id": null,
+      "current_qualified_id": null,
+      "same_number_is_identity": false,
+      "current_publication_candidates": [],
+      "assigned_new_id": null,
+      "decision": "旧記録を出自付きで保持。資料は書誌対応候補を参照。主張・検索・未解決は今回の科学台帳へ移入しない。番号一致で自動転記しない。"
+    }
+  ],
+  "limits": "DOI・題名の書誌対応は主張の一致や実験独立性の証明ではない。158.1/158.4、46/43などの科学的差は原表確認まで別票で継続。全159旧IDに出自を付け、原番号と固定稿の参照を保全した。",
+  "errors": []
+}

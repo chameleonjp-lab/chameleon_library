@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-22",
+  "purpose": "独立再確認後の現行状態表示のみ同期。科学本文とC票の事実記述、質問状態は変更しない。",
+  "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-recheck.json",
+  "changes": [
+    {
+      "path": "records.json",
+      "before_sha256": "110c2211c02bf0c71db683ec7aec44926bea2a115bcab38db87f4f231cb0388e",
+      "after_sha256": "28e9aa887eb46a732cb2d2461459bcd81995fabe654c370d76d2efd02672c9ab"
+    },
+    {
+      "path": "question-summaries.json",
+      "before_sha256": "6f44e05e96ab787987afaf3cb79334242d40ead77c1519e617f447e7f93e31e2",
+      "after_sha256": "121e827e93959348948e28327d6a823193252594f12903e9de71656759aa56a8"
+    },
+    {
+      "path": "paragraph-map.json",
+      "before_sha256": "96e5251e6a81f8946d637c87719a6380e2e20e3b0cbc59b2f3f4ebb6fa405708",
+      "after_sha256": "b4c3f205677b169ef25b3a775421b6f72d26920bef012f56feb85a7a28d69a19"
+    },
+    {
+      "path": "replacement-paragraph-map.json",
+      "before_sha256": "aa923bca069b1b0825d9f068618955348520dae1c1b9cea55f456750d378b2b6",
+      "after_sha256": "a1b4a6f96346d33e905dfb598071706436c04928e4dd776b2b5e01abdaaf1ff7"
+    },
+    {
+      "path": "review-response.json",
+      "before_sha256": "bffea04f5eb483378955ecc489d4e4b31257ca3b563890f1f3ed52b3d60f268d",
+      "after_sha256": "b07e12e413c7512e3519ccc12a7f7b78928e7411884a7178c88b65c44652a50b"
+    },
+    {
+      "path": "verification.json",
+      "before_sha256": "49f6f9cb84a7db8c6697d2e2db55710141ccb010e53c0768b2aad5c2e526455f",
+      "after_sha256": "7c78dad6ab3ac4209e16a2a284072962081d9aa95fce199055c6eb4902d3780a"
+    },
+    {
+      "path": "README.md",
+      "before_sha256": "466ed2019e157a6ddba20a90ed1fbe10653d3cc2b02c53ed2259f649c3af2a59",
+      "after_sha256": "261ed152732b3f1ad046678afc2a1e5a02bba53be97a9651789c0ce7ded14020"
+    },
+    {
+      "path": "report.md",
+      "before_sha256": "7a67ebeaf4a2989924eab5036370aad1abb342bea5ded47a8895db3267d7e9b0",
+      "after_sha256": "bcc0730ca4b71a81340c70ba0fe2fbc1ebcc8c4f876d28c1e659011120c67c41"
+    },
+    {
+      "path": "handoff.md",
+      "before_sha256": "44e74379b1d7470ed4b5bdea8c3523adb59db19c0419edee059c1404de230be8",
+      "after_sha256": "1a11aa8e8f675c213f5c5dc57a8c5e9590e2ba5039adcae9d2ccf6b7f70e6019"
+    },
+    {
+      "path": "question-summaries.md",
+      "before_sha256": "8b692c168787e6ff8373148b68a481a79528f085492dd558ef59b722d9f4e11e",
+      "after_sha256": "67d85338f65b9cac0a4a2c84fdf3469e35359fede01127b25246f57086dd8273"
+    },
+    {
+      "path": "CH20-replacements.md",
+      "before_sha256": "aa8d501a77747f6b42170592d6428b0c281f8db5bb5c7d355e31cb30f116011b",
+      "after_sha256": "9f0dc15b3a5ef2fbb6a04ebba562aafd2555e3396ef4e146a0fb733d19cee97a"
+    }
+  ],
+  "protected_snapshots": [
+    {
+      "manifest": "drafts/manifest.json",
+      "files": 14,
+      "sha256": "ba278c688f011693b02bd900d849eeb201f5ffa4643cb689316acd4cb66a63a5",
+      "unchanged": true
+    },
+    {
+      "manifest": "drafts/nadzikambia-addendum-manifest.json",
+      "files": 5,
+      "sha256": "01d61ad3058ece2ffdd55a41145fd391607abad951eeaf90c6407580afb06921",
+      "unchanged": true
+    },
+    {
+      "manifest": "drafts/revision-manifest.json",
+      "files": 19,
+      "sha256": "ff8cbcbeabd49d5db331b83c54e5efdec379c1ae04379d57aced982baeb3001f",
+      "unchanged": true
+    }
+  ],
+  "body_texts_unchanged": true,
+  "claim_facts_unchanged": true,
+  "question_statuses_unchanged": true,
+  "whole_chapter_scientific_acceptance": false
+}

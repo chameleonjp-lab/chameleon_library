@@ -1,0 +1,1325 @@
+{
+  "scope": "CH20追加14種のみ。既存30段落はB19固定稿を参照。",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-22",
+  "paragraphs": [
+    {
+      "paragraph_id": "CH20-P031",
+      "chapter_id": "CH20",
+      "section": "Bradypodion pumilum",
+      "taxon_id": "T0015",
+      "text": "Bradypodion pumilumの採食は、動きの速さだけでは説明できない。南アフリカのStellenboschで1999年10〜11月に行われた研究は、幼体5個体、雌8個体、雄11個体を計9.5時間撮影した。その間に餌を食べたのは7個体で、採食は計15回だった。短い観察中に食べなかった17個体も含めて、動きと採食の関係が検討されている。",
+      "text_sha256": "bc98abf13f54225e1e60620279ae06e360f43b8a1019ee6cf808c9db4d9ef322",
+      "body_characters_excluding_whitespace": 171,
+      "claim_ids": [
+        "C-B10-059",
+        "C-B10-060"
+      ],
+      "source_ids": [
+        "S-B06-017"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-059",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B06-017"
+          ],
+          "exact_locations": [
+            "pp.798–799 Materials and Methods; Results"
+          ],
+          "limitations": "南アフリカの一地域・短期間。全季節の活動量ではない。"
+        },
+        {
+          "claim_id": "C-B10-060",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B06-017"
+          ],
+          "exact_locations": [
+            "pp.799–800 Results, Foraging observations"
+          ],
+          "limitations": "24個体の全てが観察中に食べたわけではない。獲物別の食性比率や日採食量ではない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0015/追加段落1",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P032",
+      "chapter_id": "CH20",
+      "section": "Bradypodion pumilum",
+      "taxon_id": "T0015",
+      "text": "著者は、この種のゆっくりした歩行や枝の移動を、移動しながら餌を探す行動として捉えた。じっとしている時間があることと、餌が来るまで同じ場所で待つことは、同じではない。この研究から見えるのは、遅い動きの中にも採食のための移動が含まれるという姿である。ただし、一地域の短期間の記録なので、年間を通した活動時間や、一日に食べる量まではわからない。",
+      "text_sha256": "829b94b3a66b72def11c6f436aa187bb4819ce53ac447b83a1d92977b4d851c3",
+      "body_characters_excluding_whitespace": 169,
+      "claim_ids": [
+        "C-B10-059",
+        "C-B10-061"
+      ],
+      "source_ids": [
+        "S-B06-017"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-059",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B06-017"
+          ],
+          "exact_locations": [
+            "pp.798–799 Materials and Methods; Results"
+          ],
+          "limitations": "南アフリカの一地域・短期間。全季節の活動量ではない。"
+        },
+        {
+          "claim_id": "C-B10-061",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B06-017"
+          ],
+          "exact_locations": [
+            "pp.799–805 Results and Discussion"
+          ],
+          "limitations": "遅いことだけで待ち伏せと分類できないという解釈。全種に同じ方式を当てはめない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0015/追加段落2",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P033",
+      "chapter_id": "CH20",
+      "section": "Bradypodion thamnobates",
+      "taxon_id": "T0018",
+      "text": "Bradypodion thamnobatesでは、枝の太さと、枝をつかむ力を合わせて調べた研究がある。2010年に南アフリカのKwaZulu-Natalで採集した個体を用いた比較で、この種の能力測定には雄20個体と雌25個体が使われた。実際に使っていた枝の太さとの対応を調べた集計は雄17個体と雌23個体である。研究全体の171個体を、この種だけの測定数として扱うことはできない。",
+      "text_sha256": "106f3fa0a017e774ac3ca03c989220709d7498199c1022d55568533ad21eb45c",
+      "body_characters_excluding_whitespace": 190,
+      "claim_ids": [
+        "C-B10-062"
+      ],
+      "source_ids": [
+        "S-B10-016"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-062",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-016"
+          ],
+          "exact_locations": [
+            "Methods; Table 1/2 performance sample sizes; microhabitat Table 5"
+          ],
+          "limitations": "5形態群を5正式種と数えず、解析ごとに分母を区別。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0018/追加段落1",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P034",
+      "chapter_id": "CH20",
+      "section": "Bradypodion thamnobates",
+      "taxon_id": "T0018",
+      "text": "実験では雌雄とも、前足は太い棒より細い棒をつかむときに強い力を示した。枝を握るという同じ行動でも、支えの太さが変わると測られる力が変わる。ただし、尾でも同じ差が確かめられたわけではない。前足と尾を一つにまとめず、それぞれの結果を見る必要がある。また、この実験は野外で落ちる頻度を調べたものではなく、どの太さの枝なら常に安全かを決める資料ではない。",
+      "text_sha256": "983aaed064cd04393ab54510904fd78c8a0573f73f724858da1a481f6c9eb47f",
+      "body_characters_excluding_whitespace": 173,
+      "claim_ids": [
+        "C-B10-063"
+      ],
+      "source_ids": [
+        "S-B10-016"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-063",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-016"
+          ],
+          "exact_locations": [
+            "Results; Table 2; Discussion on grip performance"
+          ],
+          "limitations": "前足の結果を尾にも当てはめない。同種の尾では同じ有意な差は示されない。野外落下率を測定していない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0018/追加段落2",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P035",
+      "chapter_id": "CH20",
+      "section": "Brookesia micra",
+      "taxon_id": "T0038",
+      "text": "Brookesia micraは、マダガスカル北部のNosy Hara島で得られた標本をもとに、2012年に記載された。原記載で知られていた場所は島内の2地点だった。識別には、短い尾と頭の形、雄の生殖器の形、遺伝情報が組み合わされている。成体の橙色の尾は目を引く特徴だが、その色だけを手がかりに、あらゆる成長段階の写真を確実に判定できるわけではない。",
+      "text_sha256": "53440179705af12473b1eb5c18952803b960d64c1ddbf590141376f93e816354",
+      "body_characters_excluding_whitespace": 173,
+      "claim_ids": [
+        "C-B10-064",
+        "C-B10-015"
+      ],
+      "source_ids": [
+        "S-B10-003"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-064",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-003"
+          ],
+          "exact_locations": [
+            "B. micra Holotype and Distribution"
+          ],
+          "limitations": "2012年時点の既知地点であり、2026年までの全分布調査ではない。"
+        },
+        {
+          "claim_id": "C-B10-015",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-003"
+          ],
+          "exact_locations": [
+            "Diagnosis; holotype ZSM2181/2007"
+          ],
+          "limitations": "他の3新種の孵化実験をB. micraの記録にしない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0038/追加段落1",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P036",
+      "chapter_id": "CH20",
+      "section": "Brookesia micra",
+      "taxon_id": "T0038",
+      "text": "原記載の自然史の記述では、昼は石灰岩の岩塊や乾燥した森林の落葉に近い場所で活動し、夜は地上約5〜10センチメートルの細い枝で休んでいた。小さな体と地表近くの暮らしを結び付ける具体的な記録である。ただし、この高さは十分な個体数から求めた種全体の平均ではなく、行動記載の個体数も示されていない。2012年当時の既知の2地点を、現在の全分布と読み替えることもできない。",
+      "text_sha256": "25455726a658e592ffda85a87f78b490eb3ad10e3463ccaf37fd3857337a38f9",
+      "body_characters_excluding_whitespace": 181,
+      "claim_ids": [
+        "C-B10-014",
+        "C-B10-064"
+      ],
+      "source_ids": [
+        "S-B10-003"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-014",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-003"
+          ],
+          "exact_locations": [
+            "B. micra Distribution/Natural history"
+          ],
+          "limitations": "行動別nと季節範囲が限定される。全Brookesiaの生活高さにはしない。"
+        },
+        {
+          "claim_id": "C-B10-064",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-003"
+          ],
+          "exact_locations": [
+            "B. micra Holotype and Distribution"
+          ],
+          "limitations": "2012年時点の既知地点であり、2026年までの全分布調査ではない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0038/追加段落2",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P037",
+      "chapter_id": "CH20",
+      "section": "Brookesia perarmata",
+      "taxon_id": "T0042",
+      "text": "Brookesia perarmataの暮らす場所を調べた2008年公表の研究は、マダガスカル西部のBemarahaにある5つの森林を比較した。夜に調査線を歩いて探した結果、この種は計192回観察された。公園内の4森林では見つかった一方、森林の状態が悪化した公園外の地点では見つからなかった。これは調べた場所での違いであり、公園外のどこにもいないという結論ではない。",
+      "text_sha256": "af4cfb054d01391ac1ceca4edb2c78667c5a736d33510fcc4e1d77d8dae4162a",
+      "body_characters_excluding_whitespace": 182,
+      "claim_ids": [
+        "C-B10-016"
+      ],
+      "source_ids": [
+        "S-B10-006"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-016",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-006"
+          ],
+          "exact_locations": [
+            "Abstract; Methods; Results; Discussion"
+          ],
+          "limitations": "192独立個体とは確認できない。未検出を絶対的不在にしない。2007年評価を現行IUCNへ置換しない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0042/追加段落1",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P038",
+      "chapter_id": "CH20",
+      "section": "Brookesia perarmata",
+      "taxon_id": "T0042",
+      "text": "この研究で関連が見られたのは、落葉層や林床の下草が発達した場所だった。森を説明するときには、高い木があるかどうかだけでなく、地面近くの構造も大切になる。ただし、森林の状態と標高の違いが重なっており、どちらが観察数を左右したかは分け切れていない。落葉や下草を操作した実験ではないため、特定の条件だけで生息の有無を予測する段階にはない。",
+      "text_sha256": "50f2321949cc63a5d41d444fc580eecb456f75a2882a1e943e5758ddc94a1527",
+      "body_characters_excluding_whitespace": 166,
+      "claim_ids": [
+        "C-B10-016",
+        "C-B10-065"
+      ],
+      "source_ids": [
+        "S-B10-006"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-016",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-006"
+          ],
+          "exact_locations": [
+            "Abstract; Methods; Results; Discussion"
+          ],
+          "limitations": "192独立個体とは確認できない。未検出を絶対的不在にしない。2007年評価を現行IUCNへ置換しない。"
+        },
+        {
+          "claim_id": "C-B10-065",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-006"
+          ],
+          "exact_locations": [
+            "Results and Discussion on B. perarmata microhabitat"
+          ],
+          "limitations": "関連の観察であり落葉の厚さを操作した実験ではない。標高と森林劣化の影響を分け切れない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0042/追加段落2",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P039",
+      "chapter_id": "CH20",
+      "section": "Calumma parsonii",
+      "taxon_id": "T0084",
+      "text": "Calumma parsoniiは、マダガスカル東部Vohimanaでの2023〜2024年の野外調査でも記録されている。2026年に公表された集計では24回見つかり、夏の観察が11回、冬が13回だった。ここで数えているのは観察回数である。個体に標識を付けて追跡した調査ではないので、24頭がそれぞれ一度ずつ見つかったとは限らない。",
+      "text_sha256": "954a8aa236e7e5f4dc1a1ae56305b946be1e472aa6a1fcb79db1749e4ca5a36e",
+      "body_characters_excluding_whitespace": 165,
+      "claim_ids": [
+        "C-B10-019",
+        "C-B10-069"
+      ],
+      "source_ids": [
+        "S-B10-008"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-019",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-008"
+          ],
+          "exact_locations": [
+            "Table 1; habitat Results/Discussion"
+          ],
+          "limitations": "24独立個体ではない。努力量・時間・場所の偏りがあり、未補正の季節総数を好みや人口比にしない。"
+        },
+        {
+          "claim_id": "C-B10-069",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-008"
+          ],
+          "exact_locations": [
+            "pp.102–107 Methods; Table 1; seasonal sampling notes"
+          ],
+          "limitations": "観察回数を生存率・総個体数・一意の個体数へ換算しない。飼育の適温も導けない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0084/追加段落1",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P040",
+      "chapter_id": "CH20",
+      "section": "Calumma parsonii",
+      "taxon_id": "T0084",
+      "text": "同じ調査では、二次林や林の縁、水路に沿う場所も、この種の記録と結び付いていた。この地域で見つかった場所を具体的に述べることで、森林内のどんな場所を利用していたかが見えてくる。一方、この観察だけでは、森林の変化にどこまで耐えられるかはわからない。季節による調査の量にも違いがあるため、夏11回と冬13回の差を、そのまま個体数の増減として読むことはできない。",
+      "text_sha256": "d4e101c3d9b77891225909d8dfd6330a6e704cbc8a433898a0ab8e80e235627d",
+      "body_characters_excluding_whitespace": 177,
+      "claim_ids": [
+        "C-B10-019",
+        "C-B10-069"
+      ],
+      "source_ids": [
+        "S-B10-008"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-019",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-008"
+          ],
+          "exact_locations": [
+            "Table 1; habitat Results/Discussion"
+          ],
+          "limitations": "24独立個体ではない。努力量・時間・場所の偏りがあり、未補正の季節総数を好みや人口比にしない。"
+        },
+        {
+          "claim_id": "C-B10-069",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-008"
+          ],
+          "exact_locations": [
+            "pp.102–107 Methods; Table 1; seasonal sampling notes"
+          ],
+          "limitations": "観察回数を生存率・総個体数・一意の個体数へ換算しない。飼育の適温も導けない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0084/追加段落2",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P041",
+      "chapter_id": "CH20",
+      "section": "Calumma hofreiteri",
+      "taxon_id": "T0074",
+      "text": "Calumma hofreiteriという名前は、2025年の分類の見直しで付けられた。研究者は古い標本の遺伝情報を使い、Calumma nasutumという名が指す範囲を調べ直した。その結果、それまで同じ名で扱われていた一部の個体群を別種として記載した。名前の基準になった雄は、2010年4月13日にTarzanvilleの森林で採集された標本である。採集と命名の間には時間があり、2025年に初めて生息し始めたという意味ではない。",
+      "text_sha256": "9e7bb8ca4be72392a478a4c3438b1261f751b6587f9a0b6b2fa8448a08b88d80",
+      "body_characters_excluding_whitespace": 215,
+      "claim_ids": [
+        "C-B10-017",
+        "C-B10-066"
+      ],
+      "source_ids": [
+        "S-B10-007"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-017",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-007"
+          ],
+          "exact_locations": [
+            "Abstract; taxonomic accounts and discussion"
+          ],
+          "limitations": "旧nasutum生態文献すべてをhofreiteriへ移すことはできない。標本・地点の対応が必要。"
+        },
+        {
+          "claim_id": "C-B10-066",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-007"
+          ],
+          "exact_locations": [
+            "p.454 Calumma hofreiteri Holotype"
+          ],
+          "limitations": "2025年は命名論文の発表年。採集年と混同しない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0074/追加段落1",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P042",
+      "chapter_id": "CH20",
+      "section": "Calumma hofreiteri",
+      "taxon_id": "T0074",
+      "text": "この種では、雄と雌を同じ見分け方で扱えない。2025年の論文は、雌を同じ場所にいる近縁種から外見だけで確実に区別することが難しいと述べている。Vohimanaの別の調査にある「nasutumのグループ」207観察も、すべてをCalumma hofreiteriと呼び直すことはできない。過去の自然史を新しい種名につなぐには、どの標本や観察がその種に当たるかを確かめる必要がある。",
+      "text_sha256": "bd95dbbc460f0187ce2ad542b7a2e83e3732a56a106c753c88b4663912a50e76",
+      "body_characters_excluding_whitespace": 188,
+      "claim_ids": [
+        "C-B10-067",
+        "C-B10-021"
+      ],
+      "source_ids": [
+        "S-B10-007",
+        "S-B10-008"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-067",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-007"
+          ],
+          "exact_locations": [
+            "p.455 Diagnosis/Comparison",
+            "p.456 Distribution/Natural history"
+          ],
+          "limitations": "雌は雄と同じ診断点を使えない。推定同定の古い夜間記録を確実な種記録へ変更しない。"
+        },
+        {
+          "claim_id": "C-B10-021",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-007",
+            "S-B10-008"
+          ],
+          "exact_locations": [
+            "2026 Table 1 note 3; Discussion pp.108; 2025 revision"
+          ],
+          "limitations": "本文はradamanus/emelinae/hofreiteri/fallaxに言及するが、各個体への配賦は未確定。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0074/追加段落2",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P043",
+      "chapter_id": "CH20",
+      "section": "Calumma pinocchio",
+      "taxon_id": "T0087",
+      "text": "Calumma pinocchioも2025年に記載された種で、以前のCalumma gallusのグループの一部に当たる。雄の鼻には長い突起があり、その縁のぎざぎざが乏しいことなどを、遺伝情報と合わせて区別している。名前の基準となった雄はVohimanaで2015年12月27日に採集された。BetamponaやAnalalavaの個体では遺伝的な違いや鼻先の色の違いも記されており、一つの写真を種全体の姿として固定しない方がよい。",
+      "text_sha256": "0e828efad963fdf0b8463866a5efafbe63a777311e728589e382427d45c5f38c",
+      "body_characters_excluding_whitespace": 215,
+      "claim_ids": [
+        "C-B10-018",
+        "C-B10-068"
+      ],
+      "source_ids": [
+        "S-B10-007"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-018",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-007"
+          ],
+          "exact_locations": [
+            "pp.458–459 Variation/Distribution; Fig.9 caption"
+          ],
+          "limitations": "色だけの同定は避ける。遺伝的差異を追加の正式種に数えない。"
+        },
+        {
+          "claim_id": "C-B10-068",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-007"
+          ],
+          "exact_locations": [
+            "p.456 Calumma pinocchio Holotype"
+          ],
+          "limitations": "標本番号の2016、採集年2015、発表年2025を混同しない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0087/追加段落1",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P044",
+      "chapter_id": "CH20",
+      "section": "Calumma pinocchio",
+      "taxon_id": "T0087",
+      "text": "Vohimanaの2023〜2024年調査では118回観察され、夏と冬がそれぞれ59回だった。原生林との結び付きが示される一方、河岸や林縁も記録に関係している。森の中でも場所によって見つかり方が違う、という地域の観察である。夏と冬の数字が同じでも、調査量や見つけやすさまで同じではないため、季節にかかわらず個体数が一定だったとは言えない。",
+      "text_sha256": "40fcdbe7e171a43e18d8c9a03038a22ee9eacd5717d6d37414b1bf139ef9a66e",
+      "body_characters_excluding_whitespace": 169,
+      "claim_ids": [
+        "C-B10-020",
+        "C-B10-069"
+      ],
+      "source_ids": [
+        "S-B10-008"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-020",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-008"
+          ],
+          "exact_locations": [
+            "Table 1; habitat Results/Discussion"
+          ],
+          "limitations": "季節努力量が異なる。観察温湿度を飼育の適温・推奨値へ転換しない。"
+        },
+        {
+          "claim_id": "C-B10-069",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-008"
+          ],
+          "exact_locations": [
+            "pp.102–107 Methods; Table 1; seasonal sampling notes"
+          ],
+          "limitations": "観察回数を生存率・総個体数・一意の個体数へ換算しない。飼育の適温も導けない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0087/追加段落2",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P045",
+      "chapter_id": "CH20",
+      "section": "Chamaeleo calyptratus",
+      "taxon_id": "T0103",
+      "text": "Chamaeleo calyptratusが敵に近づかれたときの反応を調べた2022年公表の実験では、雄27個体のデータを集め、健康状態が悪化した1個体を除く26個体を解析した。研究者は、植物がまばらな場所と密な場所を用意し、人工の鳥や蛇を近づけた。各個体について4通りの条件を4回ずつ試す設計で、威嚇する、逃げる、目立ちにくくするなどの反応を記録している。",
+      "text_sha256": "a89c0ddbb17ff7ebfb54f034f1ec65d36483878ae6e779fe30f5cb9a34b3dd3a",
+      "body_characters_excluding_whitespace": 178,
+      "claim_ids": [
+        "C-B10-070"
+      ],
+      "source_ids": [
+        "S-B10-032"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-070",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-032"
+          ],
+          "exact_locations": [
+            "article pp.2–4 Animals/Behavioral trials/Results"
+          ],
+          "limitations": "雌の実験ではない。野外で捕食者に殺される割合は測っていない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0103/追加段落1",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P046",
+      "chapter_id": "CH20",
+      "section": "Chamaeleo calyptratus",
+      "taxon_id": "T0103",
+      "text": "大きい雄や、体格に対して強くかむ雄では攻撃的な反応が多く、植物がまばらな条件でもその反応が増えた。一方、体長あたりの移動速度が高い個体や、植物が密な条件では逃げる反応が多かった。反応には体の能力と周囲の様子の両方が関わっていたのである。ただし、これは飼育下の雄に対する模擬的な刺激の結果であり、雌や自然下の捕食で同じ関係が成り立つか、どの反応なら生き残れるかまでは確かめていない。",
+      "text_sha256": "eebe7def4c4144e7c9bab42da7ea8e8c710eea0ffcc838255e17a93dbd56e732",
+      "body_characters_excluding_whitespace": 190,
+      "claim_ids": [
+        "C-B10-071",
+        "C-B10-072"
+      ],
+      "source_ids": [
+        "S-B10-032"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-071",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-032"
+          ],
+          "exact_locations": [
+            "article p.5 Model selection effects; Fig.4; Table 2"
+          ],
+          "limitations": "相関する要因であり、個体の性格や野外生存の優劣を決める結果ではない。"
+        },
+        {
+          "claim_id": "C-B10-072",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-032"
+          ],
+          "exact_locations": [
+            "article p.5 Results; Fig.4; Table 2"
+          ],
+          "limitations": "反応を能力だけで説明しない。雌・天然の捕食状況への外挿は未検証。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0103/追加段落2",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P047",
+      "chapter_id": "CH20",
+      "section": "Chamaeleo namaquensis",
+      "taxon_id": "T0109",
+      "text": "Chamaeleo namaquensisについて、Burrageの1973年の研究は乾燥した地域の地上生活を記述している。砂地にくぼみを作り、体の向きや姿勢を変える様子や、雌が地中に産卵穴を掘る行動が報告された。木の枝だけでなく、足元の地面をどう使うかが、この研究の大きな関心になっている。産卵については今回、表の卵数と雌数を確実に対応できなかったため、一腹の標準的な数は示さない。",
+      "text_sha256": "c1f275e1d08c8bff068a03ef4d690a94b215e15f92eef7f10db2a15064586d9a",
+      "body_characters_excluding_whitespace": 191,
+      "claim_ids": [
+        "C-B10-025",
+        "C-B10-073",
+        "C-B10-074"
+      ],
+      "source_ids": [
+        "S-B10-017"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-025",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-017"
+          ],
+          "exact_locations": [
+            "原著Abstract"
+          ],
+          "limitations": "摂食・体温・繁殖・寿命の詳細表は未読。砂漠という語から一定の飼育温度や乾燥耐性を決めない。"
+        },
+        {
+          "claim_id": "C-B10-073",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-017"
+          ],
+          "exact_locations": [
+            "pp.42–45 temperature regulation, ground grooves and orientation"
+          ],
+          "limitations": "姿勢と色の機能を全て証明した実験として扱わない。色と性の扱いはRobinson1978が異議を述べる。"
+        },
+        {
+          "claim_id": "C-B10-074",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-017"
+          ],
+          "exact_locations": [
+            "pp.114–116 Nesting behavior and clutch discussion"
+          ],
+          "limitations": "Table 36の回転表抽出が不鮮明。産卵数の分母と野外/飼育別集計を確定していない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0109/追加段落1",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P048",
+      "chapter_id": "CH20",
+      "section": "Chamaeleo namaquensis",
+      "taxon_id": "T0109",
+      "text": "体の色については、その後の研究が先行する説明を見直している。Robinsonの1978年公表の報告では、中央NamibとLüderitzの生きた雄31個体と雌27個体の色が記録されている。刺激していない状態で体温も近い個体を比べ、成体の雄では黄緑色系、雌では桃色や赤褐色系の地色が見られると報告した。ただし、この58個体をすべて成体と数えることはできず、若い個体や地域による違いも区別されている。",
+      "text_sha256": "d84e4fd4c86acf059da65999e7a909f7f7370771c44d56b96748eb02a5ab10e4",
+      "body_characters_excluding_whitespace": 198,
+      "claim_ids": [
+        "C-B10-075"
+      ],
+      "source_ids": [
+        "S-B10-038"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-075",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-038"
+          ],
+          "exact_locations": [
+            "pp.81–82; Table 1 caption and adult rows"
+          ],
+          "limitations": "全域・全条件での写真判定法ではない。成長・地理による違いを伴う。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0109/追加段落2",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P049",
+      "chapter_id": "CH20",
+      "section": "Chamaeleo namaquensis",
+      "taxon_id": "T0109",
+      "text": "Robinsonの論文は、色模様に雌雄差や成長差を認めなかったBurrageの記述に、明確に異議を述べている。したがって、この種の色を説明するときには、姿勢や体温だけでなく、性別、成長段階、観察条件も確かめたい。後の報告があるからといって、どんな写真からでも色だけで雌雄を判定できるとは限らない。今回は異なる説明があることを示し、両研究の全個体を対応させた再検証までは行っていない。",
+      "text_sha256": "f81bd0ec13af810571615f628166db1f55fa3e0beb195fef5d1f60e0f3eaf9b7",
+      "body_characters_excluding_whitespace": 191,
+      "claim_ids": [
+        "C-B10-076",
+        "C-B10-075"
+      ],
+      "source_ids": [
+        "S-B10-017",
+        "S-B10-038"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-076",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-017",
+            "S-B10-038"
+          ],
+          "exact_locations": [
+            "Burrage p.110; Robinson p.81 opening and pp.81–83"
+          ],
+          "limitations": "正式な誤植訂正ではない。両研究の全標本対応・再実験を今回実施していない。"
+        },
+        {
+          "claim_id": "C-B10-075",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-038"
+          ],
+          "exact_locations": [
+            "pp.81–82; Table 1 caption and adult rows"
+          ],
+          "limitations": "全域・全条件での写真判定法ではない。成長・地理による違いを伴う。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0109/追加段落3",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P050",
+      "chapter_id": "CH20",
+      "section": "Kinyongia boehmei",
+      "taxon_id": "T0139",
+      "text": "Kinyongia boehmeiは、ケニアのTaita Hillsにある山々の森林の歴史を調べる研究に使われた。2011年の論文は、Dawida、Mbololo、Sagalla、Kasigauの4山域で2002〜2008年に集めた146の組織試料を扱っている。遺伝情報には山ごとのまとまりがあり、同じ種の中にも地理に対応した違いが見られた。146という数は試料数であり、全解析が同じ146試料を使ったわけではない。",
+      "text_sha256": "b050a03c5bf9946d880acc3f1c25f0cfb109e5adad838ec1a86644956a1f3b3d",
+      "body_characters_excluding_whitespace": 206,
+      "claim_ids": [
+        "C-B10-039",
+        "C-B10-087"
+      ],
+      "source_ids": [
+        "S-B10-019"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-039",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-019"
+          ],
+          "exact_locations": [
+            "Methods sampling; Results; Discussion"
+          ],
+          "limitations": "一部の共有型について人為移動を推定するが直接観察ではない。旧引用の産卵数を本研究の観察としない。"
+        },
+        {
+          "claim_id": "C-B10-087",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-019"
+          ],
+          "exact_locations": [
+            "Results; Discussion; Fig.2–3"
+          ],
+          "limitations": "移動を直接追跡した結果ではない。年代推定の仮定・幅を保ち、4正式種の記載としない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0139/追加段落1",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P051",
+      "chapter_id": "CH20",
+      "section": "Kinyongia boehmei",
+      "taxon_id": "T0139",
+      "text": "研究者は、この違いから、過去に森林がつながっていた時期と分かれた過程を推定した。現在の個体を山から山へ追跡した観察ではなく、遺伝情報と地理を使って過去を考える方法である。推定にはモデルや年代の幅が伴うため、分断の時点を一つの確定日付にはできない。また、4山域のまとまりを見つけたことは、4つの新しい種を記載したこととは異なる。",
+      "text_sha256": "0ec5d7eb0f5e1b45131ac6eafeeb7b2713d81b15bf9b7172f1d5a5842c18b5fc",
+      "body_characters_excluding_whitespace": 163,
+      "claim_ids": [
+        "C-B10-087",
+        "C-B10-039"
+      ],
+      "source_ids": [
+        "S-B10-019"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-087",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-019"
+          ],
+          "exact_locations": [
+            "Results; Discussion; Fig.2–3"
+          ],
+          "limitations": "移動を直接追跡した結果ではない。年代推定の仮定・幅を保ち、4正式種の記載としない。"
+        },
+        {
+          "claim_id": "C-B10-039",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-019"
+          ],
+          "exact_locations": [
+            "Methods sampling; Results; Discussion"
+          ],
+          "limitations": "一部の共有型について人為移動を推定するが直接観察ではない。旧引用の産卵数を本研究の観察としない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0139/追加段落2",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P052",
+      "chapter_id": "CH20",
+      "section": "Palleon nasus",
+      "taxon_id": "T0167",
+      "text": "Palleon nasusは、2013年にBrookesiaからPalleonへ移された種である。その暮らしを調べたRanomafanaの河岸調査は、2015年に公表されたが、観察そのものは1999〜2000年の夏と2000年の冬に行われた。6つの河岸地点で、川から森へ向かう50メートルの線を各3本設け、それぞれを各季節に一度、夜に調べている。発表年と観察年を分けると、この記録がどの時期の森林を表すかがはっきりする。",
+      "text_sha256": "fa1109860421eddc2ee97bfe74c5759af0a9e7efce154785618654512a771839",
+      "body_characters_excluding_whitespace": 209,
+      "claim_ids": [
+        "C-B10-044",
+        "C-B10-083"
+      ],
+      "source_ids": [
+        "S-B10-022",
+        "S-B10-023"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-044",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-022"
+          ],
+          "exact_locations": [
+            "Palleon generic diagnosis; Notes on P. lolontany"
+          ],
+          "limitations": "属全体の体長範囲もnasusの最大最小ではない。"
+        },
+        {
+          "claim_id": "C-B10-083",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-023"
+          ],
+          "exact_locations": [
+            "pp.150–151 Materials and Methods"
+          ],
+          "limitations": "発表年2015を調査年としない。線の同一季節内重複低減策はあるが、個体標識による全期間追跡ではない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0167/追加段落1",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P053",
+      "chapter_id": "CH20",
+      "section": "Palleon nasus",
+      "taxon_id": "T0167",
+      "text": "季節別の表ではPalleon nasusの観察は夏114回、冬3回で、夏には川から25メートル以内の側で多く見つかる関連が示された。これは夜の調査で見つかった位置と回数の違いであり、冬に大半が死んだことを示す追跡結果ではない。年齢別の表には合計が一致しない値もあるため、ここでは年齢ごとの割合を計算しない。見つかりやすさや活動の違いを含め、季節差が何を表すかには調べる余地が残る。",
+      "text_sha256": "717ad4b49a46245b8d5e3a69b58f129b642aa7e2fb3a1acb74f610c0fafdd02c",
+      "body_characters_excluding_whitespace": 189,
+      "claim_ids": [
+        "C-B10-045",
+        "C-B10-084",
+        "C-B10-085"
+      ],
+      "source_ids": [
+        "S-B10-023"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-045",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-023"
+          ],
+          "exact_locations": [
+            "Methods; Tables 2 and 3; Discussion"
+          ],
+          "limitations": "調査年を再照合するまでは年代表記を補わない。117独立個体・年間生残率ではない。"
+        },
+        {
+          "claim_id": "C-B10-084",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-023"
+          ],
+          "exact_locations": [
+            "pp.152–154 Results; Tables 2–4"
+          ],
+          "limitations": "水分・餌の効果を直接操作した実験ではない。昼の居場所や冬の死亡率を示さない。"
+        },
+        {
+          "claim_id": "C-B10-085",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-023"
+          ],
+          "exact_locations": [
+            "p.153 Tables 2–3; p.154 Table 5"
+          ],
+          "limitations": "原画像にも差があり、単なる本文抽出の問題ではない。誤植・集計対象差・その他の原因のどれかは不明。原データと正式訂正を確認する。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0167/追加段落2",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P054",
+      "chapter_id": "CH20",
+      "section": "Rhampholeon spectrum",
+      "taxon_id": "T0191",
+      "text": "Rhampholeon spectrumの昼と夜を比べる手がかりは、カメルーンでの1994年公表の報告にある。計322観察のうち、昼間の27観察では25回が地上の落葉上だった。枝で休む夜の姿だけでは、この種が昼に利用する場所は説明し切れない。ただし、この322という数は観察記録の数であり、322個体を一度ずつ調べたという意味ではない。",
+      "text_sha256": "211548e40690f9afbfa05fb6aa7cb344dbf55b2174c9f893b2cc56a814edce0a",
+      "body_characters_excluding_whitespace": 167,
+      "claim_ids": [
+        "C-B10-048"
+      ],
+      "source_ids": [
+        "S-B10-025"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-048",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-025"
+          ],
+          "exact_locations": [
+            "Methods and diurnal observations"
+          ],
+          "limitations": "322独立個体ではない。現行分類上の全分布・夜間高度の種平均にはしない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0191/追加段落1",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P055",
+      "chapter_id": "CH20",
+      "section": "Rhampholeon spectrum",
+      "taxon_id": "T0191",
+      "text": "食物については、Mt Kupeの森林で得た成体10標本の胃や腸が調べられ、クモ、コオロギ類、ゴキブリ類などの無脊椎動物が記録された。身近な餌を一つ食べたという記録より広い手がかりになるが、10標本の内容だけで、全分布域の主食の割合は決められない。食べたものの出現回数と、消化管の中で占める量も区別する必要がある。",
+      "text_sha256": "47aa87f48f1597a34a2c7365fc980cab302bc0e45be28c431ccaf7cfa0bf5ab7",
+      "body_characters_excluding_whitespace": 155,
+      "claim_ids": [
+        "C-B10-077"
+      ],
+      "source_ids": [
+        "S-B10-025"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-077",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-025"
+          ],
+          "exact_locations": [
+            "p.33 Food; Table 2"
+          ],
+          "limitations": "地域・季節を限定した標本。頻度と体積割合を混ぜず、全分布域の主食割合を決めない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0191/追加段落2",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P056",
+      "chapter_id": "CH20",
+      "section": "Rhampholeon spectrum",
+      "taxon_id": "T0191",
+      "text": "繁殖の記録では、調べた妊娠雌2個体がそれぞれ2卵を持っており、飼育雌1個体が2卵を産んだ例もあった。体内の卵と実際の産卵は別の観察で、同じ雌が含まれる可能性も残るため、独立した雌3個体の結果とは数えない。妊娠雌は1〜7月に記録されたが、8〜12月には成体雌を調べていなかった。この資料だけでは一年中繁殖すると確定できず、孵化数や年間の繁殖回数もわからない。",
+      "text_sha256": "acd42272c9b0bf407a3c7d1b9112755831e3f253c3a435716aa00506a5b93f5d",
+      "body_characters_excluding_whitespace": 178,
+      "claim_ids": [
+        "C-B10-078",
+        "C-B10-079",
+        "C-B10-080"
+      ],
+      "source_ids": [
+        "S-B10-025"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-078",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-025"
+          ],
+          "exact_locations": [
+            "p.34 Reproduction"
+          ],
+          "limitations": "体内卵数を産卵数・孵化数・年間繁殖数へ変換しない。"
+        },
+        {
+          "claim_id": "C-B10-079",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-025"
+          ],
+          "exact_locations": [
+            "p.34 Reproduction"
+          ],
+          "limitations": "上記2標本との重複が不明なので独立雌3個体と合算しない。孵化を確認した記録とはしない。"
+        },
+        {
+          "claim_id": "C-B10-080",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-025"
+          ],
+          "exact_locations": [
+            "p.34 Reproduction"
+          ],
+          "limitations": "後半の月に繁殖が無いことも、全月繁殖することもこの資料だけでは言えない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0191/追加段落3",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P057",
+      "chapter_id": "CH20",
+      "section": "Rieppeleon kerstenii",
+      "taxon_id": "T0200",
+      "text": "Rieppeleon kersteniiについて、ケニア沿岸の内陸にあるKaloleni周辺での観察は、夜に地上約20センチメートルの草や細い茎で眠る姿を伝えている。1980年代の滞在中に集めた記録が2009年に公表されたもので、該当する個体数や性別は示されていない。そのため、20センチメートルを種全体の平均や、いつも選ぶ高さとして固定せず、その場所で見られた休息位置として読む。",
+      "text_sha256": "9fc0db3c14b8035d5bd6c2db6b4bd7521c8eb74cbd82dfc451c1271a00ada9c9",
+      "body_characters_excluding_whitespace": 190,
+      "claim_ids": [
+        "C-B10-050"
+      ],
+      "source_ids": [
+        "S-B10-034"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-050",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-034"
+          ],
+          "exact_locations": [
+            "Methods; Rieppeleon kerstenii account"
+          ],
+          "limitations": "調査年は本文内で1985–1986と1984–1986が異なる。平均body length5.5cmと振動の周波数は定義/測定が不足し不採用。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0200/追加段落1",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P058",
+      "chapter_id": "CH20",
+      "section": "Rieppeleon kerstenii",
+      "taxon_id": "T0200",
+      "text": "同じ報告には、捕まえた際に低い音と振動があったという観察もある。姿や色だけでなく、触れたときの反応に着目した記録である。ただし、録音や周波数の測定、比較実験は示されておらず、どのように生じ、どんな働きをするかまではわからない。産卵数を扱う別の2006年論文は今回も本文を入手できていないため、他種や紹介記事の卵数で補わない。",
+      "text_sha256": "efb9d40bfa2d3c921e08d7f970754b1af0d5954328175324ec17d16f589633de",
+      "body_characters_excluding_whitespace": 162,
+      "claim_ids": [
+        "C-B10-086",
+        "C-B10-088"
+      ],
+      "source_ids": [
+        "S-B10-034",
+        "S-B10-035"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-086",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-034"
+          ],
+          "exact_locations": [
+            "p.34 Rieppeleon kerstenii account; p.32 Methods"
+          ],
+          "limitations": "機能・音の周波数・発生機構は確定していない。一般的な発声能力の測定にはしない。"
+        },
+        {
+          "claim_id": "C-B10-088",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-035"
+          ],
+          "exact_locations": [
+            "書誌とDOIまで。原著pp.231–233は未読。",
+            "今回の検索L-B10-033"
+          ],
+          "limitations": "本文が存在しない、あるいは研究がないという結論ではない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0200/追加段落2",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P059",
+      "chapter_id": "CH20",
+      "section": "Trioceros affinis",
+      "taxon_id": "T0201",
+      "text": "Trioceros affinisを説明するには、古い名前がどの標本に結び付いているかを確かめることが役立つ。2021年の研究は、この名の基準となる雄SMF 16402を改めて詳しく記載した。標本はRüppellが1834年に、当時Abyssiniaと記された地域で得た成体雄である。この再検討は、1845年の命名そのものとは別の仕事であり、古い広い産地名だけから現在の細かな分布を決めることはできない。",
+      "text_sha256": "c0f22fec3c5ad8bffcc073c03ddc958f5fd3312f117be0faf6f722a550f7266e",
+      "body_characters_excluding_whitespace": 200,
+      "claim_ids": [
+        "C-B10-081"
+      ],
+      "source_ids": [
+        "S-B10-036"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-081",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-036"
+          ],
+          "exact_locations": [
+            "p.164 Re-description of the lectotype of Chamaeleon affinis"
+          ],
+          "limitations": "原記載1845年の全文を今回読んだという意味ではない。広い旧産地名だけで現代分布を決めない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0201/追加段落1",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    },
+    {
+      "paragraph_id": "CH20-P060",
+      "chapter_id": "CH20",
+      "section": "Trioceros affinis",
+      "taxon_id": "T0201",
+      "text": "再記載された雄の頭胴長は68.9ミリメートル、尾長は79.4ミリメートルで、全長は148.3ミリメートルだった。これは保存された1標本の測定であり、種の平均や最大値ではない。同じ2021年論文は北Baleの一群を別種Trioceros wolfgangboehmeiとして記載している。そのため、旧名affinisで書かれたBale周辺の生態や出産数を、標本の対応を確かめずに現在のTrioceros affinisへまとめることは避けたい。",
+      "text_sha256": "f36b97f1f64f92064ce6552981b7261687adea93a5645f7c413ab404023814f3",
+      "body_characters_excluding_whitespace": 219,
+      "claim_ids": [
+        "C-B10-082",
+        "C-B10-055"
+      ],
+      "source_ids": [
+        "S-B10-036",
+        "S-B10-037"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-082",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-036"
+          ],
+          "exact_locations": [
+            "p.164 Description of lectotype"
+          ],
+          "limitations": "種の平均・最大・生体サイズの範囲ではない。T. wolfgangboehmeiの計測表を混ぜない。"
+        },
+        {
+          "claim_id": "C-B10-055",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-037",
+            "S-B10-036"
+          ],
+          "exact_locations": [
+            "2006 pp.35–36; 2021 author abstract"
+          ],
+          "limitations": "すべてのGoba標本が新種と確定したとは述べない。標本番号と2021年再記載の対応を未確認。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "source_paragraph_id": "T0201/追加段落2",
+      "adoption": "取得原文の範囲に限った追加候補。独立レビュー待ち。",
+      "scientific_acceptance_completed": false,
+      "review_state": "B15初回確認済み。指摘を反映した現行版の再確認待ち。",
+      "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json"
+    }
+  ]
+}

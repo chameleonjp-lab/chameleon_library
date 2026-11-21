@@ -74,6 +74,41 @@ class ValidationTests(unittest.TestCase):
         self.write_json(self.batch + "followups/2026-11-22/records.json", {"new_sources": [{"id": "S-B04-001"}]})
         self.assert_fails_with("duplicate_id")
 
+    def test_followup_dependencies_preserve_earlier_snapshot_counts(self):
+        older = self.batch + "followups/2026-11-22-z-observation/records.json"
+        newer = self.batch + "followups/2026-11-22-a-husbandry/records.json"
+        self.write_json(older, {"new_sources": [{"id": "S-B04-002"}],
+                                "counts": {"sources": 2}, "next_ids": {"S": "S-B04-003"}})
+        self.write_json(newer, {"new_sources": [{"id": "S-B04-003"}],
+                                "depends_on_followups": [older],
+                                "counts": {"sources": 3}, "next_ids": {"S": "S-B04-004"}})
+        status, result = self.run_validation()
+        self.assertEqual(status, 0, result)
+        self.assertEqual([f["path"] for f in result["batches"]["B04"]["followups"]], [older, newer])
+
+    def test_missing_followup_dependency_is_rejected(self):
+        self.write_json(self.batch + "followups/new/records.json",
+                        {"new_sources": [], "depends_on_followups": [self.batch + "followups/missing/records.json"]})
+        self.assert_fails_with("missing_followup_dependency")
+
+    def test_legacy_followup_order_uses_path_components(self):
+        older = self.batch + "followups/2026-11-21/records.json"
+        newer = self.batch + "followups/2026-11-21-extra/records.json"
+        self.write_json(older, {"new_sources": [{"id": "S-B04-002"}],
+                                "counts": {"sources": 2}, "next_ids": {"S": "S-B04-003"}})
+        self.write_json(newer, {"new_sources": [{"id": "S-B04-003"}],
+                                "counts": {"sources": 3}, "next_ids": {"S": "S-B04-004"}})
+        status, result = self.run_validation()
+        self.assertEqual(status, 0, result)
+        self.assertEqual([f["path"] for f in result["batches"]["B04"]["followups"]], [older, newer])
+
+    def test_cyclic_followup_dependency_is_rejected(self):
+        first = self.batch + "followups/first/records.json"
+        second = self.batch + "followups/second/records.json"
+        self.write_json(first, {"new_sources": [], "depends_on_followups": [second]})
+        self.write_json(second, {"new_sources": [], "depends_on_followups": [first]})
+        self.assert_fails_with("cyclic_followup_dependency")
+
     def test_frozen_followup_is_not_counted_in_worktree_or_observed_main(self):
         record = {"new_sources": [{"id": "S-B04-002"}]}
         self.write_json(self.batch + "followups/2026-11-22/records.json", record)
@@ -204,6 +239,13 @@ class ValidationTests(unittest.TestCase):
         status, result = self.run_validation()
         self.assertEqual(status, 1)
         self.assertTrue({"broken_relative_link", "legacy_repository_current"} <= {issue["code"] for issue in result["issues"]}, result)
+
+    def test_footnote_text_is_not_a_link_but_its_links_are_checked(self):
+        self.write("README.md", "本文[^note]。\n\n[^note]: 史料の説明。[出典](docs/research/01-book-outline.md)。\n")
+        status, result = self.run_validation()
+        self.assertEqual(status, 0, result)
+        self.write("README.md", "本文[^note]。\n\n[^note]: 史料の説明。[出典](absent.md)。\n")
+        self.assert_fails_with("broken_relative_link")
 
     def test_duplicate_json_key_is_rejected_instead_of_silently_overwritten(self):
         self.write(self.batch + "sources.json", '[{"id":"S-B04-001","id":"S-B04-002"}]')

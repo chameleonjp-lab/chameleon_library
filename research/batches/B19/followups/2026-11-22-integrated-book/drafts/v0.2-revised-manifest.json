@@ -1,0 +1,157 @@
+{
+  "version": "v0.2-revised",
+  "created_at_jst": "2026-11-22T05:05:50+09:00",
+  "scope": "自作統合成果のZIP固定。files.pathはZIP内の相対パス。現行ファイルの今後の更新は別の版として保存する。",
+  "archive": {
+    "path": "drafts/v0.2-revised.zip",
+    "sha256": "358f45e5fdf65c9fba3f9501ef2a900399cf114b366d7ce3fc1a190e1fb52d97",
+    "bytes": 455123
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "53f98ab4a529ed544e3747fded88e6ac04022326c6d91f09f2cb62fd9b6efc3b",
+      "bytes": 555
+    },
+    {
+      "path": "bibliography.json",
+      "sha256": "25429ce429a7c5243e40bfbee92af770a3ece4f932e3cc502246880cc7d2ac63",
+      "bytes": 337780
+    },
+    {
+      "path": "build_integrated_book.py",
+      "sha256": "37e733720634f1be47aa4a78817c7f0708e7dba02611d76c2243bd9c4724da81",
+      "bytes": 52312
+    },
+    {
+      "path": "chameleon-library-integrated.md",
+      "sha256": "5c661ceaf47ae85b51ceda9aae6485c685fa2f4855deff9c7d040bff4c6c92f4",
+      "bytes": 465896
+    },
+    {
+      "path": "figure-plan.json",
+      "sha256": "04d014b219db6b4200cc0472b36dc3f61385984fe026b16a69ff14e3180bed74",
+      "bytes": 108605
+    },
+    {
+      "path": "figure-plan.md",
+      "sha256": "bd2b015e9178389eb733b7066c06d3236fb3d48eb0271e2ba3f01c102e02a1df",
+      "bytes": 23890
+    },
+    {
+      "path": "handoff.md",
+      "sha256": "067c701e1665984fc3b1b4b3cad556bdb3f061cf7c150328fc853ada454ab7f7",
+      "bytes": 760
+    },
+    {
+      "path": "index-candidates.json",
+      "sha256": "ced2c0d3c7f4741a26fa897767651bed1e75a35fe41b84e6b59ed66bfd4384a3",
+      "bytes": 37456
+    },
+    {
+      "path": "index-candidates.md",
+      "sha256": "13717e393fe98c56045785ab002da4b4f5a15548837580375de644b0672d7f38",
+      "bytes": 33199
+    },
+    {
+      "path": "input-manifest.json",
+      "sha256": "564e65fabfe88f945014c0d0c029748c838e0f4c3c8365854748b1b5dad34dc0",
+      "bytes": 28881
+    },
+    {
+      "path": "manuscript-state.json",
+      "sha256": "dc35cfece529fda248333d129c09c200d0d01a0877dbf03bec2f964b57a0f515",
+      "bytes": 30537
+    },
+    {
+      "path": "paragraph-map.json",
+      "sha256": "1e279e7c23e7877431537da504adbf2414e9427deed9a995bcf22a08aafc967f",
+      "bytes": 807915
+    },
+    {
+      "path": "records.json",
+      "sha256": "2cb4e915cf5203f5c0b71e41c9e98067dd9c9070ec1bcd988a5053b9df54cd12",
+      "bytes": 1093
+    },
+    {
+      "path": "references.md",
+      "sha256": "2f5e2a65655c108f90ceb9e58b00d0cd90206228a424fe9f74b9071fe7112c0f",
+      "bytes": 173084
+    },
+    {
+      "path": "report.md",
+      "sha256": "8fec5d8e1d8820c3ec55dd805fada450e37b0d78d6dc3e38cf67aed562f5d519",
+      "bytes": 3431
+    },
+    {
+      "path": "reviews/author-response.json",
+      "sha256": "e736be2f0c516fe5127095d8aba7744e6898f216c7e65636c9059e2d13b607bf",
+      "bytes": 1473
+    },
+    {
+      "path": "reviews/author-response.md",
+      "sha256": "f04b926e96e11ddd6c628f411c6a8399bfce9a76ae04ff4fbb708b90ed3f8a48",
+      "bytes": 1047
+    },
+    {
+      "path": "reviews/author-validation.json",
+      "sha256": "0801212d584f9216ce2155c4908cccd22bdcd63584f515238a06a7ccf6eb6fbf",
+      "bytes": 1045
+    },
+    {
+      "path": "reviews/independent-b10-review.json",
+      "sha256": "aeb9f60b2d2af5bfcc446706d9e65c8b238f91a9affcef33871bfe48d2c9d647",
+      "bytes": 7415
+    },
+    {
+      "path": "reviews/independent-b10-review.md",
+      "sha256": "a4163e7bd893da28b7610784913e523af5d3fde4c49559c6bafd7cc114801eaf",
+      "bytes": 4075
+    },
+    {
+      "path": "reviews/local-link-and-figure-check.json",
+      "sha256": "367f6fc7a35782600891e99f28c1e4853f3cf260c42a375bb685a17df8b9b2ef",
+      "bytes": 283
+    },
+    {
+      "path": "reviews/pre-freeze-author-response.json",
+      "sha256": "d7a40d6fad5be550658372b02740a4c1ec496c2e0bc282fed41f47da8a56f0d2",
+      "bytes": 2067
+    },
+    {
+      "path": "reviews/pre-freeze-author-response.md",
+      "sha256": "7a72ad4cf1be0e7a3b8dda69d78c3ca6719c504549d492e3b981407fad7f4d03",
+      "bytes": 1481
+    },
+    {
+      "path": "reviews/revision-diff.json",
+      "sha256": "dd19a48e5e106fe2817d31a08a39ab1bbb5e3b1b50faed1b6b1eb7cf795a4451",
+      "bytes": 47357
+    },
+    {
+      "path": "species-index.json",
+      "sha256": "27f144bd10325a155ddaf054632e75ee67bad03ab1ecd75a8b9f49fd7f8a7033",
+      "bytes": 110457
+    },
+    {
+      "path": "species-index.md",
+      "sha256": "b08d988a8ca86da9f1ab96efb1ba29049b844d382e431b096e352a0800ec663a",
+      "bytes": 33210
+    },
+    {
+      "path": "timeline-candidates.json",
+      "sha256": "3f89be0406dfc3652a60aed468eabfb53067c6274145db3d43dc056362a5e01c",
+      "bytes": 21506
+    },
+    {
+      "path": "timeline-candidates.md",
+      "sha256": "fd6b6d2a53c2fc3ee5173875492ba1624b6ec9ae3255727459c5f7292d4e06fd",
+      "bytes": 9162
+    },
+    {
+      "path": "verification.json",
+      "sha256": "0801212d584f9216ce2155c4908cccd22bdcd63584f515238a06a7ccf6eb6fbf",
+      "bytes": 1045
+    }
+  ]
+}

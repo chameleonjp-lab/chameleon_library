@@ -1,0 +1,84 @@
+{
+  "version": "v0.5-reviewed-status",
+  "date": "2026-11-22",
+  "initial_draft_preserved": true,
+  "scientific_independent_review_pending": false,
+  "responses": [
+    {
+      "finding_id": "B10-STRUCT-01",
+      "reported_by": "rootの再集計、および執筆担当のスキーマ照合（B15へ申告済み）",
+      "issue": "new_comparisonsの2件は説明用comparison_idで、正式M票のidがない。",
+      "decision": "受入",
+      "change": "現行records.jsonのcomparison_notesへ移した。M番号を新規発行しない。",
+      "affected_files": [
+        "records.json"
+      ],
+      "scientific_text_changed": false,
+      "counts_changed": false,
+      "recheck": "B15の独立再確認で修正を確認済み。",
+      "recheck_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-recheck.json"
+    },
+    {
+      "finding_id": "R-B10-B15-002",
+      "reported_by": "/root/b15_ch27",
+      "decision": "受入",
+      "change": "C066をp454、C067をp455、C073をpp42–45へ訂正。段落表の根拠位置と追加閲読記録にも反映。",
+      "affected_files": [
+        "records.json",
+        "paragraph-map.json",
+        "reading-notes.md"
+      ],
+      "scientific_text_changed": false,
+      "recheck": "B15の独立再確認で修正を確認済み。",
+      "recheck_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-recheck.json"
+    },
+    {
+      "finding_id": "R-B10-B15-003",
+      "reported_by": "/root/b15_ch27",
+      "decision": "受入",
+      "change": "P045/P048の年を公表年と明示し、C070とS038の観察年未確認にも反映。",
+      "affected_files": [
+        "CH20-additions.md",
+        "paragraph-map.json",
+        "records.json"
+      ],
+      "scientific_text_changed": true,
+      "recheck": "B15の独立再確認で修正を確認済み。",
+      "recheck_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-recheck.json"
+    },
+    {
+      "finding_id": "R-B10-B15-004",
+      "reported_by": "/root/b15_ch27",
+      "decision": "受入",
+      "change": "Palleonの原誌内の不一致がB15の原画像確認で確かめられた来歴をC085/U026/追加閲読へ追記。差の原因・分母は未解決を維持。",
+      "affected_files": [
+        "records.json",
+        "paragraph-map.json",
+        "reading-notes.md"
+      ],
+      "scientific_text_changed": false,
+      "recheck": "B15の独立再確認で修正を確認済み。",
+      "recheck_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-recheck.json"
+    },
+    {
+      "finding_id": "R-B10-B15-005",
+      "reported_by": "/root/b15_ch27",
+      "decision": "受入",
+      "change": "S038の書誌題名を原誌p81どおりNamaqua chamaeleonへ訂正。",
+      "affected_files": [
+        "records.json",
+        "reading-notes.md"
+      ],
+      "scientific_text_changed": false,
+      "recheck": "B15の独立再確認で修正を確認済み。",
+      "recheck_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-recheck.json"
+    }
+  ],
+  "review_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-review.json",
+  "nadzikambia_addendum_review": {
+    "path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-nadzikambia-review.json",
+    "finding_count": 0,
+    "result": "限定稿として支持。原因不明と章全体の未受入を維持。"
+  },
+  "revision_recheck_path": "research/batches/B10/followups/2026-11-22-species-expansion/reviews/independent-b15-recheck.json"
+}

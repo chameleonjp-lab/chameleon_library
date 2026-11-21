@@ -1,0 +1,1754 @@
+{
+  "schema_version": "1.0",
+  "batch": "B15",
+  "followup": "2026-11-22-husbandry-ch27",
+  "version": "0.2",
+  "base_commit": "6dcf4125033b68b701e249ffefe08ce70841f27a",
+  "research_date": "2026-11-22",
+  "timezone": "Asia/Tokyo",
+  "edition_cutoff": "2026-11-20",
+  "scope": "既存B15を保護し、CH27の限定稿を新規作成。Ferguson1996/2021とAduriz学位論文該当章を追加確認。",
+  "new_sources": [
+    {
+      "id": "S-B15-038",
+      "source_id": "S-B15-038",
+      "source_type": "学位論文（既存原著と同じ研究を含む）",
+      "authors": [
+        "Amélie Aduriz"
+      ],
+      "year": 2023,
+      "publication_year_note": "大学のissuedは2023-07、公開日は2025-01-30。取得PDFは2024年刊行記事を収録した版。2023時点の本文と断定しない。",
+      "title": "Évaluation de la distribution et de la viabilité des caméléons en milieu zoologique : analyse des causes de mortalité principales des Chamaeleonidae",
+      "title_on_pdf": "Évaluation de la distribution et de la viabilité des caméléons en milieu zoologique / Analyse des causes de mortalité principales des Chamaeleonidae : 2011-2024",
+      "institution": "Université de Montréal, Faculté de médecine vétérinaire",
+      "document_type": "Mémoire de maîtrise ès sciences (M. Sc.), sciences vétérinaires, option sciences cliniques",
+      "url": "https://umontreal.scholaris.ca/items/baf2b021-e422-4201-862c-885a6c7238ca",
+      "persistent_url": "https://hdl.handle.net/1866/40505",
+      "fulltext_url": "https://umontreal.scholaris.ca/server/api/core/bitstreams/ef0cb39e-18f9-42e1-b558-e10d58172677/content",
+      "doi": null,
+      "repository_item_id": "baf2b021-e422-4201-862c-885a6c7238ca",
+      "bitstream_id": "ef0cb39e-18f9-42e1-b558-e10d58172677",
+      "repository_date_available": "2025-01-30T21:08:23Z",
+      "edition_cutoff": "2026-11-20",
+      "edition_status": "締切前の刊行・公開を大学の書誌で確認。現在の飼育件数を取得したものではない。",
+      "date_checked": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "access": "全文ファイル取得・該当章と一部を読解",
+      "range": "PDF pp.1–9の表紙・目次、CHAPITRE 3 pp.52–70（本文、Tables 12–14、Figures 11–12の説明）、p.76 Supplemental Figure 2。p.60本文とp.70 Fig.12はPNGへ描画して目視照合。",
+      "not_read": "全102頁の通読ではない。第1章の診療総説、第2章全体、第4章全体、pp.71–75質問票を全面照合していない。刊行原誌55(2):381–392の全頁との同一性は未確認。",
+      "page_count": 102,
+      "raw_sha256": "7fb733c3014eae4f7634e5cfb156d4cb9bb25439f41a02ff1fdd702ce6a813d2",
+      "raw_bytes": 2039077,
+      "retrieved_at_utc": "2026-11-21T19:21:25.789883+00:00",
+      "raw_republished": false,
+      "raw_retention": "一時作業領域で確認。repoへPDF・抽出全文・第三者図表・画像を保存しない。",
+      "primary_evidence": "第3章は2011–2022年の施設調査・死後検査記録をまとめた著者らの原研究を収録する。p.52に2024年6月刊行と明記。",
+      "related_sources": [
+        {
+          "source_id": "S-B15-032",
+          "relationship": "第3章と2024年原著は題名・著者・412症例・研究期間が一致。刊行原誌の版との全字照合は未実施。",
+          "count_as_independent_study": false
+        },
+        {
+          "source_id": "S-B15-015",
+          "relationship": "第2章に飼育分布・寿命研究を含むが、2026年論文との解析期間・最終版の対応は未照合。寿命の数値はこの学位論文から転載しない。",
+          "count_as_independent_study": false
+        }
+      ],
+      "taxon_note": "死亡調査には複数属・種とBrookesia spp.未確定群を含む。論文の「14 species」を本書の受理種14種へ自動変換しない。241種12属のT基準は変更しない。",
+      "rights": "著作権は著者に帰属。登録するのは書誌、URL、取得範囲、ハッシュ、自作要約のみ。",
+      "limitations": "表紙の2011–2024、章題の2011–2022、名義年2023、2024刊行記述が併存する。年代と刊行版の関係はU-B15-030に保持。医療の推奨・用量・診断手順は採用しない。",
+      "adoption": "該当章に明記された対象・分母・測定条件に限定して採用",
+      "claim_ids": [
+        "C-B15-089",
+        "C-B15-090",
+        "C-B15-091",
+        "C-B15-094"
+      ],
+      "question_ids": [
+        "Q27-02",
+        "Q27-03",
+        "Q27-05"
+      ],
+      "correction_search_note": "L-B15-062。2024原著のDOIと訂正・撤回語で検索。固有通知は確認できず、網羅的な出版社履歴照合ではない。"
+    }
+  ],
+  "new_claims": [
+    {
+      "id": "C-B15-082",
+      "claim_id": "C-B15-082",
+      "chapter_id": "CH27",
+      "question_ids": [
+        "Q27-01",
+        "Q27-05"
+      ],
+      "claim": "Ferguson1996のMethodsには野生から輸入された雌由来の孵化個体を用いた二実験が記される。実験1は単一雌由来40個体、実験2は追加3雌由来の雌21個体で、各実験は1年。",
+      "sources": [
+        "S-B15-016"
+      ],
+      "source_ids": [
+        "S-B15-016"
+      ],
+      "exact_locations": [
+        "Methods: Subjects; Hypotheses and Experimental Designs, pp.282–283（著者公開抽出本文）"
+      ],
+      "conditions": "F. pardalis、原著名Chamaeleo [Furcifer] pardalis。実験2の交配用雄3個体は処置群n=21に含まれない。",
+      "evidence_type": "観察・実験の結果",
+      "importance": "重要",
+      "importance_reason": "本文の対象、因果解釈、測定の単位又は範囲を決めるため",
+      "importance_assessed_by": "執筆AI",
+      "taxon_ids": [
+        "T0127"
+      ],
+      "limitations": "最初の飼育・展示・繁殖を証明しない。野外取引削減の介入効果を測っていない。図表の原誌画像と全結果数値は未照合。",
+      "status": "条件付き",
+      "adoption": "制限を明記して採用",
+      "date_checked": "2026-11-22",
+      "review_status": "著者自己点検済み・独立AIレビュー待ち",
+      "prior_claim_ids": [
+        "C-B15-021",
+        "C-B15-080"
+      ]
+    },
+    {
+      "id": "C-B15-083",
+      "claim_id": "C-B15-083",
+      "chapter_id": "CH27",
+      "question_ids": [
+        "Q27-02",
+        "Q27-05"
+      ],
+      "claim": "Ferguson1996のWater節はF. pardalisが水容器から飲むことを学べると述べるが、本文の実験要因に給水法の比較はない。著者の飼育提案と検証した実験結果を区別する。",
+      "sources": [
+        "S-B15-016"
+      ],
+      "source_ids": [
+        "S-B15-016"
+      ],
+      "exact_locations": [
+        "Methods pp.282–284; Other Recommendations for Panther Chameleons: Water, p.295（著者公開抽出本文）"
+      ],
+      "conditions": "同論文の栄養・光実験と末尾の経験的提案の比較。",
+      "evidence_type": "原著内の記述区分に基づく編集上の解釈",
+      "importance": "重要",
+      "importance_reason": "本文の対象、因果解釈、測定の単位又は範囲を決めるため",
+      "importance_assessed_by": "執筆AI",
+      "taxon_ids": [
+        "T0127"
+      ],
+      "limitations": "全種の飲水行動、必要量、容器の有効性の比較実験とは扱わない。後続資料の一般説明との不一致はU-B15-031。",
+      "status": "条件付き",
+      "adoption": "制限を明記して採用",
+      "date_checked": "2026-11-22",
+      "review_status": "著者自己点検済み・独立AIレビュー待ち",
+      "prior_claim_ids": []
+    },
+    {
+      "id": "C-B15-084",
+      "claim_id": "C-B15-084",
+      "chapter_id": "CH27",
+      "question_ids": [
+        "Q27-02",
+        "Q27-04",
+        "Q27-05"
+      ],
+      "claim": "Ferguson2021はF. pardalis孵化雌12個体を3群各4個体で個別飼育し、照射強度と時間を変えて日量を近づけた。子は一組の飼育親由来で、雌は各1回交配させた。",
+      "sources": [
+        "S-B15-017"
+      ],
+      "source_ids": [
+        "S-B15-017"
+      ],
+      "exact_locations": [
+        "§2.1 Experimental design and origin of the subjects; §2.2; §2.10 Breeding procedure（著者公開版pp.2–5）"
+      ],
+      "conditions": "単一親ペア由来。強度と時間の3処置。割付の無作為化は今回読めた本文に明示を確認できず。",
+      "evidence_type": "観察・実験の結果",
+      "importance": "重要",
+      "importance_reason": "本文の対象、因果解釈、測定の単位又は範囲を決めるため",
+      "importance_assessed_by": "執筆AI",
+      "taxon_ids": [
+        "T0127"
+      ],
+      "limitations": "異なる地域集団の独立反復ではない。卵数を母個体数にしない。全寿命を追う繁殖研究ではない。",
+      "status": "条件付き",
+      "adoption": "制限を明記して採用",
+      "date_checked": "2026-11-22",
+      "review_status": "著者自己点検済み・独立AIレビュー待ち",
+      "prior_claim_ids": [
+        "C-B15-030",
+        "C-B15-068"
+      ]
+    },
+    {
+      "id": "C-B15-085",
+      "claim_id": "C-B15-085",
+      "chapter_id": "CH27",
+      "question_ids": [
+        "Q27-02",
+        "Q27-05"
+      ],
+      "claim": "Ferguson2021は卵ビタミンD3濃度について3群の差を報告し、高照度群が中・低照度群より高かった。",
+      "sources": [
+        "S-B15-017"
+      ],
+      "source_ids": [
+        "S-B15-017"
+      ],
+      "exact_locations": [
+        "§3.1 Bioassays; Table 3; Fig.2a説明（著者公開版pp.6–7）"
+      ],
+      "conditions": "3群各4母個体。群比較ANOVA F(2,9)=13.8, p<.002、事後比較HI>MI/LI。",
+      "evidence_type": "観察・実験の結果",
+      "importance": "重要",
+      "importance_reason": "本文の対象、因果解釈、測定の単位又は範囲を決めるため",
+      "importance_assessed_by": "執筆AI",
+      "taxon_ids": [
+        "T0127"
+      ],
+      "limitations": "卵試料は各クラッチから2–10卵を選んで凍結。元個票・母と卵の詳細対応・図の誌面は未取得。濃度と孵化の因果経路を単独に確定した結果ではない。",
+      "status": "条件付き",
+      "adoption": "制限を明記して採用",
+      "date_checked": "2026-11-22",
+      "review_status": "著者自己点検済み・独立AIレビュー待ち",
+      "prior_claim_ids": []
+    },
+    {
+      "id": "C-B15-086",
+      "claim_id": "C-B15-086",
+      "chapter_id": "CH27",
+      "question_ids": [
+        "Q27-02",
+        "Q27-05"
+      ],
+      "claim": "Ferguson2021では孵化割合の平均は高照度群で最大だが、群間差は統計的に有意でなかった（F(2,9)=1.38, p=.30）。平均の方向と、群差を検出したかどうかを分ける。",
+      "sources": [
+        "S-B15-017"
+      ],
+      "source_ids": [
+        "S-B15-017"
+      ],
+      "exact_locations": [
+        "§3.1, Table 3及びFig.2b説明（著者公開版pp.6–7）"
+      ],
+      "conditions": "各群4母個体。孵化割合の分母は産卵数から分析のため凍結した生存卵を除くと§2.10に記載。",
+      "evidence_type": "観察・実験の結果",
+      "importance": "重要",
+      "importance_reason": "本文の対象、因果解釈、測定の単位又は範囲を決めるため",
+      "importance_assessed_by": "執筆AI",
+      "taxon_ids": [
+        "T0127"
+      ],
+      "limitations": "差がないことの証明ではない。要旨・Discussionの強い結論から有意差を逆に推測しない。原データ再解析はしていない。",
+      "status": "条件付き",
+      "adoption": "制限を明記して採用",
+      "date_checked": "2026-11-22",
+      "review_status": "著者自己点検済み・独立AIレビュー待ち",
+      "prior_claim_ids": [
+        "C-B15-030",
+        "C-B15-068"
+      ]
+    },
+    {
+      "id": "C-B15-087",
+      "claim_id": "C-B15-087",
+      "chapter_id": "CH27",
+      "question_ids": [
+        "Q27-02",
+        "Q27-04",
+        "Q27-05"
+      ],
+      "claim": "Ferguson2021の野外紫外線記録は2009年10月の東マダガスカル、晴天の日中に発見した10個体（雄5・雌5）の地点測定。センサーの複数方向のうち太陽に向けた最大値を報告し、紫外線指数は別地域の測定から得た回帰式で換算した。",
+      "sources": [
+        "S-B15-017"
+      ],
+      "source_ids": [
+        "S-B15-017"
+      ],
+      "exact_locations": [
+        "§2.11; Table 2; §3.2（著者公開版pp.5–7）"
+      ],
+      "conditions": "低標高・日当たりのよい道沿い、発見時刻0800–1700。各個体を一日連続追跡した測定ではない。",
+      "evidence_type": "観察・実験の結果",
+      "importance": "重要",
+      "importance_reason": "本文の対象、因果解釈、測定の単位又は範囲を決めるため",
+      "importance_assessed_by": "執筆AI",
+      "taxon_ids": [
+        "T0127"
+      ],
+      "limitations": "種全分布域、年平均、必要量、24時間総曝露量を示さない。特定の紫外線区分を全個体の固定条件としない。",
+      "status": "条件付き",
+      "adoption": "制限を明記して採用",
+      "date_checked": "2026-11-22",
+      "review_status": "著者自己点検済み・独立AIレビュー待ち",
+      "prior_claim_ids": []
+    },
+    {
+      "id": "C-B15-088",
+      "claim_id": "C-B15-088",
+      "chapter_id": "CH27",
+      "question_ids": [
+        "Q27-02",
+        "Q27-04",
+        "Q27-05"
+      ],
+      "claim": "Ferguson2021の実験親ペアはAmbanjaとNosy Be由来の系統の交配個体と説明され、野外測定の東部地域と同じ由来ではない。",
+      "sources": [
+        "S-B15-017"
+      ],
+      "source_ids": [
+        "S-B15-017"
+      ],
+      "exact_locations": [
+        "§2.1; §2.11（著者公開版pp.2,5–6）"
+      ],
+      "conditions": "親ペアの由来は著者の説明。系統判定には未公表の遺伝解析も参照されている。",
+      "evidence_type": "原著の対象記載と編集上の範囲制限",
+      "importance": "重要",
+      "importance_reason": "本文の対象、因果解釈、測定の単位又は範囲を決めるため",
+      "importance_assessed_by": "執筆AI",
+      "taxon_ids": [
+        "T0127"
+      ],
+      "limitations": "本書が遺伝データや血統を独自検証したわけではない。地域を超える一般化の留保として採用。",
+      "status": "条件付き",
+      "adoption": "制限を明記して採用",
+      "date_checked": "2026-11-22",
+      "review_status": "著者自己点検済み・独立AIレビュー待ち",
+      "prior_claim_ids": []
+    },
+    {
+      "id": "C-B15-089",
+      "claim_id": "C-B15-089",
+      "chapter_id": "CH27",
+      "question_ids": [
+        "Q27-03"
+      ],
+      "claim": "Aduriz学位論文第3章では245施設に照会し65施設が回答、そのうち29施設が死後検査の記録を提供した。解析した記録は412個体分である。",
+      "sources": [
+        "S-B15-038"
+      ],
+      "source_ids": [
+        "S-B15-038"
+      ],
+      "exact_locations": [
+        "pp.55–58 §3 Materials and methods, §4.1 Response rate; p.66 Table 12"
+      ],
+      "conditions": "2011–2022年の死亡資料。任意回答・利用可能な資料による後ろ向き研究。",
+      "evidence_type": "観察・実験の結果",
+      "importance": "重要",
+      "importance_reason": "本文の対象、因果解釈、測定の単位又は範囲を決めるため",
+      "importance_assessed_by": "執筆AI",
+      "taxon_ids": [],
+      "limitations": "65全施設が病理個票を提供したわけではない。14という種の記述にはBrookesia spp.未同定群がある。野生・家庭・生存個体の母集団へ外挿しない。",
+      "status": "条件付き",
+      "adoption": "制限を明記して採用",
+      "date_checked": "2026-11-22",
+      "review_status": "著者自己点検済み・独立AIレビュー待ち",
+      "prior_claim_ids": [
+        "C-B15-071"
+      ]
+    },
+    {
+      "id": "C-B15-090",
+      "claim_id": "C-B15-090",
+      "chapter_id": "CH27",
+      "question_ids": [
+        "Q27-03",
+        "Q27-05"
+      ],
+      "claim": "同学位論文第3章p.60に、腎臓の組織検査が確認された290個体のうち121個体（41.7%）に腎病変があったと記される。",
+      "sources": [
+        "S-B15-038"
+      ],
+      "source_ids": [
+        "S-B15-038"
+      ],
+      "exact_locations": [
+        "p.57 分母の定義; p.60 §4.3 Mortality causes。p.60を画像で照合。"
+      ],
+      "conditions": "全412死亡例の一部。主死因にかかわらず腎組織が評価された個体が分母。",
+      "evidence_type": "観察・実験の結果",
+      "importance": "重要",
+      "importance_reason": "本文の対象、因果解釈、測定の単位又は範囲を決めるため",
+      "importance_assessed_by": "執筆AI",
+      "taxon_ids": [],
+      "limitations": "41.7%を412へ掛けない。一般の罹患率や腎疾患による死亡割合とはしない。S-B15-032と同じ研究系列で、独立追試ではない。刊行原誌の本文まで読んだ扱いにしない。",
+      "status": "条件付き",
+      "adoption": "制限を明記して採用",
+      "date_checked": "2026-11-22",
+      "review_status": "著者自己点検済み・独立AIレビュー待ち",
+      "prior_claim_ids": [
+        "C-B15-072"
+      ]
+    },
+    {
+      "id": "C-B15-091",
+      "claim_id": "C-B15-091",
+      "chapter_id": "CH27",
+      "question_ids": [
+        "Q27-02",
+        "Q27-03",
+        "Q27-05"
+      ],
+      "claim": "同学位論文では展示場所の温湿度と腎病変割合の有意な関連は示されず、地域平均湿度との負の関連は傾向（p=.05）として報告される。地域気候は囲い内の実測曝露と異なる。",
+      "sources": [
+        "S-B15-038"
+      ],
+      "source_ids": [
+        "S-B15-038"
+      ],
+      "exact_locations": [
+        "pp.55,57（方法）; pp.60–61（結果）; p.63（限界）; p.70 Fig.12（18施設、軸を画像照合）"
+      ],
+      "conditions": "施設単位の腎病変割合。地域湿度は気候データベース、展示湿度は回答。環境との解析では著者が山地性とした3種を除外。",
+      "evidence_type": "観察・実験の結果",
+      "importance": "重要",
+      "importance_reason": "本文の対象、因果解釈、測定の単位又は範囲を決めるため",
+      "importance_assessed_by": "執筆AI",
+      "taxon_ids": [],
+      "limitations": "個体レベルの因果効果ではない。検査・回答の選択、種構成と共変量の問題が残る。p=.05の傾向を確定した原因や設定湿度に変えない。",
+      "status": "条件付き",
+      "adoption": "制限を明記して採用",
+      "date_checked": "2026-11-22",
+      "review_status": "著者自己点検済み・独立AIレビュー待ち",
+      "prior_claim_ids": [
+        "C-B15-072"
+      ]
+    },
+    {
+      "id": "C-B15-092",
+      "claim_id": "C-B15-092",
+      "chapter_id": "CH27",
+      "question_ids": [
+        "Q27-02",
+        "Q27-03",
+        "Q27-05"
+      ],
+      "claim": "環境を準備した記録と、同一個体の摂食・移動・体の変化の記録を合わせ、変更日も残すという記録案を採用する。これは観察の整理案であり、検証済みの診断尺度ではない。",
+      "sources": [
+        "S-B15-018",
+        "S-B15-027"
+      ],
+      "source_ids": [
+        "S-B15-018",
+        "S-B15-027"
+      ],
+      "exact_locations": [
+        "Yeh2025: Environment, Nutrition, Physical Health, Behaviour, Limitations; Hoby2010: clinical monitoring"
+      ],
+      "conditions": "カメレオン専用の有効性を新規検証したものではない。",
+      "evidence_type": "複数資料を参考にした編集上の提案",
+      "importance": "重要",
+      "importance_reason": "本文の対象、因果解釈、測定の単位又は範囲を決めるため",
+      "importance_assessed_by": "執筆AI",
+      "taxon_ids": [],
+      "limitations": "採点・薬剤・栄養補給量・採血等の処置は設計しない。観察記録が診断に代わるとはしない。",
+      "status": "条件付き",
+      "adoption": "制限を明記して採用",
+      "date_checked": "2026-11-22",
+      "review_status": "著者自己点検済み・独立AIレビュー待ち",
+      "prior_claim_ids": [
+        "C-B15-031",
+        "C-B15-079"
+      ]
+    },
+    {
+      "id": "C-B15-093",
+      "claim_id": "C-B15-093",
+      "chapter_id": "CH27",
+      "question_ids": [
+        "Q27-01",
+        "Q27-02",
+        "Q27-03",
+        "Q27-04",
+        "Q27-05"
+      ],
+      "claim": "飼育説明では歴史の記録、実験結果、著者の推奨、保全効果を区別し、種・由来・年齢・期間・評価項目の外側は未確認と記す。本文の存在を科学的な章受入や全種への適用確認と同一視しない。",
+      "sources": [
+        "S-B15-016",
+        "S-B15-017",
+        "S-B15-018",
+        "S-B15-015",
+        "S-B15-038"
+      ],
+      "source_ids": [
+        "S-B15-016",
+        "S-B15-017",
+        "S-B15-018",
+        "S-B15-015",
+        "S-B15-038"
+      ],
+      "exact_locations": [
+        "各原著Methodsと評価項目; Yeh2025 Limitations"
+      ],
+      "conditions": "各資料の実際の範囲からの編集方針。241種12属の基準は維持する。",
+      "evidence_type": "編集上の範囲設定",
+      "importance": "重要",
+      "importance_reason": "本文の対象、因果解釈、測定の単位又は範囲を決めるため",
+      "importance_assessed_by": "執筆AI",
+      "taxon_ids": [],
+      "limitations": "飼育の全史、取引代替の因果効果、全種共通の管理・治療推奨は未確定。",
+      "status": "条件付き",
+      "adoption": "制限を明記して採用",
+      "date_checked": "2026-11-22",
+      "review_status": "著者自己点検済み・独立AIレビュー待ち",
+      "prior_claim_ids": [
+        "C-B15-024",
+        "C-B15-039",
+        "C-B15-043",
+        "C-B15-081"
+      ]
+    },
+    {
+      "id": "C-B15-094",
+      "claim_id": "C-B15-094",
+      "chapter_id": "CH27",
+      "question_ids": [
+        "Q27-02"
+      ],
+      "claim": "温度を比較する際は空気・枝・体内の測定と、展示場所の高温側・低温側の回答を区別し、位置・時間・選べる範囲を記す。研究の環境設定だけから長期飼育の最適値を導かない。",
+      "sources": [
+        "S-B15-016",
+        "S-B15-038"
+      ],
+      "source_ids": [
+        "S-B15-016",
+        "S-B15-038"
+      ],
+      "exact_locations": [
+        "Ferguson1996: Experimental Setup pp.283–284; Aduriz学位論文pp.55,60–63"
+      ],
+      "conditions": "1996は容器内温度勾配とcloacal temperatureを記載。野外の枝・空気・体温54組の言及は未公表資料に依存するため、その数値や一致の結論を採用しない。",
+      "evidence_type": "研究設計に基づく編集上の比較規則",
+      "importance": "重要",
+      "importance_reason": "本文の対象、因果解釈、測定の単位又は範囲を決めるため",
+      "importance_assessed_by": "執筆AI",
+      "taxon_ids": [],
+      "limitations": "家庭ケージの一定温度を指示しない。今回の測定対象の区分は方法読解に基づく。",
+      "status": "条件付き",
+      "adoption": "制限を明記して採用",
+      "date_checked": "2026-11-22",
+      "review_status": "著者自己点検済み・独立AIレビュー待ち",
+      "prior_claim_ids": [
+        "C-B15-025",
+        "C-B15-081"
+      ]
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B15-051",
+      "date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "question_ids": [
+        "Q27-01",
+        "Q27-02",
+        "Q27-03",
+        "Q27-04",
+        "Q27-05"
+      ],
+      "method": "通常Web検索、原著表示、又は公開原著URLの直接取得。Deep Research・有料API・Codex Cloudを使用しない。",
+      "query": "\"Nutritional metabolic bone disease\" Hoby pdf 2010; Hoby 2010 120998 zora uzh pdf",
+      "source_ids": [
+        "S-B15-008",
+        "S-B15-027"
+      ],
+      "urls": [
+        "https://www.academia.edu/11604627/Nutritional_metabolic_bone_disease_in_juvenile_veiled_chameleons_Chamaeleo_calyptratus_and_its_prevention",
+        "https://pubmed.ncbi.nlm.nih.gov/20881081/"
+      ],
+      "retrieval_refs": [
+        "turn191174893search0",
+        "turn587879501view2",
+        "turn762065807view2"
+      ],
+      "result": "PubMedと著者公開抽出本文を再取得。出版社本文403、原誌図表・補足未取得。単位崩れの値は推奨に使わない。",
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "id": "L-B15-052",
+      "date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "question_ids": [
+        "Q27-01",
+        "Q27-02",
+        "Q27-03",
+        "Q27-04",
+        "Q27-05"
+      ],
+      "method": "通常Web検索、原著表示、又は公開原著URLの直接取得。Deep Research・有料API・Codex Cloudを使用しない。",
+      "query": "\"10.1002/zoo.21591\" full text; \"Ferguson\" \"21591\" pdf 2021",
+      "source_ids": [
+        "S-B15-017",
+        "S-B15-030"
+      ],
+      "urls": [
+        "https://www.researchgate.net/publication/349178596_Is_the_natural_UV_zone_important_for_successful_captive_propagation_of_the_Panther_Chameleon_Furcifer_pardalis_are_different_UVB_irradiance_exposures_that_generate_a_similar_dose_equally_successful",
+        "https://onlinelibrary.wiley.com/doi/10.1002/zoo.21591"
+      ],
+      "retrieval_refs": [
+        "turn191174893search2",
+        "turn587879501view0",
+        "turn330546596view1",
+        "turn772079593view1"
+      ],
+      "result": "著者公開抽出本文を取得。3群各4雌、1親ペア、単回繁殖、卵D3有意差と孵化割合p=.30を確認。PDFは404/403。",
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "id": "L-B15-053",
+      "date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "question_ids": [
+        "Q27-01",
+        "Q27-02",
+        "Q27-03",
+        "Q27-04",
+        "Q27-05"
+      ],
+      "method": "通常Web検索、原著表示、又は公開原著URLの直接取得。Deep Research・有料API・Codex Cloudを使用しない。",
+      "query": "\"Indoor husbandry of the panther chameleon\" pdf",
+      "source_ids": [
+        "S-B15-016",
+        "S-B15-037"
+      ],
+      "urls": [
+        "https://www.academia.edu/17749151/Indoor_husbandry_of_the_panther_chameleon_Chamaeleo_Furcifer_pardalis_Effects_of_dietary_vitamins_A_and_D_and_ultraviolet_irradiation_on_pathology_and_life_history_traits",
+        "https://doi.org/10.1002/(SICI)1098-2361(1996)15:3<279::AID-ZOO7>3.0.CO;2-8"
+      ],
+      "retrieval_refs": [
+        "turn587879501view1",
+        "turn762065807view3"
+      ],
+      "result": "著者公開抽出本文Methodsと提案節を確認。40/21個体と野生親由来、試験要因と経験的提案を分離。",
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "id": "L-B15-054",
+      "date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "question_ids": [
+        "Q27-01",
+        "Q27-02",
+        "Q27-03",
+        "Q27-04",
+        "Q27-05"
+      ],
+      "method": "通常Web検索、原著表示、又は公開原著URLの直接取得。Deep Research・有料API・Codex Cloudを使用しない。",
+      "query": "\"Evaluation of mortality causes\" chameleons 2024 pdf",
+      "source_ids": [
+        "S-B15-032"
+      ],
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38875194/"
+      ],
+      "retrieval_refs": [
+        "turn813132934search0",
+        "turn762065807view1"
+      ],
+      "result": "原誌PubMed要旨まで。利用可能な病理記録と腎組織検査の分母を区別。原誌本文を取得したとはしない。",
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "id": "L-B15-055",
+      "date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "question_ids": [
+        "Q27-01",
+        "Q27-02",
+        "Q27-03",
+        "Q27-04",
+        "Q27-05"
+      ],
+      "method": "通常Web検索、原著表示、又は公開原著URLの直接取得。Deep Research・有料API・Codex Cloudを使用しない。",
+      "query": "\"Aduriz\" \"chaméléons\" mémoire 2024; \"Aduriz\" \"Évaluation de la distribution et de la viabilité\"",
+      "source_ids": [
+        "S-B15-038",
+        "S-B15-032"
+      ],
+      "urls": [
+        "https://umontreal.scholaris.ca/items/baf2b021-e422-4201-862c-885a6c7238ca",
+        "https://umontreal.scholaris.ca/server/api/core/bitstreams/ef0cb39e-18f9-42e1-b558-e10d58172677/content",
+        "https://hdl.handle.net/1866/40505"
+      ],
+      "retrieval_refs": [
+        "turn404172839search0",
+        "turn830633242search1"
+      ],
+      "result": "FAO/大学の書誌から公式所蔵先へ移動。2025公開の学位論文PDFを取得し該当章読解。p.60の121/290、p.70図の地域湿度と18施設を目視照合。",
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "id": "L-B15-056",
+      "date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "question_ids": [
+        "Q27-01",
+        "Q27-02",
+        "Q27-03",
+        "Q27-04",
+        "Q27-05"
+      ],
+      "method": "通常Web検索、原著表示、又は公開原著URLの直接取得。Deep Research・有料API・Codex Cloudを使用しない。",
+      "query": "\"Highly variable lifespan\" \"PMC\"; DOI 10.1038/s41598-017-11701-3",
+      "source_ids": [
+        "S-B15-014",
+        "S-B15-034"
+      ],
+      "urls": [
+        "https://www.nature.com/articles/s41598-017-11701-3.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/28900276/"
+      ],
+      "retrieval_refs": [
+        "turn759526519search1"
+      ],
+      "result": "PMCの表示はCAPTCHA、出版社PDFを直接取得。pp.2–4とFig.2を再確認。年齢軸・打ち切り・野外飼育混在の16か月雌を保持。",
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "id": "L-B15-057",
+      "date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "question_ids": [
+        "Q27-01",
+        "Q27-02",
+        "Q27-03",
+        "Q27-04",
+        "Q27-05"
+      ],
+      "method": "通常Web検索、原著表示、又は公開原著URLの直接取得。Deep Research・有料API・Codex Cloudを使用しない。",
+      "query": "S-B15-018の公式出版社URLを再表示",
+      "source_ids": [
+        "S-B15-018"
+      ],
+      "urls": [
+        "https://doi.org/10.1017/awf.2025.10039"
+      ],
+      "retrieval_refs": [
+        "turn973911357view2",
+        "turn973911357view3",
+        "turn762065807view4"
+      ],
+      "result": "2025年版HTMLの4領域とLimitationsを確認。未検証の概念案。点数表や臨床境界を移植しない。",
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "id": "L-B15-058",
+      "date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "question_ids": [
+        "Q27-01",
+        "Q27-02",
+        "Q27-03",
+        "Q27-04",
+        "Q27-05"
+      ],
+      "method": "通常Web検索、原著表示、又は公開原著URLの直接取得。Deep Research・有料API・Codex Cloudを使用しない。",
+      "query": "S-B15-009の既存Europe PMC fullTextXML URLを直接再取得",
+      "source_ids": [
+        "S-B15-009"
+      ],
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4280901/fullTextXML?format=xml"
+      ],
+      "retrieval_refs": [],
+      "result": "公開XMLのExperimental design/Statistical analysis等を再読。既存SHA256と一致。個体IDの照合まで進んだわけではない。",
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "id": "L-B15-059",
+      "date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "question_ids": [
+        "Q27-01",
+        "Q27-02",
+        "Q27-03",
+        "Q27-04",
+        "Q27-05"
+      ],
+      "method": "通常Web検索、原著表示、又は公開原著URLの直接取得。Deep Research・有料API・Codex Cloudを使用しない。",
+      "query": "S-B15-010 JZAR article/view/150 とPDFリンクを再取得",
+      "source_ids": [
+        "S-B15-010"
+      ],
+      "urls": [
+        "https://jzar.org/jzar/article/view/150",
+        "https://jzar.org/jzar/article/download/150/89/872"
+      ],
+      "retrieval_refs": [
+        "turn886265574view2",
+        "turn281628663view3"
+      ],
+      "result": "要旨・書誌成功、PDFはtimeout/502。本文で使う254種の作業用区分という範囲を要旨で確認。以前のPDF読解と今回の要旨確認を分ける。",
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "id": "L-B15-060",
+      "date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "question_ids": [
+        "Q27-01",
+        "Q27-02",
+        "Q27-03",
+        "Q27-04",
+        "Q27-05"
+      ],
+      "method": "通常Web検索、原著表示、又は公開原著URLの直接取得。Deep Research・有料API・Codex Cloudを使用しない。",
+      "query": "S-B15-013の著者研究室PDF URLを直接再取得",
+      "source_ids": [
+        "S-B15-013",
+        "S-B15-031"
+      ],
+      "urls": [
+        "https://d47239b3-d0bf-4a74-98e0-2d377d9cb721.filesusr.com/ugd/d0a6b6_a8cff3946849442bbed63c6387a72d89.pdf"
+      ],
+      "retrieval_refs": [],
+      "result": "PDF取得、pp.2–3再読。容器形状、年齢、観察者への色変化を確認。給餌潜時問題は保留。",
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "id": "L-B15-061",
+      "date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "question_ids": [
+        "Q27-01",
+        "Q27-02",
+        "Q27-03",
+        "Q27-04",
+        "Q27-05"
+      ],
+      "method": "通常Web検索、原著表示、又は公開原著URLの直接取得。Deep Research・有料API・Codex Cloudを使用しない。",
+      "query": "S-B15-015の出版社HTML doi/full/10.1002/zoo.70078を再表示",
+      "source_ids": [
+        "S-B15-015",
+        "S-B15-033"
+      ],
+      "urls": [
+        "https://onlinelibrary.wiley.com/doi/full/10.1002/zoo.70078"
+      ],
+      "retrieval_refs": [
+        "turn281628663view2",
+        "turn973911357view4"
+      ],
+      "result": "2026-05-20公表論文の2021保有/2020–21出生/1980–2024寿命履歴を分離。出版日が締切内であることを再確認。",
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "id": "L-B15-062",
+      "date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "question_ids": [
+        "Q27-01",
+        "Q27-02",
+        "Q27-03",
+        "Q27-04",
+        "Q27-05"
+      ],
+      "method": "通常Web検索、原著表示、又は公開原著URLの直接取得。Deep Research・有料API・Codex Cloudを使用しない。",
+      "query": "\"10.1002/zoo.21591\" correction OR corrigendum OR retraction; \"10.3945/jn.110.120998\" correction OR erratum OR retraction; \"10.1638/2023-0023\" correction OR erratum OR retraction",
+      "source_ids": [
+        "S-B15-017",
+        "S-B15-027",
+        "S-B15-032"
+      ],
+      "urls": [],
+      "retrieval_refs": [
+        "turn879541655search0",
+        "turn879541655search2",
+        "turn879541655search4"
+      ],
+      "result": "固有の訂正・撤回通知は検索で確認できなかった。別論文のRetraction通知や総合検索サイトは採用しない。原誌全履歴を網羅した確認ではない。",
+      "edition_cutoff": "2026-11-20"
+    }
+  ],
+  "new_unresolved": [
+    {
+      "id": "U-B15-029",
+      "question_ids": [
+        "Q27-02",
+        "Q27-05"
+      ],
+      "source_ids": [
+        "S-B15-017"
+      ],
+      "claim_ids": [
+        "C-B15-084",
+        "C-B15-085",
+        "C-B15-086",
+        "C-B15-087",
+        "C-B15-088"
+      ],
+      "topic": "Ferguson2021の原誌図表・個票と結論の範囲",
+      "status": "部分前進・継続",
+      "result": "本文抽出で群4・計12、孵化割合p=.30、卵D3の有意差を確認。要旨より範囲を狭めて本文へ採用。",
+      "remaining": "刊行PDF・図画像、個体と卵の全対応、割付、光量の個体別推移、孵化割合の精度・検出力、本文の強い考察との関係。",
+      "next": "正当な公開版又は許諾された原データで表と解析を照合。著者への連絡は実施していない。",
+      "closed": false
+    },
+    {
+      "id": "U-B15-030",
+      "question_ids": [
+        "Q27-03",
+        "Q27-04",
+        "Q27-05"
+      ],
+      "source_ids": [
+        "S-B15-038",
+        "S-B15-032",
+        "S-B15-015"
+      ],
+      "claim_ids": [
+        "C-B15-089",
+        "C-B15-090",
+        "C-B15-091"
+      ],
+      "topic": "学位論文の年表示・収録記事と刊行原著の異版対応",
+      "status": "部分前進・継続",
+      "result": "大学公開PDF第3章に121/290を確認。2024年原著と同研究と判断できるが全文同一性の比較は未実施。",
+      "remaining": "名義年2023と2024掲載記述・表紙2011–2024の版履歴、原誌55(2):381–392との相違、2026寿命論文とのデータ・解析対応。",
+      "next": "刊行原誌と版の全頁比較、公開履歴の照合。2023年当時の本文と決めず2025公開版として扱う。",
+      "closed": false
+    },
+    {
+      "id": "U-B15-031",
+      "question_ids": [
+        "Q27-02",
+        "Q27-05"
+      ],
+      "source_ids": [
+        "S-B15-016",
+        "S-B15-038"
+      ],
+      "claim_ids": [
+        "C-B15-083",
+        "C-B15-092"
+      ],
+      "topic": "水容器の利用に関する資料間の一般説明",
+      "status": "確認待ち",
+      "result": "Ferguson1996のWater節はF. pardalisで容器から飲む学習に言及。学位論文p.63の文献背景は容器を無効と一般化する記述を持つ。いずれも当該研究で給水方法を対照比較した結果ではない。",
+      "remaining": "原引用先を含む種別・条件別の直接的な飲水実験、飲水量やアクセスの定義。",
+      "next": "一般化の相違を隠さず、適用条件を調べる。給水装置の変更や一律の必要量を提案しない。",
+      "closed": false
+    }
+  ],
+  "question_updates": [
+    {
+      "id": "Q27-01",
+      "question_id": "Q27-01",
+      "chapter_id": "CH27",
+      "owner_batch": "B15",
+      "question_text": "飼育・展示・繁殖の知識はどのように記録され、研究や野生個体の取引とどう関係してきたか。",
+      "status": "調査中",
+      "status_before": "調査中",
+      "answer_summary": "1996年実験のMethodsから、野生輸入親由来の子、2実験40/21個体、実験結果と経験的提案の関係を確認した。2026年論文の保有・出生集計は2021年時点の施設記録として扱う。最初の飼育・展示・繁殖や取引削減は今回の資料ではわからず、飼育史全体の問いは調査中を維持する。",
+      "answer": "1996年実験のMethodsから、野生輸入親由来の子、2実験40/21個体、実験結果と経験的提案の関係を確認した。2026年論文の保有・出生集計は2021年時点の施設記録として扱う。最初の飼育・展示・繁殖や取引削減は今回の資料ではわからず、飼育史全体の問いは調査中を維持する。",
+      "claim_ids": [
+        "C-B15-023",
+        "C-B15-024",
+        "C-B15-039",
+        "C-B15-042",
+        "C-B15-082",
+        "C-B15-083",
+        "C-B15-084",
+        "C-B15-090",
+        "C-B15-093"
+      ],
+      "source_ids": [
+        "S-B15-008",
+        "S-B15-009",
+        "S-B15-015",
+        "S-B15-016",
+        "S-B15-017",
+        "S-B15-032",
+        "S-B15-038"
+      ],
+      "paragraph_ids": [
+        "CH27-P002",
+        "CH27-P003",
+        "CH27-P004",
+        "CH27-P005",
+        "CH27-P027"
+      ],
+      "search_record": [
+        "L-B15-051",
+        "L-B15-052",
+        "L-B15-053",
+        "L-B15-054",
+        "L-B15-055",
+        "L-B15-056",
+        "L-B15-057",
+        "L-B15-058",
+        "L-B15-059",
+        "L-B15-060",
+        "L-B15-061",
+        "L-B15-062"
+      ],
+      "unresolved_ids": [
+        "U-B15-021",
+        "U-B15-022",
+        "U-B15-023",
+        "U-B15-024",
+        "U-B15-025",
+        "U-B15-026",
+        "U-B15-027",
+        "U-B15-028",
+        "U-B15-029",
+        "U-B15-030",
+        "U-B15-031"
+      ],
+      "acceptance_note": "追加の限定稿を作成。旧Q状態を上げない。独立AIレビュー前、正式な章受入ではない。",
+      "reviewed_at": null,
+      "date_updated": "2026-11-22"
+    },
+    {
+      "id": "Q27-02",
+      "question_id": "Q27-02",
+      "chapter_id": "CH27",
+      "owner_batch": "B15",
+      "question_text": "温度、水、光、空間、餌の条件を、生態の知見と動物園・獣医学の資料でどう比較できるか。",
+      "status": "限定的回答",
+      "status_before": "限定的回答",
+      "answer_summary": "光と餌、温度とその測定位置、水の利用、幼体の空間を条件付きで比較できる。2021年光実験は3群各4雌で、卵D3の差と孵化割合の未検出を分ける。野外の10個体の地点測定を全種の必要量へ変えない。水容器の説明には資料間の一般化の違いが残る。",
+      "answer": "光と餌、温度とその測定位置、水の利用、幼体の空間を条件付きで比較できる。2021年光実験は3群各4雌で、卵D3の差と孵化割合の未検出を分ける。野外の10個体の地点測定を全種の必要量へ変えない。水容器の説明には資料間の一般化の違いが残る。",
+      "claim_ids": [
+        "C-B15-002",
+        "C-B15-029",
+        "C-B15-038",
+        "C-B15-040",
+        "C-B15-042",
+        "C-B15-061",
+        "C-B15-062",
+        "C-B15-064",
+        "C-B15-070",
+        "C-B15-083",
+        "C-B15-084",
+        "C-B15-085",
+        "C-B15-086",
+        "C-B15-087",
+        "C-B15-088",
+        "C-B15-091",
+        "C-B15-092",
+        "C-B15-093",
+        "C-B15-094"
+      ],
+      "source_ids": [
+        "S-B15-008",
+        "S-B15-009",
+        "S-B15-010",
+        "S-B15-013",
+        "S-B15-016",
+        "S-B15-017",
+        "S-B15-018",
+        "S-B15-027",
+        "S-B15-031",
+        "S-B15-038"
+      ],
+      "paragraph_ids": [
+        "CH27-P006",
+        "CH27-P007",
+        "CH27-P008",
+        "CH27-P009",
+        "CH27-P010",
+        "CH27-P011",
+        "CH27-P013",
+        "CH27-P014",
+        "CH27-P015",
+        "CH27-P016",
+        "CH27-P017",
+        "CH27-P022"
+      ],
+      "search_record": [
+        "L-B15-051",
+        "L-B15-052",
+        "L-B15-053",
+        "L-B15-054",
+        "L-B15-055",
+        "L-B15-056",
+        "L-B15-057",
+        "L-B15-058",
+        "L-B15-059",
+        "L-B15-060",
+        "L-B15-061",
+        "L-B15-062"
+      ],
+      "unresolved_ids": [
+        "U-B15-021",
+        "U-B15-022",
+        "U-B15-023",
+        "U-B15-024",
+        "U-B15-025",
+        "U-B15-026",
+        "U-B15-027",
+        "U-B15-028",
+        "U-B15-029",
+        "U-B15-030",
+        "U-B15-031"
+      ],
+      "acceptance_note": "追加の限定稿を作成。旧Q状態を上げない。独立AIレビュー前、正式な章受入ではない。",
+      "reviewed_at": null,
+      "date_updated": "2026-11-22"
+    },
+    {
+      "id": "Q27-03",
+      "question_id": "Q27-03",
+      "chapter_id": "CH27",
+      "owner_batch": "B15",
+      "question_text": "健康や負担の評価は何を観察・測定し、体色だけでは判断できない点は何か。",
+      "status": "限定的回答",
+      "status_before": "限定的回答",
+      "answer_summary": "設備の記録と個体の摂食・動き・体の変化を合わせる。体色単独の診断表は作らない。学位論文掲載の死亡研究で腎病変121/290を確認したが、全飼育個体の頻度ではない。福祉評価案は未検証の概念案として説明する。",
+      "answer": "設備の記録と個体の摂食・動き・体の変化を合わせる。体色単独の診断表は作らない。学位論文掲載の死亡研究で腎病変121/290を確認したが、全飼育個体の頻度ではない。福祉評価案は未検証の概念案として説明する。",
+      "claim_ids": [
+        "C-B15-002",
+        "C-B15-029",
+        "C-B15-031",
+        "C-B15-032",
+        "C-B15-041",
+        "C-B15-042",
+        "C-B15-063",
+        "C-B15-064",
+        "C-B15-070",
+        "C-B15-089",
+        "C-B15-090",
+        "C-B15-091",
+        "C-B15-092",
+        "C-B15-093"
+      ],
+      "source_ids": [
+        "S-B15-008",
+        "S-B15-009",
+        "S-B15-013",
+        "S-B15-016",
+        "S-B15-017",
+        "S-B15-018",
+        "S-B15-027",
+        "S-B15-031",
+        "S-B15-038"
+      ],
+      "paragraph_ids": [
+        "CH27-P001",
+        "CH27-P008",
+        "CH27-P012",
+        "CH27-P013",
+        "CH27-P018",
+        "CH27-P019",
+        "CH27-P020",
+        "CH27-P021",
+        "CH27-P022",
+        "CH27-P028"
+      ],
+      "search_record": [
+        "L-B15-051",
+        "L-B15-052",
+        "L-B15-053",
+        "L-B15-054",
+        "L-B15-055",
+        "L-B15-056",
+        "L-B15-057",
+        "L-B15-058",
+        "L-B15-059",
+        "L-B15-060",
+        "L-B15-061",
+        "L-B15-062"
+      ],
+      "unresolved_ids": [
+        "U-B15-021",
+        "U-B15-022",
+        "U-B15-023",
+        "U-B15-024",
+        "U-B15-025",
+        "U-B15-026",
+        "U-B15-027",
+        "U-B15-028",
+        "U-B15-029",
+        "U-B15-030",
+        "U-B15-031"
+      ],
+      "acceptance_note": "追加の限定稿を作成。旧Q状態を上げない。独立AIレビュー前、正式な章受入ではない。",
+      "reviewed_at": null,
+      "date_updated": "2026-11-22"
+    },
+    {
+      "id": "Q27-04",
+      "question_id": "Q27-04",
+      "chapter_id": "CH27",
+      "owner_batch": "B15",
+      "question_text": "繁殖・寿命・行動の飼育記録を野生の暮らしへ広げると、どのような誤りが起こるか。",
+      "status": "限定的回答",
+      "status_before": "限定的回答",
+      "answer_summary": "飼育で生存が延びた記録は野外の寿命そのものではなく、保護・餌・水などが同時に変わる。ラボードカメレオンの月齢軸、逃走と卵詰まり死亡の打ち切り、野外と飼育を含む長寿例を区別する。施設の出生と個体群回復、平均・最大・長寿側5%も分ける。",
+      "answer": "飼育で生存が延びた記録は野外の寿命そのものではなく、保護・餌・水などが同時に変わる。ラボードカメレオンの月齢軸、逃走と卵詰まり死亡の打ち切り、野外と飼育を含む長寿例を区別する。施設の出生と個体群回復、平均・最大・長寿側5%も分ける。",
+      "claim_ids": [
+        "C-B15-024",
+        "C-B15-035",
+        "C-B15-036",
+        "C-B15-037",
+        "C-B15-038",
+        "C-B15-039",
+        "C-B15-042",
+        "C-B15-063",
+        "C-B15-070",
+        "C-B15-076",
+        "C-B15-077",
+        "C-B15-084",
+        "C-B15-087",
+        "C-B15-088",
+        "C-B15-090",
+        "C-B15-093"
+      ],
+      "source_ids": [
+        "S-B15-008",
+        "S-B15-009",
+        "S-B15-013",
+        "S-B15-014",
+        "S-B15-015",
+        "S-B15-016",
+        "S-B15-017",
+        "S-B15-027",
+        "S-B15-031",
+        "S-B15-032",
+        "S-B15-034",
+        "S-B15-038"
+      ],
+      "paragraph_ids": [
+        "CH27-P005",
+        "CH27-P009",
+        "CH27-P012",
+        "CH27-P016",
+        "CH27-P023",
+        "CH27-P024",
+        "CH27-P025",
+        "CH27-P026",
+        "CH27-P027"
+      ],
+      "search_record": [
+        "L-B15-051",
+        "L-B15-052",
+        "L-B15-053",
+        "L-B15-054",
+        "L-B15-055",
+        "L-B15-056",
+        "L-B15-057",
+        "L-B15-058",
+        "L-B15-059",
+        "L-B15-060",
+        "L-B15-061",
+        "L-B15-062"
+      ],
+      "unresolved_ids": [
+        "U-B15-021",
+        "U-B15-022",
+        "U-B15-023",
+        "U-B15-024",
+        "U-B15-025",
+        "U-B15-026",
+        "U-B15-027",
+        "U-B15-028",
+        "U-B15-029",
+        "U-B15-030",
+        "U-B15-031"
+      ],
+      "acceptance_note": "追加の限定稿を作成。旧Q状態を上げない。独立AIレビュー前、正式な章受入ではない。",
+      "reviewed_at": null,
+      "date_updated": "2026-11-22"
+    },
+    {
+      "id": "Q27-05",
+      "question_id": "Q27-05",
+      "chapter_id": "CH27",
+      "owner_batch": "B15",
+      "question_text": "よくある飼育説明の根拠、適用種、研究不足、専門的な判断が必要な範囲をどう伝えるか。",
+      "status": "限定的回答",
+      "status_before": "限定的回答",
+      "answer_summary": "適用種、由来、年齢、期間、比較群、評価項目、取得範囲を添える。孵化の平均が高いことを改善の有意な実証にしない。要旨・本文抽出・PDF該当章・未検証提案を区別し、全種共通の温湿度、投薬、診断閾値へ拡張しない。",
+      "answer": "適用種、由来、年齢、期間、比較群、評価項目、取得範囲を添える。孵化の平均が高いことを改善の有意な実証にしない。要旨・本文抽出・PDF該当章・未検証提案を区別し、全種共通の温湿度、投薬、診断閾値へ拡張しない。",
+      "claim_ids": [
+        "C-B15-002",
+        "C-B15-031",
+        "C-B15-035",
+        "C-B15-036",
+        "C-B15-037",
+        "C-B15-038",
+        "C-B15-040",
+        "C-B15-041",
+        "C-B15-042",
+        "C-B15-061",
+        "C-B15-062",
+        "C-B15-064",
+        "C-B15-070",
+        "C-B15-077",
+        "C-B15-082",
+        "C-B15-083",
+        "C-B15-084",
+        "C-B15-085",
+        "C-B15-086",
+        "C-B15-087",
+        "C-B15-088",
+        "C-B15-090",
+        "C-B15-091",
+        "C-B15-092",
+        "C-B15-093"
+      ],
+      "source_ids": [
+        "S-B15-008",
+        "S-B15-009",
+        "S-B15-010",
+        "S-B15-013",
+        "S-B15-014",
+        "S-B15-015",
+        "S-B15-016",
+        "S-B15-017",
+        "S-B15-018",
+        "S-B15-027",
+        "S-B15-031",
+        "S-B15-032",
+        "S-B15-034",
+        "S-B15-038"
+      ],
+      "paragraph_ids": [
+        "CH27-P001",
+        "CH27-P003",
+        "CH27-P007",
+        "CH27-P009",
+        "CH27-P010",
+        "CH27-P011",
+        "CH27-P013",
+        "CH27-P014",
+        "CH27-P015",
+        "CH27-P016",
+        "CH27-P017",
+        "CH27-P018",
+        "CH27-P020",
+        "CH27-P022",
+        "CH27-P024",
+        "CH27-P026",
+        "CH27-P027",
+        "CH27-P028"
+      ],
+      "search_record": [
+        "L-B15-051",
+        "L-B15-052",
+        "L-B15-053",
+        "L-B15-054",
+        "L-B15-055",
+        "L-B15-056",
+        "L-B15-057",
+        "L-B15-058",
+        "L-B15-059",
+        "L-B15-060",
+        "L-B15-061",
+        "L-B15-062"
+      ],
+      "unresolved_ids": [
+        "U-B15-021",
+        "U-B15-022",
+        "U-B15-023",
+        "U-B15-024",
+        "U-B15-025",
+        "U-B15-026",
+        "U-B15-027",
+        "U-B15-028",
+        "U-B15-029",
+        "U-B15-030",
+        "U-B15-031"
+      ],
+      "acceptance_note": "追加の限定稿を作成。旧Q状態を上げない。独立AIレビュー前、正式な章受入ではない。",
+      "reviewed_at": null,
+      "date_updated": "2026-11-22"
+    }
+  ],
+  "issue_updates": [
+    {
+      "issue_id": "U-B15-021",
+      "status_before": "確認待ち",
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "evidence": "1996のMethods、野生親由来と二実験まで追加確認。最古の飼育・展示記録、知識の伝播、取引代替の因果効果は未確認。"
+    },
+    {
+      "issue_id": "U-B15-022",
+      "status_before": "確認待ち",
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "evidence": "2010抽出本文を再読し、2014XMLを再取得。2010原誌図表・補足、2012との個体ID、2010/2014の全対応は未完。"
+    },
+    {
+      "issue_id": "U-B15-023",
+      "status_before": "確認待ち",
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "evidence": "1996と2021のMethodsへ前進。2021 n=12/各4と結果別の統計を確認。2003既報との重複・照度基準全体は未完。新U029に分岐。"
+    },
+    {
+      "issue_id": "U-B15-024",
+      "status_before": "確認待ち",
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "evidence": "Ballen2014 pp.2–3を再読。年齢・容器形状・観察者反応を確認。潜時の終点・769動画の固有個体数・成体への外挿は未解決。"
+    },
+    {
+      "issue_id": "U-B15-025",
+      "status_before": "確認待ち",
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "evidence": "学位論文第3章で121/290・29施設の病理記録・地域湿度を確認。刊行原誌自体は要旨のまま。爪指標と臨床閾値は未確認。"
+    },
+    {
+      "issue_id": "U-B15-026",
+      "status_before": "確認待ち",
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "evidence": "Eckhardt2017のFig.2・MethodsとAduriz2026 Methodsを再読。打ち切りの影響、99百分位と10年超除外の関係、個体重複は未解決。"
+    },
+    {
+      "issue_id": "U-B15-027",
+      "status_before": "確認待ち",
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "evidence": "水・光・餌・空間・温度の比較範囲を本文に記載。全241種・全成長段階へ適用できる基準は未確認。"
+    },
+    {
+      "issue_id": "U-B15-028",
+      "status_before": "確認待ち",
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "evidence": "追加3 DOIについて訂正・撤回語の検索を行ったが、全資料の履歴を網羅しない。論文数と独立研究数を区別。"
+    }
+  ],
+  "closed_issue_ids": [],
+  "additional_readings": [
+    {
+      "source_id": "S-B15-016",
+      "same_work_aliases": [
+        "S-B15-037"
+      ],
+      "access_scope": "本文の該当箇所（著者公開版からの文字抽出）",
+      "read_locations": [
+        "Subjects",
+        "Hypotheses and Experimental Designs",
+        "Experimental Setup",
+        "Other Recommendations: Water",
+        "Conclusions"
+      ],
+      "urls": [
+        "https://www.academia.edu/17749151/Indoor_husbandry_of_the_panther_chameleon_Chamaeleo_Furcifer_pardalis_Effects_of_dietary_vitamins_A_and_D_and_ultraviolet_irradiation_on_pathology_and_life_history_traits",
+        "https://doi.org/10.1002/(SICI)1098-2361(1996)15:3<279::AID-ZOO7>3.0.CO;2-8"
+      ],
+      "limits": "誌面図表・付録未取得。転載ページにDOI末尾3.3.CO;2-Tの別表記があるが、出版社の3.0.CO;2-8を正式DOIとする。全結果の再解析はしていない。",
+      "retrieval_refs": [
+        "turn587879501view1",
+        "turn772079593view4",
+        "turn762065807view3"
+      ],
+      "checked_date": "2026-11-22",
+      "checked_timezone": "Asia/Tokyo",
+      "scope_change": "要旨・書誌からMethodsの40/21、由来と推奨節の区別へ前進",
+      "independent_study_added": false,
+      "original_file_republished": false,
+      "sha256": null,
+      "hash_note": "Web表示のうち上記取得範囲を確認。原ファイルbytes未取得のため原著ハッシュを作らない。"
+    },
+    {
+      "source_id": "S-B15-017",
+      "same_work_aliases": [
+        "S-B15-030"
+      ],
+      "access_scope": "本文の該当箇所（著者公開版からの文字抽出）",
+      "read_locations": [
+        "§2.1–2.2",
+        "§2.5–2.12",
+        "§3.1–3.2",
+        "Table 3文字表示",
+        "Discussionの解釈",
+        "Data availability"
+      ],
+      "urls": [
+        "https://www.researchgate.net/publication/349178596_Is_the_natural_UV_zone_important_for_successful_captive_propagation_of_the_Panther_Chameleon_Furcifer_pardalis_are_different_UVB_irradiance_exposures_that_generate_a_similar_dose_equally_successful",
+        "https://doi.org/10.1002/zoo.21591"
+      ],
+      "limits": "著者が2021-02-17に公開した表示を確認。PDF取得は404/403で未達。Table1の全配置と図の原画像は未照合。公開された表3の文字と結果節が一致する範囲で採用。",
+      "retrieval_refs": [
+        "turn587879501view0",
+        "turn772079593view0",
+        "turn772079593view1",
+        "turn330546596view1",
+        "turn330546596view2",
+        "turn772079593view2"
+      ],
+      "checked_date": "2026-11-22",
+      "checked_timezone": "Asia/Tokyo",
+      "scope_change": "要旨から本文、n=12/群4、卵と孵化割合の異なる統計結果へ前進",
+      "independent_study_added": false,
+      "original_file_republished": false,
+      "sha256": null,
+      "hash_note": "Web表示のうち上記取得範囲を確認。原ファイルbytes未取得のため原著ハッシュを作らない。"
+    },
+    {
+      "source_id": "S-B15-027",
+      "same_work_aliases": [
+        "S-B15-008"
+      ],
+      "access_scope": "本文の該当箇所（著者公開版からの文字抽出）",
+      "read_locations": [
+        "Materials and Methods",
+        "Results: early euthanasia",
+        "Clinical monitoring",
+        "群の補給条件"
+      ],
+      "urls": [
+        "https://www.academia.edu/11604627/Nutritional_metabolic_bone_disease_in_juvenile_veiled_chameleons_Chamaeleo_calyptratus_and_its_prevention",
+        "https://pubmed.ncbi.nlm.nih.gov/20881081/",
+        "https://jn.nutrition.org/article/S0022-3166%2822%2907132-2/fulltext"
+      ],
+      "limits": "出版社は403。前追補と同程度の本文該当箇所を再確認。二段組の抽出混在、UV単位の崩れ、誌面図表・補足未取得を維持。量や照射値を推奨しない。",
+      "retrieval_refs": [
+        "turn587879501view2",
+        "turn772079593view3",
+        "turn762065807view2",
+        "turn762065807view0"
+      ],
+      "checked_date": "2026-11-22",
+      "checked_timezone": "Asia/Tokyo",
+      "scope_change": "前追補の本文確認を再読。原誌PDF・補足の未取得は変わらない",
+      "independent_study_added": false,
+      "original_file_republished": false,
+      "sha256": null,
+      "hash_note": "Web表示のうち上記取得範囲を確認。原ファイルbytes未取得のため原著ハッシュを作らない。"
+    },
+    {
+      "source_id": "S-B15-009",
+      "same_work_aliases": [],
+      "access_scope": "原著XMLの該当箇所",
+      "read_locations": [
+        "Experimental design",
+        "Immunohistochemistry",
+        "Statistical analysis"
+      ],
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4280901/fullTextXML?format=xml"
+      ],
+      "limits": "56幼体6群とHoby2010の方法参照を確認。組織染色と実測吸収量は別。個体ID全対応はない。PMCのWeb表示はCAPTCHAで、公開XMLの別経路を使用。",
+      "retrieval_refs": [],
+      "checked_date": "2026-11-22",
+      "checked_timezone": "Asia/Tokyo",
+      "scope_change": "前確認版と同じSHA256のXML該当節を再読",
+      "independent_study_added": false,
+      "original_file_republished": false,
+      "bytes": 88400,
+      "sha256": "09aa69e77a767d69097ddb9fc7c334c2bfcaf5fcae7c6d406da1719c270744ac",
+      "retrieved_at_utc": "2026-11-21T19:21:16.067777+00:00"
+    },
+    {
+      "source_id": "S-B15-013",
+      "same_work_aliases": [
+        "S-B15-031",
+        "S-B07-008"
+      ],
+      "access_scope": "著者公開PDFの該当箇所",
+      "read_locations": [
+        "p.2 Animal Husbandry / Social Behaviour",
+        "p.3 Results / Quantiﬁcation of Colour"
+      ],
+      "urls": [
+        "https://d47239b3-d0bf-4a74-98e0-2d377d9cb721.filesusr.com/ugd/d0a6b6_a8cff3946849442bbed63c6387a72d89.pdf"
+      ],
+      "limits": "全文PDF6頁を取得したが、今回読解はpp.2–3中心。給餌潜時の終点や固有個体数の旧未解決は閉じない。成体同居の評価ではない。",
+      "retrieval_refs": [],
+      "checked_date": "2026-11-22",
+      "checked_timezone": "Asia/Tokyo",
+      "scope_change": "追加確認",
+      "independent_study_added": false,
+      "original_file_republished": false,
+      "bytes": 481880,
+      "sha256": "fbb138ea27f7e5feba76d9e7c8cce8c4640af07ceede59601371cdc2c5535b01",
+      "retrieved_at_utc": "2026-11-21T19:23:04.827609+00:00"
+    },
+    {
+      "source_id": "S-B15-014",
+      "same_work_aliases": [
+        "S-B15-034"
+      ],
+      "access_scope": "出版社PDFの該当箇所と図の画像確認",
+      "read_locations": [
+        "pp.2–4 Results/Discussion/Methods",
+        "p.3 Fig.2の軸と打ち切り説明"
+      ],
+      "urls": [
+        "https://www.nature.com/articles/s41598-017-11701-3.pdf"
+      ],
+      "limits": "PDF5頁取得。主読解pp.2–4。個体記録からの再計算は未実施。8.2/9.5は月齢。卵詰まり死亡を通常死亡へ戻す再解析は未実施。",
+      "retrieval_refs": [
+        "turn759526519search1"
+      ],
+      "checked_date": "2026-11-22",
+      "checked_timezone": "Asia/Tokyo",
+      "scope_change": "追加確認",
+      "independent_study_added": false,
+      "original_file_republished": false,
+      "bytes": 1126612,
+      "sha256": "731cba4fe46b66dacc239cc50f54dc11988368b44fc4fca40fad5073e5f5a121",
+      "retrieved_at_utc": "2026-11-21T19:21:14.523114+00:00"
+    },
+    {
+      "source_id": "S-B15-015",
+      "same_work_aliases": [
+        "S-B15-033"
+      ],
+      "access_scope": "出版社HTMLの該当箇所",
+      "read_locations": [
+        "§2 Methods",
+        "§3.1",
+        "§3.3",
+        "§3.4"
+      ],
+      "urls": [
+        "https://onlinelibrary.wiley.com/doi/full/10.1002/zoo.70078"
+      ],
+      "limits": "2026-05-20刊行。保有は2021年、寿命履歴1980–2024年という静的な公表結果。今回の動的ZIMS取得なし。99百分位除外と10年超12例除外の関係は未解決。",
+      "retrieval_refs": [
+        "turn281628663view2",
+        "turn973911357view4"
+      ],
+      "checked_date": "2026-11-22",
+      "checked_timezone": "Asia/Tokyo",
+      "scope_change": "追加確認",
+      "independent_study_added": false,
+      "original_file_republished": false,
+      "sha256": null,
+      "hash_note": "Web表示のうち上記取得範囲を確認。原ファイルbytes未取得のため原著ハッシュを作らない。"
+    },
+    {
+      "source_id": "S-B15-018",
+      "same_work_aliases": [],
+      "access_scope": "出版社HTMLの該当箇所",
+      "read_locations": [
+        "Abstract",
+        "Physical Health",
+        "Behaviour",
+        "Limitations",
+        "Conclusion"
+      ],
+      "urls": [
+        "https://www.cambridge.org/core/journals/animal-welfare/article/laying-the-groundwork-for-reptile-welfare-assessment-in-zoos-and-private-keeping-a-literaturebased-proposal/EBE290DC55250F5E8FACCB5666E3B9FF"
+      ],
+      "limits": "2025刊行の概念提案。補足採点表の全面照合なし。実地検証なしを明記し、カメレオン診断尺度にしない。",
+      "retrieval_refs": [
+        "turn973911357view2",
+        "turn973911357view3",
+        "turn762065807view4"
+      ],
+      "checked_date": "2026-11-22",
+      "checked_timezone": "Asia/Tokyo",
+      "scope_change": "追加確認",
+      "independent_study_added": false,
+      "original_file_republished": false,
+      "sha256": null,
+      "hash_note": "Web表示のうち上記取得範囲を確認。原ファイルbytes未取得のため原著ハッシュを作らない。"
+    },
+    {
+      "source_id": "S-B15-010",
+      "same_work_aliases": [],
+      "access_scope": "今回は出版社要旨・書誌。前回PDF該当頁の確認は継承",
+      "read_locations": [
+        "出版社Abstract",
+        "旧B15 sources.jsonのpp.42–49読解記録"
+      ],
+      "urls": [
+        "https://jzar.org/jzar/article/view/150",
+        "https://jzar.org/jzar/article/download/150/89/872",
+        "https://jzar.org/jzar/article/download/150/89"
+      ],
+      "limits": "PDF再取得はtimeout/502。今回全文読了としない。254種が作業用の分類、24製品が2016年版の測定という範囲を要旨で再確認。最新製品情報を取得しない。",
+      "retrieval_refs": [
+        "turn886265574view2",
+        "turn281628663view3"
+      ],
+      "checked_date": "2026-11-22",
+      "checked_timezone": "Asia/Tokyo",
+      "scope_change": "旧PDF読解を保持。今回の取得自体は要旨・書誌まで",
+      "independent_study_added": false,
+      "original_file_republished": false,
+      "sha256": null,
+      "hash_note": "Web表示のうち上記取得範囲を確認。原ファイルbytes未取得のため原著ハッシュを作らない。"
+    },
+    {
+      "source_id": "S-B15-032",
+      "same_work_aliases": [],
+      "access_scope": "原誌要旨・書誌",
+      "read_locations": [
+        "PubMed Abstractと刊行情報"
+      ],
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38875194/",
+        "https://doi.org/10.1638/2023-0023"
+      ],
+      "limits": "刊行原誌全文は未取得。学位論文S-B15-038の第3章を別資料・同系列として読む。原誌の取得範囲を全文へ昇格させない。",
+      "retrieval_refs": [
+        "turn762065807view1"
+      ],
+      "checked_date": "2026-11-22",
+      "checked_timezone": "Asia/Tokyo",
+      "scope_change": "原誌は要旨のまま。対応する学位論文を追加取得",
+      "independent_study_added": false,
+      "original_file_republished": false,
+      "sha256": null,
+      "hash_note": "Web表示のうち上記取得範囲を確認。原ファイルbytes未取得のため原著ハッシュを作らない。"
+    },
+    {
+      "source_id": "S-B15-038",
+      "same_work_aliases": [],
+      "access_scope": "全文ファイル取得・該当章と一部を読解",
+      "read_locations": "PDF pp.1–9の表紙・目次、CHAPITRE 3 pp.52–70（本文、Tables 12–14、Figures 11–12の説明）、p.76 Supplemental Figure 2。p.60本文とp.70 Fig.12はPNGへ描画して目視照合。",
+      "urls": [
+        "https://umontreal.scholaris.ca/items/baf2b021-e422-4201-862c-885a6c7238ca",
+        "https://umontreal.scholaris.ca/server/api/core/bitstreams/ef0cb39e-18f9-42e1-b558-e10d58172677/content"
+      ],
+      "limits": "表紙の2011–2024、章題の2011–2022、名義年2023、2024刊行記述が併存する。年代と刊行版の関係はU-B15-030に保持。医療の推奨・用量・診断手順は採用しない。",
+      "sha256": "7fb733c3014eae4f7634e5cfb156d4cb9bb25439f41a02ff1fdd702ce6a813d2",
+      "bytes": 2039077,
+      "retrieved_at_utc": "2026-11-21T19:21:25.789883+00:00",
+      "checked_date": "2026-11-22",
+      "checked_timezone": "Asia/Tokyo",
+      "independent_study_added": false,
+      "original_file_republished": false,
+      "scope_change": "新規書誌登録、既存死亡研究の別版・該当章を確認"
+    }
+  ],
+  "independent_studies_added": 0,
+  "independent_study_note": "新規学位論文は既存の2024年死亡研究と同系列。追加原著閲覧を独立追試として数えない。",
+  "next_ids": {
+    "source": "S-B15-039",
+    "claim": "C-B15-095",
+    "search": "L-B15-063",
+    "unresolved": "U-B15-032"
+  },
+  "counts": {
+    "new_sources": 1,
+    "new_claims": 13,
+    "new_searches": 12,
+    "new_unresolved": 3,
+    "new_manuscript_paragraphs": 28,
+    "body_characters_excluding_whitespace": 5244
+  },
+  "scientific_completion": false,
+  "whole_chapter_accepted": false,
+  "review_stage": "別AI初稿レビューの3指摘を採用し修正。独立再確認待ち。",
+  "manuscript": "CH27-manuscript.md",
+  "paragraph_map": "paragraph-map.json",
+  "publication": {
+    "git_mutations_by_author": false,
+    "submitted_to_root": true,
+    "human_peer_review": false
+  },
+  "source_storage_policy": "書誌・自作要約・取得範囲・URL・ハッシュのみ。第三者全文、PDF、データ表、図画像をrepoに収録しない。",
+  "taxonomy_baseline": "241種12属・既存T番号を保持。",
+  "review_records": [
+    "reviews/independent-b11-review.json",
+    "reviews/author-response.json",
+    "reviews/author-additional-access.json"
+  ],
+  "depends_on_followups": [
+    "research/batches/B15/followups/2026-11-22-observation-book/records.json"
+  ]
+}

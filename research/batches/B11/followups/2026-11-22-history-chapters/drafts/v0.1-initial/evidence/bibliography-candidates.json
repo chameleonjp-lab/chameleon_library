@@ -1,0 +1,590 @@
+[
+  {
+    "source_id": "S-B11-001",
+    "title": "Historia animalium, II.11（ギリシア語校訂本文）",
+    "authors": [
+      "Aristotle",
+      "Immanuel Bekker（校訂）"
+    ],
+    "edition_year": 1837,
+    "edition": "Aristotelis Opera, vol.4, Oxford University Press, 1837。Perseus/First1KGreek電子化。",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0086.tlg014.1st1K-grc1:2/",
+    "actual_access": "本文の該当箇所",
+    "actual_range": "II.11のギリシア語本文全節、TEI sourceDescと章区分、色語・指の群・目・尾・末尾の解剖様記述。原刊頁画像は未閲覧。",
+    "access_update": {
+      "source_id": "S-B11-001",
+      "existing_record": "research/batches/B11/sources.json",
+      "change_type": "閲覧範囲の追加候補・既存資料IDを維持",
+      "checked_at_jst": "2026-11-22",
+      "old_access": "ギリシア語電子本文。原刊画像未確認。",
+      "new_access": "1837年刊本の扉、該当節の全頁を印刷画像で確認。古代原稿ではない。",
+      "url": "https://www.isnature.org/Files/Aristotle/Bekker_v4.pdf",
+      "index_url": "https://www.isnature.org/Files/Aristotle/",
+      "image_check": [
+        {
+          "pdf_page": 1,
+          "printed_page": "主扉",
+          "scope": "Aristotelis Opera, Tomus IV, Bekker, Oxford, MDCCCXXXVII"
+        },
+        {
+          "pdf_page": 2,
+          "printed_page": "部扉",
+          "scope": "Historia Animalium, 同書誌。"
+        },
+        {
+          "pdf_page": 46,
+          "printed_page": 43,
+          "scope": "II.11の開始から目の記述まで。"
+        },
+        {
+          "pdf_page": 47,
+          "printed_page": 44,
+          "scope": "II.11の残り全体と脚注。"
+        },
+        {
+          "pdf_page": 48,
+          "printed_page": 45,
+          "scope": "II.12開始による節境界の確認。"
+        }
+      ],
+      "retrieved_file": {
+        "sha256": "5ad12668ee4d8964f14c2d24eafb6cc0507c1c338aa991d1a660ba8ce0ed9485",
+        "stored_in_repository": false
+      },
+      "limitations": "古代の観察者・正確な成立年・n・産地は依然不明。校訂版画像の確認であり古写本比較ではない。",
+      "related_claim_ids": [
+        "C-B11-034",
+        "C-B11-036"
+      ],
+      "independent_evidence_increment": 0
+    },
+    "limits": "成立の正確な年、本人の観察か、個体数・地域・種は本文からわからない。電子転写を原刊画像照合済みとしない。",
+    "independent_evidence_group": "Aristotle-HA-II11",
+    "chapters": [
+      "CH21",
+      "CH22"
+    ]
+  },
+  {
+    "source_id": "S-B11-002",
+    "title": "The History of Animals, Book II, Part 11",
+    "authors": [
+      "Aristotle",
+      "D’Arcy Wentworth Thompson（英訳）"
+    ],
+    "edition_year": null,
+    "edition": "MIT Internet Classics Archive。訳者名はページ表示で確認。底本の印刷版・刊行年は未確定。",
+    "url": "https://classics.mit.edu/Aristotle/history_anim.2.ii.html",
+    "actual_access": "本文の該当箇所",
+    "actual_range": "Book II, Part 11 全文。指の内外の数、目、尾、色、解剖様記述をギリシア語本文と対応させた。",
+    "access_update": null,
+    "limits": "サイトの Written 350 B.C.E. を厳密な成立年としない。ギリシア語の色語と英訳 green の意味幅は未解決。原刊画像は未閲覧。",
+    "independent_evidence_group": "Aristotle-HA-II11",
+    "chapters": [
+      "CH21"
+    ]
+  },
+  {
+    "source_id": "S-B11-003",
+    "title": "Naturalis historia VIII.51, §§120–122",
+    "authors": [
+      "Pliny the Elder",
+      "Karl Mayhoff（校訂）",
+      "Bill Thayer（電子化）"
+    ],
+    "edition_year": 1909,
+    "edition": "Mayhoff, Teubner。LacusCurtiusの版説明はBooks 7–15の参照版を1909年とする。章番号はLoeb、節番号はMayhoffに従う。",
+    "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/8*.html",
+    "actual_access": "本文の該当箇所",
+    "actual_range": "VIII.51（li）該当段落、§§120–122。サイト版説明・電子入力方針も確認。",
+    "access_update": null,
+    "limits": "校訂装置・原刊画像は未閲覧。Holland訳との差を直ちに誤訳とは判定しない。古典の主張は現代の生物学的証拠ではない。",
+    "independent_evidence_group": "Pliny-NH-VIII-chameleon",
+    "chapters": [
+      "CH21",
+      "CH22"
+    ]
+  },
+  {
+    "source_id": "S-B11-004",
+    "title": "The Historie of the World, Book VIII, chapter XXXIII",
+    "authors": [
+      "Pliny the Elder",
+      "Philemon Holland（英訳）"
+    ],
+    "edition_year": 1601,
+    "edition": "Holland 1601年版の電子転写。Book VIII, ch.XXXIII。電子化時に綴り・字形等の正規化がある。",
+    "url": "https://penelope.uchicago.edu/holland/pliny8.html",
+    "actual_access": "本文の該当箇所",
+    "actual_range": "ch.XXXIIIのカメレオン段落、扉・転写方針。野生イチジクの文をMayhoffラテン語と比較。",
+    "access_update": null,
+    "limits": "1601年刊本の画像・翻訳に使われたラテン語版の校訂装置は未読。章番号はS-B11-003と異なる。",
+    "independent_evidence_group": "Pliny-NH-VIII-chameleon",
+    "chapters": [
+      "CH21"
+    ]
+  },
+  {
+    "source_id": "S-B11-005",
+    "title": "Naturalis historia XXII.21, §§45–47（植物名）",
+    "authors": [
+      "Pliny the Elder",
+      "Karl Mayhoff（校訂）",
+      "Bill Thayer（電子化）"
+    ],
+    "edition_year": 1892,
+    "edition": "Mayhoff Teubner、Books 16–22の参照版1892年。LacusCurtius。",
+    "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/22*.html",
+    "actual_access": "本文の該当箇所",
+    "actual_range": "XXII.21 §§45–47の植物記述。葉、刺、根、葉色に関する語が並ぶ文脈を確認。",
+    "access_update": null,
+    "limits": "現代の植物種までは同定しない。動物名の用例に混ぜず、薬効の事実としても扱わない。",
+    "independent_evidence_group": "Pliny-NH-XXII-plant",
+    "chapters": [
+      "CH21"
+    ]
+  },
+  {
+    "source_id": "S-B11-006",
+    "title": "chameleon — Word History / Did you know?",
+    "authors": [
+      "Merriam-Webster"
+    ],
+    "edition_year": null,
+    "edition": "オンライン辞書のWord History欄とDid you know?欄。ページには2026-10-24の用例更新表示があるが、語源欄自体の更新日は未確定。閲覧日を別記。",
+    "url": "https://www.merriam-webster.com/dictionary/chameleon",
+    "actual_access": "本文の該当箇所",
+    "actual_range": "Word History > EtymologyでMiddle English / Middle French / Latin / Greek の系列と chamai + leōnを確認。Did you know?第1段落で、命名動機に付くperhapsを確認。",
+    "access_update": null,
+    "limits": "各言語での最古の実物用例を確認した資料ではない。語の構成と命名した人の動機を区別する。辞書の生物解説は科学的根拠に用いない。",
+    "independent_evidence_group": "B11-source-006",
+    "chapters": [
+      "CH21"
+    ]
+  },
+  {
+    "source_id": "S-B11-007",
+    "title": "Etymologiarum sive Originum libri XX, XII.2.18",
+    "authors": [
+      "Isidore of Seville",
+      "W. M. Lindsay（校訂）"
+    ],
+    "edition_year": 1911,
+    "edition": "Oxford, e Typographeo Clarendoniano, 1911, Tomus II（books XI–XX）。",
+    "url": "https://archive.org/details/isidorihispalensisetymololindsay2",
+    "actual_access": "本文の該当箇所",
+    "actual_range": "PDF p.11扉とp.59のXII.2.18本文・脚注を画像確認。p.59は印刷上の通し頁番号がなく、欄外行6–10、折丁記号D2。1911は出版情報頁と機関目録でも確認。",
+    "access_update": null,
+    "limits": "本文には Dictus autem ita の後に欠落を示す点列がある。写本そのものや校訂者の全写本系統は未照合。点列を推測で埋めない。",
+    "independent_evidence_group": "Isidore-Etym-XII2-18",
+    "chapters": [
+      "CH22"
+    ]
+  },
+  {
+    "source_id": "S-B11-008",
+    "title": "Pseudodoxia Epidemica, III.xxi（第6版）",
+    "authors": [
+      "Thomas Browne",
+      "James Eason（電子転写・注）"
+    ],
+    "edition_year": 1672,
+    "edition": "初版1646年、実際に参照した本文は第6版1672年、III.xxi, pp.172–179。編集注と本文を分ける。",
+    "url": "https://penelope.uchicago.edu/pseudodoxia/pseudo321.html",
+    "actual_access": "本文の該当箇所",
+    "actual_range": "章の本文と関連注を読み、他者の飼育・解剖報告の引用、本人の観察がない旨、Isidoreへの帰属を確認。",
+    "access_update": null,
+    "limits": "原刊画像未読。Belon、Landius、Peiresc等の原記録は今回未照合。他者報告の引用をBrowneの独立実験として数えない。",
+    "independent_evidence_group": "Browne-PE-III21",
+    "chapters": [
+      "CH22"
+    ]
+  },
+  {
+    "source_id": "S-B11-009",
+    "title": "Emblematum liber: In adulatores（1531年系統の転写）",
+    "authors": [
+      "Andrea Alciato",
+      "Studiolum（電子転写）"
+    ],
+    "edition_year": 1531,
+    "edition": "StudiolumはAugsburg 1531、Emblema 53（1531:87）、[e4v]と表示する。どの刷かは未確定。",
+    "url": "https://studiolum.com/es/alciato/087.htm",
+    "actual_access": "本文の該当箇所",
+    "actual_range": "In adulatores の詩8行、Pliny VIII cap.XXXIIIの欄外参照表示を確認。",
+    "access_update": null,
+    "limits": "原刊の図はこのページで確認できない。サイト上の画像リンクは題材の図ではない。1531年の別刷・丁の表裏の異同は未解決。",
+    "independent_evidence_group": "Alciato-In-adulatores",
+    "chapters": [
+      "CH22"
+    ]
+  },
+  {
+    "source_id": "S-B11-010",
+    "title": "D. And. Alciati Emblemata, In adulatores, p.61",
+    "authors": [
+      "Andrea Alciato",
+      "Guillaume Rouillé（出版）"
+    ],
+    "edition_year": 1566,
+    "edition": "Lyon（Lugduni）, apud Guilielmum Rovillé, 1566。Universidad de Sevilla, A Res.29/3/10。",
+    "url": "https://archive.org/details/ARes29310",
+    "actual_access": "本文の該当箇所",
+    "actual_range": "所蔵目録、扉画像（Archive leaf 4）、印刷p.61（leaf 62）の見出し・図・詩8行を直接画像確認。全文PDFは503で取得失敗、該当頁の画像を取得した。",
+    "access_update": null,
+    "limits": "この版の木版制作者・生体写生の有無・先行図の具体的な転用は未確定。1566年刊行をAlciato本人の観察年としない。",
+    "independent_evidence_group": "Alciato-In-adulatores",
+    "chapters": [
+      "CH22"
+    ]
+  },
+  {
+    "source_id": "S-B11-011",
+    "title": "Alciato editions: principal editions and concordance",
+    "authors": [
+      "Denis L. Drysdall",
+      "University of Glasgow Emblems Website"
+    ],
+    "edition_year": null,
+    "edition": "Alciato主要版一覧とIn adulatoresの頁・丁対照。更新日不明。",
+    "url": "https://www.emblems.arts.gla.ac.uk/alciatoeditions.html",
+    "actual_access": "本文の該当箇所",
+    "actual_range": "1531 Augsburg（6 April）,1534 Paris,1547–1550 Lyon等の版一覧とIn adulatores行を確認。",
+    "access_update": null,
+    "limits": "対照表は原刊画像ではない。1531のE4rとStudiolumのe4vの差は未解決。表が挙げる図を全部見たとはしない。",
+    "independent_evidence_group": "Alciato-edition-concordance",
+    "chapters": [
+      "CH22"
+    ]
+  },
+  {
+    "source_id": "S-B11-012",
+    "title": "Description anatomique d’un cameleon, d’un castor, d’un dromadaire, d’un ours, et d’une gazelle",
+    "authors": [
+      "Claude Perrault（所蔵目録の著者帰属）",
+      "Frédéric Léonard（出版）"
+    ],
+    "edition_year": 1669,
+    "edition": "Paris, chez Frédéric Léonard, 1669。Bibliothèque interuniversitaire de santé, Paris, 5291。",
+    "url": "https://archive.org/details/BIUSante_05291",
+    "actual_access": "本文の該当箇所",
+    "actual_range": "カメレオン本文印刷pp.3–50を文字認識文で検索・該当段落を読む。画像確認はPDF pp.5（扉）,6（無頁の出版者序）,9（印刷p.5）,15–16（pp.11–12）,25（p.21）,40（p.36）,54（折込図）,55（p.49）。pp.33–35・37・41–42・47–48は作成者による文字認識文の読解であり、全箇所を画像精読したとはしない。独立レビュアーの閲覧範囲は別記録。",
+    "access_update": {
+      "source_id": "S-B11-012",
+      "existing_record": "research/batches/B11/sources.json",
+      "change_type": "文字認識文のみだった頁を印刷画像で追確認",
+      "checked_at_jst": "2026-11-22",
+      "old_access": "pp.33–34、37、41–42は文字認識文中心。",
+      "new_access": "上記5頁の印刷画像を確認。",
+      "url": "https://archive.org/download/BIUSante_05291/BIUSante_05291.pdf",
+      "image_check": [
+        {
+          "pdf_page": 37,
+          "printed_page": 33,
+          "scope": "舌でハエを捕るのを見た記述。"
+        },
+        {
+          "pdf_page": 38,
+          "printed_page": 34,
+          "scope": "Marmolの紹介と対比される胃腸の内容物。"
+        },
+        {
+          "pdf_page": 41,
+          "printed_page": 37,
+          "scope": "観察後もたとえが可能だとする議論。"
+        },
+        {
+          "pdf_page": 45,
+          "printed_page": 41,
+          "scope": "体液・胆汁と皮膚の層による仮説。"
+        },
+        {
+          "pdf_page": 46,
+          "printed_page": 42,
+          "scope": "仮説の確からしさと真実の証明を区別する留保。"
+        }
+      ],
+      "retrieved_file": {
+        "sha256": "ed87d8db740127d7a194cf65f642c57834c62eeec88f0071607fa74f0912807f",
+        "stored_in_repository": false
+      },
+      "limitations": "同じ1個体、給餌・色の正確な回数不明。Marmol原著は未読。新たな独立実験ではない。",
+      "related_claim_ids": [
+        "C-B11-047",
+        "C-B11-048",
+        "C-B11-049",
+        "C-B11-050"
+      ],
+      "parallel_record_connection": [
+        "C-B14-042",
+        "C-B14-043",
+        "C-B14-044",
+        "M-B14-008"
+      ],
+      "independent_evidence_increment": 0
+    },
+    "limits": "主な生体はエジプトから運ばれた1個体。個々の試行数・日付・温度の測定値は不明。目録のlanguage=Englishは本文のフランス語と不一致。作者名は扉に印刷されていない。",
+    "independent_evidence_group": "Perrault-1669-one-chameleon",
+    "chapters": [
+      "CH21",
+      "CH22"
+    ]
+  },
+  {
+    "source_id": "S-B11-013",
+    "title": "Caméléon, INV 29604, Recto",
+    "authors": [
+      "Musée du Louvre",
+      "Lydia Beauvais（2000年の帰属提案）"
+    ],
+    "edition_year": null,
+    "edition": "Louvre, Département des Arts graphiques, INV 29604 Recto。目録年代vers1668。",
+    "url": "https://collections.louvre.fr/ark:/53355/cl020207371",
+    "actual_access": "本文の該当箇所",
+    "actual_range": "公開画像を直接確認。目録の材質・寸法・Charles Le Brun欄、atelier deの帰属提案、Lydia Beauvaisの解説を読む。",
+    "access_update": null,
+    "limits": "目録はこの素描と1669年刊本の図との直接関係を疑問付きで論じる。作者・原型・動物個体が確定したとしない。",
+    "independent_evidence_group": "Louvre-INV29604",
+    "chapters": [
+      "CH22"
+    ]
+  },
+  {
+    "source_id": "S-B11-014",
+    "title": "Le caméléon … parties anatomiques, L 83 LR/1903 Recto",
+    "authors": [
+      "Musée du Louvre"
+    ],
+    "edition_year": null,
+    "edition": "Louvre, Collection Edmond de Rothschild, L 83 LR/1903 Recto, album folio97, ancien numéro19752。",
+    "url": "https://collections.louvre.fr/ark:/53355/cl020589591",
+    "actual_access": "所蔵目録のみ",
+    "actual_range": "作品名、Perrault 1669との関係、Sébastien Le Clerc / gravé parの帰属欄を確認。JSON image欄は空で、当該所蔵作品そのものの画像は未確認。",
+    "access_update": null,
+    "limits": "S-B11-012の本の図と同じ版状態・同一原版かは未確定。目録の帰属とS-B11-013の解説に差があることを残す。",
+    "independent_evidence_group": "Louvre-L83LR1903",
+    "chapters": [
+      "CH22"
+    ]
+  },
+  {
+    "source_id": "S-B11-015",
+    "title": "Hand/foot splitting and the “re-evolution” of mesopodial skeletal elements during the evolution and radiation of chameleons",
+    "authors": [
+      "Raul E. Diaz Jr.",
+      "Paul A. Trainor"
+    ],
+    "edition_year": 2015,
+    "edition": "BMC Evolutionary Biology 15:184. DOI 10.1186/s12862-015-0464-4。",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4574539/",
+    "actual_access": "本文の該当箇所",
+    "actual_range": "Europe PMC原著XMLのIntroduction、Fig.1説明、Resultsのautopodial development、Methodsの胚・飼育条件。補足の標本一覧は今回未読。",
+    "access_update": null,
+    "limits": "今回確認したMethodsから発生全段階の胚の合計nは確定できない。薬剤処理の部分群の数を全体nに使わない。古代個体の同定を裏付ける研究ではない。",
+    "independent_evidence_group": "DiazTrainor2015",
+    "chapters": [
+      "CH21",
+      "CH22"
+    ]
+  },
+  {
+    "source_id": "S-B11-016",
+    "title": "Photonic crystals cause active colour change in chameleons",
+    "authors": [
+      "Jérémie Teyssier",
+      "Suzanne V. Saenko",
+      "Dirk van der Marel",
+      "Michel C. Milinkovitch"
+    ],
+    "edition_year": 2015,
+    "edition": "Nature Communications 6:6368. DOI 10.1038/ncomms7368。",
+    "url": "https://www.nature.com/articles/ncomms7368",
+    "actual_access": "本文の該当箇所",
+    "actual_range": "Europe PMC原著XMLの生体の色測定、皮膚構造、浸透圧操作・光学モデル、Animals/Methods。補足ファイルは今回未読。",
+    "access_update": null,
+    "limits": "組織・電子顕微鏡用の13個体と各実験のnは同じではない。全色・全種・すべての背景への擬態を実証した研究ではない。",
+    "independent_evidence_group": "Teyssier2015",
+    "chapters": [
+      "CH21",
+      "CH22"
+    ]
+  },
+  {
+    "source_id": "S-B11-017",
+    "title": "Eye movements in chameleons are not truly independent — evidence from simultaneous monocular tracking of two targets",
+    "authors": [
+      "Hadas Ketter Katz",
+      "Avichai Lustig",
+      "Tidhar Lev-Ari",
+      "Yuval Nov",
+      "Ehud Rivlin",
+      "Gadi Katzir"
+    ],
+    "edition_year": 2015,
+    "edition": "Journal of Experimental Biology 218:2097–2105. DOI 10.1242/jeb.113084。",
+    "url": "https://journals.biologists.com/jeb/article/218/13/2097/13789/Eye-movements-in-chameleons-are-not-truly",
+    "actual_access": "本文の該当箇所",
+    "actual_range": "出版社本文のAnimals、画面刺激・眼球追跡・解析、Discussion冒頭。補足動画・表は今回未確認。",
+    "access_update": null,
+    "limits": "導入13個体と各解析の採用数を区別する。スクリーン課題から野外の全状況や意識を説明しない。既存B04の未解決を閉じない。",
+    "independent_evidence_group": "KetterKatz2015",
+    "chapters": [
+      "CH21"
+    ]
+  },
+  {
+    "source_id": "S-B11-018",
+    "title": "The mechanics of prey prehension in chameleons",
+    "authors": [
+      "Anthony Herrel",
+      "Jay J. Meyers",
+      "Peter Aerts",
+      "Kiisa C. Nishikawa"
+    ],
+    "edition_year": 2000,
+    "edition": "Journal of Experimental Biology 203:3255–3263. DOI 10.1242/jeb.203.21.3255。",
+    "url": "https://in.nau.edu/wp-content/uploads/sites/44/2018/08/Herrel-et-al.-2000-ek.pdf",
+    "actual_access": "本文の該当箇所",
+    "actual_range": "PDF pp.3255–3257の動物、給餌、高速度撮影・X線・筋電図の方法と要旨・関連結果。",
+    "access_update": null,
+    "limits": "旧名7群を固定分類の7種と断定しない。C. fischeriの範囲・標本対応は未解決。28個体がすべて全種類の餌を食べたという意味ではない。",
+    "independent_evidence_group": "Herrel2000-prehension",
+    "chapters": [
+      "CH21"
+    ]
+  },
+  {
+    "source_id": "S-B11-019",
+    "title": "Liber de natura rerum — Valenciennes Ms.320 (304) 所蔵記録",
+    "authors": [
+      "Thomas of Cantimpré（作品）",
+      "IRHT-CNRS Initiale（目録）"
+    ],
+    "edition_year": null,
+    "edition": "Valenciennes Ms.320 (304)、目録は北フランス（Beauvais ou Cambrai?）、vers1290?、ラテン語、羊皮紙。",
+    "url": "https://initiale.irht.cnrs.fr/en/codex/7876",
+    "actual_access": "所蔵目録のみ",
+    "actual_range": "Initialeの検索結果に返された公的目録のメタデータと図像索引でf.134v Caméléonを確認。目録本文の直接openは403、Valenciennes画像閲覧はタイムアウト。写本の当該頁画像・章本文は未閲覧。",
+    "access_update": null,
+    "limits": "索引語があることから本文内容や絵の形を説明しない。写本制作地・年代の疑問符を外さない。約1240年という作品成立年の二次情報とこの写本年代を混同しない。",
+    "independent_evidence_group": "Thomas-Valenciennes320",
+    "chapters": [
+      "CH22"
+    ]
+  },
+  {
+    "source_id": "S-B11-020",
+    "title": "The Etymologies of Isidore of Seville — Introduction",
+    "authors": [
+      "Stephen A. Barney",
+      "W. J. Lewis",
+      "J. A. Beach",
+      "Oliver Berghof"
+    ],
+    "edition_year": 2006,
+    "edition": "Cambridge University Press, 2006。公開抜粋。",
+    "url": "https://assets.cambridge.org/97805218/37491/excerpt/9780521837491_excerpt.pdf",
+    "actual_access": "本文の該当箇所",
+    "actual_range": "Introduction, 印刷p.3（PDF p.2）の成立事情を説明する段落。",
+    "access_update": null,
+    "limits": "成立年代の研究者による整理であり、当時の日付記録そのものではない。全訳・Book XIIの英訳は今回未読。",
+    "independent_evidence_group": "Isidore-2006-introduction",
+    "chapters": [
+      "CH22"
+    ]
+  },
+  {
+    "source_id": "S-B11-021",
+    "title": "The Works of Aristotle, Volume IV: Historia Animalium",
+    "authors": [
+      "Aristotle",
+      "D’Arcy Wentworth Thompson（英訳）",
+      "J. A. Smith / W. D. Ross（総編集）"
+    ],
+    "edition_year": 1910,
+    "edition": "Oxford: Clarendon Press, 1910. 英訳の参照版。本文位置503a–503b。",
+    "url": "https://www.biodiversitylibrary.org/bibliography/147382",
+    "actual_access": "本文の該当節を印刷画像で確認",
+    "actual_range": "PDF p.1扉、p.4（序文iv）、pp.71–72（II.11全節、503a15–503b28）。",
+    "access_update": null,
+    "limits": "MIT公開S-B11-002と同じ訳者・同じ箇所だが、MITの印刷底本がこの個体本だとは確定しない。古代の写本そのものではない。序文を読んでも全校訂者の変更を追跡したことにはならない。",
+    "independent_evidence_group": "Aristotle-HA-II11",
+    "chapters": [
+      "CH21"
+    ]
+  },
+  {
+    "source_id": "S-B11-022",
+    "title": "Pliny: Natural History, Volume III, Libri VIII–XI",
+    "authors": [
+      "Pliny the Elder",
+      "H. Rackham（英訳）"
+    ],
+    "edition_year": 1940,
+    "edition": "London: William Heinemann / Cambridge, Massachusetts: Harvard University Press, 1940. Loeb Classical Library 353.",
+    "url": "https://s3.amazonaws.com/loebolus/L353.pdf",
+    "actual_access": "本文・校訂注の該当箇所を印刷画像で確認",
+    "actual_range": "PDF p.9扉、pp.102–103（刷り頁86–87、VIII.51 §§120–122のうち当該対向頁、特にp.86の注3と英語注c）。",
+    "access_update": null,
+    "limits": "第122節後半の次頁まで通読したという記録ではない。校訂者の報告として異読を確認。古写本やHollandの実際の底本、Mayhoff原刊の注は未確認。注の「古代人が捕獲速度を見落とした」という説明は本文へ採用しない。",
+    "independent_evidence_group": "Pliny-NH-VIII120-122",
+    "chapters": [
+      "CH21"
+    ]
+  },
+  {
+    "source_id": "S-B11-023",
+    "title": "Les observations de plusieurs singularitez et choses memorables, trouvées en Grece, Asie, Iudée, Egypte, Arabie, & autres pays estranges, redigées en trois livres",
+    "authors": [
+      "Pierre Belon du Mans"
+    ],
+    "edition_year": 1553,
+    "edition": "Paris: en la boutique de Gilles Corrozet, 1553. Getty Research Institute所蔵スキャン。参照個体の扉で確認。",
+    "url": "https://archive.org/details/gri_observations00belo",
+    "actual_access": "本文の該当節・図を印刷画像で確認",
+    "actual_range": "PDF p.5扉、pp.239–240（第2巻第34章、f.106r–v：カメレオン段落の全体）、p.277（第2巻第60章、f.125r：カメレオンの文章と図）。",
+    "access_update": null,
+    "limits": "第60章は複数の樹木等も扱うため全章読了ではない。f.125rのカメレオン関連箇所のみ。1555年電子抜粋を1553年本文に混ぜない。多数を見たという表現を実験のnに換算しない。",
+    "independent_evidence_group": "Belon-chameleon-1553",
+    "chapters": [
+      "CH22"
+    ]
+  },
+  {
+    "source_id": "S-B11-024",
+    "title": "Petri Bellonii Cenomani De aquatilibus, libri duo, cum eiconibus ad vivam ipsorum effigiem, quoad eius fieri potuit, expressis",
+    "authors": [
+      "Pierre Belon"
+    ],
+    "edition_year": 1553,
+    "edition": "Parisiis: apud Carolum Stephanum, Typographum Regium, 1553. Harvard University, Museum of Comparative Zoology, Ernst Mayr Library所蔵スキャン。BHL DOI 10.5962/bhl.title.5765。",
+    "url": "https://archive.org/details/petribelloniicen00belo",
+    "actual_access": "本文の該当項目・図を印刷画像で確認",
+    "actual_range": "PDF p.9扉、pp.95–97（画像上の刷り頁55–57、Chamaeleon項目と図）。検索の文字認識はページ番号を77等と読むため、刷り頁とPDF頁を併記。",
+    "access_update": null,
+    "limits": "現在の分類名、性別、観察日、個体数は未確定。本文の長期絶食・血・臓器等の説明を現代科学の事実にしない。同年のフランス語旅行記は同著者の関連資料であり観察の独立性を仮定しない。",
+    "independent_evidence_group": "Belon-chameleon-1553",
+    "chapters": [
+      "CH22"
+    ]
+  },
+  {
+    "source_id": "S-B11-025",
+    "title": "Belon: A Chameleon（1555年版を掲げる電子抜粋）",
+    "authors": [
+      "Pierre Belon（原著）",
+      "University of Chicago hosted electronic excerpt（電子公開）"
+    ],
+    "edition_year": 1555,
+    "edition": "電子頁が1555年刊Les observations、第2巻第34章、104R–105Vと表示する抜粋。1555年原刊画像は今回未確認。",
+    "url": "https://penelope.uchicago.edu/oddnotes/belonchamaeleon.html",
+    "actual_access": "電子抜粋本文を確認、原刊画像未確認",
+    "actual_range": "抜粋全体、表題に記された版年、末尾の舌・胃・腸に関わる一文。",
+    "access_update": null,
+    "limits": "表示される書誌を原刊画像で裏付けたものではない。章全文でもない。1553年版との差は、電子抜粋と1553年画像の照合であり、1555年の版改訂を確定した結論ではない。",
+    "independent_evidence_group": "Belon-chameleon-1553",
+    "chapters": [
+      "CH22"
+    ]
+  }
+]

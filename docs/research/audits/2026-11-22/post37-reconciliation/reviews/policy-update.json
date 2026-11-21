@@ -1,0 +1,54 @@
+{
+  "checked_at_jst": "2026-11-22T05:11:34.118393+09:00",
+  "authorization": "本依頼で明示された管理資料更新と固定初稿・修正版の保存。新たな科学台帳変更・削除の許可は追加しない。",
+  "independent_initial_review": "docs/research/audits/2026-11-22/post37-reconciliation/reviews/management-initial-review.md",
+  "previous_policy_sha256": "645676acc5bae25bbaf37049b23660711f7a8bcd12f6688dc495aa52d1ba1b35",
+  "current_policy_sha256": "9f37c1da232b0a1b13f2e8c41301103a6e28108a1801ec14a778bab408887c61",
+  "updated_exact_hashes": [
+    {
+      "path": "README.md",
+      "before": {
+        "path": "README.md",
+        "reason": "依頼者が明示した現行案内の更新。観測main302260aとPR37提案の件数・原稿・科学的受入の区別を、別担当が最終管理レビューで独立再計数。固定分類・初稿・過去レビューを保護。docs/research/audits/2026-11-22/reconciliation/reviews/final-proposal-review.md",
+        "approved_sha256": "8ad8acd351b432c6ebecc5e75e98f47a4a2dce401b202025e601958e04aecadf"
+      },
+      "after": {
+        "path": "README.md",
+        "reason": "依頼者が明示した現行案内の更新。開始main6dcf412とPR37〜39マージ、150問・本文・提案の区別を別担当AIが再計数。科学台帳・固定稿・過去レビューは変更しない。独立初回確認: docs/research/audits/2026-11-22/post37-reconciliation/reviews/management-initial-review.md。修正版再確認: docs/research/audits/2026-11-22/post37-reconciliation/reviews/final-integration-recheck.md",
+        "approved_sha256": "1e0ed6d8162eaddd3664d37dd1c315ba67859cf7f5e24d235cecbb9d850ca923"
+      }
+    },
+    {
+      "path": "docs/research/README.md",
+      "before": {
+        "path": "docs/research/README.md",
+        "reason": "依頼者が明示した現行案内の更新。観測main302260aとPR37提案の件数・原稿・科学的受入の区別を、別担当が最終管理レビューで独立再計数。固定分類・初稿・過去レビューを保護。docs/research/audits/2026-11-22/reconciliation/reviews/final-proposal-review.md",
+        "approved_sha256": "8a938a0f5041acbbdb5f60bb15ff7961ec4626bb81f601b2961250d3803f2165"
+      },
+      "after": {
+        "path": "docs/research/README.md",
+        "reason": "依頼者が明示した現行案内の更新。開始main6dcf412とPR37〜39マージ、150問・本文・提案の区別を別担当AIが再計数。科学台帳・固定稿・過去レビューは変更しない。独立初回確認: docs/research/audits/2026-11-22/post37-reconciliation/reviews/management-initial-review.md。修正版再確認: docs/research/audits/2026-11-22/post37-reconciliation/reviews/final-integration-recheck.md",
+        "approved_sha256": "a0b116cb28a70820e965999c52ed43687f166c13695453115bb307e3703ded6f"
+      }
+    },
+    {
+      "path": "docs/research/00-research-plan.md",
+      "before": {
+        "path": "docs/research/00-research-plan.md",
+        "reason": "依頼者が明示した現行案内の修正。PR #1〜#19のマージをGitHubで再確認。科学的範囲・150問・固定初稿・過去レビューは変更しない。merged-reconciliation/reviewsの初稿比較と再確認を参照。",
+        "approved_sha256": "5dddb48a9d4392219a95d2c2aebcd13a5aa055f9a0a6c3fd0d9fa687408ed6d6"
+      },
+      "after": {
+        "path": "docs/research/00-research-plan.md",
+        "reason": "依頼者が明示した現行案内の更新。開始main6dcf412とPR37〜39マージ、150問・本文・提案の区別を別担当AIが再計数。科学台帳・固定稿・過去レビューは変更しない。独立初回確認: docs/research/audits/2026-11-22/post37-reconciliation/reviews/management-initial-review.md。修正版再確認: docs/research/audits/2026-11-22/post37-reconciliation/reviews/final-integration-recheck.md",
+        "approved_sha256": "c3e67cdc1306e8269be820663bb4aeadcbef99ea54444c91d62929955e749fa1"
+      }
+    }
+  ],
+  "added_exact_new_paths": [
+    "docs/research/audits/2026-11-22/post37-reconciliation/drafts/v0.1-management-initial.zip",
+    "docs/research/audits/2026-11-22/post37-reconciliation/drafts/v0.2-management-revised.zip"
+  ],
+  "previous_approved_review_preserved": "docs/research/audits/2026-11-22/reconciliation/reviews/final-proposal-review.md",
+  "final_independent_recheck": "修正版固定後に別担当が実施する。"
+}

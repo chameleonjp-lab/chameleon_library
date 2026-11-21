@@ -1,0 +1,109 @@
+{
+  "recheck_id": "RECHECK-B10-B15-20261122-v04",
+  "reviewer_agent": "/root/b15_ch27",
+  "author_agent": "/root/b10_species",
+  "independence": "執筆者とは別のAIによる再確認。人による査読ではない。",
+  "date": "2026-11-22",
+  "timezone": "Asia/Tokyo",
+  "reviewed_version": "drafts/v0.4-review-revisions",
+  "reviewed_manifest_sha256": "ff8cbcbeabd49d5db331b83c54e5efdec379c1ae04379d57aced982baeb3001f",
+  "review_paths": [
+    "reviews/independent-b15-review.json",
+    "reviews/independent-b15-nadzikambia-review.json"
+  ],
+  "response_path": "drafts/v0.4-review-revisions/review-response.json",
+  "verdict": "5指摘すべての修正を確認。初回原文確認の限定範囲で追加30段落と置換2段落を採用可能。章全体の科学的受入ではない。",
+  "all_requested_revisions_verified": true,
+  "new_findings": [],
+  "finding_results": [
+    {
+      "finding_id": "B10-STRUCT-01",
+      "status": "修正済みを独立再確認",
+      "result": "comparison_notesに2メモがあり、new_comparisons/M票に混在していない。本文・主張数に影響しない。"
+    },
+    {
+      "finding_id": "R-B10-B15-002",
+      "status": "修正済みを独立再確認",
+      "result": "C066=p454、C067=p455/p456、C073=pp42–45へ訂正。recordsと段落表evidenceが一致し、閲読メモの来歴にも反映。"
+    },
+    {
+      "finding_id": "R-B10-B15-003",
+      "status": "修正済みを独立再確認",
+      "result": "P045/P048の年を公表年と明示。C070も訂正。S038は観察年未確認のまま。その他28段落の本文は不変。"
+    },
+    {
+      "finding_id": "R-B10-B15-004",
+      "status": "修正済みを独立再確認",
+      "result": "C085/U026と閲読履歴に別AIの原画像確認を接続し、初稿の抽出文段階を保持。原因未確定・調査中・年齢割合不採用は維持。"
+    },
+    {
+      "finding_id": "R-B10-B15-005",
+      "status": "修正済みを独立再確認",
+      "result": "S038の書誌題名を原誌のchamaeleonに訂正。旧題名を履歴に保存。"
+    }
+  ],
+  "manifest_checks": [
+    {
+      "manifest": "drafts/manifest.json",
+      "manifest_sha256": "ba278c688f011693b02bd900d849eeb201f5ffa4643cb689316acd4cb66a63a5",
+      "files": 14,
+      "all_unchanged": true
+    },
+    {
+      "manifest": "drafts/nadzikambia-addendum-manifest.json",
+      "manifest_sha256": "01d61ad3058ece2ffdd55a41145fd391607abad951eeaf90c6407580afb06921",
+      "files": 5,
+      "all_unchanged": true
+    },
+    {
+      "manifest": "drafts/revision-manifest.json",
+      "manifest_sha256": "ff8cbcbeabd49d5db331b83c54e5efdec379c1ae04379d57aced982baeb3001f",
+      "files": 19,
+      "all_unchanged": true
+    }
+  ],
+  "protected_input_files_verified": 115,
+  "protected_input_files_unchanged": true,
+  "paragraph_checks": {
+    "addition_paragraphs": 30,
+    "addition_body_characters_excluding_whitespace": 5520,
+    "addition_manuscript_sha256": "603605abefc3afa1331110f3eb0c443326cb69a3245907594e11e4c0e7092eff",
+    "replacement_paragraphs": 2,
+    "replacement_body_characters_excluding_whitespace": 470,
+    "replacement_manuscript_sha256": "aa8d501a77747f6b42170592d6428b0c281f8db5bb5c7d355e31cb30f116011b",
+    "all_text_hashes_correct": true,
+    "all_character_counts_correct": true,
+    "all_map_texts_present_in_manuscript": true,
+    "changed_addition_paragraphs": [
+      "CH20-P045",
+      "CH20-P048"
+    ],
+    "replacement_texts_unchanged_from_reviewed_addendum": true
+  },
+  "record_counts": {
+    "new_sources": 1,
+    "new_claims": 34,
+    "new_searches": 12,
+    "new_unresolved": 4,
+    "independent_studies_added": 1
+  },
+  "nadzikambia_addendum": {
+    "review_id": "REV-B10-B15-20261122-NADZ-v03",
+    "review_connection_present": true,
+    "body_unchanged": true,
+    "correction_requested": false,
+    "remaining": "標本番号対応・MethodsとTable3のN差・全長の不一致は未解決。"
+  },
+  "independent_review_completed": true,
+  "revision_recheck_completed": true,
+  "human_peer_review": false,
+  "scientific_acceptance_completed": false,
+  "all_originals_fully_verified": false,
+  "limitations": [
+    "再確認は修正箇所と原稿・根拠の対応を対象とする。初回レビューの原資料閲読範囲を超えて全文読了にはしない。",
+    "S035の原著は未読。S037は原文再取得に失敗し、既存証拠継承の範囲を維持。",
+    "原著内の不一致の原因、元標本、全個体データの再解析は未解決。",
+    "追加14種と既存6種の限定稿であり、計画された全30種・150対象問の完了ではない。"
+  ],
+  "post_review_status_update": "著者は現行の採否・再確認待ち表示を、この再確認の限定範囲へ同期してよい。固定v0.1/v0.3/v0.4とそのmanifestは変更しない。"
+}

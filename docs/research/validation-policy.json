@@ -9,18 +9,18 @@
   "allowed_existing_changes": [
     {
       "path": "README.md",
-      "reason": "依頼者が明示した現行案内の更新。観測main302260aとPR37提案の件数・原稿・科学的受入の区別を、別担当が最終管理レビューで独立再計数。固定分類・初稿・過去レビューを保護。docs/research/audits/2026-11-22/reconciliation/reviews/final-proposal-review.md",
-      "approved_sha256": "8ad8acd351b432c6ebecc5e75e98f47a4a2dce401b202025e601958e04aecadf"
+      "reason": "依頼者が明示した現行案内の更新。開始main6dcf412とPR37〜39マージ、150問・本文・提案の区別を別担当AIが再計数。科学台帳・固定稿・過去レビューは変更しない。独立初回確認: docs/research/audits/2026-11-22/post37-reconciliation/reviews/management-initial-review.md。修正版再確認: docs/research/audits/2026-11-22/post37-reconciliation/reviews/final-integration-recheck.md",
+      "approved_sha256": "1e0ed6d8162eaddd3664d37dd1c315ba67859cf7f5e24d235cecbb9d850ca923"
     },
     {
       "path": "docs/research/README.md",
-      "reason": "依頼者が明示した現行案内の更新。観測main302260aとPR37提案の件数・原稿・科学的受入の区別を、別担当が最終管理レビューで独立再計数。固定分類・初稿・過去レビューを保護。docs/research/audits/2026-11-22/reconciliation/reviews/final-proposal-review.md",
-      "approved_sha256": "8a938a0f5041acbbdb5f60bb15ff7961ec4626bb81f601b2961250d3803f2165"
+      "reason": "依頼者が明示した現行案内の更新。開始main6dcf412とPR37〜39マージ、150問・本文・提案の区別を別担当AIが再計数。科学台帳・固定稿・過去レビューは変更しない。独立初回確認: docs/research/audits/2026-11-22/post37-reconciliation/reviews/management-initial-review.md。修正版再確認: docs/research/audits/2026-11-22/post37-reconciliation/reviews/final-integration-recheck.md",
+      "approved_sha256": "a0b116cb28a70820e965999c52ed43687f166c13695453115bb307e3703ded6f"
     },
     {
       "path": "docs/research/00-research-plan.md",
-      "reason": "依頼者が明示した現行案内の修正。PR #1〜#19のマージをGitHubで再確認。科学的範囲・150問・固定初稿・過去レビューは変更しない。merged-reconciliation/reviewsの初稿比較と再確認を参照。",
-      "approved_sha256": "5dddb48a9d4392219a95d2c2aebcd13a5aa055f9a0a6c3fd0d9fa687408ed6d6"
+      "reason": "依頼者が明示した現行案内の更新。開始main6dcf412とPR37〜39マージ、150問・本文・提案の区別を別担当AIが再計数。科学台帳・固定稿・過去レビューは変更しない。独立初回確認: docs/research/audits/2026-11-22/post37-reconciliation/reviews/management-initial-review.md。修正版再確認: docs/research/audits/2026-11-22/post37-reconciliation/reviews/final-integration-recheck.md",
+      "approved_sha256": "c3e67cdc1306e8269be820663bb4aeadcbef99ea54444c91d62929955e749fa1"
     },
     {
       "path": "docs/research/04-deep-research-prompts.md",
@@ -81,7 +81,9 @@
     "research/batches/B00/followups/**",
     "research/batches/B01/followups/**",
     "research/batches/B02/followups/**",
-    "research/batches/B03/followups/**"
+    "research/batches/B03/followups/**",
+    "docs/research/audits/2026-11-22/post37-reconciliation/drafts/v0.1-management-initial.zip",
+    "docs/research/audits/2026-11-22/post37-reconciliation/drafts/v0.2-management-revised.zip"
   ],
   "historical_paths": [
     {
@@ -262,7 +264,8 @@
     "B01元記録ではH-B01番号を旧分類の対象範囲の対応表にも使っている。現行テンプレートの文化記録Hと意味を混同せず、元concept_id欄だけを参照存在確認に使う。",
     "依頼で承認された後続B04〜B19と既存B00〜B03追補の新規追加は、独立PRが共通方針ファイルを同時編集せずに提出できるようパスを許可する。既存ファイルの変更・削除の許可は増やさず、主張と参照等の構造検査は継続する。科学的採否は各PRの独立検証で判断する。",
     "図表は正本03のF-CH番号（例F-CH09-01）を認識し、章を担当範囲と照合する。既存F-B番号とB01元FIG-B番号も保持し、再採番しない。章ごとの次番号はchapter_figure_next_idsへ表示し、単一章ならnext_ids.Fにも表示する。",
-    "追補のsearch_recordsはnew_searchesと同じL記録の明示した別名。両方に記載した場合もID重複・件数・観測mainと凍結稿の区別を検査する。numbering.next_search_candidateは最大番号の次か検査し、reserved_search_idとその他の採番欄にあるIDは参照として検査する。counts.search_recordsとnext_idsのsource/claim/search/unresolved/figureも照合する。"
+    "追補のsearch_recordsはnew_searchesと同じL記録の明示した別名。両方に記載した場合もID重複・件数・観測mainと凍結稿の区別を検査する。numbering.next_search_candidateは最大番号の次か検査し、reserved_search_idとその他の採番欄にあるIDは参照として検査する。counts.search_recordsとnext_idsのsource/claim/search/unresolved/figureも照合する。",
+    "同日追補の依存順は同じ調査単位のdepends_on_followupsで明示し、未指定部分の従来Path要素順を保つ。異なる調査単位の入力一覧はevidence_followup_inputsに保存し、同じ台帳の読み順として解釈しない。"
   ],
   "legacy_question_alias_paths": [
     "research/batches/B02/followups/2026-11-21/records.json"
@@ -376,8 +379,9 @@
     }
   ],
   "require_approved_change_hashes": true,
-  "approved_change_review": "docs/research/audits/2026-11-22/reconciliation/reviews/final-proposal-review.md",
+  "approved_change_review": "docs/research/audits/2026-11-22/post37-reconciliation/reviews/management-initial-review.md",
   "previous_approved_change_reviews": [
-    "docs/research/audits/2026-11-21/merged-reconciliation/reviews/management-review.md"
+    "docs/research/audits/2026-11-21/merged-reconciliation/reviews/management-review.md",
+    "docs/research/audits/2026-11-22/reconciliation/reviews/final-proposal-review.md"
   ]
 }

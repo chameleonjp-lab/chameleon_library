@@ -1,0 +1,82 @@
+{
+  "initial_outputs_preserved": true,
+  "responses": [
+    {
+      "finding": "POST37-B10-R1",
+      "decision": "採用",
+      "change": "スクリプトを変更のない開始main6dcf412専用と明示。HEAD・作業領域・再集計入力SHAを検査し、提案領域を拒否。v3で開始値142/159/20/31を再現。",
+      "evidence": [
+        "b10-origin-crosswalk-v3.json",
+        "source-origin-scope-check.json"
+      ]
+    },
+    {
+      "finding": "POST37-B10-R2",
+      "decision": "採用",
+      "change": "B01検索102申告の根拠へ復旧元project-state.json#/counts/search_record_groups、採番予約へ直下project-state.json#/next_search_idを追加。manifestは非公開判断の根拠に限定。",
+      "evidence": [
+        "start-interpretation-corrections.json"
+      ]
+    },
+    {
+      "finding": "POST37-B10-R3",
+      "decision": "採用",
+      "change": "B07概要の分母不一致を、8を分母にした単純整数比率では再現できないという条件付き検算へ限定。実際の解析分母を推定しない。",
+      "evidence": [
+        "report.md",
+        "research/batches/B07/followups/2026-11-22-table-image-check/drafts/v0.2-manifest.json"
+      ]
+    },
+    {
+      "finding": "ROOT-MGMT-001",
+      "decision": "自己点検で修正",
+      "change": "question-register最上位に残ったPR37未マージ記録を現行案内から除き、Gitの開始mainへ過去記録を保持。B10の旧0件の成果ファイル数とdeliverablesを開始mainから再集計。"
+    },
+    {
+      "finding": "ROOT-GATE-001",
+      "decision": "原因を再現して修正",
+      "change": "同日追補をフォルダ名だけで並べる旧挙動に依存順を追加。旧版のcounts/next_idsは不変。初回修正でPath順と文字列順の差による既存5エラーを確認し、従来のPath要素順を保持する再現検査を追加した。",
+      "tests_added": 4
+    },
+    {
+      "finding": "ROOT-GATE-002",
+      "decision": "原因を再現して修正",
+      "change": "脚注定義をリンク定義と誤認する不具合を修正。脚注内の本物のリンクの検査は維持。旧稿の脚注を変更せず検査する。",
+      "tests_added": 1
+    },
+    {
+      "finding": "ROOT-BOOK-001",
+      "decision": "新たな原画像確認に対応",
+      "change": "旧段落を保持し、新IDの訂正段落への明示置換を数える。未対応の旧新二重計数と置換先欠落を再現する2検査を追加。原著数値の正解を推定する機能ではない。",
+      "tests_added": 2
+    },
+    {
+      "finding": "MGMT-B10-001",
+      "decision": "採用",
+      "change": "自作管理初稿・修正版の2 ZIPの正確なパスだけを許可へ追加。scienceや既存固定ファイルの変更許可を増やさない。",
+      "evidence": [
+        "reviews/policy-update.json",
+        "docs/research/validation-policy.json"
+      ]
+    },
+    {
+      "finding": "MGMT-B10-002",
+      "decision": "採用",
+      "change": "管理報告のCalumma affinisをTrioceros affinisへ訂正。S-B10-036/C081〜082/T0201と照合。科学本文・種索引・既存台帳は不変。誤記のあった管理初稿ZIPは保持。",
+      "evidence": [
+        "report.md",
+        "drafts/v0.1-management-initial.zip"
+      ]
+    },
+    {
+      "finding": "MGMT-INPUT-SHA-SYNC",
+      "decision": "採用",
+      "change": "検査方針の承認SHA・固定ZIP許可の更新後、提案再集計final-v2を別ファイルとして保存し、現行管理ビューの参照を同期。以前のfinalを保持し、150問・S/C/L/U・本文の計数値は不変。",
+      "evidence": [
+        "proposal-recount-final-v2.json",
+        "reviews/policy-update.json"
+      ]
+    }
+  ],
+  "independent_recheck": "管理v0.2を固定後、別担当によるfinal-integration-recheckへ提出。科学追補とB19統合稿はそれぞれの独立再確認を完了。"
+}

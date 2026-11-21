@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "edition_cutoff": "2026-11-20",
+  "base_main": "6dcf4125033b68b701e249ffefe08ce70841f27a",
+  "note": "本ブランチで選択する追加本文。個別の初稿・レビュー・修正版を保持し、提出前に独立再確認する。選択や字数は科学的受入を意味しない。",
+  "segments": [
+    {
+      "chapter_id": "CH20",
+      "origin": "post37-B10-species-expansion",
+      "manuscript_path": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+      "paragraph_map": "research/batches/B10/followups/2026-11-22-species-expansion/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH21",
+      "origin": "post37-B11-history",
+      "manuscript_path": "research/batches/B11/followups/2026-11-22-history-chapters/CH21.md",
+      "paragraph_map": "research/batches/B11/followups/2026-11-22-history-chapters/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH22",
+      "origin": "post37-B11-history",
+      "manuscript_path": "research/batches/B11/followups/2026-11-22-history-chapters/CH22.md",
+      "paragraph_map": "research/batches/B11/followups/2026-11-22-history-chapters/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH27",
+      "origin": "post37-B15-husbandry",
+      "manuscript_path": "research/batches/B15/followups/2026-11-22-husbandry-ch27/CH27-manuscript.md",
+      "paragraph_map": "research/batches/B15/followups/2026-11-22-husbandry-ch27/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH20",
+      "origin": "post37-B10-original-table-correction",
+      "manuscript_path": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-replacements.md",
+      "paragraph_map": "research/batches/B10/followups/2026-11-22-species-expansion/replacement-paragraph-map.json",
+      "selected": true
+    }
+  ],
+  "replacements": [
+    {
+      "old_paragraph_id": "P-CH20-T0162-001",
+      "new_paragraph_id": "P-CH20-T0162-006",
+      "reason": "原誌画像で確認したタイプ標本の列挙と数値の差を本文へ反映。旧稿は保持する。"
+    },
+    {
+      "old_paragraph_id": "P-CH20-T0162-003",
+      "new_paragraph_id": "P-CH20-T0162-007",
+      "reason": "雌6とする原著の記述と標本番号の対応未確定を区別。旧稿は保持する。"
+    }
+  ]
+}

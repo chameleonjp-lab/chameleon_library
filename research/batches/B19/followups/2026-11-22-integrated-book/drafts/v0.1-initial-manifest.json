@@ -1,0 +1,132 @@
+{
+  "version": "v0.1-initial",
+  "created_at_jst": "2026-11-22T05:00:23+09:00",
+  "scope": "自作統合成果のZIP固定。files.pathはZIP内の相対パス。現行ファイルの今後の更新は別の版として保存する。",
+  "archive": {
+    "path": "drafts/v0.1-initial.zip",
+    "sha256": "bb8a37966e7aa748caa772a2858dd1489976531afa61af3d8e9e9e8bea62fb35",
+    "bytes": 441627
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "53f98ab4a529ed544e3747fded88e6ac04022326c6d91f09f2cb62fd9b6efc3b",
+      "bytes": 555
+    },
+    {
+      "path": "bibliography.json",
+      "sha256": "25429ce429a7c5243e40bfbee92af770a3ece4f932e3cc502246880cc7d2ac63",
+      "bytes": 337780
+    },
+    {
+      "path": "build_integrated_book.py",
+      "sha256": "d65ccffe8a47c788e7c33f7657a3ac2363b05032a20e814f6e542ff9eddae69d",
+      "bytes": 50049
+    },
+    {
+      "path": "chameleon-library-integrated.md",
+      "sha256": "5c661ceaf47ae85b51ceda9aae6485c685fa2f4855deff9c7d040bff4c6c92f4",
+      "bytes": 465896
+    },
+    {
+      "path": "figure-plan.json",
+      "sha256": "04d014b219db6b4200cc0472b36dc3f61385984fe026b16a69ff14e3180bed74",
+      "bytes": 108605
+    },
+    {
+      "path": "figure-plan.md",
+      "sha256": "bd2b015e9178389eb733b7066c06d3236fb3d48eb0271e2ba3f01c102e02a1df",
+      "bytes": 23890
+    },
+    {
+      "path": "handoff.md",
+      "sha256": "067c701e1665984fc3b1b4b3cad556bdb3f061cf7c150328fc853ada454ab7f7",
+      "bytes": 760
+    },
+    {
+      "path": "index-candidates.json",
+      "sha256": "ced2c0d3c7f4741a26fa897767651bed1e75a35fe41b84e6b59ed66bfd4384a3",
+      "bytes": 37456
+    },
+    {
+      "path": "index-candidates.md",
+      "sha256": "13717e393fe98c56045785ab002da4b4f5a15548837580375de644b0672d7f38",
+      "bytes": 33199
+    },
+    {
+      "path": "input-manifest.json",
+      "sha256": "416c49d37609dd359b03b0b1e56669a7c910de892a45f3046dedcd95110fbed0",
+      "bytes": 28881
+    },
+    {
+      "path": "manuscript-state.json",
+      "sha256": "df4d14765eec04b09982ab84cfb508ed3b053df1eacd01f7336a9fd7e3d691fa",
+      "bytes": 24774
+    },
+    {
+      "path": "paragraph-map.json",
+      "sha256": "1dcfc9b1d428741b538396a44795835bc8d4153ee8c3ac21c566493947355e6f",
+      "bytes": 716301
+    },
+    {
+      "path": "records.json",
+      "sha256": "2cb4e915cf5203f5c0b71e41c9e98067dd9c9070ec1bcd988a5053b9df54cd12",
+      "bytes": 1093
+    },
+    {
+      "path": "references.md",
+      "sha256": "2f5e2a65655c108f90ceb9e58b00d0cd90206228a424fe9f74b9071fe7112c0f",
+      "bytes": 173084
+    },
+    {
+      "path": "report.md",
+      "sha256": "fd0074eda2116dec0d0efe73caef7db42422aee04f95d7726ca9277b68439805",
+      "bytes": 2733
+    },
+    {
+      "path": "reviews/author-validation.json",
+      "sha256": "70396c87e14565f517484a97638f908cf1b950c8ec257944062f9a1890e09461",
+      "bytes": 1045
+    },
+    {
+      "path": "reviews/local-link-and-figure-check.json",
+      "sha256": "367f6fc7a35782600891e99f28c1e4853f3cf260c42a375bb685a17df8b9b2ef",
+      "bytes": 283
+    },
+    {
+      "path": "reviews/pre-freeze-author-response.json",
+      "sha256": "d7a40d6fad5be550658372b02740a4c1ec496c2e0bc282fed41f47da8a56f0d2",
+      "bytes": 2067
+    },
+    {
+      "path": "reviews/pre-freeze-author-response.md",
+      "sha256": "7a72ad4cf1be0e7a3b8dda69d78c3ca6719c504549d492e3b981407fad7f4d03",
+      "bytes": 1481
+    },
+    {
+      "path": "species-index.json",
+      "sha256": "27f144bd10325a155ddaf054632e75ee67bad03ab1ecd75a8b9f49fd7f8a7033",
+      "bytes": 110457
+    },
+    {
+      "path": "species-index.md",
+      "sha256": "b08d988a8ca86da9f1ab96efb1ba29049b844d382e431b096e352a0800ec663a",
+      "bytes": 33210
+    },
+    {
+      "path": "timeline-candidates.json",
+      "sha256": "3f89be0406dfc3652a60aed468eabfb53067c6274145db3d43dc056362a5e01c",
+      "bytes": 21506
+    },
+    {
+      "path": "timeline-candidates.md",
+      "sha256": "fd6b6d2a53c2fc3ee5173875492ba1624b6ec9ae3255727459c5f7292d4e06fd",
+      "bytes": 9162
+    },
+    {
+      "path": "verification.json",
+      "sha256": "70396c87e14565f517484a97638f908cf1b950c8ec257944062f9a1890e09461",
+      "bytes": 1045
+    }
+  ]
+}

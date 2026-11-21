@@ -1,0 +1,134 @@
+{
+  "review_id": "REV-B10-B15-20261122-NADZ-v03",
+  "reviewer_agent": "/root/b15_ch27",
+  "author_agent": "/root/b10_species",
+  "independence": "追加票の執筆者とは別のAIが、共有された原PDFと誌面画像を自分で読んだ。PDFの取得者と閲読者を区別する。人による査読ではない。",
+  "date": "2026-11-22",
+  "timezone": "Asia/Tokyo",
+  "edition_cutoff": "2026-11-20",
+  "reviewed_version": "drafts/v0.3-nadzikambia-addendum",
+  "reviewed_manifest_sha256": "01d61ad3058ece2ffdd55a41145fd391607abad951eeaf90c6407580afb06921",
+  "frozen_files_verified": 5,
+  "frozen_files_unchanged": true,
+  "verdict": "原表の不一致の原因を保留した限定的な追補として採用可能。提示された4主張と2置換段落に追加修正要求はない。",
+  "human_peer_review": false,
+  "scientific_acceptance_completed": false,
+  "all_originals_fully_verified": false,
+  "source": {
+    "id": "S-B10-021",
+    "doi": "10.3897/vz.76.e178403",
+    "published_at": "2026-04-21",
+    "publication_date_evidence": "取得原PDF p.207表紙のPublished 21 April 2026",
+    "url": "https://zenodo.org/records/19704774/files/VZ_article_178403.pdf?download=1",
+    "pdf_bytes": 17115252,
+    "pdf_sha256": "c2b6ab79f4e531c6e288cee39af20593621b08d15200f75fa1829bee68edb4d9",
+    "retrieved_by": "/root/b10_species",
+    "read_by": "/root/b15_ch27",
+    "read_scope": "印刷pp.211,215,224,225,227,228,246の7頁を誌面画像で確認。表紙p207は抽出本文で書誌・公表日を確認。",
+    "full_paper_read": false,
+    "raw_specimens_checked": false,
+    "original_files_saved_in_repo": false
+  },
+  "checks": [
+    {
+      "claim_id": "C-B10-089",
+      "locations": [
+        "p.211 Morphology",
+        "p.215 Table3"
+      ],
+      "mode": "原PDFから描画した誌面画像を独立に目視。",
+      "confirmed": "形態比較の46標本と、Table3の各群N=11,8,7,5,7,5、自己加算43を確認。",
+      "limits": "表と全検討標本の範囲が異なるのか、記載の誤りかは未確定。"
+    },
+    {
+      "claim_id": "C-B10-090",
+      "locations": [
+        "p.224 Holotype description",
+        "p.225 Table5"
+      ],
+      "mode": "誌面画像で本文値・表値・部位値を照合し、十進数で自己加算。",
+      "confirmed": "雄PEM R21165の頭胴70.3mmと尾88.1mm、本文全長158.1mm、表全長158.4mmを確認。加算は158.4mm。",
+      "limits": "計算一致は表値が正しい実測と証明するものではない。元標本を再測定していない。"
+    },
+    {
+      "claim_id": "C-B10-091",
+      "locations": [
+        "p.224 Paratypes",
+        "p.225 Table5"
+      ],
+      "mode": "誌面画像の標本番号・列数・性別を別々に読む。",
+      "confirmed": "本文は6標本とするが列挙5番号。本文R21667と表R21167の違い、表のR21166が本文列挙にない点を確認。表は雄1列・雌6列。",
+      "limits": "番号の似た標本を同一個体と自動認定しない。元標本・台帳・正式訂正未確認。"
+    },
+    {
+      "claim_id": "C-B10-092",
+      "locations": [
+        "pp.227–228 Natural History",
+        "p.224",
+        "p.225"
+      ],
+      "mode": "誌面画像の自然史欄と標本一覧を照合。",
+      "confirmed": "11月採集の雌で1標本を除いて成熟した体内卵7–10個、例外1標本の未成熟卵8個という著者の説明を確認。",
+      "limits": "標本一覧との対応は未解決。5雌の独立した産卵・孵化成績と断定せず、本文が保留している点を支持。"
+    }
+  ],
+  "appendix_check": {
+    "location": "p.246 Appendix1",
+    "confirmed": "新種のタイプ標本を除いた追加比較資料の一覧である。mlanjensisは12、baylissiは9標本と記載される。",
+    "limits": "この一覧だけでMethods46とTable3合計43の対応を解いたとはしない。"
+  },
+  "paragraph_coverage": [
+    {
+      "paragraph_id": "P-CH20-T0162-006",
+      "replaces_paragraph_id": "P-CH20-T0162-001",
+      "reviewed_text_sha256": "2b561989b283a20d843795e7a29b760661b1084eb656b81858c280062af8e945",
+      "body_characters_excluding_whitespace": 249,
+      "text_read": true,
+      "evidence_scope_supported": true,
+      "old_paragraph_exists": true,
+      "scope": "表・本文の差と分母の保留を読者に明示。原著の数値を種全体の確定値へ拡張しない。"
+    },
+    {
+      "paragraph_id": "P-CH20-T0162-007",
+      "replaces_paragraph_id": "P-CH20-T0162-003",
+      "reviewed_text_sha256": "0c61156c36c8c40241c3b78adeb5790693d3aff2d8e3e56714ecc90bc2f2315f",
+      "body_characters_excluding_whitespace": 221,
+      "text_read": true,
+      "evidence_scope_supported": true,
+      "old_paragraph_exists": true,
+      "scope": "表・本文の差と分母の保留を読者に明示。原著の数値を種全体の確定値へ拡張しない。"
+    }
+  ],
+  "paragraph_count": 2,
+  "body_characters_excluding_whitespace": 470,
+  "findings": [],
+  "integration_condition": "旧P-CH20-T0162-001/003を保護し、表示本文からは外して新006/007だけを採る。合計段落数を2増やす追加ではなく、2段落の置換として計上する。",
+  "independent_studies_added": 0,
+  "remaining_uncertainties": [
+    "Methods46とTable3合計43の差の原因。",
+    "原著本文158.1mmと表158.4mmのどちらが元標本の正しい実測か。",
+    "本文と表の雌標本番号の対応、および自然史欄の卵記録の厳密な分母。"
+  ],
+  "reviewed_files": [
+    {
+      "path": "drafts/v0.3-nadzikambia-addendum/records.json",
+      "sha256": "98a4285471749463742619b0db66e76bd19c45dcdcf02795e5472210e0076e37"
+    },
+    {
+      "path": "drafts/v0.3-nadzikambia-addendum/nadzikambia-image-check.json",
+      "sha256": "8181d9439c95df3eada6f71027a676112e199995f008976c1390482b59de9852"
+    },
+    {
+      "path": "drafts/v0.3-nadzikambia-addendum/nadzikambia-image-check.md",
+      "sha256": "f52c80fef2b5ea5c21875ad4bad77d02152f78222687809da402102503cab035"
+    },
+    {
+      "path": "drafts/v0.3-nadzikambia-addendum/CH20-replacements.md",
+      "sha256": "aa8d501a77747f6b42170592d6428b0c281f8db5bb5c7d355e31cb30f116011b"
+    },
+    {
+      "path": "drafts/v0.3-nadzikambia-addendum/replacement-paragraph-map.json",
+      "sha256": "f732362accdacf40e4d6fa417994604465fe7454929ca002fa7de5ecca23db27"
+    }
+  ]
+}
