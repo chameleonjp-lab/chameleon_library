@@ -1,0 +1,41 @@
+{
+  "scope": "著者が記した数からの算術のみ。新しい測定・統計再解析ではない。",
+  "rows": [
+    {
+      "source_id": "S-B05-015",
+      "location": "Results、Table 1",
+      "operands": [
+        15,
+        15
+      ],
+      "operation": "成功した発射回数 / 観察された発射回数",
+      "result": 1.0,
+      "unit": "割合",
+      "interpretation": "7個体の観察試行に限定。全追跡数は不明。"
+    },
+    {
+      "source_id": "S-B05-004",
+      "location": "p.3261 Table 1",
+      "operands": [
+        17,
+        19,
+        20
+      ],
+      "operation": "既存計算の3条件小計の和",
+      "result": 56,
+      "unit": "繰返し",
+      "interpretation": "同じ3個体での反復。原著の解析対象行・自由度は求めていない。"
+    }
+  ],
+  "unadopted": {
+    "source_id": "S-B05-002",
+    "temperature_celsius": 15,
+    "phase": "引戻し",
+    "quantity": "筋質量当たりのピーク出力",
+    "unit": "W/kg",
+    "early_edition_results": 34.4,
+    "early_edition_table2_mean": 69,
+    "early_edition_table2_sem": 12,
+    "adopted_value": null
+  }
+}
