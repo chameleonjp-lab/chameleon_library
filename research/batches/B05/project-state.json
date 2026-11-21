@@ -1,0 +1,75 @@
+{
+  "project": "odoleon",
+  "project_display_name": "カメレオンライブラリー",
+  "repository": "https://github.com/chameleonjp-lab/chameleon_library",
+  "batch": "B05",
+  "version": "0.2-reviewed",
+  "research_date": "2026-11-21",
+  "timezone": "Asia/Tokyo",
+  "edition_cutoff": "2026-11-20",
+  "plan_version": "1.0",
+  "is_complete": false,
+  "base_commit": "78bf621eb552798218d3da98fbc38748a27f6f5a",
+  "work_branch": "research/B05-feeding-20261121",
+  "deliverable_stage": "修正後のAI独立検証済み・Draft PR提出版",
+  "classification": {
+    "source": "B00取得版",
+    "accepted_species": 241,
+    "genera": 12,
+    "changed": false
+  },
+  "counts": {
+    "questions": 5,
+    "sources": 14,
+    "claims": 34,
+    "searches": 29,
+    "unresolved": 14,
+    "figures": 4
+  },
+  "question_statuses": {
+    "Q10-01": "限定的回答",
+    "Q10-02": "限定的回答",
+    "Q10-03": "限定的回答",
+    "Q10-04": "限定的回答",
+    "Q10-05": "限定的回答"
+  },
+  "next_ids": {
+    "S": "S-B05-015",
+    "C": "C-B05-035",
+    "L": "L-B05-030",
+    "U": "U-B05-015",
+    "F": "F-B05-005"
+  },
+  "publication": {
+    "state": "Draft PRとして提出・未マージ（観測時点）",
+    "draft": true,
+    "merged": false,
+    "pr_number": 9,
+    "pr_url": "https://github.com/chameleonjp-lab/chameleon_library/pull/9",
+    "first_submitted_head": "9852b865dc98dbd7bce8dbe16ea7b21edc66eae6",
+    "checked_on": "2026-11-21",
+    "current_state_source": "GitHubのPR画面。将来の状態は再取得する。"
+  },
+  "limitations": [
+    "全5問は限定的回答。書籍本文ではない。",
+    "通常Web調査を利用。Deep Research実行なし。",
+    "未読本文・補足と元データを原著確認済みとはしない。",
+    "AIによる検証は人間の学術査読ではない。"
+  ],
+  "review": {
+    "type": "AIによる独立確認",
+    "human_peer_review": false,
+    "claims_checked": 34,
+    "issues_found": 3,
+    "issues_fixed_and_rechecked": 3,
+    "scientific_unresolved_closed": 0,
+    "report": "reviews/independent-review.md"
+  },
+  "initial_history": {
+    "local_commit": "e05fcd6723d1c2c6a837eaa30865fbacbb35e242",
+    "github_commit": "0025e248fe936e35269019ed968e1040f2c4f386",
+    "tree_sha": "2959a83520aef2c8f4f8c406f3ca21f42b23e750",
+    "same_tree_verified": true
+  },
+  "integration_main": "47e94326bb0717c80f3c41b2845c5d215762899b"
+}
