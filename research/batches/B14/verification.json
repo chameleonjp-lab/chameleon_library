@@ -1,0 +1,171 @@
+{
+  "date_checked": "2026-11-21T17:28:49.522294+00:00",
+  "stage": "全34重要主張の独立AIレビュー・3指摘の修正後再確認済み",
+  "status": "pass_with_limits",
+  "commands": [
+    "python scripts/validate_research.py",
+    "python research/batches/B14/data/verify_b14.py"
+  ],
+  "repository_validator": {
+    "status": "pass_with_limits",
+    "summary": {
+      "errors": 0,
+      "warnings": 79,
+      "information": 5,
+      "json_files": 755,
+      "outline_questions": 150,
+      "record_definitions": 2130,
+      "taxon_index_records": 241,
+      "reference_occurrences": 12934,
+      "archive_reference_occurrences": 92,
+      "relative_links": 1258
+    },
+    "B14_issues": []
+  },
+  "meaningful_reference_checks": {
+    "status": "pass_with_limits",
+    "checks": [
+      {
+        "check": "現行の記録番号が一意",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "check": "正式5問と文言が正本に一致",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "check": "本文にも正式5問を維持",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "check": "Qの根拠と未解決が存在",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "check": "全Cが重要で根拠・問い・位置・範囲を持つ",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "check": "各Cの対象数とSの対象数が一致",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "check": "SにURL・閲覧範囲・不足・条件・締切を明記",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "check": "保留2資料のアクセス範囲を維持",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "check": "歴史資料と再同定化石に現生種番号を割り当てない",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "check": "固定分類241種12属を保持",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "check": "現代の種の名称接続が固定台帳と一致",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "check": "自作の足し算が一致",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "check": "個体と試行と解析単位を混ぜない",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "check": "視神経の不明な分母を確定しない",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "check": "共有Bu154と追加2点を区別",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "check": "訂正と広報を新しい独立研究へ数えない",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "check": "読み始めた既存入力のSHA256が不変",
+        "passed": true,
+        "detail": []
+      },
+      {
+        "check": "B11の採用版と現行レコードの実在・hashを照合",
+        "passed": true,
+        "detail": []
+      },
+      {
+        "check": "出典の版固定キーが実在",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "check": "引継ぎの件数が現行台帳と一致",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "check": "次番号が現行最大値の次",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "check": "原著PDF・原文XML・第三者画像・元データを複製しない",
+        "passed": true,
+        "detail": []
+      },
+      {
+        "check": "固定初稿の全SHA256が一致",
+        "passed": true,
+        "detail": {
+          "files": 27,
+          "mismatches": []
+        }
+      },
+      {
+        "check": "受領した独立レビューを作成者が変更していない",
+        "passed": true,
+        "detail": []
+      }
+    ],
+    "counts": {
+      "S": 17,
+      "C": 34,
+      "Q": 5,
+      "L": 23,
+      "U": 14,
+      "M": 7,
+      "H": 15,
+      "F": 3
+    },
+    "errors": 0,
+    "pending": 0,
+    "scientific_validation": false,
+    "limit": "参照・範囲・分母・入力・保存状態の検査。史料解釈や科学的結論の正しさ、調査完了を証明するものではない。"
+  },
+  "review_status": "root担当が全34重要主張を確認。低2・中1の3指摘を修正し、rootが3件すべての解消を再確認。人間の査読ではない。",
+  "initial_manifest_sha256": "ffbaa736c8a5662401080f0089800065fe03f9ea423d9a2d04868702d9efd26b",
+  "scientific_complete": false,
+  "note": "この現行検証記録は工程に合わせて更新する。固定初稿内の記録は変更しない。"
+}

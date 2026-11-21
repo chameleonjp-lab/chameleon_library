@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-22",
+  "author": "/root/b07_research",
+  "reason": "rootの再確認と指示を受け、再確認待ち表示を解消済みへ更新。独立レビュー本体は変更しない。",
+  "scientific_claim_content_changed": false,
+  "metadata_updates": [
+    "claims.json independent_reviewのみ",
+    "project-state.json 工程",
+    "evidence.md 工程表示",
+    "08-handoff.md 工程表示",
+    "verification.json/09-verification.md 検査と工程",
+    "data/review-integrity.json 再確認記録2件のhash追加"
+  ],
+  "claims_sha256_after_metadata_update": "3f2661585806f1bd6bed1a79d2c967417f4caadc56c7fa7925cc7a03b2405c12",
+  "claim_hash_note": "independent-recheck.jsonのcurrent_hashesは工程更新前の全ファイルhash。再確認後に変更したのはindependent_review欄のみ。",
+  "unresolved_count": 14,
+  "scientific_complete": false
+}

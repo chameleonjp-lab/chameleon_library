@@ -1,0 +1,506 @@
+[
+  {
+    "id": "L-B14-001",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "ローカル正本・台帳の閲覧",
+    "query": "正本00–04、B11入力、B01〜B08原著リスト、B13受容史",
+    "q_ids": [
+      "Q25-01",
+      "Q25-02",
+      "Q25-03",
+      "Q25-04",
+      "Q25-05"
+    ],
+    "sources": [],
+    "urls": [],
+    "scope": "CH25の正式5問、開始条件、証拠書式、既存未解決と再利用を確認。",
+    "result": "正式Qを変更せず、研究史の問いを科学各章の結論と区別した。",
+    "limitations": "明記した範囲だけを確認。検索への不出現を不存在の証明にしない。"
+  },
+  {
+    "id": "L-B14-002",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "Web原文・公開TEIの再読",
+    "query": "Pliny VIII alimento; Browne III.xxi own observation; Aristotle II.11",
+    "q_ids": [
+      "Q25-01",
+      "Q25-02"
+    ],
+    "sources": [
+      "S-B14-001",
+      "S-B14-002",
+      "S-B14-003"
+    ],
+    "urls": [
+      "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/8*.html",
+      "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0086.tlg014.1st1K-grc1:2/",
+      "https://penelope.uchicago.edu/pseudodoxia/pseudo321.html"
+    ],
+    "scope": "ラテン語§122、Browne冒頭と反論、1837年版ギリシア語II.11全節。",
+    "result": "空気説の明示、原典への名指し参照、本人の観察がないという留保を別々に記録。",
+    "limitations": "明記した範囲だけを確認。検索への不出現を不存在の証明にしない。"
+  },
+  {
+    "id": "L-B14-003",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "原刊PDFの文字検索と画像閲覧",
+    "query": "Perrault1669 langue mouches; nerfs Optiques",
+    "q_ids": [
+      "Q25-02",
+      "Q25-03"
+    ],
+    "sources": [
+      "S-B14-004"
+    ],
+    "urls": [
+      "https://archive.org/details/BIUSante_05291"
+    ],
+    "scope": "既存合法公開PDFを用い、印刷pp.28,33–34を画像で読む。p.5/21はB11既確認画像へ接続。",
+    "result": "捕食と胃腸、視神経合流、同一個体の死後解剖を区別。",
+    "limitations": "明記した範囲だけを確認。検索への不出現を不存在の証明にしない。"
+  },
+  {
+    "id": "L-B14-004",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "Web検索・研究機関の原文電子化",
+    "query": "site.newtonproject.ox.ac.uk Chameleon Opticks; 1704 Query15",
+    "q_ids": [
+      "Q25-01",
+      "Q25-02"
+    ],
+    "sources": [
+      "S-B14-005"
+    ],
+    "urls": [
+      "https://newtonproject.ox.ac.uk/view/texts/diplomatic/NATP00039"
+    ],
+    "scope": "1718年版検索結果を足掛かりに、1704年版NATP00039のdiplomaticとnormalizedを確認。",
+    "result": "1704 pp.136–137の留保を採録。観察したという報告に読み替えない。",
+    "limitations": "明記した範囲だけを確認。検索への不出現を不存在の証明にしない。"
+  },
+  {
+    "id": "L-B14-005",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "機関目録・デジタル原刊への接続",
+    "query": "Belon Observations 1553 chameleon",
+    "q_ids": [
+      "Q25-01",
+      "Q25-02"
+    ],
+    "sources": [
+      "S-B14-016"
+    ],
+    "urls": [
+      "https://catalogue.bnf.fr/ark:/12148/cb300816289"
+    ],
+    "scope": "BnF cb300816289、Gallica原刊リンク。",
+    "result": "1553年書誌は確認。Gallicaは403で本文を読めず、候補を保留。",
+    "limitations": "本文未閲覧。別版1554の図や二次記事を1553の給餌報告の証拠にしない。"
+  },
+  {
+    "id": "L-B14-006",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "原著PDF・方法画像閲覧",
+    "query": "de Groot van Leeuwen 2004 10.1098/rspb.2003.2637",
+    "q_ids": [
+      "Q25-03"
+    ],
+    "sources": [
+      "S-B14-006"
+    ],
+    "urls": [
+      "https://umdberg.pbworks.com/f/deGroot2004.pdf",
+      "https://doi.org/10.1098/rspb.2003.2637"
+    ],
+    "scope": "公開原著再録PDFを取得しMethods p.764を画像で確認、関連本文を読む。",
+    "result": "解剖5、映像1+1、同じmelleriのX線を確認。独立研究数は増えない。",
+    "limitations": "明記した範囲だけを確認。検索への不出現を不存在の証明にしない。"
+  },
+  {
+    "id": "L-B14-007",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "公開原著XMLの関連節再読",
+    "query": "Teyssier2015 Methods osmotic pressure TEM",
+    "q_ids": [
+      "Q25-03"
+    ],
+    "sources": [
+      "S-B14-007"
+    ],
+    "urls": [
+      "https://www.nature.com/articles/ncomms7368"
+    ],
+    "scope": "ResultsとMethods、刊行履歴。",
+    "result": "13は組織/TEM群。摘出皮膚の操作・光学モデルを生体での全機構確定と分けた。",
+    "limitations": "明記した範囲だけを確認。検索への不出現を不存在の証明にしない。"
+  },
+  {
+    "id": "L-B14-008",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "Web検索・公開本文・失敗経路の記録",
+    "query": "Tolley Townsend Vences 2013 20130184 pdf",
+    "q_ids": [
+      "Q25-03"
+    ],
+    "sources": [
+      "S-B14-008"
+    ],
+    "urls": [
+      "https://www.researchgate.net/publication/236088052_Large_scale_phylogeny_of_chameleons_suggests_African_origins_and_rapid_Eocene_radiation",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3619509/",
+      "https://www.mvences.de/pdf_request.php?pdf=A268"
+    ],
+    "scope": "PMCは確認画面、EuropePMC XMLはタイムアウト/500。著者サイトはPublication Mailerのため送信せず、ResearchGate著者公開本文を読む。",
+    "result": "§2、§2(a)、§3(a,b)冒頭で174/25、6/13、8較正点とモデル条件を確認。",
+    "limitations": "明記した範囲だけを確認。検索への不出現を不存在の証明にしない。"
+  },
+  {
+    "id": "L-B14-009",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "Web検索経由の原著本文閲覧",
+    "query": "PMC4783129 Bu154 chameleon; 1501080 pdf",
+    "q_ids": [
+      "Q25-03",
+      "Q25-05"
+    ],
+    "sources": [
+      "S-B14-009"
+    ],
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4783129/"
+    ],
+    "scope": "PMC直接表示は確認画面だが検索結果に原著のResults、図説明、Discussion、標本管理本文が返る。",
+    "result": "12点のうちBu154 1点という当時の判断を記録し、現行同定に採用しない。",
+    "limitations": "検索サービスが返す原著本文の範囲を利用。全PDF・全補足を読了したとはしない。"
+  },
+  {
+    "id": "L-B14-010",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "Web検索・機関公開受理稿閲覧",
+    "query": "Enigmatic amphibians in mid-Cretaceous amber abb6005 pdf",
+    "q_ids": [
+      "Q25-03",
+      "Q25-05"
+    ],
+    "sources": [
+      "S-B14-010"
+    ],
+    "urls": [
+      "https://discovery.ucl.ac.uk/id/eprint/10114312/",
+      "https://discovery.ucl.ac.uk/id/eprint/10114312/1/2020%20Enigmatic%20amphibians%20in%20Mid-Cretaceous%20amber%20were%20chameleon-like%20and%20had%20ballistic%20feeding.pdf",
+      "https://pubmed.ncbi.nlm.nih.gov/33154135/"
+    ],
+    "scope": "UCL書誌、PubMed、Bristol書誌。UCLローカル取得403、Web本文抽出は成功。",
+    "result": "受理稿pp.3–7で3標本とBu154共有、再同定と機能推定を確認。",
+    "limitations": "明記した範囲だけを確認。検索への不出現を不存在の証明にしない。"
+  },
+  {
+    "id": "L-B14-011",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "原著の公開補足を閲覧",
+    "query": "Daza2020 S1.1 Provenance S1.2 CT S1.3 matrices",
+    "q_ids": [
+      "Q25-03",
+      "Q25-04"
+    ],
+    "sources": [
+      "S-B14-010"
+    ],
+    "urls": [
+      "https://discovery.ucl.ac.uk/id/eprint/10114312/"
+    ],
+    "scope": "公開受理稿に続く補足S1.1–1.3を読む。",
+    "result": "採掘・研磨者の記述、標本由来の著者申告、CTと行列を区別。法的・取引文書の独立確認はしていない。",
+    "limitations": "明記した範囲だけを確認。検索への不出現を不存在の証明にしない。"
+  },
+  {
+    "id": "L-B14-012",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "原著本文の関連節閲覧",
+    "query": "Brookesia nana Holotype Acknowledgements Author contributions",
+    "q_ids": [
+      "Q25-04"
+    ],
+    "sources": [
+      "S-B14-011"
+    ],
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7844282/"
+    ],
+    "scope": "公開PMCの標本記載、表1、Methods、謝辞、著者貢献。",
+    "result": "採集日2日と公表年、6採集者と4著者の野外担当、無記名の支援者を区別。",
+    "limitations": "明記した範囲だけを確認。検索への不出現を不存在の証明にしない。"
+  },
+  {
+    "id": "L-B14-013",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "原著公開XMLの閲覧",
+    "query": "Collins2025 optic nerve Results Methods museum",
+    "q_ids": [
+      "Q25-03",
+      "Q25-04",
+      "Q25-05"
+    ],
+    "sources": [
+      "S-B14-012"
+    ],
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12603110/",
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12603110/fullTextXML"
+    ],
+    "scope": "PMC表示は成功/確認画面が混在。EuropePMC XMLを取得し関連節を読む。",
+    "result": "3種各1成体、胚の段階、31/34の差、機能の提案、標本貸出しと撮影協力を確認。",
+    "limitations": "明記した範囲だけを確認。検索への不出現を不存在の証明にしない。"
+  },
+  {
+    "id": "L-B14-014",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "正式訂正の公開XML閲覧",
+    "query": "s41598-026-37237-z correction Figure4",
+    "q_ids": [
+      "Q25-05"
+    ],
+    "sources": [
+      "S-B14-013"
+    ],
+    "urls": [
+      "https://doi.org/10.1038/s41598-026-37237-z",
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12848111/fullTextXML"
+    ],
+    "scope": "訂正本文全体、図説明、刊行日。",
+    "result": "HTML図4の表示、PDF影響なしという訂正範囲を確認。",
+    "limitations": "明記した範囲だけを確認。検索への不出現を不存在の証明にしない。"
+  },
+  {
+    "id": "L-B14-015",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "当事者機関ページの直接閲覧",
+    "query": "Florida Museum worlds oldest chameleon",
+    "q_ids": [
+      "Q25-05"
+    ],
+    "sources": [
+      "S-B14-014"
+    ],
+    "urls": [
+      "https://www.floridamuseum.ufl.edu/science/worlds-oldest-chameleon/"
+    ],
+    "scope": "冒頭訂正注、古い本文、後続記事リンク、末尾更新日。",
+    "result": "未訂正ではなく、訂正注と旧文が併存する例として記録。",
+    "limitations": "明記した範囲だけを確認。検索への不出現を不存在の証明にしない。"
+  },
+  {
+    "id": "L-B14-016",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "当事者機関ページの直接閲覧",
+    "query": "Florida Museum earliest rapid-fire tongue amphibians",
+    "q_ids": [
+      "Q25-05"
+    ],
+    "sources": [
+      "S-B14-015"
+    ],
+    "urls": [
+      "https://www.floridamuseum.ufl.edu/science/earliest-rapid-fire-tongue-found-in-amphibians/"
+    ],
+    "scope": "A fortunate mistake節、2016年へのリンク、原著・標本所在の案内。",
+    "result": "後続研究を一般向けに説明する経路を確認。私信の中身を直接確認したとはしない。",
+    "limitations": "明記した範囲だけを確認。検索への不出現を不存在の証明にしない。"
+  },
+  {
+    "id": "L-B14-017",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "公開HTMLの日時タグ照合",
+    "query": "article:published_time article:modified_time",
+    "q_ids": [
+      "Q25-05"
+    ],
+    "sources": [
+      "S-B14-014",
+      "S-B14-015"
+    ],
+    "urls": [
+      "https://www.floridamuseum.ufl.edu/science/worlds-oldest-chameleon/",
+      "https://www.floridamuseum.ufl.edu/science/earliest-rapid-fire-tongue-found-in-amphibians/"
+    ],
+    "scope": "2ページの公開日・更新日をHTMLタグと表示へ照合。",
+    "result": "2016-03-08記事の更新は2020-11-05。後続記事は2020-11-05公開。個別の文の編集時刻は不明。",
+    "limitations": "明記した範囲だけを確認。検索への不出現を不存在の証明にしない。"
+  },
+  {
+    "id": "L-B14-018",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "出版社検索結果・PubMed閲覧",
+    "query": "Convergently evolved linear actuators in ballistic tongues",
+    "q_ids": [
+      "Q25-03",
+      "Q25-05"
+    ],
+    "sources": [
+      "S-B14-017"
+    ],
+    "urls": [
+      "https://doi.org/10.1016/j.cub.2025.07.085"
+    ],
+    "scope": "出版社直接open403。検索経由Summary、Introduction、section snippets、PubMed書誌。",
+    "result": "後続モデルの存在を確認し、全方法と個体対応は保留。数値をB14の検証済み結果にしない。",
+    "limitations": "明記した範囲だけを確認。検索への不出現を不存在の証明にしない。"
+  },
+  {
+    "id": "L-B14-019",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "ローカル既存台帳の照合",
+    "query": "B00〜B08 DOIとstudy_groupの重複",
+    "q_ids": [
+      "Q25-03",
+      "Q25-05"
+    ],
+    "sources": [
+      "S-B14-006",
+      "S-B14-007",
+      "S-B14-008",
+      "S-B14-009",
+      "S-B14-010",
+      "S-B14-011",
+      "S-B14-012",
+      "S-B14-013",
+      "S-B14-017"
+    ],
+    "urls": [
+      "https://doi.org/10.1098/rspb.2003.2637",
+      "https://www.nature.com/articles/ncomms7368",
+      "https://doi.org/10.1098/rspb.2013.0184",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4783129/",
+      "https://discovery.ucl.ac.uk/id/eprint/10114312/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7844282/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12603110/",
+      "https://doi.org/10.1038/s41598-026-37237-z",
+      "https://doi.org/10.1016/j.cub.2025.07.085"
+    ],
+    "scope": "現行台帳・B01保護原台帳の同じ原著を対応。",
+    "result": "再読・補足・訂正・広報を独立研究として加算しない。既存未解決は変更しない。",
+    "limitations": "明記した範囲だけを確認。検索への不出現を不存在の証明にしない。"
+  },
+  {
+    "id": "L-B14-020",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "Git入力の確認",
+    "query": "origin/main update; B11 proposed commit; B13 merge",
+    "q_ids": [
+      "Q25-01",
+      "Q25-02",
+      "Q25-03",
+      "Q25-04",
+      "Q25-05"
+    ],
+    "sources": [],
+    "urls": [],
+    "scope": "最新origin/main 8bf19d6…へB14をrebase。B07/B09/B13等がmainに含まれ、B11は固定commitの提案入力と確認。",
+    "result": "現行mainの入力と未マージB11の入力を明記し、B11台帳自体は複製しない。",
+    "limitations": "明記した範囲だけを確認。検索への不出現を不存在の証明にしない。"
+  },
+  {
+    "id": "L-B14-021",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "所蔵書誌・現代原著・訂正文の照合",
+    "query": "Perrault Claude Charles Historical perspectives Fig5E",
+    "q_ids": [
+      "Q25-05"
+    ],
+    "sources": [
+      "S-B14-004",
+      "S-B14-012",
+      "S-B14-013"
+    ],
+    "urls": [
+      "https://archive.org/details/BIUSante_05291",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12603110/",
+      "https://doi.org/10.1038/s41598-026-37237-z"
+    ],
+    "scope": "B11で取得したBIU Santé由来書誌とCollins公開XML、訂正通知を照合。",
+    "result": "著者名の表記差をC034/U014へ残し、現代論文の歴史節も原資料で確かめる。",
+    "limitations": "明記した範囲だけを確認。検索への不出現を不存在の証明にしない。"
+  },
+  {
+    "id": "L-B14-022",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "出版社原著の検索経由追加閲覧",
+    "query": "s41598-025-20357-3 Received Accepted Dissection",
+    "q_ids": [
+      "Q25-03"
+    ],
+    "sources": [
+      "S-B14-012"
+    ],
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12603110/"
+    ],
+    "scope": "出版者本文索引のDissection、Embryo collection and processing、刊行履歴。",
+    "result": "解剖1標本を追加記録し、CT個体との同一性不明を残した。投稿/受理/公開日を確認。",
+    "limitations": "明記した範囲だけを確認。検索への不出現を不存在の証明にしない。"
+  },
+  {
+    "id": "L-B14-023",
+    "date": "2026-11-22",
+    "timezone": "Asia/Tokyo",
+    "utc_date": "2026-11-21",
+    "method": "最新mainへの追随・入力状態の照合",
+    "query": "origin/main 9f92f2a; PR29 B11 merged",
+    "q_ids": [
+      "Q25-01",
+      "Q25-02",
+      "Q25-03",
+      "Q25-04",
+      "Q25-05"
+    ],
+    "sources": [],
+    "urls": [],
+    "scope": "作業中にB11もマージされたため、初稿固定前にrebaseし、通常の既存ID参照に接続。",
+    "result": "開始時の提案状態は検索記録に残し、現行の案内はマージ済みに更新。台帳の複製はしない。",
+    "limitations": "明記した範囲だけを確認。検索への不出現を不存在の証明にしない。"
+  }
+]

@@ -1,0 +1,145 @@
+{
+  "batch": "B14",
+  "version": "v0.1-initial",
+  "frozen_at_utc": "2026-11-21T17:14:02.390082+00:00",
+  "base_commit": "9f92f2a04164e15e2e5f9cf560a61f847c736db0",
+  "file_count": 27,
+  "files": [
+    {
+      "path": "02-sources.md",
+      "bytes": 26550,
+      "sha256": "dff5fa291806986655314d606331faa68aad4d62127f66bba76c8a714857ebcc"
+    },
+    {
+      "path": "03-comparisons.md",
+      "bytes": 11291,
+      "sha256": "0c47768c2d3623547b1cdfad9e1ef88c59a90d1fb16173e4fea6d34f1448c1d6"
+    },
+    {
+      "path": "04-timeline.md",
+      "bytes": 3465,
+      "sha256": "bf018bf20980c3ee135fb0da775da6bba782b335f7ff478bc41c73b8a7c80136"
+    },
+    {
+      "path": "05-unresolved.md",
+      "bytes": 6361,
+      "sha256": "c8a1b448fd546c67ac313065db4fb3b33f50e1079e8bb8461ffc1be13c8fbf11"
+    },
+    {
+      "path": "07-input-audit.md",
+      "bytes": 5187,
+      "sha256": "c1f9bc2485250665b857b7193bdc4f876eefaed38aea67d94bad7b5f9241cb51"
+    },
+    {
+      "path": "08-handoff.md",
+      "bytes": 2907,
+      "sha256": "bca8a54cc75450e3a825ec63e26e5f99e156a66b7e979127799b811a9098eb62"
+    },
+    {
+      "path": "09-verification.md",
+      "bytes": 1452,
+      "sha256": "f5f81ff61ae1a795ef407c5de411a8715a7d7da249fb57815a4adc402fab7580"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2162,
+      "sha256": "0e972b6417c702b589cf1e4932ee4cebe5ae0e9885fb3be1b5e97224c557bafb"
+    },
+    {
+      "path": "claims.json",
+      "bytes": 52986,
+      "sha256": "10f388b524acb6188d7db24ad730eeb77f1f015863d4153fa5f88d3ec5177375"
+    },
+    {
+      "path": "data/counterchecks.json",
+      "bytes": 3014,
+      "sha256": "75b740253c114e44c502d8a1ceaaf57c94bfa9eb8d310388fc6f2a647369ded0"
+    },
+    {
+      "path": "data/cross-batch-inputs.json",
+      "bytes": 8311,
+      "sha256": "ea88dd70d3368a9fa6c5c395626e8d4b90298225b553a30aa137e0398700c3e9"
+    },
+    {
+      "path": "data/input-audit.json",
+      "bytes": 14209,
+      "sha256": "6b5de3e10698f283da0c8ee3aa12bfab890df007ead86778a66b6a5dcc323259"
+    },
+    {
+      "path": "data/sample-checks.json",
+      "bytes": 1171,
+      "sha256": "566972c91c12c3f6a6dd320ca681aa695387673f1231f0c7efb026751c626067"
+    },
+    {
+      "path": "data/shared-study-map.json",
+      "bytes": 4703,
+      "sha256": "c4f561e8806d48bdbb1635e76a55f4e6833d32c7547bdfa34eac2aaf4c235082"
+    },
+    {
+      "path": "data/verify_b14.py",
+      "bytes": 7500,
+      "sha256": "2cd8aadd130a7cbb655461054f659700e4d187437de47d0f9d0a68499aaa047d"
+    },
+    {
+      "path": "evidence.md",
+      "bytes": 34755,
+      "sha256": "6da68aa951ea4b0fd97187eb99f9caf14a0638728d1ab7a10a41081990b8301d"
+    },
+    {
+      "path": "figure-designs.json",
+      "bytes": 2227,
+      "sha256": "3b46b912633c024843b1f129161bda571df402558ec104528c2e14b421e44984"
+    },
+    {
+      "path": "history-records.json",
+      "bytes": 10020,
+      "sha256": "272115638c24ec2c26f8daff653d522acae9b67421422d01392887e1c1cf9f3c"
+    },
+    {
+      "path": "project-state.json",
+      "bytes": 1014,
+      "sha256": "2c997444ef86a11378853cf69db50a3a28cbb7ed9ec81fbd45515f7442e77657"
+    },
+    {
+      "path": "questions.json",
+      "bytes": 5536,
+      "sha256": "c92db196d4ae09c838493d14f531634250ebd6e32bf6205639bbd0df92cd2984"
+    },
+    {
+      "path": "report.md",
+      "bytes": 18746,
+      "sha256": "593fe2fb6b000d7e9f54a7ec4bba3a24e0bfdb0cf1879a5008b3911c5d9c15e6"
+    },
+    {
+      "path": "reviews/review-request.md",
+      "bytes": 2555,
+      "sha256": "7e25759c559c5a71c4f44130849a55f1dfd92ca8e406d672626f061067893002"
+    },
+    {
+      "path": "search-log.json",
+      "bytes": 18674,
+      "sha256": "e7f5e29ca15fad1571cbc44a448636263c42e6abbc778bd364f8b8e758df7f45"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 38501,
+      "sha256": "da2d3681c6a1361cfa7c22c3faa12659b236b84d1ce30e61158b2c82cc9f47e4"
+    },
+    {
+      "path": "study-comparisons.json",
+      "bytes": 14761,
+      "sha256": "87a5d0483adf824b43cbc29c5f64a4aae1ccfa2d748edb75dbfd527f2251b531"
+    },
+    {
+      "path": "unresolved.json",
+      "bytes": 7997,
+      "sha256": "1accc104ce0249d51178868203dd8ee6d86367a005aeebb6ad4c79827fe4d696"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 4462,
+      "sha256": "d6fde2098421750303195325e10d1fcb73524d9ae13b9a5def2c13e8b95cdece"
+    }
+  ],
+  "policy": "固定初稿は以後変更しない。修正は現行稿と作成者応答へ記録。独立レビューは作成者とは別のAIが行い、人間の査読とは呼ばない。"
+}
