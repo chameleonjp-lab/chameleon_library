@@ -1,0 +1,217 @@
+{
+  "review_id": "B19-INTEGRATION-INDEPENDENT-B14-20261122",
+  "reviewer": "/root/research_b14",
+  "author": "/root",
+  "date_jst": "2026-11-22T03:12:54.895463+09:00",
+  "reviewed_version": "0.3-parallel-integration",
+  "base_main": "302260adbc433c4a853d3c30e30006c76fc6095c",
+  "independence_scope": "rootが作成したB19の取り込み・書誌・索引・章間照合を、統合実装を使わない別担当の計数とローカル読解で確認した。担当者は入力元B14の著者でありB18追補の既存レビュアーでもあるため、それら原科学稿の新たな独立評価とはしない。",
+  "scope": "追加4章94段落を全件読解し、元稿の文字列、段落から主張91IDへの170リンク、資料50件、確認箇所・留保、索引候補30語130リンク、6章間比較を照合。主張の内容・条件と本文の意味を、取得範囲付きの既存記録と比較した。",
+  "not_claimed": [
+    "原著50件の新規再読",
+    "科学的全面受入",
+    "人間の学術査読",
+    "30章完成",
+    "入力元B14原稿をその著者自身が独立検証したという扱い"
+  ],
+  "new_primary_source_reads": 0,
+  "scientific_acceptance": false,
+  "whole_chapter_acceptance": false,
+  "quantitative_coverage": {
+    "new_characters": 19460,
+    "new_paragraphs": 94,
+    "main_characters": 11246,
+    "main_paragraphs": 56,
+    "combined_characters": 30706,
+    "combined_paragraphs": 150,
+    "distinct_claim_ids": 91,
+    "paragraph_claim_links": 170,
+    "bibliography_entries": 50,
+    "index_candidates": 30,
+    "index_paragraph_links": 130,
+    "cross_chapter_comparisons": 6
+  },
+  "chapter_counts": {
+    "CH20": {
+      "paragraphs": 30,
+      "characters": 5768,
+      "new_in_this_execution": true
+    },
+    "CH25": {
+      "paragraphs": 28,
+      "characters": 5909,
+      "new_in_this_execution": true
+    },
+    "CH26": {
+      "paragraphs": 28,
+      "characters": 6318,
+      "new_in_this_execution": true
+    },
+    "CH30": {
+      "paragraphs": 8,
+      "characters": 1465,
+      "new_in_this_execution": true
+    },
+    "CH07": {
+      "paragraphs": 15,
+      "characters": 3084,
+      "new_in_this_execution": false
+    },
+    "CH08": {
+      "paragraphs": 15,
+      "characters": 2812,
+      "new_in_this_execution": false
+    },
+    "CH09": {
+      "paragraphs": 13,
+      "characters": 2958,
+      "new_in_this_execution": false
+    },
+    "CH10": {
+      "paragraphs": 13,
+      "characters": 2392,
+      "new_in_this_execution": false
+    }
+  },
+  "source_review_inheritance": {
+    "entry": "reviews/parallel-integration-author-record.json",
+    "file_count": 8,
+    "hashes_verified": true,
+    "scope": "重要主張の取得範囲レビュー・修正後再確認を継承。移設前のB14/B15旧IDは移行対応表と出自で解決。"
+  },
+  "frozen_drafts": [
+    {
+      "directory": "drafts/v0.1-initial",
+      "files": 16,
+      "manifest_sha256": "bba12e68eb0f8333cd64a602d101d7eeb445ab455f6603658daa5efac388c4e1"
+    },
+    {
+      "directory": "drafts/pre-collision-current",
+      "files": 16,
+      "manifest_sha256": "8bf120ff157b94162c901cb4cf4c7174928b0336ebb3ea54bda8cccbdfdd9869"
+    }
+  ],
+  "input_files_checked": 17,
+  "original_to_current_body_changes": {
+    "initial_v01_to_current": [
+      "P-CH20-T0001-004",
+      "P-CH20-T0001-005",
+      "P26-09"
+    ],
+    "pre_collision_to_current": [],
+    "source_status_only_updates_do_not_change_body": true
+  },
+  "cutoff_check": {
+    "cutoff": "2026-11-20",
+    "excluded_claims": [
+      "C-B14-060",
+      "C-B14-061"
+    ],
+    "excluded_paragraph": "P-CH25-026",
+    "source": "research/batches/B14/followups/2026-11-22-history-book/records.json",
+    "result": "2主張と1段落は現行本文・索引・採用段落表から除外。古い公表研究自体と2026-11-22現在のウェブ表示観測を分離。"
+  },
+  "cross_chapter_semantic_checks": [
+    {
+      "comparison_id": "M-B19-001",
+      "paragraphs": [
+        "P-CH20-T0040-001",
+        "P-CH20-T0040-003",
+        "P-CH25-021"
+      ],
+      "result": "2021年記載の雌雄各1標本、2024年調査・2026年公表の7個体、2012年採集と2021年刊行、97雄52種の比較群をそれぞれ分離。",
+      "status": "対応範囲で整合"
+    },
+    {
+      "comparison_id": "M-B19-002",
+      "paragraphs": [
+        "P-CH20-T0120-002",
+        "P-CH20-T0120-003",
+        "P-CH20-T0120-004",
+        "P26-27"
+      ],
+      "result": "囲い40個体、逃走雄2雌2、卵詰まり死亡雌3の打切り、野外と飼育を含む16か月を一致して限定。",
+      "status": "対応範囲で整合"
+    },
+    {
+      "comparison_id": "M-B19-003",
+      "paragraphs": [
+        "CH10-P002",
+        "CH10-P003",
+        "P-CH25-012",
+        "P-CH25-013",
+        "P-CH25-014"
+      ],
+      "result": "旧名2種各1個体の13/25映像と同じmelleriのX線撮影を区別。エネルギーの放出と記述し、解剖5個体との重複不明や2000年先行提案をCH25が補足。",
+      "status": "対応範囲で整合"
+    },
+    {
+      "comparison_id": "M-B19-004",
+      "paragraphs": [
+        "CH07-P002",
+        "CH07-P003",
+        "CH07-P004",
+        "CH07-P005",
+        "CH07-P006",
+        "P-CH25-015",
+        "P-CH25-016"
+      ],
+      "result": "色素と結晶を併記。主組織群5雄4雌4若齢と、別々の操作・測定数を分離。CH07は別実行PR35の現行本文を参照し、今回の執筆字数へ加算しない。",
+      "status": "対応範囲で整合"
+    },
+    {
+      "comparison_id": "M-B19-005",
+      "paragraphs": [
+        "CH09-P003",
+        "P-CH25-028"
+      ],
+      "result": "CH09-P003は元の視神経研究C-B04-021/022の構造と未測定の機能を説明する。CH25-P028は2026年訂正文のHTML図4表示の問題とPDF無影響を説明し、元研究の結論撤回とはしない。",
+      "status": "対応範囲で整合"
+    },
+    {
+      "comparison_id": "M-B19-006",
+      "paragraphs": [
+        "P26-04",
+        "P26-10",
+        "P26-27",
+        "P-CH30-data-005",
+        "P-CH30-data-006",
+        "P-CH30-data-008"
+      ],
+      "result": "観察記録と固有個体、反復周期と保存101点、装置数の不明を区別。野外検出と人工装置の知覚効果を同じ実験結果にしない。",
+      "status": "対応範囲で整合"
+    }
+  ],
+  "findings": [
+    {
+      "id": "B19-INT-B14-001",
+      "severity": "中（書誌・訂正の出自）",
+      "observed": "旧B19自己点検と修正説明は、S-B04-012の誤題名を元B04から継承したと記した。しかし元B04とB19固定初稿は正題名で、誤記はB14固定初稿の継承表にあった。修正前の現行書誌ではadditional_readingsの再読メモが正式な資料定義を上書きし、訂正前題名欄も現行と同値になっていた。",
+      "evidence_paths": [
+        "research/batches/B04/sources.json",
+        "drafts/v0.1-initial/bibliography.json",
+        "reviews/intake-self-corrections.json",
+        "reviews/revision-notes.md",
+        "reviews/bibliography-before-intake-fix.json",
+        "research/batches/B14/followups/2026-11-22-history-book/drafts/v0.1-initial/data/cross-batch-reuse.json"
+      ],
+      "requested_change": "資料の正本をsources/new_sourcesに置き、B04・B19初稿・B14初稿誤記・B14訂正を別々の出自として示す。旧履歴・固定稿は変更せず、新規著者応答で訂正する。",
+      "paragraph_text_change_required": false,
+      "status_at_initial_review": "修正依頼（作成担当へ通知済み）",
+      "author_response": "reviews/author-responses.json",
+      "recheck": "reviews/independent-integration-recheck.json"
+    }
+  ],
+  "withdrawn_candidates": [
+    {
+      "candidate_id": "B19-INT-B14-002",
+      "status": "取り下げ・正式な要修正指摘には数えない",
+      "initial_reviewer_misreading": "CH09に2025年視神経研究の本文もないと通知した。年・訂正という語だけで確認してしまい、年を明記しないCH09-P003を見落とした。",
+      "corrected_observation": "CH09-P003の元研究とCH25-P028の訂正文は対応する。CH09に訂正文の説明自体がないことは両章の比較を妨げない。",
+      "action": "全文と段落根拠表を読み直し、誤った通知を作成担当へ訂正した。作成担当はこの候補に基づく変更を行っていない。"
+    }
+  ],
+  "data_check": "reviews/independent-integration-data-check.json",
+  "data_check_sha256": "f6f6b0de5a10a667e42dd90c26d2b3464dd446b96c57987a4448ffe0a09800ef",
+  "verdict": "初回の正式指摘は書誌出自1件。修正後の判定は別の独立再確認票を参照。本文の変更要求はない。"
+}
