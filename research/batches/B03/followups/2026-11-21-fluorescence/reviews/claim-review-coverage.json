@@ -1,0 +1,68 @@
+{
+  "batch": "B03",
+  "review_date": "2026-11-21",
+  "reviewer": "B04担当の独立AI（B03追補の執筆担当と別）",
+  "human_peer_review": false,
+  "initial_commit": "10486e108a3b9244f8a8ab7062cee25c76412efc",
+  "initial_files_verified": 5,
+  "baseline_hashes_verified": 14,
+  "initial_manifest_sha256": "798aed31d99cdfb0f277b0da86e50798b6bc84856bbb9540fa693e7ad150a585",
+  "rechecked_content": {
+    "report_sha256": "eb2164901411fe002b7835ef24d7ee61abfb0973cb090188fda959359175fc10",
+    "audit_program_sha256": "2fd272c662f094f9062f29a33e65ecc33f83dce926583e3bda981c0f6b401f08",
+    "claims_sha256": "1724f9db3b7baaeb4f91d85b12b5695a4ef83da174b6a6908a446d19f4d91e27",
+    "issue_updates_sha256": "164b7dee2358b7a7d178a6c774221d4a8b0a35317cf0243514cc1edc3150b0fc",
+    "array_serialization": "Python json.dumps(array, sort_keys=True, ensure_ascii=False).encode()"
+  },
+  "source_access": [
+    {
+      "source_id": "S-B03-024",
+      "publication": "https://doi.org/10.1111/jzo.70032",
+      "data": "https://doi.org/10.6084/m9.figshare.29135747.v1",
+      "range": "刊行者要旨。著者公開CSV、樹、表2〜6のRコードと配布目録。7ファイルのMD5一致。出版社の解析結果表、採集・撮影手順の全文は独立レビューで未確認。"
+    },
+    {
+      "source_id": "S-B03-008",
+      "publication": "https://doi.org/10.1038/s41598-017-19070-7",
+      "supplement": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-017-19070-7/MediaObjects/41598_2017_19070_MOESM1_ESM.pdf",
+      "range": "原著結果・Methods・図3説明、補足Tables S1・S2・S4。S4の全左右行を独自に数え、原PDFの物理9・10・15頁を画像で照合。"
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim_id": "C-B03-068",
+      "result": "公開表を別の集計で確認。289行・異なるID289、雌137・雄152、自然205・都市84。5種のうちB. pumilumは2区分。個体IDの重複なしは公開表の中での結果。"
+    },
+    {
+      "claim_id": "C-B03-069",
+      "result": "側面289・上面277。上面隆起数Topと上面面積TAがともに欠測の12行はB. barbatulumの雌4・雄8。原著のすべての検定に使われたnではない。"
+    },
+    {
+      "claim_id": "C-B03-070",
+      "result": "表4コードの体長・頭部面積を考慮した性差の式を確認。表6は自然環境を選んで雌雄別に6区分の平均を作り、系統を考慮する。自然環境の側面は205行、上面がある193行は平均を作る元の行数。樹は6先端でB. pumilumが2先端。Rのモデル再実行・p値再現は行わなかった。"
+    },
+    {
+      "claim_id": "C-B03-071",
+      "result": "S4の左右各160行。番号欄全体を一単位に数えると異なる印刷表記は158。物理9・15頁の2組の番号の反復と、10頁で2段に分かれた1欄を原PDFで確認した。"
+    }
+  ],
+  "findings": [
+    {
+      "affected": "C-B03-071・集計プログラム",
+      "severity": "中",
+      "issue": "初稿は物理10頁冒頭の番号欄の下段1044?だけを拾い、上段ZSM 1022/2003を落としていた。",
+      "rechecked": "現行プログラムは2段を同じ欄として保持。原PDF表示・再実行出力・報告・台帳が一致。158は表記の種類数。"
+    },
+    {
+      "affected": "調査報告のC-B03-068説明",
+      "severity": "表現",
+      "issue": "B. pumilumの森林以外の区分を特定する。",
+      "rechecked": "原表では森林・フィンボス。調査報告に反映。"
+    }
+  ],
+  "issue_decisions": {
+    "U-B03-005": "部分解消を維持。受け手の知覚・行動を示す試験は今回の資料から確認できない。",
+    "U-B03-018": "確認待ちを維持。図3Bの126成体・24種、Methodsの分散分析133・25種、12変数の解析140・29種、検査全体160・31種の個別の対応は未確定。brevicorne群の本文p=.016とS1の種効果p=.016036、性効果p=.001031はそのまま残す。"
+  },
+  "closed_issue_count": 0
+}
