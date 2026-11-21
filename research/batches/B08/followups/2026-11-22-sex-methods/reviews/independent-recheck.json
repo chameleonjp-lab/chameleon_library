@@ -1,0 +1,66 @@
+{
+  "reviewer": "B16担当AI（B08追補作成者とは別）",
+  "checked_at_utc": "2026-11-21T15:40:57.371746+00:00",
+  "review_type": "著者修正後の独立AI再確認。人間の学術査読ではない。",
+  "review_record": "independent-review.json",
+  "author_response": "author-fixes.json",
+  "results": [
+    {
+      "finding_id": "IR-B08-01",
+      "status": "解消",
+      "reason": "C028はクラッチ（雌個体）の識別を一つのランダム効果とする表現へ修正。参照は実在するEgg Incubation末尾とStatistical Analysesになった。"
+    },
+    {
+      "finding_id": "IR-B08-02",
+      "status": "解消",
+      "reason": "reportで一度の産卵で得た卵のまとまりを説明してからクラッチを導入し、温度により卵重と性の関係が変わることを説明してから交互作用を導入した。"
+    }
+  ],
+  "all_important_claims_covered": 5,
+  "frozen_files_checks": [
+    {
+      "path": "drafts/v0.1-initial/input-audit.json",
+      "matches": true
+    },
+    {
+      "path": "drafts/v0.1-initial/comparison.md",
+      "matches": true
+    },
+    {
+      "path": "drafts/v0.1-initial/records.json",
+      "matches": true
+    },
+    {
+      "path": "drafts/v0.1-initial/report.md",
+      "matches": true
+    },
+    {
+      "path": "drafts/v0.1-initial/question-followup.json",
+      "matches": true
+    },
+    {
+      "path": "drafts/v0.1-initial/README.md",
+      "matches": true
+    },
+    {
+      "path": "drafts/v0.1-initial/handoff.md",
+      "matches": true
+    },
+    {
+      "path": "drafts/v0.1-initial/comparison-data.json",
+      "matches": true
+    }
+  ],
+  "all_frozen_files_unchanged": true,
+  "numeric_data_unchanged": true,
+  "important_claim_ids": [
+    "C-B08-028",
+    "C-B08-029",
+    "C-B08-030",
+    "C-B08-031",
+    "C-B08-032"
+  ],
+  "remaining_review_findings": 0,
+  "research_limits_preserved": true,
+  "verdict": "指摘2件は解消。全5重要主張を確認した範囲で、限定的回答の追補として採用可能。U001/U015と他の既存未解決票は継続し、科学的完了や査読後出版とはしない。"
+}
