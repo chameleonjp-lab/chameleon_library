@@ -1,0 +1,1530 @@
+{
+  "scope": "第20章追加10種。既存段落を置換しない。統合稿への再掲は二重加算しない。",
+  "paragraphs": [
+    {
+      "paragraph_id": "R2-CH20-P001",
+      "chapter_id": "CH20",
+      "section": "残る10種を読む前に",
+      "taxon_id": null,
+      "text": "ここでは、選定済みの30種のうち、これまで本文がなかった10種を取り上げる。すべての種について同じ長さの紹介を書けるほど、資料がそろっているわけではない。食べ物を調べた種もあれば、夜の姿を数回だけ報告した種もある。そうした情報量の違いも、その種について何がわかっているかを示す一部である。原記載、識別、生態、保全評価を一度に埋めた完成図鑑として読むのではなく、原資料から確かめられた種ごとの姿として読んでほしい。",
+      "text_sha256": "6e90216b85166bd9ac67a1fa1210bcc219e1b54acbab2733235b1f60a961acec",
+      "body_characters_excluding_whitespace": 206,
+      "claim_ids": [
+        "C-B10-001",
+        "C-B10-057"
+      ],
+      "source_ids": [
+        "S-B10-001",
+        "S-B10-002",
+        "S-B10-027"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-001",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-001",
+            "S-B10-002"
+          ],
+          "exact_locations": [
+            "B00 genus_counts/recordsと候補30件のID照合"
+          ],
+          "limitations": "全分布域・全季節・全成長段階への一般化をしない。"
+        },
+        {
+          "claim_id": "C-B10-057",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-027"
+          ],
+          "exact_locations": [
+            "Table 1 Calumma p. parsonii/F. oustaleti"
+          ],
+          "limitations": "大きさの代表として選ぶ編集理由と、最大記録の主張は別である。"
+        }
+      ],
+      "statement_type": "編集上の構成と限界の説明",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P002",
+      "chapter_id": "CH20",
+      "section": "Chamaeleo chamaeleon｜糞から見る食べ物",
+      "taxon_id": "T0104",
+      "text": "Chamaeleo chamaeleon（T0104）の食べ物については、Pleguezuelosらが1999年に発表した糞の調査を読むことができる。1996年の調査で捕まえた21個体から得た21試料に、地面で拾った13試料を加え、34試料を調べた。そこで同定した獲物は777点だった。大きな数字が目を引くが、777はカメレオンの数ではない。また、地面の糞が誰のものかはわからないため、34試料を34個体の独立した食事記録として扱うこともできない。",
+      "text_sha256": "f980a0e8b08cd987d9b6b182c9b9e04389174f8350c028c7aa20a7afa8bbff93",
+      "body_characters_excluding_whitespace": 223,
+      "claim_ids": [
+        "C-B10-093"
+      ],
+      "source_ids": [
+        "S-B10-018"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-093",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-018"
+          ],
+          "exact_locations": [
+            "印刷pp.269–270 Materials and Methods / Results; p.270 Table 1"
+          ],
+          "limitations": "糞34試料を独立した34個体と数えない。地上試料の成体判断は大きさからの推定。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P003",
+      "chapter_id": "CH20",
+      "section": "Chamaeleo chamaeleon｜糞から見る食べ物",
+      "taxon_id": "T0104",
+      "text": "この調査は、捕食をその場で見続けた研究とも異なる。糞に残ったものを調べると、消化されて残りにくいものや、細かく崩れて同定できないものが結果にどう影響するかを考える必要がある。原著では獲物の数、出現する頻度、重さに基づく比率を分けている。たとえば、多くの糞から見つかる獲物と、一度の食事で大量に食べられた獲物は、同じ順位になるとは限らない。この区別を省いて「好物」を一つに決めることは避けたい。",
+      "text_sha256": "1487f88e85588e26196fe24b364ae5ad100cd20c0c117233538c75f61400036b",
+      "body_characters_excluding_whitespace": 196,
+      "claim_ids": [
+        "C-B10-093",
+        "C-B10-094"
+      ],
+      "source_ids": [
+        "S-B10-018"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-093",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-018"
+          ],
+          "exact_locations": [
+            "印刷pp.269–270 Materials and Methods / Results; p.270 Table 1"
+          ],
+          "limitations": "糞34試料を独立した34個体と数えない。地上試料の成体判断は大きさからの推定。"
+        },
+        {
+          "claim_id": "C-B10-094",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-018"
+          ],
+          "exact_locations": [
+            "印刷p.270 Results paragraph / Table 1; p.272 Table 2"
+          ],
+          "limitations": "33と34の差の理由は未確認。性差の検出なしを同等性の証明にしない。"
+        }
+      ],
+      "statement_type": "観察方法から導く編集上の説明",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P004",
+      "chapter_id": "CH20",
+      "section": "Chamaeleo chamaeleon｜糞から見る食べ物",
+      "taxon_id": "T0104",
+      "text": "数値を本文へ移す前には、原著内でも分母を照合する必要がある。結果の段落では一試料あたりの獲物数の平均にn＝33と添えられる一方、表1の糞試料は合計34である。今回、原画像でもこの違いを確認したが、なぜ一試料分違うかはわからない。平均値を34で計算し直したり、どちらかを誤植と決めたりせず、未解決として残す。春の雌雄比較も雄5試料と雌6試料に限られるので、差が検出されなかったことを、あらゆる時期に同じ食性である証明にはしない。",
+      "text_sha256": "ccb3eb32098b6c263ee5678cb2b162349be6df82e1d1f338670b546a49602f5a",
+      "body_characters_excluding_whitespace": 213,
+      "claim_ids": [
+        "C-B10-094"
+      ],
+      "source_ids": [
+        "S-B10-018"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-094",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-018"
+          ],
+          "exact_locations": [
+            "印刷p.270 Results paragraph / Table 1; p.272 Table 2"
+          ],
+          "limitations": "33と34の差の理由は未確認。性差の検出なしを同等性の証明にしない。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P005",
+      "chapter_id": "CH20",
+      "section": "Chamaeleo chamaeleon｜糞から見る食べ物",
+      "taxon_id": "T0104",
+      "text": "この資料から描けるのは、調査した場所と時期に、野外の個体が節足動物を食べていたという具体像である。全分布域の食事、幼体の食性、年間を通した摂食量は、ここでは確定できない。古い追補の作業メモには著者をCuadradoとする箇所があったが、今回扱う1999年の原著の著者はPleguezuelosらである。異なる論文の観察を混ぜず、この原著の試料単位と限界を保ったまま、他地域の研究との比較へ進む。",
+      "text_sha256": "0a19a12f30173b3c436117bb417d365b635d0bc03feb0f01073a05e94b1b19de",
+      "body_characters_excluding_whitespace": 197,
+      "claim_ids": [
+        "C-B10-093",
+        "C-B10-094"
+      ],
+      "source_ids": [
+        "S-B10-018"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-093",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-018"
+          ],
+          "exact_locations": [
+            "印刷pp.269–270 Materials and Methods / Results; p.270 Table 1"
+          ],
+          "limitations": "糞34試料を独立した34個体と数えない。地上試料の成体判断は大きさからの推定。"
+        },
+        {
+          "claim_id": "C-B10-094",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-018"
+          ],
+          "exact_locations": [
+            "印刷p.270 Results paragraph / Table 1; p.272 Table 2"
+          ],
+          "limitations": "33と34の差の理由は未確認。性差の検出なしを同等性の証明にしない。"
+        }
+      ],
+      "statement_type": "科学的事実・書誌訂正・限界の説明",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P006",
+      "chapter_id": "CH20",
+      "section": "Chamaeleo zeylanicus｜近くで夜を過ごした2組",
+      "taxon_id": "T0112",
+      "text": "インドのChamaeleo zeylanicus（T0112）には、2個体が近くで夜を過ごしていたという短い観察報告がある。発表は2024年、観察は2021年7月である。2回の観察は同じ場所を続けて見たものではなく、約53キロメートル離れた地点で得られた。最初は同じ枝でごく近くに、次は近接する別の枝に2個体がいた。著者は姿勢と動かなさから睡眠中とみなしたが、睡眠の生理状態を測った研究ではない。",
+      "text_sha256": "13e2d66d9e5e373fd02f2cc4ccde49014cb563b86b341f65cd8500b6ae3a57d4",
+      "body_characters_excluding_whitespace": 197,
+      "claim_ids": [
+        "C-B10-095"
+      ],
+      "source_ids": [
+        "S-B10-033"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-095",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-033"
+          ],
+          "exact_locations": [
+            "pp.679–681, first and second observations; discussion"
+          ],
+          "limitations": "つがい・交尾後の保護・集団睡眠の頻度を実証していない。原写真未照合。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P007",
+      "chapter_id": "CH20",
+      "section": "Chamaeleo zeylanicus｜近くで夜を過ごした2組",
+      "taxon_id": "T0112",
+      "text": "個体は捕獲していない。成体らしいという判断も目視による大きさに基づき、性別は確認されていない。この条件を残すと、「雄が雌を守っていた」「繁殖中のつがいだった」とは書けない。原著が挙げる配偶相手の保護という説明は、行動の意味を考える仮説である。並んでいたという観察と、なぜ並んでいたかという説明を分けることで、珍しい場面を過剰な物語にしないで紹介できる。",
+      "text_sha256": "74623acae2c3ce7376448439c6c87abc4ba58be419b49afe98d09cc3893738d0",
+      "body_characters_excluding_whitespace": 176,
+      "claim_ids": [
+        "C-B10-095"
+      ],
+      "source_ids": [
+        "S-B10-033"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-095",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-033"
+          ],
+          "exact_locations": [
+            "pp.679–681, first and second observations; discussion"
+          ],
+          "limitations": "つがい・交尾後の保護・集団睡眠の頻度を実証していない。原写真未照合。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P008",
+      "chapter_id": "CH20",
+      "section": "Chamaeleo zeylanicus｜近くで夜を過ごした2組",
+      "taxon_id": "T0112",
+      "text": "著者には単独で夜を過ごす個体を見た経験もあるが、一定の時間と範囲を決めて全個体を数えた調査ではない。そのため、2回の近接例を過去の観察回数で割り、この種の一定割合が一緒に眠るとする計算はできない。ここで得られたのは、一般的な頻度ではなく、そのような配置が少なくとも報告されたという記録である。次に同じ行動を探すなら、いつ、何時間、何個体を見たかもそろえて記録する必要がある。",
+      "text_sha256": "77c6cc209c6f7842ccec7dca368af06bd6c49f2dfd8f74d3fa6cb7a7652692e9",
+      "body_characters_excluding_whitespace": 187,
+      "claim_ids": [
+        "C-B10-095"
+      ],
+      "source_ids": [
+        "S-B10-033"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-095",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-033"
+          ],
+          "exact_locations": [
+            "pp.679–681, first and second observations; discussion"
+          ],
+          "limitations": "つがい・交尾後の保護・集団睡眠の頻度を実証していない。原写真未照合。"
+        }
+      ],
+      "statement_type": "観察の条件と次の検証を説明する編集上の文章",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P009",
+      "chapter_id": "CH20",
+      "section": "Chamaeleo zeylanicus｜近くで夜を過ごした2組",
+      "taxon_id": "T0112",
+      "text": "今回の取得では、学術誌のPDF用アドレスが保守用のページへ転送された。本文の文章は著者が公開した版で確認したが、写真を含む原誌全体を今回読み直したとはしない。また、以前の作業メモにある2022年という年は、この短報の発表年には採用しない。観察した2021年と、発表された2024年を明記する。この一報だけでは、自然分布の全域、原記載、正式な保全評価まで説明できない。",
+      "text_sha256": "b30743a7db6f837c0a1541696a62364825fa1b4c3d631b323769c3d0bfecdaa4",
+      "body_characters_excluding_whitespace": 183,
+      "claim_ids": [
+        "C-B10-095"
+      ],
+      "source_ids": [
+        "S-B10-033"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-095",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-033"
+          ],
+          "exact_locations": [
+            "pp.679–681, first and second observations; discussion"
+          ],
+          "limitations": "つがい・交尾後の保護・集団睡眠の頻度を実証していない。原写真未照合。"
+        }
+      ],
+      "statement_type": "取得範囲と書誌訂正",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P010",
+      "chapter_id": "CH20",
+      "section": "Chamaeleo monachus｜島の記録を区画で読む",
+      "taxon_id": "T0108",
+      "text": "Chamaeleo monachus（T0108）は、ソコトラ島を扱った2011年の総覧から分布の記録をたどれる。同論文は海岸付近から標高1004メートルまでの記録を挙げ、樹木や低木のある複数の環境を記述する。この値は、確認された場所の範囲を表す。標高1004メートルを超えると生きられないという実験結果ではない。分布を読む際には、到達した調査地点の上限と、生きられる環境の限界を区別しなければならない。",
+      "text_sha256": "0e8acf872b0de66da17a721e4255d887ad657ebf1cc713f9653cf9b4fbe25352",
+      "body_characters_excluding_whitespace": 201,
+      "claim_ids": [
+        "C-B10-096",
+        "C-B10-097"
+      ],
+      "source_ids": [
+        "S-B10-031"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-096",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-031"
+          ],
+          "exact_locations": [
+            "印刷p.3 Materials and methods / Results / Table 1"
+          ],
+          "limitations": "占有区画数を個体数・生息密度・島全域の占有率に置換しない。"
+        },
+        {
+          "claim_id": "C-B10-097",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-031"
+          ],
+          "exact_locations": [
+            "印刷pp.4–5 Chamaeleo monachus account"
+          ],
+          "limitations": "1004mを生理的上限としない。古い分布史の説明を現在の分子系統による確定事項へ置換しない。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P011",
+      "chapter_id": "CH20",
+      "section": "Chamaeleo monachus｜島の記録を区画で読む",
+      "taxon_id": "T0108",
+      "text": "表1に並ぶ20、14、34という数字も、個体数ではない。地図を一辺1キロメートルの区画に分け、新しい調査と文献で記録のある区画をまとめた数である。頻度7.2％は、新調査で何らかの爬虫類を記録した276区画のうち、この種を記録した20区画が占める割合になる。島の面積の7.2％にしかいない、あるいは見つかったカメレオンの7.2％がこの種だった、という意味ではない。",
+      "text_sha256": "4f3cf3ddddc5d0bcca383a2ef477288c808f5129a33a76b5a657e1b197eb712b",
+      "body_characters_excluding_whitespace": 181,
+      "claim_ids": [
+        "C-B10-096"
+      ],
+      "source_ids": [
+        "S-B10-031"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-096",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-031"
+          ],
+          "exact_locations": [
+            "印刷p.3 Materials and methods / Results / Table 1"
+          ],
+          "limitations": "占有区画数を個体数・生息密度・島全域の占有率に置換しない。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P012",
+      "chapter_id": "CH20",
+      "section": "Chamaeleo monachus｜島の記録を区画で読む",
+      "taxon_id": "T0108",
+      "text": "論文の方法には、2007年から2010年の複数回の調査と215本の調査線が記される。ただし、これは島の爬虫類相を調べた全体の努力量であり、この種215個体の追跡ではない。地名が不確かな場所もあるため、近い記録を地図上でまとめる処理もしている。同じ場所を何度も見つけた場合と、新しい場所で見つけた場合とでは、分布について増える情報が違う。調査の単位を知ることが、表の数字を理解する出発点になる。",
+      "text_sha256": "2e7b56c1d3fd4ac3c1b30c29c4b34dbe24b82151dc66a82169eae6f71508e7b4",
+      "body_characters_excluding_whitespace": 196,
+      "claim_ids": [
+        "C-B10-096",
+        "C-B10-097"
+      ],
+      "source_ids": [
+        "S-B10-031"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-096",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-031"
+          ],
+          "exact_locations": [
+            "印刷p.3 Materials and methods / Results / Table 1"
+          ],
+          "limitations": "占有区画数を個体数・生息密度・島全域の占有率に置換しない。"
+        },
+        {
+          "claim_id": "C-B10-097",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-031"
+          ],
+          "exact_locations": [
+            "印刷pp.4–5 Chamaeleo monachus account"
+          ],
+          "limitations": "1004mを生理的上限としない。古い分布史の説明を現在の分子系統による確定事項へ置換しない。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P013",
+      "chapter_id": "CH20",
+      "section": "Chamaeleo monachus｜島の記録を区画で読む",
+      "taxon_id": "T0108",
+      "text": "名前の歴史にも注意がいる。この総覧は、古いタイプ産地に記されたMadagascarを誤りとして扱う。しかし、今回読んだのは2011年の再整理であり、19世紀の原記載そのものを確認し終えたわけではない。島の固有種という記述、タイプ産地の訂正、島に到達した経路の仮説は、別々の根拠を必要とする。正式な世界評価票も今回取得できていないため、二次的な種紹介にある危険度を現在値として転記しない。",
+      "text_sha256": "c1ade595e46978251296d63e12b91c002ac96ce5d022b78b35aa57877eedf10f",
+      "body_characters_excluding_whitespace": 193,
+      "claim_ids": [
+        "C-B10-097"
+      ],
+      "source_ids": [
+        "S-B10-031"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-097",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-031"
+          ],
+          "exact_locations": [
+            "印刷pp.4–5 Chamaeleo monachus account"
+          ],
+          "limitations": "1004mを生理的上限としない。古い分布史の説明を現在の分子系統による確定事項へ置換しない。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P014",
+      "chapter_id": "CH20",
+      "section": "Furcifer pardalis｜初記録が意味すること",
+      "taxon_id": "T0127",
+      "text": "Furcifer pardalis（T0127）では、マダガスカル東部Vohimana保護区の調査を一例にする。2026年の原著が集計したのは、2023年から2024年に行った195日間の調査である。表1では、この種は夏の成体3回と冬の新生個体1回、合計4回の観察として現れる。表題自体が累積観察を数えると示しているため、4個体の独立した追跡結果とは書かない。標識を付けていないことも、著者が挙げた限界の一つである。",
+      "text_sha256": "2453bb142f353d442b9adf499284e569fff451dba6e0cfc97f775604abfb31aa",
+      "body_characters_excluding_whitespace": 207,
+      "claim_ids": [
+        "C-B10-098"
+      ],
+      "source_ids": [
+        "S-B10-008"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-098",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-008"
+          ],
+          "exact_locations": [
+            "印刷pp.104–107 Methods / Table 1; p.107 Discussion opening"
+          ],
+          "limitations": "4を独立4個体と断定しない。保護区での初記録という脚注は移入の証明ではない。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P015",
+      "chapter_id": "CH20",
+      "section": "Furcifer pardalis｜初記録が意味すること",
+      "taxon_id": "T0127",
+      "text": "表の脚注は、これを保護区での初記録として扱う。だが、初めて記録したことと、最近そこへやって来たことは別である。以前から見落としていた可能性、調査した場所や時間が変わった可能性などを、この記録だけで区別できない。自然に分布を広げたとも、人が持ち込んだとも、ここでは決められない。初記録という言葉は、移動の原因ではなく、調査と記録の履歴について述べている。",
+      "text_sha256": "52fde145ad88ac58a8a9e2ccff9f20d30f5d5a951c4df19f356e3737d5e82a94",
+      "body_characters_excluding_whitespace": 176,
+      "claim_ids": [
+        "C-B10-098"
+      ],
+      "source_ids": [
+        "S-B10-008"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-098",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-008"
+          ],
+          "exact_locations": [
+            "印刷pp.104–107 Methods / Table 1; p.107 Discussion opening"
+          ],
+          "limitations": "4を独立4個体と断定しない。保護区での初記録という脚注は移入の証明ではない。"
+        }
+      ],
+      "statement_type": "観察記録の解釈と限界",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P016",
+      "chapter_id": "CH20",
+      "section": "Furcifer pardalis｜初記録が意味すること",
+      "taxon_id": "T0127",
+      "text": "同じ論文には、見つけた場所の温度や紫外線に関する表もある。しかし、この種の日中の測定は夏に1件、冬には0件であり、夜間も夏2件と冬1件に限られる。この数から、種が好む温度や飼育場所に設定すべき値を決めることはできない。動物がその瞬間そこにいたことは、その条件が常に最適であることを意味しない。野外で得た数値を紹介するときにも、標本数と測定の目的を一緒に残す必要がある。",
+      "text_sha256": "b964a6f67f8942dd8259db481a365f0fd7c80c2b434bf9928ebd19f6b8d92de4",
+      "body_characters_excluding_whitespace": 184,
+      "claim_ids": [
+        "C-B10-099"
+      ],
+      "source_ids": [
+        "S-B10-008"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-099",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-008"
+          ],
+          "exact_locations": [
+            "Tables 3–4, F. pardalis rows"
+          ],
+          "limitations": "観測された温度・紫外線値を飼育推奨値や種の最適値へ転用しない。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P017",
+      "chapter_id": "CH20",
+      "section": "Furcifer pardalis｜初記録が意味すること",
+      "taxon_id": "T0127",
+      "text": "この保護区の研究は地域の章でも扱うが、引用する章が二つあるからといって、独立した二つの研究にはならない。本節では、この種の全体像を一報だけで描くことを避け、分布記録の読み方を示す例として用いる。原記載、全分布域の違い、繁殖、保全評価にはそれぞれ別の確認が必要である。観察の少なさをそのまま個体数の少なさに置き換えず、何を何回測れたかを伝えることが、この資料から得られる確かな紹介になる。",
+      "text_sha256": "f5c38224f5275cdf65e223f80495e1dd4218e9e1f497252253ec753f1dcae466",
+      "body_characters_excluding_whitespace": 193,
+      "claim_ids": [
+        "C-B10-098",
+        "C-B10-099"
+      ],
+      "source_ids": [
+        "S-B10-008"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-098",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-008"
+          ],
+          "exact_locations": [
+            "印刷pp.104–107 Methods / Table 1; p.107 Discussion opening"
+          ],
+          "limitations": "4を独立4個体と断定しない。保護区での初記録という脚注は移入の証明ではない。"
+        },
+        {
+          "claim_id": "C-B10-099",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-008"
+          ],
+          "exact_locations": [
+            "Tables 3–4, F. pardalis rows"
+          ],
+          "limitations": "観測された温度・紫外線値を飼育推奨値や種の最適値へ転用しない。"
+        }
+      ],
+      "statement_type": "研究の再利用と未解決範囲の説明",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P018",
+      "chapter_id": "CH20",
+      "section": "Furcifer oustaleti｜季節をまたぐ生活をどう調べたか",
+      "taxon_id": "T0126",
+      "text": "Furcifer oustaleti（T0126）の生活史は、Kirindyで3種を比較した研究から具体的に見ることができる。論文は2018年に先行公開され、2019年の巻に収められた。調査全体には複数の期間があるが、この種を扱ったのは第2期と第3期である。2013年に始まる研究全体の日程を、そのままこの種全個体の追跡期間にしてはいけない。図3に示す2015年第2期の内訳は、成体40個体と幼体178個体だった。",
+      "text_sha256": "e7a42972753ff438024cd99bf35effbe3702337ab3015c0ce0656f8006a18f9f",
+      "body_characters_excluding_whitespace": 206,
+      "claim_ids": [
+        "C-B10-100"
+      ],
+      "source_ids": [
+        "S-B10-010"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-100",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-010"
+          ],
+          "exact_locations": [
+            "early-online PDF pp.3–4 Materials and Methods; p.6 Figure 3 caption; pp.7–9 Results"
+          ],
+          "limitations": "未再捕獲をすべて死亡と扱わない。2013–2014年第1期をこの種の調査へ足さない。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P019",
+      "chapter_id": "CH20",
+      "section": "Furcifer oustaleti｜季節をまたぐ生活をどう調べたか",
+      "taxon_id": "T0126",
+      "text": "研究者は夜に一定の道を調べ、捕獲した個体を区別できるようにして放した。再び見つかった割合や時期から、季節を通した姿を追っている。ここで、再捕獲されなかった個体をすべて死んだとみなすことはできない。調べる範囲から動いた場合や、隠れて見つからなかった場合も、観察者には「見つからなかった」として現れる。原著の図に生存確率という語があっても、実際の計算が再捕獲に基づくことを併記する。",
+      "text_sha256": "b0bc1d02118dc4ad742122de1ddcb42ab644eb8d6c07c95e683dd13ce164cb98",
+      "body_characters_excluding_whitespace": 189,
+      "claim_ids": [
+        "C-B10-100"
+      ],
+      "source_ids": [
+        "S-B10-010"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-100",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-010"
+          ],
+          "exact_locations": [
+            "early-online PDF pp.3–4 Materials and Methods; p.6 Figure 3 caption; pp.7–9 Results"
+          ],
+          "limitations": "未再捕獲をすべて死亡と扱わない。2013–2014年第1期をこの種の調査へ足さない。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P020",
+      "chapter_id": "CH20",
+      "section": "Furcifer oustaleti｜季節をまたぐ生活をどう調べたか",
+      "taxon_id": "T0126",
+      "text": "大きな幼体や成体の年齢についても、観察と推定を分ける必要がある。著者は、2015年の大きい幼体を前の雨季に孵化した個体、成体をさらに前に孵化した個体と解釈する。これは体サイズ、成長、季節を合わせた年齢の推定であり、すべての個体について孵化の日から生涯を追った記録ではない。この差を残すことで、一年を超えて生活する可能性を示す研究を、そのまま寿命の確定値に変えずに紹介できる。",
+      "text_sha256": "6e679fec587bf7b6e356c5ad3dd6740ffcce5050d9c0fc7464e5e85764b9cbd7",
+      "body_characters_excluding_whitespace": 187,
+      "claim_ids": [
+        "C-B10-101"
+      ],
+      "source_ids": [
+        "S-B10-010"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-101",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-010"
+          ],
+          "exact_locations": [
+            "early-online PDF pp.7–9, F. oustaleti Results; p.10 Discussion"
+          ],
+          "limitations": "全成体を孵化から継続追跡した寿命記録ではない。妊娠を検出しなかったことは繁殖しない証明ではない。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P021",
+      "chapter_id": "CH20",
+      "section": "Furcifer oustaleti｜季節をまたぐ生活をどう調べたか",
+      "taxon_id": "T0126",
+      "text": "同じ年の成体雌12個体では、触診による妊娠が確認されなかった。これは繁殖しない種という意味でも、その地域でその年に一度も繁殖しなかったという意味でもない。調べた個体、時期、方法で検出できなかったという結果である。繁殖の時期を確かめるには、卵を持つ状態や産卵、孵化などを別の時点でも追う必要がある。生活史を一枚の図へまとめる際に、確認されなかった段階を想像で補わないようにしたい。",
+      "text_sha256": "a7e603951060ac1b7cce919bccf11c047479612d7448b1b303b79e8c9da1b7cc",
+      "body_characters_excluding_whitespace": 189,
+      "claim_ids": [
+        "C-B10-101"
+      ],
+      "source_ids": [
+        "S-B10-010"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-101",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-010"
+          ],
+          "exact_locations": [
+            "early-online PDF pp.7–9, F. oustaleti Results; p.10 Discussion"
+          ],
+          "limitations": "全成体を孵化から継続追跡した寿命記録ではない。妊娠を検出しなかったことは繁殖しない証明ではない。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P022",
+      "chapter_id": "CH20",
+      "section": "Furcifer oustaleti｜季節をまたぐ生活をどう調べたか",
+      "taxon_id": "T0126",
+      "text": "今回、以前は要旨までだった原著PDFを取得し、方法、結果、図3を確認できた。一方、補足表は取得できておらず、生の再捕獲履歴を使った再計算はしていない。比較対象のF. labordiについては、論文が別の2017年研究を参照している。同じ調査期の記録を別の論文に使っている可能性があるため、発表が二本あるだけで独立した追試二回と数えない。本文を読めたことと、データの独立性まで確認できたことは別である。",
+      "text_sha256": "7521e0c311813643523c17a12ab4c678662d363138debc981acd5706e88faf94",
+      "body_characters_excluding_whitespace": 199,
+      "claim_ids": [
+        "C-B10-100",
+        "C-B10-101"
+      ],
+      "source_ids": [
+        "S-B10-010"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-100",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-010"
+          ],
+          "exact_locations": [
+            "early-online PDF pp.3–4 Materials and Methods; p.6 Figure 3 caption; pp.7–9 Results"
+          ],
+          "limitations": "未再捕獲をすべて死亡と扱わない。2013–2014年第1期をこの種の調査へ足さない。"
+        },
+        {
+          "claim_id": "C-B10-101",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-010"
+          ],
+          "exact_locations": [
+            "early-online PDF pp.7–9, F. oustaleti Results; p.10 Discussion"
+          ],
+          "limitations": "全成体を孵化から継続追跡した寿命記録ではない。妊娠を検出しなかったことは繁殖しない証明ではない。"
+        }
+      ],
+      "statement_type": "取得範囲・独立性の限界",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P023",
+      "chapter_id": "CH20",
+      "section": "Furcifer cephalolepis｜島名と種名の対応を確かめる",
+      "taxon_id": "T0119",
+      "text": "Furcifer cephalolepis（T0119）は、2011年のコモロ諸島の研究で、Grand Comoro島に対応する種として扱われる。著者はLa Grilleで多く見つけたことや、農園など人の手が入った植生の利用を記述する。ただし、人が変えた環境で見つかることだけで、どのような土地利用にも耐えられるとは言えない。同じ農園でも、植生の残り方や周囲の森との関係は異なる。記録された場所を具体的に示すところから説明を始める。",
+      "text_sha256": "dd1ac5836b4c1d1abf4fe5bd8c38917bbc007683c0660d530e69276dd12361d6",
+      "body_characters_excluding_whitespace": 213,
+      "claim_ids": [
+        "C-B10-102"
+      ],
+      "source_ids": [
+        "S-B10-011"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-102",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-011"
+          ],
+          "exact_locations": [
+            "Furcifer cephalolepis species account; Table 1; conservation discussion"
+          ],
+          "limitations": "Mayotteの保全優先地段落で同種名が現れる不一致は別票に保持。正式IUCN評価票と論文著者の提案を分ける。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P024",
+      "chapter_id": "CH20",
+      "section": "Furcifer cephalolepis｜島名と種名の対応を確かめる",
+      "taxon_id": "T0119",
+      "text": "この論文は一つの種だけを調べたものではなく、諸島の爬虫類と両生類を広く扱う。そのため、論文全体の調査地点数を、この種の独立した観察数へそのまま移すことはできない。環境の利用を示す図にも種別の分母の確認が必要だが、今回は図の点や棒を一つずつ数え直したわけではない。多いという文章上の評価と、同じ努力量で比べた密度の推定を分け、確認していない数量は加えない。",
+      "text_sha256": "53d9e2e47e8c7b3d9532a3b834b9f62ca8659faf5ceb8371ae89fe07b69978c7",
+      "body_characters_excluding_whitespace": 177,
+      "claim_ids": [
+        "C-B10-102"
+      ],
+      "source_ids": [
+        "S-B10-011"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-102",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-011"
+          ],
+          "exact_locations": [
+            "Furcifer cephalolepis species account; Table 1; conservation discussion"
+          ],
+          "limitations": "Mayotteの保全優先地段落で同種名が現れる不一致は別票に保持。正式IUCN評価票と論文著者の提案を分ける。"
+        }
+      ],
+      "statement_type": "資料の対象と数量の限界",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P025",
+      "chapter_id": "CH20",
+      "section": "Furcifer cephalolepis｜島名と種名の対応を確かめる",
+      "taxon_id": "T0119",
+      "text": "さらに、同じ論文の保全優先地を述べる段落では、Mayotte島の地名とこの種名が結び付く箇所がある。種別節や表1の対応とは一致しない。読者に自然分布を誤って伝えないため、本書ではその段落から新しい分布地を追加しない。隣の種の名前に直せば読みやすくなるとしても、著者による訂正を確認せず勝手に置き換えることはしない。不一致のある原文は、問題の所在として記録に残している。",
+      "text_sha256": "66ea463e016cc60653b2040487addf8f6990395840de78ff72947263c6ca29c0",
+      "body_characters_excluding_whitespace": 184,
+      "claim_ids": [
+        "C-B10-102"
+      ],
+      "source_ids": [
+        "S-B10-011"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-102",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-011"
+          ],
+          "exact_locations": [
+            "Furcifer cephalolepis species account; Table 1; conservation discussion"
+          ],
+          "limitations": "Mayotteの保全優先地段落で同種名が現れる不一致は別票に保持。正式IUCN評価票と論文著者の提案を分ける。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P026",
+      "chapter_id": "CH20",
+      "section": "Furcifer cephalolepis｜島名と種名の対応を確かめる",
+      "taxon_id": "T0119",
+      "text": "論文には保全上の評価や過去の取引への言及もあるが、それぞれ、誰がどの時点で判断したかを確認しなければならない。ここでの生態紹介は2011年の原著の範囲にとどめ、正式な世界評価の最新版を確認した表示は付けない。島の範囲が狭いこと、局所的に多く見つかったこと、国際取引に記録があることは、互いに異なる情報である。それらを一つの「安全」または「危険」という言葉へまとめない。",
+      "text_sha256": "cdc7142bf9e485d70e48d803cd858b719076df4e4607bdc797502a15e4e33d6d",
+      "body_characters_excluding_whitespace": 184,
+      "claim_ids": [
+        "C-B10-102"
+      ],
+      "source_ids": [
+        "S-B10-011"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-102",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-011"
+          ],
+          "exact_locations": [
+            "Furcifer cephalolepis species account; Table 1; conservation discussion"
+          ],
+          "limitations": "Mayotteの保全優先地段落で同種名が現れる不一致は別票に保持。正式IUCN評価票と論文著者の提案を分ける。"
+        }
+      ],
+      "statement_type": "保全情報の扱いと未解決範囲",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P027",
+      "chapter_id": "CH20",
+      "section": "Furcifer polleni｜在来、移入、評価年を分ける",
+      "taxon_id": "T0129",
+      "text": "Furcifer polleni（T0129）を同じ2011年論文で読むと、島ごとの扱いの違いが見える。Mayotteでは在来の種として扱われる一方、AnjouanのHomboの集団は移入と記される。また、Mohéliの過去の記録について著者は誤りと考えている。同じ諸島で名前が現れても、すべてを自然分布の島として並べることはできない。観察されたという記録と、その場所にもともといたかという判断を別々に読む必要がある。",
+      "text_sha256": "7b4ddf635bcb709328e18f581b421b30a0a3871e2fff6a5fbf15754dce030d3d",
+      "body_characters_excluding_whitespace": 208,
+      "claim_ids": [
+        "C-B10-103"
+      ],
+      "source_ids": [
+        "S-B10-011"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-103",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-011"
+          ],
+          "exact_locations": [
+            "Furcifer polleni species account; Table 1"
+          ],
+          "limitations": "著者の判断に基づく2011年時点の整理。新しい記録・正式改訂を網羅した分布ではない。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P028",
+      "chapter_id": "CH20",
+      "section": "Furcifer polleni｜在来、移入、評価年を分ける",
+      "taxon_id": "T0129",
+      "text": "今回は、フランスの公的な2014年のMayotte評価報告を取得し、この種の票も確認できた。そこでは地域の絶滅危険度を低懸念、略号LCとし、傾向を安定と記している。評価票には対象地域、年、評価に関わった人々が示されているため、出所不明の一覧より判断の範囲を追いやすい。ただし、この票を取得した2026年の状態と、票が評価した2014年の状態は同じではない。",
+      "text_sha256": "1d2e959bf4fbc3b96d25531e6377f364ddfcccf6f33fff2f2c8e791989c5743d",
+      "body_characters_excluding_whitespace": 178,
+      "claim_ids": [
+        "C-B10-104"
+      ],
+      "source_ids": [
+        "S-B10-039"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-104",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-039"
+          ],
+          "exact_locations": [
+            "p.2 programme scope; p.8 list; p.18 Furcifer polleni species assessment"
+          ],
+          "limitations": "世界評価LCの欄は当時の転記。2026年締切時の世界正式原票確認に代えない。2011年研究の独立追試ではない。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P029",
+      "chapter_id": "CH20",
+      "section": "Furcifer polleni｜在来、移入、評価年を分ける",
+      "taxon_id": "T0129",
+      "text": "票の中には世界評価の欄もある。しかし、その欄を読んだだけで、締切時点の世界全体の正式評価を読み終えたことにはならない。地域の評価は、対象となる土地を限って行われる。世界評価の確認には、その評価そのものの版、日付、根拠を別にたどる必要がある。本書では、今回確認した成果を「2014年のMayotte地域評価票」と記し、世界の最新評価を確認した種数へは加えない。",
+      "text_sha256": "561fcffb7ee76d0872a59fc3674b2cae853ff92feefe9f42253cdf0e7a467113",
+      "body_characters_excluding_whitespace": 179,
+      "claim_ids": [
+        "C-B10-104"
+      ],
+      "source_ids": [
+        "S-B10-039"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-104",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-039"
+          ],
+          "exact_locations": [
+            "p.2 programme scope; p.8 list; p.18 Furcifer polleni species assessment"
+          ],
+          "limitations": "世界評価LCの欄は当時の転記。2026年締切時の世界正式原票確認に代えない。2011年研究の独立追試ではない。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P030",
+      "chapter_id": "CH20",
+      "section": "Furcifer polleni｜在来、移入、評価年を分ける",
+      "taxon_id": "T0129",
+      "text": "この評価票が主要な参考文献に挙げるのも、前に読んだ2011年の研究である。資料が二つあることは、野外で独立に二回確かめられたことを意味しない。一つの調査が種別紹介、保全報告、一般向け解説へ引用される経路を追うと、情報の根に同じ資料があるとわかる。本書の出典はその経路を残すが、独立研究の数は増やさない。評価文書としての新しい確認と、生態データとしての新しい観察を区別する。",
+      "text_sha256": "d70c240887a5089420315b03d6814e0bb75c170ca70438e87cd470f173415e97",
+      "body_characters_excluding_whitespace": 186,
+      "claim_ids": [
+        "C-B10-103",
+        "C-B10-104"
+      ],
+      "source_ids": [
+        "S-B10-011",
+        "S-B10-039"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-103",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-011"
+          ],
+          "exact_locations": [
+            "Furcifer polleni species account; Table 1"
+          ],
+          "limitations": "著者の判断に基づく2011年時点の整理。新しい記録・正式改訂を網羅した分布ではない。"
+        },
+        {
+          "claim_id": "C-B10-104",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-039"
+          ],
+          "exact_locations": [
+            "p.2 programme scope; p.8 list; p.18 Furcifer polleni species assessment"
+          ],
+          "limitations": "世界評価LCの欄は当時の転記。2026年締切時の世界正式原票確認に代えない。2011年研究の独立追試ではない。"
+        }
+      ],
+      "statement_type": "引用経路と研究の独立性",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P031",
+      "chapter_id": "CH20",
+      "section": "Kinyongia fischeri｜古い名前を現在の範囲へ結び付ける",
+      "taxon_id": "T0142",
+      "text": "Kinyongia fischeri（T0142）は、東アフリカの2本角のカメレオンを再検討した2008年の原著を起点にする。今回、著者公開PDFを取得し、印刷頁378の種別節を原画像でも確認した。そこでは雄のホロタイプZMB10744を示し、NguruとNguuの山地の記録を整理している。古い論文や飼育個体にfischeriという名が付いているだけで、すべてを同じ現在の種へ移すことはできない。どの標本や地域を指したかの照合が必要である。",
+      "text_sha256": "bcafdd3449768d9b83cb5bd5549d97ceb93fe3447fc9729193818c2df524921f",
+      "body_characters_excluding_whitespace": 220,
+      "claim_ids": [
+        "C-B10-105"
+      ],
+      "source_ids": [
+        "S-B10-020"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-105",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-020"
+          ],
+          "exact_locations": [
+            "印刷p.378 Kinyongia fischeri: holotype / description / diagnosis / distribution"
+          ],
+          "limitations": "1887年原記載そのものは今回未取得。角一形質による全個体識別法にしない。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P032",
+      "chapter_id": "CH20",
+      "section": "Kinyongia fischeri｜古い名前を現在の範囲へ結び付ける",
+      "taxon_id": "T0142",
+      "text": "識別の説明も、角が2本あるという一言では終わらない。原著は雄の角の形、背中の突起の広がりなど、複数の特徴を近い種と比べている。雌については、説明の中の角を持たないという表現と、診断の中のごく短い・痕跡的という表現が併記される。これを読んで「雌は必ず完全に無角」と単純化するのは適切でない。分類研究が記した幅を残し、一つの外見だけで写真の全個体を同定できると考えないようにする。",
+      "text_sha256": "46178b3e1f30690087768d586eefd5379759512cbd3e2e3687c063f6a2c0526c",
+      "body_characters_excluding_whitespace": 188,
+      "claim_ids": [
+        "C-B10-105"
+      ],
+      "source_ids": [
+        "S-B10-020"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-105",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-020"
+          ],
+          "exact_locations": [
+            "印刷p.378 Kinyongia fischeri: holotype / description / diagnosis / distribution"
+          ],
+          "limitations": "1887年原記載そのものは今回未取得。角一形質による全個体識別法にしない。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P033",
+      "chapter_id": "CH20",
+      "section": "Kinyongia fischeri｜古い名前を現在の範囲へ結び付ける",
+      "taxon_id": "T0142",
+      "text": "繁殖については、1雌に発達中の卵10個を認めた記録がある。しかし、雌の体内で数えた卵は、そのまま一回に産んだ卵や無事に孵化した子の数ではない。しかも1個体の記録なので、種全体の平均とも最大とも言えない。標高についても、1500メートルまでの記録と、より高い場所にもいるかもしれないという推測が分けられている。短い種紹介でも、観察された数にどのような意味があるかを添えることが欠かせない。",
+      "text_sha256": "03dd51e75710dd734783372abb98755e40e96098e9eb39009a4cc4b4479db7ff",
+      "body_characters_excluding_whitespace": 193,
+      "claim_ids": [
+        "C-B10-106"
+      ],
+      "source_ids": [
+        "S-B10-020"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-106",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-020"
+          ],
+          "exact_locations": [
+            "印刷p.378 distribution / ecology"
+          ],
+          "limitations": "10を実際の産卵数・孵化数・平均繁殖数へ置換しない。推測された高所分布を観察記録にしない。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P034",
+      "chapter_id": "CH20",
+      "section": "Kinyongia fischeri｜古い名前を現在の範囲へ結び付ける",
+      "taxon_id": "T0142",
+      "text": "本文を取得できたことで、以前の要旨だけの状態から、標本番号、診断、分布、生態の記述まで確認が進んだ。一方、1887年の原記載と、後年の運動実験に使われた個体が本当にこの種だったかの対応は残っている。また、2008年論文の保全に関する所見は、締切時点の正式な保全評価票ではない。本節は分類の基準を明確にした紹介であり、名前の付いたあらゆる過去の実験をまとめた種の能力表ではない。",
+      "text_sha256": "eace1eea202d4170374623e020896302ff4f099c07d507e881f957954c7bd3b5",
+      "body_characters_excluding_whitespace": 188,
+      "claim_ids": [
+        "C-B10-105",
+        "C-B10-106"
+      ],
+      "source_ids": [
+        "S-B10-020"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-105",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-020"
+          ],
+          "exact_locations": [
+            "印刷p.378 Kinyongia fischeri: holotype / description / diagnosis / distribution"
+          ],
+          "limitations": "1887年原記載そのものは今回未取得。角一形質による全個体識別法にしない。"
+        },
+        {
+          "claim_id": "C-B10-106",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-020"
+          ],
+          "exact_locations": [
+            "印刷p.378 distribution / ecology"
+          ],
+          "limitations": "10を実際の産卵数・孵化数・平均繁殖数へ置換しない。推測された高所分布を観察記録にしない。"
+        }
+      ],
+      "statement_type": "取得できた根拠と残る同定の問題",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P035",
+      "chapter_id": "CH20",
+      "section": "Nadzikambia mlanjensis｜標本を基準に読む",
+      "taxon_id": "T0164",
+      "text": "Nadzikambia mlanjensis（T0164）は、2026年の再記載を通じて、MalawiのMulanjeの標本へたどれる。基準となるのは、1962年12月20日にRuo Gorgeで採集された成体雄NMZB-UM4268である。このような標本番号は、名前の意味を確かめるための手掛かりになる。ただし、基準標本の記録があることと、周辺のすべての山の個体を同じ種と確定できることは別である。新しい分類の範囲を、古い地域名だけで広げないようにする。",
+      "text_sha256": "3d64bf64981c8ad88addcbc3ef8b6d266d32659b7df4eeccad88bc26652db9a7",
+      "body_characters_excluding_whitespace": 226,
+      "claim_ids": [
+        "C-B10-040"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-040",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "N. mlanjensis holotype/general description; appendix"
+          ],
+          "limitations": "形態だけで全新種を確実に識別できるとはしない。未集計のサイズ範囲を種の上限としない。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P036",
+      "chapter_id": "CH20",
+      "section": "Nadzikambia mlanjensis｜標本を基準に読む",
+      "taxon_id": "T0164",
+      "text": "この論文では比較標本の扱いに未解決の点がある。既存の確認で付録の標本番号の重複が見つかっているため、掲載された行をそのまま数えて独立した個体数とはしない。標本が二度掲載されたのか、別の欄へ参照のために再掲されたのかを確認する必要がある。独立個体数が決まらないまま、平均体長や雌雄の大きさの差を新しく計算することも避ける。番号の照合は、形の比較に先立つ基礎的な確認になる。",
+      "text_sha256": "d8810bf5236c556cac6be96b40b22b25ab9db6ea66942c2133ef6cc67925c14c",
+      "body_characters_excluding_whitespace": 185,
+      "claim_ids": [
+        "C-B10-040"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-040",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "N. mlanjensis holotype/general description; appendix"
+          ],
+          "limitations": "形態だけで全新種を確実に識別できるとはしない。未集計のサイズ範囲を種の上限としない。"
+        }
+      ],
+      "statement_type": "標本数の未解決と編集上の扱い",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P037",
+      "chapter_id": "CH20",
+      "section": "Nadzikambia mlanjensis｜標本を基準に読む",
+      "taxon_id": "T0164",
+      "text": "原著にある体の計測は、基準標本や比較した標本の情報である。それを種が到達する最大の大きさや、野外で最も多い大きさへ読み替えることはできない。近い種どうしの外見が似ている場合には、写真で目立つ一つの特徴に頼らず、複数の形質と産地、必要なら遺伝的な情報を合わせて考える。本節では、新しい寸法の一般化を加えるより、名前と標本と場所を確実に結ぶことを優先する。",
+      "text_sha256": "912560750522e9a96ae01c8e575e8269d5e18bfb23c801c7e1a867760ad77484",
+      "body_characters_excluding_whitespace": 176,
+      "claim_ids": [
+        "C-B10-040"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-040",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "N. mlanjensis holotype/general description; appendix"
+          ],
+          "limitations": "形態だけで全新種を確実に識別できるとはしない。未集計のサイズ範囲を種の上限としない。"
+        }
+      ],
+      "statement_type": "既存主張の範囲を保った説明",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P038",
+      "chapter_id": "CH20",
+      "section": "Nadzikambia mlanjensis｜標本を基準に読む",
+      "taxon_id": "T0164",
+      "text": "今回の再取得では、原著全文の新たな取得に成功したとは扱っていない。著者による種別記載の公開抜粋と既存の検証記録を参照し、本文の根拠はすでに確認された主張番号へ結び付けた。短い公開抜粋が読めても、付録を含む全文を新しく検証した表示は付けない。したがって、比較個体数、野外での繁殖や寿命、正式な保全評価を、この節の空欄を埋めるために推定することはしない。",
+      "text_sha256": "abe8175c103243663227a6a91e6523dd20bfad9d7b97a4cc00185180c968d3ff",
+      "body_characters_excluding_whitespace": 175,
+      "claim_ids": [
+        "C-B10-040"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-040",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "N. mlanjensis holotype/general description; appendix"
+          ],
+          "limitations": "形態だけで全新種を確実に識別できるとはしない。未集計のサイズ範囲を種の上限としない。"
+        }
+      ],
+      "statement_type": "取得範囲と継承する検証の区別",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P039",
+      "chapter_id": "CH20",
+      "section": "Trioceros quadricornis｜同じ森で見つかった種",
+      "taxon_id": "T0232",
+      "text": "Trioceros quadricornis（T0232）については、Cameroonの山地林で複数のTriocerosを調べた2011年の遠征記録を読む。原著は2013年に発表され、著者はChristopher V. AndersonとEmmanuel Van Heygenである。Kupeでは2日と2夜の調査で3個体、Manengoubaでは一度の午後と夜の調査で1個体が報告された。四つの観察を、地域全体の個体数や一年を通した活動の代表値としては扱わない。",
+      "text_sha256": "ed06c27671dbbc7fc550896b3e248f6e85da4498ef379d49601da28fe3c1b9e4",
+      "body_characters_excluding_whitespace": 226,
+      "claim_ids": [
+        "C-B10-107"
+      ],
+      "source_ids": [
+        "S-B10-030"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-107",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-030"
+          ],
+          "exact_locations": [
+            "印刷pp.215–217, expedition / Kupe / Manengouba accounts"
+          ],
+          "limitations": "別種の体サイズや標本数を転用しない。旧書誌の第2著者Erikは原誌のEmmanuelへ追補で訂正。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P040",
+      "chapter_id": "CH20",
+      "section": "Trioceros quadricornis｜同じ森で見つかった種",
+      "taxon_id": "T0232",
+      "text": "Kupeの個体は標高1450〜1600メートル、地上2.5〜5メートルの高さで見つかり、Manengoubaの1個体は標高1500メートル、地上2メートルだった。これらは見つけた場所の記録である。昼夜、季節、探した経路、観察者が見通せる高さが変われば、見つかる場所の分布も変わり得る。したがって、この数をそのまま種に必要な飼育空間の高さや、自然分布の絶対的な下限・上限へ移すことはできない。",
+      "text_sha256": "f7bb338997ca6d318c920f5e9651f57820b6ea5be11382e1e6d1954b95308061",
+      "body_characters_excluding_whitespace": 195,
+      "claim_ids": [
+        "C-B10-108"
+      ],
+      "source_ids": [
+        "S-B10-030"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-108",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-030"
+          ],
+          "exact_locations": [
+            "印刷pp.215–217, site observations and concluding interpretation"
+          ],
+          "limitations": "観察高を種の必要な高さや全分布の上下限にしない。共存観察を競争がない証拠にしない。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P041",
+      "chapter_id": "CH20",
+      "section": "Trioceros quadricornis｜同じ森で見つかった種",
+      "taxon_id": "T0232",
+      "text": "同じ短報には、近い範囲で複数の種が見つかったことも記される。そこから直接わかるのは、調査時に同じ森の近接した場所にいたということであり、餌や空間を争わないという実験的な結論ではない。また、本文にある雄6個体・雌5個体の大きさの説明はT. montiumのもので、T. quadricornisの値ではない。一つの論文に複数種が登場するときは、段落の主語を確認し、印象的な数だけを取り出さないようにする。",
+      "text_sha256": "74f6e01bc74a5effb46f16f58cbf9451d9dac1f8ae71fccb974d0b2bde200acb",
+      "body_characters_excluding_whitespace": 199,
+      "claim_ids": [
+        "C-B10-107",
+        "C-B10-108"
+      ],
+      "source_ids": [
+        "S-B10-030"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-107",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-030"
+          ],
+          "exact_locations": [
+            "印刷pp.215–217, expedition / Kupe / Manengouba accounts"
+          ],
+          "limitations": "別種の体サイズや標本数を転用しない。旧書誌の第2著者Erikは原誌のEmmanuelへ追補で訂正。"
+        },
+        {
+          "claim_id": "C-B10-108",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-030"
+          ],
+          "exact_locations": [
+            "印刷pp.215–217, site observations and concluding interpretation"
+          ],
+          "limitations": "観察高を種の必要な高さや全分布の上下限にしない。共存観察を競争がない証拠にしない。"
+        }
+      ],
+      "statement_type": "科学的事実と条件を説明する本文",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P042",
+      "chapter_id": "CH20",
+      "section": "Trioceros quadricornis｜同じ森で見つかった種",
+      "taxon_id": "T0232",
+      "text": "この観察は、山地の生息場所を具体的に伝える資料として役立つが、原記載や全分布域を整理した研究の代わりにはならない。旧登録の第2著者名は原誌と一致しなかったため、今回の追補に訂正を残し、旧台帳は保存した。生態の紹介と同時に、どの論文を使ったかを後から確かめられる状態にしておく。少数例であることを明記しても、そのとき、その森で得られた観察の価値が失われるわけではない。",
+      "text_sha256": "f2071dfe15cfb26e8c7550f802bb32aef1c008a7727e37069c8437f247e97690",
+      "body_characters_excluding_whitespace": 183,
+      "claim_ids": [
+        "C-B10-107",
+        "C-B10-108"
+      ],
+      "source_ids": [
+        "S-B10-030"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-107",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-030"
+          ],
+          "exact_locations": [
+            "印刷pp.215–217, expedition / Kupe / Manengouba accounts"
+          ],
+          "limitations": "別種の体サイズや標本数を転用しない。旧書誌の第2著者Erikは原誌のEmmanuelへ追補で訂正。"
+        },
+        {
+          "claim_id": "C-B10-108",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-030"
+          ],
+          "exact_locations": [
+            "印刷pp.215–217, site observations and concluding interpretation"
+          ],
+          "limitations": "観察高を種の必要な高さや全分布の上下限にしない。共存観察を競争がない証拠にしない。"
+        }
+      ],
+      "statement_type": "資料の価値・書誌訂正・限界",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    },
+    {
+      "paragraph_id": "R2-CH20-P043",
+      "chapter_id": "CH20",
+      "section": "30種の本文がそろっても残る確認",
+      "taxon_id": null,
+      "text": "以上で、選んだ30種すべてに本文のある状態になる。ただし、全種について原記載、和名の典拠、診断、自然分布、生態、正式評価がそろったわけではない。紹介できた情報の種類と不足を種ごとに残すことが、完成したように見せるよりも大切である。特に保全評価では、地域票を一件確認した成果を、世界評価30種の確認完了へ広げない。次の確認は、弱い資料を増やすことではなく、残った原記載と正式原票を具体的に取りに行く作業になる。",
+      "text_sha256": "ba0060080f36d76a8efa41d75ebf81e9e8d93753a59eb607bd8dead63c93e1ea",
+      "body_characters_excluding_whitespace": 204,
+      "claim_ids": [
+        "C-B10-057",
+        "C-B10-104"
+      ],
+      "source_ids": [
+        "S-B10-027",
+        "S-B10-039"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-057",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-027"
+          ],
+          "exact_locations": [
+            "Table 1 Calumma p. parsonii/F. oustaleti"
+          ],
+          "limitations": "大きさの代表として選ぶ編集理由と、最大記録の主張は別である。"
+        },
+        {
+          "claim_id": "C-B10-104",
+          "record_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "source_ids": [
+            "S-B10-039"
+          ],
+          "exact_locations": [
+            "p.2 programme scope; p.8 list; p.18 Furcifer polleni species assessment"
+          ],
+          "limitations": "世界評価LCの欄は当時の転記。2026年締切時の世界正式原票確認に代えない。2011年研究の独立追試ではない。"
+        }
+      ],
+      "statement_type": "編集上の到達点と未完了の説明",
+      "source_manuscript": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が確認する"
+    }
+  ]
+}

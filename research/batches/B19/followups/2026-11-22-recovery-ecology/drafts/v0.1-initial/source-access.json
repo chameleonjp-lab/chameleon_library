@@ -1,0 +1,1212 @@
+{
+  "research_date": "2026-11-22",
+  "edition_cutoff": "2026-11-20",
+  "scope_note": "原資料の取得、該当箇所の再読、既存台帳からの確認継承を区別する。新しい本文150段落の科学的受入や独立確認を意味しない。",
+  "full_documents_newly_claimed_read": 0,
+  "independent_studies_added": 0,
+  "sources": [
+    {
+      "source_id": "S-B06-001",
+      "title": "Diversity, Distribution, and Microclimatic Conditions Experienced by the Chameleons of the Vohimana Reserve, Madagascar",
+      "url": "https://www.herpconbio.org/Volume_21/Issue_1/Marquis_etal_2026.pdf",
+      "source_record": "research/batches/B06/sources.json",
+      "inherited_access": "本文の該当部分",
+      "inherited_scope": "pp.103–106、Table 1・3の見出し、Fig. 2説明",
+      "inherited_limitations": "個体の重複を除いた総個体数として扱わない。識別困難な2群は群のまま。",
+      "inherited_claim_ids": [
+        "C-B06-001",
+        "C-B06-004",
+        "C-B06-008",
+        "C-B06-021"
+      ],
+      "current_access": {
+        "mode": "Web PDF表示",
+        "read_scope": "公開PDFの要旨・冒頭が表示された。本文で用いるpp.103–106等は既存確認記録を継承し、今回の再読済み箇所とはしない。",
+        "tool_refs": [
+          "turn479689858view2"
+        ],
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B06-002",
+      "title": "Comparing perch availability and perch use between African dwarf chameleon (Bradypodion) ecomorphs",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12547089/",
+      "source_record": "research/batches/B06/sources.json",
+      "inherited_access": "本文の該当部分",
+      "inherited_scope": "Habitat data、個体の測定、Table 1、Discussion",
+      "inherited_limitations": "成体の夜間探索。森林の利用可能な枝の調査高は約1.5 m。",
+      "inherited_claim_ids": [
+        "C-B06-002",
+        "C-B06-003"
+      ],
+      "current_access": {
+        "mode": "再取得未達",
+        "read_scope": "PMCは確認画面。Europe PMC XMLはタイムアウト。今回新たなMethods・Table1確認には加えない。",
+        "tool_refs": [
+          "turn479689858view0"
+        ],
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B06-003",
+      "title": "Sleeping Site Pattern and Sleeping Behavior of Brookesia decaryi (Chamaeleonidae) in Ampijoroa Dry Forest, Northwestern Madagascar",
+      "url": "https://www.jstage.jst.go.jp/article/hsj/27/2/27_2_93/_article/-char/en",
+      "source_record": "research/batches/B06/sources.json",
+      "inherited_access": "著者掲載本文の該当部分",
+      "inherited_scope": "pp.94–95 Materials and Methods、Results・Table 1、Table 3の本文参照箇所を著者掲載稿の抽出文字で確認。段組の混在があり全セルは転記しない。",
+      "inherited_limitations": "探索は雨季の夜19–22時に植生を対象に行った。地面の夜間使用や昼の利用割合、再発見時の数え方は確定できない。",
+      "inherited_claim_ids": [
+        "C-B06-009"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B06-004",
+      "title": "Habitat use, selection, and population density of chameleon communities (Calumma spp.) in the fragmented central highlands forests of Madagascar",
+      "url": "https://link.springer.com/article/10.1186/s12862-025-02479-4",
+      "source_record": "research/batches/B06/sources.json",
+      "inherited_access": "本文の該当部分",
+      "inherited_scope": "Sampling approach、Statistical analyses、Results、Figs. 4–6・8説明、Table 1参照箇所",
+      "inherited_limitations": "C. nasutum groupの記録はT0082に一括しない。火災・伐採後に除外した線がある。",
+      "inherited_claim_ids": [
+        "C-B06-007"
+      ],
+      "current_access": {
+        "mode": "出版社HTMLの一部",
+        "read_scope": "本文の冒頭と導入を表示。Sampling approach・Resultsの詳細は旧確認を継承し、今回読了とはしない。",
+        "tool_refs": [
+          "turn479689858view1"
+        ],
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B06-005",
+      "title": "A multi-index approach to assessing foraging mode: a case study using chameleons",
+      "url": "https://opus.sanbi.org/sanbiserver/api/core/bitstreams/ca8076be-d8ae-44d4-88fa-7f144df0af84/content",
+      "source_record": "research/batches/B06/sources.json",
+      "inherited_access": "著者採択稿の該当部分",
+      "inherited_scope": "Study site、採食の分類、Results、Table 1・Figs. 3–4参照箇所",
+      "inherited_limitations": "38個体のうち発信器を付けたのは12個体。著者の攻撃分類を捕食成功率に読み換えない。",
+      "inherited_claim_ids": [
+        "C-B06-005",
+        "C-B06-006",
+        "C-B06-023"
+      ],
+      "current_access": {
+        "mode": "再取得未達",
+        "read_scope": "PMCは確認画面。Europe PMC XMLはタイムアウト。B07のS-B07-014と同じ論文。",
+        "tool_refs": [
+          "turn479689858view3"
+        ],
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B06-006",
+      "title": "Is it like night and day? Nocturnal versus diurnal perch use by dwarf chameleons (Bradypodion pumilum)",
+      "url": "https://pure.uj.ac.za/en/publications/is-it-like-night-and-day-nocturnal-versus-diurnal-perch-use-by-dw/",
+      "source_record": "research/batches/B06/sources.json",
+      "inherited_access": "要旨のみ",
+      "inherited_scope": "著者所属大学・刊行者の要旨。出版社本文は取得不可。",
+      "inherited_limitations": "標本数・同一個体比較か・季節・検出力は未確認。",
+      "inherited_claim_ids": [
+        "C-B06-010"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B06-007",
+      "title": "Feeding habits of the common chameleon, Chamaeleo chamaeleon (Linnaeus, 1758) in the southeastern Iberian Peninsula",
+      "url": "https://www.ugr.es/~vertmed/pdfs/camaleon.pdf",
+      "source_record": "research/batches/B06/sources.json",
+      "inherited_access": "本文の該当部分",
+      "inherited_scope": "pp.268–274、Methods、Results、Tables 1–2、Discussion",
+      "inherited_limitations": "地面の糞の年齢は大きさからの推定。環境中の餌と直接選択させた試験ではない。 糞の総数は34で、Fig. 1も34試料・777点と記す。1糞あたりの個数の平均を示す結果欄だけn=33とあり、理由は未確認。",
+      "inherited_claim_ids": [
+        "C-B06-011",
+        "C-B06-013"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B06-008",
+      "title": "Diet of the Invasive Lizard Chamaeleo jacksonii (Squamata: Chamaeleonidae) at a Wet-Forest Site in Hawai‘i",
+      "url": "https://dlnr.hawaii.gov/hisc/files/2013/02/Chamaeleo-jacksonii-Volcano-diets.pdf",
+      "source_record": "research/batches/B06/sources.json",
+      "inherited_access": "本文の該当部分",
+      "inherited_scope": "pp.398–399、Materials and Methods、Results、Fig. 1説明",
+      "inherited_limitations": "夜の捕獲場所を昼の捕食場所に帰せない。Mauiの別研究と混ぜない。 MethodsとTable 1はハワイ島Volcano Villageを指すが、p.399のFig. 1の説明はMauiと記す。差の理由は未確定。この図をハワイ島の餌サイズの証拠には使わない。",
+      "inherited_claim_ids": [
+        "C-B06-012"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B06-009",
+      "title": "Natural history observations of the Knysna Dwarf Chameleon, Bradypodion damaranum (Boulenger, 1887): thermal extremes and feeding on flora",
+      "url": "https://www.herpetologynotes.org/index.php/hn/article/download/319/173/3327",
+      "source_record": "research/batches/B06/sources.json",
+      "inherited_access": "本文の該当部分",
+      "inherited_scope": "pp.219、223–224 Floral feeding、Fig. 4説明",
+      "inherited_limitations": "2個体の3場面。著者の他種についての推測は採用しない。",
+      "inherited_claim_ids": [
+        "C-B06-014"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B06-010",
+      "title": "Comparative ecology and behavior of Chamaeleo pumilus pumilus (Gmelin) and C. namaquensis A. Smith (Sauria: Chamaeleonidae)",
+      "url": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/Comparative%20ecology%20and%20behavior%20of%20Chamaeleo%20pumilus%20pumilus%20and%20C_namaquensis.pdf",
+      "source_record": "research/batches/B06/sources.json",
+      "inherited_access": "スキャン本文の該当部分",
+      "inherited_scope": "pp.85–86 Drinking、水分の実験Table 24見出し、末尾Summaryの水分項。表の全セル未照合。",
+      "inherited_limitations": "霧・餌別の水の量を追跡した野外測定ではない。旧C. pumilusは各地点の現分類を保留。",
+      "inherited_claim_ids": [
+        "C-B06-015",
+        "C-B06-016"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B06-011",
+      "title": "Thermoregulation in African chameleons",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0531513104015304",
+      "source_record": "research/batches/B06/sources.json",
+      "inherited_access": "著者名入り公開本文の該当部分と出版社要旨",
+      "inherited_scope": "Methods 2、Results、Tables 1–2。公開本文URLは下記。",
+      "inherited_limitations": "Table 1と要旨でschubotziの表現に差がある。p.239とFig. 3によるとTable 1には晴れて始まった日のみを収録し、曇雨日を含めていない。季節・全個体の標本対応は未確認。",
+      "inherited_claim_ids": [
+        "C-B06-017",
+        "C-B06-024",
+        "C-B06-025",
+        "C-B06-026",
+        "C-B06-028",
+        "C-B06-029"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B06-012",
+      "title": "Effects of body mass and temperature on standard metabolic rate of the desert chameleon Chamaeleo calyptratus",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0140196383710062",
+      "source_record": "research/batches/B06/sources.json",
+      "inherited_access": "要旨のみ",
+      "inherited_scope": "原著公開要旨の装置、温度、質量との関係。本文・式・図表未読。",
+      "inherited_limitations": "試験個体数・体重範囲・絶食時間・時刻・温度の測定位置を確認できない。",
+      "inherited_claim_ids": [
+        "C-B06-018"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B06-013",
+      "title": "Panther Chameleons, Furcifer pardalis, Behaviorally Regulate Optimal Exposure to UV Depending on Dietary Vitamin D3 Status",
+      "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/597525",
+      "source_record": "research/batches/B06/sources.json",
+      "inherited_access": "著者掲載稿の該当部分と出版社要旨",
+      "inherited_scope": "Material and Methods、Figs. 1–2説明とResults。著者掲載稿は下記。",
+      "inherited_limitations": "日射と餌を操作・比較した条件付き研究。体内血中濃度の測定値として使わない。",
+      "inherited_claim_ids": [
+        "C-B06-020"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B06-014",
+      "title": "Temperature-Dependent Color Change in Kenyan Chameleons",
+      "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/physzool.66.2.30163690",
+      "source_record": "research/batches/B06/sources.json",
+      "inherited_access": "B06は原著要旨を再確認",
+      "inherited_scope": "出版社要旨。Table 1はB03の記録を参照。",
+      "inherited_limitations": "S-B03-009と同じ原著。S-B06-011とは測定値が異なる。個体の独立性は未確定。",
+      "inherited_claim_ids": [
+        "C-B06-019"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B06-016",
+      "title": "Ontogenetic habitat shift and risk of cannibalism in the common chameleon (Chamaeleo chamaeleon)",
+      "url": "https://cris.tau.ac.il/en/publications/ontogenetic-habitat-shift-and-risk-of-cannibalism-in-the-common-c/",
+      "source_record": "research/batches/B06/sources.json",
+      "inherited_access": "原著本文の該当部分",
+      "inherited_scope": "所属大学の書誌と要旨、公開本文Results Diet、Table 1、Discussion Food availability。",
+      "inherited_limitations": "観察された餌の割合に、利用場所と利用できる餌の違いが関与し得る。",
+      "inherited_claim_ids": [
+        "C-B06-022"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B06-017",
+      "title": "Foraging mode of the chameleon, Bradypodion pumilum: a challenge to the sit-and-wait versus active forager paradigm?",
+      "url": "https://www2.hawaii.edu/~mbutler/PDFs/Butler05.pdf",
+      "source_record": "research/batches/B06/sources.json",
+      "inherited_access": "本文の該当部分",
+      "inherited_scope": "Methods、Results、Table 1、分類指標の定義。",
+      "inherited_limitations": "B05追補のButler 2005と同一DOIで独立研究は1件。後年の同じ地域の調査とは期間と方法が違う。",
+      "inherited_claim_ids": [
+        "C-B06-023"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B07-001",
+      "title": "The functional basis for variable antipredatory behavioral strategies in the chameleon Chamaeleo calyptratus",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9167576/",
+      "source_record": "research/batches/B07/sources.json",
+      "inherited_access": "原著本文を取得し該当節を確認",
+      "inherited_scope": "Europe PMC公開XMLのMethods（animals, behavioural trials, bite/sprint/colour）、Results、Discussion、図説明。補足生データ未照合。",
+      "inherited_limitations": "性能の無作為操作ではなく関連の解析。模型反応であり捕食成功・生存は測定していない。走行は観察者による追い立て。",
+      "inherited_claim_ids": [
+        "C-B07-003",
+        "C-B07-008",
+        "C-B07-009",
+        "C-B07-015",
+        "C-B07-018",
+        "C-B07-033"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B07-002",
+      "title": "Do substrate roughness and gap distance impact gap-bridging strategies in arboreal chameleons?",
+      "url": "https://backoffice.biblio.ugent.be/download/8694312/8694313",
+      "source_record": "research/batches/B07/sources.json",
+      "inherited_access": "公開原著PDFの本文・方法・結果を確認",
+      "inherited_scope": "出版社版PDFのMethods、Results、Discussion、図表。Supplementary Tableの全試行原記録は未照合。",
+      "inherited_limitations": "成功試行のみを解析し失敗試行を除外。成功率や尾使用の因果効果は算出できない。雄の間隔列に平均130mmと整合しない13mmという記載があり自動補正しない。",
+      "inherited_claim_ids": [
+        "C-B07-001",
+        "C-B07-002"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B07-003",
+      "title": "Mate guarding and social mating system in male common chameleons (Chamaeleo chamaeleon)",
+      "url": "https://www.cambridge.org/core/journals/journal-of-zoology/article/abs/mate-guarding-and-social-mating-system-in-male-common-chameleons-chamaeleo-chamaeleon/679A14EED0D82995E67AA49CA1288A1E",
+      "source_record": "research/batches/B07/sources.json",
+      "inherited_access": "著者公開版の本文抽出と出版社要旨を確認",
+      "inherited_scope": "ResearchGate著者公開全文のMethods（追跡/除去実験）、Results（territory、mate guarding）、Figure3説明。原位置座標・個体別全記録は未確認。",
+      "inherited_limitations": "区域計算は一時的遠出を除き樹上の高さを含まない。雌・全34雄の平均ではない。観察日数のn=37と追跡34雄に不一致がありこの日数の推定は不採用。除去は雄の存在への操作で体格自体の無作為操作・父性判定ではない。",
+      "inherited_claim_ids": [
+        "C-B07-004",
+        "C-B07-019",
+        "C-B07-020"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B07-004",
+      "title": "Predator-specific camouflage in chameleons",
+      "url": "https://devistuartfox.com/wp-content/uploads/2013/06/stuart-fox_moussalli_whiting-2008-biol-lett_predator-specific-camouflage.pdf",
+      "source_record": "research/batches/B07/sources.json",
+      "inherited_access": "著者公開の原著PDFを確認",
+      "inherited_scope": "本文Methods、Results、DiscussionとFigures1–2説明。同じ視覚モデル内の比較と、各捕食者の視覚間の比較を区別。視覚モデルを再計算してはいない。",
+      "inherited_limitations": "ヘビ視覚は別のヘビ由来の感度、鳥も代理入力を用いる。実際の捕食者の発見・攻撃・捕獲率は測っていない。行動全体が捕食者別に違うとの結論ではない。 鳥への反応を鳥視覚、ヘビへの反応をヘビ視覚で比べるFig.2の色差は後者の方が小さいため、比較に使う視覚を省略しない。",
+      "inherited_claim_ids": [
+        "C-B07-007"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B07-005",
+      "title": "Visually Guided Avoidance in the Chameleon (Chamaeleo chameleon): Response Patterns and Lateralization",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3369868/",
+      "source_record": "research/batches/B07/sources.json",
+      "inherited_access": "原著XMLの本文を確認",
+      "inherited_scope": "Methods、Results、controls、Discussion、図説明。動画と元追跡点は未解析。",
+      "inherited_limitations": "24と17を足して41個体としない。全群の個体重複は未確定。自然の捕食者による生存試験ではない。左右の偏りはこの課題の反応。",
+      "inherited_claim_ids": [
+        "C-B07-006",
+        "C-B07-036"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B07-006",
+      "title": "Parasite burden in a short-lived chameleon, Furcifer labordi",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812308/",
+      "source_record": "research/batches/B07/sources.json",
+      "inherited_access": "原著XMLの本文・表を確認",
+      "inherited_scope": "Methods、Results、Discussion、Tables1–6。表の数値整合を自作検算。補足元標本台帳未取得。",
+      "inherited_limitations": "寄生虫検出は感染による野外死の確定ではない。ケージは食物・水・捕食・社会/繁殖条件も一緒に変わる。表と本文の分母が未解消なため率・総個体数を再計算して採用しない。",
+      "inherited_claim_ids": [
+        "C-B07-011",
+        "C-B07-012",
+        "C-B07-013",
+        "C-B07-038",
+        "C-B07-039"
+      ],
+      "current_access": {
+        "mode": "PMC HTMLの該当部分",
+        "read_scope": "Methods 2.1–2.6、Results、Table1の掲載数と分母を確認。PDF取得を試みた応答はHTML確認画面で、PDFではなかった。旧追補の表画像確認を今回の画像再確認に置き換えない。",
+        "tool_refs": [
+          "turn512406845view0"
+        ],
+        "full_document_obtained": false,
+        "full_document_read": false,
+        "confirmed_claim_ids": [
+          "C-B07-011",
+          "C-B07-012",
+          "C-B07-013",
+          "C-B07-038",
+          "C-B07-039"
+        ],
+        "result": "Table1内と本文の総数・割合の対応は未解決。掲載値の感染率を補正して採用しない。"
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B07-007",
+      "title": "Extensive chameleon mortality in mechanized harvest of grapes suggests that wildlife biodiversity in the agricultural matrix may be a double-edged sword",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2351989425006407",
+      "source_record": "research/batches/B07/sources.json",
+      "inherited_access": "要旨と書誌のみ",
+      "inherited_scope": "出版社の要旨・検索表示と著者所属大学の書誌/要旨。全文Methods・Results・補足未取得。",
+      "inherited_limitations": "69%は検出爬虫類に占める割合で、畑にいたカメレオンの死亡率ではない。要旨だけで原数72/73や種、死因診断を補わない。自然死因とも分ける。",
+      "inherited_claim_ids": [
+        "C-B07-014"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B07-008",
+      "title": "Effects of early social isolation on the behaviour and performance of juvenile lizards, Chamaeleo calyptratus",
+      "url": "https://d47239b3-d0bf-4a74-98e0-2d377d9cb721.filesusr.com/ugd/d0a6b6_a8cff3946849442bbed63c6387a72d89.pdf",
+      "source_record": "research/batches/B07/sources.json",
+      "inherited_access": "著者研究室が公開した原著PDFの全文該当箇所を確認",
+      "inherited_scope": "Methods、Tables1–2、Results、Discussion、図説明。卵塊/餌課題全個体の対応表は未確認。",
+      "inherited_limitations": "早期経験の影響と、特定の相手の認識や連合学習の実証は別。餌の遅延をMethodsは発射試行まで、Results/図は捕獲までと表現し終点が不一致。給餌解析の全個体数不明。",
+      "inherited_claim_ids": [
+        "C-B07-016",
+        "C-B07-018",
+        "C-B07-028",
+        "C-B07-029",
+        "C-B07-031",
+        "C-B07-036"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B07-009",
+      "title": "Chameleons communicate with complex colour changes during contests: different body regions convey different information",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871380/",
+      "source_record": "research/batches/B07/sources.json",
+      "inherited_access": "著者公開PDFの本文・補足の該当箇所を確認",
+      "inherited_scope": "本文Methods、Results、Discussion。補足の飼育・対戦手順・写真校正の節。全写真・原数値は未再解析。",
+      "inherited_limitations": "色を操作していない相関研究。17は対戦の部分集合で17個体ではない。人の感情や全種共通の色辞典を検証していない。",
+      "inherited_claim_ids": [
+        "C-B07-022",
+        "C-B07-035"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B07-010",
+      "title": "Social costs enforce honesty of a dynamic signal of motivation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5095389/",
+      "source_record": "research/batches/B07/sources.json",
+      "inherited_access": "著者公開PDFの本文を確認",
+      "inherited_scope": "Methods（塗色、対戦、観察者）、Results、Tables1–2、Discussion。別添補足の全表・原対戦データ未解析。",
+      "inherited_limitations": "色は操作したが攻撃行動自体は無作為に操作していない。「honesty」は色と行動の一致を指す操作上の名称。観察者一致0.85/0.92は動物の長期的な性格の再現性ではない。",
+      "inherited_claim_ids": [
+        "C-B07-023",
+        "C-B07-032",
+        "C-B07-034",
+        "C-B07-035"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B07-011",
+      "title": "Communication via Biotremors in the Veiled Chameleon (Chamaeleo calyptratus): Part II—Social Contexts",
+      "url": "https://academic.oup.com/icb/article/63/2/498/7208015",
+      "source_record": "research/batches/B07/sources.json",
+      "inherited_access": "出版社索引の方法・結果・表・考察を部分確認",
+      "inherited_scope": "出版社本文索引のExperimental design、Table1、Results、Discussion、PubMed要旨。17頁の連続した全本文と全補足は未取得。",
+      "inherited_limitations": "82反復試行/398信号を独立個体に換算しない。個体別数値の矛盾の原因は未確定で割合の採用を保留。Part Iと共通系列。",
+      "inherited_claim_ids": [
+        "C-B07-024",
+        "C-B07-025",
+        "C-B07-033",
+        "C-B07-040"
+      ],
+      "current_access": {
+        "mode": "出版社検索索引の節・表とPubMed要旨",
+        "read_scope": "Methods Chameleon collection and husbandry / Experimental design、Results個体差段落、Table1、Discussionを検索索引表示で確認。連続した原PDF・全本文・Supplemental Table1は未取得。HTML/PDFの直取得は403。",
+        "tool_refs": [
+          "turn497949191search0",
+          "turn497949191search1",
+          "turn497949191search2",
+          "turn210909872search0"
+        ],
+        "full_document_obtained": false,
+        "full_document_read": false,
+        "confirmed_claim_ids": [
+          "C-B07-024",
+          "C-B07-025",
+          "C-B07-040"
+        ],
+        "result": "11個体と82試行、398振動という掲載単位を分けた。表合算396との違い、CM1の168/135、異種17/16は未解決。本文の率・個体順位は不採用。"
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B07-012",
+      "title": "The contextual separation of lateral white line patterns in chameleons",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5792910/",
+      "source_record": "research/batches/B07/sources.json",
+      "inherited_access": "原著本文・XMLの方法と結果を確認",
+      "inherited_scope": "Materials and Methods、Results、Discussion、Tables1–2。写真輪郭の全元データは再解析していない。",
+      "inherited_limitations": "個体識別に使える情報が模様にあることと、相手がそれを用いて個体を認識することは別。著者も後者を直接検証していないと明記。短期捕獲後の試験。",
+      "inherited_claim_ids": [
+        "C-B07-026",
+        "C-B07-027",
+        "C-B07-031",
+        "C-B07-035"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B07-013",
+      "title": "Testing game theory models: fighting ability and decision rules in chameleon contests",
+      "url": "https://devistuartfox.com/wp-content/uploads/2013/06/stuart-fox-2006-prslb-game-theory.pdf",
+      "source_record": "research/batches/B07/sources.json",
+      "inherited_access": "原著PDFの方法・結果・考察を確認",
+      "inherited_scope": "pp.1555–1561本文、特にp.1557の方法・モデル定義、結果とモデル限界。元対戦データは未再解析。",
+      "inherited_limitations": "前勝敗を含む当てはまりは学習機構や意識的判断の直接測定ではない。経験条件を無作為に割り付けた試験ではない。 Resultsには112対戦という別記載もあり、107との関係は未確認。主張の107はMethodsの解析対象として限定する。",
+      "inherited_claim_ids": [
+        "C-B07-030"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B07-014",
+      "title": "A multi-index approach to assessing foraging mode: a case study using chameleons",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13500167/",
+      "source_record": "research/batches/B07/sources.json",
+      "inherited_access": "原著XMLの方法・結果を確認",
+      "inherited_scope": "Materials and methods、Results、Table1、Discussion。元個体別時系列は未再解析。",
+      "inherited_limitations": "移動時間の割合は移動距離/行動範囲/出生地からの分散ではない。人に慣れたという説明は対照実験を伴わない観察上の判断。通年・全天候・全属ではない。",
+      "inherited_claim_ids": [
+        "C-B07-005",
+        "C-B07-017",
+        "C-B07-018",
+        "C-B07-031",
+        "C-B07-036"
+      ],
+      "current_access": {
+        "mode": "同一原著の再取得未達",
+        "read_scope": "S-B06-005と同じ資料。今回の取得試行は1原著として扱い、独立研究を増やさない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B07-015",
+      "title": "Predation on the chameleons Calumma crypticum Raxworthy and Nussbaum, 2006 and C. gastrotaenia (Boulenger, 1888) by the snake Compsophis infralineatus (Günther, 1882) near Mandraka, Madagascar",
+      "url": "https://www.biotaxa.org/hn/article/view/85200/80490",
+      "source_record": "research/batches/B07/sources.json",
+      "inherited_access": "公開原著2頁の本文・写真説明を確認",
+      "inherited_scope": "本文2頁、Figures1–2説明。外部動画は未閲覧。",
+      "inherited_limitations": "前者の1.5時間後不在は著者の嚥下完了推測であり完了を連続観察していない。後者も最終生死を未観察。2例から捕食率や確定死亡数を算出しない。",
+      "inherited_claim_ids": [
+        "C-B07-010"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B07-016",
+      "title": "Co-sleeping in the Indian Chameleon, Chamaeleo zeylanicus Laurenti, 1768",
+      "url": "https://www.researchgate.net/publication/385205461_Co-sleeping_in_the_Indian_Chameleon_Chamaeleo_zeylanicus_Laurenti_1768",
+      "source_record": "research/batches/B07/sources.json",
+      "inherited_access": "著者公開版の本文抽出を確認",
+      "inherited_scope": "本文pp.679–681と図説明の公開抽出。原写真や全調査台帳は未再解析。",
+      "inherited_limitations": "睡眠は姿勢・静止からの推定で生理的記録なし。性別・血縁・継続性不明。場所不足、配偶関連など代替説明を除けず友情や共同生活を示さない。",
+      "inherited_claim_ids": [
+        "C-B07-021"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B07-017",
+      "title": "Invasive chameleons released from predation display more conspicuous colors",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9094656/",
+      "source_record": "research/batches/B07/sources.json",
+      "inherited_access": "原著XMLの方法・結果・考察を確認",
+      "inherited_scope": "Materials and Methods（採集、行動、色測定、視覚モデル）、Results、Discussion。補足全体・元スペクトル未再解析。",
+      "inherited_limitations": "無作為移殖・共通環境飼育・捕食率の直接計測ではない。遺伝と環境/可塑性を分けきれないと著者も述べる。ここから捕食者が全くいない/色で生存が下がると断定しない。",
+      "inherited_claim_ids": [
+        "C-B07-037"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B08-001",
+      "title": "Female heterogamety in Madagascar chameleons (Squamata: Chamaeleonidae: Furcifer): differentiation of sex and neo-sex chromosomes",
+      "url": "https://www.nature.com/articles/srep13196",
+      "source_record": "research/batches/B08/sources.json",
+      "inherited_access": "本文の該当箇所",
+      "inherited_scope": "原著Results、Sampling、Table 1。Europe PMC原著XML PMC4541320でも確認。",
+      "inherited_limitations": "血液標本15個体。F. oustaletiは雌雄1個体ずつ。属全種・性決定原因遺伝子は実証していない。",
+      "inherited_claim_ids": [
+        "C-B08-001"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B08-002",
+      "title": "Dynamic sex chromosomes in Old World chameleons (Squamata: Chamaeleonidae)",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/jeb.13242",
+      "source_record": "research/batches/B08/sources.json",
+      "inherited_access": "本文の該当箇所",
+      "inherited_scope": "出版社本文2 Materials and methods、3 Results、4 Discussion。補足Table S1・S2のファイルは未取得。",
+      "inherited_limitations": "総37個体中32個体を著者はsiblings（きょうだい）と記載する。単一のクラッチかは補足未確認。残る5個体は南フロリダ移入集団由来。独立した37家系ではない。",
+      "inherited_claim_ids": [
+        "C-B08-002"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B08-003",
+      "title": "Heteromorphic ZZ/ZW sex chromosomes sharing gene content with mammalian XX/XY are conserved in Madagascan chameleons of the genus Furcifer",
+      "url": "https://www.nature.com/articles/s41598-024-55431-9",
+      "source_record": "research/batches/B08/sources.json",
+      "inherited_access": "本文の該当箇所",
+      "inherited_scope": "原著XML PMC10901801、Methods studied material、Table 1、Results qPCR、Figure 4説明。",
+      "inherited_limitations": "表1の13種27個体と、Furciferの7種は異なる母数。遺伝子ごとの例外あり。補足表の再計算は未実施。",
+      "inherited_claim_ids": [
+        "C-B08-003"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B08-004",
+      "title": "Incubation Temperature and Sex Ratio of the Veiled Chameleon (Chamaeleo calyptratus)",
+      "url": "https://doi.org/10.1670/33-05N.1",
+      "source_record": "research/batches/B08/sources.json",
+      "inherited_access": "要旨のみ",
+      "inherited_scope": "検索で取得した原著PDFの要旨・書誌。PDF直開きは502/503。",
+      "inherited_limitations": "掲載PDFのファイル名は別のヤモリ論文で、合冊内の要旨を読んだ段階。本文・表を確認したとはしない。2016年の再解析説明は別資料として扱う。",
+      "inherited_claim_ids": [
+        "C-B08-004"
+      ],
+      "current_access": {
+        "mode": "要旨・書誌と取得失敗",
+        "read_scope": "原著の要旨・書誌を検索表示で確認。公開合冊PDFの直開きはタイムアウト、ダウンロードは503でMethodsは未取得。",
+        "tool_refs": [
+          "turn606466607search35",
+          "turn210909872search20",
+          "turn720836319view0"
+        ],
+        "full_document_obtained": false,
+        "full_document_read": false,
+        "result": "2005原実験の全個体対応を独自に確認したとはしない。2016年に再解析された同じデータを追試として加算しない。"
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B08-005",
+      "title": "Multifactorial Sex Determination in Chameleons",
+      "url": "https://doi.org/10.1670/15-003",
+      "source_record": "research/batches/B08/sources.json",
+      "inherited_access": "本文の該当箇所",
+      "inherited_scope": "著者研究室からリンクされた出版版PDF pp.548–550、方法・結果・図2説明。",
+      "inherited_limitations": "新しい4クラッチ178卵と、Andrews2005のデータ再解析を含む。同一データを独立実験として再加算しない。原産地不明。",
+      "inherited_claim_ids": [
+        "C-B08-005",
+        "C-B08-006",
+        "C-B08-028",
+        "C-B08-032"
+      ],
+      "current_access": {
+        "mode": "著者研究室からリンクされた出版版PDF",
+        "url": "https://d47239b3-d0bf-4a74-98e0-2d377d9cb721.filesusr.com/ugd/d0a6b6_7f58378a24ca458c893928904f566877.pdf",
+        "read_scope": "pp.548–550 Materials and Methods（Egg Incubation / Statistical Analyses）、Results、Fig.2説明を抽出文で再確認。PDF p.549を画像表示してFig.2の新実験と2005再解析の区別を目視した。",
+        "full_document_obtained": true,
+        "full_document_read": false,
+        "confirmed_claim_ids": [
+          "C-B08-005",
+          "C-B08-006",
+          "C-B08-028",
+          "C-B08-032"
+        ],
+        "result": "初期卵重、4腹178卵、81孵化、温度との関係と再解析の非独立性を保持。母親・卵ごとの生データ全行は再解析していない。",
+        "obtained_file": {
+          "filename": "ballen2016.pdf",
+          "bytes": 201865,
+          "sha256": "f8a1101f292b65cd9d9637db6d3aab80d738ba9fae8bab19ea5e61cf7c86e4da",
+          "stored_in_repository": false
+        }
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B08-006",
+      "title": "Multiple paternity and sperm storage in the Cape Dwarf Chameleon (Bradypodion pumilum)",
+      "url": "https://pure.uj.ac.za/en/publications/multiple-paternity-and-sperm-storage-in-the-cape-dwarf-chameleon-/",
+      "source_record": "research/batches/B08/sources.json",
+      "inherited_access": "要旨のみ",
+      "inherited_scope": "著者所属機関の書誌・要旨。SANBI公開PDFは403。",
+      "inherited_limitations": "母親・子の遺伝子比較6組と組織46雌は同じ母数ではない。保存の最長期間を確定しない。",
+      "inherited_claim_ids": [
+        "C-B08-007",
+        "C-B08-008"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B08-007",
+      "title": "Evolutionary origins of viviparity in Chamaeleonidae",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/jzs.12328",
+      "source_record": "research/batches/B08/sources.json",
+      "inherited_access": "本文の該当箇所",
+      "inherited_scope": "著者公開出版版PDF pp.285–289、Table 1–2、Methods、Results。PDF p.288を画像確認。",
+      "inherited_limitations": "6遺伝子174種の既存系統樹と文献の繁殖様式を解析。生体実験・241種全種調査ではない。繁殖様式の根拠票は著者請求扱いで未取得。連絡はしない。",
+      "inherited_claim_ids": [
+        "C-B08-009",
+        "C-B08-010"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B08-008",
+      "title": "Effects of temperature and moisture on embryonic diapause of the veiled chameleon (Chamaeleo calyptratus)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15286942/",
+      "source_record": "research/batches/B08/sources.json",
+      "inherited_access": "要旨のみ",
+      "inherited_scope": "PubMedに収録された原著要旨。",
+      "inherited_limitations": "卵・母親の数、温度処理の全条件、方法・図表未取得。要旨の範囲を飼育推奨値へ広げない。",
+      "inherited_claim_ids": [
+        "C-B08-012"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B08-009",
+      "title": "Effects of temperature on embryonic development of the veiled chameleon, Chamaeleo calyptratus",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17890118/",
+      "source_record": "research/batches/B08/sources.json",
+      "inherited_access": "要旨のみ",
+      "inherited_scope": "PubMed原著要旨・出版社の方法冒頭（2004/2005年の飼育卵）。",
+      "inherited_limitations": "標本数・胚段階別の除外・2005年資料との卵個体の重複は未確定。",
+      "inherited_claim_ids": [
+        "C-B08-013"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B08-010",
+      "title": "A unique life history among tetrapods: an annual chameleon living mostly as an egg",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18591659/",
+      "source_record": "research/batches/B08/sources.json",
+      "inherited_access": "要旨・本文一部",
+      "inherited_scope": "PubMed原著要旨と検索で返ったPMC本文冒頭。PMC直開きは確認画面、Europe PMC XMLは500。 独立レビュー担当はPMCのDiscussionの産卵・孵化時期による卵内期間の推定記述を追加確認。初稿担当の全文未取得と区別する。",
+      "inherited_limitations": "Ranobeの方法・個体追跡・成長値を未確認。B02にあるS-B02-057と同一研究。",
+      "inherited_claim_ids": [
+        "C-B08-014",
+        "C-B08-033",
+        "C-B08-034"
+      ],
+      "current_access": {
+        "mode": "PMC HTMLのMethods・Results・Discussion",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2449350/",
+        "read_scope": "Methodsの4調査期と標本、7個体の電波追跡、Results、Fig.2/Table1説明、Discussionの卵期間推定と死亡観察を読んだ。全論文を全文読了したとは数えない。",
+        "tool_refs": [
+          "turn296080219view1",
+          "turn510503007view0"
+        ],
+        "full_document_obtained": false,
+        "full_document_read": false,
+        "confirmed_claim_ids": [
+          "C-B08-014",
+          "C-B08-033",
+          "C-B08-034"
+        ],
+        "result": "旧台帳の要旨・本文一部から該当Methods/Discussionへ前進。同じ原著の再確認で新しい独立研究は0。"
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B08-011",
+      "title": "Highly variable lifespan in an annual reptile, Labord’s chameleon (Furcifer labordi)",
+      "url": "https://www.nature.com/articles/s41598-017-11701-3",
+      "source_record": "research/batches/B08/sources.json",
+      "inherited_access": "本文の該当箇所",
+      "inherited_scope": "出版社全文と原著XML PMC5595997。Results、Capture-mark-recapture、Experimental field enclosures、統計・図1/2説明。",
+      "inherited_limitations": "捕獲件数と固有個体数を分離。卵詰まり死3雌は生存解析で打切り。追加の雌1個体は野外の後に飼育。B02既収録と同一研究。",
+      "inherited_claim_ids": [
+        "C-B08-015",
+        "C-B08-016",
+        "C-B08-017",
+        "C-B08-019",
+        "C-B08-020",
+        "C-B08-025"
+      ],
+      "current_access": {
+        "mode": "Europe PMC公式XML",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5595997/fullTextXML",
+        "read_scope": "Results、Discussion、Materials and Methods（Capture-mark-recapture / Experimental field enclosures）、Figs.1–2説明を抽出して再読。成長、最初の確認日、再抱卵、40飼育個体、打ち切り、別雌の16か月を確認。全頁・全原データの読了や再解析はしない。",
+        "full_document_obtained": true,
+        "full_document_read": false,
+        "confirmed_claim_ids": [
+          "C-B08-015",
+          "C-B08-016",
+          "C-B08-017",
+          "C-B08-019",
+          "C-B08-020",
+          "C-B08-025"
+        ],
+        "result": "雌雄の最大値と別の長寿雌、中央値と全原因死亡を混同しない。",
+        "obtained_file": {
+          "filename": "life2017.xml",
+          "bytes": 41480,
+          "sha256": "00abf6b3d177fe6335a56daa4368f85627ac9ccc227344cd8ec2f7cbf3aadf67",
+          "stored_in_repository": false
+        }
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B08-012",
+      "title": "Evaluation of the Sex and Species Distribution, Breeding, and Life Expectancy of Zoo-Housed Chameleons",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/zoo.70078",
+      "source_record": "research/batches/B08/sources.json",
+      "inherited_access": "本文の該当箇所",
+      "inherited_scope": "出版社本文と原著XML PMC13650796。Methods、Tables 5–6、Discussion。",
+      "inherited_limitations": "1980〜2024年の登録施設記録。出生当日死を除外し、外れ値処理がある。補足と契約下の元データは未取得。本文の総種数202を採用分類241へ転記しない。",
+      "inherited_claim_ids": [
+        "C-B08-021",
+        "C-B08-022",
+        "C-B08-023"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B08-013",
+      "title": "New distribution records, observations on natural history, and notes on reproduction of the poorly known Sudanese Unicorn Chameleon (Chamaeleonidae: Trioceros conirostratus) from Uganda, Africa",
+      "url": "https://amphibian-reptile-conservation.org/pdfs/Volume/Vol_12_no_2/ARC_12_2_%5BGeneral_Section%5D_83-89_e160_low_res.pdf",
+      "source_record": "research/batches/B08/sources.json",
+      "inherited_access": "本文の該当箇所",
+      "inherited_scope": "出版版PDF pp.84–85、方法・結果、表1の説明。公開日2018-09-09。",
+      "inherited_limitations": "生殖器官を調べた雌は1個体。12は胚の数で、出産成功数ではない。全標本の再同定・標本番号と現分類の全面照合は未実施。",
+      "inherited_claim_ids": [
+        "C-B08-011",
+        "C-B08-018"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B08-014",
+      "title": "Developmental plasticity in reptiles: Insights into thermal and maternal effects on chameleon phenotypes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29682910/",
+      "source_record": "research/batches/B08/sources.json",
+      "inherited_access": "要旨のみ",
+      "inherited_scope": "PubMed原著要旨・出版書誌。",
+      "inherited_limitations": "5クラッチ・5処理。個体数と2005/2016年資料とのデータ同一性は方法未取得のため未確認。独立な第三の再現実験とは数えない。",
+      "inherited_claim_ids": [
+        "C-B08-024"
+      ],
+      "current_access": {
+        "mode": "今回の再取得なし",
+        "read_scope": "既存研究台帳・追補に明示された原資料確認範囲を継承。本文執筆のため台帳を再読したことを、原資料を新たに読んだこととは数えない。",
+        "full_document_obtained": false,
+        "full_document_read": false
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B08-015",
+      "title": "Chamaeleo calyptratus (veiled chameleon) chromosome-scale genome assembly and annotation provides insights into the evolution of reptiles and developmental mechanisms",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11398420/",
+      "source_record": "research/batches/B08/sources.json",
+      "inherited_access": "本文の該当箇所",
+      "inherited_scope": "原著XMLのResults Environmental impact on sex determination、Methods Environment and sex determination / Sex chromosome analysis。補足S13の全データ・図を未照合。",
+      "inherited_limitations": "今回取得した版は査読前。正式出版版を今回の検索では特定できず、存在しないとは断定しない。新しい温度実験とNielsen2018由来RAD-seq再解析を分ける。4温度・3母体の範囲を超えて温度作用が絶対にないとはしない。",
+      "inherited_claim_ids": [
+        "C-B08-026",
+        "C-B08-027",
+        "C-B08-029",
+        "C-B08-030",
+        "C-B08-031",
+        "C-B08-032"
+      ],
+      "current_access": {
+        "mode": "Europe PMC公式XMLと公式補足ZIP",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11398420/fullTextXML?format=xml",
+        "read_scope": "Results Environmental impact on sex determination、Methods Environment and sex determination / Sex chromosome analysisを再読。補足PDF19頁S13E–Gを画像で確認。補足ZIPの全ファイル・全卵行を読んだわけではない。",
+        "full_document_obtained": true,
+        "full_document_read": false,
+        "supplement_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11398420/supplementaryFiles",
+        "confirmed_claim_ids": [
+          "C-B08-026",
+          "C-B08-027",
+          "C-B08-029",
+          "C-B08-030",
+          "C-B08-031",
+          "C-B08-032"
+        ],
+        "result": "192投入/190性判定、70日まで共通温度、外形と遺伝的な目印の5不一致、解剖時卵重を区別。査読前版として扱う。",
+        "obtained_file": {
+          "filename": "shylo2024.xml",
+          "bytes": 171906,
+          "sha256": "7601f6b4f81f2eca9af31e1ed03b678bf9f9c032a7bcbac8c694c715d6ec2961",
+          "stored_in_repository": false
+        },
+        "obtained_supplement": {
+          "filename": "shylo2024_supp.zip",
+          "bytes": 5318971,
+          "sha256": "e94663e192358cd7bcc0b22eb1a4ccf21bff243fc4fcf1b5c1fa2b8ca15dfe61",
+          "stored_in_repository": false
+        }
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    },
+    {
+      "source_id": "S-B09-020",
+      "title": "First evidence of yearly allochrony in a terrestrial vertebrate: A case study of an annual chameleon",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12188629/",
+      "source_record": "research/batches/B09/followups/2026-11-22-seasonal-reproduction/records.json",
+      "inherited_access": "PMC全文とEurope PMCの原文XML。Methods、Results、Discussion、Table1と図説明、データ公開声明を確認。原データ・MARK解析の再実行はできていない。",
+      "inherited_scope": "PMC全文とEurope PMCの原文XML。Methods、Results、Discussion、Table1と図説明、データ公開声明を確認。原データ・MARK解析の再実行はできていない。",
+      "inherited_limitations": "",
+      "inherited_claim_ids": [
+        "C-B09-038",
+        "C-B09-039",
+        "C-B09-041"
+      ],
+      "current_access": {
+        "mode": "出版社・PMC検索索引の本文部分",
+        "read_scope": "Results・Discussionの年周期と二度目の繁殖推定を検索索引で確認。PMC直開きは確認画面、公式XMLの新規取得は500。Methods・原データは今回新たに再確認していない。既存B09追補に登録済みの原著を再発見し、重複Sを発行しなかった。",
+        "tool_refs": [
+          "turn564759202search0",
+          "turn564759202search1",
+          "turn296080219view0"
+        ],
+        "full_document_obtained": false,
+        "full_document_read": false,
+        "confirmed_claim_ids": [
+          "C-B09-038",
+          "C-B09-039",
+          "C-B09-041"
+        ],
+        "result": "奇偶年群の時間的分離は人口統計からの解釈で、遺伝的隔離の実証としない。"
+      },
+      "new_independent_study": false,
+      "third_party_copy_committed": false
+    }
+  ],
+  "failed_downloads": [
+    {
+      "file": "andrews2005.pdf",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "file": "vibration2023.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "file": "parasite2019.pdf",
+      "status": 200,
+      "mime": "text/html;charset=UTF-8",
+      "bytes": 10925
+    },
+    {
+      "file": "shylo2024.xml",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "file": "perch2025.xml",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12547089/fullTextXML",
+      "error": "The read operation timed out"
+    },
+    {
+      "file": "foraging2025.xml",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13500167/fullTextXML",
+      "error": "The read operation timed out"
+    },
+    {
+      "file": "parasite2019.xml",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6812308/fullTextXML",
+      "error": "The read operation timed out"
+    },
+    {
+      "file": "vibration2023.pdf",
+      "url": "https://academic.oup.com/icb/article-pdf/63/2/498/51232966/icad084.pdf",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ]
+}

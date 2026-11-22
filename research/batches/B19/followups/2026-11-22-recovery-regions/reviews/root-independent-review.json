@@ -1,0 +1,1872 @@
+{
+  "reviewer": "/root",
+  "independent_of_author": true,
+  "human_peer_review": false,
+  "review_date": "2026-11-22",
+  "reviewed_snapshot": "drafts/v0.1-initial/",
+  "chapters": [
+    "CH16",
+    "CH17",
+    "CH18",
+    "CH19"
+  ],
+  "paragraphs_read": 94,
+  "body_characters": 25145,
+  "formal_questions": 20,
+  "unique_claim_ids": 58,
+  "unique_source_ids": 24,
+  "overall_verdict": "限定稿は概ね根拠の範囲を守る。3点の明確化と追加取得範囲の整理後に再確認する。",
+  "findings": [
+    {
+      "id": "ROOT-REG-001",
+      "severity": "medium",
+      "paragraph_ids": [
+        "R2-CH17-P005"
+      ],
+      "finding": "旧Chamaeleo pumilusの比較を現在のBradypodion pumilumへつなぐ説明に、旧分類範囲の未確定が明示されない。",
+      "evidence": "B10 U-B10-014は旧pumilusの現行分類対応を未解決としている。C-B09-023も方法と全標本は未再読。",
+      "required_change": "旧名の全個体を現行の一種へ一括配賦した説明にならないよう、標本・産地の照合が残ることを本文とmapへ明記する。"
+    },
+    {
+      "id": "ROOT-REG-002",
+      "severity": "medium",
+      "paragraph_ids": [
+        "R2-CH19-P006"
+      ],
+      "finding": "表の雄4個体の12.5mmが平均/最小/最大不明である点は正しいが、図2Aは写真の成体雄にSVL12.5mmと個体の説明を付けている。表の曖昧さだけから小さい個体報告そのものを否定する読みにならないようにする。",
+      "evidence": "Rabearivony et al.2026 p.125 Fig.2Aとp.126 Table1/2をPDF原画像で独立に確認。方法は体サイズ・外形から齢と性を判定、保存標本なし。",
+      "required_change": "表の集計値と写真の個体説明を別記し、表だけで世界順位を確定しないという範囲へ限定する。写真が成体と呼ぶ事実と、独立の成熟確認・順位監査が未了であることを区別する。必要なら新追補Cへ写真説明を登録する。"
+    },
+    {
+      "id": "ROOT-REG-003",
+      "severity": "medium",
+      "paragraph_ids": [
+        "R2-CH18-P008",
+        "R2-CH18-P021"
+      ],
+      "finding": "「基準日側の記録」は実際の閲覧日・保存版が明確でなく、2026-11-20時点の現況を復元したようにも読める。確認したB09台帳は2026-11-21閲覧を含み、現在頁も更新日不明。",
+      "evidence": "B09 S009/S017とC019/C029、現行source-access.jsonのcutoff_handling。",
+      "required_change": "締切当日の保存版が確認できなければ「既存の確認記録」と表現し、実閲覧日を取得記録へ置く。11/22の現ページを11/20の証明へ戻さない。"
+    },
+    {
+      "id": "ROOT-REG-004",
+      "severity": "low",
+      "paragraph_ids": [
+        "R2-CH17-P015",
+        "R2-CH17-P017",
+        "R2-CH19-P022"
+      ],
+      "finding": "要旨限定は初稿時点の正確な表示だったが、独立レビュー中にRhampholeon2022の正式29頁PDFを取得できた。",
+      "evidence": "出版社PDF https://oaj.fupress.net/index.php/ah/article/download/12978/11425/46841 4777645bytes SHA256 4deb9be4311698bbb4c97d75008e7b35d6c83be8da81b2ff9e2152994b7bd628。pp85–87の要旨・所属・方法をrootが読解。別のSANBI取得物は1頁抜粋のみ。",
+      "required_change": "作者が追加で読めた範囲だけ取得記録を更新する。全29頁読了・全診断確認としない。初稿の要旨限定履歴は維持し、本文の現行範囲が増えた場合は対応を記録する。"
+    }
+  ],
+  "primary_rechecks": [
+    {
+      "source_id": "S-B09-016",
+      "same_publication_as": "S-B10-008",
+      "url": "https://www.herpconbio.org/Volume_21/Issue_1/Marquis_etal_2026.pdf",
+      "scope": "pp103–107 Methods/Results/Table1原画像、季節解析の調査日数補正、種群扱い、標識なし。全19頁読了ではない。",
+      "result": "195日・158/37・80%夜・577累積観察・地域スタッフの明記・群の扱いを支持。",
+      "web_ref": "turn902796358view1"
+    },
+    {
+      "source_id": "S-B09-006",
+      "same_publication_as": "S-B10-011",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3233692/fullTextXML",
+      "scope": "Table1、F.cephalolepis/polleni種別節、島別の在来/移入/誤記録をXMLで確認。図原画像未照合。",
+      "result": "島と由来を区別する段落を支持。"
+    },
+    {
+      "source_id": "S-B09-004",
+      "url": "https://wwfeu.awsassets.panda.org/downloads/a-brief-overview-of-the-natural-history-of-the-recently-described--miniaturised-leaf-.pdf",
+      "sha256": "3aa6c778078eebed285131a775b831f59f4319f4fee84718a265279685b25efc",
+      "scope": "pp123–126抽出本文、p125 Fig2とp126Tables1/2原画像。全6頁読了ではない。",
+      "result": "7個体/2100m/14区画/翌朝放逐/標本なしを支持。表の集計単位不明を維持する一方、Fig2の個体説明を追加するよう指摘。"
+    },
+    {
+      "source_id": "S-B09-022",
+      "url": "https://oaj.fupress.net/index.php/ah/article/download/12978/11425/46841",
+      "sha256": "4deb9be4311698bbb4c97d75008e7b35d6c83be8da81b2ff9e2152994b7bd628",
+      "scope": "29頁PDF取得、読解はpp85–87。六新種・五山地・所属・8種56形態標本・性別分割をしない方法。全診断・全表未確認。",
+      "result": "初稿の要旨に限定した主張を支持。全文取得だけで全読了へ進めない。",
+      "web_ref": "turn511763707view0"
+    }
+  ],
+  "paragraph_checks": [
+    {
+      "paragraph_id": "R2-CH16-P001",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-002",
+        "C-B09-008",
+        "C-B09-026",
+        "C-B09-028"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-001",
+        "S-B09-004",
+        "S-B09-016",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH16-P002",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-001",
+        "C-B09-002",
+        "C-B09-003"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-001",
+        "S-B09-006",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH16-P003",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-003",
+        "C-B09-014",
+        "C-B09-015"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-001",
+        "S-B09-006",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH16-P004",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-004",
+        "C-B09-005",
+        "C-B09-006",
+        "C-B09-001"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-002",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH16-P005",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-046",
+        "C-B09-028"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-016"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH16-P006",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-026",
+        "C-B09-046"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-016"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH16-P007",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-046",
+        "C-B09-026"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-016"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH16-P008",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-028",
+        "C-B09-046"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-016"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH16-P009",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B08-014",
+        "C-B09-046"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B08-010",
+        "S-B09-016"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH16-P010",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B08-014",
+        "C-B08-015",
+        "C-B08-019"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B08-010",
+        "S-B08-011"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH16-P011",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-008"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-004"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH16-P012",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-008",
+        "C-B09-009"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-004"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH16-P013",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-007",
+        "C-B09-030"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-003",
+        "S-B09-004",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH16-P014",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-024",
+        "C-B09-002"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-001",
+        "S-B09-014",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH16-P015",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-004"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-002"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH16-P016",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-005"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-002"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH16-P017",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-006"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-002"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH16-P018",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-027",
+        "C-B09-001"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-002",
+        "S-B09-016",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH16-P019",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-047"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-002",
+        "S-B09-004",
+        "S-B09-016"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH16-P020",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-002",
+        "C-B09-008",
+        "C-B09-026",
+        "C-B08-014"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B08-010",
+        "S-B09-001",
+        "S-B09-004",
+        "S-B09-016",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH16-P021",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-046",
+        "C-B09-008",
+        "C-B09-027"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-002",
+        "S-B09-004",
+        "S-B09-016"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH16-P022",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-004",
+        "C-B09-008",
+        "C-B09-026",
+        "C-B09-028"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-002",
+        "S-B09-004",
+        "S-B09-016"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P001",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-002",
+        "C-B09-010",
+        "C-B09-023"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-001",
+        "S-B09-005",
+        "S-B09-013",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P002",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-001",
+        "C-B09-002"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-001",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P003",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-001",
+        "C-B09-002",
+        "C-B09-045"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-001",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P004",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-001",
+        "C-B09-019",
+        "C-B09-020",
+        "C-B09-032"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-006",
+        "S-B09-008",
+        "S-B09-009",
+        "S-B09-010",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P005",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-023",
+        "C-B09-002"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-001",
+        "S-B09-013",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [
+        "ROOT-REG-001"
+      ],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P006",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-023"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-013"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P007",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-024",
+        "C-B09-002"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-001",
+        "S-B09-014",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P008",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-010",
+        "C-B09-001"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-005",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P009",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-010",
+        "C-B09-011"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-005"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P010",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-011"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-005"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P011",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-011"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-005"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P012",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-012"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-005"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P013",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-013"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-005"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P014",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-012"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-005"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P015",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-044"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-022"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [
+        "ROOT-REG-004"
+      ],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P016",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-044",
+        "C-B09-001"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-018",
+        "S-B09-022"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P017",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-048"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-022"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [
+        "ROOT-REG-004"
+      ],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P018",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-002",
+        "C-B09-023",
+        "C-B09-020"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-001",
+        "S-B09-010",
+        "S-B09-013",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P019",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-010",
+        "C-B09-011",
+        "C-B09-001"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-005",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P020",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-002",
+        "C-B09-023",
+        "C-B09-044"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-001",
+        "S-B09-013",
+        "S-B09-018",
+        "S-B09-022"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P021",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-011",
+        "C-B09-023",
+        "C-B09-044"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-005",
+        "S-B09-013",
+        "S-B09-022"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P022",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-010",
+        "C-B09-012",
+        "C-B09-013"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-005"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH17-P023",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-002",
+        "C-B09-010",
+        "C-B09-023",
+        "C-B09-044"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-001",
+        "S-B09-005",
+        "S-B09-013",
+        "S-B09-018",
+        "S-B09-022"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P001",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-002",
+        "C-B09-015",
+        "C-B09-017",
+        "C-B09-018",
+        "C-B09-032"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-001",
+        "S-B09-006",
+        "S-B09-007",
+        "S-B09-008",
+        "S-B09-010",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P002",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-015",
+        "C-B09-019",
+        "C-B09-020",
+        "C-B09-032"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-006",
+        "S-B09-008",
+        "S-B09-009",
+        "S-B09-010"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P003",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-014"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-006"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P004",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-015",
+        "C-B09-032"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-006",
+        "S-B09-008",
+        "S-B09-010"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P005",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-016"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-006"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P006",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-017",
+        "C-B09-001"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-007",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P007",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-017"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-007"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P008",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-029"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-017"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [
+        "ROOT-REG-003"
+      ],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P009",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-018"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-008"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P010",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-018"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-008"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P011",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-045",
+        "C-B09-001"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-001",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P012",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-045",
+        "C-B09-022"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-001",
+        "S-B09-012",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P013",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-033",
+        "C-B09-037",
+        "C-B09-043"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-019",
+        "S-B09-020"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P014",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-033"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-019"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P015",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-034",
+        "C-B09-036"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-019"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P016",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-035"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-019"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P017",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-037",
+        "C-B09-038",
+        "C-B09-043"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-019",
+        "S-B09-020"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P018",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-039"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-020"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P019",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-040"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-020"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P020",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-041",
+        "C-B09-043",
+        "C-B09-001"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-018",
+        "S-B09-019",
+        "S-B09-020"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P021",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-019",
+        "C-B09-020",
+        "C-B09-001"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-009",
+        "S-B09-010",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [
+        "ROOT-REG-003"
+      ],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P022",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-021"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-009",
+        "S-B09-010"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P023",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-020"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-010"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P024",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-015",
+        "C-B09-020",
+        "C-B09-032"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-006",
+        "S-B09-008",
+        "S-B09-010"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH18-P025",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-015",
+        "C-B09-017",
+        "C-B09-018",
+        "C-B09-020",
+        "C-B09-022",
+        "C-B09-043"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-006",
+        "S-B09-007",
+        "S-B09-008",
+        "S-B09-010",
+        "S-B09-012",
+        "S-B09-019",
+        "S-B09-020"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P001",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-030",
+        "C-B09-007",
+        "C-B09-024",
+        "C-B09-025",
+        "C-B02-048"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B02-024",
+        "S-B09-003",
+        "S-B09-004",
+        "S-B09-014",
+        "S-B09-015",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P002",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-030",
+        "C-B09-049"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-003",
+        "S-B09-004",
+        "S-B09-005",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P003",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-049"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-003",
+        "S-B09-005"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P004",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-007",
+        "C-B09-030"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-003",
+        "S-B09-004",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P005",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-007"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-003"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P006",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-009",
+        "C-B09-030"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-003",
+        "S-B09-004",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [
+        "ROOT-REG-002"
+      ],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P007",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-007",
+        "C-B09-008",
+        "C-B09-009",
+        "C-B09-030"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-003",
+        "S-B09-004",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P008",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-030"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-003",
+        "S-B09-004",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P009",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-024"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-014"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P010",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B02-048"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B02-024"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P011",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B02-048"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B02-024"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P012",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-008",
+        "C-B09-046"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-004",
+        "S-B09-016"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P013",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-025",
+        "C-B05-015"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B05-003",
+        "S-B09-015"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P014",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B05-015",
+        "C-B05-018",
+        "C-B09-025"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B05-003",
+        "S-B09-015"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P015",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B05-016",
+        "C-B05-017"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B05-003"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P016",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-025",
+        "C-B05-015"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B05-003",
+        "S-B09-015"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P017",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B08-015"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B08-011"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P018",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B08-016",
+        "C-B08-017"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B08-011"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P019",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B08-014",
+        "C-B08-019"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B08-010",
+        "S-B08-011"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P020",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B08-019",
+        "C-B08-020"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B08-011"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P021",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-004",
+        "C-B09-005",
+        "C-B09-006",
+        "C-B09-027"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-002",
+        "S-B09-016"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P022",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-011",
+        "C-B09-044",
+        "C-B09-030"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-003",
+        "S-B09-004",
+        "S-B09-005",
+        "S-B09-018",
+        "S-B09-022"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [
+        "ROOT-REG-004"
+      ],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P023",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-030",
+        "C-B09-001",
+        "C-B09-007",
+        "C-B09-009"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B09-003",
+        "S-B09-004",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    },
+    {
+      "paragraph_id": "R2-CH19-P024",
+      "text_read": true,
+      "claim_ids_compared": [
+        "C-B09-024",
+        "C-B09-025",
+        "C-B09-030",
+        "C-B08-019"
+      ],
+      "source_ids_checked_for_existence": [
+        "S-B08-011",
+        "S-B09-003",
+        "S-B09-004",
+        "S-B09-014",
+        "S-B09-015",
+        "S-B09-018"
+      ],
+      "text_hash_matches": true,
+      "body_count_matches": true,
+      "text_in_manuscript": true,
+      "finding_ids": [],
+      "review_level": "全段落を読み、台帳の主張・条件・限界と照合。原著の新規独立確認はprimary_rechecksの指定箇所のみ。",
+      "scientific_acceptance_granted": false
+    }
+  ],
+  "limits": [
+    "58主張の台帳対応を独立点検したが、全出典全頁の独立通読ではない。",
+    "初稿、既存台帳、本文にレビュー担当から変更を加えていない。",
+    "科学的受入0・章全体受入0を維持。"
+  ],
+  "reviewed_files": [
+    {
+      "path": "CH16.md",
+      "sha256": "c7199f82566ce8e61be2703b19fdd2e2a969a88823fa705692c26e6d6a8da9a3"
+    },
+    {
+      "path": "CH17.md",
+      "sha256": "535323a821e09a47d25279fac97f1e53604eb694bdd7852ae6dd012c4edba242"
+    },
+    {
+      "path": "CH18.md",
+      "sha256": "e0ef73dcca90127bc80ad1d66b79a251d37d2218fed9f6e919afa3e298d5e1bb"
+    },
+    {
+      "path": "CH19.md",
+      "sha256": "978a36ad97243835a728ce4e4558e02b0495522243fbb9efcbd66455c0177655"
+    },
+    {
+      "path": "paragraph-map.json",
+      "sha256": "a980def8740077f8891787bdcb6023eebb1c373c6bb6c8d3a94daa2dc2182b6d"
+    }
+  ]
+}

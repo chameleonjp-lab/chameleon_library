@@ -1,0 +1,234 @@
+{
+  "review_id": "B19-RECOVERY-ORIGINS-INDEPENDENT-ECOLOGY-V01",
+  "review_date": "2026-11-22",
+  "scope_note": "実際に閲読できた箇所だけを記録する。未取得・検索索引・抽出テキスト・公開一覧は本文や原画像と区別する。",
+  "checks": [
+    {
+      "check_id": "OR-SC-01",
+      "source_ids": [
+        "S-B01-011"
+      ],
+      "paragraph_ids": [
+        "R2-CH03-P021",
+        "R2-CH03-P022"
+      ],
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0154144",
+      "doi": "10.1371/journal.pone.0154144",
+      "access_result": "原著HTMLの該当節を今回独立に閲読",
+      "locations_read": [
+        "Methods: Species tree reconstruction and divergence dating",
+        "Results: Species tree analysis and divergence dating",
+        "Supporting Informationの公開一覧"
+      ],
+      "verified_scope": "Methodsのminimum 18 Ma、lognormal mean 18/SD 0.13とResultsの16.7 [12.8–20.8] Maを照合。2対象種の分岐5.6 [3.7–7.8]、別速度8.5 [6.6–10.4]の記載を照合。",
+      "limits": "原画像の独立照合、入力XML、offset指定、再計算は行っていない。記述の不一致から下限違反を断定しない。個体129の全標本表は今回再点検していない。",
+      "evidence_refs": [
+        "turn579284436view2",
+        "turn579284436view3"
+      ],
+      "outcome": "本文が方法と結果の不一致を保留する扱いは妥当。"
+    },
+    {
+      "check_id": "OR-SC-02",
+      "source_ids": [
+        "S-B01-010"
+      ],
+      "paragraph_ids": [
+        "R2-CH03-P005",
+        "R2-CH03-P023"
+      ],
+      "url": "https://doi.org/10.1093/sysbio/syaf088",
+      "doi": "10.1093/sysbio/syaf088",
+      "access_result": "著者稿PDFの抽出テキストと出版社・PMCの検索索引を今回独立に閲読",
+      "locations_read": [
+        "著者稿Table 1のChamaeleo andrusovi行（抽出表示1230–1316付近）",
+        "検索索引のSupermatrix構成"
+      ],
+      "verified_scope": "Table 1にC. andrusoviとKNM-RU18340が同じ較正行に現れることを抽出テキストで照合。supermatrixの433アガマ分類単位に対する205カメレオン外群を検索索引で照合。",
+      "limits": "著者稿はORIGINAL UNEDITED MANUSCRIPT。最終組版表の原画像は未確認。PDF screenshotは400で失敗。ゲノム側5種の全標本表は今回再点検していない。化石番号の原記載対応はOR-SC-07の既存確認継承。",
+      "evidence_refs": [
+        "turn111059800search1",
+        "turn111059800search2",
+        "turn111059800search3",
+        "turn575026457view0",
+        "turn348142321view2"
+      ],
+      "outcome": "著者稿と最終組版・実入力を区別している本文の留保を維持。"
+    },
+    {
+      "check_id": "OR-SC-03",
+      "source_ids": [
+        "S-B01-010"
+      ],
+      "paragraph_ids": [
+        "R2-CH03-P024"
+      ],
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.ngf1vhj62",
+      "doi": "10.5061/dryad.ngf1vhj62",
+      "access_result": "研究データの公開一覧とREADMEを今回独立に閲読",
+      "locations_read": [
+        "ファイル14–18の一覧",
+        "READMEの入力説明"
+      ],
+      "verified_scope": "年代計算用XML入力が公開一覧に列挙されていることを確認。",
+      "limits": "XMLの中身は取得・閲読していない。枝、化石名、offsetの設定や計算への影響は未確認。公開一覧の確認を解析再実行としない。",
+      "evidence_refs": [
+        "turn348142321view1"
+      ],
+      "outcome": "所在と内容確認を分ける扱いは妥当。取得手順は本文外へ整理を依頼。"
+    },
+    {
+      "check_id": "OR-SC-04",
+      "source_ids": [
+        "S-B02-020"
+      ],
+      "paragraph_ids": [
+        "R2-CH06-P006"
+      ],
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13398984/",
+      "doi": "10.1111/joa.70194",
+      "access_result": "原著HTMLの該当節・表を今回独立に閲読",
+      "locations_read": [
+        "MethodsとTable 1",
+        "Resultsの石灰化した歯周組織記述",
+        "Discussionの先行研究との比較"
+      ],
+      "verified_scope": "Chamaeleo sp. UAMZ R375のgross/microCT、Trioceros sp. UAMZ R958の新規薄切標本を区別。T. johnstoni CMNAR12588–2の既存切片との違いも確認。石灰化した組織の説明を柔らかな歯根膜へ言い換えていない。",
+      "limits": "組織図の原画像、全標本の再同定、異なる論文間の同一切片比較は行っていない。組織命名の解釈差を解決したとはしない。",
+      "evidence_refs": [
+        "turn579284436view4",
+        "turn579284436view5",
+        "turn575026457view3"
+      ],
+      "outcome": "対象標本を分ける本文は原著表と対応。用語の平易な説明は補強を推奨。"
+    },
+    {
+      "check_id": "OR-SC-05",
+      "source_ids": [
+        "S-B02-004"
+      ],
+      "paragraph_ids": [
+        "R2-CH06-P005",
+        "R2-CH06-P006"
+      ],
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/joa.70059",
+      "doi": "10.1111/joa.70059",
+      "access_result": "原著HTMLの該当節を今回独立に閲読。Europe PMC XML取得は別途HTTP500",
+      "locations_read": [
+        "公開日表示",
+        "Abstract、Introduction末尾",
+        "Methods 2.1–2.8"
+      ],
+      "verified_scope": "2025年11月19日初公開、2026年巻号。エボシカメレオンの胚・孵化後段階と、別の比較爬虫類を区別。2か月幼体の標識は2群各4、microCTは胚5標本と本文Methodsにあり、これを研究全体の総個体数とはしていない。",
+      "limits": "Table S1/S3の全標本内訳、全Results/Discussion、原画像は今回再点検していない。細胞系譜や新しい細胞型に関する限定は既存台帳の確認を継承。",
+      "evidence_refs": [
+        "turn155902010view1",
+        "turn988127679view0",
+        "turn693125498view1"
+      ],
+      "outcome": "2025年公表という本文表現と対象種は支持。全実験総数の保留を維持。"
+    },
+    {
+      "check_id": "OR-SC-06",
+      "source_ids": [
+        "S-B02-064"
+      ],
+      "paragraph_ids": [
+        "R2-CH06-P014"
+      ],
+      "url": "https://www.frontiersin.org/journals/neuroanatomy/articles/10.3389/fnana.2020.00049/full",
+      "doi": "10.3389/fnana.2020.00049",
+      "access_result": "原著HTMLの該当節と図注を今回独立に閲読",
+      "locations_read": [
+        "Abstract",
+        "Results: Medulla and Spinal Cord, Lizards and Snakes",
+        "Figure 13f/mの図注",
+        "Discussion: Glial Fibrillary Acidic Protein-Free Areas"
+      ],
+      "verified_scope": "GFAPで調べる対象は神経を支える細胞。放射状の支持細胞と星状細胞が記載され、染まらない領域は支持細胞がないことを意味しない。全神経細胞数・割合の測定ではない。",
+      "limits": "Figure 13の原画像の独立検査、全標本再解析は行っていない。研究全体の科学的受入ではない。",
+      "evidence_refs": [
+        "turn693125498view0",
+        "turn864710059view0"
+      ],
+      "outcome": "OR-F01。本文の神経細胞という置換は修正が必要。"
+    },
+    {
+      "check_id": "OR-SC-07",
+      "source_ids": [
+        "S-B01-003"
+      ],
+      "paragraph_ids": [
+        "R2-CH03-P023"
+      ],
+      "url": "https://www.nature.com/articles/s41598-019-57014-5",
+      "doi": "10.1038/s41598-019-57014-5",
+      "access_result": "今回の原著直接openは500の認証用redirectで失敗",
+      "locations_read": [],
+      "verified_scope": "新たな原著確認なし。KNM-RU18340がCalumma benovskyi完模式標本であるという対応は、既存S-B01-003/C-B01-032の確認記録と著者のA04記録を参照。",
+      "limits": "今回独立に原記載を再読できたとは扱わない。",
+      "evidence_refs": [
+        "turn915371063view0"
+      ],
+      "outcome": "既存確認継承の範囲を維持。"
+    },
+    {
+      "check_id": "OR-SC-08",
+      "source_ids": [
+        "S-B02-006"
+      ],
+      "paragraph_ids": [
+        "R2-CH06-P009"
+      ],
+      "url": "https://royalsocietypublishing.org/doi/10.1098/rsos.221509",
+      "doi": "10.1098/rsos.221509",
+      "access_result": "PMCは確認画面、Royal Societyは403。Europe PMC XMLはtimeout",
+      "locations_read": [],
+      "verified_scope": "新たな原著確認なし。19/9と表集計20/8の差、p=.056の扱いはB02既存台帳と著者の限定再読記録を参照。",
+      "limits": "Table 1の全行集計と解析入力を今回独立に照合していない。混合群の扱いは未解決のまま。",
+      "evidence_refs": [
+        "turn950566939view2",
+        "turn155902010view0"
+      ],
+      "outcome": "本文が未解決と記すため、解決済みに変更しない。"
+    },
+    {
+      "check_id": "OR-SC-09",
+      "source_ids": [
+        "S-B01-001"
+      ],
+      "paragraph_ids": [
+        "R2-CH03-P020"
+      ],
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3619509/",
+      "doi": "10.1098/rspb.2013.0184",
+      "access_result": "PMCは確認画面。Europe PMC XMLはtimeout",
+      "locations_read": [],
+      "verified_scope": "新たな原著確認なし。174分類単位/6領域と25/13領域、較正の解釈は既存台帳と著者A01/A02を参照。",
+      "limits": "8較正の補足表・原画像や入力を今回独立に再確認していない。",
+      "evidence_refs": [
+        "turn348142321view0"
+      ],
+      "outcome": "原著の今回読了とは記録しない。"
+    },
+    {
+      "check_id": "OR-SC-10",
+      "source_ids": [
+        "S-B02-003"
+      ],
+      "paragraph_ids": [
+        "R2-CH06-P005"
+      ],
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4974546/",
+      "doi": "10.1111/joa.12490",
+      "access_result": "PMCは確認画面で本文を取得できず",
+      "locations_read": [],
+      "verified_scope": "新たな原著確認なし。種の明示を確認できないという既存の限定を維持。",
+      "limits": "Methodsを今回再読できていない。種を補わない。",
+      "evidence_refs": [
+        "turn155902010view2"
+      ],
+      "outcome": "研究対象を推測で確定しない扱いを維持。"
+    }
+  ]
+}
