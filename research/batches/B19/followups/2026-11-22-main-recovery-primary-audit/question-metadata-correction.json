@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "version": "v0.3-question-metadata",
+  "created_at_utc": "2026-11-22T15:32:36.190815+00:00",
+  "author": "/root/evidence_audit",
+  "trigger": "CH20正式5問と114段落の接続を確認中に作成者が見つけた質問番号の誤接続。rootから修正承認。",
+  "target_path": "research/batches/B10/followups/2026-11-22-main-recovery/records.json",
+  "before_sha256": "491c32eb21fdf5d5d1cba8ff064641c27ac127e6003204d25848c0689428db4f",
+  "after_sha256": "206c59897a896c9bd465ddcebe03f749288bd3d598ae5ea4c2561e6b405a4ab3",
+  "prior_frozen_reference": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/drafts/v0.2-review-revised/B10-records.json",
+  "formal_question_source": {
+    "path": "docs/research/01-book-outline.md",
+    "sha256": "416341f499a26cde6f954a2d4d9e9c4d7ad7f039b4788ccb9b8d7348584d4415",
+    "question_texts": {
+      "Q20-01": "全属、地域、生活場所、繁殖の違い、体サイズ、情報量を踏まえて、どの種を選ぶべきか。",
+      "Q20-02": "各種の採用学名、和名、原記載、識別点、自然分布を、分類基準と照合できるか。",
+      "Q20-03": "各種の体・食性・活動・繁殖・生活史に、条件付きで記述できる資料は何か。",
+      "Q20-04": "各種の保全評価、脅威、取引上の扱いは、名称・対象範囲・日付をそろえて確認できるか。",
+      "Q20-05": "各種のよくある誤解、研究不足、相反する記録を、同じ書式で示せるか。"
+    }
+  },
+  "changes": [
+    {
+      "record_id": "C-B10-112",
+      "id_before": "C-B10-112",
+      "id_after": "C-B10-112",
+      "field": "q_ids",
+      "before": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-04"
+      ],
+      "after": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "reason": "正式なQ20-04は保全・脅威・取引。対象記録は標本・生物学的観察の不一致なのでQ20-05へ対応させ、繁殖記録はQ20-03へも結ぶ。"
+    },
+    {
+      "record_id": "C-B10-113",
+      "id_before": "C-B10-113",
+      "id_after": "C-B10-113",
+      "field": "q_ids",
+      "before": [
+        "Q20-04"
+      ],
+      "after": [
+        "Q20-03",
+        "Q20-05"
+      ],
+      "reason": "正式なQ20-04は保全・脅威・取引。対象記録は標本・生物学的観察の不一致なのでQ20-05へ対応させ、繁殖記録はQ20-03へも結ぶ。"
+    },
+    {
+      "record_id": "U-B10-032",
+      "id_before": "U-B10-032",
+      "id_after": "U-B10-032",
+      "field": "q_ids",
+      "before": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-04"
+      ],
+      "after": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "reason": "正式なQ20-04は保全・脅威・取引。対象記録は標本・生物学的観察の不一致なのでQ20-05へ対応させ、繁殖記録はQ20-03へも結ぶ。"
+    }
+  ],
+  "json_differences": [
+    "/new_claims/2/q_ids/2",
+    "/new_claims/3/q_ids",
+    "/new_unresolved/0/q_ids/2",
+    "/version"
+  ],
+  "record_ids_added": [],
+  "record_ids_removed": [],
+  "record_ids_renamed": [],
+  "biological_claim_text_changed": false,
+  "source_ids_changed": false,
+  "unresolved_closed": [],
+  "body_unchanged_from_v0_2": true,
+  "body_paragraphs": 21,
+  "body_characters_excluding_whitespace": 4690,
+  "body_review_evidence": {
+    "path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/reviews/independent-root-recheck.json",
+    "sha256": "21e0c8ddaef0c70e4cb8cfd60ebccb20da140c9d861313676f184ed20f940531",
+    "scope": "本文v0.2の2修正を独立再確認済み。このv0.3メタデータ修正の再確認ではない。"
+  },
+  "prior_fixed_materials_unchanged": true,
+  "link_warning_treatment": "既存固定ディレクトリにあるunit-audit.mdの相対リンク警告2件は、元バイトと過去レビューを保つため書き換えない。v0.3では不変資料を既存固定版への参照として保持し、再複製しない。",
+  "recheck_status": "rootによるv0.3メタデータと対応表の独立再確認待ち",
+  "whole_chapter_accepted": false
+}

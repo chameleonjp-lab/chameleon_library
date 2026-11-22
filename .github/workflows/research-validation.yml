@@ -2,6 +2,7 @@ name: Research records
 
 on:
   pull_request:
+    types: [opened, synchronize, reopened, edited]
     paths:
       - 'README.md'
       - 'docs/research/**'
@@ -38,6 +39,8 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
+      - name: Require research pull requests to target main
+        run: python3 scripts/check_pr_target.py
       - name: Test invalid-record detection
         run: python3 -m unittest discover -s tests -v
       - name: Check records without rewriting evidence

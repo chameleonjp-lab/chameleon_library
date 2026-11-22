@@ -1,0 +1,1016 @@
+{
+  "schema_version": "1.0",
+  "review_id": "color-vision-v0.1-cross-review",
+  "reviewed_at_utc": "2026-11-22T15:32:45.979560+00:00",
+  "reviewer": {
+    "agent": "/root/tongue_applications",
+    "role": "CH10/CH30追補の担当。CH07/CH08/CH09の本文・台帳を作成していない別AI担当",
+    "independent_of_target_author": true,
+    "human_scholarly_peer_review": false
+  },
+  "target": {
+    "manifest_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.1-manifest.json",
+    "manifest_sha256": "86152890ef60add1e58ae42bba9874949af55c0e4ff602a6f962c6c9d9dc2bd5",
+    "version": "v0.1-initial",
+    "frozen_file_count": 19,
+    "paragraph_count": 48,
+    "body_characters_excluding_whitespace": 9893,
+    "formal_question_count": 15
+  },
+  "verdict": "revise_and_recheck",
+  "scientific_acceptance": false,
+  "chapter_acceptance": false,
+  "scope": "凍結した全48段落を通読し、下記21資料について実際に得た範囲を照合した。原著全21件の全頁・全補足を取得したという意味ではない。正式15問の変更、241種12属の変更は認めない。",
+  "structural_checks": {
+    "frozen_hashes": [
+      {
+        "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.1-initial/CH07-additions.md",
+        "sha256": "1a5fba63f043ba2c3f0cac93923d1c85a088f4b665ddb3e114dbfae8ba6bac97",
+        "match": true
+      },
+      {
+        "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.1-initial/CH08-additions.md",
+        "sha256": "08fc7eb1a711e709e4be88461071abecd43784a72bd30cc85c4b10c1475b5840",
+        "match": true
+      },
+      {
+        "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.1-initial/CH09-additions.md",
+        "sha256": "6eb57e3e6169ac8c4d47f0a9752412486725a9bfc0adcb496d172bd308a48e29",
+        "match": true
+      },
+      {
+        "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.1-initial/README.md",
+        "sha256": "6c7d6151c51cb1e163f8275d4c6a6ead1fda6f5fabb97df9f6306bae5bfe72be",
+        "match": true
+      },
+      {
+        "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.1-initial/author-check.json",
+        "sha256": "5d8d99cfb62bc16e5bb969b49d24b26e5ca95dab1e202ae087dcb5c5085f8495",
+        "match": true
+      },
+      {
+        "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.1-initial/build_records.py",
+        "sha256": "3e44ee43dfcaa5079f296d88f0b1b69cf438c478d87d9af935fc0f2bb70f72f9",
+        "match": true
+      },
+      {
+        "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.1-initial/compose.py",
+        "sha256": "a925b52114a5d2fcafd26a169251326b8fe49473ad23c090d68c74853bad3d58",
+        "match": true
+      },
+      {
+        "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.1-initial/evidence/ligon-regression-inputs.json",
+        "sha256": "97dabe3afdf343a32a7662028fbd330d932f9abe5b23f807ee91f0379ceefdf9",
+        "match": true
+      },
+      {
+        "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.1-initial/evidence/ligon-regression-results.json",
+        "sha256": "cf2176adb47a1afd7535446a269c57be40be9c043b2a3de78e7edd257e3db932",
+        "match": true
+      },
+      {
+        "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.1-initial/paragraph-map.json",
+        "sha256": "09bbd0e2ced5c50697990781819dee7fffd96b6bde89562a2155a5fe64a74f87",
+        "match": true
+      },
+      {
+        "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.1-initial/question-map.json",
+        "sha256": "f712d8d10d187b596790907147a0fa4e2c0ab7f3fbe5201d38a2673c5171c445",
+        "match": true
+      },
+      {
+        "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.1-initial/recalculate_ligon.py",
+        "sha256": "325084fc94a82b7efe9991608347c71d9a157c7f59e31b1c042d44ad8a04defb",
+        "match": true
+      },
+      {
+        "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.1-initial/report.md",
+        "sha256": "7c993b30281935aabea5bb21b8660081828c687430d70b9b18f8ed0ff9811f74",
+        "match": true
+      },
+      {
+        "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.1-initial/source-access.json",
+        "sha256": "cc0884ec58273c9d09e1fe228acaeabdcfbac097442a6a6629ee49d61cb9e464",
+        "match": true
+      },
+      {
+        "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.1-initial/source-cache-manifest.json",
+        "sha256": "9026d612bbe40e3ff2686035eed4798c58b8c7aa90ca25e120070e14ef472f7e",
+        "match": true
+      },
+      {
+        "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.1-initial/B03/records.json",
+        "sha256": "780e9d5237bbc27ce66065348b787dc066c8ee58782ba5dedb58cac69c903f92",
+        "match": true
+      },
+      {
+        "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.1-initial/B03/README.md",
+        "sha256": "404b4012cc18d307514965806368139e90b4fb2fee87154763aaf11e59de4303",
+        "match": true
+      },
+      {
+        "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.1-initial/B04/records.json",
+        "sha256": "7b1a67890dbf89d1beadf7f04d8db29cc5e9abecde26227f1a0a3498ca26b9e7",
+        "match": true
+      },
+      {
+        "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.1-initial/B04/README.md",
+        "sha256": "905892431bd4762f2b09a0644141672ee41d118c5eda1b7959261052173f54fc",
+        "match": true
+      }
+    ],
+    "paragraph_text_and_sha256_match": true,
+    "paragraph_character_count_match": true,
+    "formal_question_text_match": true,
+    "no_question_promotion_observed": true
+  },
+  "independent_recalculations": {
+    "source_id": "S-B03-032",
+    "workbook_sha256": "983d2dfe77d6803ba0a1bd0814c5c56def09dae35484f006cc78bf82095dd485",
+    "workbook_md5": "1302a2d54acdebee2a974b8030079eb1",
+    "method": "別コードでopenpyxlにより公開原xlsxを読み、各MaxBspdを説明変数、Testosteroneを従属変数としてscipy.stats.linregressを実行。F=(R²/(1−R²))×(n−2)。図4bの方向に合わせたが、速度は原データ値を用いており、図の0–1正規化後の傾きそのものは比較しない。著者・執筆担当の再計算スクリプトを実行した結果ではない。",
+    "total_data_rows": 33,
+    "excluded_missing_color_rows": 20,
+    "results": [
+      {
+        "predictor_column": "stripe_MaxBspd",
+        "predictor_excel_column_1based": 27,
+        "dependent_column": "Testosterone",
+        "n": 13,
+        "distinct_individuals": 13,
+        "slope_raw_unscaled_predictor": -6.657014422102311,
+        "r_squared": 0.07436654512764533,
+        "F_1_11": 0.8837537062842069,
+        "p_two_sided": 0.36736117260431134
+      },
+      {
+        "predictor_column": "head_MaxBspd",
+        "predictor_excel_column_1based": 34,
+        "dependent_column": "Testosterone",
+        "n": 13,
+        "distinct_individuals": 13,
+        "slope_raw_unscaled_predictor": -14.822624809986852,
+        "r_squared": 0.368696353133295,
+        "F_1_11": 6.42426177101202,
+        "p_two_sided": 0.027744727498837333
+      }
+    ],
+    "interpretation": "Head列が原図4bのR²約0.37/F約6.42/p約0.028に整合。本文のstripe表記を黙って訂正せず不一致を残す扱いを支持。全統計モデルや著者の意図は検証していない。"
+  },
+  "primary_source_checks": [
+    {
+      "source_id": "S-B03-001",
+      "title": "Photonic crystals cause active colour change in chameleons",
+      "doi": "10.1038/ncomms7368",
+      "url": "https://www.nature.com/articles/ncomms7368",
+      "independent_review_access": "PDF本文のResults/Methods",
+      "result": "赤部の反射細胞と赤色細胞、ラマン測定の暗青色色素、RGB正規化の範囲を確認。結晶の構造実験から急性の分子制御経路へ飛躍していない。",
+      "reviewed_work_file": {
+        "filename": "teyssier-2015.pdf",
+        "sha256": "67bf863116b8eb0c96e3cf038356ae8bba514a9ef64c95b6e917a4e1d8e38e96",
+        "location_note": "repo外の作業用。原著の再配布ではない。"
+      }
+    },
+    {
+      "source_id": "S-B03-017",
+      "title": "Armored with skin and bone: A combined histological and μCT-study of the exceptional integument of the Antsingy leaf chameleon Brookesia perarmata (Angel, 1933)",
+      "doi": "10.1002/jmor.21135",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jmor.21135",
+      "independent_review_access": "PDF本文のMethodsと皮膚組織Results",
+      "result": "B. perarmata保存成体4標本とCT/組織の配分を確認。真皮の二領域を反射細胞二層と同一視していない。",
+      "reviewed_work_file": {
+        "filename": "schucht-2020.pdf",
+        "sha256": "473672decc0334772db1b3e8623d2a4f670b8dd5a2b336f6f2a0ad8032907481",
+        "location_note": "repo外の作業用。原著の再配布ではない。"
+      }
+    },
+    {
+      "source_id": "S-B03-013",
+      "title": "A chorus of color: hierarchical and graded information content of rapid color change signals in chameleons",
+      "doi": "10.1093/beheco/ary076",
+      "url": "https://03e7555a-9a73-43bb-a602-6b63da6f93bc.filesusr.com/ugd/bef93c_11b27419dcb74fb6abb60cc6c9199af2.pdf",
+      "independent_review_access": "PDF Methods/Results、Fig.4原図",
+      "result": "33成体雄、色変化解析13個体、約4秒間隔の写真、試験後5分以内の採血を確認。本文と図の部位ラベル不一致は残る。",
+      "reviewed_work_file": {
+        "filename": "ligon-2018.pdf",
+        "sha256": "53f8a1b2e5e49b70ac91e2e49e380ce5f2d2913ace6bd66541fd13340505b4c9",
+        "location_note": "repo外の作業用。原著の再配布ではない。"
+      }
+    },
+    {
+      "source_id": "S-B03-032",
+      "title": "Data from: A chorus of color: hierarchical and graded information content of rapid color change signals in chameleons",
+      "doi": "10.5061/dryad.vv6rn82",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.vv6rn82",
+      "independent_review_access": "Dryad原xlsxを別コードで再計算",
+      "result": "元データの33行中13行を使用し、stripeとheadの単回帰を各々実行。HeadがFig.4bのR²/F/pと整合。著者意図や全モデルの解決とはしない。",
+      "reviewed_work_file": {
+        "filename": "ligon-data.xlsx",
+        "sha256": "983d2dfe77d6803ba0a1bd0814c5c56def09dae35484f006cc78bf82095dd485",
+        "location_note": "repo外の作業用。原著の再配布ではない。"
+      }
+    },
+    {
+      "source_id": "S-B03-007",
+      "title": "Neuroendocrine control of physiological color change in Chameleo gracilis",
+      "doi": "10.1016/0016-6480(86)90018-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3557095/",
+      "independent_review_access": "PubMed原著要旨のみ",
+      "result": "除神経・皮膚再移植・ホルモンと昼夜差を確認。恒常条件実験の有無は要旨から判断できない。取得限界の分類を修正要求。"
+    },
+    {
+      "source_id": "S-B03-008",
+      "title": "Widespread bone-based fluorescence in chameleons",
+      "doi": "10.1038/s41598-017-19070-7",
+      "url": "https://www.nature.com/articles/s41598-017-19070-7",
+      "independent_review_access": "PDF Results/Methodsの該当範囲",
+      "result": "骨突起上の薄い皮膚と蛍光スペクトルを確認。紫外線反射と蛍光を区別し、社会的機能を実証扱いしていない。",
+      "reviewed_work_file": {
+        "filename": "protzel-2018.pdf",
+        "sha256": "fbf7cb55996c450d48f5070bb215052a8c9d546fef1bd23a3b0a19918229eab9",
+        "location_note": "repo外の作業用。原著の再配布ではない。"
+      }
+    },
+    {
+      "source_id": "S-B03-024",
+      "title": "Body size, not habitat or sex, best explains the extent of ultraviolet fluorescence in African dwarf chameleons (Bradypodion)",
+      "doi": "10.1111/jzo.70032",
+      "url": "https://zslpublications.onlinelibrary.wiley.com/doi/10.1111/jzo.70032",
+      "independent_review_access": "出版社原著要旨のみ",
+      "result": "5種の体・頭サイズ補正と蛍光突起数の比較を確認。行動的信号機能を直接除外する実験ではない。本文Methodsと原解析はレビュー未取得。"
+    },
+    {
+      "source_id": "S-B03-031",
+      "title": "Body Colors Indicate the Reproductive Status of Female Common Chameleons: Experimental Evidence for the Intersex Communication Function",
+      "doi": "10.1046/j.1439-0310.2000.00493.x",
+      "url": "https://www.researchgate.net/publication/227921564_Body_Colors_Indicate_the_Reproductive_Status_of_Female_Common_Chameleons_Experimental_Evidence_for_the_Intersex_Communication_Function",
+      "independent_review_access": "PDF Methods/Results pp.81–86、p.83/84/86原図",
+      "result": "30雌33試験、3再使用、4時間、9/15/9条件、接近3/10・15/25・12/14と接近後反応の違いを確認。黒地には黄色に加えて青い斑点があるため修正要求。",
+      "reviewed_work_file": {
+        "filename": "cuadrado-2000.pdf",
+        "sha256": "0d29c4120c88179dc0cc10d90fb1b2e6c040a84e75447311fb0a66998d81100c",
+        "location_note": "repo外の作業用。原著の再配布ではない。"
+      }
+    },
+    {
+      "source_id": "S-B03-033",
+      "title": "Camouflage and escape decisions in the common chameleon Chamaeleo chamaeleon",
+      "doi": "10.1111/j.1095-8312.2001.tb01337.x",
+      "url": "https://academic.oup.com/biolinnean/article-abstract/72/4/547/2638780",
+      "independent_review_access": "著者公開本文のMethods/Results",
+      "result": "4幼体×13人×4探索、52試行中未発見9除外、植物別の発見時間、写真実験の別標本、逃走35個体と順序効果を確認。実捕食者の成功率に変換していない。"
+    },
+    {
+      "source_id": "S-B03-009",
+      "title": "Temperature-Dependent Color Change in Kenyan Chameleons",
+      "doi": "10.1086/physzool.66.2.30163690",
+      "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/physzool.66.2.30163690",
+      "independent_review_access": "出版社原著要旨のみ",
+      "result": "290–2600nmの反射率と20/35℃、熱収支からの予測を確認。野外体温差の因果実測とはしていない。"
+    },
+    {
+      "source_id": "S-B03-020",
+      "title": "Invasive chameleons released from predation display more conspicuous colors",
+      "doi": "10.1126/sciadv.abn2415",
+      "url": "https://devistuartfox.com/wp-content/uploads/2022/12/2022-whiting-chameleon.pdf",
+      "independent_review_access": "PDF Results/Methods",
+      "result": "雄間34/35、求愛25/32、同個体比較30/13の対象を確認。明るさ・色合い・場面間変化を混同せず、遺伝進化の確定ともしていない。",
+      "reviewed_work_file": {
+        "filename": "whiting-2022.pdf",
+        "sha256": "305c98ce7a6f1e17b5afe138ddade044d7c51b5a97acf02d8f594442854fdde1",
+        "location_note": "repo外の作業用。原著の再配布ではない。"
+      }
+    },
+    {
+      "source_id": "S-B03-002",
+      "title": "Selection for Social Signalling Drives the Evolution of Chameleon Colour Change",
+      "doi": "10.1371/journal.pbio.0060025",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060025",
+      "independent_review_access": "原著PLOS本文のMethods/Results",
+      "result": "21系統の比較と社会的目立ちやすさを確認。系統比較を全種の全体色・全目的へ広げていない。"
+    },
+    {
+      "source_id": "S-B04-001",
+      "title": "The cone photoreceptors and visual pigments of chameleons",
+      "doi": "10.1007/s00359-005-0014-4",
+      "url": "https://link.springer.com/article/10.1007/s00359-005-0014-4",
+      "independent_review_access": "出版社原著要旨のみ",
+      "result": "網膜の受容器クラスと光学媒体の測定を確認。心理的な色数・行動選好と区別する本文は妥当。4種の全個体表は未取得。"
+    },
+    {
+      "source_id": "S-B04-004",
+      "title": "Binocular vision and accommodation in prey-catching chameleons",
+      "doi": "10.1007/s003590050182",
+      "url": "https://link.springer.com/article/10.1007/s003590050182",
+      "independent_review_access": "出版社原著要旨のみ",
+      "result": "C. calyptratus/C. dilepis、片眼へレンズ又は赤外線を通す遮光フィルターを置く条件、焦点の連動を確認。立体視一般の証明にしていない。"
+    },
+    {
+      "source_id": "S-B04-006",
+      "title": "Eye movements in chameleons are not truly independent – evidence from simultaneous monocular tracking of two targets",
+      "doi": "10.1242/jeb.113084",
+      "url": "https://journals.biologists.com/jeb/article/218/13/2097/13789/Eye-movements-in-chameleons-are-not-truly",
+      "independent_review_access": "出版社原著全文Methods/Results",
+      "result": "13個体、6/2/5の課題配分と各解析7、25fps、画面標的13×7mm、105°は画面条件、眼球方向の指標を確認。"
+    },
+    {
+      "source_id": "S-B04-007",
+      "title": "Threat perception in the chameleon (Chamaeleo chameleon): evidence for lateralized eye use",
+      "doi": "10.1007/s10071-012-0489-7",
+      "url": "https://link.springer.com/article/10.1007/s10071-012-0489-7",
+      "independent_review_access": "著者公開本文のMethods/Results",
+      "result": "細い支え25・太い支え17、年齢をまたぐ観察と平均/個体単位、脅威からの可視性と眼の開閉指標を確認。固定した左右役割を主張しない。"
+    },
+    {
+      "source_id": "S-B04-009",
+      "title": "Visual Acuity and Optokinetic Directionality in the Common Chameleon (Chamaeleo chamaeleon)",
+      "doi": null,
+      "url": "https://ecronicon.net/assets/ecop/pdf/ECOP-06-00181.pdf",
+      "independent_review_access": "公開原著PDF Methods pp.146–147/Results pp.148–149",
+      "result": "成熟/若齢各10、検査照度と26–28℃、8 cycles/degree付近から12で再上昇する非単調応答を確認。単純な視力上限とは扱わない。"
+    },
+    {
+      "source_id": "S-B04-015",
+      "title": "Communication via Biotremors in the Veiled Chameleon (Chamaeleo calyptratus): Part I—Biotremor Production and Response to Substrate-Borne Vibrations",
+      "doi": "10.1093/icb/icad085",
+      "url": "https://academic.oup.com/icb/article/63/2/484/7208014",
+      "independent_review_access": "PubMed要旨と出版社索引表示の範囲",
+      "result": "25/50/150/300/600Hzの刺激、成体50/150と幼体50–300Hzの静止反応を確認。全文Methods/個体表はレビュー未取得。"
+    },
+    {
+      "source_id": "S-B04-016",
+      "title": "Communication via Biotremors in the Veiled Chameleon (Chamaeleo calyptratus): Part II—Social Contexts",
+      "doi": "10.1093/icb/icad084",
+      "url": "https://academic.oup.com/icb/article/63/2/498/7208015",
+      "independent_review_access": "原著要旨と出版社索引表示の範囲",
+      "result": "398振動事象の84.7%が優位/求愛の場面である記述を確認。個体割合へ変換せず、分離再生実験が今後必要との範囲を保つ。全文全頁は未取得。"
+    },
+    {
+      "source_id": "S-B04-019",
+      "title": "The ear of the chameleon: Chamaeleo senegalensis and Chamaeleo quilensis",
+      "doi": "10.1002/jez.1401680403",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/5749141/",
+      "independent_review_access": "出版社原著要旨のみ",
+      "result": "内耳の電気応答を使う感度測定と、行動選好・意味理解の違いを確認。本文Methodsと個体表は未取得。"
+    },
+    {
+      "source_id": "S-B04-017",
+      "title": "Morphology and histochemistry of the hyolingual apparatus in chameleons",
+      "doi": "10.1002/jmor.1047",
+      "url": "https://in.nau.edu/wp-content/uploads/sites/44/2018/08/Herrel-et-al.-2001a-ek.pdf",
+      "independent_review_access": "著者機関公開原著PDF Methods p.156/Results p.163",
+      "result": "走査型電子顕微鏡はC. melleri1個体、舌の領域による味蕾分布の記述を確認。形態を味選好や化学弁別の直接検証としていない。"
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "CV-R01",
+      "severity": "medium",
+      "requires_revision": true,
+      "category": "experimental_condition_precision",
+      "paragraph_ids": [
+        "CH08-RCV-P004",
+        "CH08-RCV-P006"
+      ],
+      "claim_ids": [
+        "C-B03-092",
+        "C-B03-094"
+      ],
+      "source_ids": [
+        "S-B03-031"
+      ],
+      "location": "Cuadrado2000, Methods p.83 (PDF p.5); Results pp.84–86",
+      "observed": "黒地条件を黄色い斑点のみと記し、別段落では黒い斑点模様と記す。原著は黒地の黄色い斑点に青い斑点も加えている。",
+      "requested_change": "黒地に黄色と青い斑点を置いた条件と明記し、黒い斑点模様を黒地に斑点のある体色などへ変更。本文、paragraph-map、対応claim、生成元を同期する。",
+      "scope": "接近割合と接近後求愛反応を分ける主結論、30雌33試行、各分母は確認できた。この指摘は色条件の正確さに関わる。"
+    },
+    {
+      "finding_id": "CV-R02",
+      "severity": "medium",
+      "requires_revision": true,
+      "category": "access_limit_vs_study_design",
+      "paragraph_ids": [
+        "CH08-RCV-P010"
+      ],
+      "claim_ids": [
+        "C-B03-098"
+      ],
+      "source_ids": [
+        "S-B03-007"
+      ],
+      "location": "source-access.json / S-B03-007 / not_established_by_study_design",
+      "observed": "要旨のみの取得である一方、恒常条件の自由継続リズムを研究設計で未確立の欄に置いている。本文は要旨だけでは確認できないと適切に限定する。",
+      "requested_change": "恒常条件の自由継続リズムの実験有無・詳細は取得要旨から未確認として、今回未取得の欄へ移すか同等に限定する。本文、質問対応、source/claim履歴に矛盾がないことを確認する。",
+      "scope": "原著が恒常条件実験を行わなかったとは判断していない。資料を得られなかったことと、その研究設計で検証しないことを分ける指摘。"
+    }
+  ],
+  "paragraph_review": [
+    {
+      "paragraph_id": "CH07-RCV-P001",
+      "claim_ids": [
+        "C-B03-073"
+      ],
+      "source_ids": [
+        "S-B03-001"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH07-RCV-P002",
+      "claim_ids": [
+        "C-B03-074"
+      ],
+      "source_ids": [
+        "S-B03-001"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH07-RCV-P003",
+      "claim_ids": [
+        "C-B03-075"
+      ],
+      "source_ids": [
+        "S-B03-017"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH07-RCV-P004",
+      "claim_ids": [
+        "C-B03-076"
+      ],
+      "source_ids": [
+        "S-B03-017"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH07-RCV-P005",
+      "claim_ids": [
+        "C-B03-077"
+      ],
+      "source_ids": [
+        "S-B03-001"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH07-RCV-P006",
+      "claim_ids": [
+        "C-B03-078"
+      ],
+      "source_ids": [
+        "S-B03-013"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH07-RCV-P007",
+      "claim_ids": [
+        "C-B03-079"
+      ],
+      "source_ids": [
+        "S-B03-013"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH07-RCV-P008",
+      "claim_ids": [
+        "C-B03-080"
+      ],
+      "source_ids": [
+        "S-B03-007"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH07-RCV-P009",
+      "claim_ids": [
+        "C-B03-081"
+      ],
+      "source_ids": [
+        "S-B03-007"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH07-RCV-P010",
+      "claim_ids": [
+        "C-B03-082"
+      ],
+      "source_ids": [
+        "S-B03-013"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH07-RCV-P011",
+      "claim_ids": [
+        "C-B03-083"
+      ],
+      "source_ids": [
+        "S-B03-013",
+        "S-B03-032"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH07-RCV-P012",
+      "claim_ids": [
+        "C-B03-084"
+      ],
+      "source_ids": [
+        "S-B03-013",
+        "S-B03-032"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH07-RCV-P013",
+      "claim_ids": [
+        "C-B03-085"
+      ],
+      "source_ids": [
+        "S-B03-001"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH07-RCV-P014",
+      "claim_ids": [
+        "C-B03-086"
+      ],
+      "source_ids": [
+        "S-B03-001",
+        "S-B04-001"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH07-RCV-P015",
+      "claim_ids": [
+        "C-B03-087"
+      ],
+      "source_ids": [
+        "S-B03-008"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH07-RCV-P016",
+      "claim_ids": [
+        "C-B03-088"
+      ],
+      "source_ids": [
+        "S-B03-008",
+        "S-B03-024"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH08-RCV-P001",
+      "claim_ids": [
+        "C-B03-089"
+      ],
+      "source_ids": [
+        "S-B03-033"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH08-RCV-P002",
+      "claim_ids": [
+        "C-B03-090"
+      ],
+      "source_ids": [
+        "S-B03-033"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH08-RCV-P003",
+      "claim_ids": [
+        "C-B03-091"
+      ],
+      "source_ids": [
+        "S-B03-033"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH08-RCV-P004",
+      "claim_ids": [
+        "C-B03-092"
+      ],
+      "source_ids": [
+        "S-B03-031"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [
+        "CV-R01"
+      ],
+      "outcome": "修正又は対応記録を要する"
+    },
+    {
+      "paragraph_id": "CH08-RCV-P005",
+      "claim_ids": [
+        "C-B03-093"
+      ],
+      "source_ids": [
+        "S-B03-031"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH08-RCV-P006",
+      "claim_ids": [
+        "C-B03-094"
+      ],
+      "source_ids": [
+        "S-B03-031"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [
+        "CV-R01"
+      ],
+      "outcome": "修正又は対応記録を要する"
+    },
+    {
+      "paragraph_id": "CH08-RCV-P007",
+      "claim_ids": [
+        "C-B03-095"
+      ],
+      "source_ids": [
+        "S-B03-031",
+        "S-B03-013"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH08-RCV-P008",
+      "claim_ids": [
+        "C-B03-096"
+      ],
+      "source_ids": [
+        "S-B03-009"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH08-RCV-P009",
+      "claim_ids": [
+        "C-B03-097"
+      ],
+      "source_ids": [
+        "S-B03-009"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH08-RCV-P010",
+      "claim_ids": [
+        "C-B03-098"
+      ],
+      "source_ids": [
+        "S-B03-007"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [
+        "CV-R02"
+      ],
+      "outcome": "修正又は対応記録を要する"
+    },
+    {
+      "paragraph_id": "CH08-RCV-P011",
+      "claim_ids": [
+        "C-B03-099"
+      ],
+      "source_ids": [
+        "S-B03-009",
+        "S-B03-013",
+        "S-B03-031"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH08-RCV-P012",
+      "claim_ids": [
+        "C-B03-100"
+      ],
+      "source_ids": [
+        "S-B03-020"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH08-RCV-P013",
+      "claim_ids": [
+        "C-B03-101"
+      ],
+      "source_ids": [
+        "S-B03-020"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH08-RCV-P014",
+      "claim_ids": [
+        "C-B03-102"
+      ],
+      "source_ids": [
+        "S-B03-020"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH08-RCV-P015",
+      "claim_ids": [
+        "C-B03-103"
+      ],
+      "source_ids": [
+        "S-B03-020"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH08-RCV-P016",
+      "claim_ids": [
+        "C-B03-104"
+      ],
+      "source_ids": [
+        "S-B03-002",
+        "S-B03-020"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH09-RCV-P001",
+      "claim_ids": [
+        "C-B04-052"
+      ],
+      "source_ids": [
+        "S-B04-004"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH09-RCV-P002",
+      "claim_ids": [
+        "C-B04-053"
+      ],
+      "source_ids": [
+        "S-B04-006"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH09-RCV-P003",
+      "claim_ids": [
+        "C-B04-054"
+      ],
+      "source_ids": [
+        "S-B04-006"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH09-RCV-P004",
+      "claim_ids": [
+        "C-B04-055"
+      ],
+      "source_ids": [
+        "S-B04-006"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH09-RCV-P005",
+      "claim_ids": [
+        "C-B04-056"
+      ],
+      "source_ids": [
+        "S-B04-007"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH09-RCV-P006",
+      "claim_ids": [
+        "C-B04-057"
+      ],
+      "source_ids": [
+        "S-B04-007"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH09-RCV-P007",
+      "claim_ids": [
+        "C-B04-058"
+      ],
+      "source_ids": [
+        "S-B04-001"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH09-RCV-P008",
+      "claim_ids": [
+        "C-B04-059"
+      ],
+      "source_ids": [
+        "S-B04-001",
+        "S-B03-008"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH09-RCV-P009",
+      "claim_ids": [
+        "C-B04-060"
+      ],
+      "source_ids": [
+        "S-B04-009"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH09-RCV-P010",
+      "claim_ids": [
+        "C-B04-061"
+      ],
+      "source_ids": [
+        "S-B04-009"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH09-RCV-P011",
+      "claim_ids": [
+        "C-B04-062"
+      ],
+      "source_ids": [
+        "S-B04-015"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH09-RCV-P012",
+      "claim_ids": [
+        "C-B04-063"
+      ],
+      "source_ids": [
+        "S-B04-015",
+        "S-B04-016"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH09-RCV-P013",
+      "claim_ids": [
+        "C-B04-064"
+      ],
+      "source_ids": [
+        "S-B04-015",
+        "S-B04-019"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH09-RCV-P014",
+      "claim_ids": [
+        "C-B04-065"
+      ],
+      "source_ids": [
+        "S-B04-017"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH09-RCV-P015",
+      "claim_ids": [
+        "C-B04-066"
+      ],
+      "source_ids": [
+        "S-B04-017"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    },
+    {
+      "paragraph_id": "CH09-RCV-P016",
+      "claim_ids": [
+        "C-B04-067"
+      ],
+      "source_ids": [
+        "S-B04-006",
+        "S-B04-007",
+        "S-B04-009",
+        "S-B04-015"
+      ],
+      "read_in_frozen_draft": true,
+      "finding_ids": [],
+      "outcome": "記載の取得範囲と限定の下で追加指摘なし"
+    }
+  ],
+  "limitations": [
+    "全文・補足を得られなかった資料は上記の取得範囲で評価し、設計不存在の証拠とはしない。",
+    "Ligonの単回帰は原データの限定的再計算であり、全モデルや独立動物実験の再現ではない。",
+    "固定前の著者自己点検、rootの部分検算、本レビューを同一の独立査読回数へ重複計上しない。",
+    "今回の追補の指摘修正が終わっても、既存章全体・全重要主張・全15問の科学的受入を意味しない。"
+  ],
+  "required_next_steps": [
+    "2指摘の採否と理由を記録する。",
+    "初稿を保持して本文・根拠・対応表を同期改訂し、新manifestで固定する。",
+    "同じ別AI担当が改訂差分と指摘箇所を再確認する。"
+  ]
+}

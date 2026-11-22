@@ -1,0 +1,973 @@
+{
+  "scope": "CH03/CH20の追補本文と、原資料・主張台帳の段落対応。管理用見出し・注記は本文文字数に含めない。",
+  "base_commit": "0b5041b20a93fccd294bf7e675cc474d3334700b",
+  "edition_cutoff": "2026-11-20",
+  "paragraphs": [
+    {
+      "paragraph_id": "EA-CH03-P001",
+      "chapter_id": "CH03",
+      "section": "化石と遺伝情報をつなぐ",
+      "taxon_id": null,
+      "text": "カメレオンの進化年代を読むときには、化石が含まれる地層の年代と、遺伝情報から推定した系統の分岐年代を分けておきたい。化石は、ある時代にその特徴を持つ動物が存在したという手がかりになる。遺伝情報の比較では、その手がかりを系統樹のどの分岐へ置くかを決め、変化の速さと時間を推定する。このように年代の基準を与える作業を「年代較正」という。同じ化石の年代を知っていても、どの分岐に対応させるかが変われば、解析へ入る条件も変わりうる。",
+      "text_sha256": "a991b4e608086cfff0d4581af8aacd57a26034880564cff517fd0efca5591d4a",
+      "body_characters_excluding_whitespace": 212,
+      "claim_ids": [
+        "C-B01-028",
+        "C-B01-142",
+        "C-B01-154"
+      ],
+      "source_ids": [
+        "S-B01-001",
+        "S-B01-073"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B01-028",
+          "record_path": "research/archives/B01-original/original/claims.json",
+          "source_ids": [
+            "S-B01-001"
+          ],
+          "exact_locations": [
+            "§2(c)；追加確認：著者公開補足 Calibrations for Bayesian divergence-dating analyses 番号1–8、Table S3（S-B01-073と対応）"
+          ],
+          "limitations": {
+            "taxon_scope": "広域Squamata＋Sphenodon",
+            "sample_size": null,
+            "sex": "区別した集計を今回確認していない",
+            "life_stage": "区別した集計を今回確認していない",
+            "region": "複数地域／本文参照",
+            "method": "7squamatenodes＋lepidosaurroot;shiftedlognormalprior",
+            "uncertainty": "著者公開補足テキストの8項目・S3全行を照合済み。原PDF画像・入力実装は未確認。S3の中央値と区間は事前分布。抽出の18 nodesを原著の誤記や18較正と断定しない。"
+          }
+        },
+        {
+          "claim_id": "C-B01-142",
+          "record_path": "research/archives/B01-original/original/claims.json",
+          "source_ids": [
+            "S-B01-073"
+          ],
+          "exact_locations": [
+            "Calibrations nodes 1–8; Table S3"
+          ],
+          "limitations": {
+            "read_scope": "著者公開テキスト",
+            "limits": "導入には18と読める抽出がある。原PDF画像未照合のため誤記断定せず、表の8行を採録。各化石の現在の帰属・年代は再検証していない。"
+          }
+        },
+        {
+          "claim_id": "C-B01-154",
+          "record_path": "research/batches/B01/followups/2026-11-22-main-recovery/records.json",
+          "source_ids": [
+            "S-B01-073"
+          ],
+          "exact_locations": [
+            "Supplement Calibrations node2; PDF index29–30"
+          ],
+          "limitations": "原画像と各化石の現代的再評価は未確認。現在の帰属を確定した主張ではない。"
+        }
+      ],
+      "statement_type": "原著の限定した記述・公刊値の計算と、その範囲を示す説明",
+      "source_manuscript": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH03-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が原資料を照合する",
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json"
+    },
+    {
+      "paragraph_id": "EA-CH03-P002",
+      "chapter_id": "CH03",
+      "section": "化石と遺伝情報をつなぐ",
+      "taxon_id": null,
+      "text": "Tolleyらの2013年研究では、カメレオンを広く比べる174分類単位・6領域の行列と、深い関係を調べる25分類単位・13領域の行列を分けている。174という数は、研究当時に解析へ入れた分類上の単位である。本書が2026年11月20日を基準に採用する241種すべてを調べたという数ではない。さらに、年代の基準に使う化石は、列挙された8項目ではカメレオン科の外側に位置する。現生種の比較範囲と、時間の基準を与える化石の範囲は、それぞれ確認する必要がある。",
+      "text_sha256": "597bd9618bd90c3a01f8dcb0050e90d55e0f80ed2412591d91039b325c21bf59",
+      "body_characters_excluding_whitespace": 227,
+      "claim_ids": [
+        "C-B01-002",
+        "C-B01-142"
+      ],
+      "source_ids": [
+        "S-B01-001",
+        "S-B01-073"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B01-002",
+          "record_path": "research/archives/B01-original/original/claims.json",
+          "source_ids": [
+            "S-B01-001"
+          ],
+          "exact_locations": [
+            "§2(a–c)"
+          ],
+          "limitations": {
+            "taxon_scope": "Chamaeleonidae、2013年の分類範囲",
+            "sample_size": "174taxa/6loci/5054bp;25chameleontaxa/13loci/14089bp",
+            "sex": "区別した集計を今回確認していない",
+            "life_stage": "区別した集計を今回確認していない",
+            "region": "複数地域／本文参照",
+            "method": "mt16S/ND2/ND4; nuclearRAG1/CMOS/PRLR；13領域側はさらにAKAP9/BACH1/BACH2/BDNF/MSH6/NKTR/REV3L",
+            "uncertainty": "全標本補足表は未照合。"
+          }
+        },
+        {
+          "claim_id": "C-B01-142",
+          "record_path": "research/archives/B01-original/original/claims.json",
+          "source_ids": [
+            "S-B01-073"
+          ],
+          "exact_locations": [
+            "Calibrations nodes 1–8; Table S3"
+          ],
+          "limitations": {
+            "read_scope": "著者公開テキスト",
+            "limits": "導入には18と読める抽出がある。原PDF画像未照合のため誤記断定せず、表の8行を採録。各化石の現在の帰属・年代は再検証していない。"
+          }
+        }
+      ],
+      "statement_type": "原著の限定した記述・公刊値の計算と、その範囲を示す説明",
+      "source_manuscript": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH03-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が原資料を照合する",
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json"
+    },
+    {
+      "paragraph_id": "EA-CH03-P003",
+      "chapter_id": "CH03",
+      "section": "化石と遺伝情報をつなぐ",
+      "taxon_id": null,
+      "text": "補足資料の2番目の基準には、ジュラ紀の化石Balnealacertaが登場する。著者は、この化石がどの群に近いかについて研究者の間に見解の違いがあると説明したうえで、検討した候補のうち深い分岐を基準として選んだ。ここで読めるのは、化石の名前だけではなく、配置に関する不確かさと著者の判断である。本書では、その判断を明記した解析として紹介する。化石の現在の分類や、地層年代の最新の再評価まで今回確定したわけではない。",
+      "text_sha256": "f7f2eb40ef2d39730c0f357a26655eaf8b704ccbdfc73cf3e4be600abdd7f982",
+      "body_characters_excluding_whitespace": 207,
+      "claim_ids": [
+        "C-B01-154"
+      ],
+      "source_ids": [
+        "S-B01-073"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B01-154",
+          "record_path": "research/batches/B01/followups/2026-11-22-main-recovery/records.json",
+          "source_ids": [
+            "S-B01-073"
+          ],
+          "exact_locations": [
+            "Supplement Calibrations node2; PDF index29–30"
+          ],
+          "limitations": "原画像と各化石の現代的再評価は未確認。現在の帰属を確定した主張ではない。"
+        }
+      ],
+      "statement_type": "原著の限定した記述・公刊値の計算と、その範囲を示す説明",
+      "source_manuscript": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH03-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が原資料を照合する",
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json"
+    },
+    {
+      "paragraph_id": "EA-CH03-P004",
+      "chapter_id": "CH03",
+      "section": "入力した年代と、推定された年代",
+      "taxon_id": null,
+      "text": "同じ補足資料は、この化石の層準を約1億6470万年前、幅を約400万年として説明する。一方、表S3の2番目の基準では、分布の開始をずらす値が1億6100万年、中央値が1億6700万年、95%の区間が1億6200万〜2億400万年と記される。これらは単に表記の違う同じ数ではない。表S3は、解析の前にどの年代にどの程度の重みを与えるかを定めた「事前分布」の表である。この表の中央値を、カメレオンが誕生した年代や解析後の分岐年代として引用すると、数値の役割が変わってしまう。",
+      "text_sha256": "ef02e78ce60118c9d07c9e87e79a22ac06cd9e9661f042f381c52cc931b7e4eb",
+      "body_characters_excluding_whitespace": 235,
+      "claim_ids": [
+        "C-B01-155",
+        "C-B01-142"
+      ],
+      "source_ids": [
+        "S-B01-073"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B01-155",
+          "record_path": "research/batches/B01/followups/2026-11-22-main-recovery/records.json",
+          "source_ids": [
+            "S-B01-073"
+          ],
+          "exact_locations": [
+            "Supplement Calibrations node2; TableS3 row2"
+          ],
+          "limitations": "表の文字抽出まで。分岐年代の事後結果・最古カメレオンの年代・現代の化石評価へ転用しない。"
+        },
+        {
+          "claim_id": "C-B01-142",
+          "record_path": "research/archives/B01-original/original/claims.json",
+          "source_ids": [
+            "S-B01-073"
+          ],
+          "exact_locations": [
+            "Calibrations nodes 1–8; Table S3"
+          ],
+          "limitations": {
+            "read_scope": "著者公開テキスト",
+            "limits": "導入には18と読める抽出がある。原PDF画像未照合のため誤記断定せず、表の8行を採録。各化石の現在の帰属・年代は再検証していない。"
+          }
+        }
+      ],
+      "statement_type": "原著の限定した記述・公刊値の計算と、その範囲を示す説明",
+      "source_manuscript": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH03-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が原資料を照合する",
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json"
+    },
+    {
+      "paragraph_id": "EA-CH03-P005",
+      "chapter_id": "CH03",
+      "section": "入力した年代と、推定された年代",
+      "taxon_id": null,
+      "text": "解析の条件による違いは、結果をまとめた表にも現れる。表S4の同じ節点番号1を比べると、遺伝子領域ごとに分けた条件では平均6490万年前、遺伝情報の位置によって分けた条件では6280万年前、位置の一部をまとめた条件では6614万年前となる。それぞれに5500万〜7500万年、5540万〜7180万年、6190万〜7050万年という95%の区間が添えられる。今回照合したのは表の列と数値であり、その番号を図上のどの枝に対応させるかは原画像での最終確認が残る。",
+      "text_sha256": "f0b3d175c1528158ee634d3c7bc189e22d7d6aeb1b4525a207c3021e21ba6e79",
+      "body_characters_excluding_whitespace": 228,
+      "claim_ids": [
+        "C-B01-143"
+      ],
+      "source_ids": [
+        "S-B01-073"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B01-143",
+          "record_path": "research/archives/B01-original/original/claims.json",
+          "source_ids": [
+            "S-B01-073"
+          ],
+          "exact_locations": [
+            "Table S4 node1: by locus / by codon / by 1st/2nd+3rd"
+          ],
+          "limitations": {
+            "limits": "本書では末尾の精度を歴史的確実さと解釈しない。モデル間の全差や化石の再同定を含む区間ではない。",
+            "unit": "Ma＝100万年前"
+          }
+        }
+      ],
+      "statement_type": "原著の限定した記述・公刊値の計算と、その範囲を示す説明",
+      "source_manuscript": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH03-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が原資料を照合する",
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json"
+    },
+    {
+      "paragraph_id": "EA-CH03-P006",
+      "chapter_id": "CH03",
+      "section": "入力した年代と、推定された年代",
+      "taxon_id": null,
+      "text": "この比較からは、細かい桁まで印刷された年代にも解析条件があることがわかる。6614万年前という表記を、最後の1万年まで歴史が確定した意味には受け取らない。また、表に添えられた区間は、その計算で用いた条件のもとでの不確かさを表す。別の化石配置、未採用の遺伝情報、古い分類名の再検討など、考えうる問題をすべて含むとまでは確認できない。本文で年代を紹介するときも、対象の分岐、計算条件、区間を一緒に示すことで、数字から読み取れる範囲が保たれる。",
+      "text_sha256": "2ad6950c8ae06ca93bff3a2fd127ce9a12f3b7bf778a3659e873203b0d9bc316",
+      "body_characters_excluding_whitespace": 219,
+      "claim_ids": [
+        "C-B01-143",
+        "C-B01-154"
+      ],
+      "source_ids": [
+        "S-B01-073"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B01-143",
+          "record_path": "research/archives/B01-original/original/claims.json",
+          "source_ids": [
+            "S-B01-073"
+          ],
+          "exact_locations": [
+            "Table S4 node1: by locus / by codon / by 1st/2nd+3rd"
+          ],
+          "limitations": {
+            "limits": "本書では末尾の精度を歴史的確実さと解釈しない。モデル間の全差や化石の再同定を含む区間ではない。",
+            "unit": "Ma＝100万年前"
+          }
+        },
+        {
+          "claim_id": "C-B01-154",
+          "record_path": "research/batches/B01/followups/2026-11-22-main-recovery/records.json",
+          "source_ids": [
+            "S-B01-073"
+          ],
+          "exact_locations": [
+            "Supplement Calibrations node2; PDF index29–30"
+          ],
+          "limitations": "原画像と各化石の現代的再評価は未確認。現在の帰属を確定した主張ではない。"
+        }
+      ],
+      "statement_type": "原著の限定した記述・公刊値の計算と、その範囲を示す説明",
+      "source_manuscript": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH03-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が原資料を照合する",
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json"
+    },
+    {
+      "paragraph_id": "EA-CH03-P007",
+      "chapter_id": "CH03",
+      "section": "別の研究を比べるとき",
+      "taxon_id": null,
+      "text": "FlorioとRaxworthyの2016年研究は、Furcifer oustaletiとF. verrucosusを中心に、二つの年代条件を比べた。一つはChamaeleo andrusoviという化石に基づく1800万年の条件、もう一つは遺伝情報の特定領域が変化する速さを先行研究から与える条件である。同じ研究の中でも、化石を使う計算と、変化の速さを与える計算は区別されている。得られた数字を比較する際には、どちらの計算から出た値なのかを保つ必要がある。別々の基準から得た年代を混ぜると、研究が示した条件の違いが見えなくなる。",
+      "text_sha256": "e5adc4e0919bd32a8b700356201cfd4611321bf3f8e458c0bf967772957d8cfe",
+      "body_characters_excluding_whitespace": 262,
+      "claim_ids": [
+        "C-B01-029",
+        "C-B01-030",
+        "C-B01-031"
+      ],
+      "source_ids": [
+        "S-B01-011"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B01-029",
+          "record_path": "research/archives/B01-original/original/claims.json",
+          "source_ids": [
+            "S-B01-011"
+          ],
+          "exact_locations": [
+            "Focal species sampling；Results: Phylogenetic and phylogeographic analysis（全129個体・4領域）"
+          ],
+          "limitations": {
+            "taxon_scope": "F.oustaleti/F.verrucosus sensu2016",
+            "sample_size": 129,
+            "sex": "区別した集計を今回確認していない",
+            "life_stage": "区別した集計を今回確認していない",
+            "region": "Madagascar",
+            "method": "ND2/ND4/RAG1/CMOS",
+            "uncertainty": "全個体の最新分類への再同定未実施。"
+          }
+        },
+        {
+          "claim_id": "C-B01-030",
+          "record_path": "research/archives/B01-original/original/claims.json",
+          "source_ids": [
+            "S-B01-011"
+          ],
+          "exact_locations": [
+            "Results: Species tree analysis and divergence dating；Fig.2A（化石基準）；S3Fig.（ND2速度基準）"
+          ],
+          "limitations": {
+            "taxon_scope": "F.oustaleti/F.verrucosus clades",
+            "sample_size": "対象2種群129個体（89＋40）。外群・較正用種は別途含まれる。",
+            "sex": "区別した集計を今回確認していない",
+            "life_stage": "区別した集計を今回確認していない",
+            "region": "Madagascar",
+            "method": "fossil calibration versus0.65%perlineageperMyrND2rate",
+            "uncertainty": "区間は原著表示を保持。正しい方が決まったという研究ではない。"
+          }
+        },
+        {
+          "claim_id": "C-B01-031",
+          "record_path": "research/archives/B01-original/original/claims.json",
+          "source_ids": [
+            "S-B01-011"
+          ],
+          "exact_locations": [
+            "Methods: Species tree reconstruction and divergence dating；Results: Species tree analysis and divergence dating；Fig.2A"
+          ],
+          "limitations": {
+            "taxon_scope": "Chamaeleo calibration",
+            "sample_size": null,
+            "sex": "区別した集計を今回確認していない",
+            "life_stage": "区別した集計を今回確認していない",
+            "region": "複数地域／本文参照",
+            "method": "lognormalpriorと事後結果の照合",
+            "uncertainty": "入力XMLのoffset・平均の尺度・分布指定を未読。minimumとmeanの両記述を残し、18Maを切れない境界だったと決めない。"
+          }
+        }
+      ],
+      "statement_type": "原著の限定した記述・公刊値の計算と、その範囲を示す説明",
+      "source_manuscript": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH03-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が原資料を照合する",
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json"
+    },
+    {
+      "paragraph_id": "EA-CH03-P008",
+      "chapter_id": "CH03",
+      "section": "別の研究を比べるとき",
+      "taxon_id": null,
+      "text": "この2016年論文の方法節には、注意を要する記述もある。1800万年前を最小年代と述べる一方、同じ箇所で、年代に重みを与える分布の平均を1800万年、標準偏差を0.13と説明している。結果側にはChamaeleoの年代として1670万年前、区間1280万〜2080万年前という値もある。本文の言葉だけでは、計算上の厳密な下限をどのように設定したのかがわからない。ここは数字の大小だけで解決したことにせず、実際に使った解析入力へ戻る必要がある箇所として残している。",
+      "text_sha256": "db403a5d0731bc62cce189ed6e4b7b73cc3dec68451efb6e5ebf0163d91f31af",
+      "body_characters_excluding_whitespace": 231,
+      "claim_ids": [
+        "C-B01-031"
+      ],
+      "source_ids": [
+        "S-B01-011"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B01-031",
+          "record_path": "research/archives/B01-original/original/claims.json",
+          "source_ids": [
+            "S-B01-011"
+          ],
+          "exact_locations": [
+            "Methods: Species tree reconstruction and divergence dating；Results: Species tree analysis and divergence dating；Fig.2A"
+          ],
+          "limitations": {
+            "taxon_scope": "Chamaeleo calibration",
+            "sample_size": null,
+            "sex": "区別した集計を今回確認していない",
+            "life_stage": "区別した集計を今回確認していない",
+            "region": "複数地域／本文参照",
+            "method": "lognormalpriorと事後結果の照合",
+            "uncertainty": "入力XMLのoffset・平均の尺度・分布指定を未読。minimumとmeanの両記述を残し、18Maを切れない境界だったと決めない。"
+          }
+        }
+      ],
+      "statement_type": "原著の限定した記述・公刊値の計算と、その範囲を示す説明",
+      "source_manuscript": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH03-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が原資料を照合する",
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json"
+    },
+    {
+      "paragraph_id": "EA-CH03-P009",
+      "chapter_id": "CH03",
+      "section": "別の研究を比べるとき",
+      "taxon_id": null,
+      "text": "入力の確認にも、資料の種類を見分ける手間がある。今回確認した出版社の補足一覧には、図が4件、表が4件あり、解析プログラムへ条件を渡す入力ファイルのリンクは見つからなかった。本文が案内する遺伝子配列の登録先も、年代の下限などを指定した入力そのものとは異なる。ただし、別の公開先に入力がないと結論したわけではない。未取得のファイルを取得済みとして扱わず、どの公開先と項目まで確認したかを記録することが、次の検証につながる。",
+      "text_sha256": "99abec67faf16c10b674321180bec9d070c1147dfc40b4a5c9e0b8dae4c33fff",
+      "body_characters_excluding_whitespace": 209,
+      "claim_ids": [
+        "C-B01-156",
+        "C-B01-031"
+      ],
+      "source_ids": [
+        "S-B01-011"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B01-156",
+          "record_path": "research/batches/B01/followups/2026-11-22-main-recovery/records.json",
+          "source_ids": [
+            "S-B01-011"
+          ],
+          "exact_locations": [
+            "Data Availability; Supporting Information S1–S4 Figs and S1–S4 Tables"
+          ],
+          "limitations": "別の公開先に入力がないという証明ではない。論文本文XMLと解析入力XMLを混同しない。2016年論文の取得経路を記録したもので締切後の新研究ではない。"
+        },
+        {
+          "claim_id": "C-B01-031",
+          "record_path": "research/archives/B01-original/original/claims.json",
+          "source_ids": [
+            "S-B01-011"
+          ],
+          "exact_locations": [
+            "Methods: Species tree reconstruction and divergence dating；Results: Species tree analysis and divergence dating；Fig.2A"
+          ],
+          "limitations": {
+            "taxon_scope": "Chamaeleo calibration",
+            "sample_size": null,
+            "sex": "区別した集計を今回確認していない",
+            "life_stage": "区別した集計を今回確認していない",
+            "region": "複数地域／本文参照",
+            "method": "lognormalpriorと事後結果の照合",
+            "uncertainty": "入力XMLのoffset・平均の尺度・分布指定を未読。minimumとmeanの両記述を残し、18Maを切れない境界だったと決めない。"
+          }
+        }
+      ],
+      "statement_type": "原著の限定した記述・公刊値の計算と、その範囲を示す説明",
+      "source_manuscript": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH03-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が原資料を照合する",
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json"
+    },
+    {
+      "paragraph_id": "EA-CH03-P010",
+      "chapter_id": "CH03",
+      "section": "研究が行った点検と、今回の確認",
+      "taxon_id": null,
+      "text": "2013年研究の補足には、条件ごとに計算を3回繰り返し、データを入れない計算と入れた計算を比較して、最初に与えた条件の影響を調べたという記述もある。これは著者が行った点検であり、今回その全計算を追試したという意味ではない。また、3回の計算は同じ研究内の反復である。本書は、方法の工夫、表から確かめられる結果、まだ得ていない原記録を分けて紹介する。年代の幅を示すだけで終わらず、その幅を生んだ基準までたどれる形にしておきたい。",
+      "text_sha256": "25593db2c6440fb6dbe028200aaa88dbfb340384076c1335c71a281b75924851",
+      "body_characters_excluding_whitespace": 212,
+      "claim_ids": [
+        "C-B01-157",
+        "C-B01-142"
+      ],
+      "source_ids": [
+        "S-B01-001",
+        "S-B01-073"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B01-157",
+          "record_path": "research/batches/B01/followups/2026-11-22-main-recovery/records.json",
+          "source_ids": [
+            "S-B01-001",
+            "S-B01-073"
+          ],
+          "exact_locations": [
+            "Supplement Bayesian analyses, PDF index27–28"
+          ],
+          "limitations": "本担当が入力を取得して追試したわけではない。3反復を3つの独立研究と数えない。"
+        },
+        {
+          "claim_id": "C-B01-142",
+          "record_path": "research/archives/B01-original/original/claims.json",
+          "source_ids": [
+            "S-B01-073"
+          ],
+          "exact_locations": [
+            "Calibrations nodes 1–8; Table S3"
+          ],
+          "limitations": {
+            "read_scope": "著者公開テキスト",
+            "limits": "導入には18と読める抽出がある。原PDF画像未照合のため誤記断定せず、表の8行を採録。各化石の現在の帰属・年代は再検証していない。"
+          }
+        }
+      ],
+      "statement_type": "原著の限定した記述・公刊値の計算と、その範囲を示す説明",
+      "source_manuscript": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH03-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が原資料を照合する",
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json"
+    },
+    {
+      "paragraph_id": "EA-CH20-P001",
+      "chapter_id": "CH20",
+      "section": "まず何を数えた表かを確かめる",
+      "taxon_id": null,
+      "text": "2026年のTolleyとConradieによるNadzikambiaの原記載には、種を比較するための標本の一覧と計測表がある。種別解説に長さや卵数を移す前に、本文、表、付録が同じ個体を指しているかを確かめる必要がある。この論文では、形態比較を行った標本数を方法節で46と述べる一方、表3の六つの群に添えられた数は11、8、7、5、7、5で、合計43となる。これまでの原稿にも残したこの差を、今回、公式版の表と照合して追い直した。",
+      "text_sha256": "b06cbf99ae26e268fbcaee30cc5b471e9b0c302cc2aba37506f15ce8bd940210",
+      "body_characters_excluding_whitespace": 215,
+      "claim_ids": [
+        "C-B10-089",
+        "C-B10-115"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-089",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.211 Morphology（PDF index4）",
+            "p.215 Table 3 header（PDF index8）"
+          ],
+          "limitations": "全検討標本と表の集計標本の範囲が異なる可能性がある。除外理由・誤植のどちらとも確定しない。"
+        },
+        {
+          "claim_id": "C-B10-115",
+          "record_path": "research/batches/B10/followups/2026-11-22-main-recovery/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.215 Table3; p.225 Table5; p.232 Table6; p.235 Table7; p.241 Table8; p.246 Appendix1"
+          ],
+          "limitations": "Appendix1のmlanjensis番号重複を保持。46は宣言と列の合計で、独立実個体数や分析対象数を確定した値ではない。"
+        }
+      ],
+      "statement_type": "原著の限定した記述・公刊値の計算と、その範囲を示す説明",
+      "source_manuscript": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が原資料を照合する",
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json"
+    },
+    {
+      "paragraph_id": "EA-CH20-P002",
+      "chapter_id": "CH20",
+      "section": "まず何を数えた表かを確かめる",
+      "taxon_id": null,
+      "text": "数え方の経路をたどると、付録1が宣言するN. mlanjensisの12標本とN. baylissiの9標本に、新種4種の計測表の列数7、6、7、5を加えた数は46になる。表3との違いは、mlanjensis、baylissi、goodallaeでそれぞれ1ずつ生じている。ただし、これで実際に調べた独立個体数が確定したわけではない。付録のmlanjensisでは同じ標本番号が繰り返され、列挙された番号と計測対象との対応にも確認が残る。合計が一致することと、個体ごとの対応が解けることは分けて扱う。",
+      "text_sha256": "377df244b5389bc02c885583572b1015710649c6ccf2e1c33e786705a2ae9e37",
+      "body_characters_excluding_whitespace": 248,
+      "claim_ids": [
+        "C-B10-040",
+        "C-B10-115"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-040",
+          "record_path": "research/batches/B10/claims.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "N. mlanjensis holotype/general description; appendix"
+          ],
+          "limitations": "形態だけで全新種を確実に識別できるとはしない。未集計のサイズ範囲を種の上限としない。"
+        },
+        {
+          "claim_id": "C-B10-115",
+          "record_path": "research/batches/B10/followups/2026-11-22-main-recovery/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.215 Table3; p.225 Table5; p.232 Table6; p.235 Table7; p.241 Table8; p.246 Appendix1"
+          ],
+          "limitations": "Appendix1のmlanjensis番号重複を保持。46は宣言と列の合計で、独立実個体数や分析対象数を確定した値ではない。"
+        }
+      ],
+      "statement_type": "原著の限定した記述・公刊値の計算と、その範囲を示す説明",
+      "source_manuscript": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が原資料を照合する",
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json"
+    },
+    {
+      "paragraph_id": "EA-CH20-P003",
+      "chapter_id": "CH20",
+      "section": "まず何を数えた表かを確かめる",
+      "taxon_id": null,
+      "text": "表の長さにも定義がある。この原記載が用いた頭胴長は吻の先から排泄口の前縁まで、尾長は尾の先から排泄口の後縁までの測定である。保存標本の値を使い、体の大きさによる違いを考慮して種を比較している。方法節は、雄が山ごとに少なかったため、統計的な形態比較には雌だけを用いたと説明する。そのため、雌雄を含む一覧の総数を、そのまま雌だけの分析に使った個体数として書くことはできない。どの表の数かと、何の計算の分母かを一緒に確認したい。",
+      "text_sha256": "d86839caad4196683232819b64f3caad6a264f8064bae636bf08a7c3290a6c26",
+      "body_characters_excluding_whitespace": 211,
+      "claim_ids": [
+        "C-B10-114"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-114",
+          "record_path": "research/batches/B10/followups/2026-11-22-main-recovery/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.211 Morphology; p.215 Table3"
+          ],
+          "limitations": "解析入力・実行コードを未取得。性の不一致が元解析へ与える影響量は未計算。"
+        }
+      ],
+      "statement_type": "原著の限定した記述・公刊値の計算と、その範囲を示す説明",
+      "source_manuscript": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が原資料を照合する",
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json"
+    },
+    {
+      "paragraph_id": "EA-CH20-P004",
+      "chapter_id": "CH20",
+      "section": "N. goodallaeの5と6を調べる",
+      "taxon_id": "T0163",
+      "text": "とくにN. goodallaeでは、表3の見出しは5個体、内訳は雄1・雌4だが、表6には六つの標本列が並ぶ。表6の性別欄は雄2・雌4である。そこで今回、表6に印刷された頭胴長と尾長の値を転記し、同じ6列を使って平均を計算した。さらに、個体間の値の散らばりを表す標本標準偏差も計算した。計算に使ったのは、原標本を測り直した値ではなく、論文が小数第1位まで公表した二つの長さである。",
+      "text_sha256": "51dcabdd406725939952e15f33e453afea18172e80662751f57856d4fca3a14e",
+      "body_characters_excluding_whitespace": 188,
+      "claim_ids": [
+        "C-B10-110",
+        "C-B10-112"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-110",
+          "record_path": "research/batches/B10/followups/2026-11-22-main-recovery/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.215 Table3; p.232 Table6; nadzikambia-recalculation.json"
+          ],
+          "limitations": "元測定・実標本数・正式訂正の確定ではない。2形質だけを計算。"
+        },
+        {
+          "claim_id": "C-B10-112",
+          "record_path": "research/batches/B10/followups/2026-11-22-main-recovery/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.228 Paratypes; p.230 Paratype variation; p.232 Table6"
+          ],
+          "limitations": "どちらが実際の性別かは標本台帳・実物未確認。B01 U028を画像確認へ進めるが閉じない。"
+        }
+      ],
+      "statement_type": "原著の限定した記述・公刊値の計算と、その範囲を示す説明",
+      "source_manuscript": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が原資料を照合する",
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json"
+    },
+    {
+      "paragraph_id": "EA-CH20-P005",
+      "chapter_id": "CH20",
+      "section": "N. goodallaeの5と6を調べる",
+      "taxon_id": "T0163",
+      "text": "その6列から得た頭胴長の平均は約69.7167ミリメートル、標本標準偏差は約9.6940ミリメートルだった。尾長では平均約81.6667ミリメートル、標本標準偏差約13.5111ミリメートルとなった。表と同じ小数第1位に丸めると、それぞれ69.7±9.7ミリメートル、81.7±13.5ミリメートルになり、表3に掲載された値と一致する。ここで確かめられたのは、掲載された6列から、二つの形質の掲載平均と散らばりを再現できるという関係である。",
+      "text_sha256": "4b7994445d1f56539b045ca560e3bd64be99d286dfa7c06041dd9a1b876b3aa5",
+      "body_characters_excluding_whitespace": 220,
+      "claim_ids": [
+        "C-B10-110"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-110",
+          "record_path": "research/batches/B10/followups/2026-11-22-main-recovery/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.215 Table3; p.232 Table6; nadzikambia-recalculation.json"
+          ],
+          "limitations": "元測定・実標本数・正式訂正の確定ではない。2形質だけを計算。"
+        }
+      ],
+      "statement_type": "原著の限定した記述・公刊値の計算と、その範囲を示す説明",
+      "source_manuscript": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が原資料を照合する",
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json"
+    },
+    {
+      "paragraph_id": "EA-CH20-P006",
+      "chapter_id": "CH20",
+      "section": "N. goodallaeの5と6を調べる",
+      "taxon_id": "T0163",
+      "text": "続いて、その6列から1列ずつ除き、5列だけにした全6通りを計算した。この条件では、頭胴長の平均69.7ミリメートルも、尾長の平均81.7ミリメートルも、小数第1位で再現する組合せがなかった。したがって、表6のうち任意の1個体を外せば、見出しの5個体と掲載平均がそろう、という説明はこの公刊値からは成り立たない。ただし、未丸めの原測定、別の標本、欠測や集計方法は未確認である。実際の解析対象を6個体と断定して、見出しを独自に訂正する段階にはない。",
+      "text_sha256": "0c980213c5caa5284b27ffa82004341c660073810117d5f0efa5496b13c3026a",
+      "body_characters_excluding_whitespace": 222,
+      "claim_ids": [
+        "C-B10-111"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-111",
+          "record_path": "research/batches/B10/followups/2026-11-22-main-recovery/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.215 Table3; p.232 Table6; nadzikambia-recalculation.json all_five_column_subsets"
+          ],
+          "limitations": "未丸め原測定・別個体・重み付け等は未確認。実際の解析が6個体だったという断定やNの訂正にしない。"
+        }
+      ],
+      "statement_type": "原著の限定した記述・公刊値の計算と、その範囲を示す説明",
+      "source_manuscript": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が原資料を照合する",
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json"
+    },
+    {
+      "paragraph_id": "EA-CH20-P007",
+      "chapter_id": "CH20",
+      "section": "性別と採集月の対応も残る",
+      "taxon_id": "T0163",
+      "text": "性別の欄にも食い違いがある。本文228頁のタイプ標本一覧では、NHMUK2025.3273を雌、同3274を雄と記す。ところが表6では、この二つが雄、雌と逆になり、230頁の変異を述べる段落も3273を雄としている。今回、公式PDFの頁画像を見て、文字抽出だけの問題ではなく、印刷された箇所どうしにこの差があることを確認した。どちらの記載が実標本に合うかはわからない。平均を計算できたことから、性別の正しさまで決まるわけではない。",
+      "text_sha256": "de8ef49392e21fbe04eec2389f1a65f1c601b1414a9e8ab3c737f802013c1130",
+      "body_characters_excluding_whitespace": 215,
+      "claim_ids": [
+        "C-B10-112"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-112",
+          "record_path": "research/batches/B10/followups/2026-11-22-main-recovery/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.228 Paratypes; p.230 Paratype variation; p.232 Table6"
+          ],
+          "limitations": "どちらが実際の性別かは標本台帳・実物未確認。B01 U028を画像確認へ進めるが閉じない。"
+        }
+      ],
+      "statement_type": "原著の限定した記述・公刊値の計算と、その範囲を示す説明",
+      "source_manuscript": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が原資料を照合する",
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json"
+    },
+    {
+      "paragraph_id": "EA-CH20-P008",
+      "chapter_id": "CH20",
+      "section": "性別と採集月の対応も残る",
+      "taxon_id": "T0163",
+      "text": "繁殖の記録では、標本番号と月も慎重に読む必要がある。自然史欄は、PEM R24395とNHMUK2025.3274を11月に採集した抱卵雌として扱い、それぞれの輸卵管内に8個の卵があったと述べる。一方、タイプ一覧の採集月は12月で、3274の性別も一致しない。さらに自然史欄の非抱卵雌R24296と、タイプ一覧の抱卵雌R24396の関係も未解決である。数字が似ているという理由で番号を直したり、この記録から繁殖季節を確定したりすることは保留する。",
+      "text_sha256": "c453cb2ab4e3ec15cfef89c1d5bbebb7a965833294a1ae74e249272a9bdd4ae6",
+      "body_characters_excluding_whitespace": 222,
+      "claim_ids": [
+        "C-B10-113"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-113",
+          "record_path": "research/batches/B10/followups/2026-11-22-main-recovery/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.228 Paratypes; pp.230–231 Natural history"
+          ],
+          "limitations": "R24296をR24396へ自動修正しない。自然史の8卵ずつは輸卵管内の卵の記述であり、観察された産卵数・孵化数ではない。"
+        }
+      ],
+      "statement_type": "原著の限定した記述・公刊値の計算と、その範囲を示す説明",
+      "source_manuscript": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が原資料を照合する",
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json"
+    },
+    {
+      "paragraph_id": "EA-CH20-P009",
+      "chapter_id": "CH20",
+      "section": "性別と採集月の対応も残る",
+      "taxon_id": "T0163",
+      "text": "「卵が8個」という情報も、何を見た数なのかを保つ必要がある。ここで原著が述べるのは、体内の輸卵管にあった卵である。雌が実際に産むところを観察して8個数えた記録や、8匹が孵化した記録としては扱えない。個体番号と月が未解決のため、種の繁殖紹介では、著者がそのような体内卵を報告したことと、季節や個体への対応を確認できていないことを添える。同じ数字でも、観察した段階を変えると、生物の暮らしについて別の主張になってしまう。",
+      "text_sha256": "7091558c52203ac798e239890095850ef5bf59348ff66f7a36133ebdf96b8a37",
+      "body_characters_excluding_whitespace": 208,
+      "claim_ids": [
+        "C-B10-113"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-113",
+          "record_path": "research/batches/B10/followups/2026-11-22-main-recovery/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.228 Paratypes; pp.230–231 Natural history"
+          ],
+          "limitations": "R24296をR24396へ自動修正しない。自然史の8卵ずつは輸卵管内の卵の記述であり、観察された産卵数・孵化数ではない。"
+        }
+      ],
+      "statement_type": "原著の限定した記述・公刊値の計算と、その範囲を示す説明",
+      "source_manuscript": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が原資料を照合する",
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json"
+    },
+    {
+      "paragraph_id": "EA-CH20-P010",
+      "chapter_id": "CH20",
+      "section": "他の表との関係を保つ",
+      "taxon_id": null,
+      "text": "別種N. franklinaeにも、以前から残している差がある。基準となる雄標本の全長は本文で158.1ミリメートル、表5で158.4ミリメートルとされ、表の頭胴長70.3と尾長88.1を足すと158.4になる。表の加算関係を確かめても、原測定を確認せずに本文を誤りと決めることはできない。同じ種では、追加のタイプ標本を6とする本文が番号を五つしか挙げず、本文R21667と表R21167、表にあるR21166の対応も残る。旧稿の数値や未解決票は、この追補でも消していない。",
+      "text_sha256": "3df87474e5f574848ee7446b516665837dd1fba08ed03dbf8e430e386aab7715",
+      "body_characters_excluding_whitespace": 236,
+      "claim_ids": [
+        "C-B10-090",
+        "C-B10-091"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-090",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.224 Holotype description（PDF index17）",
+            "p.225 Table 5 PEM R21165 column（PDF index18）"
+          ],
+          "limitations": "表値または本文値のどちらが正しい実測かは未確定。平均・最大として使わない。"
+        },
+        {
+          "claim_id": "C-B10-091",
+          "record_path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.224 Paratypes（PDF index17）",
+            "p.225 Table 5 catalogue row/sex row（PDF index18）"
+          ],
+          "limitations": "数字の似た標本番号を同一標本と自動的に扱わない。7列の存在と7個体の独立確認を区別。"
+        }
+      ],
+      "statement_type": "原著の限定した記述・公刊値の計算と、その範囲を示す説明",
+      "source_manuscript": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が原資料を照合する",
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json"
+    },
+    {
+      "paragraph_id": "EA-CH20-P011",
+      "chapter_id": "CH20",
+      "section": "他の表との関係を保つ",
+      "taxon_id": null,
+      "text": "こうした差の影響は、使いたい結論に沿って調べる必要がある。平均値の掲載関係は公刊表から検算できたが、雌だけを用いた形態比較にどの個体が入ったかは、元の入力を得ていないため確認できない。番号や性の差が統計結果にどれほど影響するかも、今回の検算では計算していない。種別解説には、確認できた形態の記録と、その記録に残る対応の問題を一緒に示す。正しい個体数や繁殖季節を決めるには、標本台帳、元の計測表、正式な訂正などとの照合が次に必要になる。",
+      "text_sha256": "09fc35c25dbb52c11f19df36e85258a29d91a6cc8095e2eb054c9ddd18a2b6cd",
+      "body_characters_excluding_whitespace": 217,
+      "claim_ids": [
+        "C-B10-110",
+        "C-B10-112",
+        "C-B10-113",
+        "C-B10-114"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-110",
+          "record_path": "research/batches/B10/followups/2026-11-22-main-recovery/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.215 Table3; p.232 Table6; nadzikambia-recalculation.json"
+          ],
+          "limitations": "元測定・実標本数・正式訂正の確定ではない。2形質だけを計算。"
+        },
+        {
+          "claim_id": "C-B10-112",
+          "record_path": "research/batches/B10/followups/2026-11-22-main-recovery/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.228 Paratypes; p.230 Paratype variation; p.232 Table6"
+          ],
+          "limitations": "どちらが実際の性別かは標本台帳・実物未確認。B01 U028を画像確認へ進めるが閉じない。"
+        },
+        {
+          "claim_id": "C-B10-113",
+          "record_path": "research/batches/B10/followups/2026-11-22-main-recovery/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.228 Paratypes; pp.230–231 Natural history"
+          ],
+          "limitations": "R24296をR24396へ自動修正しない。自然史の8卵ずつは輸卵管内の卵の記述であり、観察された産卵数・孵化数ではない。"
+        },
+        {
+          "claim_id": "C-B10-114",
+          "record_path": "research/batches/B10/followups/2026-11-22-main-recovery/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.211 Morphology; p.215 Table3"
+          ],
+          "limitations": "解析入力・実行コードを未取得。性の不一致が元解析へ与える影響量は未計算。"
+        }
+      ],
+      "statement_type": "原著の限定した記述・公刊値の計算と、その範囲を示す説明",
+      "source_manuscript": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH20-additions.md",
+      "scientific_acceptance_completed": false,
+      "review_state": "初稿固定後に別担当が原資料を照合する",
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "version": "v0.2-review-revised",
+  "frozen_at_utc": "2026-11-22T15:24:10.764733+00:00",
+  "previous_manifest": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/drafts/initial-manifest.json",
+  "previous_manifest_sha256": "0f7b4f3b9cc34dcb002ed47ff3159461ec868d44f1e4362474f88168754934a3",
+  "review_input": {
+    "path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/reviews/independent-root-initial.json",
+    "sha256": "eceae7e2a2a64c8487bbcbdd9b10d8530c0c8a3b4c6974e5a548607732c4faf2"
+  },
+  "changed_finding_ids": [
+    "EA-ROOT-01",
+    "EA-ROOT-02"
+  ],
+  "body_paragraphs": 21,
+  "body_characters_excluding_whitespace": 4690,
+  "files": [
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH03-additions.md",
+      "frozen_copy": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/drafts/v0.2-review-revised/CH03-additions.md",
+      "sha256": "3c96a1d028d304145ed109827b2ef7b9909a9ea290055406ac9fc2a1bec4e04e",
+      "bytes": 8268
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH20-additions.md",
+      "frozen_copy": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/drafts/v0.2-review-revised/CH20-additions.md",
+      "sha256": "1a23247418ab8141f9c37e401c43034dfb1dd6d7952f6dd0765a415fe6169c46",
+      "bytes": 8512
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/paragraph-map.json",
+      "frozen_copy": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/drafts/v0.2-review-revised/paragraph-map.json",
+      "sha256": "ef6b8a611a3981fe257d8695539dd11f8513a536bade2c8724c323fd57304134",
+      "bytes": 55545
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json",
+      "frozen_copy": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/drafts/v0.2-review-revised/source-access.json",
+      "sha256": "d58811bad74ab963c4d112330e1f0921dca6936ce12ba7dc3357a21e070d6b41",
+      "bytes": 13733
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/manuscript-state.json",
+      "frozen_copy": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/drafts/v0.2-review-revised/manuscript-state.json",
+      "sha256": "700395705d755a4f84783e18d8a8932f41f4f95bf0ab9463bca7f1ff4cfc0e09",
+      "bytes": 624
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/README.md",
+      "frozen_copy": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/drafts/v0.2-review-revised/README.md",
+      "sha256": "db9f89a8eddc322b48bcc21968a950e7e904319d9ba13ef6bb5f3248603d3c21",
+      "bytes": 2756
+    },
+    {
+      "path": "research/batches/B01/followups/2026-11-22-main-recovery/records.json",
+      "frozen_copy": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/drafts/v0.2-review-revised/B01-records.json",
+      "sha256": "24e5ab589558c2648257112e0526af110661e09d2c25aeb27518ef25a08a1da2",
+      "bytes": 11470
+    },
+    {
+      "path": "research/batches/B10/followups/2026-11-22-main-recovery/records.json",
+      "frozen_copy": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/drafts/v0.2-review-revised/B10-records.json",
+      "sha256": "491c32eb21fdf5d5d1cba8ff064641c27ac127e6003204d25848c0689428db4f",
+      "bytes": 13811
+    },
+    {
+      "path": "research/batches/B10/followups/2026-11-22-main-recovery/nadzikambia-recalculation.json",
+      "frozen_copy": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/drafts/v0.2-review-revised/nadzikambia-recalculation.json",
+      "sha256": "cdbcefc2c9173780060f69eed53bbbe8862cf68f0d91f224ec361fabe82d7ee5",
+      "bytes": 6628
+    },
+    {
+      "path": "research/batches/B10/followups/2026-11-22-main-recovery/nadzikambia-recalculation.md",
+      "frozen_copy": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/drafts/v0.2-review-revised/nadzikambia-recalculation.md",
+      "sha256": "f60ca9dd6cad027f430aa75dfac2a1c71af139110f010a8ba7fff919cd064a05",
+      "bytes": 2110
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/main-recovery-evidence/unit-audit.md",
+      "frozen_copy": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/drafts/v0.2-review-revised/unit-audit.md",
+      "sha256": "fdd68f9e947d5f93c8cf3f3af4821e90d68ca68c023caf993950d8de6d80b57a",
+      "bytes": 24976
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/main-recovery-evidence/unit-inventory.json",
+      "frozen_copy": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/drafts/v0.2-review-revised/unit-inventory.json",
+      "sha256": "603557bd756e8fd927e74b32b175fff6a670605e8f61c770f1dd15c188ab52a2",
+      "bytes": 1112180
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/review-response.json",
+      "frozen_copy": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/drafts/v0.2-review-revised/review-response.json",
+      "sha256": "3c2a3e15e1f940c91b2cf9acec1536c5804cbe8a2dc4f262974c24a38ef7a921",
+      "bytes": 4459
+    }
+  ],
+  "independent_recheck": "待ち",
+  "scientific_acceptance_completed": false
+}

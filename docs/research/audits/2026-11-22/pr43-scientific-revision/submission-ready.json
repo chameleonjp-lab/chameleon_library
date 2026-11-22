@@ -1,0 +1,139 @@
+{
+  "checked_at_jst": "2026-11-23T00:52:29.484069+09:00",
+  "repository": "chameleonjp-lab/chameleon_library",
+  "pr_number": 43,
+  "base": "main",
+  "observed_main_sha": "e982b94cdf6e7c57e885ea0ac2a986b13b633cd1",
+  "submission_parent": "0e1af3103efe7e27b2075cd9b76ea99187b8beba",
+  "review_cycles": [
+    {
+      "scope": "色・視覚",
+      "fixed_manifests": [
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-manifest.json",
+          "sha256": "c026e1022677a8f3ddc6649f7c62a4fc09fdb419f57d447ed48dee7de2bf35c5"
+        }
+      ],
+      "independent_rechecks": [
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.2-recheck.json",
+          "sha256": "b7e3f1e4c4767fb58047c8f68f7871a7b4e1407f515265320ff1ea9de55379d5"
+        }
+      ],
+      "scientific_acceptance_completed": false,
+      "whole_chapter_acceptance_completed": false
+    },
+    {
+      "scope": "舌・応用",
+      "fixed_manifests": [
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/revised-manifest.json",
+          "sha256": "8d271947c243b3b72b84af8cb7a468126946f3a0c608f08d836c5a6b4dc9af6f"
+        }
+      ],
+      "independent_rechecks": [
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/reviews/tongue-applications-v0.2-recheck.json",
+          "sha256": "de40229518a978d431d905fb1fc01c52efeab5e4175df36e619614f38146bfc0"
+        }
+      ],
+      "scientific_acceptance_completed": false,
+      "whole_chapter_acceptance_completed": false
+    },
+    {
+      "scope": "進化年代・原記載",
+      "fixed_manifests": [
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/drafts/revision-manifest.json",
+          "sha256": "a1031f9dcea2fb74884e6e825df960a1d81ba83d7bebb3f24689603696034684"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/drafts/metadata-revision-manifest.json",
+          "sha256": "02cda472830bfd72a3c2e99559ed8fa395483311a11b526def2a76e50df84fd3"
+        }
+      ],
+      "independent_rechecks": [
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/reviews/independent-root-recheck.json",
+          "sha256": "21e0c8ddaef0c70e4cb8cfd60ebccb20da140c9d861313676f184ed20f940531"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/reviews/independent-root-metadata-recheck.json",
+          "sha256": "890fd8b262271845a018134f8dfe7a09c3119dd4a9406c008089d0b9c64c4ef0"
+        }
+      ],
+      "scientific_acceptance_completed": false,
+      "whole_chapter_acceptance_completed": false
+    },
+    {
+      "scope": "歴史・観察の章間編集",
+      "fixed_manifests": [
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-editorial/drafts/v0.2-revised-manifest.json",
+          "sha256": "bd5767ea3fe6e7475f92fef1c6c88b1f3c2b662702a3b821e5df447bf76ac1c6"
+        }
+      ],
+      "independent_rechecks": [
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-editorial/reviews/independent-editorial-recheck.json",
+          "sha256": "cc3f987b54386869faab9d986fa393b9d04597f20ee91eb8c4fcb4a0c5212538"
+        }
+      ],
+      "scientific_acceptance_completed": false,
+      "whole_chapter_acceptance_completed": false
+    },
+    {
+      "scope": "全書の統合",
+      "fixed_manifests": [
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/drafts/v0.2-review-revised-manifest.json",
+          "sha256": "fc346deb24fe9c764d68d92d9accaeb23810eae7951196758a6952cb270d5cc4"
+        }
+      ],
+      "independent_rechecks": [
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/reviews/independent-editorial-recheck.json",
+          "sha256": "d07c8f4ab546c6be0c9e359605e55dc28bf89adcc9154eed511b3a8e6124affd"
+        }
+      ],
+      "scientific_acceptance_completed": false,
+      "whole_chapter_acceptance_completed": false
+    },
+    {
+      "scope": "管理・提出先の検査",
+      "fixed_manifests": [
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-editorial/drafts/management-v0.2-review-revised-manifest.json",
+          "sha256": "2240409ef715fb9d38a7a6cfde16bdea7246f1c7a21d409d321bb937f015b798"
+        }
+      ],
+      "independent_rechecks": [
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-editorial/reviews/management-recheck.json",
+          "sha256": "4d8c7cb00e074b6a4cd610fb05216dbcb97c3e23262bcd5d09cba65da1d60601"
+        }
+      ],
+      "scientific_acceptance_completed": false,
+      "whole_chapter_acceptance_completed": false
+    }
+  ],
+  "additional_independent_b07_check": {
+    "path": "research/batches/B19/followups/2026-11-22-main-recovery-b07-review/reviews/independent-review-by-tongue-applications.json",
+    "sha256": "94ccb0a9d4fd104f7f7635931007e83dd052175d69090ede3e57413070a4b72b"
+  },
+  "current_manuscript": {
+    "characters": 200235,
+    "paragraphs": 969,
+    "partial_chapters": 30,
+    "whole_chapters_accepted": 0,
+    "formal_questions": 150,
+    "direct_question_mapping": 149,
+    "unmapped_question": "Q20-01",
+    "scientifically_accepted_questions": 0
+  },
+  "confirmed_scope": "各追補の採否・修正・改訂固定・別担当再確認と、選択した原稿の計数・参照・管理。全原著の精読や全30章の科学的完成は認定しない。",
+  "originals_fully_read_count": null,
+  "independent_study_count": null,
+  "publication_status": "公開前の提出候補。最終commitとActionsはPR43の本文およびGitHub履歴に保存する。",
+  "merge_authority": "依頼者。mainへの直接push、マージ、自動マージは行わない。"
+}

@@ -1,0 +1,773 @@
+{
+  "schema_version": "1.0",
+  "batch": "B18",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-22",
+  "version": "v0.1-initial",
+  "base_commit": "0e1af3103efe7e27b2075cd9b76ea99187b8beba",
+  "classification": {
+    "species": 241,
+    "genera": 12,
+    "changed": false
+  },
+  "new_sources": [
+    {
+      "id": "S-B18-020",
+      "authors": [
+        "カメレオンライブラリー編集・管理担当"
+      ],
+      "year": 2026,
+      "title": "本書の固定入力と30章の完成・受入・更新規則（2026-11-22 main回復後入力）",
+      "publication": "カメレオンライブラリー編集規則",
+      "doi": null,
+      "url": "https://github.com/chameleonjp-lab/chameleon_library/tree/0e1af3103efe7e27b2075cd9b76ea99187b8beba/docs/research",
+      "source_type": "本プロジェクトの編集資料",
+      "study_group": "editorial-input",
+      "independent_study": false,
+      "access_scope": "00-research-plan.md、01-book-outline.md、03-evidence-templates.md、09-chapter-acceptance.mdとscripts/recount_post37.py。",
+      "limitations": "科学的な一次実験資料ではない。受入規則の説明と編集提案にのみ使う。",
+      "date_checked": "2026-11-22",
+      "edition_cutoff": "2026-11-20",
+      "version": "0e1af3103efe7e27b2075cd9b76ea99187b8beba"
+    }
+  ],
+  "new_claims": [
+    {
+      "id": "C-B18-050",
+      "q_ids": [
+        "Q30-01",
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-001",
+        "S-B18-002",
+        "S-B18-004",
+        "S-B18-006"
+      ],
+      "kind": "一次資料間の比較",
+      "claim": "4原著を部品実証・統合試作・将来構想で区別する。",
+      "location": "Hatakeyama2013 Figs1–5; Chou2015 Figs4–7; Dong2019 Figs2–5; Kim2021 Figs1–4",
+      "limits": "後続研究を網羅した一覧ではない。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P001"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-051",
+      "q_ids": [
+        "Q30-01",
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-001"
+      ],
+      "kind": "一次資料の該当箇所に基づく説明",
+      "claim": "1.55 gは吸着先端、外部駆動はモーターと弾性鋼板である。",
+      "location": "pp.1–3 §§2–3, Figs1–3",
+      "limits": "独立製作機数や実用製品の重量・消費電力は確定できない。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P002"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-052",
+      "q_ids": [
+        "Q30-01",
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-001"
+      ],
+      "kind": "図と本文の照合・自作検算",
+      "claim": "0.70 m実演、16/1.55の比、衝突速度と時間平均の違いを確認した。",
+      "location": "p.3 Fig.4 and text; calculations.json hatakeyama2013",
+      "limits": "先端対対象の質量比であり装置全体・生体体重の性能比ではない。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P003"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-053",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-001"
+      ],
+      "kind": "一次資料の該当箇所に基づく説明",
+      "claim": "Fig5全13条件、成功の定義、条件別5/10反復を再確認した。",
+      "location": "p.4 Fig.5 and p.3 experimental procedure",
+      "limits": "違う条件を混ぜた代表成功率や全対象保証を作らない。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P004"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-054",
+      "q_ids": [
+        "Q30-02",
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-001"
+      ],
+      "kind": "原表集計と適用範囲の推論",
+      "claim": "Fig5試行和115は条件を混ぜた一般成功率の分母として採用しない。",
+      "location": "Fig.5全13条件; calculations.json hatakeyama2013",
+      "limits": "独立製作数、ランダム化、現場対象分布は不明。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P005"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-055",
+      "q_ids": [
+        "Q30-01",
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-002"
+      ],
+      "kind": "一次資料の該当箇所に基づく説明",
+      "claim": "抵抗式圧力センサーと電気変色部品の統合で、生体機構の複製ではない。",
+      "location": "Results, Figs1–7; Methods electrochromic device fabrication",
+      "limits": "機能の着想と生体機構の一致を混同しない。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P006"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-056",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-002"
+      ],
+      "kind": "部品測定の照合・自作検算",
+      "claim": "0％/20％伸長時の色部品応答と2.21/1.42倍の計算を分離する。",
+      "location": "Fig.4; electrochromic switching under ±1 V; calculations.json chou2015",
+      "limits": "色部品の550 nm吸光測定であり、統合装置全体の応答時間ではない。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P007"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-057",
+      "q_ids": [
+        "Q30-01",
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-002"
+      ],
+      "kind": "一次資料の該当箇所に基づく説明",
+      "claim": "圧力保持時間、色状態の6時間保持、統合装置電力を区別する。",
+      "location": "Figs5–7, integrated tactile sensing/electrochromic measurements",
+      "limits": "Fig6とFig7の圧力―色対応は未解決。著者の訂正として統一しない。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P008"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-058",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-002",
+        "S-B18-003"
+      ],
+      "kind": "一次資料の該当箇所に基づく説明",
+      "claim": "300回超は0/22 kPa圧力センサーの約2分周期である。",
+      "location": "Supplement Fig.2 p.1; calculations.json chou2015",
+      "limits": "色部品の反復や全装置の寿命と同一視しない。独立製作数は未確定。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P009"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-059",
+      "q_ids": [
+        "Q30-01",
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-004"
+      ],
+      "kind": "一次資料の該当箇所に基づく説明",
+      "claim": "応答ゲルの分割と支持ゲルによる変形抑制は人工材料の試験である。",
+      "location": "Results/Figs1–2 pp.9918–9921; Methods",
+      "limits": "生体の同条件対照ではない。補足資料は未取得。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P010"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-060",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-004"
+      ],
+      "kind": "原図目視と自作検算",
+      "claim": "Fig2i一方向寸法の検算と拘束条件、本文23％との差を維持する。",
+      "location": "Fig.2i p.9920; confinement and about23% text p.9922; calculations.json dong2019",
+      "limits": "図の表示数値からの検算。生データの再解析や著者による訂正ではない。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P011"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-061",
+      "q_ids": [
+        "Q30-02",
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-004"
+      ],
+      "kind": "一次資料の該当箇所に基づく説明",
+      "claim": "白色LED・自然光・レーザーの異なる応答条件と擬装評価の未測定を分離する。",
+      "location": "Figs3–5 and Results pp.9922–9924",
+      "limits": "光源間の値を合成しない。補足動画の再生・実際の検知試験は未確認。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P012"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-062",
+      "q_ids": [
+        "Q30-01",
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-006"
+      ],
+      "kind": "一次資料の該当箇所に基づく説明",
+      "claim": "熱液晶、銀線ヒーター、温度推定と制御による人工機構を説明する。",
+      "location": "Main Figs1–2, Results/Methods",
+      "limits": "人工の実装から生体の色変化機構を推定しない。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P013"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-063",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-006",
+        "S-B18-009"
+      ],
+      "kind": "一次資料の該当箇所に基づく説明",
+      "claim": "温度応答の特性時間と独自しきい値到達時間を区別する。",
+      "location": "Main Fig.2a and Results; FIgure 2_Data.xlsx Fig.2a!A1:G37",
+      "limits": "抽出定義・生データ処理の著者手順不明。値の完全再現を宣言しない。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P014"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-064",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-007"
+      ],
+      "kind": "一次資料の該当箇所に基づく説明",
+      "claim": "Note2の低温条件、液晶範囲、加熱のみの限界を分離する。",
+      "location": "Supplement Note2/Fig.5 pp.8–10; low ambient temperature discussion",
+      "limits": "補足での色目標値を主図の全条件へ移さない。冷却は追加提案。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P015"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-065",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-006",
+        "S-B18-007",
+        "S-B18-009"
+      ],
+      "kind": "本文・補足・公開表の追加照合",
+      "claim": "Fig2d曲げとFigS23オンオフ温度の1000回を別試験と確認した。",
+      "location": "Main Fig.2d; Supplement Fig.23 p.35; Fig.2d!A3:D6009; fig.s23!A2:D102",
+      "limits": "同じ回数を二つの独立した装置群の耐久評価と数えない。独立装置数不明。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P016"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-066",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-007",
+        "S-B18-009"
+      ],
+      "kind": "公開データ全行からの自作検算",
+      "claim": "S23全101点の標本/母標準偏差と図の報告値の差を保持する。",
+      "location": "Supplement Fig.23 p.35; fIgure S23_Data.xlsx fig.s23!A2:D102; calculations.json kim2021_on_off",
+      "limits": "生の計測過程・表示点選択・丸め規則は未確認。著者訂正ではない。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P017"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-067",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-007",
+        "S-B18-009"
+      ],
+      "kind": "今回追加取得した補足条件と公開計算表",
+      "claim": "S22は1～32層の数値計算で、設定発熱・放熱・省略条件を持つ。",
+      "location": "Supplement Note5 pp.31–33/Fig.22 p.32; fIgure S22_Data.xlsx fig.s22c",
+      "limits": "32層実物試験ではない。計算の境界条件を現場環境とみなさない。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P018"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-068",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-007",
+        "S-B18-009"
+      ],
+      "kind": "公開計算値の直接照合",
+      "claim": "S22cの0.1 Hz正規化と16層2.512 Hz値、1/32層10 Hz値を原表照合した。",
+      "location": "Supplement Fig.22; fIgure S22_Data.xlsx fig.s22c!A11:G11 and A14:G14; calculations.json kim2021_simulation_s22",
+      "limits": "比の分母は各層の0.1 Hz振幅。30 Hzは表の離散点にないため著者30 Hz評価を再現したとしない。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P019"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-069",
+      "q_ids": [
+        "Q30-01",
+        "Q30-02",
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-006",
+        "S-B18-007"
+      ],
+      "kind": "一次資料の該当箇所に基づく説明",
+      "claim": "走行時の色制御と事前模様の選択、実際の発見率を区別する。",
+      "location": "Main Fig.4 / Discussion; Supplement Notes6–7 and pattern control figures",
+      "limits": "走行動画本体を本追補では視聴していない。本文・静止図・説明の確認。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P020"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-070",
+      "q_ids": [
+        "Q30-01"
+      ],
+      "sources": [
+        "S-B05-003",
+        "S-B05-020",
+        "S-B05-021",
+        "S-B18-002",
+        "S-B18-006"
+      ],
+      "kind": "章横断の限定的な統合",
+      "claim": "本追補で訂正可能な測定量・対象の混同だけを限定して整理する。",
+      "location": "Anderson2016 Methods/TableS1; Brau2016 model; Chou2015/Kim2021 apparatus",
+      "limits": "他章を含む全書の誤解一覧を完成した扱いにしない。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P021"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-071",
+      "q_ids": [
+        "Q30-02"
+      ],
+      "sources": [
+        "S-B18-004",
+        "S-B18-006",
+        "S-B18-020"
+      ],
+      "kind": "取得範囲に基づく課題の整理",
+      "claim": "人工材料の実演を生態・感覚等の全領域へ外挿せず、正式質問の未回答範囲を明示する。",
+      "location": "Dong2019/Kim2021 demonstrations; docs/research/01-book-outline.md Q30-02; 09-chapter-acceptance.md",
+      "limits": "生態・進化・繁殖・文化史の体系的な未解決整理を本追補だけで完了しない。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P022"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-072",
+      "q_ids": [
+        "Q30-04"
+      ],
+      "sources": [
+        "S-B18-001",
+        "S-B18-020"
+      ],
+      "kind": "原著を例にした編集提案",
+      "claim": "実証された人工舌と創作上の無制限能力を区別する編集提案である。",
+      "location": "Hatakeyama2013 Figs4–5; docs/research/01-book-outline.md Q30-04; evidence rules",
+      "limits": "既存作品・作者の意図を調査した結論ではない。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P023"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-073",
+      "q_ids": [
+        "Q30-05"
+      ],
+      "sources": [
+        "S-B18-020"
+      ],
+      "kind": "プロジェクト編集規則の説明",
+      "claim": "資料から主張・質問・段落へ更新をたどり、締切と分類固定を保つ。",
+      "location": "docs/research/00-research-plan.md; 01-book-outline.md; 03-evidence-templates.md; 09-chapter-acceptance.md",
+      "limits": "編集手順であり科学的な研究成果ではない。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P024"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    },
+    {
+      "id": "C-B18-074",
+      "q_ids": [
+        "Q30-05"
+      ],
+      "sources": [
+        "S-B18-020"
+      ],
+      "kind": "プロジェクト編集規則の説明",
+      "claim": "初稿・レビュー・改訂を残し、機械検査と科学受入を分離する。",
+      "location": "docs/research/09-chapter-acceptance.md; scripts/recount_post37.py",
+      "limits": "科学的受入・章全体受入は未認定。",
+      "status": "条件付き",
+      "scientific_acceptance": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P025"
+      ],
+      "study_count_note": "同一原著の補足・公開データ・再掲は独立研究へ加算しない。編集提案は科学研究数に含めない。"
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B18-050",
+      "date": "2026-11-22",
+      "q": "Q30-03",
+      "sources": [
+        "S-B18-001"
+      ],
+      "query": "Biologically Inspired Artificial Suction Tongue Jstage original PDF",
+      "query_note": "調査対象を示す検索・参照要約。個別操作ログの逐語転記ではない。",
+      "method": "通常Web検索・一次資料の公開URL取得・原著照合、または指定repo内の編集規則読取",
+      "urls": [
+        "https://www.jstage.jst.go.jp/article/jsmermd/2013/0/2013__1A2-A12_1/_article/-char/en"
+      ],
+      "result": "全4頁とFig5全13条件を再確認。分母115を計算。"
+    },
+    {
+      "id": "L-B18-051",
+      "date": "2026-11-22",
+      "q": "Q30-03",
+      "sources": [
+        "S-B18-002",
+        "S-B18-003"
+      ],
+      "query": "ncomms9011 full text supplementary pressure stretch switching",
+      "query_note": "調査対象を示す検索・参照要約。個別操作ログの逐語転記ではない。",
+      "method": "通常Web検索・一次資料の公開URL取得・原著照合、または指定repo内の編集規則読取",
+      "urls": [
+        "https://www.nature.com/articles/ncomms9011",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4560774/supplementaryFiles"
+      ],
+      "result": "本文と公式補足3頁を確認し部品応答/センサー反復を分離。"
+    },
+    {
+      "id": "L-B18-052",
+      "date": "2026-11-22",
+      "q": "Q30-03",
+      "sources": [
+        "S-B18-004",
+        "S-B18-005"
+      ],
+      "query": "acsnano.9b04231 author PDF supporting information",
+      "query_note": "調査対象を示す検索・参照要約。個別操作ログの逐語転記ではない。",
+      "method": "通常Web検索・一次資料の公開URL取得・原著照合、または指定repo内の編集規則読取",
+      "urls": [
+        "https://pubs.acs.org/doi/10.1021/acsnano.9b04231",
+        "https://pubs.acs.org/doi/abs/10.1021/acsnano.9b04231"
+      ],
+      "result": "著者配信組版は取得。図2i9920頁と拘束記述9922頁を照合、補足は未取得。"
+    },
+    {
+      "id": "L-B18-053",
+      "date": "2026-11-22",
+      "q": "Q30-03",
+      "sources": [
+        "S-B18-006",
+        "S-B18-007"
+      ],
+      "query": "s41467-021-24916-w Supplementary Note5 Fig22 Fig23",
+      "query_note": "調査対象を示す検索・参照要約。個別操作ログの逐語転記ではない。",
+      "method": "通常Web検索・一次資料の公開URL取得・原著照合、または指定repo内の編集規則読取",
+      "urls": [
+        "https://www.nature.com/articles/s41467-021-24916-w",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8355336/supplementaryFiles"
+      ],
+      "result": "本文XMLと補足46頁の必要箇所を確認。熱計算と実物試験を分離。"
+    },
+    {
+      "id": "L-B18-054",
+      "date": "2026-11-22",
+      "q": "Q30-03",
+      "sources": [
+        "S-B18-009"
+      ],
+      "query": "Figshare14853753 version1 FigureS22 source data",
+      "query_note": "調査対象を示す検索・参照要約。個別操作ログの逐語転記ではない。",
+      "method": "通常Web検索・一次資料の公開URL取得・原著照合、または指定repo内の編集規則読取",
+      "urls": [
+        "https://doi.org/10.6084/m9.figshare.14853753.v1"
+      ],
+      "result": "公開APIと4xlsx取得。MD5一致、S22c/温度101点/曲げ6007点を読取。"
+    },
+    {
+      "id": "L-B18-055",
+      "date": "2026-11-22",
+      "q": "Q30-05",
+      "sources": [
+        "S-B18-020"
+      ],
+      "query": "指定repoの正式質問・受入基準・字数規則",
+      "query_note": "調査対象を示す検索・参照要約。個別操作ログの逐語転記ではない。",
+      "method": "通常Web検索・一次資料の公開URL取得・原著照合、または指定repo内の編集規則読取",
+      "urls": [
+        "https://github.com/chameleonjp-lab/chameleon_library/tree/0e1af3103efe7e27b2075cd9b76ea99187b8beba/docs/research"
+      ],
+      "result": "指定repo内の固定入力だけを参照。共通管理記録はroot担当。"
+    }
+  ],
+  "new_unresolved": [
+    {
+      "id": "U-B18-020",
+      "q": "Q30-03",
+      "sources": [
+        "S-B18-001"
+      ],
+      "issue": "人工舌の独立製作数と現場対象分布",
+      "pending": "13条件115試行から装置製作間の再現性や一般成功率を推定できる資料が必要。",
+      "status": "未解決",
+      "closed": false
+    },
+    {
+      "id": "U-B18-021",
+      "q": "Q30-03",
+      "sources": [
+        "S-B18-007",
+        "S-B18-009"
+      ],
+      "issue": "多層熱計算と実物の対応",
+      "pending": "S22の1～32層シミュレーションに対応する実物試験、パラメータ感度、公開表にない30Hz抽出手順は未確認。",
+      "status": "未解決",
+      "closed": false
+    },
+    {
+      "id": "U-B18-022",
+      "q": "Q30-03",
+      "sources": [
+        "S-B18-006",
+        "S-B18-009"
+      ],
+      "issue": "曲げ原表の抵抗表示の分母",
+      "pending": "Fig2d見出しΔR/R0なのに初期1を示す。著者の定義/処理が未確認なので記号や数値を勝手に訂正しない。",
+      "status": "未解決",
+      "closed": false
+    }
+  ],
+  "additional_readings": [
+    {
+      "source_id": "S-B18-001",
+      "access": "原著の該当箇所を確認",
+      "location": "全4頁を取得、§§2–4/Figs1–5。Fig5全13条件を画像照合。",
+      "urls": [
+        "https://www.jstage.jst.go.jp/article/jsmermd/2013/0/2013__1A2-A12_1/_pdf",
+        "https://www.jstage.jst.go.jp/article/jsmermd/2013/0/2013__1A2-A12_1/_article/-char/en"
+      ],
+      "limits": "学会講演論文でありジャーナル査読と呼ばない。2013-05-22発表と2017-06-19オンライン公開を区別。母集団代表成功率を出さない。",
+      "independent_new_study": false
+    },
+    {
+      "source_id": "S-B18-002",
+      "access": "原著の該当箇所を確認",
+      "location": "Results/Methods; Figs4–7; electrochromic response and integrated tactile measurement。",
+      "urls": [
+        "https://www.nature.com/articles/ncomms9011.pdf",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4560774/fullTextXML"
+      ],
+      "limits": "Fig6bとFig7の圧力―色対応は未解消。全装置消費ゼロ/医療実用性を主張しない。",
+      "independent_new_study": false
+    },
+    {
+      "source_id": "S-B18-003",
+      "access": "原著の該当箇所を確認",
+      "location": "全3頁の図説明を読取。Fig2 p.1、Fig4 p.2。",
+      "urls": [
+        "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms9011/MediaObjects/41467_2015_BFncomms9011_MOESM926_ESM.pdf"
+      ],
+      "limits": "動画未視聴。補足を独立研究としない。",
+      "independent_new_study": false
+    },
+    {
+      "source_id": "S-B18-004",
+      "access": "原著の該当箇所を確認",
+      "location": "Results/Methods pp.9918–9926; Fig2i p.9920; 拘束条件と23%本文p.9922; Figs3–5。",
+      "urls": [
+        "https://static1.squarespace.com/static/58c74c093e00be837cd7f69c/t/5daa2adda6cdd33e2a8de085/1571433189984/acsnano.9b04231.pdf",
+        "https://pubs.acs.org/doi/10.1021/acsnano.9b04231"
+      ],
+      "limits": "出版社403、著者研究室配信の出版社組版を取得。補足未取得。図の−17.2％と本文約−23％は不一致維持。全体積不変/擬装発見率は測定していない。",
+      "independent_new_study": false
+    },
+    {
+      "source_id": "S-B18-006",
+      "access": "原著の該当箇所を確認",
+      "location": "本文XML Results/Discussion/Methods/Figs1–4の説明。Fig2a/dの公開表を追加確認。",
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8355336/fullTextXML",
+        "https://www.nature.com/articles/s41467-021-24916-w"
+      ],
+      "limits": "今回本文はXMLで確認。動画本体は未視聴。特性時間の抽出定義と画像の人/捕食者検知率は未確認。",
+      "independent_new_study": false
+    },
+    {
+      "source_id": "S-B18-007",
+      "access": "原著の該当箇所を確認",
+      "location": "補足PDF46頁を取得。Note2/Fig5 pp.8–10、Note5/Fig22 pp.31–33、Fig23 p.35、Notes6–7の該当説明。",
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8355336/supplementaryFiles"
+      ],
+      "limits": "補足図を全頁画像確認したわけではない。32層実物試験ではない。MOESM2/動画本体は未読/未視聴。",
+      "independent_new_study": false
+    },
+    {
+      "source_id": "S-B18-009",
+      "access": "公開メタデータと必要4ファイルを追加照合",
+      "location": "Figshare version1全20ファイルのメタデータ。4xlsxを取得。Fig2a/d、FigS23は全数値行を読取。S22c全16行6層数を読取。S5は既存検算の入力として照合。",
+      "urls": [
+        "https://api.figshare.com/v2/articles/14853753/versions/1",
+        "https://doi.org/10.6084/m9.figshare.14853753.v1"
+      ],
+      "limits": "残り16ファイルは未取得。元測定から公開列への後処理・特性時間抽出・独立試作品数は不明。原xlsxを再配布しない。",
+      "independent_new_study": false
+    }
+  ],
+  "scientific_completion": false,
+  "manuscript_followup": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications",
+  "review_stage": "初稿。独立担当の厳格レビュー待ち。",
+  "question_status": {
+    "Q30-01": "調査中",
+    "Q30-02": "調査中",
+    "Q30-03": "限定的回答",
+    "Q30-04": "調査中",
+    "Q30-05": "限定的回答"
+  },
+  "question_status_promotions": [],
+  "closed_issue_ids": [],
+  "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/source-access.json",
+  "calculation_record": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/calculations.json",
+  "evidence_followup_inputs": [
+    "research/batches/B18/followups/2026-11-22-data-recheck/records.json"
+  ],
+  "carried_unchanged_note": "既存の未解決票を閉じない。2010出力不一致・2000統計対応・2025モデル比較・2015圧力色対応・2019寸法・2021特性時間/SDの保留を維持する。",
+  "depends_on_followups": [
+    "research/batches/B18/followups/2026-11-22-data-recheck/records.json"
+  ]
+}

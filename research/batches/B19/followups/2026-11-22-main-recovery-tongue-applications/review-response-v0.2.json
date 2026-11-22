@@ -1,0 +1,56 @@
+{
+  "version": "v0.2-revised",
+  "created_at_utc": "2026-11-22T15:36:06.064281+00:00",
+  "author": "/root/tongue_applications",
+  "target_initial_manifest": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/initial-manifest.json",
+  "target_initial_manifest_sha256": "f8da472379545ad43d99c99a24a99e923340cb6b1d0c1845ca3c8944a7b5b424",
+  "independent_review": {
+    "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/reviews/tongue-applications-v0.1-review.json",
+    "sha256": "82aeafbe50d9800d4c23a2191d26506c71d8800368a991558bb3f0ddf1bfa2ff",
+    "author_self_review": false,
+    "human_scholarly_peer_review": false
+  },
+  "scientific_acceptance": false,
+  "chapter_acceptance": false,
+  "recheck_status": "pending_after_revision_freeze",
+  "decisions": [
+    {
+      "finding_id": "TA-R01",
+      "decision": "adopted",
+      "reason": "原著Methods p.3622の生きた麻酔下成体4個体と電極挿入を再読。得た筋という表現は摘出を連想させるため修正する。",
+      "paragraph_id": "CH10-RECOVERY-P020",
+      "claim_id": "C-B05-069",
+      "source_id": "S-B05-014",
+      "old_text_sha256": "b94e1eee13db20ab6a365b8b8a635147bde94665fb45e3aae690cadcd77bb19b",
+      "new_text_sha256": "d8bd7f41a334ad2ac5239d7616d840bfeea18ab08623943a5d268fc76edb1fd2",
+      "old_text": "引戻し筋を調べた2001年の実験では、力計につないだ餌を生体に捕らえさせた。原著名C. oustaletiの雌1個体とC. calyptratusの雌2個体で、各50回以上を測っている。図には距離ごとの大きい力を選んで示しており、その選択値を全採食の平均と読み替えない。生体の3個体とは別に、C. calyptratusの4個体から得た筋を刺激する実験も行った。生体が距離を変えて引く能力と、筋そのものが長さを変えながら力を出す性質を、異なる測定で確かめようとした研究である。",
+      "new_text": "引戻し筋を調べた2001年の実験では、力計につないだ餌を生体に捕らえさせた。原著名C. oustaletiの雌1個体とC. calyptratusの雌2個体で、各50回以上を測っている。図には距離ごとの大きい力を選んで示しており、その選択値を全採食の平均と読み替えない。餌を捕らえる実験の3個体とは別に、C. calyptratusの成体4個体を麻酔し、体温を32℃に保って引戻し筋を電気刺激した。筋を体内に残し、体を固定して舌の長さを変えながら力を測っている。自分で引く動作と、刺激された筋の長さによる力の変化を、異なる測定で確かめようとした研究である。",
+      "synchronized_paths": [
+        "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/CH10-additions.md",
+        "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/paragraph-map.json",
+        "research/batches/B05/followups/2026-11-22-main-recovery/records.json",
+        "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/source-access.json",
+        "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/question-coverage.json"
+      ],
+      "marked_resolved_by_author": false
+    },
+    {
+      "finding_id": "ROOT-LINK-01",
+      "decision": "adopted_for_current_version",
+      "reason": "凍結コピーの階層変更でB05/B18の相対リンク2件が切れる。現行READMEをリポジトリ内パス表記へ変更し、旧凍結コピーは保つ。",
+      "scientific_claim_change": false,
+      "historical_warnings_remaining": 2
+    }
+  ],
+  "body_characters": {
+    "CH10": 5228,
+    "CH30": 5317
+  },
+  "body_characters_total": 10545,
+  "paragraph_count": 48,
+  "formal_question_count": 10,
+  "new_ids_in_revision": [],
+  "question_status_promotions": [],
+  "calculation_changes": false,
+  "initial_frozen_files_preserved": true
+}

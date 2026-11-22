@@ -1,0 +1,679 @@
+{
+  "version": "v0.1-initial",
+  "edition_cutoff": "2026-11-20",
+  "task_date": "2026-11-22",
+  "source_scope_note": "取得したファイルの頁数と、実際に本文・図表を確認した範囲を分ける。要旨を全文と呼ばない。",
+  "rights": "元PDF・全文抽出・原図・xlsxはrepo外の作業用に置き再配布しない。公開は書誌・URL・参照箇所・必要な検算入力・自作要約と計算。",
+  "sources": [
+    {
+      "source_id": "S-B05-001",
+      "title": "Evidence for an elastic projection mechanism in the chameleon tongue",
+      "authors": [
+        "Jurriaan H. de Groot",
+        "Johan L. van Leeuwen"
+      ],
+      "year": 2004,
+      "doi": "10.1098/rspb.2003.2637",
+      "publication": "Proceedings of the Royal Society B 271(1540):761–770",
+      "primary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1691657/",
+      "consulted_urls": [
+        "https://umdberg.pbworks.com/f/deGroot2004.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1691657/"
+      ],
+      "access_status": "原著の該当箇所を確認",
+      "exact_locations": "§2 pp.762–764; §3 pp.764–765; §4b–d pp.765–767; §5 pp.767–769; Fig.6 p.767",
+      "target_taxa_or_material": "原著名Chamaeleo pardalis / C. melleri。形態に他の旧分類名もある。",
+      "individuals_trials_and_denominators": "通常映像は2個体: pardalis1個体13記録、melleri1個体25記録。X線は同じmelleri。形態は別標本。",
+      "conditions_and_method": "通常250fps、X線500fps、質点モデルP=mav。骨格と滑りの速度に分解。4g/6m s−1/2g/0.2sの仮定でエネルギー検算。",
+      "access_limits": "公開再掲の出版社組版。電子付録Aは取得画面/空応答で未取得。鞘のひずみと潤滑の直接試験は未実施。原映像再解析なし。",
+      "image_checked_pages": [
+        "Fig.6, PDF p.7 / journal p.767"
+      ],
+      "same_work_as": null,
+      "independent_study": true,
+      "source_files": [
+        {
+          "work_filename": "degroot2004.pdf",
+          "bytes": 614698,
+          "sha256": "172737a20236e5418a5904a6efd061c5e0fb8a48a3cd9bfda75c0e9f0adebe10",
+          "redistributed": false
+        }
+      ],
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "source_id": "S-B05-002",
+      "title": "Ballistic tongue projection in chameleons maintains high performance at low temperature",
+      "authors": [
+        "Christopher V. Anderson",
+        "Stephen M. Deban"
+      ],
+      "year": 2010,
+      "doi": "10.1073/pnas.0910778107",
+      "publication": "Proceedings of the National Academy of Sciences 107(12):5495–5499",
+      "primary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2851764/",
+      "consulted_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2851764/"
+      ],
+      "access_status": "Web本文の方法・表・結果を確認。今回PDF全頁取得ではない。",
+      "exact_locations": "PMC全文 Results/Table2/Materials and Methods。最終誌面pp.5495–5499。",
+      "target_taxa_or_material": "Chamaeleo calyptratus、頭胴長12.5–14.0cm。",
+      "individuals_trials_and_denominators": "5個体135採食: 4×10×3＋1×5×3。筋質量比は別7個体。Table2は5個体の距離調整後推定値の平均±標準誤差。",
+      "conditions_and_method": "15/25/35℃で1h以上、直後口腔温度が目標±1℃の記録、3kHz撮影、吊った網上コオロギ。12.5cmへ距離調整。",
+      "access_limits": "Webで本文該当箇所を確認。今回直接ダウンロードはPMC確認画面/EuropePMC500。補足・原動画未取得。15℃引戻し34.4対69±12 W/kgの違いは維持。",
+      "image_checked_pages": [],
+      "same_work_as": null,
+      "independent_study": true,
+      "source_files": [],
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "source_id": "S-B05-003",
+      "title": "Off like a shot: scaling of ballistic tongue projection reveals extremely high performance in small chameleons",
+      "authors": [
+        "Christopher V. Anderson"
+      ],
+      "year": 2016,
+      "doi": "10.1038/srep18625",
+      "publication": "Scientific Reports 6:18625",
+      "primary_url": "https://www.nature.com/articles/srep18625",
+      "consulted_urls": [
+        "https://www.nature.com/articles/srep18625.pdf",
+        "https://www.nature.com/articles/srep18625"
+      ],
+      "access_status": "原著の該当箇所を確認",
+      "exact_locations": "Results/Table1/Table2; Methods pp.4–7; Supplement TableS1を別S-B05-021で取得。",
+      "target_taxa_or_material": "論文表記20分類群9属。Bradypodion sp. emeraldを含むため現行受理20種と同一視しない。",
+      "individuals_trials_and_denominators": "55個体、279採用採食記録。頭胴長40–198mm。",
+      "conditions_and_method": "採用体温20–25℃。1日最大5回、最大2か月に個体当たり最大10回。3kHz主体、一部保存1.5kHz。各個体の最高値を比較。",
+      "access_limits": "原動画再解析なし。最高値の列が同じ発射の組とは限らない。野外成功率・年齢別成長曲線ではない。",
+      "image_checked_pages": [],
+      "same_work_as": null,
+      "independent_study": true,
+      "source_files": [
+        {
+          "work_filename": "anderson2016.pdf",
+          "bytes": 9823083,
+          "sha256": "d31be953194153f645e2ac2ea60cd4fbe0b24b0bca3dc0c31a1bd8761adeed3f",
+          "redistributed": false
+        }
+      ],
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "source_id": "S-B05-021",
+      "title": "Supplementary Materials: Off like a shot: scaling of ballistic tongue projection reveals extremely high performance in small chameleons",
+      "authors": [
+        "Christopher V. Anderson"
+      ],
+      "year": 2016,
+      "doi": "10.1038/srep18625",
+      "publication": "Supplementary Materials to Scientific Reports 6, 18625, 7 pages",
+      "primary_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fsrep18625/MediaObjects/41598_2016_BFsrep18625_MOESM1_ESM.pdf",
+      "consulted_urls": [
+        "https://static-content.springer.com/esm/art%3A10.1038%2Fsrep18625/MediaObjects/41598_2016_BFsrep18625_MOESM1_ESM.pdf"
+      ],
+      "access_status": "原著の該当箇所を確認",
+      "exact_locations": "TableS1 pp.2–3全55行・脚注。追加解析説明pp.4–6。",
+      "target_taxa_or_material": "S-B05-003と同じ個体。spinosus02雄47mm n8、Brev01雄55mm n6。",
+      "individuals_trials_and_denominators": "n合計279、個体数55、n最小1/最大10。著者表の全行を機械抽出し2頁を画像で確認。",
+      "conditions_and_method": "最大値列を個別選択（durationは最短）。spinosus02距離116mm、速度5.32、加速度2590、出力14040。Brev01速度5.41。",
+      "access_limits": "補足の取得を独立新規実験と数えない。元試行時系列・失敗を含む全試行一覧は確認できない。",
+      "image_checked_pages": [
+        "Supplement pp.2–3 TableS1"
+      ],
+      "same_work_as": "S-B05-003",
+      "independent_study": false,
+      "source_files": [
+        {
+          "work_filename": "anderson2016-supp.pdf",
+          "bytes": 278002,
+          "sha256": "ad4b8b0fd6a0cf377c8578e49ecb29e7dc00b3068a4181ccb5c9596fe52a8efe",
+          "redistributed": false
+        }
+      ],
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "source_id": "S-B05-004",
+      "title": "The mechanics of prey prehension in chameleons",
+      "authors": [
+        "Anthony Herrel",
+        "Jay J. Meyers",
+        "Peter Aerts",
+        "Kiisa C. Nishikawa"
+      ],
+      "year": 2000,
+      "doi": "10.1242/jeb.203.21.3255",
+      "publication": "Journal of Experimental Biology 203(21):3255–3263",
+      "primary_url": "https://in.nau.edu/wp-content/uploads/sites/44/2018/08/Herrel-et-al.-2000-ek.pdf",
+      "consulted_urls": [
+        "https://in.nau.edu/wp-content/uploads/sites/44/2018/08/Herrel-et-al.-2000-ek.pdf"
+      ],
+      "access_status": "原著の該当箇所を確認",
+      "exact_locations": "Methods pp.3256–3257; Fig.8/Table1/Results p.3261; Discussion p.3262",
+      "target_taxa_or_material": "撮影は7旧分類群。保持力は旧C. melleri2個体とC. calyptratus1個体。",
+      "individuals_trials_and_denominators": "撮影28個体。筋電図は2個体準備・解析1個体3採食。保持力3個体、Table1反復和56。",
+      "conditions_and_method": "麻酔下、ガラス管開閉、筋刺激の有無、引き剥がす力。吸引約70％は当該条件。",
+      "access_limits": "Table1の56反復と本文誤差自由度45の対応不明。同じF=5.14の異なるp表記も未解消。旧名と現行同定の未確定を維持。",
+      "image_checked_pages": [
+        "p.3261 Fig.8/Table1"
+      ],
+      "same_work_as": null,
+      "independent_study": true,
+      "source_files": [
+        {
+          "work_filename": "herrel2000.pdf",
+          "bytes": 227690,
+          "sha256": "2ed6213948b2c5bc790d2c36218badd696eb74d7eb7264045af7294d24361a25",
+          "redistributed": false
+        }
+      ],
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "source_id": "S-B05-005",
+      "title": "Dynamics of prey prehension by chameleons through viscous adhesion",
+      "authors": [
+        "Fabian Brau",
+        "Déborah Lanterbecq",
+        "Leïla-Nastasia Zghikh",
+        "Vincent Bels",
+        "Pascal Damman"
+      ],
+      "year": 2016,
+      "doi": "10.1038/nphys3795",
+      "publication": "Nature Physics 12:931–935",
+      "primary_url": "https://nlpc.ulb.be/pdf/16.Brau_NaturePhys.pdf",
+      "consulted_urls": [
+        "https://nlpc.ulb.be/pdf/16.Brau_NaturePhys.pdf",
+        "https://www.nature.com/articles/nphys3795"
+      ],
+      "access_status": "原著の該当箇所を確認",
+      "exact_locations": "Advance-online PDF pp.1–5: Fig.1/Eq.(1), Fig.2/Eqs.(2)–(4), discussion。最終誌面931–935と区別。",
+      "target_taxa_or_material": "Chamaeleo calyptratusの粘液、鋼球。本文Fig.1は3個体。",
+      "individuals_trials_and_denominators": "本文Fig.1は7系列/3個体。実験全体5個体は補足で追加確認。Fig.2の代表捕食は頭胴長150mmと約0.5gコオロギ。",
+      "conditions_and_method": "鋼球0.175g、半径1.75mm、傾斜10°、vc6.58±0.06mm/s、膜厚25±10µm、表面張力70mN/m近似。粘度0.4±0.1 Pa s。",
+      "access_limits": "粘度は間接推定。人唾液の比較は別文献値。保持可能質量はモデル予測。全種の粘液を直接測っていない。",
+      "image_checked_pages": [
+        "PDF p.2 Figs1–2/equations"
+      ],
+      "same_work_as": null,
+      "independent_study": true,
+      "source_files": [
+        {
+          "work_filename": "brau2016.pdf",
+          "bytes": 878640,
+          "sha256": "b3dca0186bce0263f1680189f80ba0b93f85c7bb31f9f2bae818935e35269eae",
+          "redistributed": false
+        }
+      ],
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "source_id": "S-B05-020",
+      "title": "Supplementary Information: Dynamics of prey prehension by chameleons through viscous adhesion",
+      "authors": [
+        "Fabian Brau",
+        "Déborah Lanterbecq",
+        "Leïla-Nastasia Zghikh",
+        "Vincent Bels",
+        "Pascal Damman"
+      ],
+      "year": 2016,
+      "doi": "10.1038/nphys3795",
+      "publication": "Supplementary Information to Nature Physics 12, 931–935, 9 pages",
+      "primary_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fnphys3795/MediaObjects/41567_2016_BFnphys3795_MOESM24_ESM.pdf",
+      "consulted_urls": [
+        "https://static-content.springer.com/esm/art%3A10.1038%2Fnphys3795/MediaObjects/41567_2016_BFnphys3795_MOESM24_ESM.pdf"
+      ],
+      "access_status": "原著の該当箇所を確認",
+      "exact_locations": "§I–II pp.1–2、§III pp.2–3、§VI pp.4–5、§VII.C Eq16 p.5、§VII.F Eq23 pp.6–7、§VIII pp.7–8",
+      "target_taxa_or_material": "Chamaeleo calyptratus; モデル入力に既報105標本23種の形態値。",
+      "individuals_trials_and_denominators": "実験全体5個体。蒸発5発射、粘度は別7発射。Fig1の3個体への全対応は不明。105標本23種はAndersonら2012の再利用。",
+      "conditions_and_method": "膜厚h0=2hsと仮定、蒸発τ21±1s、鋼球1回4–5s、250fps、既知3粘度silicone oilで較正。Σ≈2Stの半球近似。Eq16は舌運動エネルギー等を無視。Eq23は向きで有効面積を近似。",
+      "access_limits": "動画未視聴。全5個体の発射割付、実接触面積の全試行直接計測なし。引用元105標本の原表自体は今回未取得。",
+      "image_checked_pages": [
+        "pp.1,3,5,6: Methods, Eqs, figures"
+      ],
+      "same_work_as": "S-B05-005",
+      "independent_study": false,
+      "source_files": [
+        {
+          "work_filename": "brau2016-supp.pdf",
+          "bytes": 1475832,
+          "sha256": "4782daaa06cde748acbe5a51bfe4c71539a7bb400529ce4af842725857369f99",
+          "redistributed": false
+        }
+      ],
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "source_id": "S-B05-014",
+      "title": "Functional implications of supercontracting muscle in the chameleon tongue retractors",
+      "authors": [
+        "Anthony Herrel",
+        "Jay J. Meyers",
+        "Peter Aerts",
+        "Kiisa C. Nishikawa"
+      ],
+      "year": 2001,
+      "doi": "10.1242/jeb.204.21.3621",
+      "publication": "Journal of Experimental Biology 204(21):3621–3627",
+      "primary_url": "https://in.nau.edu/wp-content/uploads/sites/44/2018/08/Herrel-et-al.-2001b-ek.pdf",
+      "consulted_urls": [
+        "https://in.nau.edu/wp-content/uploads/sites/44/2018/08/Herrel-et-al.-2001b-ek.pdf"
+      ],
+      "access_status": "原著の該当箇所を確認",
+      "exact_locations": "Methods pp.3622–3623; Results/Figs2–3 p.3623",
+      "target_taxa_or_material": "原著名C. oustaleti雌1、C. calyptratus雌2。別筋刺激C. calyptratus4（雄3雌1）。",
+      "individuals_trials_and_denominators": "生体3個体各50試行以上。距離ごとの大きい力を選択。別筋刺激4個体。",
+      "conditions_and_method": "力計クリップのコオロギを捕獲させる生体試験。別の筋刺激は32℃。収納時長/ほどいた長さ/最適長を区別。",
+      "access_limits": "選択された大きい値と全試行平均は別。刺激・電子顕微鏡も同一3生体の反復ではない。",
+      "image_checked_pages": [
+        "p.3623 Figs2–3"
+      ],
+      "same_work_as": null,
+      "independent_study": true,
+      "source_files": [
+        {
+          "work_filename": "herrel2001.pdf",
+          "bytes": 231813,
+          "sha256": "e0ca1ab318e39e1643200e1ad8a975c831e4202d50b18193118c87c2887a9551",
+          "redistributed": false
+        }
+      ],
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "source_id": "S-B05-016",
+      "title": "Kinematics of prey processing in Chamaeleo jacksonii: conservation of function with morphological specialization",
+      "authors": "K-K. J. So, P. C. Wainwright, A. F. Bennett",
+      "year": 1992,
+      "doi": "10.1111/j.1469-7998.1992.tb06126.x",
+      "publication": "Journal of Zoology 226, 47–64",
+      "primary_url": "https://fishlab.ucdavis.edu/wp-content/uploads/sites/397/2020/06/So-et-al-1992.pdf",
+      "consulted_urls": [
+        "https://fishlab.ucdavis.edu/wp-content/uploads/sites/397/2020/06/So-et-al-1992.pdf"
+      ],
+      "access_status": "原著の該当箇所を確認",
+      "exact_locations": "Methods pp.48–51; Results pp.52–53; Discussion p.59",
+      "target_taxa_or_material": "原著名Chamaeleo jacksonii、ナイロビ産成体3個体（頭胴長117/121/123mm）。",
+      "individuals_trials_and_denominators": "各個体各行動2～3周期、合計15周期。同採食から行動別最多1周期。判別明瞭例のみ。",
+      "conditions_and_method": "200fields/s、撮影後体温20–22℃、コオロギ。顎/舌骨/餌の外部像から咀嚼と口腔内輸送を比較。",
+      "access_limits": "曖昧な周期を除外。解析15周期を15個体/15発射としない。食道内嚥下の定量ではない。",
+      "image_checked_pages": [],
+      "same_work_as": null,
+      "independent_study": true,
+      "source_files": [
+        {
+          "work_filename": "so1992.pdf",
+          "bytes": 1366650,
+          "sha256": "883eff5fdc38e5540855da7f7a63b0782f73584f1623eabdf9c6589ffb03ea45",
+          "redistributed": false
+        }
+      ],
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "source_id": "S-B05-010",
+      "title": "Convergently evolved linear actuators in ballistic tongues",
+      "authors": [
+        "Yu Zeng",
+        "Christopher V. Anderson",
+        "Stephen M. Deban"
+      ],
+      "year": 2025,
+      "doi": "10.1016/j.cub.2025.07.085",
+      "publication": "Current Biology 35(17):4229–4240.e5",
+      "primary_url": "https://www.sciencedirect.com/science/article/pii/S0960982225010309",
+      "consulted_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0960982225010309",
+        "https://yuzeng.org/publications/"
+      ],
+      "access_status": "要旨・索引抜粋と書誌のみ。本文未取得。",
+      "exact_locations": "出版社検索結果のSummary/Introduction抜粋、著者出版一覧の原著リンク。",
+      "target_taxa_or_material": "カメレオンとサンショウウオを含む。今回対象個体内訳を新規確定しない。",
+      "individuals_trials_and_denominators": "新規/既報データと個体・試行分母は未確認。",
+      "conditions_and_method": "出版社本文、Cell本文リンクは403。著者公開ページは原著リンクを提示。",
+      "access_limits": "STAR Methods、式、補足DataS1–S3を取得できない。旧モデルとの同一性/置換を判定しない。",
+      "image_checked_pages": [],
+      "same_work_as": null,
+      "independent_study": true,
+      "source_files": [],
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "source_id": "S-B18-001",
+      "title": "Biologically Inspired Artificial Suction Tongue",
+      "authors": "Tomofumi Hatakeyama; Hiromi Mochiyama",
+      "year": 2013,
+      "doi": "10.1299/jsmermd.2013._1A2-A12_1",
+      "publication": "日本機械学会ロボティクス・メカトロニクス講演会2013、1A2-A12(1–4)",
+      "primary_url": "https://www.jstage.jst.go.jp/article/jsmermd/2013/0/2013__1A2-A12_1/_article/-char/en",
+      "consulted_urls": [
+        "https://www.jstage.jst.go.jp/article/jsmermd/2013/0/2013__1A2-A12_1/_pdf",
+        "https://www.jstage.jst.go.jp/article/jsmermd/2013/0/2013__1A2-A12_1/_article/-char/en"
+      ],
+      "access_status": "原著の該当箇所を確認",
+      "exact_locations": "全4頁を取得、§§2–4/Figs1–5。Fig5全13条件を画像照合。",
+      "target_taxa_or_material": "人工吸着舌、金属/樹脂/紙/ゴム/凸面/凹面の標的。生体種はなし。",
+      "individuals_trials_and_denominators": "先端1.55g、0.70mの16g実演。別0.72m比較13条件各5/10回、分母和115。独立製作機数不明。",
+      "conditions_and_method": "外部servoと弾性鋼板、先端受動吸着。成功は付いたまま保持。凸面18mm4/10、19mm10/10等。",
+      "access_limits": "学会講演論文でありジャーナル査読と呼ばない。2013-05-22発表と2017-06-19オンライン公開を区別。母集団代表成功率を出さない。",
+      "image_checked_pages": [
+        "p.4 Fig.5全条件"
+      ],
+      "same_work_as": null,
+      "independent_study": true,
+      "source_files": [
+        {
+          "work_filename": "suction2013.pdf",
+          "bytes": 522026,
+          "sha256": "42b6f5b4f33c30f63bfa486e963e1ab2a71077bd81dcb2df891bc550f457cd09",
+          "redistributed": false
+        }
+      ],
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "source_id": "S-B18-002",
+      "title": "A chameleon-inspired stretchable electronic skin with interactive colour changing controlled by tactile sensing",
+      "authors": "Ho-Hsiu Chou; Amanda Nguyen; Alex Chortos; John W. F. To; Chien Lu; Jianguo Mei; Tadanori Kurosawa; Won-Gyu Bae; Jeffrey B.-H. Tok; Zhenan Bao",
+      "year": 2015,
+      "doi": "10.1038/ncomms9011",
+      "publication": "Nature Communications 6, 8011",
+      "primary_url": "https://www.nature.com/articles/ncomms9011",
+      "consulted_urls": [
+        "https://www.nature.com/articles/ncomms9011.pdf",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4560774/fullTextXML"
+      ],
+      "access_status": "原著の該当箇所を確認",
+      "exact_locations": "Results/Methods; Figs4–7; electrochromic response and integrated tactile measurement。",
+      "target_taxa_or_material": "人工圧力センサー、P3HT電気変色部品、統合試作品。生体を試験していない。",
+      "individuals_trials_and_denominators": "独立製作数は今回確定できない。部品・統合・色保持・反復センサーは別測定。",
+      "conditions_and_method": "色部品±1V、550nm吸光、0％/20％伸長。赤1.4→3.1s、青1.2→1.7s。統合Fig6圧力各10s。追加biasなし色保持6h。",
+      "access_limits": "Fig6bとFig7の圧力―色対応は未解消。全装置消費ゼロ/医療実用性を主張しない。",
+      "image_checked_pages": [],
+      "same_work_as": null,
+      "independent_study": true,
+      "source_files": [
+        {
+          "work_filename": "chou2015.pdf",
+          "bytes": 1924821,
+          "sha256": "7e20b113926d4b4bb8e131d9b4d5eb366ad34bfee8ecf293a3d052410d01f642",
+          "redistributed": false
+        },
+        {
+          "work_filename": "chou2015.xml",
+          "bytes": 108140,
+          "sha256": "2353c1d9e4b8a0ed53c97f898c421ac9251d34fcdbe550e3e622c7249e848a4d",
+          "redistributed": false
+        }
+      ],
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "source_id": "S-B18-003",
+      "title": "Supplementary Information to ncomms9011",
+      "authors": "Chou et al.",
+      "year": 2015,
+      "doi": "10.1038/ncomms9011",
+      "publication": null,
+      "primary_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4560774/supplementaryFiles",
+      "consulted_urls": [
+        "https://static-content.springer.com/esm/art%3A10.1038%2Fncomms9011/MediaObjects/41467_2015_BFncomms9011_MOESM926_ESM.pdf"
+      ],
+      "access_status": "原著の該当箇所を確認",
+      "exact_locations": "全3頁の図説明を読取。Fig2 p.1、Fig4 p.2。",
+      "target_taxa_or_material": "同一研究の人工圧力センサーPS10と色部品。",
+      "individuals_trials_and_denominators": "Fig2は300cycle超。0/22kPa、1周期約2min。独立装置数は不明。",
+      "conditions_and_method": "抵抗反復はセンサー、色変化50％伸長は別補足図。色部品0/20％応答と混同しない。",
+      "access_limits": "動画未視聴。補足を独立研究としない。",
+      "image_checked_pages": [],
+      "same_work_as": null,
+      "independent_study": false,
+      "source_files": [
+        {
+          "work_filename": "chou2015-supp.pdf",
+          "bytes": 457031,
+          "sha256": "3822889bfd8f20dc3b41a3a09fb30533bee93a1830f556254dd847186951a05b",
+          "redistributed": false
+        }
+      ],
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "source_id": "S-B18-004",
+      "title": "Chameleon-Inspired Strain-Accommodating Smart Skin",
+      "authors": "Yixiao Dong; Alisina Bazrafshan; Anastassia Pokutta; Fatiesa Sulejmani; Wei Sun; J. Dale Combs; Kimberly C. Clarke; Khalid Salaita",
+      "year": 2019,
+      "doi": "10.1021/acsnano.9b04231",
+      "publication": "ACS Nano 13(9), 9918–9926",
+      "primary_url": "https://pubs.acs.org/doi/10.1021/acsnano.9b04231",
+      "consulted_urls": [
+        "https://static1.squarespace.com/static/58c74c093e00be837cd7f69c/t/5daa2adda6cdd33e2a8de085/1571433189984/acsnano.9b04231.pdf",
+        "https://pubs.acs.org/doi/10.1021/acsnano.9b04231"
+      ],
+      "access_status": "原著の該当箇所を確認",
+      "exact_locations": "Results/Methods pp.9918–9926; Fig2i p.9920; 拘束条件と23%本文p.9922; Figs3–5。",
+      "target_taxa_or_material": "人工pNIPAM応答ゲル・tetraPEG支持ゲル、粒子配列。生体なし。",
+      "individuals_trials_and_denominators": "Fig2の誤差棒は3 independent measurements。Fig3cは3 measurements from3separate samples。全実演の製作数は不明。",
+      "conditions_and_method": "20→40℃、シャーレ2枚で面外変形制限。図の一方向長さを検算。白LED/自然光/レーザーの照射条件を分離。",
+      "access_limits": "出版社403、著者研究室配信の出版社組版を取得。補足未取得。図の−17.2％と本文約−23％は不一致維持。全体積不変/擬装発見率は測定していない。",
+      "image_checked_pages": [
+        "Fig2 p.9920; Fig4/p.9922本文"
+      ],
+      "same_work_as": null,
+      "independent_study": true,
+      "source_files": [
+        {
+          "work_filename": "dong2019.pdf",
+          "bytes": 7226439,
+          "sha256": "0b50bf865a65026b55621558495fe5de38eb6a4994edb2de72aa0888c02a1806",
+          "redistributed": false
+        }
+      ],
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "source_id": "S-B18-006",
+      "title": "Biomimetic chameleon soft robot with artificial crypsis and disruptive coloration skin",
+      "authors": "Hyeonseok Kim; Joonhwa Choi; Kyun Kyu Kim; Phillip Won; Sukjoon Hong; Seung Hwan Ko",
+      "year": 2021,
+      "doi": "10.1038/s41467-021-24916-w",
+      "publication": "Nature Communications 12, 4658",
+      "primary_url": "https://www.nature.com/articles/s41467-021-24916-w",
+      "consulted_urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8355336/fullTextXML",
+        "https://www.nature.com/articles/s41467-021-24916-w"
+      ],
+      "access_status": "原著の該当箇所を確認",
+      "exact_locations": "本文XML Results/Discussion/Methods/Figs1–4の説明。Fig2a/dの公開表を追加確認。",
+      "target_taxa_or_material": "熱液晶、銀ナノワイヤーヒーター、柔軟基板、人工ロボット。生体なし。",
+      "individuals_trials_and_denominators": "1000曲げは本文Fig2d。1000on/offは補足Fig23。独立製作数不明。",
+      "conditions_and_method": "抵抗で温度を推定して制御。温度特性時間active RGB0.44/.45/.46s、passive3.04/3.44/3.52s。背景の色認識と事前模様制御を区別。",
+      "access_limits": "今回本文はXMLで確認。動画本体は未視聴。特性時間の抽出定義と画像の人/捕食者検知率は未確認。",
+      "image_checked_pages": [],
+      "same_work_as": null,
+      "independent_study": true,
+      "source_files": [
+        {
+          "work_filename": "kim2021.xml",
+          "bytes": 109688,
+          "sha256": "a9d00bd7338d71683d03f4273eb4d83579afda8fad645d3fc46d1841238a2a3a",
+          "redistributed": false
+        }
+      ],
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "source_id": "S-B18-007",
+      "title": "Supplementary Information to s41467-021-24916-w",
+      "authors": "Kim et al.",
+      "year": 2021,
+      "doi": "10.1038/s41467-021-24916-w",
+      "publication": null,
+      "primary_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8355336/supplementaryFiles",
+      "consulted_urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8355336/supplementaryFiles"
+      ],
+      "access_status": "原著の該当箇所を確認",
+      "exact_locations": "補足PDF46頁を取得。Note2/Fig5 pp.8–10、Note5/Fig22 pp.31–33、Fig23 p.35、Notes6–7の該当説明。",
+      "target_taxa_or_material": "同一人工装置と数値モデル。1/2/4/8/16/32層はシミュレーション条件。",
+      "individuals_trials_and_denominators": "Fig23は1000cycle反復、公開表101点。Fig22の16周波数6層数は計算出力。",
+      "conditions_and_method": "低温−5/5/15℃、−20℃の均一性制約、液晶25.5–36℃。Fig22正弦発熱振幅1e10W/m³、対流30W/m²K、AgNW熱容量等省略、上面中央温度。",
+      "access_limits": "補足図を全頁画像確認したわけではない。32層実物試験ではない。MOESM2/動画本体は未読/未視聴。",
+      "image_checked_pages": [
+        "Fig22 p.32; Fig23 p.35"
+      ],
+      "same_work_as": null,
+      "independent_study": false,
+      "source_files": [
+        {
+          "work_filename": "41467_2021_24916_MOESM1_ESM.pdf",
+          "bytes": 2783270,
+          "sha256": "bfd1127e2278f60d53a45844758f2beb11845e97fa9aa299c90c0a3713d6f1a3",
+          "redistributed": false
+        }
+      ],
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "source_id": "S-B18-009",
+      "title": "Source data: Biomimetic Chameleon Soft Robot with Artificial Crypsis and Disruptive Coloration Skin, version 1",
+      "authors": [
+        "Hyeonseok Kim",
+        "Joonhwa Choi",
+        "Kyun Kyu Kim",
+        "Phillip Won",
+        "Sukjoon Hong",
+        "Seung Hwan Ko"
+      ],
+      "year": 2021,
+      "doi": "10.6084/m9.figshare.14853753.v1",
+      "publication": "Figshare dataset accompanying Nature Communications 12,4658",
+      "primary_url": "https://doi.org/10.6084/m9.figshare.14853753.v1",
+      "consulted_urls": [
+        "https://api.figshare.com/v2/articles/14853753/versions/1",
+        "https://doi.org/10.6084/m9.figshare.14853753.v1"
+      ],
+      "access_status": "公開メタデータと必要4ファイルを追加照合",
+      "exact_locations": "Figshare version1全20ファイルのメタデータ。4xlsxを取得。Fig2a/d、FigS23は全数値行を読取。S22c全16行6層数を読取。S5は既存検算の入力として照合。",
+      "target_taxa_or_material": "S-B18-006と同一研究の実験系列および数値シミュレーション出力。",
+      "individuals_trials_and_denominators": "S23は101点（0～1000、10間隔）。S22cは16周波数。Fig2dは6007数値行、周期位置の非整数値を含む。",
+      "conditions_and_method": "出版側MD5と4ファイルを一致確認。標準偏差をn−1/n両方で再計算。S22各層0.1Hz振幅=1の比を確認。",
+      "access_limits": "残り16ファイルは未取得。元測定から公開列への後処理・特性時間抽出・独立試作品数は不明。原xlsxを再配布しない。",
+      "image_checked_pages": [],
+      "same_work_as": null,
+      "independent_study": false,
+      "source_files": [
+        {
+          "work_filename": "figshare14853753.json",
+          "bytes": 10294,
+          "sha256": "c2a6268e97b238d1b43556246693b6fc253c58cd8086a4ea353e4d50d8324aba",
+          "redistributed": false
+        },
+        {
+          "work_filename": "fig2.xlsx",
+          "bytes": 197273,
+          "sha256": "9ff4203cd9f7c5e8826e4c50647a966f36085ba72ae5fa1cde090dc6c08f8cb8",
+          "redistributed": false
+        },
+        {
+          "work_filename": "figs5.xlsx",
+          "bytes": 18161,
+          "sha256": "6fd9d8b09a49d6e8defdc32de455d9660641a8ba839f27e9dc3cbd2fab8db249",
+          "redistributed": false
+        },
+        {
+          "work_filename": "figs22.xlsx",
+          "bytes": 46581,
+          "sha256": "ad934ddc0c579fa08812254f351fa6720c360b405062b3d3a567ae07a15036a2",
+          "redistributed": false
+        },
+        {
+          "work_filename": "figs23.xlsx",
+          "bytes": 12460,
+          "sha256": "be94cce1c5a8a58a433816f526f56dabb2c8b993080650a132492eeda1c0d435",
+          "redistributed": false
+        }
+      ],
+      "edition_cutoff": "2026-11-20"
+    },
+    {
+      "source_id": "S-B18-020",
+      "title": "本書の固定入力と30章の完成・受入・更新規則（2026-11-22 main回復後入力）",
+      "authors": [
+        "カメレオンライブラリー編集・管理担当"
+      ],
+      "year": 2026,
+      "doi": null,
+      "publication": "カメレオンライブラリー編集規則",
+      "primary_url": "https://github.com/chameleonjp-lab/chameleon_library/tree/0e1af3103efe7e27b2075cd9b76ea99187b8beba/docs/research",
+      "consulted_urls": [
+        "https://github.com/chameleonjp-lab/chameleon_library/tree/0e1af3103efe7e27b2075cd9b76ea99187b8beba/docs/research"
+      ],
+      "access_status": "指定repo内の編集資料を読取",
+      "exact_locations": "00-research-plan.md; 01-book-outline.md正式Q30-01～05; 03-evidence-templates.md; 09-chapter-acceptance.md; scripts/recount_post37.py",
+      "target_taxa_or_material": "編集規則（生体/人工試験ではない）",
+      "individuals_trials_and_denominators": "個体/試行なし。固定241種12属、6部30章150問。",
+      "conditions_and_method": "正式質問・段落根拠・初稿固定・別担当レビュー・改訂・再確認・字数の規則。",
+      "access_limits": "科学資料ではない。main統合・機械検査・AI確認と科学的受入を分離。",
+      "image_checked_pages": [],
+      "same_work_as": null,
+      "independent_study": false,
+      "source_files": [],
+      "edition_cutoff": "2026-11-20",
+      "local_input_hashes": [
+        {
+          "path": "docs/research/00-research-plan.md",
+          "sha256": "c3e67cdc1306e8269be820663bb4aeadcbef99ea54444c91d62929955e749fa1"
+        },
+        {
+          "path": "docs/research/01-book-outline.md",
+          "sha256": "416341f499a26cde6f954a2d4d9e9c4d7ad7f039b4788ccb9b8d7348584d4415"
+        },
+        {
+          "path": "docs/research/03-evidence-templates.md",
+          "sha256": "bddeebf7798fd4639dae87f6ad3308910768ec51f4e57966ab628919c9f0d296"
+        },
+        {
+          "path": "docs/research/09-chapter-acceptance.md",
+          "sha256": "507ba9a2e90fea4ae20d16c341f9e462e6184b15d218fac81c4356d519c9e4c9"
+        },
+        {
+          "path": "scripts/recount_post37.py",
+          "sha256": "401c3d1e8bd1eb1763149078523b15386595b6a4e13029495a5f2a1c2b1145d1"
+        }
+      ]
+    }
+  ],
+  "retrieval_failures": [
+    {
+      "source_id": "S-B05-001",
+      "material": "電子付録A",
+      "result": "PMCは確認画面。EuropePMC supplementaryFilesは292bytes XMLでZIPでなかった。"
+    },
+    {
+      "source_id": "S-B05-010",
+      "material": "本文・STAR Methods・補足",
+      "result": "出版社/Cellへ直接進むと403。著者頁はリンクのみ。"
+    },
+    {
+      "source_id": "S-B18-005",
+      "material": "Dong2019補足",
+      "result": "ACS本文403、EuropePMC全文500、supplementaryFiles292bytes XML。補足を読了扱いにしない。"
+    },
+    {
+      "source_id": "S-B05-015",
+      "material": "Butler2005再取得",
+      "result": "今回著者URL404。既存台帳は変更せず、新規の野外成功率数値を採用しない。"
+    },
+    {
+      "source_id": "S-B05-008",
+      "material": "Herrel2014本文",
+      "result": "今回は原表を追加取得できず、年齢別の新規性能数値を採用しない。"
+    }
+  ]
+}

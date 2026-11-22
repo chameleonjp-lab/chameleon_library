@@ -1,0 +1,139 @@
+{
+  "version": "management-v0.1-initial",
+  "created_at_jst": "2026-11-23T00:29:59.992743+09:00",
+  "scope": "現在の管理・再集計・受入点検・PR宛先検査を固定。ZIP内はリポジトリ基準パスを保つ。科学本文は別の分野別固定稿と統合稿を参照。",
+  "archive": {
+    "path": "research/batches/B19/followups/2026-11-22-main-recovery-editorial/drafts/management-v0.1-initial.zip",
+    "sha256": "0cfa6b446e4579703ff1b8f5ef087a850958b7b42151b2f91c6442d3753d9213",
+    "bytes": 482116
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "cbc3866eaf6ae15ba3dbfa9fa172519f46eaf6a4514b78d19062bb125d1b5cef",
+      "bytes": 2438
+    },
+    {
+      "path": "docs/research/README.md",
+      "sha256": "1f621a57b06806af9c4811817b576872084e933a368689428d04248dec110240",
+      "bytes": 1444
+    },
+    {
+      "path": "docs/research/00-research-plan.md",
+      "sha256": "68acf62b2313917ca96893cd8eaa5d11271f6389ab716e5baeef8c8dcd9ef0b0",
+      "bytes": 25982
+    },
+    {
+      "path": "docs/research/07-progress.md",
+      "sha256": "13db9c38370d6b0a7aa7e303b4c68173b898cb5f07662ffba25dccda00849c2d",
+      "bytes": 4236
+    },
+    {
+      "path": "docs/research/08-next-actions.md",
+      "sha256": "47a210cedb5a5675632e0ec4824b941f8dbc441e7a9a924baea3f7ffc94c78a0",
+      "bytes": 14236
+    },
+    {
+      "path": "docs/research/question-register.json",
+      "sha256": "b1be244e195df9649c66eb547822f2a9c14dbe639ce7a7273c7b75c687b627e6",
+      "bytes": 272017
+    },
+    {
+      "path": "docs/research/chapter-register.json",
+      "sha256": "b0672efa7ccaab20a5828d205553ce2b7580082561cb59b2c317f1389bf455e6",
+      "bytes": 68262
+    },
+    {
+      "path": "docs/research/current-manuscript-additions.json",
+      "sha256": "fc9401309e7beda68862df28cef7dadb852b83bcfcc15daa12ec9a3374e5fffd",
+      "bytes": 11884
+    },
+    {
+      "path": "docs/research/progress.json",
+      "sha256": "35def30cdf02e4e8bdef6fdec4896e0262af39060f32719953b98605fc2514f0",
+      "bytes": 135572
+    },
+    {
+      "path": ".github/workflows/research-validation.yml",
+      "sha256": "2f348a7e1f1451f29fd014878a283520ca5f6aa142606ced194c77bd2860f9f6",
+      "bytes": 1330
+    },
+    {
+      "path": "scripts/check_pr_target.py",
+      "sha256": "a6ad7c0580400ad4d6fb1faf7122fd97e040f11f73482a7bde72680895ed8141",
+      "bytes": 653
+    },
+    {
+      "path": "tests/test_pr_target.py",
+      "sha256": "1b6422ec2c09ba24a6f8149b0106964fc92f4cb2271fa58006a1b8e573d3ec0d",
+      "bytes": 941
+    },
+    {
+      "path": "scripts/build_pr43_audits.py",
+      "sha256": "841b3c3ac7ff7d0408988804cf70d864db08ed33487fb079732b136f63dea75b",
+      "bytes": 11502
+    },
+    {
+      "path": "scripts/reconcile_pr43_management.py",
+      "sha256": "91d607fe238ff3485838ef90c7c29bd68fef3e92bcb6325e60372c643141dbd6",
+      "bytes": 13088
+    },
+    {
+      "path": "scripts/write_pr43_status.py",
+      "sha256": "61cdacbc467fbce683a0dc243f1575c93c62b70eff426cae70968bb5bf3392dd",
+      "bytes": 14304
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/pr43-scientific-revision/github-observed.json",
+      "sha256": "790a8db52098b9b256902bb78d1713a924cd97edd7387a927c7928ff802d2539",
+      "bytes": 18232
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/pr43-scientific-revision/main-recount.json",
+      "sha256": "ceeab11a2938f6a04d344cb4557a80994f5586e04acb47a965ca532b707fcf19",
+      "bytes": 162215
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/pr43-scientific-revision/current-recount.json",
+      "sha256": "9ad9d1bc0094b53570bb42909573f45a3a95aec95312d6ee14a1dbd1426aed47",
+      "bytes": 196979
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
+      "sha256": "ac3c98c290141ea1a1c96d16468e79548dc1b6858fb5113898090e5f52ec7ded",
+      "bytes": 1433223
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/pr43-scientific-revision/identifier-and-doi-audit.json",
+      "sha256": "07eb9868bbbf043fd9613257c9563aece389415ce1b8cd8715b9c591809b8a25",
+      "bytes": 291495
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json",
+      "sha256": "eb8f2beef212c42939a98ca16b3c4edea8751edaaa6adcd6c4188d6d3d49a0f7",
+      "bytes": 244539
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.md",
+      "sha256": "7161aa9a9a66c6a1b4027946e7b78cb088c9bceddd46cc7423b7cc8f36f6b628",
+      "bytes": 23797
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/pr43-scientific-revision/pr-target-check.json",
+      "sha256": "852e94a19ddaa1e07965ef3a32ccae4ce395edbf39fb9ef4fbb75d904a0a80bb",
+      "bytes": 1370
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/pr43-scientific-revision/report.md",
+      "sha256": "83f418e37d9c4466579ec6cfa7b794d739436bec0a2bf413c8258a807df9f281",
+      "bytes": 7275
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/pr43-scientific-revision/unittest.md",
+      "sha256": "29f702d7287df41d42739c6937432ecba5d42ef8dc31f36d3c88a5ebd9766fc8",
+      "bytes": 9082
+    }
+  ],
+  "scientific_acceptance_completed": false,
+  "whole_chapter_acceptance_completed": false
+}

@@ -1,0 +1,334 @@
+{
+  "schema_version": "1.0",
+  "created_at_utc": "2026-11-22T15:41:25.322788+00:00",
+  "owner": "/root/tongue_applications",
+  "work_scope": "CH10/CH30本文追補とCH07–09への別担当AIレビュー",
+  "submission_state": "v0.2-frozen-and-independently-rechecked; integration handled by root",
+  "edition_cutoff": "2026-11-20",
+  "classification": {
+    "species": 241,
+    "genera": 12,
+    "changed": false
+  },
+  "scientific_acceptance": false,
+  "chapter_acceptance": false,
+  "human_scholarly_peer_review": false,
+  "current_manuscripts": {
+    "CH10": {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/CH10-additions.md",
+      "paragraphs": 23,
+      "body_characters_excluding_whitespace": 5228
+    },
+    "CH30": {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/CH30-additions.md",
+      "paragraphs": 25,
+      "body_characters_excluding_whitespace": 5317
+    }
+  },
+  "body_characters_total": 10545,
+  "paragraphs_total": 48,
+  "formal_questions": {
+    "Q10-01": {
+      "status": "限定的回答",
+      "promoted": false
+    },
+    "Q10-02": {
+      "status": "限定的回答",
+      "promoted": false
+    },
+    "Q10-03": {
+      "status": "限定的回答",
+      "promoted": false
+    },
+    "Q10-04": {
+      "status": "限定的回答",
+      "promoted": false
+    },
+    "Q10-05": {
+      "status": "限定的回答",
+      "promoted": false
+    },
+    "Q30-01": {
+      "status": "調査中",
+      "promoted": false
+    },
+    "Q30-02": {
+      "status": "調査中",
+      "promoted": false
+    },
+    "Q30-03": {
+      "status": "限定的回答",
+      "promoted": false
+    },
+    "Q30-04": {
+      "status": "調査中",
+      "promoted": false
+    },
+    "Q30-05": {
+      "status": "限定的回答",
+      "promoted": false
+    }
+  },
+  "revised_manifest": {
+    "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/revised-manifest.json",
+    "sha256": "8d271947c243b3b72b84af8cb7a468126946f3a0c608f08d836c5a6b4dc9af6f",
+    "frozen_files": 14
+  },
+  "initial_manifest": {
+    "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/initial-manifest.json",
+    "sha256": "f8da472379545ad43d99c99a24a99e923340cb6b1d0c1845ca3c8944a7b5b424",
+    "frozen_files": 16,
+    "preserved": true
+  },
+  "independent_review": {
+    "initial_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/reviews/tongue-applications-v0.1-review.json",
+    "initial_sha256": "82aeafbe50d9800d4c23a2191d26506c71d8800368a991558bb3f0ddf1bfa2ff",
+    "finding_ids": [
+      "TA-R01"
+    ],
+    "author_response_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/review-response-v0.2.json",
+    "author_response_sha256": "56ea46362445c7958a7d05a83b85402dc17abd2534f285b48e4044b5e700e562",
+    "recheck_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/reviews/tongue-applications-v0.2-recheck.json",
+    "recheck_sha256": "de40229518a978d431d905fb1fc01c52efeab5e4175df36e619614f38146bfc0",
+    "all_identified_revision_requests_resolved": true,
+    "remaining_blocking_findings": [],
+    "limits": [
+      "初稿レビューで記録したAnderson2010 Methodsの一部未取得、2025本文・原動画・全モデル未再現という範囲を維持する。",
+      "原著内の未解決値や独立製作数を推測で埋めていない。一般化は本文に明記された対象・条件まで。",
+      "14ファイルの対象版と修正1件の再確認であり、全書・全分類・過去全稿の受入判定ではない。"
+    ]
+  },
+  "cross_review_of_color_vision": {
+    "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+    "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e",
+    "recheck_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.2-recheck.json",
+    "recheck_sha256": "b7e3f1e4c4767fb58047c8f68f7871a7b4e1407f515265320ff1ea9de55379d5",
+    "target_manifest_sha256": "c026e1022677a8f3ddc6649f7c62a4fc09fdb419f57d447ed48dee7de2bf35c5",
+    "findings_resolved": [
+      "CV-R01",
+      "CV-R02"
+    ],
+    "target_characters": 9902,
+    "target_paragraphs": 48,
+    "target_questions": 15,
+    "scientific_acceptance": false
+  },
+  "new_ledgers": {
+    "B05": {
+      "path": "research/batches/B05/followups/2026-11-22-main-recovery/records.json",
+      "sha256": "c24e598fde660632e3ff4f1d51237f4fc0d18d6594e0377a027d3daac9aeb82a",
+      "new_source_ids": [
+        "S-B05-020",
+        "S-B05-021"
+      ],
+      "new_claim_ids": [
+        "C-B05-050",
+        "C-B05-051",
+        "C-B05-052",
+        "C-B05-053",
+        "C-B05-054",
+        "C-B05-055",
+        "C-B05-056",
+        "C-B05-057",
+        "C-B05-058",
+        "C-B05-059",
+        "C-B05-060",
+        "C-B05-061",
+        "C-B05-062",
+        "C-B05-063",
+        "C-B05-064",
+        "C-B05-065",
+        "C-B05-066",
+        "C-B05-067",
+        "C-B05-068",
+        "C-B05-069",
+        "C-B05-070",
+        "C-B05-071",
+        "C-B05-072"
+      ],
+      "new_search_ids": [
+        "L-B05-050",
+        "L-B05-051",
+        "L-B05-052",
+        "L-B05-053",
+        "L-B05-054",
+        "L-B05-055",
+        "L-B05-056"
+      ],
+      "new_unresolved_ids": [
+        "U-B05-020",
+        "U-B05-021",
+        "U-B05-022"
+      ],
+      "depends_on_followups": [
+        "research/batches/B05/followups/2026-11-21-primary-recheck/records.json"
+      ],
+      "existing_records_modified": false
+    },
+    "B18": {
+      "path": "research/batches/B18/followups/2026-11-22-main-recovery/records.json",
+      "sha256": "7c202590bf7301a4cbeb09366e950378c0ff027038251edd1a6f20319ad7dbf9",
+      "new_source_ids": [
+        "S-B18-020"
+      ],
+      "new_claim_ids": [
+        "C-B18-050",
+        "C-B18-051",
+        "C-B18-052",
+        "C-B18-053",
+        "C-B18-054",
+        "C-B18-055",
+        "C-B18-056",
+        "C-B18-057",
+        "C-B18-058",
+        "C-B18-059",
+        "C-B18-060",
+        "C-B18-061",
+        "C-B18-062",
+        "C-B18-063",
+        "C-B18-064",
+        "C-B18-065",
+        "C-B18-066",
+        "C-B18-067",
+        "C-B18-068",
+        "C-B18-069",
+        "C-B18-070",
+        "C-B18-071",
+        "C-B18-072",
+        "C-B18-073",
+        "C-B18-074"
+      ],
+      "new_search_ids": [
+        "L-B18-050",
+        "L-B18-051",
+        "L-B18-052",
+        "L-B18-053",
+        "L-B18-054",
+        "L-B18-055"
+      ],
+      "new_unresolved_ids": [
+        "U-B18-020",
+        "U-B18-021",
+        "U-B18-022"
+      ],
+      "depends_on_followups": [
+        "research/batches/B18/followups/2026-11-22-data-recheck/records.json"
+      ],
+      "existing_records_modified": false
+    }
+  },
+  "source_access_records": 18,
+  "source_note": "新規S3件は既存論文の公式補足2件と編集規則1件。独立した新規動物研究3件とは数えない。",
+  "calculation_note": "原著の必要な値に対する算術、TableS1の行数/n合計、公開xlsxの指定列の再計算。原計測・全モデル・原動画の再現ではない。Hatakeyama2013 Fig.5は13条件115試行78成功で、まとめた代表成功率は作らない。",
+  "preserved_unresolved": [
+    "Anderson2010の15℃引戻し出力:本文34.4とTable2 69±12 W/kg",
+    "Herrel2000 Table1の56反復と誤差自由度45",
+    "Chou2015 Fig6/7の圧力―色対応",
+    "Dong2019 Fig2iの長さ変化と本文約23%",
+    "Kim2021の特性時間定義と標準偏差表示",
+    "2004電子付録、2025滑りモデル本文/式/補足、2019材料補足などの未取得"
+  ],
+  "structural_validation": {
+    "author_initial_check": "pass_with_limits, errors 0; 詳細は自己点検の初稿記録。最終全体検査の代替ではない。",
+    "known_preserved_warning_count_in_my_frozen_initial": 2,
+    "warning_scope": "drafts/v0.1-initial/README.mdのB05/B18相対リンク。現行とv0.2ではrepo内パスへ修正。初稿保持のため旧2件は残す。",
+    "final_combined_validation_owner": "/root"
+  },
+  "raw_source_cache": {
+    "location": "/workspace/scratch/357785cfe153/tongue-applications-source-work",
+    "in_git_submission": false,
+    "note": "原PDF、補足PDF、原図、全文抽出、原xlsxは作業用。提出は書誌、URL、参照箇所、ハッシュ、必要な検算入力と自作説明。"
+  },
+  "integration_notes": [
+    "rootが本文選択と段落mapを既存正本へ接続し、全20単位集計と科学的受入の区別を維持する。",
+    "固定ファイルは今後変更しない。固定時点の再確認待ち表示は時点記録で、最新状態は独立再確認とこの引継ぎを読む。",
+    "初稿用のcompose_initial.py/complete_initial_records.pyは凍結後に再実行しない。現行v0.2を初稿へ戻す用途には使わない。",
+    "git checkout/commit/push、共通管理ファイル、旧稿や既存台帳は担当から変更していない。"
+  ],
+  "current_frozen_files": [
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/CH10-additions.md",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.2-revised/CH10-additions.md",
+      "sha256": "22a81aaa2bcbb5e7d68d3db26ec7f09cebb79bfd96eb704f53f35087d5f187a8",
+      "bytes": 18522
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/CH30-additions.md",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.2-revised/CH30-additions.md",
+      "sha256": "1bfc6d5f54b55a81eee7261cefee723b5d38370f7e454b496cc36f0fc85b1b7f",
+      "bytes": 19514
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/README.md",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.2-revised/README.md",
+      "sha256": "b18ca2bd83ce3b7e96e9771c0106dcb8fd65f5f3f0f7f5f398c56bf96c9bdfd6",
+      "bytes": 3392
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/calculations.json",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.2-revised/calculations.json",
+      "sha256": "f01ef92989d2a9435640ce5de3081bf5ef828e38a06299a010a567c182aa7005",
+      "bytes": 12278
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/paragraph-map.json",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.2-revised/paragraph-map.json",
+      "sha256": "19500d2884259e0ccff3e0197a5dcbc3ebb0a285cc257c8666a869c548b98a7e",
+      "bytes": 68608
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/question-coverage.json",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.2-revised/question-coverage.json",
+      "sha256": "e441a8d79af84f3a270995a63e8bc1b723c144987a9a8382a6db92ad53929f3d",
+      "bytes": 15757
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/recalculate.py",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.2-revised/recalculate.py",
+      "sha256": "456ec5baa92d6e6489c65f018ff2b96b3828c184ddef2b1be7e81ca38e4b15b5",
+      "bytes": 12845
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/records.json",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.2-revised/records.json",
+      "sha256": "87783d7fd8a9df03c7dee6dd5652cf7eca6baf1e6a81711af37f5707bf5da43f",
+      "bytes": 1162
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/report.md",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.2-revised/report.md",
+      "sha256": "d8268a65981b7781574edb37e5c77f87e8d1f6eb74c0b418b74c959b649a34ee",
+      "bytes": 7913
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/source-access.json",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.2-revised/source-access.json",
+      "sha256": "03d6082ad95175ac0aa9694322ae75bc5b7883b9b811ad7adc5cc11824aa15b2",
+      "bytes": 35790
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/review-response-v0.2.json",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.2-revised/review-response-v0.2.json",
+      "sha256": "56ea46362445c7958a7d05a83b85402dc17abd2534f285b48e4044b5e700e562",
+      "bytes": 3988
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/self-check-v0.2.json",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.2-revised/self-check-v0.2.json",
+      "sha256": "8e3c00cf0ec4b99b63c590312f33ff0ff16e0c28454730ffbed6f9c7fa7ace3c",
+      "bytes": 1017
+    },
+    {
+      "path": "research/batches/B05/followups/2026-11-22-main-recovery/records.json",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.2-revised/B05-records.json",
+      "sha256": "c24e598fde660632e3ff4f1d51237f4fc0d18d6594e0377a027d3daac9aeb82a",
+      "bytes": 34073
+    },
+    {
+      "path": "research/batches/B18/followups/2026-11-22-main-recovery/records.json",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.2-revised/B18-records.json",
+      "sha256": "7c202590bf7301a4cbeb09366e950378c0ff027038251edd1a6f20319ad7dbf9",
+      "bytes": 32525
+    }
+  ]
+}

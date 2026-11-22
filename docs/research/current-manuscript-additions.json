@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "edition_cutoff": "2026-11-20",
-  "base_main": "35fce6f3809cfe145c3b3bcf499f910b0931cfc6",
-  "note": "PR40マージ後の復旧作業で採用する本文。別チャット成果は未回収のため、既存main資料から再作成。初稿・レビュー・改訂を保存し、本文の存在と科学的受入を区別する。",
+  "base_main": "e982b94cdf6e7c57e885ea0ac2a986b13b633cd1",
+  "note": "PR42の全193ファイル・175,002字を復旧コミット0e1af3103efe7e27b2075cd9b76ea99187b8bebaにバイト一致で保全。main向けDraft PR43で追加原資料確認と本文改訂を提案する。旧稿・固定稿は保持し、統合複製は加算しない。180,699字の未送信稿を回収した証拠はない。",
   "segments": [
     {
       "chapter_id": "CH20",
@@ -178,6 +178,62 @@
       "manuscript_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
       "paragraph_map": "research/batches/B10/followups/2026-11-22-recovery-ten-species/paragraph-map.json",
       "selected": true
+    },
+    {
+      "chapter_id": "CH07",
+      "origin": "pr43-main-recovery-color-vision",
+      "manuscript_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/CH07-additions.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH08",
+      "origin": "pr43-main-recovery-color-vision",
+      "manuscript_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/CH08-additions.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH09",
+      "origin": "pr43-main-recovery-color-vision",
+      "manuscript_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/CH09-additions.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH10",
+      "origin": "pr43-main-recovery-tongue-applications",
+      "manuscript_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/CH10-additions.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH30",
+      "origin": "pr43-main-recovery-tongue-applications",
+      "manuscript_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/CH30-additions.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH03",
+      "origin": "pr43-main-recovery-primary-audit",
+      "manuscript_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH03-additions.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH20",
+      "origin": "pr43-main-recovery-primary-audit",
+      "manuscript_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH20-additions.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH25",
+      "origin": "pr43-main-recovery-editorial",
+      "manuscript_path": "research/batches/B19/followups/2026-11-22-main-recovery-editorial/CH25-replacement.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-22-main-recovery-editorial/paragraph-map.json",
+      "selected": true
     }
   ],
   "replacements": [
@@ -190,6 +246,11 @@
       "old_paragraph_id": "P-CH20-T0162-003",
       "new_paragraph_id": "P-CH20-T0162-007",
       "reason": "雌6とする原著の記述と標本番号の対応未確定を区別。旧稿は保持する。"
+    },
+    {
+      "old_paragraph_id": "P-CH25-004",
+      "new_paragraph_id": "R3-CH25-P004",
+      "reason": "第22章で保全した1553年ベロン原刊の確認範囲と整合。1555年原刊・胃の内容物の引用元は未確認のまま。旧稿は保持。"
     }
   ]
 }

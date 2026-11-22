@@ -1,0 +1,220 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-11-22",
+  "source_id": "S-B10-021",
+  "doi": "10.3897/vz.76.e178403",
+  "source_pdf_sha256": "c2b6ab79f4e531c6e288cee39af20593621b08d15200f75fa1829bee68edb4d9",
+  "scope": "掲載値の算術照合。未公表データ・実標本・原解析の再分析ではない。",
+  "source_locations": [
+    "p.215 Table3",
+    "p.228 Paratypes",
+    "p.232 Table6"
+  ],
+  "table3_goodallae": {
+    "declared_n": 5,
+    "declared_sexes": "1M,4F",
+    "SVL_mean_mm": 69.7,
+    "SVL_sd_mm": 9.7,
+    "TL_mean_mm": 81.7,
+    "TL_sd_mm": 13.5
+  },
+  "transcribed_cells": [
+    {
+      "specimen_as_table6": "PEM R24394",
+      "SVL_mm": 75.6,
+      "TL_mm": 99.6,
+      "sex_table6": "Male",
+      "sex_stage_p228_prose": "adult male"
+    },
+    {
+      "specimen_as_table6": "NHMUK 2025.3273",
+      "SVL_mm": 70.9,
+      "TL_mm": 87.7,
+      "sex_table6": "Male",
+      "sex_stage_p228_prose": "adult female"
+    },
+    {
+      "specimen_as_table6": "NHMUK 2025.3274",
+      "SVL_mm": 75.3,
+      "TL_mm": 84.6,
+      "sex_table6": "Female",
+      "sex_stage_p228_prose": "adult male"
+    },
+    {
+      "specimen_as_table6": "PEM R24253",
+      "SVL_mm": 50.8,
+      "TL_mm": 58.8,
+      "sex_table6": "Female",
+      "sex_stage_p228_prose": "subadult female"
+    },
+    {
+      "specimen_as_table6": "PEM R24395",
+      "SVL_mm": 69.3,
+      "TL_mm": 76.9,
+      "sex_table6": "Female",
+      "sex_stage_p228_prose": "gravid female"
+    },
+    {
+      "specimen_as_table6": "PEM R24396",
+      "SVL_mm": 76.4,
+      "TL_mm": 82.4,
+      "sex_table6": "Female",
+      "sex_stage_p228_prose": "gravid female"
+    }
+  ],
+  "calculation_definition": {
+    "mean": "sum(x)/n",
+    "sample_standard_deviation": "sqrt(sum((x-mean)^2)/(n-1))",
+    "rounding": "掲載精度に合わせ小数第1位へ四捨五入。ここで判定に用いる値は中点の丸め規則で結論が変わる値ではない。",
+    "selection": "Table6掲載6列全部、および1列ずつ除く6通りの5列部分集合。公刊された小数第1位の値だけ。"
+  },
+  "six_column_reproduction": {
+    "SVL_mm": {
+      "n": 6,
+      "mean": 69.71666666666667,
+      "sample_standard_deviation_n_minus_1": 9.694001581734279,
+      "population_standard_deviation_n": 8.849372231344374,
+      "rounded_mean_1dp": 69.7,
+      "rounded_sample_sd_1dp": 9.7
+    },
+    "TL_mm": {
+      "n": 6,
+      "mean": 81.66666666666667,
+      "sample_standard_deviation_n_minus_1": 13.511131213435338,
+      "population_standard_deviation_n": 12.333918905017802,
+      "rounded_mean_1dp": 81.7,
+      "rounded_sample_sd_1dp": 13.5
+    }
+  },
+  "all_five_column_subsets": [
+    {
+      "omitted_specimen": "PEM R24394",
+      "n": 5,
+      "SVL_mean_mm": 68.54,
+      "TL_mean_mm": 78.08,
+      "SVL_mean_rounded_1dp": 68.5,
+      "TL_mean_rounded_1dp": 78.1
+    },
+    {
+      "omitted_specimen": "NHMUK 2025.3273",
+      "n": 5,
+      "SVL_mean_mm": 69.48,
+      "TL_mean_mm": 80.46,
+      "SVL_mean_rounded_1dp": 69.5,
+      "TL_mean_rounded_1dp": 80.5
+    },
+    {
+      "omitted_specimen": "NHMUK 2025.3274",
+      "n": 5,
+      "SVL_mean_mm": 68.6,
+      "TL_mean_mm": 81.08,
+      "SVL_mean_rounded_1dp": 68.6,
+      "TL_mean_rounded_1dp": 81.1
+    },
+    {
+      "omitted_specimen": "PEM R24253",
+      "n": 5,
+      "SVL_mean_mm": 73.5,
+      "TL_mean_mm": 86.24,
+      "SVL_mean_rounded_1dp": 73.5,
+      "TL_mean_rounded_1dp": 86.2
+    },
+    {
+      "omitted_specimen": "PEM R24395",
+      "n": 5,
+      "SVL_mean_mm": 69.8,
+      "TL_mean_mm": 82.62,
+      "SVL_mean_rounded_1dp": 69.8,
+      "TL_mean_rounded_1dp": 82.6
+    },
+    {
+      "omitted_specimen": "PEM R24396",
+      "n": 5,
+      "SVL_mean_mm": 68.38,
+      "TL_mean_mm": 81.52,
+      "SVL_mean_rounded_1dp": 68.4,
+      "TL_mean_rounded_1dp": 81.5
+    }
+  ],
+  "any_five_column_subset_matches_svl_mean": false,
+  "any_five_column_subset_matches_tl_mean": false,
+  "interpretation": "掲載6列は2形質とも掲載平均と標本標準偏差を再現し、掲載5列の単純な部分集合では掲載平均を再現しない。実際の集計対象が6だったという証明、正式なN訂正、番号・性別の解決ではない。",
+  "declared_count_comparison": [
+    {
+      "taxon": "Nadzikambia mlanjensis",
+      "table3_n": 11,
+      "appendix1_declared_n": 12
+    },
+    {
+      "taxon": "Nadzikambia baylissi",
+      "table3_n": 8,
+      "appendix1_declared_n": 9
+    },
+    {
+      "taxon": "Nadzikambia franklinae",
+      "table3_n": 7,
+      "type_table_columns": 7,
+      "table": 5
+    },
+    {
+      "taxon": "Nadzikambia goodallae",
+      "table3_n": 5,
+      "type_table_columns": 6,
+      "table": 6
+    },
+    {
+      "taxon": "Nadzikambia evanescens",
+      "table3_n": 7,
+      "type_table_columns": 7,
+      "table": 7
+    },
+    {
+      "taxon": "Nadzikambia nubila",
+      "table3_n": 5,
+      "type_table_columns": 5,
+      "table": 8
+    }
+  ],
+  "table3_total": 43,
+  "appendix_declarations_plus_type_table_columns_total": 46,
+  "remaining_conflicts": [
+    {
+      "topic": "goodallae specimen sex",
+      "p228": "NHMUK2025.3273 female / 3274 male",
+      "table6_p232": "3273 Male / 3274 Female",
+      "p230": "3273 paratype male",
+      "adjudicated": false
+    },
+    {
+      "topic": "goodallae reproduction dates and identifier",
+      "p228": "PEM R24395 and R24396 gravid, December2018; NHMUK3273 female and3274 male in December2018",
+      "p231": "PEM R24296 adultfemale notgravid; PEM R24395 and NHMUK3274 gravid, November;8 oviductal eggs each",
+      "adjudicated": false,
+      "note": "R24296をR24396へ自動修正しない。本文の8卵を観察済み産卵・孵化へ変えない。"
+    },
+    {
+      "topic": "franklinae total length",
+      "p224": "158.1mm",
+      "table5_p225": "158.4mm; SVL70.3+TL88.1=158.4",
+      "adjudicated": false,
+      "existing_claim_id": "C-B10-090"
+    },
+    {
+      "topic": "franklinae paratype list",
+      "p224": "6 specimensとするが列挙5番号、R21667",
+      "table5_p225": "R21167とR21166を含む6雌列",
+      "adjudicated": false,
+      "existing_claim_id": "C-B10-091"
+    },
+    {
+      "topic": "mlanjensis list",
+      "appendix1_p246": "declared12; expanded13identifier occurrences with R16294 twice;12distinct textual identifiers",
+      "table3_p215": "N11",
+      "adjudicated": false,
+      "note": "文字列の重複除去数と独立した実標本数は別。"
+    }
+  ],
+  "raw_analysis_rerun": false,
+  "formal_correction_adopted": false,
+  "independent_review_state": "初稿固定後の別担当確認待ち"
+}

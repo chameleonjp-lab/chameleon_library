@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "chameleonjp-lab/chameleon_library",
-  "updated_at": "2026-11-22T05:11:57.920110+09:00",
-  "observed_main": "6dcf4125033b68b701e249ffefe08ce70841f27a",
+  "updated_at": "2026-11-23T00:42:23.603696+09:00",
+  "observed_main": "e982b94cdf6e7c57e885ea0ac2a986b13b633cd1",
   "edition_cutoff": "2026-11-20",
   "classification": {
     "species": 241,
@@ -20,17 +20,20 @@
   "manuscript": {
     "chapters_planned": 30,
     "target_characters": 210000,
-    "body_characters": 30706,
-    "paragraphs": 150,
-    "chapters_written": 8,
+    "body_characters": 51232,
+    "paragraphs": 255,
+    "chapters_written": 11,
     "partially_written_chapters": [
       "CH07",
       "CH08",
       "CH09",
       "CH10",
       "CH20",
+      "CH21",
+      "CH22",
       "CH25",
       "CH26",
+      "CH27",
       "CH30"
     ],
     "unwritten_chapters": [
@@ -49,20 +52,17 @@
       "CH17",
       "CH18",
       "CH19",
-      "CH21",
-      "CH22",
       "CH23",
       "CH24",
-      "CH27",
       "CH28",
       "CH29"
     ],
     "chapters_accepted": 0,
     "complete_chapters_written": 0,
-    "remaining_to_180000": 149294,
-    "remaining_to_210000": 179294,
-    "remaining_to_240000": 209294,
-    "state": "部分稿。章全体の受入・全書の科学的確認は未完。",
+    "remaining_to_180000": 128768,
+    "remaining_to_210000": 158768,
+    "remaining_to_240000": 188768,
+    "state": "部分稿。章全体受入と原資料の全体確認は未完。",
     "original_sources_fully_verified": false,
     "whole_book_rechecked": false,
     "chapter_register": "docs/research/chapter-register.json"
@@ -90,7 +90,7 @@
         "unresolved": 19,
         "figures": 0
       },
-      "record_counts_meaning": "開始mainの登録実体数。資料数・独立研究数・全文読了数を区別する。",
+      "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
       "research_complete": false,
       "manuscript_acceptance": "章全体未受入",
       "main_entry": "research/batches/B00/README.md",
@@ -160,7 +160,25 @@
         "B19"
       ],
       "next_action": "nasutum群とdilepis群を旧名・標本・採集地・配列ごとに対応し、robecchii等の階級と出版年の原典を照合する。",
-      "proposal": null,
+      "proposal": {
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "record_additions": {
+          "sources": 0,
+          "claims": 0,
+          "searches": 0,
+          "unresolved": 0
+        },
+        "next_ids_after_proposal": {
+          "S": "S-B00-294",
+          "C": "C-B00-523",
+          "L": "L-B00-031",
+          "U": "U-B00-020"
+        },
+        "scientific_acceptance": 0
+      },
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
       "merged_followups": {
         "stage": "引継ぎ可能",
@@ -199,13 +217,13 @@
         "H": "H-B00-001"
       },
       "chapter_figure_next_ids": {},
-      "next_ids_scope": "開始mainの現行台帳の最大値。提案追加分と採番予約は08-next-actionsを先に照合。",
+      "next_ids_scope": "観測mainの次候補。新規発行時はcurrent_branch_proposalと全現行台帳を再確認。",
       "workflow_artifacts": {
         "fixed_drafts": 7,
         "reviews": 1,
         "followups": 16,
         "count_meaning": "開始mainのファイル数。重なる分類があり合算しない。独立研究数やレビュー回数ではない。",
-        "scope": "git ls-treeで開始mainの各batchを列挙。原物保管はarchivesに別記。"
+        "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "archived_artifacts": {
         "restored_files": 14,
@@ -214,7 +232,7 @@
         "manifest": "research/archives/B00-original/manifest.json",
         "note": "初稿・過去レビューの存在は復旧manifestと併せて確認。公開保管外ファイルは含めない。"
       },
-      "source_reading_audit": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+      "source_reading_audit": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "record_counts_recountable": {
@@ -246,7 +264,7 @@
         "unresolved": 47,
         "figures": 18
       },
-      "record_counts_meaning": "開始mainの登録実体数。資料数・独立研究数・全文読了数を区別する。",
+      "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
       "research_complete": false,
       "manuscript_acceptance": "章全体未受入",
       "main_entry": "research/batches/B01/README.md",
@@ -295,7 +313,25 @@
         "B14"
       ],
       "next_action": "Tolleyの8較正を原補足画像と入力へ結び、Scarpettaの化石名・標本番号不一致とFlorioの較正分布を別々に検証する。",
-      "proposal": null,
+      "proposal": {
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "record_additions": {
+          "sources": 0,
+          "claims": 4,
+          "searches": 0,
+          "unresolved": 0
+        },
+        "next_ids_after_proposal": {
+          "S": "S-B01-077",
+          "C": "C-B01-158",
+          "L": "L-B01-103",
+          "U": "U-B01-048"
+        },
+        "scientific_acceptance": 0
+      },
       "counts_note": "資料76/主張152/未解決47は復旧原物で照合。検索102は元申告値で、公開保管外台帳の個別再集計は未実施。",
       "next_ids": {
         "S": "S-B01-077",
@@ -306,13 +342,13 @@
         "H": "H-B01-001"
       },
       "chapter_figure_next_ids": {},
-      "next_ids_scope": "開始mainの現行台帳の最大値。提案追加分と採番予約は08-next-actionsを先に照合。",
+      "next_ids_scope": "観測mainの次候補。新規発行時はcurrent_branch_proposalと全現行台帳を再確認。",
       "workflow_artifacts": {
         "fixed_drafts": 0,
         "reviews": 0,
         "followups": 0,
         "count_meaning": "開始mainのファイル数。重なる分類があり合算しない。独立研究数やレビュー回数ではない。",
-        "scope": "git ls-treeで開始mainの各batchを列挙。原物保管はarchivesに別記。"
+        "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "archived_artifacts": {
         "restored_files": 71,
@@ -321,7 +357,7 @@
         "manifest": "research/archives/B01-original/manifest.json",
         "note": "初稿・過去レビューの存在は復旧manifestと併せて確認。公開保管外ファイルは含めない。"
       },
-      "source_reading_audit": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+      "source_reading_audit": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "record_counts_recountable": {
@@ -350,7 +386,7 @@
         "unresolved": 52,
         "figures": 19
       },
-      "record_counts_meaning": "開始mainの登録実体数。資料数・独立研究数・全文読了数を区別する。",
+      "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
       "research_complete": false,
       "manuscript_acceptance": "章全体未受入",
       "main_entry": "research/batches/B02/README.md",
@@ -440,7 +476,25 @@
         "B08"
       ],
       "next_action": "歯の補足Table S1、2016年Methodsの対象種、体幹の19/9対20/8の解析入力を取得し、第6章の限定範囲から書く。",
-      "proposal": null,
+      "proposal": {
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "record_additions": {
+          "sources": 0,
+          "claims": 0,
+          "searches": 0,
+          "unresolved": 0
+        },
+        "next_ids_after_proposal": {
+          "S": "S-B02-074",
+          "C": "C-B02-141",
+          "L": "L-B02-108",
+          "U": "U-B02-053"
+        },
+        "scientific_acceptance": 0
+      },
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
       "last_merged_submission": {
         "stage": "追補の修正後再確認済み",
@@ -487,15 +541,15 @@
         "H": "H-B02-001"
       },
       "chapter_figure_next_ids": {},
-      "next_ids_scope": "開始mainの現行台帳の最大値。提案追加分と採番予約は08-next-actionsを先に照合。",
+      "next_ids_scope": "観測mainの次候補。新規発行時はcurrent_branch_proposalと全現行台帳を再確認。",
       "workflow_artifacts": {
         "fixed_drafts": 31,
         "reviews": 38,
         "followups": 48,
         "count_meaning": "開始mainのファイル数。重なる分類があり合算しない。独立研究数やレビュー回数ではない。",
-        "scope": "git ls-treeで開始mainの各batchを列挙。原物保管はarchivesに別記。"
+        "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
-      "source_reading_audit": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+      "source_reading_audit": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "record_counts_recountable": {
@@ -525,7 +579,7 @@
         "unresolved": 19,
         "figures": 10
       },
-      "record_counts_meaning": "開始mainの登録実体数。資料数・独立研究数・全文読了数を区別する。",
+      "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
       "research_complete": false,
       "manuscript_acceptance": "章全体未受入",
       "main_entry": "research/batches/B03/README.md",
@@ -611,7 +665,25 @@
         "B07"
       ],
       "next_action": "全属・雌雄齢の色細胞、色変化の神経分子過程、自然光での蛍光受信を分け、Barends本文・補足と撮影条件を照合する。",
-      "proposal": null,
+      "proposal": {
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "record_additions": {
+          "sources": 3,
+          "claims": 32,
+          "searches": 8,
+          "unresolved": 0
+        },
+        "next_ids_after_proposal": {
+          "S": "S-B03-034",
+          "C": "C-B03-105",
+          "L": "L-B03-134",
+          "U": "U-B03-020"
+        },
+        "scientific_acceptance": 0
+      },
       "last_merged_submission": {
         "stage": "追補の修正後再確認済み",
         "branch": "research/B03-followup-20261121",
@@ -657,16 +729,16 @@
         "H": "H-B03-001"
       },
       "chapter_figure_next_ids": {},
-      "next_ids_scope": "開始mainの現行台帳の最大値。提案追加分と採番予約は08-next-actionsを先に照合。",
+      "next_ids_scope": "観測mainの次候補。新規発行時はcurrent_branch_proposalと全現行台帳を再確認。",
       "workflow_artifacts": {
         "fixed_drafts": 58,
         "reviews": 21,
         "followups": 14,
         "count_meaning": "開始mainのファイル数。重なる分類があり合算しない。独立研究数やレビュー回数ではない。",
-        "scope": "git ls-treeで開始mainの各batchを列挙。原物保管はarchivesに別記。"
+        "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
-      "source_reading_audit": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+      "source_reading_audit": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "record_counts_recountable": {
@@ -695,7 +767,7 @@
         "unresolved": 14,
         "figures": 6
       },
-      "record_counts_meaning": "開始mainの登録実体数。資料数・独立研究数・全文読了数を区別する。",
+      "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
       "research_complete": false,
       "manuscript_acceptance": "章全体未受入",
       "main_entry": "research/batches/B04/README.md",
@@ -780,7 +852,25 @@
         "B05"
       ],
       "next_action": "Bowmakerの4種表・標本数、Harkness/Ottの直接測定、Ketter Katzの選別と反復単位を原著全文と補足で確かめる。",
-      "proposal": null,
+      "proposal": {
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "record_additions": {
+          "sources": 0,
+          "claims": 16,
+          "searches": 6,
+          "unresolved": 0
+        },
+        "next_ids_after_proposal": {
+          "S": "S-B04-030",
+          "C": "C-B04-068",
+          "L": "L-B04-068",
+          "U": "U-B04-015"
+        },
+        "scientific_acceptance": 0
+      },
       "source_access_counts": {
         "要旨": 10,
         "一部": 5,
@@ -831,16 +921,16 @@
       "chapter_figure_next_ids": {
         "CH09": "F-CH09-07"
       },
-      "next_ids_scope": "開始mainの現行台帳の最大値。提案追加分と採番予約は08-next-actionsを先に照合。",
+      "next_ids_scope": "観測mainの次候補。新規発行時はcurrent_branch_proposalと全現行台帳を再確認。",
       "workflow_artifacts": {
         "fixed_drafts": 40,
         "reviews": 18,
         "followups": 34,
         "count_meaning": "開始mainのファイル数。重なる分類があり合算しない。独立研究数やレビュー回数ではない。",
-        "scope": "git ls-treeで開始mainの各batchを列挙。原物保管はarchivesに別記。"
+        "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
-      "source_reading_audit": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+      "source_reading_audit": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "record_counts_recountable": {
@@ -869,7 +959,7 @@
         "unresolved": 14,
         "figures": 4
       },
-      "record_counts_meaning": "開始mainの登録実体数。資料数・独立研究数・全文読了数を区別する。",
+      "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
       "research_complete": false,
       "manuscript_acceptance": "章全体未受入",
       "main_entry": "research/batches/B05/README.md",
@@ -939,7 +1029,25 @@
         "B09"
       ],
       "next_action": "2010年15°Cの本文と表、2000年の56反復、2025年と2004年モデルの入力・蓄積部位を照合し、再利用データを追試に数えない。",
-      "proposal": null,
+      "proposal": {
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "record_additions": {
+          "sources": 2,
+          "claims": 23,
+          "searches": 7,
+          "unresolved": 3
+        },
+        "next_ids_after_proposal": {
+          "S": "S-B05-022",
+          "C": "C-B05-073",
+          "L": "L-B05-057",
+          "U": "U-B05-023"
+        },
+        "scientific_acceptance": 0
+      },
       "source_access_counts": {
         "要旨のみ": 5,
         "全文の該当箇所": 7,
@@ -987,16 +1095,16 @@
         "H": "H-B05-001"
       },
       "chapter_figure_next_ids": {},
-      "next_ids_scope": "開始mainの現行台帳の最大値。提案追加分と採番予約は08-next-actionsを先に照合。",
+      "next_ids_scope": "観測mainの次候補。新規発行時はcurrent_branch_proposalと全現行台帳を再確認。",
       "workflow_artifacts": {
         "fixed_drafts": 25,
         "reviews": 6,
         "followups": 16,
         "count_meaning": "開始mainのファイル数。重なる分類があり合算しない。独立研究数やレビュー回数ではない。",
-        "scope": "git ls-treeで開始mainの各batchを列挙。原物保管はarchivesに別記。"
+        "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
-      "source_reading_audit": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+      "source_reading_audit": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "record_counts_recountable": {
@@ -1026,7 +1134,7 @@
         "unresolved": 12,
         "figures": 3
       },
-      "record_counts_meaning": "開始mainの登録実体数。資料数・独立研究数・全文読了数を区別する。",
+      "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
       "research_complete": false,
       "manuscript_acceptance": "章全体未受入",
       "main_entry": "research/batches/B06/README.md",
@@ -1084,7 +1192,25 @@
         "B08"
       ],
       "next_action": "実測体温と空気・模型の温度を分離し、利用可能な枝との対照、雌雄季節別の観察努力、糞・胃内容・直接捕食の分母を整理して第11・12章へ進める。",
-      "proposal": null,
+      "proposal": {
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "record_additions": {
+          "sources": 0,
+          "claims": 0,
+          "searches": 0,
+          "unresolved": 0
+        },
+        "next_ids_after_proposal": {
+          "S": "S-B06-018",
+          "C": "C-B06-030",
+          "L": "L-B06-021",
+          "U": "U-B06-013"
+        },
+        "scientific_acceptance": 0
+      },
       "last_merged_submission": {
         "stage": "限定的回答・修正後再確認済み",
         "branch": "research/B06-environment-20261121",
@@ -1122,16 +1248,16 @@
         "CH11": "F-CH11-02",
         "CH12": "F-CH12-03"
       },
-      "next_ids_scope": "開始mainの現行台帳の最大値。提案追加分と採番予約は08-next-actionsを先に照合。",
+      "next_ids_scope": "観測mainの次候補。新規発行時はcurrent_branch_proposalと全現行台帳を再確認。",
       "workflow_artifacts": {
         "fixed_drafts": 26,
         "reviews": 9,
         "followups": 21,
         "count_meaning": "開始mainのファイル数。重なる分類があり合算しない。独立研究数やレビュー回数ではない。",
-        "scope": "git ls-treeで開始mainの各batchを列挙。原物保管はarchivesに別記。"
+        "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
-      "source_reading_audit": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+      "source_reading_audit": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "record_counts_recountable": {
@@ -1157,12 +1283,12 @@
       },
       "record_counts": {
         "sources": 19,
-        "claims": 37,
-        "searches": 32,
+        "claims": 39,
+        "searches": 39,
         "unresolved": 18,
         "figures": 4
       },
-      "record_counts_meaning": "開始mainの登録実体数。資料数・独立研究数・全文読了数を区別する。",
+      "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
       "research_complete": false,
       "manuscript_acceptance": "章全体未受入",
       "main_entry": "research/batches/B07/README.md",
@@ -1199,6 +1325,54 @@
           "head": "research/B07-behavior-20261121",
           "head_sha": "de5205192bb9c863543d6d962cac7855142f53f0",
           "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/24"
+        },
+        {
+          "number": 40,
+          "title": "PR37〜39後の再集計・原資料検証と本文20,526字追加",
+          "state": "closed",
+          "merged": true,
+          "merged_at": "2026-11-21T20:36:51Z",
+          "merge_commit_sha": "35fce6f3809cfe145c3b3bcf499f910b0931cfc6",
+          "base": "main",
+          "head": "research/post37-evidence-book-20261122",
+          "head_sha": "01820b2f5fda4c0430ee8b1826df515980b8783c",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/40"
+        },
+        {
+          "number": 41,
+          "title": "復旧監査：未送信原稿の探索、最新mainの再集計、保全基準を保存",
+          "state": "closed",
+          "merged": true,
+          "merged_at": "2026-11-22T06:15:10Z",
+          "merge_commit_sha": "e982b94cdf6e7c57e885ea0ac2a986b13b633cd1",
+          "base": "main",
+          "head": "research/recovery-audit-20261122",
+          "head_sha": "e47035fb6329d29eaa96a4786a649bead48ffdea",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/41"
+        },
+        {
+          "number": 42,
+          "title": "研究復旧：全30章の限定稿と原資料確認を保存（改訂・検証を継続）",
+          "state": "closed",
+          "merged": true,
+          "merged_at": "2026-11-22T06:15:20Z",
+          "merge_commit_sha": "c3388819400f2cb22bf35cb178d74d7930efd376",
+          "base": "research/recovery-audit-20261122",
+          "head": "research/recovery-completion-20261122",
+          "head_sha": "0b5041b20a93fccd294bf7e675cc474d3334700b",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/42"
+        },
+        {
+          "number": 43,
+          "title": "PR42復旧：全30章175,002字をmain向けに保全し、原資料検証を継続",
+          "state": "open",
+          "merged": false,
+          "merged_at": null,
+          "merge_commit_sha": "9bda386c57b07cadd6ef1749ec6f0a7b3686f3d0",
+          "base": "main",
+          "head": "research/restore-pr42-main-20261122",
+          "head_sha": "0e1af3103efe7e27b2075cd9b76ea99187b8beba",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/43"
         }
       ],
       "start_inputs": [
@@ -1214,26 +1388,28 @@
       ],
       "next_action": "U006の原誌画像と計算を今回追加したが、正しい分母は未確定。U011の出版社連続本文とSupplemental Table 1を取得し、試行・個体・398記録の対応を確定する。",
       "proposal": {
-        "branch": "research/post37-evidence-book-20261122",
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
         "merged": false,
         "record_additions": {
           "sources": 0,
-          "claims": 2,
-          "searches": 7,
+          "claims": 1,
+          "searches": 3,
           "unresolved": 0
         },
         "next_ids_after_proposal": {
           "S": "S-B07-020",
-          "C": "C-B07-040",
-          "L": "L-B07-040",
+          "C": "C-B07-041",
+          "L": "L-B07-043",
           "U": "U-B07-019"
         },
         "scientific_acceptance": 0
       },
       "next_ids": {
         "S": "S-B07-020",
-        "C": "C-B07-038",
-        "L": "L-B07-033",
+        "C": "C-B07-040",
+        "L": "L-B07-040",
         "U": "U-B07-019",
         "M": "M-B07-009",
         "H": "H-B07-001"
@@ -1242,9 +1418,9 @@
         "CH13": "F-CH13-03",
         "CH14": "F-CH14-03"
       },
-      "next_ids_scope": "開始mainの現行台帳の最大値。提案追加分と採番予約は08-next-actionsを先に照合。",
+      "next_ids_scope": "観測mainの次候補。新規発行時はcurrent_branch_proposalと全現行台帳を再確認。",
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
-      "source_reading_audit": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+      "source_reading_audit": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "workflow_artifacts": {
@@ -1252,12 +1428,12 @@
         "reviews": 11,
         "followups": 0,
         "count_meaning": "開始mainのファイル数。重なる分類があり合算しない。独立研究数やレビュー回数ではない。",
-        "scope": "git ls-treeで開始mainの各batchを列挙。原物保管はarchivesに別記。"
+        "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "record_counts_recountable": {
         "sources": 19,
-        "claims": 37,
-        "searches": 32,
+        "claims": 39,
+        "searches": 39,
         "unresolved": 18
       }
     },
@@ -1280,7 +1456,7 @@
         "unresolved": 15,
         "figures": 3
       },
-      "record_counts_meaning": "開始mainの登録実体数。資料数・独立研究数・全文読了数を区別する。",
+      "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
       "research_complete": false,
       "manuscript_acceptance": "章全体未受入",
       "main_entry": "research/batches/B08/README.md",
@@ -1329,6 +1505,54 @@
           "head": "research/B08-sex-methods-20261122",
           "head_sha": "02a3f54ae2d532186f1b4f5ca3bfe740315c9c59",
           "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/26"
+        },
+        {
+          "number": 40,
+          "title": "PR37〜39後の再集計・原資料検証と本文20,526字追加",
+          "state": "closed",
+          "merged": true,
+          "merged_at": "2026-11-21T20:36:51Z",
+          "merge_commit_sha": "35fce6f3809cfe145c3b3bcf499f910b0931cfc6",
+          "base": "main",
+          "head": "research/post37-evidence-book-20261122",
+          "head_sha": "01820b2f5fda4c0430ee8b1826df515980b8783c",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/40"
+        },
+        {
+          "number": 41,
+          "title": "復旧監査：未送信原稿の探索、最新mainの再集計、保全基準を保存",
+          "state": "closed",
+          "merged": true,
+          "merged_at": "2026-11-22T06:15:10Z",
+          "merge_commit_sha": "e982b94cdf6e7c57e885ea0ac2a986b13b633cd1",
+          "base": "main",
+          "head": "research/recovery-audit-20261122",
+          "head_sha": "e47035fb6329d29eaa96a4786a649bead48ffdea",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/41"
+        },
+        {
+          "number": 42,
+          "title": "研究復旧：全30章の限定稿と原資料確認を保存（改訂・検証を継続）",
+          "state": "closed",
+          "merged": true,
+          "merged_at": "2026-11-22T06:15:20Z",
+          "merge_commit_sha": "c3388819400f2cb22bf35cb178d74d7930efd376",
+          "base": "research/recovery-audit-20261122",
+          "head": "research/recovery-completion-20261122",
+          "head_sha": "0b5041b20a93fccd294bf7e675cc474d3334700b",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/42"
+        },
+        {
+          "number": 43,
+          "title": "PR42復旧：全30章175,002字をmain向けに保全し、原資料検証を継続",
+          "state": "open",
+          "merged": false,
+          "merged_at": null,
+          "merge_commit_sha": "9bda386c57b07cadd6ef1749ec6f0a7b3686f3d0",
+          "base": "main",
+          "head": "research/restore-pr42-main-20261122",
+          "head_sha": "0e1af3103efe7e27b2075cd9b76ea99187b8beba",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/43"
         }
       ],
       "start_inputs": [
@@ -1339,7 +1563,25 @@
         "B09"
       ],
       "next_action": "2005年原著と2016年再解析のデータ対応、染色体研究のSupplement S13、採卵年・母親番号と追跡打切りを確認し、第15章の本文を作る。",
-      "proposal": null,
+      "proposal": {
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "record_additions": {
+          "sources": 0,
+          "claims": 2,
+          "searches": 4,
+          "unresolved": 0
+        },
+        "next_ids_after_proposal": {
+          "S": "S-B08-016",
+          "C": "C-B08-035",
+          "L": "L-B08-031",
+          "U": "U-B08-016"
+        },
+        "scientific_acceptance": 0
+      },
       "last_merged_submission": {
         "stage": "限定的回答・修正後再確認済み",
         "branch": "research/B08-life-history-20261121",
@@ -1376,16 +1618,16 @@
       "chapter_figure_next_ids": {
         "CH15": "F-CH15-04"
       },
-      "next_ids_scope": "開始mainの現行台帳の最大値。提案追加分と採番予約は08-next-actionsを先に照合。",
+      "next_ids_scope": "観測mainの次候補。新規発行時はcurrent_branch_proposalと全現行台帳を再確認。",
       "workflow_artifacts": {
         "fixed_drafts": 30,
         "reviews": 11,
         "followups": 24,
         "count_meaning": "開始mainのファイル数。重なる分類があり合算しない。独立研究数やレビュー回数ではない。",
-        "scope": "git ls-treeで開始mainの各batchを列挙。原物保管はarchivesに別記。"
+        "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
-      "source_reading_audit": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+      "source_reading_audit": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "record_counts_recountable": {
@@ -1419,7 +1661,7 @@
         "unresolved": 20,
         "figures": 4
       },
-      "record_counts_meaning": "開始mainの登録実体数。資料数・独立研究数・全文読了数を区別する。",
+      "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
       "research_complete": false,
       "manuscript_acceptance": "章全体未受入",
       "main_entry": "research/batches/B09/README.md",
@@ -1472,6 +1714,54 @@
           "head": "research/B09-seasonal-followup-20261122",
           "head_sha": "f6ce587f61f9951ac200aedc669716017872c933",
           "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/33"
+        },
+        {
+          "number": 40,
+          "title": "PR37〜39後の再集計・原資料検証と本文20,526字追加",
+          "state": "closed",
+          "merged": true,
+          "merged_at": "2026-11-21T20:36:51Z",
+          "merge_commit_sha": "35fce6f3809cfe145c3b3bcf499f910b0931cfc6",
+          "base": "main",
+          "head": "research/post37-evidence-book-20261122",
+          "head_sha": "01820b2f5fda4c0430ee8b1826df515980b8783c",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/40"
+        },
+        {
+          "number": 41,
+          "title": "復旧監査：未送信原稿の探索、最新mainの再集計、保全基準を保存",
+          "state": "closed",
+          "merged": true,
+          "merged_at": "2026-11-22T06:15:10Z",
+          "merge_commit_sha": "e982b94cdf6e7c57e885ea0ac2a986b13b633cd1",
+          "base": "main",
+          "head": "research/recovery-audit-20261122",
+          "head_sha": "e47035fb6329d29eaa96a4786a649bead48ffdea",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/41"
+        },
+        {
+          "number": 42,
+          "title": "研究復旧：全30章の限定稿と原資料確認を保存（改訂・検証を継続）",
+          "state": "closed",
+          "merged": true,
+          "merged_at": "2026-11-22T06:15:20Z",
+          "merge_commit_sha": "c3388819400f2cb22bf35cb178d74d7930efd376",
+          "base": "research/recovery-audit-20261122",
+          "head": "research/recovery-completion-20261122",
+          "head_sha": "0b5041b20a93fccd294bf7e675cc474d3334700b",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/42"
+        },
+        {
+          "number": 43,
+          "title": "PR42復旧：全30章175,002字をmain向けに保全し、原資料検証を継続",
+          "state": "open",
+          "merged": false,
+          "merged_at": null,
+          "merge_commit_sha": "9bda386c57b07cadd6ef1749ec6f0a7b3686f3d0",
+          "base": "main",
+          "head": "research/restore-pr42-main-20261122",
+          "head_sha": "0e1af3103efe7e27b2075cd9b76ea99187b8beba",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/43"
         }
       ],
       "start_inputs": [
@@ -1483,7 +1773,25 @@
         "B17"
       ],
       "next_action": "241種の自然分布と移入を固定Tごとに照合し、旧Calummaの標本対応とB. nanaの表ラベルを保留したまま地域別の限定記録を執筆する。",
-      "proposal": null,
+      "proposal": {
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "record_additions": {
+          "sources": 1,
+          "claims": 6,
+          "searches": 5,
+          "unresolved": 1
+        },
+        "next_ids_after_proposal": {
+          "S": "S-B09-023",
+          "C": "C-B09-050",
+          "L": "L-B09-033",
+          "U": "U-B09-022"
+        },
+        "scientific_acceptance": 0
+      },
       "next_ids": {
         "S": "S-B09-022",
         "C": "C-B09-044",
@@ -1498,9 +1806,9 @@
         "CH18": "F-CH18-02",
         "CH19": "F-CH19-02"
       },
-      "next_ids_scope": "開始mainの現行台帳の最大値。提案追加分と採番予約は08-next-actionsを先に照合。",
+      "next_ids_scope": "観測mainの次候補。新規発行時はcurrent_branch_proposalと全現行台帳を再確認。",
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
-      "source_reading_audit": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+      "source_reading_audit": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "workflow_artifacts": {
@@ -1508,7 +1816,7 @@
         "reviews": 17,
         "followups": 27,
         "count_meaning": "開始mainのファイル数。重なる分類があり合算しない。独立研究数やレビュー回数ではない。",
-        "scope": "git ls-treeで開始mainの各batchを列挙。原物保管はarchivesに別記。"
+        "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "record_counts_recountable": {
         "sources": 21,
@@ -1531,13 +1839,13 @@
         "調査中": 2
       },
       "record_counts": {
-        "sources": 37,
-        "claims": 58,
-        "searches": 24,
-        "unresolved": 25,
+        "sources": 38,
+        "claims": 92,
+        "searches": 36,
+        "unresolved": 29,
         "figures": 3
       },
-      "record_counts_meaning": "開始mainの登録実体数。資料数・独立研究数・全文読了数を区別する。",
+      "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
       "research_complete": false,
       "manuscript_acceptance": "章全体未受入",
       "main_entry": "research/batches/B10/README.md",
@@ -1576,6 +1884,54 @@
           "head": "research/reconcile-and-expand-20261122",
           "head_sha": "c2854525e6e2e1cccc986dd389d412ecc474bc83",
           "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/37"
+        },
+        {
+          "number": 40,
+          "title": "PR37〜39後の再集計・原資料検証と本文20,526字追加",
+          "state": "closed",
+          "merged": true,
+          "merged_at": "2026-11-21T20:36:51Z",
+          "merge_commit_sha": "35fce6f3809cfe145c3b3bcf499f910b0931cfc6",
+          "base": "main",
+          "head": "research/post37-evidence-book-20261122",
+          "head_sha": "01820b2f5fda4c0430ee8b1826df515980b8783c",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/40"
+        },
+        {
+          "number": 41,
+          "title": "復旧監査：未送信原稿の探索、最新mainの再集計、保全基準を保存",
+          "state": "closed",
+          "merged": true,
+          "merged_at": "2026-11-22T06:15:10Z",
+          "merge_commit_sha": "e982b94cdf6e7c57e885ea0ac2a986b13b633cd1",
+          "base": "main",
+          "head": "research/recovery-audit-20261122",
+          "head_sha": "e47035fb6329d29eaa96a4786a649bead48ffdea",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/41"
+        },
+        {
+          "number": 42,
+          "title": "研究復旧：全30章の限定稿と原資料確認を保存（改訂・検証を継続）",
+          "state": "closed",
+          "merged": true,
+          "merged_at": "2026-11-22T06:15:20Z",
+          "merge_commit_sha": "c3388819400f2cb22bf35cb178d74d7930efd376",
+          "base": "research/recovery-audit-20261122",
+          "head": "research/recovery-completion-20261122",
+          "head_sha": "0b5041b20a93fccd294bf7e675cc474d3334700b",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/42"
+        },
+        {
+          "number": 43,
+          "title": "PR42復旧：全30章175,002字をmain向けに保全し、原資料検証を継続",
+          "state": "open",
+          "merged": false,
+          "merged_at": null,
+          "merge_commit_sha": "9bda386c57b07cadd6ef1749ec6f0a7b3686f3d0",
+          "base": "main",
+          "head": "research/restore-pr42-main-20261122",
+          "head_sha": "0e1af3103efe7e27b2075cd9b76ea99187b8beba",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/43"
         }
       ],
       "start_inputs": [
@@ -1589,34 +1945,36 @@
       ],
       "next_action": "今回14種を追加して20種の部分稿へ進める。残る10種は原記載・識別・分布・生息・繁殖・食性・保全・和名を別欄で追い、公式評価を憶測で補わない。",
       "proposal": {
-        "branch": "research/post37-evidence-book-20261122",
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
         "merged": false,
         "record_additions": {
           "sources": 1,
-          "claims": 34,
-          "searches": 12,
-          "unresolved": 4
+          "claims": 22,
+          "searches": 10,
+          "unresolved": 2
         },
         "next_ids_after_proposal": {
-          "S": "S-B10-039",
-          "C": "C-B10-093",
-          "L": "L-B10-037",
-          "U": "U-B10-030"
+          "S": "S-B10-040",
+          "C": "C-B10-116",
+          "L": "L-B10-047",
+          "U": "U-B10-033"
         },
         "scientific_acceptance": 0
       },
       "next_ids": {
-        "S": "S-B10-038",
-        "C": "C-B10-059",
-        "L": "L-B10-025",
-        "U": "U-B10-026",
+        "S": "S-B10-039",
+        "C": "C-B10-093",
+        "L": "L-B10-037",
+        "U": "U-B10-030",
         "M": "M-B10-001",
         "H": "H-B10-001"
       },
       "chapter_figure_next_ids": {},
-      "next_ids_scope": "開始mainの現行台帳の最大値。提案追加分と採番予約は08-next-actionsを先に照合。",
+      "next_ids_scope": "観測mainの次候補。新規発行時はcurrent_branch_proposalと全現行台帳を再確認。",
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
-      "source_reading_audit": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+      "source_reading_audit": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "workflow_artifacts": {
@@ -1624,13 +1982,13 @@
         "reviews": 15,
         "followups": 0,
         "count_meaning": "開始mainのファイル数。重なる分類があり合算しない。独立研究数やレビュー回数ではない。",
-        "scope": "git ls-treeで開始mainの各batchを列挙。原物保管はarchivesに別記。"
+        "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "record_counts_recountable": {
-        "sources": 37,
-        "claims": 58,
-        "searches": 24,
-        "unresolved": 25
+        "sources": 38,
+        "claims": 92,
+        "searches": 36,
+        "unresolved": 29
       }
     },
     {
@@ -1648,13 +2006,13 @@
         "調査中": 1
       },
       "record_counts": {
-        "sources": 20,
-        "claims": 33,
-        "searches": 25,
-        "unresolved": 15,
+        "sources": 25,
+        "claims": 50,
+        "searches": 35,
+        "unresolved": 20,
         "figures": 4
       },
-      "record_counts_meaning": "開始mainの登録実体数。資料数・独立研究数・全文読了数を区別する。",
+      "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
       "research_complete": false,
       "manuscript_acceptance": "章全体未受入",
       "main_entry": "research/batches/B11/README.md",
@@ -1703,13 +2061,15 @@
       ],
       "next_action": "アリストテレス1837版と1910訳、プリニウスの異読とBelon1553原画像を今回照合する。直接観察の成立事情と初期版の引用経路は未解決のまま残す。",
       "proposal": {
-        "branch": "research/post37-evidence-book-20261122",
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
         "merged": false,
         "record_additions": {
-          "sources": 5,
-          "claims": 17,
-          "searches": 10,
-          "unresolved": 5
+          "sources": 0,
+          "claims": 0,
+          "searches": 0,
+          "unresolved": 0
         },
         "next_ids_after_proposal": {
           "S": "S-B11-026",
@@ -1720,10 +2080,10 @@
         "scientific_acceptance": 0
       },
       "next_ids": {
-        "S": "S-B11-021",
-        "C": "C-B11-034",
-        "L": "L-B11-026",
-        "U": "U-B11-016",
+        "S": "S-B11-026",
+        "C": "C-B11-051",
+        "L": "L-B11-036",
+        "U": "U-B11-021",
         "M": "M-B11-009",
         "H": "H-B11-012"
       },
@@ -1731,9 +2091,9 @@
         "CH21": "F-CH21-03",
         "CH22": "F-CH22-03"
       },
-      "next_ids_scope": "開始mainの現行台帳の最大値。提案追加分と採番予約は08-next-actionsを先に照合。",
+      "next_ids_scope": "観測mainの次候補。新規発行時はcurrent_branch_proposalと全現行台帳を再確認。",
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
-      "source_reading_audit": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+      "source_reading_audit": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "workflow_artifacts": {
@@ -1741,13 +2101,13 @@
         "reviews": 9,
         "followups": 0,
         "count_meaning": "開始mainのファイル数。重なる分類があり合算しない。独立研究数やレビュー回数ではない。",
-        "scope": "git ls-treeで開始mainの各batchを列挙。原物保管はarchivesに別記。"
+        "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "record_counts_recountable": {
-        "sources": 20,
-        "claims": 33,
-        "searches": 25,
-        "unresolved": 15
+        "sources": 25,
+        "claims": 50,
+        "searches": 35,
+        "unresolved": 20
       }
     },
     {
@@ -1769,7 +2129,7 @@
         "unresolved": 14,
         "figures": 3
       },
-      "record_counts_meaning": "開始mainの登録実体数。資料数・独立研究数・全文読了数を区別する。",
+      "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
       "research_complete": false,
       "manuscript_acceptance": "章全体未受入",
       "main_entry": "research/batches/B12/README.md",
@@ -1820,7 +2180,25 @@
         "B09"
       ],
       "next_action": "Callawayの採録日・話者・原語、Renel129/148の話番号と原ノート、Dahle原語刊本を調べ、出版年と採録年を分けて第23章を執筆する。",
-      "proposal": null,
+      "proposal": {
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "record_additions": {
+          "sources": 0,
+          "claims": 0,
+          "searches": 0,
+          "unresolved": 0
+        },
+        "next_ids_after_proposal": {
+          "S": "S-B12-008",
+          "C": "C-B12-027",
+          "L": "L-B12-016",
+          "U": "U-B12-015"
+        },
+        "scientific_acceptance": 0
+      },
       "next_ids": {
         "S": "S-B12-008",
         "C": "C-B12-027",
@@ -1832,9 +2210,9 @@
       "chapter_figure_next_ids": {
         "CH23": "F-CH23-04"
       },
-      "next_ids_scope": "開始mainの現行台帳の最大値。提案追加分と採番予約は08-next-actionsを先に照合。",
+      "next_ids_scope": "観測mainの次候補。新規発行時はcurrent_branch_proposalと全現行台帳を再確認。",
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
-      "source_reading_audit": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+      "source_reading_audit": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "workflow_artifacts": {
@@ -1842,7 +2220,7 @@
         "reviews": 13,
         "followups": 0,
         "count_meaning": "開始mainのファイル数。重なる分類があり合算しない。独立研究数やレビュー回数ではない。",
-        "scope": "git ls-treeで開始mainの各batchを列挙。原物保管はarchivesに別記。"
+        "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "record_counts_recountable": {
         "sources": 7,
@@ -1871,7 +2249,7 @@
         "unresolved": 12,
         "figures": 4
       },
-      "record_counts_meaning": "開始mainの登録実体数。資料数・独立研究数・全文読了数を区別する。",
+      "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
       "research_complete": false,
       "manuscript_acceptance": "章全体未受入",
       "main_entry": "research/batches/B13/README.md",
@@ -1922,7 +2300,25 @@
         "B16"
       ],
       "next_action": "楢林雑話の別写本、和蘭字彙・言海・動物小学の実項目、動物園年報と映像現物を調べ、輸入・到着・展示の初出を分離する。",
-      "proposal": null,
+      "proposal": {
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "record_additions": {
+          "sources": 0,
+          "claims": 0,
+          "searches": 0,
+          "unresolved": 0
+        },
+        "next_ids_after_proposal": {
+          "S": "S-B13-020",
+          "C": "C-B13-031",
+          "L": "L-B13-025",
+          "U": "U-B13-013"
+        },
+        "scientific_acceptance": 0
+      },
       "next_ids": {
         "S": "S-B13-020",
         "C": "C-B13-031",
@@ -1934,9 +2330,9 @@
       "chapter_figure_next_ids": {
         "CH24": "F-CH24-05"
       },
-      "next_ids_scope": "開始mainの現行台帳の最大値。提案追加分と採番予約は08-next-actionsを先に照合。",
+      "next_ids_scope": "観測mainの次候補。新規発行時はcurrent_branch_proposalと全現行台帳を再確認。",
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
-      "source_reading_audit": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+      "source_reading_audit": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "workflow_artifacts": {
@@ -1944,7 +2340,7 @@
         "reviews": 7,
         "followups": 0,
         "count_meaning": "開始mainのファイル数。重なる分類があり合算しない。独立研究数やレビュー回数ではない。",
-        "scope": "git ls-treeで開始mainの各batchを列挙。原物保管はarchivesに別記。"
+        "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "record_counts_recountable": {
         "sources": 19,
@@ -1973,7 +2369,7 @@
         "unresolved": 24,
         "figures": 6
       },
-      "record_counts_meaning": "開始mainの登録実体数。資料数・独立研究数・全文読了数を区別する。",
+      "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
       "research_complete": false,
       "manuscript_acceptance": "章全体未受入",
       "main_entry": "research/batches/B14/README.md",
@@ -2034,7 +2430,25 @@
         "各科学分野"
       ],
       "next_action": "Browne初版と第6版、引用観察者の原著、学会記録と書簡の公開版を照合する。締切後ウェブ観測の主張は本版に入れない。",
-      "proposal": null,
+      "proposal": {
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "record_additions": {
+          "sources": 0,
+          "claims": 0,
+          "searches": 0,
+          "unresolved": 0
+        },
+        "next_ids_after_proposal": {
+          "S": "S-B14-027",
+          "C": "C-B14-066",
+          "L": "L-B14-042",
+          "U": "U-B14-025"
+        },
+        "scientific_acceptance": 0
+      },
       "next_ids": {
         "S": "S-B14-027",
         "C": "C-B14-066",
@@ -2044,9 +2458,9 @@
         "H": "H-B14-016"
       },
       "chapter_figure_next_ids": {},
-      "next_ids_scope": "開始mainの現行台帳の最大値。提案追加分と採番予約は08-next-actionsを先に照合。",
+      "next_ids_scope": "観測mainの次候補。新規発行時はcurrent_branch_proposalと全現行台帳を再確認。",
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
-      "source_reading_audit": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+      "source_reading_audit": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "workflow_artifacts": {
@@ -2054,7 +2468,7 @@
         "reviews": 27,
         "followups": 138,
         "count_meaning": "開始mainのファイル数。重なる分類があり合算しない。独立研究数やレビュー回数ではない。",
-        "scope": "git ls-treeで開始mainの各batchを列挙。原物保管はarchivesに別記。"
+        "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "external_proposals": [
         {
@@ -2088,13 +2502,13 @@
         "調査中": 2
       },
       "record_counts": {
-        "sources": 37,
-        "claims": 81,
-        "searches": 50,
-        "unresolved": 28,
+        "sources": 38,
+        "claims": 94,
+        "searches": 62,
+        "unresolved": 31,
         "figures": 10
       },
-      "record_counts_meaning": "開始mainの登録実体数。資料数・独立研究数・全文読了数を区別する。",
+      "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
       "research_complete": false,
       "manuscript_acceptance": "章全体未受入",
       "main_entry": "research/batches/B15/README.md",
@@ -2157,13 +2571,15 @@
       ],
       "next_action": "Ferguson原著の個体・卵・統計とAduriz学位論文の該当章を今回読む。夜間照明・閃光の直接影響、健常群との比較、同一研究の重複は残す。",
       "proposal": {
-        "branch": "research/post37-evidence-book-20261122",
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
         "merged": false,
         "record_additions": {
-          "sources": 1,
-          "claims": 13,
-          "searches": 12,
-          "unresolved": 3
+          "sources": 0,
+          "claims": 0,
+          "searches": 0,
+          "unresolved": 0
         },
         "next_ids_after_proposal": {
           "S": "S-B15-039",
@@ -2174,17 +2590,17 @@
         "scientific_acceptance": 0
       },
       "next_ids": {
-        "S": "S-B15-038",
-        "C": "C-B15-082",
-        "L": "L-B15-051",
-        "U": "U-B15-029",
+        "S": "S-B15-039",
+        "C": "C-B15-095",
+        "L": "L-B15-063",
+        "U": "U-B15-032",
         "M": "M-B15-009",
         "H": "H-B15-001"
       },
       "chapter_figure_next_ids": {},
-      "next_ids_scope": "開始mainの現行台帳の最大値。提案追加分と採番予約は08-next-actionsを先に照合。",
+      "next_ids_scope": "観測mainの次候補。新規発行時はcurrent_branch_proposalと全現行台帳を再確認。",
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
-      "source_reading_audit": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+      "source_reading_audit": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "workflow_artifacts": {
@@ -2192,7 +2608,7 @@
         "reviews": 27,
         "followups": 107,
         "count_meaning": "開始mainのファイル数。重なる分類があり合算しない。独立研究数やレビュー回数ではない。",
-        "scope": "git ls-treeで開始mainの各batchを列挙。原物保管はarchivesに別記。"
+        "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "external_proposals": [
         {
@@ -2205,10 +2621,10 @@
         }
       ],
       "record_counts_recountable": {
-        "sources": 37,
-        "claims": 81,
-        "searches": 50,
-        "unresolved": 28
+        "sources": 38,
+        "claims": 94,
+        "searches": 62,
+        "unresolved": 31
       }
     },
     {
@@ -2230,7 +2646,7 @@
         "unresolved": 11,
         "figures": 4
       },
-      "record_counts_meaning": "開始mainの登録実体数。資料数・独立研究数・全文読了数を区別する。",
+      "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
       "research_complete": false,
       "manuscript_acceptance": "章全体未受入",
       "main_entry": "research/batches/B16/README.md",
@@ -2278,7 +2694,25 @@
         "B13"
       ],
       "next_action": "2026-11-20以前の公表版を固定し、CITES名との241種対応、国別報告提出と実量／許可量、再輸出重複を照合して第28章の採用範囲を決める。",
-      "proposal": null,
+      "proposal": {
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "record_additions": {
+          "sources": 0,
+          "claims": 0,
+          "searches": 0,
+          "unresolved": 0
+        },
+        "next_ids_after_proposal": {
+          "S": "S-B16-027",
+          "C": "C-B16-035",
+          "L": "L-B16-025",
+          "U": "U-B16-012"
+        },
+        "scientific_acceptance": 0
+      },
       "next_ids": {
         "S": "S-B16-027",
         "C": "C-B16-035",
@@ -2290,9 +2724,9 @@
       "chapter_figure_next_ids": {
         "CH28": "F-CH28-05"
       },
-      "next_ids_scope": "開始mainの現行台帳の最大値。提案追加分と採番予約は08-next-actionsを先に照合。",
+      "next_ids_scope": "観測mainの次候補。新規発行時はcurrent_branch_proposalと全現行台帳を再確認。",
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
-      "source_reading_audit": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+      "source_reading_audit": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "workflow_artifacts": {
@@ -2300,7 +2734,7 @@
         "reviews": 5,
         "followups": 0,
         "count_meaning": "開始mainのファイル数。重なる分類があり合算しない。独立研究数やレビュー回数ではない。",
-        "scope": "git ls-treeで開始mainの各batchを列挙。原物保管はarchivesに別記。"
+        "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "record_counts_recountable": {
         "sources": 26,
@@ -2328,7 +2762,7 @@
         "unresolved": 15,
         "figures": 4
       },
-      "record_counts_meaning": "開始mainの登録実体数。資料数・独立研究数・全文読了数を区別する。",
+      "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
       "research_complete": false,
       "manuscript_acceptance": "章全体未受入",
       "main_entry": "research/batches/B17/README.md",
@@ -2377,7 +2811,25 @@
         "B15"
       ],
       "next_action": "241種ごとに公式評価の版・日付・分類概念を対応し、tarzan原票、マラウイ森林の表と本文、移設後の長期効果を別論点として照合する。",
-      "proposal": null,
+      "proposal": {
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "record_additions": {
+          "sources": 0,
+          "claims": 0,
+          "searches": 0,
+          "unresolved": 0
+        },
+        "next_ids_after_proposal": {
+          "S": "S-B17-020",
+          "C": "C-B17-036",
+          "L": "L-B17-023",
+          "U": "U-B17-016"
+        },
+        "scientific_acceptance": 0
+      },
       "next_ids": {
         "S": "S-B17-020",
         "C": "C-B17-036",
@@ -2389,9 +2841,9 @@
       "chapter_figure_next_ids": {
         "CH29": "F-CH29-05"
       },
-      "next_ids_scope": "開始mainの現行台帳の最大値。提案追加分と採番予約は08-next-actionsを先に照合。",
+      "next_ids_scope": "観測mainの次候補。新規発行時はcurrent_branch_proposalと全現行台帳を再確認。",
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
-      "source_reading_audit": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+      "source_reading_audit": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "workflow_artifacts": {
@@ -2399,7 +2851,7 @@
         "reviews": 8,
         "followups": 0,
         "count_meaning": "開始mainのファイル数。重なる分類があり合算しない。独立研究数やレビュー回数ではない。",
-        "scope": "git ls-treeで開始mainの各batchを列挙。原物保管はarchivesに別記。"
+        "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "record_counts_recountable": {
         "sources": 19,
@@ -2428,7 +2880,7 @@
         "unresolved": 14,
         "figures": 4
       },
-      "record_counts_meaning": "開始mainの登録実体数。資料数・独立研究数・全文読了数を区別する。",
+      "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
       "research_complete": false,
       "manuscript_acceptance": "章全体未受入",
       "main_entry": "research/batches/B18/README.md",
@@ -2488,7 +2940,25 @@
         "全分野"
       ],
       "next_action": "2019補足、2021 Fig.2a固有設定、時系列・標準偏差を取得し、装置数・試行数・再利用データを区別して未再現計算を保留する。",
-      "proposal": null,
+      "proposal": {
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "record_additions": {
+          "sources": 1,
+          "claims": 25,
+          "searches": 6,
+          "unresolved": 3
+        },
+        "next_ids_after_proposal": {
+          "S": "S-B18-021",
+          "C": "C-B18-075",
+          "L": "L-B18-056",
+          "U": "U-B18-023"
+        },
+        "scientific_acceptance": 0
+      },
       "next_ids": {
         "S": "S-B18-010",
         "C": "C-B18-036",
@@ -2500,9 +2970,9 @@
       "chapter_figure_next_ids": {
         "CH30": "F-CH30-04"
       },
-      "next_ids_scope": "開始mainの現行台帳の最大値。提案追加分と採番予約は08-next-actionsを先に照合。",
+      "next_ids_scope": "観測mainの次候補。新規発行時はcurrent_branch_proposalと全現行台帳を再確認。",
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
-      "source_reading_audit": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+      "source_reading_audit": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "workflow_artifacts": {
@@ -2510,7 +2980,7 @@
         "reviews": 15,
         "followups": 27,
         "count_meaning": "開始mainのファイル数。重なる分類があり合算しない。独立研究数やレビュー回数ではない。",
-        "scope": "git ls-treeで開始mainの各batchを列挙。原物保管はarchivesに別記。"
+        "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "record_counts_recountable": {
         "sources": 9,
@@ -2565,7 +3035,7 @@
         "unresolved": 8,
         "figures": 0
       },
-      "record_counts_meaning": "開始mainの登録実体数。資料数・独立研究数・全文読了数を区別する。",
+      "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
       "research_complete": false,
       "manuscript_acceptance": "章全体未受入",
       "main_entry": "research/batches/B19/README.md",
@@ -2646,6 +3116,54 @@
           "head": "research/B19-B10-parallel-audit-20261122",
           "head_sha": "0d8335a7d2642f306b54f2803dc12dfe013e86de",
           "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/39"
+        },
+        {
+          "number": 40,
+          "title": "PR37〜39後の再集計・原資料検証と本文20,526字追加",
+          "state": "closed",
+          "merged": true,
+          "merged_at": "2026-11-21T20:36:51Z",
+          "merge_commit_sha": "35fce6f3809cfe145c3b3bcf499f910b0931cfc6",
+          "base": "main",
+          "head": "research/post37-evidence-book-20261122",
+          "head_sha": "01820b2f5fda4c0430ee8b1826df515980b8783c",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/40"
+        },
+        {
+          "number": 41,
+          "title": "復旧監査：未送信原稿の探索、最新mainの再集計、保全基準を保存",
+          "state": "closed",
+          "merged": true,
+          "merged_at": "2026-11-22T06:15:10Z",
+          "merge_commit_sha": "e982b94cdf6e7c57e885ea0ac2a986b13b633cd1",
+          "base": "main",
+          "head": "research/recovery-audit-20261122",
+          "head_sha": "e47035fb6329d29eaa96a4786a649bead48ffdea",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/41"
+        },
+        {
+          "number": 42,
+          "title": "研究復旧：全30章の限定稿と原資料確認を保存（改訂・検証を継続）",
+          "state": "closed",
+          "merged": true,
+          "merged_at": "2026-11-22T06:15:20Z",
+          "merge_commit_sha": "c3388819400f2cb22bf35cb178d74d7930efd376",
+          "base": "research/recovery-audit-20261122",
+          "head": "research/recovery-completion-20261122",
+          "head_sha": "0b5041b20a93fccd294bf7e675cc474d3334700b",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/42"
+        },
+        {
+          "number": 43,
+          "title": "PR42復旧：全30章175,002字をmain向けに保全し、原資料検証を継続",
+          "state": "open",
+          "merged": false,
+          "merged_at": null,
+          "merge_commit_sha": "9bda386c57b07cadd6ef1749ec6f0a7b3686f3d0",
+          "base": "main",
+          "head": "research/restore-pr42-main-20261122",
+          "head_sha": "0e1af3103efe7e27b2075cd9b76ea99187b8beba",
+          "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/43"
         }
       ],
       "start_inputs": [
@@ -2655,7 +3173,25 @@
         "全章・付録"
       ],
       "next_action": "全150問・30章の再集計、PR39出自対応、選択本文と全種索引の統合を行う。各章の初稿固定・別担当AI確認・修正・再確認を経てDraft PRへ保存する。",
-      "proposal": null,
+      "proposal": {
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "record_additions": {
+          "sources": 0,
+          "claims": 0,
+          "searches": 9,
+          "unresolved": 0
+        },
+        "next_ids_after_proposal": {
+          "S": "S-B19-001",
+          "C": "C-B19-001",
+          "L": "L-B19-051",
+          "U": "U-B19-009"
+        },
+        "scientific_acceptance": 0
+      },
       "integration_scope": "他バッチ所有の150問を照合する。初期質問総数へ二重加算しない。",
       "last_merged_submission": {
         "stage": "CH09限定稿の修正後再確認済み",
@@ -2711,16 +3247,16 @@
         "H": "H-B19-001"
       },
       "chapter_figure_next_ids": {},
-      "next_ids_scope": "開始mainの現行台帳の最大値。提案追加分と採番予約は08-next-actionsを先に照合。",
+      "next_ids_scope": "観測mainの次候補。新規発行時はcurrent_branch_proposalと全現行台帳を再確認。",
       "workflow_artifacts": {
         "fixed_drafts": 83,
         "reviews": 54,
         "followups": 148,
         "count_meaning": "開始mainのファイル数。重なる分類があり合算しない。独立研究数やレビュー回数ではない。",
-        "scope": "git ls-treeで開始mainの各batchを列挙。原物保管はarchivesに別記。"
+        "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
-      "source_reading_audit": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+      "source_reading_audit": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "external_proposals": [
@@ -2739,38 +3275,40 @@
       }
     }
   ],
-  "github_observation": "docs/research/audits/2026-11-22/post37-reconciliation/github-observed.json",
+  "github_observation": "docs/research/audits/2026-11-22/pr43-scientific-revision/github-observed.json",
   "main_assessment_counts": {
     "scientifically_accepted_questions": 0,
     "recorded_questions": 150
   },
-  "source_reading_note": "資料789件は登録行数。確認範囲を全行保存したが、原著全文読了数・独立研究数は未確定。補足・同一研究・異版を別に数える。",
+  "source_reading_note": "資料登録と原著読了・独立研究数は別。取得範囲は原台帳と新しいsource-access記録に残す。全書の全文読了数・独立研究数は未確定。",
   "assessment_label_note": "依頼の「根拠を確認できた回答」に対応する13件は、元台帳の限定範囲の根拠確認記録を継承した状態。今回全原著を独立再読した件数ではない。",
-  "previous_management_snapshot": "https://github.com/chameleonjp-lab/chameleon_library/tree/6dcf4125033b68b701e249ffefe08ce70841f27a/docs/research",
-  "main_recount": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json",
+  "previous_management_snapshot": "https://github.com/chameleonjp-lab/chameleon_library/tree/e982b94cdf6e7c57e885ea0ac2a986b13b633cd1/docs/research",
+  "main_recount": "docs/research/audits/2026-11-22/pr43-scientific-revision/main-recount.json",
   "main_record_counts_recountable": {
-    "sources": 789,
-    "claims": 1514,
-    "searches": 761,
-    "unresolved": 396
+    "sources": 796,
+    "claims": 1580,
+    "searches": 802,
+    "unresolved": 408
   },
   "reported_but_not_recountable": {
     "B01_searches": {
       "reported_count": 102,
       "recountable_rows": 0,
       "basis": "research/archives/B01-original/manifest.json",
-      "note": "非公開の元検索台帳の報告値。実ファイル再集計の合計に加算しない。",
       "reported_count_basis": "research/archives/B01-original/original/project-state.json#/counts/search_record_groups",
       "reservation_basis": "research/batches/B01/project-state.json#/next_search_id",
-      "availability_basis": "research/archives/B01-original/manifest.json"
+      "availability_basis": "research/archives/B01-original/manifest.json（検索台帳は非公開）",
+      "note": "非公開の元検索台帳の報告値。実ファイル再集計の合計に加算しない。"
     }
   },
   "independent_study_count": null,
   "full_original_articles_read_to_completion": null,
   "current_branch_proposal": {
-    "branch": "research/post37-evidence-book-20261122",
+    "branch": "research/restore-pr42-main-20261122",
+    "pr_number": 43,
+    "base": "main",
     "merged": false,
-    "recount": "docs/research/audits/2026-11-22/post37-reconciliation/proposal-recount-final-v2.json",
+    "recount": "docs/research/audits/2026-11-22/pr43-scientific-revision/current-recount.json",
     "summary": {
       "question_count": 150,
       "question_status_counts": {
@@ -2781,10 +3319,10 @@
       },
       "scientifically_accepted_questions": 0,
       "record_counts_recountable": {
-        "sources": 796,
-        "claims": 1580,
-        "searches": 802,
-        "unresolved": 408
+        "sources": 804,
+        "claims": 1711,
+        "searches": 860,
+        "unresolved": 417
       },
       "reported_but_not_recountable": {
         "B01_searches": {
@@ -2799,38 +3337,29 @@
       },
       "independent_study_count": null,
       "full_original_articles_read_to_completion": null,
-      "manuscript_characters": 51232,
-      "manuscript_paragraphs": 255,
-      "partially_written_chapters": 11,
+      "manuscript_characters": 200235,
+      "manuscript_paragraphs": 969,
+      "partially_written_chapters": 30,
       "whole_chapters_accepted": 0
     }
   },
   "proposed_manuscript": {
     "chapters_planned": 30,
     "target_characters": 210000,
-    "body_characters": 51232,
-    "paragraphs": 255,
-    "chapters_written": 11,
+    "body_characters": 200235,
+    "paragraphs": 969,
+    "chapters_written": 30,
     "partially_written_chapters": [
-      "CH07",
-      "CH08",
-      "CH09",
-      "CH10",
-      "CH20",
-      "CH21",
-      "CH22",
-      "CH25",
-      "CH26",
-      "CH27",
-      "CH30"
-    ],
-    "unwritten_chapters": [
       "CH01",
       "CH02",
       "CH03",
       "CH04",
       "CH05",
       "CH06",
+      "CH07",
+      "CH08",
+      "CH09",
+      "CH10",
       "CH11",
       "CH12",
       "CH13",
@@ -2840,17 +3369,25 @@
       "CH17",
       "CH18",
       "CH19",
+      "CH20",
+      "CH21",
+      "CH22",
       "CH23",
       "CH24",
+      "CH25",
+      "CH26",
+      "CH27",
       "CH28",
-      "CH29"
+      "CH29",
+      "CH30"
     ],
+    "unwritten_chapters": [],
     "chapters_accepted": 0,
     "complete_chapters_written": 0,
-    "remaining_to_180000": 128768,
-    "remaining_to_210000": 158768,
-    "remaining_to_240000": 188768,
-    "state": "部分稿。章全体の受入・全書の科学的確認は未完。",
+    "remaining_to_180000": 0,
+    "remaining_to_210000": 9765,
+    "remaining_to_240000": 39765,
+    "state": "部分稿。章全体受入と原資料の全体確認は未完。",
     "original_sources_fully_verified": false,
     "whole_book_rechecked": false,
     "chapter_register": "docs/research/chapter-register.json"

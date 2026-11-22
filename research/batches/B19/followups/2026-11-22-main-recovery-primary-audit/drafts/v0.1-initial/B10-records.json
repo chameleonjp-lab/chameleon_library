@@ -1,0 +1,272 @@
+{
+  "schema_version": "1.0",
+  "batch": "B10",
+  "base_commit": "0b5041b20a93fccd294bf7e675cc474d3334700b",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-22",
+  "research_date_timezone": "UTC",
+  "version": "v0.1-initial",
+  "scope": "原資料の指定範囲の再読と追補。既存の原稿・レビュー・ID・未解決票を変更しない。",
+  "new_sources": [],
+  "additional_readings": [
+    {
+      "source_id": "S-B10-021",
+      "access_record_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json",
+      "access_id": "EA-20261122-NADZIKAMBIA2026",
+      "read_scope": "公式原記載の指定箇所。全40頁・全参考文献・付随ファイルの読了ではない。",
+      "limitations": [
+        "博物館標本台帳・標本実物・元計測表・解析コード・正式な訂正有無の網羅探索",
+        "全表の全形質、DNA配列全件、補足FilesS1/S2の実ファイル、全森林図の境界",
+        "PDF/XMLが同じ論文を表すことは独立研究が二つあるという意味ではない。"
+      ]
+    }
+  ],
+  "new_claims": [
+    {
+      "id": "C-B10-110",
+      "q_ids": [
+        "Q20-02",
+        "Q20-03"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "claim": "N.goodallaeのTable6掲載6列から、頭胴長と尾長の平均・標本標準偏差を計算すると、Table3の69.7±9.7mmと81.7±13.5mmを小数第1位で再現する。一方、Table3見出しはN=5（雄1・雌4）である。",
+      "exact_locations": [
+        "p.215 Table3; p.232 Table6; nadzikambia-recalculation.json"
+      ],
+      "importance": "本文の中心",
+      "importance_reason": "原資料の条件、計算対象と本文の到達範囲を対応させるため",
+      "importance_assessor": "main-recovery原資料監査担当AI",
+      "date_checked": "2026-11-22",
+      "nature": "公刊値の再計算",
+      "target_taxa": [
+        {
+          "taxon_id": "T0163",
+          "adopted_name": "Nadzikambia goodallae"
+        }
+      ],
+      "setting": "保存標本の公刊計測値",
+      "sample_size_or_trials": "Table6:6列、各1掲載値。標準偏差の分母n−1。",
+      "evidence_status": "指定した原資料の範囲を直接確認。全研究の再解析ではない。",
+      "limitations": "元測定・実標本数・正式訂正の確定ではない。2形質だけを計算。",
+      "counter_or_narrowing_evidence": "既存の反対・不一致を消さず未解決票へ接続。",
+      "adoption": "初稿候補。別担当の原資料確認待ち。",
+      "recheck": "初稿ハッシュ固定後に別担当が確認する。"
+    },
+    {
+      "id": "C-B10-111",
+      "q_ids": [
+        "Q20-02",
+        "Q20-03"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "claim": "Table6の6列から1列ずつ除いた全6通りの5列部分集合では、掲載値の単純平均を小数第1位へ丸めても、Table3の頭胴長平均69.7mmまたは尾長平均81.7mmは各々再現しない。",
+      "exact_locations": [
+        "p.215 Table3; p.232 Table6; nadzikambia-recalculation.json all_five_column_subsets"
+      ],
+      "importance": "本文の中心",
+      "importance_reason": "原資料の条件、計算対象と本文の到達範囲を対応させるため",
+      "importance_assessor": "main-recovery原資料監査担当AI",
+      "date_checked": "2026-11-22",
+      "nature": "限定した算術検証",
+      "target_taxa": [
+        {
+          "taxon_id": "T0163",
+          "adopted_name": "Nadzikambia goodallae"
+        }
+      ],
+      "setting": "原文・公刊表の確認",
+      "sample_size_or_trials": "6 choose 5 =6部分集合。",
+      "evidence_status": "指定した原資料の範囲を直接確認。全研究の再解析ではない。",
+      "limitations": "未丸め原測定・別個体・重み付け等は未確認。実際の解析が6個体だったという断定やNの訂正にしない。",
+      "counter_or_narrowing_evidence": "既存の反対・不一致を消さず未解決票へ接続。",
+      "adoption": "初稿候補。別担当の原資料確認待ち。",
+      "recheck": "初稿ハッシュ固定後に別担当が確認する。"
+    },
+    {
+      "id": "C-B10-112",
+      "q_ids": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-04"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "claim": "N.goodallaeのNHMUK2025.3273/3274はp.228タイプ一覧で雌/雄、p.232 Table6で雄/雌と逆に記載される。p.230の変異記載は3273を雄とする。公式PDF画像でも差を確認した。",
+      "exact_locations": [
+        "p.228 Paratypes; p.230 Paratype variation; p.232 Table6"
+      ],
+      "importance": "本文の中心",
+      "importance_reason": "原資料の条件、計算対象と本文の到達範囲を対応させるため",
+      "importance_assessor": "main-recovery原資料監査担当AI",
+      "date_checked": "2026-11-22",
+      "nature": "原記載内の不一致の画像確認",
+      "target_taxa": [
+        {
+          "taxon_id": "T0163",
+          "adopted_name": "Nadzikambia goodallae"
+        }
+      ],
+      "setting": "原文・公刊表の確認",
+      "sample_size_or_trials": "問題となる標本番号2件。",
+      "evidence_status": "指定した原資料の範囲を直接確認。全研究の再解析ではない。",
+      "limitations": "どちらが実際の性別かは標本台帳・実物未確認。B01 U028を画像確認へ進めるが閉じない。",
+      "counter_or_narrowing_evidence": "既存の反対・不一致を消さず未解決票へ接続。",
+      "adoption": "初稿候補。別担当の原資料確認待ち。",
+      "recheck": "初稿ハッシュ固定後に別担当が確認する。"
+    },
+    {
+      "id": "C-B10-113",
+      "q_ids": [
+        "Q20-04"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "claim": "N.goodallaeのp.231自然史は非抱卵雌をPEMR24296、抱卵雌をPEMR24395とNHMUK2025.3274、採集月を11月と記す。一方p.228タイプ一覧はPEMR24396を12月の抱卵雌、3274を12月の雄としており、個体・性・月の対応は確定できない。",
+      "exact_locations": [
+        "p.228 Paratypes; pp.230–231 Natural history"
+      ],
+      "importance": "本文の中心",
+      "importance_reason": "原資料の条件、計算対象と本文の到達範囲を対応させるため",
+      "importance_assessor": "main-recovery原資料監査担当AI",
+      "date_checked": "2026-11-22",
+      "nature": "原記載内の不一致",
+      "target_taxa": [
+        {
+          "taxon_id": "T0163",
+          "adopted_name": "Nadzikambia goodallae"
+        }
+      ],
+      "setting": "野外採集と保存標本に関する原記録",
+      "sample_size_or_trials": "Natural history:2 females with8oviductal eggs each; identity/date unresolved。",
+      "evidence_status": "指定した原資料の範囲を直接確認。全研究の再解析ではない。",
+      "limitations": "R24296をR24396へ自動修正しない。自然史の8卵ずつは輸卵管内の卵の記述であり、観察された産卵数・孵化数ではない。",
+      "counter_or_narrowing_evidence": "既存の反対・不一致を消さず未解決票へ接続。",
+      "adoption": "初稿候補。別担当の原資料確認待ち。",
+      "recheck": "初稿ハッシュ固定後に別担当が確認する。"
+    },
+    {
+      "id": "C-B10-114",
+      "q_ids": [
+        "Q20-02",
+        "Q20-03"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "claim": "形態統計のMethodsは山ごとの雄が少ないため雌だけを解析し、頭胴長で大きさを補正した形質を比較したと説明する。Table3の雌雄を含む群別NやMethodsの46をそのまま雌のみの統計分母にはできない。",
+      "exact_locations": [
+        "p.211 Morphology; p.215 Table3"
+      ],
+      "importance": "本文の中心",
+      "importance_reason": "原資料の条件、計算対象と本文の到達範囲を対応させるため",
+      "importance_assessor": "main-recovery原資料監査担当AI",
+      "date_checked": "2026-11-22",
+      "nature": "解析条件の区別",
+      "target_taxa": [],
+      "setting": "原文・公刊表の確認",
+      "sample_size_or_trials": "雄1–3/mountain、Chiperone雄0という著者説明。雌のみのMANOVA/MANCOVA。",
+      "evidence_status": "指定した原資料の範囲を直接確認。全研究の再解析ではない。",
+      "limitations": "解析入力・実行コードを未取得。性の不一致が元解析へ与える影響量は未計算。",
+      "counter_or_narrowing_evidence": "既存の反対・不一致を消さず未解決票へ接続。",
+      "adoption": "初稿候補。別担当の原資料確認待ち。",
+      "recheck": "初稿ハッシュ固定後に別担当が確認する。"
+    },
+    {
+      "id": "C-B10-115",
+      "q_ids": [
+        "Q20-02",
+        "Q20-03"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "claim": "Appendix1の宣言数12・9とTables5–8の標本列7・6・7・5は合計46になる。Table3の群別N11・8・7・5・7・5との宣言差はmlanjensis、baylissi、goodallaeで各1となる。",
+      "exact_locations": [
+        "p.215 Table3; p.225 Table5; p.232 Table6; p.235 Table7; p.241 Table8; p.246 Appendix1"
+      ],
+      "importance": "本文の中心",
+      "importance_reason": "原資料の条件、計算対象と本文の到達範囲を対応させるため",
+      "importance_assessor": "main-recovery原資料監査担当AI",
+      "date_checked": "2026-11-22",
+      "nature": "宣言数・列数の照合",
+      "target_taxa": [],
+      "setting": "原文・公刊表の確認",
+      "sample_size_or_trials": "12+9+7+6+7+5=46; 11+8+7+5+7+5=43。",
+      "evidence_status": "指定した原資料の範囲を直接確認。全研究の再解析ではない。",
+      "limitations": "Appendix1のmlanjensis番号重複を保持。46は宣言と列の合計で、独立実個体数や分析対象数を確定した値ではない。",
+      "counter_or_narrowing_evidence": "既存の反対・不一致を消さず未解決票へ接続。",
+      "adoption": "初稿候補。別担当の原資料確認待ち。",
+      "recheck": "初稿ハッシュ固定後に別担当が確認する。"
+    }
+  ],
+  "new_searches": [],
+  "new_unresolved": [
+    {
+      "id": "U-B10-032",
+      "q_ids": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-04"
+      ],
+      "claim_ids": [
+        "C-B10-110",
+        "C-B10-111",
+        "C-B10-112",
+        "C-B10-113",
+        "C-B10-114",
+        "C-B10-115"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "topic": "N.goodallaeのN5/6、性・標本番号・採集月と解析対象の対応",
+      "type": "原記載内の不一致と元データ未取得",
+      "remaining": "公式PDFの表を画像で確認し6列の2形質平均・標本標準偏差を再現したが、Nの正式な値、性、R24296/R24396、11/12月、雌だけの元解析への対応は不明。",
+      "next": "公開された正式訂正・標本台帳・計測原データ・解析入力を確認する。連絡・未公開データ要求は本作業では実施しない。",
+      "status": "調査中",
+      "importance": "本文の中心",
+      "owner": "B10",
+      "date_updated": "2026-11-22",
+      "provisional_treatment": "競合する記述を両方保持し、推測で一方へ置換しない。",
+      "related_existing_unresolved": [
+        "U-B01-028",
+        "U-B01-041",
+        "U-B09-018",
+        "U-B10-028"
+      ]
+    }
+  ],
+  "issue_updates": [
+    {
+      "issue_id": "U-B10-028",
+      "date": "2026-11-22",
+      "status_after": "宣言数の差と算術を追補・未解決",
+      "progress": "公式PDF再取得。既存の46/43、158.1/158.4の不一致を保持。N.goodallae表の6列で平均・標本標準偏差を再現。宣言数と列の合計46の経路も明示。",
+      "remaining": "実標本・正しいN・性・月・元解析対象は未確定。",
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "new_claim_ids": [
+        "C-B10-110",
+        "C-B10-111",
+        "C-B10-115"
+      ],
+      "closed": false
+    }
+  ],
+  "closed_issue_ids": [],
+  "independent_studies_added": 0,
+  "independent_studies_added_note": "既存の3研究の再読。PDF/XML/補足と再計算は新しい独立研究ではない。",
+  "scientific_completion": false,
+  "numbering_note": "直前に共有した予約範囲に従いB01 C154以降/B10 C110以降を使用。既存IDを再定義しない。",
+  "depends_on_followups": [
+    "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+    "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json"
+  ]
+}

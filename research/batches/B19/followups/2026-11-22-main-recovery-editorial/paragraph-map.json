@@ -1,0 +1,82 @@
+{
+  "paragraphs": [
+    {
+      "paragraph_id": "R3-CH25-P004",
+      "chapter_id": "CH25",
+      "section": "1　書かれていることと、見たこと",
+      "text": "ベロンの記述は、参照する版をそろえて読む必要がある。第22章で確認した1553年の刊本には、舌で虫を捕らえる説明がある。一方、1555年版と表示された抜粋に載る、消化器官があるのに食物が不要なら不合理だという趣旨の文は、今回読んだ1553年版の該当章末尾にはない。1555年の印刷画像は未確認なので、ここでは改訂の時点や理由を決めない。後にブラウンは、ベロンの報告として胃の中の虫にも言及した。しかし、今回確認した1553年の箇所と1555年参照の抜粋だけでは、その解剖の場面までたどれていない。虫を捕らえる記述を確かめたことと、引用された胃の内容物を確かめたことは別である。ベロンが解剖したとも、ブラウンが誤ったとも、まだ決めることはできない。",
+      "text_sha256": "411df4004e71d75fe44385a81dc9d9f3d8079a86f288f0ce4af2a56341ccd729",
+      "body_characters_excluding_whitespace": 323,
+      "replaces_paragraph_id": "P-CH25-004",
+      "question_ids": [
+        "Q25-01",
+        "Q25-02"
+      ],
+      "claim_ids": [
+        "C-B11-045",
+        "C-B11-046",
+        "C-B14-038"
+      ],
+      "source_ids": [
+        "S-B11-008",
+        "S-B11-023",
+        "S-B11-024",
+        "S-B11-025",
+        "S-B14-018",
+        "S-B14-022"
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B14-038",
+          "record_path": "research/batches/B14/followups/2026-11-22-history-book/records.json",
+          "source_ids": [
+            "S-B14-018",
+            "S-B14-022"
+          ],
+          "exact_locations": [
+            {
+              "source_id": "S-B14-022",
+              "location": "chap. XXXIIII, pp.104r–105v（サイト表示）"
+            },
+            {
+              "source_id": "S-B14-018",
+              "location": "III.21, Belonの胃の内容に言及する段落"
+            }
+          ],
+          "limitations": "Browneの帰属が誤りと断定するのでもない。Belonの該当原刊箇所を追加取得する。"
+        },
+        {
+          "claim_id": "C-B11-045",
+          "record_path": "research/batches/B11/followups/2026-11-22-history-chapters/claims.json",
+          "source_ids": [
+            "S-B11-023",
+            "S-B11-025"
+          ],
+          "exact_locations": [
+            "S-B11-025抜粋末尾。",
+            "S-B11-023 f.106v（PDF240）、II.34末尾からII.35への境界。"
+          ],
+          "limitations": "1555年原刊画像が未確認なので、改訂の時点・原因・編集者の加工有無は未確定。二版の原画像を突き合わせた結果とは称さない。"
+        },
+        {
+          "claim_id": "C-B11-046",
+          "record_path": "research/batches/B11/followups/2026-11-22-history-chapters/claims.json",
+          "source_ids": [
+            "S-B11-008",
+            "S-B11-023",
+            "S-B11-024"
+          ],
+          "exact_locations": [
+            "S-B11-008 III.xxi, Belonに言及する段落。",
+            "S-B11-023 II.34 f.106r–v。",
+            "S-B11-024 pp.55–56。"
+          ],
+          "limitations": "Belon全著作に存在しないという結論ではない。原出典の検証は部分的で、Browne自身の観察でもない。"
+        }
+      ],
+      "review_scope": "CH22とCH25で継承した原資料確認範囲をそろえる編集修正。今回の原刊再取得とは数えない。",
+      "scientific_acceptance_completed": false,
+      "whole_chapter_accepted": false
+    }
+  ]
+}

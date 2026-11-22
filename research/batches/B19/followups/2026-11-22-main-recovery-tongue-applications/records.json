@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "batch": "B19",
+  "version": "v0.2-revised",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-22",
+  "scope": "CH10/CH30の本文追補と段落・根拠・正式質問の接続。実体の新規台帳はB05/B18。",
+  "classification": {
+    "species": 241,
+    "genera": 12,
+    "changed": false
+  },
+  "new_sources": [],
+  "new_claims": [],
+  "new_searches": [],
+  "new_unresolved": [],
+  "evidence_followup_inputs": [
+    "research/batches/B05/followups/2026-11-22-main-recovery/records.json",
+    "research/batches/B18/followups/2026-11-22-main-recovery/records.json"
+  ],
+  "scientific_completion": false,
+  "scientific_acceptance": false,
+  "chapter_acceptance": false,
+  "review_stage": "別担当AIの初稿レビュー1指摘を採用。v0.2の固定後に差分再確認待ち。科学的受入・章全体受入は未認定。",
+  "independent_review_input": {
+    "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/reviews/tongue-applications-v0.1-review.json",
+    "sha256": "82aeafbe50d9800d4c23a2191d26506c71d8800368a991558bb3f0ddf1bfa2ff",
+    "recheck_pending": true
+  }
+}
