@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0",
+  "review_id": "B19-recovery-ecology-independent-regions-v1",
+  "reviewer": "recover_audit（地域章担当。対象5章の執筆者ではない）",
+  "review_date": "2026-11-22",
+  "reviewed_version": "v0.1-initial",
+  "reviewed_manifest": "research/batches/B19/followups/2026-11-22-recovery-ecology/drafts/v0.1-initial-manifest.json",
+  "reviewed_manifest_sha256": "ec78a98f3aceef5bfb14c2fdc67a002a9bbc905bd69a370f57409b9f626b90ac",
+  "decision": "限定された根拠範囲では概ね支持。表現3件を修正して再確認する。",
+  "blocking_findings": 0,
+  "major_findings": 0,
+  "minor_findings": 3,
+  "findings": [
+    {
+      "id": "ER-001",
+      "severity": "minor",
+      "paragraph_ids": [
+        "R2-CH11-P029"
+      ],
+      "claim_ids": [
+        "C-B06-002",
+        "C-B06-003",
+        "C-B06-005",
+        "C-B06-006"
+      ],
+      "issue": "「身体の同じ能力を持つ個体が」は、能力が同じ・一定であるという追加の仮定を含む。根拠は場所と日中行動であり、個体の能力を一定と確認した測定ではない。",
+      "requested_change": "「観察された個体が」など、能力一定の含みを除いた表現にする。日光・採食行動の結果は維持できる。",
+      "basis": "当該段落の四主張は生息環境・足場・日光下静止・採食を扱う。能力同一性を検証した主張は含まれない。",
+      "recheck_required": true,
+      "checked_text_sha256": {
+        "R2-CH11-P029": "2cdf1a57c63d3413b964ff575affba31c6860af597229ea5050b0eeb709d30d6"
+      }
+    },
+    {
+      "id": "ER-002",
+      "severity": "minor",
+      "paragraph_ids": [
+        "R2-CH15-P021"
+      ],
+      "claim_ids": [
+        "C-B08-015"
+      ],
+      "issue": "成長値の測定部位を「頭から胴の終わり」とする表現は、開始点と終点が曖昧で、全長や頭長と読み違える余地がある。",
+      "requested_change": "「鼻先から総排泄口までを測る頭胴長」など、尾を含まない部位を一度明示する。数値の変更は不要。",
+      "basis": "life2017.xmlのResults/MethodsはSVLを用い、C-B08-015 limitationsも吻端から総排泄口までとする。",
+      "recheck_required": true,
+      "checked_text_sha256": {
+        "R2-CH15-P021": "ad164719dd4972d0dec08329ae2d331758bba331cd963cfb5b386e6d4ba4e701"
+      }
+    },
+    {
+      "id": "ER-003",
+      "severity": "minor",
+      "paragraph_ids": [
+        "R2-CH11-P017"
+      ],
+      "claim_ids": [
+        "C-B06-009"
+      ],
+      "source_ids": [
+        "S-B06-003"
+      ],
+      "issue": "本文の「合計304個体」は原著の掲載単位を保っているが、取得履歴で明示する「再発見時の数え方は確定できない」という限界が本文に出ないため、重複を除いた独立個体数と読まれる余地がある。",
+      "requested_change": "304を原著が記す捕獲・計測の数として示し、再発見の扱いは未確認であることを短く添える。304を別の真値へ訂正・換算しない。",
+      "basis": "固定source-access.json S-B06-003 inherited_limitations。今回はこの原著を再取得しておらず、未確定を解除できない。",
+      "recheck_required": true,
+      "checked_text_sha256": {
+        "R2-CH11-P017": "0f19db654b428065f5c7b910f20b5693e5e6f26d7e24ff818cfd8cb555c0fe7c"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "topic": "全本文・全比較表・正式質問・保存版",
+      "scope": "CH11–15の150段落を全読解。8比較表と25正式質問を確認。固定manifest、段落SHA256、Unicode空白除外字数、Markdown本文との一致、105C/49Sの実在・出典集合・場所と質問対応を独立に機械照合。",
+      "result": "整合エラー0。本文30,237字。"
+    },
+    {
+      "topic": "Vohimanaの環境・観察条件",
+      "source_ids": [
+        "S-B06-001"
+      ],
+      "original_url": "https://www.herpconbio.org/Volume_21/Issue_1/Marquis_etal_2026.pdf",
+      "scope": "地域章執筆時に独立取得した原著pp.103–105,107,109–113と照合。既存道、夜中心、季節努力補正、種群を単一種へしない扱い。",
+      "result": "CH11/12の制限と整合。本文全頁・原データの再解析ではない。",
+      "web_refs": [
+        "turn335320776view2",
+        "turn556831877view2"
+      ]
+    },
+    {
+      "topic": "寄生の検出と死因、表の不一致",
+      "source_ids": [
+        "S-B07-006"
+      ],
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812308/",
+      "scope": "直接openは確認画面。原著の検索索引からTable1、Resultsの季節傾向と飼育雄2の経過を確認。",
+      "result": "原著Table1のF.labordi2月183対92+99、3月224対114+128、4月164対41+133の差と、6月8試料対57.1%の未解決を維持。本文が率を補正せず、検出から死因を確定しない点を支持。元台帳・全画像は今回未確認。",
+      "web_refs": [
+        "turn808752332search2",
+        "turn959544558search0",
+        "turn684568040view0"
+      ]
+    },
+    {
+      "topic": "振動の単位と機能",
+      "source_ids": [
+        "S-B07-011"
+      ],
+      "original_url": "https://academic.oup.com/icb/article/63/2/498/7208015",
+      "scope": "出版社の索引に表示されたMethodsの成体6/幼体4/別種雌1、実験の別棒/共通棒、Discussionの再生実験の必要性を確認。",
+      "result": "11個体を反復試行や振動数へ混同しない本文を支持。表合算396/本文398、CM1 168/135、異種17/16は既存未解決を継承し、今回真値を確定しない。連続PDF/全補足を読了したとはしない。",
+      "web_refs": [
+        "turn520001135search0",
+        "turn808752332search0",
+        "turn808752332search1",
+        "turn684568040view2"
+      ]
+    },
+    {
+      "topic": "2016性比と初期卵重",
+      "source_ids": [
+        "S-B08-005"
+      ],
+      "original_url": "https://d47239b3-d0bf-4a74-98e0-2d377d9cb721.filesusr.com/ugd/d0a6b6_7f58378a24ca458c893928904f566877.pdf",
+      "scope": "著者取得の公開PDFと抽出文Methods/Results、p.549 Fig.2の画像を独立目視。PDF SHA256 f8a1101f292b65cd9d9637db6d3aab80d738ba9fae8bab19ea5e61cf7c86e4da。",
+      "result": "4腹178卵、81孵化、初期卵重、新旧データの関係の向きの差、2005データ再解析の非独立性を支持。各卵の元データ再解析なし。"
+    },
+    {
+      "topic": "2024査読前版・補足S13",
+      "source_ids": [
+        "S-B08-015"
+      ],
+      "original_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11398420/fullTextXML?format=xml",
+      "scope": "取得済公式XMLのResults Environmental impact/Methods Environment and sex、補足PDFのS13画像を独立確認。XML SHA256 7601f6b4f81f2eca9af31e1ed03b678bf9f9c032a7bcbac8c694c715d6ec2961。",
+      "result": "192投入/190判定、3母体、最初70日28°C、160日時点、外形と遺伝目印の5不一致、解剖時卵重を確認。初期卵重へ置き換えず、全条件で温度作用なしへ一般化しない本文を支持。全補足・元データ全行は未確認。"
+    },
+    {
+      "topic": "2008季節図と死亡の7/4/2",
+      "source_ids": [
+        "S-B08-010"
+      ],
+      "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2449350/",
+      "scope": "原著の検索索引に表示されたMethods四調査期、Discussionの同期間に7追跡中4死亡と、そのうち外傷なし2の記述、PubMed図説明を確認。",
+      "result": "4と2を別死亡群として加算せず、死因を老化へ確定しない本文を支持。元個体データは再解析していない。",
+      "web_refs": [
+        "turn808752332search3",
+        "turn658423186search0",
+        "turn725499099view0",
+        "turn684568040view1"
+      ]
+    },
+    {
+      "topic": "2017成長・飼育生存・別雌16か月",
+      "source_ids": [
+        "S-B08-011"
+      ],
+      "original_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5595997/fullTextXML",
+      "scope": "取得済公式XMLのCapture-mark-recapture、Experimental field enclosures、Fig.2と関連Discussionを独立に抽出・確認。XML SHA256 00abf6b3d177fe6335a56daa4368f85627ac9ccc227344cd8ec2f7cbf3aadf67。",
+      "result": "雄13/雌12の成長、再抱卵3、40飼育群の中央値、逃亡4/卵詰まり死3の打切り、群の雌最大11.5と別雌推定16を区別する本文を支持。全死亡を含む平均寿命とはしない。"
+    }
+  ],
+  "all_paragraphs_read": true,
+  "paragraph_count": 150,
+  "exhibit_count": 8,
+  "formal_questions_checked": 25,
+  "body_characters_excluding_whitespace": 30237,
+  "structural_errors": [],
+  "all_original_sources_reopened": false,
+  "all_important_claims_fresh_primary_rechecked": false,
+  "limitations": [
+    "49資料のすべてを原著で再読したレビューではない。重点原資料以外は既存台帳の主張・条件・限界との照合。",
+    "取得失敗・索引の部分表示・取得済原資料の再読を区別し、本文読了や元データ再解析へ格上げしない。",
+    "未解決票の完全閉鎖0。章の全質問に科学的回答が完了したとはしない。"
+  ],
+  "source_files_modified": false,
+  "initial_snapshot_modified": false,
+  "scientific_acceptance_count": 0,
+  "chapter_acceptance_count": 0,
+  "recheck_required": true
+}

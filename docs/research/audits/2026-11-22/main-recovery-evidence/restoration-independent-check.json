@@ -1,0 +1,164 @@
+{
+  "checked_at_utc": "2026-11-22T15:02:09.290059+00:00",
+  "reviewer": "independent evidence_audit agent",
+  "repository": "chameleonjp-lab/chameleon_library",
+  "base_main": "e982b94cdf6e7c57e885ea0ac2a986b13b633cd1",
+  "source_commit": "0b5041b20a93fccd294bf7e675cc474d3334700b",
+  "source_tree": "8a3394578308c8decf03a04e085eb26f44f787f6",
+  "observed_head": "e982b94cdf6e7c57e885ea0ac2a986b13b633cd1",
+  "observed_origin_main": "e982b94cdf6e7c57e885ea0ac2a986b13b633cd1",
+  "observed_index_tree": "8a3394578308c8decf03a04e085eb26f44f787f6",
+  "index_tree_matches_source": true,
+  "changed_files_independent_count": 193,
+  "changed_files_matching_source": 193,
+  "changed_file_mismatches": [],
+  "changed_file_manifest_sha256": "a784b83702e66a669d2a69f18c6ce390a793e02e4db1ce9eea49d438de25c536",
+  "protected_scope": "All files in BASE under research/** or docs/research/audits/**; compare canonical Git blob hashes with current file bytes.",
+  "protected_files_independent_count": 2272,
+  "protected_unchanged_count": 2272,
+  "protected_changed": [],
+  "protected_manifest_sha256": "289ba7ff261106d84d8ed4ae952e71c1ec395bb8b193277da08fb0fe7f9df555",
+  "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-integrated-book/paragraph-map.json",
+  "paragraph_map_sha256": "283b0f2b9c5476369d23eb390d9beccf014db6952e606bc10f8ec9404c7d205b",
+  "integrated_manuscript_sha256": "319adcc031c8ae4c08d31ab16ce833f8132949340b3c6b1893fe27a393522054",
+  "count_method": "Independently sum non-whitespace Unicode codepoints of every mapped paragraph text; require distinct paragraph IDs, identical text in selected source manuscript and integrated manuscript, and matching stored SHA-256/declared counts. Headings/references/notes outside paragraph text are excluded.",
+  "paragraph_count": 852,
+  "unique_paragraph_ids": 852,
+  "duplicate_paragraph_ids": {},
+  "unique_body_hashes": 852,
+  "duplicate_body_hashes": {},
+  "body_characters": 175002,
+  "per_chapter": {
+    "CH01": {
+      "paragraphs": 31,
+      "body_characters": 5991
+    },
+    "CH02": {
+      "paragraphs": 30,
+      "body_characters": 6115
+    },
+    "CH03": {
+      "paragraphs": 29,
+      "body_characters": 5955
+    },
+    "CH04": {
+      "paragraphs": 30,
+      "body_characters": 6103
+    },
+    "CH05": {
+      "paragraphs": 30,
+      "body_characters": 6007
+    },
+    "CH06": {
+      "paragraphs": 36,
+      "body_characters": 7029
+    },
+    "CH07": {
+      "paragraphs": 15,
+      "body_characters": 3084
+    },
+    "CH08": {
+      "paragraphs": 15,
+      "body_characters": 2812
+    },
+    "CH09": {
+      "paragraphs": 13,
+      "body_characters": 2958
+    },
+    "CH10": {
+      "paragraphs": 13,
+      "body_characters": 2392
+    },
+    "CH11": {
+      "paragraphs": 30,
+      "body_characters": 6190
+    },
+    "CH12": {
+      "paragraphs": 29,
+      "body_characters": 5867
+    },
+    "CH13": {
+      "paragraphs": 30,
+      "body_characters": 6054
+    },
+    "CH14": {
+      "paragraphs": 29,
+      "body_characters": 5808
+    },
+    "CH15": {
+      "paragraphs": 32,
+      "body_characters": 6318
+    },
+    "CH16": {
+      "paragraphs": 22,
+      "body_characters": 6045
+    },
+    "CH17": {
+      "paragraphs": 23,
+      "body_characters": 6358
+    },
+    "CH18": {
+      "paragraphs": 25,
+      "body_characters": 6533
+    },
+    "CH19": {
+      "paragraphs": 24,
+      "body_characters": 6209
+    },
+    "CH20": {
+      "paragraphs": 103,
+      "body_characters": 19714
+    },
+    "CH21": {
+      "paragraphs": 23,
+      "body_characters": 4655
+    },
+    "CH22": {
+      "paragraphs": 24,
+      "body_characters": 5027
+    },
+    "CH23": {
+      "paragraphs": 27,
+      "body_characters": 4864
+    },
+    "CH24": {
+      "paragraphs": 29,
+      "body_characters": 5233
+    },
+    "CH25": {
+      "paragraphs": 28,
+      "body_characters": 5909
+    },
+    "CH26": {
+      "paragraphs": 28,
+      "body_characters": 6318
+    },
+    "CH27": {
+      "paragraphs": 28,
+      "body_characters": 5244
+    },
+    "CH28": {
+      "paragraphs": 31,
+      "body_characters": 5709
+    },
+    "CH29": {
+      "paragraphs": 37,
+      "body_characters": 7036
+    },
+    "CH30": {
+      "paragraphs": 8,
+      "body_characters": 1465
+    }
+  },
+  "paragraph_check_errors": [],
+  "github_observation_read_scope": "Saved observation JSON repository/PR identifiers and status fields read; no new independent remote GitHub request in this subcheck. Git objects verified locally.",
+  "github_observation_sha256": "7570fb25a497d95879e88654cc90c2b708750e092455d26f68499aa4e05834ae",
+  "scientific_quality_accepted": false,
+  "limits": [
+    "Preservation and internal text count only; does not verify all original references, scientific validity, suitability for publication, or completion of chapters.",
+    "Counts describe the restored integrated version; new later manuscripts are outside this restoration check.",
+    "Current untracked audit/research files are excluded from the indexed source-tree comparison.",
+    "No checkout, commit, push, or tracked-source mutation performed."
+  ],
+  "restoration_preservation_pass": true
+}
