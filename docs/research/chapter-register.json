@@ -1,8 +1,9 @@
 {
-  "observed_main": "6dcf4125033b68b701e249ffefe08ce70841f27a",
-  "updated_at_jst": "2026-11-22T05:11:57.920110+09:00",
-  "count_method": "選択した本文だけのUnicodeコードポイント数。全空白・見出し・段落番号・根拠注・編集注・参考文献を除く。旧稿と同文複製は二重加算しない。",
+  "observed_main": "e982b94cdf6e7c57e885ea0ac2a986b13b633cd1",
+  "updated_at_jst": "2026-11-23T00:42:23.603696+09:00",
+  "count_method": "選択した本文だけのUnicode文字から空白を除く。見出し・注・索引・旧稿・統合複製は加算しない。",
   "acceptance_criteria": "docs/research/09-chapter-acceptance.md",
+  "acceptance_assessment": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json",
   "chapters": [
     {
       "chapter_id": "CH01",
@@ -22,8 +23,34 @@
       "current_manuscript_path": null,
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
-      "proposal": null
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH01",
+        "planned_title": "カメレオンという生き物を知る",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 31,
+        "body_characters_excluding_whitespace": 5991,
+        "segments": [
+          {
+            "chapter_id": "CH01",
+            "origin": "recovery-origins-new-draft",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-recovery-origins/CH01.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-origins/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 31,
+            "body_characters_excluding_whitespace": 5991
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 5991,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH02",
@@ -43,8 +70,34 @@
       "current_manuscript_path": null,
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
-      "proposal": null
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH02",
+        "planned_title": "名前と分類を整理する",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 30,
+        "body_characters_excluding_whitespace": 6115,
+        "segments": [
+          {
+            "chapter_id": "CH02",
+            "origin": "recovery-origins-new-draft",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-recovery-origins/CH02.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-origins/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 30,
+            "body_characters_excluding_whitespace": 6115
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 6115,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH03",
@@ -64,8 +117,43 @@
       "current_manuscript_path": null,
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
-      "proposal": null
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH03",
+        "planned_title": "起源と進化を、証拠からたどる",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 39,
+        "body_characters_excluding_whitespace": 8243,
+        "segments": [
+          {
+            "chapter_id": "CH03",
+            "origin": "recovery-origins-new-draft",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-recovery-origins/CH03.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-origins/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 29,
+            "body_characters_excluding_whitespace": 5955
+          },
+          {
+            "chapter_id": "CH03",
+            "origin": "pr43-main-recovery-primary-audit",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH03-additions.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 10,
+            "body_characters_excluding_whitespace": 2288
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 8243,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH04",
@@ -85,8 +173,34 @@
       "current_manuscript_path": null,
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
-      "proposal": null
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH04",
+        "planned_title": "大陸と島へ、どのように広がったか",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 30,
+        "body_characters_excluding_whitespace": 6103,
+        "segments": [
+          {
+            "chapter_id": "CH04",
+            "origin": "recovery-origins-new-draft",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-recovery-origins/CH04.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-origins/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 30,
+            "body_characters_excluding_whitespace": 6103
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 6103,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH05",
@@ -106,8 +220,34 @@
       "current_manuscript_path": null,
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
-      "proposal": null
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH05",
+        "planned_title": "多様な姿はなぜ生まれたのか",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 30,
+        "body_characters_excluding_whitespace": 6007,
+        "segments": [
+          {
+            "chapter_id": "CH05",
+            "origin": "recovery-origins-new-draft",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-recovery-origins/CH05.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-origins/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 30,
+            "body_characters_excluding_whitespace": 6007
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 6007,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH06",
@@ -126,8 +266,34 @@
       "current_manuscript_path": null,
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
-      "proposal": null
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH06",
+        "planned_title": "骨格、手足、尾が支える体",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 36,
+        "body_characters_excluding_whitespace": 7029,
+        "segments": [
+          {
+            "chapter_id": "CH06",
+            "origin": "recovery-origins-new-draft",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-recovery-origins/CH06.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-origins/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 36,
+            "body_characters_excluding_whitespace": 7029
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 7029,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH07",
@@ -155,9 +321,44 @@
       "question_record_count": 5,
       "current_manuscript_path": "research/batches/B19/followups/2026-11-22-manuscript-expansion-color/CH07-manuscript.md",
       "originals_fully_confirmed": false,
-      "written_passages_rechecked": true,
-      "source_version_note": "開始mainにマージ済みの部分稿。既存のAI確認履歴を継承し、今回の原著再読としない。",
-      "proposal": null
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH07",
+        "planned_title": "色はどこから生まれるのか",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 31,
+        "body_characters_excluding_whitespace": 6370,
+        "segments": [
+          {
+            "chapter_id": "CH07",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-manuscript-expansion-color/CH07-manuscript.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-manuscript-expansion-color/CH07-paragraph-map.json",
+            "origin": "merged-through-PR37",
+            "selected": true,
+            "paragraphs": 15,
+            "body_characters_excluding_whitespace": 3084
+          },
+          {
+            "chapter_id": "CH07",
+            "origin": "pr43-main-recovery-color-vision",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/CH07-additions.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 16,
+            "body_characters_excluding_whitespace": 3286
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 3286,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH08",
@@ -185,9 +386,44 @@
       "question_record_count": 5,
       "current_manuscript_path": "research/batches/B19/followups/2026-11-22-manuscript-expansion-color/CH08-manuscript.md",
       "originals_fully_confirmed": false,
-      "written_passages_rechecked": true,
-      "source_version_note": "開始mainにマージ済みの部分稿。既存のAI確認履歴を継承し、今回の原著再読としない。",
-      "proposal": null
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH08",
+        "planned_title": "色を変える場面と、その意味",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 31,
+        "body_characters_excluding_whitespace": 6110,
+        "segments": [
+          {
+            "chapter_id": "CH08",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-manuscript-expansion-color/CH08-manuscript.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-manuscript-expansion-color/CH08-paragraph-map.json",
+            "origin": "merged-through-PR37",
+            "selected": true,
+            "paragraphs": 15,
+            "body_characters_excluding_whitespace": 2812
+          },
+          {
+            "chapter_id": "CH08",
+            "origin": "pr43-main-recovery-color-vision",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/CH08-additions.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 16,
+            "body_characters_excluding_whitespace": 3298
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 3298,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH09",
@@ -215,9 +451,44 @@
       "question_record_count": 5,
       "current_manuscript_path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/CH09-manuscript.md",
       "originals_fully_confirmed": false,
-      "written_passages_rechecked": true,
-      "source_version_note": "開始mainにマージ済みの部分稿。既存のAI確認履歴を継承し、今回の原著再読としない。",
-      "proposal": null
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH09",
+        "planned_title": "眼と感覚がとらえる世界",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 29,
+        "body_characters_excluding_whitespace": 6276,
+        "segments": [
+          {
+            "chapter_id": "CH09",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/CH09-manuscript.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-manuscript-expansion/CH09-paragraph-map.json",
+            "origin": "merged-through-PR37",
+            "selected": true,
+            "paragraphs": 13,
+            "body_characters_excluding_whitespace": 2958
+          },
+          {
+            "chapter_id": "CH09",
+            "origin": "pr43-main-recovery-color-vision",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/CH09-additions.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 16,
+            "body_characters_excluding_whitespace": 3318
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 3318,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH10",
@@ -245,9 +516,44 @@
       "question_record_count": 5,
       "current_manuscript_path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/CH10-manuscript.md",
       "originals_fully_confirmed": false,
-      "written_passages_rechecked": true,
-      "source_version_note": "開始mainにマージ済みの部分稿。既存のAI確認履歴を継承し、今回の原著再読としない。",
-      "proposal": null
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH10",
+        "planned_title": "舌で獲物を捕らえる仕組み",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 36,
+        "body_characters_excluding_whitespace": 7620,
+        "segments": [
+          {
+            "chapter_id": "CH10",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/CH10-manuscript.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-manuscript-expansion/CH10-paragraph-map.json",
+            "origin": "merged-through-PR37",
+            "selected": true,
+            "paragraphs": 13,
+            "body_characters_excluding_whitespace": 2392
+          },
+          {
+            "chapter_id": "CH10",
+            "origin": "pr43-main-recovery-tongue-applications",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/CH10-additions.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 23,
+            "body_characters_excluding_whitespace": 5228
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 5228,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH11",
@@ -266,8 +572,34 @@
       "current_manuscript_path": null,
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
-      "proposal": null
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH11",
+        "planned_title": "森、草地、山地で暮らす",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 30,
+        "body_characters_excluding_whitespace": 6190,
+        "segments": [
+          {
+            "chapter_id": "CH11",
+            "origin": "recovery-ecology-new-draft",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-recovery-ecology/CH11.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-ecology/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 30,
+            "body_characters_excluding_whitespace": 6190
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 6190,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH12",
@@ -286,8 +618,34 @@
       "current_manuscript_path": null,
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
-      "proposal": null
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH12",
+        "planned_title": "食べる、飲む、体を調節する",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 29,
+        "body_characters_excluding_whitespace": 5867,
+        "segments": [
+          {
+            "chapter_id": "CH12",
+            "origin": "recovery-ecology-new-draft",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-recovery-ecology/CH12.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-ecology/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 29,
+            "body_characters_excluding_whitespace": 5867
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 5867,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH13",
@@ -306,8 +664,34 @@
       "current_manuscript_path": null,
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
-      "proposal": null
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH13",
+        "planned_title": "移動し、身を守り、生き延びる",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 30,
+        "body_characters_excluding_whitespace": 6054,
+        "segments": [
+          {
+            "chapter_id": "CH13",
+            "origin": "recovery-ecology-new-draft",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-recovery-ecology/CH13.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-ecology/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 30,
+            "body_characters_excluding_whitespace": 6054
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 6054,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH14",
@@ -327,8 +711,34 @@
       "current_manuscript_path": null,
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
-      "proposal": null
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH14",
+        "planned_title": "他の個体とどう関わるか",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 29,
+        "body_characters_excluding_whitespace": 5808,
+        "segments": [
+          {
+            "chapter_id": "CH14",
+            "origin": "recovery-ecology-new-draft",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-recovery-ecology/CH14.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-ecology/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 29,
+            "body_characters_excluding_whitespace": 5808
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 5808,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH15",
@@ -347,8 +757,34 @@
       "current_manuscript_path": null,
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
-      "proposal": null
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH15",
+        "planned_title": "卵、子ども、繁殖、寿命",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 32,
+        "body_characters_excluding_whitespace": 6318,
+        "segments": [
+          {
+            "chapter_id": "CH15",
+            "origin": "recovery-ecology-new-draft",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-recovery-ecology/CH15.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-ecology/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 32,
+            "body_characters_excluding_whitespace": 6318
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 6318,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH16",
@@ -367,8 +803,34 @@
       "current_manuscript_path": null,
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
-      "proposal": null
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH16",
+        "planned_title": "マダガスカルのカメレオン",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 22,
+        "body_characters_excluding_whitespace": 6045,
+        "segments": [
+          {
+            "chapter_id": "CH16",
+            "origin": "recovery-regions-new-draft",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-recovery-regions/CH16.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-regions/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 22,
+            "body_characters_excluding_whitespace": 6045
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 6045,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH17",
@@ -387,8 +849,34 @@
       "current_manuscript_path": null,
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
-      "proposal": null
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH17",
+        "planned_title": "アフリカ大陸のカメレオン",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 23,
+        "body_characters_excluding_whitespace": 6358,
+        "segments": [
+          {
+            "chapter_id": "CH17",
+            "origin": "recovery-regions-new-draft",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-recovery-regions/CH17.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-regions/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 23,
+            "body_characters_excluding_whitespace": 6358
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 6358,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH18",
@@ -408,8 +896,34 @@
       "current_manuscript_path": null,
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
-      "proposal": null
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH18",
+        "planned_title": "インド洋の島々、地中海、中東、アジア、移入先",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 25,
+        "body_characters_excluding_whitespace": 6533,
+        "segments": [
+          {
+            "chapter_id": "CH18",
+            "origin": "recovery-regions-new-draft",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-recovery-regions/CH18.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-regions/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 25,
+            "body_characters_excluding_whitespace": 6533
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 6533,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH19",
@@ -430,16 +944,42 @@
       "current_manuscript_path": null,
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
-      "proposal": null
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH19",
+        "planned_title": "大きさと暮らし方から比べる",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 24,
+        "body_characters_excluding_whitespace": 6209,
+        "segments": [
+          {
+            "chapter_id": "CH19",
+            "origin": "recovery-regions-new-draft",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-recovery-regions/CH19.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-regions/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 24,
+            "body_characters_excluding_whitespace": 6209
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 6209,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH20",
       "planned_title": "代表種を詳しく読む",
       "written": true,
       "state": "部分稿",
-      "paragraphs": 30,
-      "body_characters_excluding_whitespace": 5768,
+      "paragraphs": 60,
+      "body_characters_excluding_whitespace": 11368,
       "segments": [
         {
           "chapter_id": "CH20",
@@ -447,8 +987,26 @@
           "paragraph_map": "research/batches/B19/followups/2026-11-22-research-to-book/paragraph-map.json",
           "origin": "merged-through-PR37",
           "selected": true,
+          "paragraphs": 28,
+          "body_characters_excluding_whitespace": 5378
+        },
+        {
+          "chapter_id": "CH20",
+          "origin": "post37-B10-species-expansion",
+          "manuscript_path": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-additions.md",
+          "paragraph_map": "research/batches/B10/followups/2026-11-22-species-expansion/paragraph-map.json",
+          "selected": true,
           "paragraphs": 30,
-          "body_characters_excluding_whitespace": 5768
+          "body_characters_excluding_whitespace": 5520
+        },
+        {
+          "chapter_id": "CH20",
+          "origin": "post37-B10-original-table-correction",
+          "manuscript_path": "research/batches/B10/followups/2026-11-22-species-expansion/CH20-replacements.md",
+          "paragraph_map": "research/batches/B10/followups/2026-11-22-species-expansion/replacement-paragraph-map.json",
+          "selected": true,
+          "paragraphs": 2,
+          "body_characters_excluding_whitespace": 470
         }
       ],
       "whole_chapter_accepted": false,
@@ -460,15 +1018,15 @@
       "question_record_count": 5,
       "current_manuscript_path": "research/batches/B19/followups/2026-11-22-research-to-book/CH20-manuscript.md",
       "originals_fully_confirmed": false,
-      "written_passages_rechecked": true,
-      "source_version_note": "開始mainにマージ済みの部分稿。既存のAI確認履歴を継承し、今回の原著再読としない。",
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
       "proposal": {
         "chapter_id": "CH20",
         "planned_title": "代表種を詳しく読む",
         "written": true,
         "state": "部分稿",
-        "paragraphs": 60,
-        "body_characters_excluding_whitespace": 11368,
+        "paragraphs": 114,
+        "body_characters_excluding_whitespace": 22116,
         "segments": [
           {
             "chapter_id": "CH20",
@@ -496,34 +1054,64 @@
             "selected": true,
             "paragraphs": 2,
             "body_characters_excluding_whitespace": 470
+          },
+          {
+            "chapter_id": "CH20",
+            "origin": "recovery-ten-species",
+            "manuscript_path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/CH20-additions.md",
+            "paragraph_map": "research/batches/B10/followups/2026-11-22-recovery-ten-species/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 43,
+            "body_characters_excluding_whitespace": 8346
+          },
+          {
+            "chapter_id": "CH20",
+            "origin": "pr43-main-recovery-primary-audit",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH20-additions.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 11,
+            "body_characters_excluding_whitespace": 2402
           }
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/post37-evidence-book-20261122",
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
         "merged": false,
-        "added_body_characters": 5600,
-        "review_evidence": "docs/research/audits/2026-11-22/post37-reconciliation/reviews/final-integration-recheck.md"
+        "added_body_characters": 10748,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
       }
     },
     {
       "chapter_id": "CH21",
       "planned_title": "古代の観察と、名前の由来",
-      "written": false,
-      "state": "未執筆",
-      "paragraphs": 0,
-      "body_characters_excluding_whitespace": 0,
-      "segments": [],
+      "written": true,
+      "state": "部分稿",
+      "paragraphs": 23,
+      "body_characters_excluding_whitespace": 4655,
+      "segments": [
+        {
+          "chapter_id": "CH21",
+          "origin": "post37-B11-history",
+          "manuscript_path": "research/batches/B11/followups/2026-11-22-history-chapters/CH21.md",
+          "paragraph_map": "research/batches/B11/followups/2026-11-22-history-chapters/paragraph-map.json",
+          "selected": true,
+          "paragraphs": 23,
+          "body_characters_excluding_whitespace": 4655
+        }
+      ],
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_status_counts": {
         "限定的回答": 5
       },
       "question_record_count": 5,
-      "current_manuscript_path": null,
+      "current_manuscript_path": "research/batches/B11/followups/2026-11-22-history-chapters/CH21.md",
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
       "proposal": {
         "chapter_id": "CH21",
         "planned_title": "古代の観察と、名前の由来",
@@ -544,20 +1132,32 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/post37-evidence-book-20261122",
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
         "merged": false,
-        "added_body_characters": 4655,
-        "review_evidence": "docs/research/audits/2026-11-22/post37-reconciliation/reviews/final-integration-recheck.md"
+        "added_body_characters": 0,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
       }
     },
     {
       "chapter_id": "CH22",
       "planned_title": "中世・近世の図像、象徴、解剖",
-      "written": false,
-      "state": "未執筆",
-      "paragraphs": 0,
-      "body_characters_excluding_whitespace": 0,
-      "segments": [],
+      "written": true,
+      "state": "部分稿",
+      "paragraphs": 24,
+      "body_characters_excluding_whitespace": 5027,
+      "segments": [
+        {
+          "chapter_id": "CH22",
+          "origin": "post37-B11-history",
+          "manuscript_path": "research/batches/B11/followups/2026-11-22-history-chapters/CH22.md",
+          "paragraph_map": "research/batches/B11/followups/2026-11-22-history-chapters/paragraph-map.json",
+          "selected": true,
+          "paragraphs": 24,
+          "body_characters_excluding_whitespace": 5027
+        }
+      ],
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_status_counts": {
@@ -565,10 +1165,10 @@
         "限定的回答": 4
       },
       "question_record_count": 5,
-      "current_manuscript_path": null,
+      "current_manuscript_path": "research/batches/B11/followups/2026-11-22-history-chapters/CH22.md",
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
       "proposal": {
         "chapter_id": "CH22",
         "planned_title": "中世・近世の図像、象徴、解剖",
@@ -589,10 +1189,12 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/post37-evidence-book-20261122",
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
         "merged": false,
-        "added_body_characters": 5027,
-        "review_evidence": "docs/research/audits/2026-11-22/post37-reconciliation/reviews/final-integration-recheck.md"
+        "added_body_characters": 0,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
       }
     },
     {
@@ -612,8 +1214,34 @@
       "current_manuscript_path": null,
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
-      "proposal": null
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH23",
+        "planned_title": "地域ごとの物語、信仰、暮らし",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 27,
+        "body_characters_excluding_whitespace": 4864,
+        "segments": [
+          {
+            "chapter_id": "CH23",
+            "origin": "recovery-culture-policy-new-draft",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-recovery-culture-policy/CH23.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-culture-policy/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 27,
+            "body_characters_excluding_whitespace": 4864
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 4864,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH24",
@@ -633,8 +1261,34 @@
       "current_manuscript_path": null,
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
-      "proposal": null
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH24",
+        "planned_title": "日本への受容と現代の表現",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 29,
+        "body_characters_excluding_whitespace": 5233,
+        "segments": [
+          {
+            "chapter_id": "CH24",
+            "origin": "recovery-culture-policy-new-draft",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-recovery-culture-policy/CH24.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-culture-policy/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 29,
+            "body_characters_excluding_whitespace": 5233
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 5233,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH25",
@@ -663,9 +1317,44 @@
       "question_record_count": 5,
       "current_manuscript_path": "research/batches/B19/followups/2026-11-22-research-to-book/CH25-manuscript.md",
       "originals_fully_confirmed": false,
-      "written_passages_rechecked": true,
-      "source_version_note": "開始mainにマージ済みの部分稿。既存のAI確認履歴を継承し、今回の原著再読としない。",
-      "proposal": null
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH25",
+        "planned_title": "カメレオン研究と、知識の訂正",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 28,
+        "body_characters_excluding_whitespace": 6005,
+        "segments": [
+          {
+            "chapter_id": "CH25",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-research-to-book/CH25-manuscript.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-research-to-book/paragraph-map.json",
+            "origin": "merged-through-PR37",
+            "selected": true,
+            "paragraphs": 27,
+            "body_characters_excluding_whitespace": 5682
+          },
+          {
+            "chapter_id": "CH25",
+            "origin": "pr43-main-recovery-editorial",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-main-recovery-editorial/CH25-replacement.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-main-recovery-editorial/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 1,
+            "body_characters_excluding_whitespace": 323
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 96,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH26",
@@ -694,18 +1383,54 @@
       "question_record_count": 5,
       "current_manuscript_path": "research/batches/B19/followups/2026-11-22-research-to-book/CH26-manuscript.md",
       "originals_fully_confirmed": false,
-      "written_passages_rechecked": true,
-      "source_version_note": "開始mainにマージ済みの部分稿。既存のAI確認履歴を継承し、今回の原著再読としない。",
-      "proposal": null
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH26",
+        "planned_title": "観察する、記録する、研究する",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 28,
+        "body_characters_excluding_whitespace": 6318,
+        "segments": [
+          {
+            "chapter_id": "CH26",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-research-to-book/CH26-manuscript.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-research-to-book/paragraph-map.json",
+            "origin": "merged-through-PR37",
+            "selected": true,
+            "paragraphs": 28,
+            "body_characters_excluding_whitespace": 6318
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 0,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH27",
       "planned_title": "飼育の歴史と、動物の福祉",
-      "written": false,
-      "state": "未執筆",
-      "paragraphs": 0,
-      "body_characters_excluding_whitespace": 0,
-      "segments": [],
+      "written": true,
+      "state": "部分稿",
+      "paragraphs": 28,
+      "body_characters_excluding_whitespace": 5244,
+      "segments": [
+        {
+          "chapter_id": "CH27",
+          "origin": "post37-B15-husbandry",
+          "manuscript_path": "research/batches/B15/followups/2026-11-22-husbandry-ch27/CH27-manuscript.md",
+          "paragraph_map": "research/batches/B15/followups/2026-11-22-husbandry-ch27/paragraph-map.json",
+          "selected": true,
+          "paragraphs": 28,
+          "body_characters_excluding_whitespace": 5244
+        }
+      ],
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_status_counts": {
@@ -713,10 +1438,10 @@
         "限定的回答": 4
       },
       "question_record_count": 5,
-      "current_manuscript_path": null,
+      "current_manuscript_path": "research/batches/B15/followups/2026-11-22-husbandry-ch27/CH27-manuscript.md",
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
       "proposal": {
         "chapter_id": "CH27",
         "planned_title": "飼育の歴史と、動物の福祉",
@@ -737,10 +1462,12 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/post37-evidence-book-20261122",
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
         "merged": false,
-        "added_body_characters": 5244,
-        "review_evidence": "docs/research/audits/2026-11-22/post37-reconciliation/reviews/final-integration-recheck.md"
+        "added_body_characters": 0,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
       }
     },
     {
@@ -760,8 +1487,34 @@
       "current_manuscript_path": null,
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
-      "proposal": null
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH28",
+        "planned_title": "取引と制度を、記録から読む",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 31,
+        "body_characters_excluding_whitespace": 5709,
+        "segments": [
+          {
+            "chapter_id": "CH28",
+            "origin": "recovery-culture-policy-new-draft",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-recovery-culture-policy/CH28.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-culture-policy/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 31,
+            "body_characters_excluding_whitespace": 5709
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 5709,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH29",
@@ -780,8 +1533,34 @@
       "current_manuscript_path": null,
       "originals_fully_confirmed": false,
       "written_passages_rechecked": false,
-      "source_version_note": "開始mainでは本文未執筆。",
-      "proposal": null
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH29",
+        "planned_title": "生息地とカメレオンを守る",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 37,
+        "body_characters_excluding_whitespace": 7036,
+        "segments": [
+          {
+            "chapter_id": "CH29",
+            "origin": "recovery-culture-policy-new-draft",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-recovery-culture-policy/CH29.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-culture-policy/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 37,
+            "body_characters_excluding_whitespace": 7036
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 7036,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     },
     {
       "chapter_id": "CH30",
@@ -810,62 +1589,47 @@
       "question_record_count": 5,
       "current_manuscript_path": "research/batches/B19/followups/2026-11-22-research-to-book/CH30-manuscript.md",
       "originals_fully_confirmed": false,
-      "written_passages_rechecked": true,
-      "source_version_note": "開始mainにマージ済みの部分稿。既存のAI確認履歴を継承し、今回の原著再読としない。",
-      "proposal": null
+      "written_passages_rechecked": false,
+      "source_version_note": "観測mainの本文。復旧PR・未マージ追補をmainへ混ぜない。",
+      "proposal": {
+        "chapter_id": "CH30",
+        "planned_title": "わかったこと、残った謎、広がる着想",
+        "written": true,
+        "state": "部分稿",
+        "paragraphs": 33,
+        "body_characters_excluding_whitespace": 6782,
+        "segments": [
+          {
+            "chapter_id": "CH30",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-research-to-book/CH30-manuscript.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-research-to-book/paragraph-map.json",
+            "origin": "merged-through-PR37",
+            "selected": true,
+            "paragraphs": 8,
+            "body_characters_excluding_whitespace": 1465
+          },
+          {
+            "chapter_id": "CH30",
+            "origin": "pr43-main-recovery-tongue-applications",
+            "manuscript_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/CH30-additions.md",
+            "paragraph_map": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 25,
+            "body_characters_excluding_whitespace": 5317
+          }
+        ],
+        "whole_chapter_accepted": false,
+        "complete_chapter_written": false,
+        "branch": "research/restore-pr42-main-20261122",
+        "pr_number": 43,
+        "base": "main",
+        "merged": false,
+        "added_body_characters": 5317,
+        "review_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json"
+      }
     }
   ],
   "main_summary": {
-    "chapters_planned": 30,
-    "target_characters": 210000,
-    "body_characters": 30706,
-    "paragraphs": 150,
-    "chapters_written": 8,
-    "partially_written_chapters": [
-      "CH07",
-      "CH08",
-      "CH09",
-      "CH10",
-      "CH20",
-      "CH25",
-      "CH26",
-      "CH30"
-    ],
-    "unwritten_chapters": [
-      "CH01",
-      "CH02",
-      "CH03",
-      "CH04",
-      "CH05",
-      "CH06",
-      "CH11",
-      "CH12",
-      "CH13",
-      "CH14",
-      "CH15",
-      "CH16",
-      "CH17",
-      "CH18",
-      "CH19",
-      "CH21",
-      "CH22",
-      "CH23",
-      "CH24",
-      "CH27",
-      "CH28",
-      "CH29"
-    ],
-    "chapters_accepted": 0,
-    "complete_chapters_written": 0,
-    "remaining_to_180000": 149294,
-    "remaining_to_210000": 179294,
-    "remaining_to_240000": 209294,
-    "state": "部分稿。章全体の受入・全書の科学的確認は未完。",
-    "original_sources_fully_verified": false,
-    "whole_book_rechecked": false,
-    "chapter_register": "docs/research/chapter-register.json"
-  },
-  "current_branch_summary": {
     "chapters_planned": 30,
     "target_characters": 210000,
     "body_characters": 51232,
@@ -910,7 +1674,56 @@
     "remaining_to_180000": 128768,
     "remaining_to_210000": 158768,
     "remaining_to_240000": 188768,
-    "state": "部分稿。章全体の受入・全書の科学的確認は未完。",
+    "state": "部分稿。章全体受入と原資料の全体確認は未完。",
+    "original_sources_fully_verified": false,
+    "whole_book_rechecked": false,
+    "chapter_register": "docs/research/chapter-register.json"
+  },
+  "current_branch_summary": {
+    "chapters_planned": 30,
+    "target_characters": 210000,
+    "body_characters": 200235,
+    "paragraphs": 969,
+    "chapters_written": 30,
+    "partially_written_chapters": [
+      "CH01",
+      "CH02",
+      "CH03",
+      "CH04",
+      "CH05",
+      "CH06",
+      "CH07",
+      "CH08",
+      "CH09",
+      "CH10",
+      "CH11",
+      "CH12",
+      "CH13",
+      "CH14",
+      "CH15",
+      "CH16",
+      "CH17",
+      "CH18",
+      "CH19",
+      "CH20",
+      "CH21",
+      "CH22",
+      "CH23",
+      "CH24",
+      "CH25",
+      "CH26",
+      "CH27",
+      "CH28",
+      "CH29",
+      "CH30"
+    ],
+    "unwritten_chapters": [],
+    "chapters_accepted": 0,
+    "complete_chapters_written": 0,
+    "remaining_to_180000": 0,
+    "remaining_to_210000": 9765,
+    "remaining_to_240000": 39765,
+    "state": "部分稿。章全体受入と原資料の全体確認は未完。",
     "original_sources_fully_verified": false,
     "whole_book_rechecked": false,
     "chapter_register": "docs/research/chapter-register.json"

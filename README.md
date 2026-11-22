@@ -1,25 +1,23 @@
 # カメレオンライブラリー
 
-カメレオンの進化、身体、生態、種類、歴史、文化、人との関係を、根拠までたどれる日本語の本にまとめる調査プロジェクトです。正規リポジトリは [chameleonjp-lab/chameleon_library](https://github.com/chameleonjp-lab/chameleon_library) です。
+カメレオンの進化、身体、生態、種類、歴史、文化、人との関係を、根拠までたどれる日本語の本にまとめる調査プロジェクトです。
 
-2026年11月22日の開始mainは `6dcf4125033b68b701e249ffefe08ce70841f27a`。PR #37・#38・#39はマージ済みで、開始時の未マージPRは0件でした。150問を元台帳から数えると、回答あり13問、限定的回答101問、調査中33問、確認待ち3問、未着手0問、調べても不明0問です。科学的受入は0問です。
+観測mainは `e982b94cdf6e7c57e885ea0ac2a986b13b633cd1`。PR #40・#41はmainへマージ済みです。PR #42は作業ブランチへマージされたため、今回のmainには未反映でした。[Draft PR #43](https://github.com/chameleonjp-lab/chameleon_library/pull/43)で復旧・追加研究をmain向けに提出しています。依頼者のマージ前です。
 
-6部30章・150問・本文約21万字（目安18万〜24万字）。情報締切2026年11月20日、241種・12属・T0001〜T0241を保持します。状態記録があることと、調査や原稿が完成したことを分けます。
+この提案の本文は **200,235字・969段落、全30章の部分稿** です。未執筆の章は0ですが、章全体受入は0章です。観測mainの51,232字・255段落と、復旧元PR #42の175,002字・852段落を区別します。統合稿・旧稿・固定版は二重に加算していません。
+
+正式質問150問は、回答あり13、限定的回答101、調査中33、確認待ち3です。科学的受入0問を維持します。回答の状態が存在することを、質問全域の原著確認や章の完成と同じ意味にしません。
+
+6部30章・150問、本文約21万字（目安18万〜24万字）、情報締切2026年11月20日、固定241種・12属・T0001〜T0241を維持します。
 
 ## 読む入口
 
 | 内容 | 資料 |
 |---|---|
-| 現在の進捗 | [全20単位](docs/research/07-progress.md)・[150問](docs/research/question-register.json) |
-| 本文と章の状態 | [30章台帳](docs/research/chapter-register.json)・[原稿の入口](research/batches/B19/followups/2026-11-22-integrated-book/README.md) |
-| 今回の確認 | [開始時の再集計と訂正](docs/research/audits/2026-11-22/post37-reconciliation/report.md) |
-| 出典番号の衝突 | [B10の出自対応](docs/research/audits/2026-11-22/post37-reconciliation/source-origins.md) |
-| 再開と受入基準 | [引継ぎ](docs/research/08-next-actions.md)・[章の受入基準](docs/research/09-chapter-acceptance.md) |
+| 通読する本文と巻末資料 | [全30章の統合稿](research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/README.md) |
+| 復旧193ファイルの保全証拠 | [PR42復旧監査](docs/research/audits/2026-11-22/pr42-main-restoration/README.md) |
+| 全20調査単位・150問 | [進捗](docs/research/07-progress.md)・[質問台帳](docs/research/question-register.json) |
+| 各章の字数と受入 | [30章台帳](docs/research/chapter-register.json)・[今回の受入点検](docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.md) |
+| 原資料と残る作業 | [今回の報告](docs/research/audits/2026-11-22/pr43-scientific-revision/report.md)・[引継ぎ](docs/research/08-next-actions.md) |
 
-## 書籍原稿
-
-開始mainの本文は8章の部分稿、30,706字・150段落です。未執筆22章、章全体の受入0章です。見出し・空白・根拠注・参考文献を除き、同文複製や旧稿を二重に加算していません。
-
-本ブランチの追加後は11章の部分稿、51,232字・255段落です。今回の純増は20,526字です。未執筆19章、章全体の受入0章。追加は未マージの提案として、開始mainと分けています。
-
-固定初稿・旧レビュー・過去の判断は保持します。資料登録数、全文読了数、独立研究数、科学的受入、章受入、マージを別々に記録します。マージは依頼者が行います。
+固定稿、原資料台帳、番号、旧レビュー、過去監査は保持します。別チャットの180,699字の未送信原稿を回収した証拠はなく、今回の原稿をその回収成果とは扱いません。AIによる確認は人間の学術査読ではありません。

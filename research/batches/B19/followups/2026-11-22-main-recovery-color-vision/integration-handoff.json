@@ -1,0 +1,120 @@
+{
+  "handoff_at_utc": "2026-11-22T15:41:08.148076+00:00",
+  "author": "/root/color_vision",
+  "recipient": "/root",
+  "scope": "CH07–09の科学追補、および他担当CH10/CH30への別AIレビューと再確認",
+  "edition_cutoff": "2026-11-20",
+  "classification": {
+    "species": 241,
+    "genera": 12
+  },
+  "authoring_complete": true,
+  "initial_draft_frozen": true,
+  "independent_AI_review_done": true,
+  "reviewer_findings_implemented": true,
+  "independent_AI_recheck_done": true,
+  "human_scholarly_peer_review": false,
+  "scientific_acceptance": false,
+  "chapter_acceptance": false,
+  "selection_and_acceptance_owner": "/root",
+  "selected_candidate_manifest": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-manifest.json",
+  "selected_candidate_manifest_sha256": "c026e1022677a8f3ddc6649f7c62a4fc09fdb419f57d447ed48dee7de2bf35c5",
+  "current_and_frozen_hashes_match": true,
+  "review_stage_note": "固定原稿内の再確認待ち表示は固定時点の記録。最新の差分再確認は下記別記録で追う。固定版を後から書き換えない。",
+  "recheck": {
+    "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.2-recheck.json",
+    "sha256": "b7e3f1e4c4767fb58047c8f68f7871a7b4e1407f515265320ff1ea9de55379d5",
+    "verdict": "identified_revisions_verified_with_limits",
+    "unresolved_review_findings": []
+  },
+  "body_characters_by_chapter": {
+    "CH07": 3286,
+    "CH08": 3298,
+    "CH09": 3318
+  },
+  "total_body_characters": 9902,
+  "paragraph_count": 48,
+  "formal_question_count": 15,
+  "question_states": "15問とも限定的回答のまま。未取得・設計上の限界を別欄に記す。",
+  "candidate_files": [
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/CH07-additions.md",
+      "sha256": "b6dec9082abd79a6ae6b0d14695894023b54aff2f7218700e86927bdcc34da67"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/CH08-additions.md",
+      "sha256": "d37301b8f0865ec0a781e652093540aa00f6fd59289902452677801c645a3822"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/CH09-additions.md",
+      "sha256": "4cb38c3d926fe68451c83e414bbade63f071fdd0afce74a24dba4cd6af482fe0"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/paragraph-map.json",
+      "sha256": "4b0cac77869f62fdede4fbb982740fbac5169f30e369546b69389f94d242c8dc"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/question-map.json",
+      "sha256": "3301abc342c0b164ce12e4073385802a37a22f137159ec85b665f86e62813119"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json",
+      "sha256": "06792b0308b0722b8b86de3284b03b3ed969d52238dfc2841370dc171165bffe"
+    },
+    {
+      "path": "research/batches/B03/followups/2026-11-22-main-recovery/records.json",
+      "sha256": "5669819ef6c2cf91e36e01bf20e55a4fae8036ad1ca3b4c454f27c32edd1c764"
+    },
+    {
+      "path": "research/batches/B04/followups/2026-11-22-main-recovery/records.json",
+      "sha256": "286101182b1cd9e3e6d8c32104b63e70f73b0944594a180594a74005b7ed271c"
+    }
+  ],
+  "new_record_ids": {
+    "sources": [
+      "S-B03-031",
+      "S-B03-032",
+      "S-B03-033"
+    ],
+    "claims": [
+      "C-B03-073..C-B03-104",
+      "C-B04-052..C-B04-067"
+    ],
+    "searches": [
+      "L-B03-126..L-B03-133",
+      "L-B04-062..L-B04-067"
+    ],
+    "new_B19_scientific_ids": [],
+    "independent_original_studies_added": 2,
+    "same_study_data_record": "S-B03-032はS-B03-013と同じ研究のDryad原表。独立追試に数えない。"
+  },
+  "resolved_subquestion": {
+    "issue": "U-B03-019",
+    "answer": "Ligon2018図4bの掲載単回帰を再現する列は頭部AH。縞AAでは再現しない。原著の二表記、著者意図、全補足モデルの未解決は保持。",
+    "whole_issue_closed": false,
+    "author_code": "recalculate_ligon.py",
+    "data": "evidence/ligon-regression-inputs.json",
+    "independent_checks": "rootの原図/原xlsx/別実装と、tongue_applicationsの原xlsx別コードの両方で整合。"
+  },
+  "continued_limits": [
+    "Bowmaker/Ott/Okelo/Walton/Weverは今回原著要旨まで。未取得を研究不存在に変えない。",
+    "Denny二報とBarendsの本文/原表は今回の再取得範囲に制約。既存の取得履歴を上書きしない。",
+    "全種へ色診断や分子制御・行動的な感覚能力を一般化しない。全質問の状態は自動的に昇格しない。"
+  ],
+  "raw_sources_excluded": "原PDF・原図・原xlsx・全文抽出はrepo外 color-vision-source-cache。提出物は必要数値の抽出、出自、計算と原稿。",
+  "cross_review_deliverables": [
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/reviews/tongue-applications-v0.1-review.json",
+      "sha256": "82aeafbe50d9800d4c23a2191d26506c71d8800368a991558bb3f0ddf1bfa2ff"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/reviews/tongue-applications-v0.2-recheck.json",
+      "sha256": "de40229518a978d431d905fb1fc01c52efeab5e4175df36e619614f38146bfc0"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/reviews/tongue-applications-independent-checks.json",
+      "sha256": "70e492e299e01e0bdc2efe1e303e4a948f70018ffe8fc50c76e8ccdca020d517"
+    }
+  ],
+  "last_structure_check_note": "author-check.jsonに担当範囲errors0と当時の全体errors3を分離して記録。3件はroot管理中のREADME/研究計画の許可版ハッシュ差。最終全体判定はrootが行う。"
+}

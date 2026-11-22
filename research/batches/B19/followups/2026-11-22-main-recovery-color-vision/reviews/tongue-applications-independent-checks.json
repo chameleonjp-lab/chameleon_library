@@ -1,0 +1,694 @@
+{
+  "reviewer": "/root/color_vision",
+  "author": "/root/tongue_applications",
+  "independent_of_author_code": true,
+  "scope": "凍結初稿の照合と原著の選択した数値を別コードで検算。全データ・全モデルの再解析ではない。",
+  "scientific_acceptance": false,
+  "chapter_acceptance": false,
+  "target_manifest": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/initial-manifest.json",
+  "target_manifest_sha256": "f8da472379545ad43d99c99a24a99e923340cb6b1d0c1845ca3c8944a7b5b424",
+  "frozen_files": [
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.1-initial/.gitignore",
+      "sha256": "1a9ba1479331c1ee35add00917198fb47e2c75de2e39eae2c6ed9963f4eca2cd",
+      "matches_manifest": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.1-initial/CH10-additions.md",
+      "sha256": "218d0f4802f3795e2aaeba9942028f1ab5acac6e6b0a9ca5d2744423b7fc77f1",
+      "matches_manifest": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.1-initial/CH30-additions.md",
+      "sha256": "a2e9ebe213e61e5cb3365825d6a4cad4f2e79b30713b3bed9a41eae134aa5066",
+      "matches_manifest": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.1-initial/README.md",
+      "sha256": "c3f2224e1b7e5977669d73120b87b01b7247483fdf9e251be00f3e52fda314b7",
+      "matches_manifest": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.1-initial/calculations.json",
+      "sha256": "f01ef92989d2a9435640ce5de3081bf5ef828e38a06299a010a567c182aa7005",
+      "matches_manifest": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.1-initial/complete_initial_records.py",
+      "sha256": "f9b06c65d8abc967920746664a8d71ac0fa66973078412e34ccea465bac44dd8",
+      "matches_manifest": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.1-initial/compose_initial.py",
+      "sha256": "3dd9cdc5a76a244266f3661143db3f55c1182303a5b69c794ef82dec0cbba441",
+      "matches_manifest": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.1-initial/paragraph-map.json",
+      "sha256": "c344e5f82d1e279b4e19dc1a836f2ef5716a81372399469075dbbfeee9d24a02",
+      "matches_manifest": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.1-initial/question-coverage.json",
+      "sha256": "4644a789d8b738a0b9de17a8b030850032729cdb52a883eededff1908a77d533",
+      "matches_manifest": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.1-initial/recalculate.py",
+      "sha256": "456ec5baa92d6e6489c65f018ff2b96b3828c184ddef2b1be7e81ca38e4b15b5",
+      "matches_manifest": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.1-initial/records.json",
+      "sha256": "a3380081fe55ba1b4ec07b50369724aaf499dffdac38e8b290e7c6684a680520",
+      "matches_manifest": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.1-initial/report.md",
+      "sha256": "4c4f64f544038d4ac882a7fb4ef116d4a312915ccea611ae7942a302ce8bc3d4",
+      "matches_manifest": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.1-initial/self-check-initial.json",
+      "sha256": "8e04ad441f3e6bc9f1a9704c2f1d3393569729730fc4363daf8fb8d33c5adf2b",
+      "matches_manifest": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.1-initial/source-access.json",
+      "sha256": "b5f9e9050b9c7f06943c9af6189bf838b547f59524a58ff8a27cf015d9d1e3ed",
+      "matches_manifest": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.1-initial/B05-records.json",
+      "sha256": "54964e25d3a2beea6c83b82efab7fa04eae7f68202d279cee67a55b5a51747f6",
+      "matches_manifest": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.1-initial/B18-records.json",
+      "sha256": "7de0c8606e1332608b61f998fb21ebf63a942ab7c987620cff4934165d34be3e",
+      "matches_manifest": true
+    }
+  ],
+  "paragraph_count": 48,
+  "all_paragraphs_verbatim": true,
+  "body_characters_excluding_whitespace": {
+    "CH10": 5188,
+    "CH30": 5317
+  },
+  "raw_source_files": [
+    {
+      "path": "/workspace/scratch/357785cfe153/tongue-applications-source-work/degroot2004.pdf",
+      "sha256": "172737a20236e5418a5904a6efd061c5e0fb8a48a3cd9bfda75c0e9f0adebe10",
+      "bytes": 614698,
+      "redistributed": false
+    },
+    {
+      "path": "/workspace/scratch/357785cfe153/tongue-applications-source-work/anderson2016.pdf",
+      "sha256": "d31be953194153f645e2ac2ea60cd4fbe0b24b0bca3dc0c31a1bd8761adeed3f",
+      "bytes": 9823083,
+      "redistributed": false
+    },
+    {
+      "path": "/workspace/scratch/357785cfe153/tongue-applications-source-work/anderson2016-supp.pdf",
+      "sha256": "ad4b8b0fd6a0cf377c8578e49ecb29e7dc00b3068a4181ccb5c9596fe52a8efe",
+      "bytes": 278002,
+      "redistributed": false
+    },
+    {
+      "path": "/workspace/scratch/357785cfe153/tongue-applications-source-work/brau2016.pdf",
+      "sha256": "b3dca0186bce0263f1680189f80ba0b93f85c7bb31f9f2bae818935e35269eae",
+      "bytes": 878640,
+      "redistributed": false
+    },
+    {
+      "path": "/workspace/scratch/357785cfe153/tongue-applications-source-work/brau2016-supp.pdf",
+      "sha256": "4782daaa06cde748acbe5a51bfe4c71539a7bb400529ce4af842725857369f99",
+      "bytes": 1475832,
+      "redistributed": false
+    },
+    {
+      "path": "/workspace/scratch/357785cfe153/tongue-applications-source-work/herrel2000.pdf",
+      "sha256": "2ed6213948b2c5bc790d2c36218badd696eb74d7eb7264045af7294d24361a25",
+      "bytes": 227690,
+      "redistributed": false
+    },
+    {
+      "path": "/workspace/scratch/357785cfe153/tongue-applications-source-work/herrel2001.pdf",
+      "sha256": "e0ca1ab318e39e1643200e1ad8a975c831e4202d50b18193118c87c2887a9551",
+      "bytes": 231813,
+      "redistributed": false
+    },
+    {
+      "path": "/workspace/scratch/357785cfe153/tongue-applications-source-work/so1992.pdf",
+      "sha256": "883eff5fdc38e5540855da7f7a63b0782f73584f1623eabdf9c6589ffb03ea45",
+      "bytes": 1366650,
+      "redistributed": false
+    },
+    {
+      "path": "/workspace/scratch/357785cfe153/tongue-applications-source-work/suction2013.pdf",
+      "sha256": "42b6f5b4f33c30f63bfa486e963e1ab2a71077bd81dcb2df891bc550f457cd09",
+      "bytes": 522026,
+      "redistributed": false
+    },
+    {
+      "path": "/workspace/scratch/357785cfe153/tongue-applications-source-work/chou2015.pdf",
+      "sha256": "7e20b113926d4b4bb8e131d9b4d5eb366ad34bfee8ecf293a3d052410d01f642",
+      "bytes": 1924821,
+      "redistributed": false
+    },
+    {
+      "path": "/workspace/scratch/357785cfe153/tongue-applications-source-work/chou2015-supp.pdf",
+      "sha256": "3822889bfd8f20dc3b41a3a09fb30533bee93a1830f556254dd847186951a05b",
+      "bytes": 457031,
+      "redistributed": false
+    },
+    {
+      "path": "/workspace/scratch/357785cfe153/tongue-applications-source-work/dong2019.pdf",
+      "sha256": "0b50bf865a65026b55621558495fe5de38eb6a4994edb2de72aa0888c02a1806",
+      "bytes": 7226439,
+      "redistributed": false
+    },
+    {
+      "path": "/workspace/scratch/357785cfe153/tongue-applications-source-work/kim2021.xml",
+      "sha256": "a9d00bd7338d71683d03f4273eb4d83579afda8fad645d3fc46d1841238a2a3a",
+      "bytes": 109688,
+      "redistributed": false
+    },
+    {
+      "path": "/workspace/scratch/357785cfe153/tongue-applications-source-work/41467_2021_24916_MOESM1_ESM.pdf",
+      "sha256": "bfd1127e2278f60d53a45844758f2beb11845e97fa9aa299c90c0a3713d6f1a3",
+      "bytes": 2783270,
+      "redistributed": false
+    },
+    {
+      "path": "/workspace/scratch/357785cfe153/tongue-applications-source-work/figs23.xlsx",
+      "sha256": "be94cce1c5a8a58a433816f526f56dabb2c8b993080650a132492eeda1c0d435",
+      "bytes": 12460,
+      "redistributed": false
+    },
+    {
+      "path": "/workspace/scratch/357785cfe153/tongue-applications-source-work/figs22.xlsx",
+      "sha256": "ad934ddc0c579fa08812254f351fa6720c360b405062b3d3a567ae07a15036a2",
+      "bytes": 46581,
+      "redistributed": false
+    },
+    {
+      "path": "/workspace/scratch/357785cfe153/tongue-applications-source-work/fig2.xlsx",
+      "sha256": "9ff4203cd9f7c5e8826e4c50647a966f36085ba72ae5fa1cde090dc6c08f8cb8",
+      "bytes": 197273,
+      "redistributed": false
+    }
+  ],
+  "deGroot2004_energy": {
+    "source": "S-B05-001 DOI 10.1098/rspb.2003.2637 §4c / Fig.6",
+    "kinetic_energy_J": 0.07200000000000001,
+    "average_power_W_kg_all_energy": 180.00000000000003,
+    "average_power_W_kg_80_percent": 144.0
+  },
+  "anderson2016_supplement_table_S1": {
+    "source": "S-B05-021 DOI 10.1038/srep18625 pp.2–3 Table S1",
+    "individuals": 55,
+    "feedings": 279,
+    "minimum_feedings": 1,
+    "maximum_feedings": 10,
+    "rows": [
+      {
+        "individual": "Bmelo01",
+        "sex": "♂",
+        "feeding_count": 5,
+        "svl_mm": 51.0
+      },
+      {
+        "individual": "Bmelo05",
+        "sex": "♂",
+        "feeding_count": 2,
+        "svl_mm": 55.0
+      },
+      {
+        "individual": "Bmelo06",
+        "sex": "♂",
+        "feeding_count": 5,
+        "svl_mm": 54.0
+      },
+      {
+        "individual": "Bmelo09",
+        "sex": "♂",
+        "feeding_count": 5,
+        "svl_mm": 53.0
+      },
+      {
+        "individual": "Bocci04",
+        "sex": "♀",
+        "feeding_count": 5,
+        "svl_mm": 93.0
+      },
+      {
+        "individual": "Bocci08",
+        "sex": "♀",
+        "feeding_count": 5,
+        "svl_mm": 92.0
+      },
+      {
+        "individual": "Bpum03",
+        "sex": "♂",
+        "feeding_count": 3,
+        "svl_mm": 69.0
+      },
+      {
+        "individual": "Bpum04",
+        "sex": "♀",
+        "feeding_count": 5,
+        "svl_mm": 64.0
+      },
+      {
+        "individual": "Bpum06",
+        "sex": "♀",
+        "feeding_count": 4,
+        "svl_mm": 63.0
+      },
+      {
+        "individual": "Bpum10",
+        "sex": "♂",
+        "feeding_count": 6,
+        "svl_mm": 70.0
+      },
+      {
+        "individual": "Bsp01",
+        "sex": "♀",
+        "feeding_count": 5,
+        "svl_mm": 82.0
+      },
+      {
+        "individual": "Bsp05",
+        "sex": "♀",
+        "feeding_count": 10,
+        "svl_mm": 69.0
+      },
+      {
+        "individual": "Bsp06",
+        "sex": "♂",
+        "feeding_count": 5,
+        "svl_mm": 70.0
+      },
+      {
+        "individual": "Bsp07",
+        "sex": "♀",
+        "feeding_count": 10,
+        "svl_mm": 77.0
+      },
+      {
+        "individual": "Bsp08",
+        "sex": "♂",
+        "feeding_count": 5,
+        "svl_mm": 88.0
+      },
+      {
+        "individual": "Btham01",
+        "sex": "♀",
+        "feeding_count": 10,
+        "svl_mm": 96.0
+      },
+      {
+        "individual": "Btham03",
+        "sex": "♀",
+        "feeding_count": 5,
+        "svl_mm": 79.0
+      },
+      {
+        "individual": "Btham05",
+        "sex": "♂",
+        "feeding_count": 5,
+        "svl_mm": 53.0
+      },
+      {
+        "individual": "Btham06",
+        "sex": "♀",
+        "feeding_count": 5,
+        "svl_mm": 77.0
+      },
+      {
+        "individual": "Btham09",
+        "sex": "♂",
+        "feeding_count": 5,
+        "svl_mm": 73.0
+      },
+      {
+        "individual": "Btham10",
+        "sex": "♀",
+        "feeding_count": 5,
+        "svl_mm": 83.0
+      },
+      {
+        "individual": "superciliaris01",
+        "sex": "♀",
+        "feeding_count": 5,
+        "svl_mm": 45.0
+      },
+      {
+        "individual": "superciliaris02",
+        "sex": "♂",
+        "feeding_count": 1,
+        "svl_mm": 40.0
+      },
+      {
+        "individual": "parsonii01",
+        "sex": "♀",
+        "feeding_count": 8,
+        "svl_mm": 194.0
+      },
+      {
+        "individual": "calyptratus01",
+        "sex": "♂",
+        "feeding_count": 10,
+        "svl_mm": 135.0
+      },
+      {
+        "individual": "calyptratus02",
+        "sex": "♂",
+        "feeding_count": 10,
+        "svl_mm": 135.0
+      },
+      {
+        "individual": "calyptratus03",
+        "sex": "♂",
+        "feeding_count": 10,
+        "svl_mm": 140.0
+      },
+      {
+        "individual": "calyptratus04",
+        "sex": "♂",
+        "feeding_count": 5,
+        "svl_mm": 140.0
+      },
+      {
+        "individual": "calyptratus05",
+        "sex": "♂",
+        "feeding_count": 10,
+        "svl_mm": 125.0
+      },
+      {
+        "individual": "lateralis01",
+        "sex": "♀",
+        "feeding_count": 2,
+        "svl_mm": 77.0
+      },
+      {
+        "individual": "oustaleti03",
+        "sex": "♂",
+        "feeding_count": 5,
+        "svl_mm": 189.0
+      },
+      {
+        "individual": "oustaleti04",
+        "sex": "♂",
+        "feeding_count": 3,
+        "svl_mm": 198.0
+      },
+      {
+        "individual": "oustaleti05",
+        "sex": "♀",
+        "feeding_count": 5,
+        "svl_mm": 196.0
+      },
+      {
+        "individual": "fischeri01",
+        "sex": "♂",
+        "feeding_count": 4,
+        "svl_mm": 114.0
+      },
+      {
+        "individual": "fischeri02",
+        "sex": "♂",
+        "feeding_count": 5,
+        "svl_mm": 104.0
+      },
+      {
+        "individual": "tenuis01",
+        "sex": "♀",
+        "feeding_count": 8,
+        "svl_mm": 60.0
+      },
+      {
+        "individual": "acuminatus01",
+        "sex": "♀",
+        "feeding_count": 3,
+        "svl_mm": 54.0
+      },
+      {
+        "individual": "acuminatus02",
+        "sex": "♀",
+        "feeding_count": 1,
+        "svl_mm": 55.0
+      },
+      {
+        "individual": "spinosus01",
+        "sex": "♀",
+        "feeding_count": 4,
+        "svl_mm": 47.0
+      },
+      {
+        "individual": "spinosus02",
+        "sex": "♂",
+        "feeding_count": 8,
+        "svl_mm": 47.0
+      },
+      {
+        "individual": "Brev01",
+        "sex": "♂",
+        "feeding_count": 6,
+        "svl_mm": 55.0
+      },
+      {
+        "individual": "Brev02",
+        "sex": "♀",
+        "feeding_count": 2,
+        "svl_mm": 50.0
+      },
+      {
+        "individual": "Brev03",
+        "sex": "♂",
+        "feeding_count": 3,
+        "svl_mm": 50.0
+      },
+      {
+        "individual": "Brev04",
+        "sex": "♀",
+        "feeding_count": 2,
+        "svl_mm": 45.0
+      },
+      {
+        "individual": "Brev05",
+        "sex": "♂",
+        "feeding_count": 1,
+        "svl_mm": 45.0
+      },
+      {
+        "individual": "Brev06",
+        "sex": "♀",
+        "feeding_count": 1,
+        "svl_mm": 50.0
+      },
+      {
+        "individual": "Brev07",
+        "sex": "♀",
+        "feeding_count": 2,
+        "svl_mm": 45.0
+      },
+      {
+        "individual": "cristatus01",
+        "sex": "♀",
+        "feeding_count": 10,
+        "svl_mm": 108.0
+      },
+      {
+        "individual": "hoehnelii01",
+        "sex": "♂",
+        "feeding_count": 7,
+        "svl_mm": 88.0
+      },
+      {
+        "individual": "hoehnelii02",
+        "sex": "♀",
+        "feeding_count": 2,
+        "svl_mm": 78.0
+      },
+      {
+        "individual": "hoehnelii03",
+        "sex": "♀",
+        "feeding_count": 3,
+        "svl_mm": 75.0
+      },
+      {
+        "individual": "jacksonii01",
+        "sex": "♂",
+        "feeding_count": 2,
+        "svl_mm": 100.0
+      },
+      {
+        "individual": "johnstoni01",
+        "sex": "♂",
+        "feeding_count": 3,
+        "svl_mm": 115.0
+      },
+      {
+        "individual": "montium01",
+        "sex": "♀",
+        "feeding_count": 8,
+        "svl_mm": 93.0
+      },
+      {
+        "individual": "montium02",
+        "sex": "♂",
+        "feeding_count": 5,
+        "svl_mm": 107.0
+      }
+    ],
+    "spinosus02_projection_to_svl": 2.4680851063829787
+  },
+  "brau2016_equations": {
+    "source": "S-B05-020 DOI 10.1038/nphys3795 Supplement Eq.16 p.5 / Eq.23 p.7",
+    "area_half_mass_ratio_other_inputs_fixed": 0.0625,
+    "angle_45deg_cube_root_volume_ratio": 0.4454493590701697,
+    "angle_45deg_volume_ratio": 0.08838834764831849,
+    "scope_limit": "式の比の代入。生体の捕獲実験、誤差伝播、モデル全体の再解析ではない。"
+  },
+  "herrel2000_table1": {
+    "source": "S-B05-004 DOI 10.1242/jeb.203.21.3255 p.3261",
+    "trial_cells": [
+      5,
+      7,
+      5,
+      5,
+      7,
+      7,
+      5,
+      6,
+      9
+    ],
+    "sum_trials": 56,
+    "reported_error_df": 45,
+    "discrepancy_resolved": false
+  },
+  "hatakeyama2013_figure5": {
+    "source": "S-B18-001 DOI 10.1299/jsmermd.2013._1A2-A12_1 p.4 Fig.5",
+    "condition_count": 13,
+    "trial_denominators": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      5,
+      5,
+      10,
+      10,
+      5,
+      10,
+      10,
+      10
+    ],
+    "successes": [
+      10,
+      5,
+      10,
+      10,
+      9,
+      0,
+      0,
+      4,
+      10,
+      0,
+      2,
+      8,
+      10
+    ],
+    "sum_trials": 115,
+    "sum_successes": 78,
+    "target_to_tip_mass_ratio": 10.32258064516129,
+    "pooled_rate_used": false
+  },
+  "chou2015_component_time_ratios": {
+    "source": "S-B18-002 DOI 10.1038/ncomms9011 Fig.4c–d",
+    "red": 2.2142857142857144,
+    "blue": 1.4166666666666667,
+    "scope_limit": "色変化部品の時間。統合回路全体の反応時間ではない。"
+  },
+  "dong2019_figure2i": {
+    "source": "S-B18-004 DOI 10.1021/acsnano.9b04231 p.9920 Fig.2i",
+    "conventional_mm": [
+      30.48,
+      25.23
+    ],
+    "prototype_mm": [
+      33.61,
+      33.89
+    ],
+    "conventional_length_change_percent": -17.2244094488189,
+    "prototype_length_change_percent": 0.8330853912525971,
+    "scope_limit": "図上に記された長さからの計算。原計測・面積・体積を再現したとはしない。"
+  },
+  "kim2021_on_off_source_table": {
+    "source": "S-B18-009 DOI 10.6084/m9.figshare.14853753.v1 figs23.xlsx fig.s23 A2:D102",
+    "row_count": 101,
+    "cycle_range": [
+      0,
+      1000
+    ],
+    "cycle_step_set": [
+      10
+    ],
+    "series": [
+      {
+        "colour": "red",
+        "n": 101,
+        "mean_C": 25.48331287128713,
+        "sample_sd_C": 0.04558307936804257,
+        "population_sd_C": 0.04535685921549601
+      },
+      {
+        "colour": "green",
+        "n": 101,
+        "mean_C": 28.506186435643563,
+        "sample_sd_C": 0.05400019051048181,
+        "population_sd_C": 0.05373219783635394
+      },
+      {
+        "colour": "blue",
+        "n": 101,
+        "mean_C": 36.02064712871287,
+        "sample_sd_C": 0.07082779823397929,
+        "population_sd_C": 0.07047629334349878
+      }
+    ]
+  },
+  "kim2021_simulation_source_table": {
+    "source": "S-B18-009 DOI 10.6084/m9.figshare.14853753.v1 figs22.xlsx fig.s22c",
+    "selected_rows": [
+      {
+        "excel_row": 11,
+        "frequency_Hz": 2.5118864315095806,
+        "amplitudes_by_layers": {
+          "1": 0.897957971688061,
+          "2": 0.8760520060493854,
+          "4": 0.7807553748175081,
+          "8": 0.6612105627311157,
+          "16": 0.5055545145746284,
+          "32": 0.32054506316273035
+        }
+      },
+      {
+        "excel_row": 14,
+        "frequency_Hz": 10,
+        "amplitudes_by_layers": {
+          "1": 0.6281463902446944,
+          "2": 0.5282047315848808,
+          "4": 0.39991176650250804,
+          "8": 0.26329871413723643,
+          "16": 0.17187714127198878,
+          "32": 0.07388920596198935
+        }
+      }
+    ],
+    "is_physical_experiment": false
+  }
+}

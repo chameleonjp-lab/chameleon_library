@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "batch": "B07",
+  "base_commit": "35fce6f3809cfe145c3b3bcf499f910b0931cfc6",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-22",
+  "scope": "再作成本文CH13/14のため、寄生研究の分母と振動研究の個体・試行・記録を再確認。既存票の閉鎖なし。",
+  "new_sources": [],
+  "new_claims": [
+    {
+      "id": "C-B07-040",
+      "question_ids": [
+        "Q14-02",
+        "Q14-04"
+      ],
+      "sources": [
+        "S-B07-011"
+      ],
+      "claim": "振動研究Part IIの出版社索引のMethodsは、エボシ成体6・幼体4と別種雌1の計11個体を記す。Resultsは視覚40・共通足場42の計82試行と398振動記録を記す。これらは個体、対面試行、反復する振動という別の単位である。",
+      "conditions": "商業由来個体の室内対面。既存C-B07-025の表合算396対本文398、CM1の168対135、異種試行17対16は未解消。",
+      "exact_locations": [
+        "Methods: Chameleon collection and husbandry / Experimental design",
+        "Results: individual variation paragraph",
+        "Table 1 / Discussion"
+      ],
+      "access_scope": "出版社検索索引に表示された該当節と表。連続する原PDFとSupplemental Table 1は未取得。",
+      "evidence_type": "原著が記した集計単位の区別。元データの再集計ではない。",
+      "importance": "重要",
+      "limitations": "82や398を独立個体数として扱わない。数の不一致の真値は不明。本文では個体構成の説明に限定し、振動率・個体順位を不採用とする。",
+      "status": "条件付き",
+      "date_checked": "2026-11-22"
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B07-040",
+      "date": "2026-11-22",
+      "source_ids": [
+        "S-B07-006"
+      ],
+      "query": "Parasite burden PMC6812308 Methods Table 1 Results 57.1 supplementary",
+      "result": "PMC HTMLのMethods2.1–2.6、Results、Table1を再確認。大学PDF経路はHTMLの確認画面を返したためPDF取得とはしない。Table1と率の分母を対応させる元試料表は未取得。",
+      "tool_refs": [
+        "turn512406845view0"
+      ]
+    },
+    {
+      "id": "L-B07-041",
+      "date": "2026-11-22",
+      "source_ids": [
+        "S-B07-011"
+      ],
+      "query": "Communication via Biotremors Part II 398 Supplemental Table1 CM1 CM5 heterospecific",
+      "result": "出版社索引の個体構成、82試行、398記録、Table1、Discussionを取得。連続本文直開きは取得失敗、HTTP取得は403。",
+      "tool_refs": [
+        "turn497949191search0",
+        "turn210909872search0"
+      ]
+    },
+    {
+      "id": "L-B07-042",
+      "date": "2026-11-22",
+      "source_ids": [
+        "S-B07-011"
+      ],
+      "query": "icad084 supplementary-material icad084_supplemental pdf",
+      "result": "出版社PDFは403、補足ファイルの取得可能な公開リンクを特定できず。補足が存在しないとはしない。"
+    }
+  ],
+  "new_unresolved": [],
+  "issue_updates": [
+    {
+      "id": "U-B07-006",
+      "status": "部分前進・継続",
+      "closed": false,
+      "remaining": "反復採取とモデルの方法は再確認したが、種別・雌雄合計、6月57.1%の解析分母、117/118の範囲差は未確定。"
+    },
+    {
+      "id": "U-B07-011",
+      "status": "継続",
+      "closed": false,
+      "remaining": "11個体・82試行・398記録の区別を明記。Table1合算、Discussion、異種試行数の差、Supplemental Table1の組合せ表は未解消。"
+    }
+  ],
+  "closed_issue_ids": [],
+  "independent_studies_added": 0,
+  "scientific_acceptance_completed": false,
+  "review_status": "執筆担当による原資料再確認。別担当の本追補レビューは未実施。",
+  "third_party_originals_republished": false,
+  "depends_on_followups": [
+    "research/batches/B07/followups/2026-11-22-table-image-check/records.json"
+  ]
+}

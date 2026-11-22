@@ -1,0 +1,1438 @@
+{
+  "schema_version": "1.0",
+  "batch": "B03",
+  "version": "v0.2-revised",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-22",
+  "scope": "PR42復旧後のCH07–09追補。既存台帳は変更しない。",
+  "classification": {
+    "species": 241,
+    "genera": 12
+  },
+  "new_sources": [
+    {
+      "id": "S-B03-031",
+      "authors": [
+        "Mariano Cuadrado"
+      ],
+      "year": 2000,
+      "title": "Body Colors Indicate the Reproductive Status of Female Common Chameleons: Experimental Evidence for the Intersex Communication Function",
+      "journal": "Ethology 106:79–91",
+      "doi": "10.1046/j.1439-0310.2000.00493.x",
+      "url": "https://www.researchgate.net/publication/227921564_Body_Colors_Indicate_the_Reproductive_Status_of_Female_Common_Chameleons_Experimental_Evidence_for_the_Intersex_Communication_Function",
+      "access": "著者公開原著PDFのMethods・Results・Fig.1を確認",
+      "scope": "Chamaeleo chamaeleon、スペイン南部。自然観察21雌。色操作30雌・33試行。",
+      "limitations": "塗料と自然色の受け手視覚による分光的一致は未確認。元の色が似た雌を選ぶが生理状態の完全同一性は検証しない。",
+      "independent_studies_added": 1
+    },
+    {
+      "id": "S-B03-032",
+      "authors": [
+        "Russell A. Ligon",
+        "Kevin J. McGraw"
+      ],
+      "year": 2018,
+      "title": "Data from: A chorus of color: hierarchical and graded information content of rapid color change signals in chameleons",
+      "journal": "Dryad data repository, version 1 / version ID 15662",
+      "doi": "10.5061/dryad.vv6rn82",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.vv6rn82",
+      "download_url": "https://datadryad.org/api/v2/versions/15662/download",
+      "access": "著者公開原表XLSX、変数説明と対象33行の必要列を確認",
+      "scope": "原研究S-B03-013と同じ33雄。色・testosteroneの単回帰は13雄。",
+      "limitations": "同一研究のデータ。補足Table8の全モデル再現や別実験の追試ではない。",
+      "related_source_id": "S-B03-013",
+      "related_source_origin": "research/batches/B03/sources.json",
+      "license": "CC0 1.0（Dryad API metadata）",
+      "independent_studies_added": 0
+    },
+    {
+      "id": "S-B03-033",
+      "authors": [
+        "Mariano Cuadrado",
+        "José Martín",
+        "Pilar López"
+      ],
+      "year": 2001,
+      "title": "Camouflage and escape decisions in the common chameleon Chamaeleo chamaeleon",
+      "journal": "Biological Journal of the Linnean Society 72:547–554",
+      "doi": "10.1111/j.1095-8312.2001.tb01337.x",
+      "doi_aliases": [
+        "10.1006/bijl.2000.0515"
+      ],
+      "url": "https://academic.oup.com/biolinnean/article-abstract/72/4/547/2638780",
+      "author_fulltext_url": "https://www.researchgate.net/publication/223912874_Camouflage_and_escape_decisions_in_the_common_chameleon_Chamaeleo_chamaeleon",
+      "access": "著者公開原著の本文抽出、Methods・Results・Table1を確認。原図の画素は今回未確認。",
+      "scope": "スペイン南部Chamaeleo chamaeleon。発見試験4幼若個体・13観察者・52試行。写真5個体・67枚・23観察者。逃避35個体。",
+      "limitations": "実捕食者は用いず、人を観察者・脅威とする。体色を操作した試験ではない。DOI二表記は同じ出版物として一件に数える。",
+      "independent_studies_added": 1
+    }
+  ],
+  "new_claims": [
+    {
+      "id": "C-B03-073",
+      "q": "Q07-01",
+      "q_ids": [
+        "Q07-01",
+        "Q07-02"
+      ],
+      "chapter": "CH07",
+      "claim": "パンサーカメレオンの赤い皮膚を詳しく見ると、色を変える結晶だけでは説明が足りないことがわかる。Teyssierらの研究では、浅い側の反射細胞の層は赤い部分にも発達していたが、その細胞のかなりの割合が赤い色素を持つ細胞に置き換わっていた。雄が相手に反応すると、この部分は赤という色合いを大きく変えずに明るくなった。同じ一匹でも、緑の部分が黄や橙へ動く変化と、赤い部分が明るくなる変化を、一つの過程として読むことはできない。",
+      "sources": [
+        "S-B03-001"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-001",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH07-RCV-P001",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Results: Colour-change abilities; In-vivo photometry and skin structure, PDF p.2; Supplementary Fig.1への本文参照",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-074",
+      "q": "Q07-01",
+      "q_ids": [
+        "Q07-01",
+        "Q07-02"
+      ],
+      "chapter": "CH07",
+      "claim": "この研究は、暗い色の材料についても調べている。物質が光を散らす際の特徴から成分を調べるラマン分光法を使い、メラニンを含む細胞に加え、別の暗青色の色素を含む細胞を報告した。後者の色素の正体は論文中でも特定されていない。ここでの『不明』は、今回こちらが資料を読めなかったという意味ではなく、原著の分析が化学物質の同定まで届いていないという意味である。見える色の名前から、その材料の名前を決めることはできない。",
+      "sources": [
+        "S-B03-001"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-001",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH07-RCV-P002",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Results: Colour-change abilities, PDF p.2; Methods: Skin structure and Raman spectroscopy, p.6",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-075",
+      "q": "Q07-01",
+      "q_ids": [
+        "Q07-01"
+      ],
+      "chapter": "CH07",
+      "claim": "別の属の皮膚を読むときは、『二層』という言葉の中身も確かめたい。Schuchtらは、Brookesia perarmataの雌雄を含む成体の保存標本四個体を調べ、体側の真皮に、繊維が比較的密に並ぶ深い部分と、疎な組織からなる浅い部分を記載した。色素細胞は浅い部分の外側寄りに見られた。これは皮膚を支える組織の二つの区分であり、パンサーカメレオンで調べられた反射細胞の二層と、そのまま同じ区分を指すわけではない。",
+      "sources": [
+        "S-B03-017"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-017",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH07-RCV-P003",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Materials and Methods, PDF p.2; Results 3.2.2 Normal skin of the lateral flanks, p.4",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-076",
+      "q": "Q07-01",
+      "q_ids": [
+        "Q07-01",
+        "Q07-02"
+      ],
+      "chapter": "CH07",
+      "claim": "Brookesiaのこの研究では、一個体の全身を小さな構造まで写せる断層撮影で調べ、ほかの標本の組織も切り出して観察した。保存液に入った皮膚からわかるのは、主に細胞や骨がどこにあるかである。生きた個体が色を変える速さや、細胞が受け取る神経の命令は測定していない。したがって、この論文は属をまたぐ皮膚構造の比較を増やす資料になるが、全十二属で同じ変色装置が実証されたという根拠にはならない。",
+      "sources": [
+        "S-B03-017"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-017",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH07-RCV-P004",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Materials and Methods, PDF pp.2–3; Results 3.2.2, p.4",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-077",
+      "q": "Q07-02",
+      "q_ids": [
+        "Q07-02",
+        "Q07-03"
+      ],
+      "chapter": "CH07",
+      "claim": "結晶の間隔を変えると反射の色が変わるという説明には、三つの資料が組み合わされている。皮膚の細かな形を写す観察、切り出した皮膚の周囲の溶液を変える実験、そしてその構造が返す光を計算する模型である。これらの一致は、観察された色の移り変わりを結晶の配列で説明できることを支える。一方、興奮した生体がその配列をどの分子や細胞内の力で動かすかは、この一致だけでは決まらない。物理的に可能な仕組みと、生体内でそれを動かす手順は、異なる問いである。",
+      "sources": [
+        "S-B03-001"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-001",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH07-RCV-P005",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Results: Osmotic pressure experiments and optical modelling, PDF pp.2–4; Methods: Photometry, p.6",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-078",
+      "q": "Q07-03",
+      "q_ids": [
+        "Q07-03"
+      ],
+      "chapter": "CH07",
+      "claim": "『速く色を変えた』にも、少なくとも二つの意味がある。刺激を受けてから最も明るくなるまでの時間が短いことと、途中で明るさが増える勢いが大きいことは別である。LigonとMcGrawは、エボシカメレオンの争いに似せた実験で、この二つを別々の値にした。たとえば、すぐに変わり始めてもゆっくり明るくなる個体と、しばらく待ってから急に変わる個体は、同じ順位にはならない。最高の明るさだけを比較しても、この経過は読み取れない。",
+      "sources": [
+        "S-B03-013"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-013",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH07-RCV-P006",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Methods: Color measurement, advance PDF pp.4–5",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-079",
+      "q": "Q07-03",
+      "q_ids": [
+        "Q07-03",
+        "Q07-05"
+      ],
+      "chapter": "CH07",
+      "claim": "その実験では、動画で変色する時間帯を見定め、約四秒ごとの写真から頭と体側の縞を測った。色見本を使って写真を補正し、部位ごとの値を比べている。この方法の『最大速度』は、その撮影間隔で見える変化の最大値である。四秒の間に起きて元に戻った変化まで記録したとはいえない。また、頭と縞を平均して一つの全身の色にすると、部位ごとの働きが隠れる。測る時間の細かさと場所は、速さの数値に添えて読む必要がある。",
+      "sources": [
+        "S-B03-013"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-013",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH07-RCV-P007",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Methods: Color measurement, advance PDF pp.4–5",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-080",
+      "q": "Q07-04",
+      "q_ids": [
+        "Q07-04"
+      ],
+      "chapter": "CH07",
+      "claim": "神経やホルモンの関与は、色と一緒に変わるかを眺めるだけでなく、働きを変える処置でも調べられてきた。OkeloのChamaeleo gracilisを扱う原著要旨では、切り出した皮膚は、色素細胞に働くホルモンで暗くなり、アドレナリンでは緑になった一方、生理食塩水では同じ変化を示さなかったとされる。ただし、今回取得できたのは要旨で、個体数、濃度、処置時間を本文で確認できていない。異なる種類のホルモンが同じように働くとはまとめない。",
+      "sources": [
+        "S-B03-007"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-007",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH07-RCV-P008",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "公開Abstract、切り出した皮膚・ホルモン処理の記述。全文Methods未取得",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-081",
+      "q": "Q07-04",
+      "q_ids": [
+        "Q07-04"
+      ],
+      "chapter": "CH07",
+      "claim": "同じ要旨には、四肢につながる神経を切ってもその部分の通常の変色が残り、神経を切った皮膚を体へ戻すと周囲と同調したという報告がある。これは、その局所への神経だけで全変化を説明する考えには合わず、血液などを通じる作用を考える手掛かりになる。しかし、体のほかの場所で神経がホルモン分泌を調節する可能性まで否定するものではない。古い処置実験の結果を、反射細胞の結晶を直接動かす神経が見つかったという説明へ置き換えない。",
+      "sources": [
+        "S-B03-007"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-007",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH07-RCV-P009",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "公開Abstract、四肢の除神経・再移植皮膚・下垂体処置の記述。全文未取得",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-082",
+      "q": "Q07-03",
+      "q_ids": [
+        "Q07-03",
+        "Q07-04"
+      ],
+      "chapter": "CH07",
+      "claim": "より新しいLigonらの実験は、ホルモンを投与した試験ではない。成体雄三十三個体を動くカメレオン模型と対面させ、試行が終わってから五分以内に採血した。明るい色を出した十三個体について、色の経過と血中テストステロンの関係を調べたのである。変色しなかった二十個体にも同じ関係があるとはいえないし、採血値を試行前の普段の値とも呼べない。この順序を知ると、関連が見つかったという結果の意味がはっきりする。",
+      "sources": [
+        "S-B03-013"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-013",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH07-RCV-P010",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Methods: Testosterone measurement, Color measurement; Results, advance PDF pp.4–7",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-083",
+      "q": "Q07-03",
+      "q_ids": [
+        "Q07-03",
+        "Q07-04"
+      ],
+      "chapter": "CH07",
+      "claim": "この論文には、関連した部位を本文では『縞』、図では『頭』とする食い違いがある。公開された十三個体の数値で両方を計算し直すと、図にある関連の強さと検定値は、頭の明るさが増す最大速度の列で再現できた。縞の列では一致しなかった。そのため本書は、掲載された単回帰の結果を『頭部の変化が速い個体ほど、試行後のテストステロンが低かった』と限定して扱う。本文と図の表記が食い違う事実は残し、著者がどちらを書くつもりだったかは推測しない。",
+      "sources": [
+        "S-B03-013",
+        "S-B03-032"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-013",
+          "record_path": "research/batches/B03/sources.json"
+        },
+        {
+          "source_id": "S-B03-032",
+          "record_path": "research/batches/B03/followups/2026-11-22-main-recovery/records.json"
+        }
+      ],
+      "paragraph_id": "CH07-RCV-P011",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "原著Results p.7とFig.4b p.8; Dryad ChorusOfColor_data, C・AA・AH列、色データのある13行。独自再計算 evidence/ligon-regression-results.json",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-084",
+      "q": "Q07-04",
+      "q_ids": [
+        "Q07-04"
+      ],
+      "chapter": "CH07",
+      "claim": "この再計算が確かめたのは、掲載された数値と測定部位の対応である。ホルモンが低いために速く変色したのか、対面への反応が両方に影響したのかまでは区別できない。また、原著の全ての候補モデルと補足表を再現したわけでもない。ホルモン量を人為的に変える実験、短い時間の細胞観察、試行の前後を追う採血は、それぞれ異なる点を確かめる。関連を示す図を、変色の命令系統を一つに決める図として読まないことが大切である。",
+      "sources": [
+        "S-B03-013",
+        "S-B03-032"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-013",
+          "record_path": "research/batches/B03/sources.json"
+        },
+        {
+          "source_id": "S-B03-032",
+          "record_path": "research/batches/B03/followups/2026-11-22-main-recovery/records.json"
+        }
+      ],
+      "paragraph_id": "CH07-RCV-P012",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "原著Methods: Testosterone measurement; Fig.4b; 本追補の単回帰再計算",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-085",
+      "q": "Q07-03",
+      "q_ids": [
+        "Q07-03",
+        "Q07-05"
+      ],
+      "chapter": "CH07",
+      "claim": "写真の色を数値にすれば、明るさの問題が自動的になくなるわけではない。Teyssierらは、赤・緑・青の各値をその合計で割るなどの処理をし、照明の揺れや皮膚全体の明暗の影響を抑えて色合いの変化を調べた。これは目的に合わせた処理だが、その図から元の皮膚がどれだけ明るくなったかを同時に読み直すことはできない。色合いを追う図と明るさを追う図では、残す情報が違う。撮影後の補正を知ることも、実験の読み方の一部になる。",
+      "sources": [
+        "S-B03-001"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-001",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH07-RCV-P013",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Methods: Photometry, PDF p.6",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-086",
+      "q": "Q07-05",
+      "q_ids": [
+        "Q07-05"
+      ],
+      "chapter": "CH07",
+      "claim": "同じ原著は、赤・緑・青の写真測定では紫外線域の反射を記録しないと明記している。一方、眼の受容細胞を調べたBowmakerらの要旨は、紫外線付近に感度の山を持つ細胞を報告している。したがって、人に似た色の写真に見える二つの皮膚でも、受け手に届く光の情報が同じとは限らない。この点は写真が誤っているという意味ではなく、測った範囲が違うという意味である。可視域の色変化が説明できても、相手に見える全情報まで測り終えたとはいえない。",
+      "sources": [
+        "S-B03-001",
+        "S-B04-001"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-001",
+          "record_path": "research/batches/B03/sources.json"
+        },
+        {
+          "source_id": "S-B04-001",
+          "record_path": "research/batches/B04/sources.json"
+        }
+      ],
+      "paragraph_id": "CH07-RCV-P014",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Teyssier2015 Methods: Photometry p.6; Bowmaker2005 Abstract（本文未取得）",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-087",
+      "q": "Q07-05",
+      "q_ids": [
+        "Q07-05"
+      ],
+      "chapter": "CH07",
+      "claim": "蛍光を調べるときには、照らす光と返ってくる光を分ける必要がある。Prötzelらは、骨の突起を覆う薄い皮膚を通して生じる青い蛍光を調べ、どの波長の光で励起され、どの波長の光として出るかを測った。紫外線を反射してそのまま返す性質とは異なる。紫外線ライトを当てて青い点が見えたとしても、その写真だけから、通常の日光の下でも同じ明るさの点が見えるとはいえない。照らす側の光が変われば、出てくる光の条件も変わるからである。",
+      "sources": [
+        "S-B03-008"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-008",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH07-RCV-P015",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Results: Fluorescence spectra; Discussion、励起・放出光と皮膚の光学的窓の説明、本文Fig.1",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-088",
+      "q": "Q07-05",
+      "q_ids": [
+        "Q07-05"
+      ],
+      "chapter": "CH07",
+      "claim": "さらに、その点が動物同士の合図になるかは、光る仕組みとは別に確かめる必要がある。自然光の下で周囲と十分に見分けられるか、相手が点の有無に反応するか、体の大きさに伴う違いで説明できないかが問題になる。Barendsらの研究は最後の点を調べた比較資料だが、今回の追加確認では原著の方法と結果表の全体を取得できていない。ここで残る資料の不足と、受け手の行動を直接試す研究課題を混同せず、蛍光があることから用途を決めない。",
+      "sources": [
+        "S-B03-008",
+        "S-B03-024"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-008",
+          "record_path": "research/batches/B03/sources.json"
+        },
+        {
+          "source_id": "S-B03-024",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH07-RCV-P016",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Prötzel2018 Discussion; Barends2025 Abstract・公開補足図説明（今回Methods/結果表未取得）",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-089",
+      "q": "Q08-01",
+      "q_ids": [
+        "Q08-01"
+      ],
+      "chapter": "CH08",
+      "claim": "背景に溶け込む働きは、皮膚の色だけを測る方法とは別に、観察者が見つけられるかを試す方法でも調べられている。Cuadradoらはスペイン南部で、Chamaeleo chamaeleonの若い雄二個体と雌二個体を、葉や枝の込み合った低木と、比較的すいた低木に置いた。位置を知らない十三人が近づいて探し、計五十二試行を行った。見つかった試行では、込み合った低木の方が発見に時間を要したが、発見した距離の差は明確ではなかった。",
+      "sources": [
+        "S-B03-033"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-033",
+          "record_path": "research/batches/B03/followups/2026-11-22-main-recovery/records.json"
+        }
+      ],
+      "paragraph_id": "CH08-RCV-P001",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Methods Experiment 1, pp.548–549; Results Experiment 1, p.550",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-090",
+      "q": "Q08-01",
+      "q_ids": [
+        "Q08-01",
+        "Q08-04"
+      ],
+      "chapter": "CH08",
+      "claim": "この結果の相手は人であり、野生の鳥やヘビではない。五十二という数もカメレオンの個体数ではなく、同じ四個体を使った試行数である。別の写真実験でも体の大きさや植物によって発見されやすさが違ったが、それは色を人為的に変える試験ではなかった。葉による遮り、体の輪郭、大きさ、姿勢が一緒に効き得る。『見つけにくい』という結果は、体色が背景のどの特徴を写し取ったかを直接示す結果とは分けて読む。",
+      "sources": [
+        "S-B03-033"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-033",
+          "record_path": "research/batches/B03/followups/2026-11-22-main-recovery/records.json"
+        }
+      ],
+      "paragraph_id": "CH08-RCV-P002",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Methods Experiments 1–2, pp.548–549; Results, pp.550–551",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-091",
+      "q": "Q08-01",
+      "q_ids": [
+        "Q08-01",
+        "Q08-04"
+      ],
+      "chapter": "CH08",
+      "claim": "同じ論文は、孵化したばかりの十一個体、若い十三個体、成体十一個体に、人が近づく試験も行った。全三十五個体を二種類の低木で比べると、すいた低木では、体を動かし始める段階や逃げ始める段階が早かった。これは身を隠せる環境によって行動も変わる例になる。ただし、接近の強さを順に増したため、慣れや直前の経験と刺激の強さを完全に切り離した実験ではない。色、身を置く場所、動く時機を別々に考えるほど、防御の全体像が見えてくる。",
+      "sources": [
+        "S-B03-033"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-033",
+          "record_path": "research/batches/B03/followups/2026-11-22-main-recovery/records.json"
+        }
+      ],
+      "paragraph_id": "CH08-RCV-P003",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Methods Experiment 3, pp.549–550; Results Experiment 3, p.551; Discussion, pp.552–553",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-092",
+      "q": "Q08-02",
+      "q_ids": [
+        "Q08-02",
+        "Q08-03"
+      ],
+      "chapter": "CH08",
+      "claim": "繁殖期の色を調べるには、繁殖状態と一緒に色が変わるという観察だけでは足りない。Cuadradoの研究は、Chamaeleo chamaeleonの雌を塗り分け、雄の反応が変わるかを野外で試した。使ったのは、緑地に黄色い線のある対照、受容的な雌に似せた緑地に黄色い斑点、妊娠した雌に似せた黒地に黄色と青の斑点という三条件だった。元の自然な色が似た成熟雌を選び、水性の絵の具で体の約七割を塗っている。色を変える処置があるため、単なる同時発生より一歩踏み込んだ比較になる。",
+      "sources": [
+        "S-B03-031"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-031",
+          "record_path": "research/batches/B03/followups/2026-11-22-main-recovery/records.json"
+        }
+      ],
+      "paragraph_id": "CH08-RCV-P004",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Field observations, pp.81–82; Experimental design and procedures, pp.83–84（原PDF画像で確認）",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-093",
+      "q": "Q08-02",
+      "q_ids": [
+        "Q08-02",
+        "Q08-03"
+      ],
+      "chapter": "CH08",
+      "claim": "この操作には三十個体の雌を使い、うち三個体を別条件にも用いたため、試行数は三十三だった。晴れて風のない日に各試行を四時間観察し、雄の反応を、接近、求愛の色、求愛動作、交尾の試みなどの段階に分けた。近づいた雄の反応の強さは、受容的な雌に似せた色で高かった。一方、近づいた割合そのものがこの条件で最大だったわけではない。近づくことと、その後に求愛を進めることを分けると、色の効果をより正確に表せる。",
+      "sources": [
+        "S-B03-031"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-031",
+          "record_path": "research/batches/B03/followups/2026-11-22-main-recovery/records.json"
+        }
+      ],
+      "paragraph_id": "CH08-RCV-P005",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Experimental design and procedures, p.84; Results: Experiment, p.86, Fig.1（画像確認）",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-094",
+      "q": "Q08-02",
+      "q_ids": [
+        "Q08-02",
+        "Q08-03",
+        "Q08-04"
+      ],
+      "chapter": "CH08",
+      "claim": "この結果は、調べた集団と繁殖期に、雌の見かけの色が雄の求愛に影響するという説明を支える。ただし、塗料の色は自然な色に見えるように作られており、カメレオンの視覚での一致を全波長にわたって校正した試験ではない。また、最初の自然な体色が似ていても、全ての雌の生理状態が同一だったと直接確認したわけではない。黒地に斑点のある体色を見ただけで、どの種のどの雌でも妊娠を判定できるという結果には広げられない。",
+      "sources": [
+        "S-B03-031"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-031",
+          "record_path": "research/batches/B03/followups/2026-11-22-main-recovery/records.json"
+        }
+      ],
+      "paragraph_id": "CH08-RCV-P006",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Experimental design, p.83; Results p.86; Discussion pp.87–89",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-095",
+      "q": "Q08-02",
+      "q_ids": [
+        "Q08-02",
+        "Q08-04"
+      ],
+      "chapter": "CH08",
+      "claim": "雌の塗り分け実験と、雄の対面後のホルモン測定では、確かめている矢印が違う。前者は見かけの色を変えて相手の行動を比べる。後者は自然に出た色の経過と、同じ個体の体内の値を比べる。どちらも色の働きを考える手掛かりになるが、『色が相手を動かす』という問いと、『色から送り手の状態を推測できる』という問いは別である。研究がどちらを試したかを読むと、一枚の写真から感情や能力をすべて読み取ろうとする誤りを避けられる。",
+      "sources": [
+        "S-B03-031",
+        "S-B03-013"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-031",
+          "record_path": "research/batches/B03/followups/2026-11-22-main-recovery/records.json"
+        },
+        {
+          "source_id": "S-B03-013",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH08-RCV-P007",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Cuadrado2000 Methods/Results pp.83–86; Ligon2018 Methods/Results pp.4–8",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-096",
+      "q": "Q08-03",
+      "q_ids": [
+        "Q08-03"
+      ],
+      "chapter": "CH08",
+      "claim": "温度と色の関係にも、種による違いがある。WaltonとBennettの原著要旨は、ケニアの三種を二十度と三十五度で比べ、Chamaeleo dilepisと、当時Chamaeleo jacksoniiと呼ばれた種では、広い波長域で平均した反射が高温で増えたと報告する。一方、同じ研究のelliotiでは、その範囲全体の反射に有意な変化がなかった。現在の属名へ対応させても、この三種の差は消えない。全てのカメレオンが暑いときに同じ幅だけ明るくなる、という規則にはできない。",
+      "sources": [
+        "S-B03-009"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-009",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH08-RCV-P008",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "出版社Abstract（全文Methods未取得）",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-097",
+      "q": "Q08-03",
+      "q_ids": [
+        "Q08-03"
+      ],
+      "chapter": "CH08",
+      "claim": "ここで測っているのは、人に見える色だけではなく、近赤外線などを含む広い範囲の反射である。要旨では、反射の差と気候の値を使い、熱の出入りを計算する模型から体温への影響も見積もっている。これは、野外の二個体で色だけを変えて体温差を直接測った結果とは異なる。今回、原著本文の個体数や各測定条件を確認できていないため、推定された温度差を一般的な効能の数値としては使わない。反射の測定、体温の予測、実測の体温を段階ごとに分けておく。",
+      "sources": [
+        "S-B03-009"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-009",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH08-RCV-P009",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "出版社Abstract、290–2600nmの測定とenergy-budget modelの記述。全文未取得",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-098",
+      "q": "Q08-03",
+      "q_ids": [
+        "Q08-03",
+        "Q08-04"
+      ],
+      "chapter": "CH08",
+      "claim": "時間帯による色も、その場の気分だけで読めない。Okeloの原著要旨は、Chamaeleo gracilisが夜には緑、昼にはより暗いことが多かったとし、光、温度、暗さ、背景色との関係も記している。著者は体内の一日の周期の関与を可能性として挙げたが、要旨だけでは、光や温度を一定に保っても周期が続く実験を確認できない。夜の一枚と昼の一枚を比べて、気分が変わったと断定したり、逆に体内時計だけの作用と断定したりするのは早い。",
+      "sources": [
+        "S-B03-007"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-007",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH08-RCV-P010",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "公開Abstract、昼夜・温度・背景色に関する記述。全文未取得",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-099",
+      "q": "Q08-03",
+      "q_ids": [
+        "Q08-03",
+        "Q08-04"
+      ],
+      "chapter": "CH08",
+      "claim": "体の状態を色から考えるときは、何を独立に確認したかが重要になる。温度を変えた研究、採血した研究、繁殖期に求愛を観察した研究は、それぞれ違う状態を扱っている。これらを合わせても、特定の色を病名や感情の名前に一対一で置き換える辞典はできない。たとえば、雄の模型対面後の値と色の関連は、別の種の雌が休んでいるときの色の説明にはならない。比較する個体の種、性、時間帯、直前の出来事をそろえることが、解釈の出発点になる。",
+      "sources": [
+        "S-B03-009",
+        "S-B03-013",
+        "S-B03-031"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-009",
+          "record_path": "research/batches/B03/sources.json"
+        },
+        {
+          "source_id": "S-B03-013",
+          "record_path": "research/batches/B03/sources.json"
+        },
+        {
+          "source_id": "S-B03-031",
+          "record_path": "research/batches/B03/followups/2026-11-22-main-recovery/records.json"
+        }
+      ],
+      "paragraph_id": "CH08-RCV-P011",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "各原著の測定対象の比較：Walton1993 Abstract; Ligon2018 Methods; Cuadrado2000 Experimental design",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-100",
+      "q": "Q08-02",
+      "q_ids": [
+        "Q08-02",
+        "Q08-05"
+      ],
+      "chapter": "CH08",
+      "claim": "変色の進化を考える比較には、同じ種の異なる地域を調べた例もある。Whitingらは、原著でTrioceros jacksonii xantholophusとされた成体雄について、ケニアの集団とハワイの移入集団を比べた。相手の雄、雌、鳥の模型、ヘビの模型という場面で色を測っている。雄同士の対面で優位な個体を比較した数は、ハワイ三十四、ケニア三十五だった。場面によって解析に入る数が違うため、各図の個体数を足して研究全体の独立個体数にしてはいけない。",
+      "sources": [
+        "S-B03-020"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-020",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH08-RCV-P012",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Whiting2022 Results: Chameleon color change is context dependent, PDF pp.1–3; Fig.1",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-101",
+      "q": "Q08-02",
+      "q_ids": [
+        "Q08-02",
+        "Q08-03",
+        "Q08-05"
+      ],
+      "chapter": "CH08",
+      "claim": "この研究で、ハワイの雄は社会的な場面で、明るさの点でより目立った。ここでいう明るさの差は、相手の視覚を想定した計算で、体色と背景を比べた値である。色合いの隔たりを表す別の値では、雄同士の対面でも求愛でも、集団間の有意な差は検出されなかった。したがって、『ハワイの雄の色はすべての意味で派手になった』というまとめ方は正確でない。明暗の差と、受け手にとっての色の違いは、比較の結果まで一致するとは限らない。",
+      "sources": [
+        "S-B03-020"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-020",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH08-RCV-P013",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Results pp.2–3; Fig.1、雄間・求愛におけるluminance/chromatic contrast",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-102",
+      "q": "Q08-01",
+      "q_ids": [
+        "Q08-01",
+        "Q08-05"
+      ],
+      "chapter": "CH08",
+      "claim": "同じ個体が場面を切り替えたときの変化幅も別に調べられた。雄同士の対面と鳥の模型への反応の両方がそろったのは、ハワイ三十個体とケニア十三個体だった。この組合せでは、ハワイの個体の方が色合いの変化幅が大きく、明るさの変化幅には有意差がなかった。一つの場面の目立ち方と、二つの場面を行き来する能力では、結果の出る指標が違う。同じ論文内でも、何と何を引き算しているかを確かめる必要がある。",
+      "sources": [
+        "S-B03-020"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-020",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH08-RCV-P014",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Results: Population divergence in colour change capacity, PDF p.4; Fig.2",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-103",
+      "q": "Q08-05",
+      "q_ids": [
+        "Q08-05"
+      ],
+      "chapter": "CH08",
+      "claim": "ハワイとケニアの比較は、捕食者などの環境が変わると合図の出し方も変わり得るという説明に合う。ただし、両集団を同じ条件で何世代も育てて遺伝的な違いだけを比べた実験ではない。成長時の環境で性質が変わることや、最初に移入された少数個体の特徴が残ることも代替説明として残る。現在の集団差を観察したという事実と、その差がどの進化過程で生じたかという説明の強さを、同じにしないことが大切である。",
+      "sources": [
+        "S-B03-020"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-020",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH08-RCV-P015",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Discussion, PDF pp.4–5、predation release・phenotypic plasticity・founder effects",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    },
+    {
+      "id": "C-B03-104",
+      "q": "Q08-01",
+      "q_ids": [
+        "Q08-01",
+        "Q08-05"
+      ],
+      "chapter": "CH08",
+      "claim": "種や系統をまたぐ比較と、同じ種の地域差を調べる比較は、互いを補う。前者では、どのような生態や合図と大きな変色幅が一緒に進化したかを問える。後者では、比較的近い背景を持つ集団で場面ごとの使い分けがどう違うかを問える。どちらも、現在ある全ての色変化にただ一つの目的があるとは示していない。隠れるときと相手に見せるときに異なる色を出せること自体が重要であり、用途の一覧と進化の原因は区別して説明する必要がある。",
+      "sources": [
+        "S-B03-002",
+        "S-B03-020"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-002",
+          "record_path": "research/batches/B03/sources.json"
+        },
+        {
+          "source_id": "S-B03-020",
+          "record_path": "research/batches/B03/sources.json"
+        }
+      ],
+      "paragraph_id": "CH08-RCV-P016",
+      "kind": "原著結果と測定範囲の説明。再計算・編集上の推論は本文と該当箇所に明示",
+      "location": "Stuart-Fox2008 Results/Discussion; Whiting2022 Discussion pp.4–5",
+      "importance": "重要",
+      "status": "条件付き・改訂版の別AI再確認待ち",
+      "independent_review": {
+        "status": "initial-reviewed-revision-recheck-pending",
+        "is_human_peer_review": false,
+        "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+        "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+      },
+      "limits": "source-access.jsonの当該資料に取得範囲・対象・未確認事項を記録。資料未取得と実験で未検証の点を本文で区別。全科241種への一般化はしない。",
+      "source_access_record": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json"
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B03-126",
+      "date": "2026-11-22",
+      "q": "Q07-04",
+      "sources": [
+        "S-B03-013",
+        "S-B03-032"
+      ],
+      "query": "Ligon2018原図とDryad DOI、version API、原xlsxの列を照合",
+      "result": "個別file endpointは403/401、一括version downloadは200。33行中13行の単回帰でheadが掲載値に一致。",
+      "urls": [
+        "https://datadryad.org/api/v2/versions/15662/download"
+      ],
+      "method": "通常Web検索・原著公開本文/要旨・公式データ取得。取得失敗も記録。"
+    },
+    {
+      "id": "L-B03-127",
+      "date": "2026-11-22",
+      "q": "Q08-02",
+      "sources": [
+        "S-B03-031"
+      ],
+      "query": "Cuadrado female reproductive body colors full text primary",
+      "result": "著者公開PDFを取得。文字抽出の数字が壊れるためp81,83,84,86を画像確認。求愛反応の強さと接近割合を分離。",
+      "urls": [
+        "https://www.researchgate.net/publication/227921564_Body_Colors_Indicate_the_Reproductive_Status_of_Female_Common_Chameleons_Experimental_Evidence_for_the_Intersex_Communication_Function"
+      ],
+      "method": "通常Web検索・原著公開本文/要旨・公式データ取得。取得失敗も記録。"
+    },
+    {
+      "id": "L-B03-128",
+      "date": "2026-11-22",
+      "q": "Q08-01",
+      "sources": [
+        "S-B03-033"
+      ],
+      "query": "Cuadrado Martin Lopez 2001 camouflage escape decisions DOI full text",
+      "result": "著者公開本文で3実験のn、条件、結果、限界を確認。二つのDOIを同一論文に対応。",
+      "urls": [
+        "https://www.researchgate.net/publication/223912874_Camouflage_and_escape_decisions_in_the_common_chameleon_Chamaeleo_chamaeleon"
+      ],
+      "method": "通常Web検索・原著公開本文/要旨・公式データ取得。取得失敗も記録。"
+    },
+    {
+      "id": "L-B03-129",
+      "date": "2026-11-22",
+      "q": "Q07-01",
+      "sources": [
+        "S-B03-001",
+        "S-B03-017"
+      ],
+      "query": "Teyssier2015 red skin Raman photometry / Schucht2020 Brookesia methods",
+      "result": "原著PDFで赤皮膚に残るS層、暗青色色素未同定、真皮の組織二層と反射細胞二層の区別を確認。",
+      "urls": [
+        "https://www.nature.com/articles/ncomms7368.pdf",
+        "https://pure.mpg.de/rest/items/item_3243676_1/component/file_3243730/content"
+      ],
+      "method": "通常Web検索・原著公開本文/要旨・公式データ取得。取得失敗も記録。"
+    },
+    {
+      "id": "L-B03-130",
+      "date": "2026-11-22",
+      "q": "Q07-04",
+      "sources": [
+        "S-B03-007"
+      ],
+      "query": "Okelo1986 PubMed neuroendocrine color change",
+      "result": "要旨確認。処置のn・濃度は本文未取得のまま。",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/3557095/"
+      ],
+      "method": "通常Web検索・原著公開本文/要旨・公式データ取得。取得失敗も記録。"
+    },
+    {
+      "id": "L-B03-131",
+      "date": "2026-11-22",
+      "q": "Q08-03",
+      "sources": [
+        "S-B03-009"
+      ],
+      "query": "Walton Bennett1993 primary publisher temperature color change",
+      "result": "出版社要旨で20/35°C、3種差、反射と熱収支予測の区別を確認。",
+      "urls": [
+        "https://www.journals.uchicago.edu/doi/abs/10.1086/physzool.66.2.30163690"
+      ],
+      "method": "通常Web検索・原著公開本文/要旨・公式データ取得。取得失敗も記録。"
+    },
+    {
+      "id": "L-B03-132",
+      "date": "2026-11-22",
+      "q": "Q08-05",
+      "sources": [
+        "S-B03-020",
+        "S-B03-002"
+      ],
+      "query": "Whiting2022 Hawaii Kenya luminance chromatic contrast / StuartFox2008 comparative",
+      "result": "原著本文で条件別n、社会場面の輝度差と色差の非有意、個体内変化の別指標、代替説明を確認。",
+      "urls": [
+        "https://devistuartfox.com/wp-content/uploads/2022/12/2022-whiting-chameleon.pdf",
+        "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060025"
+      ],
+      "method": "通常Web検索・原著公開本文/要旨・公式データ取得。取得失敗も記録。"
+    },
+    {
+      "id": "L-B03-133",
+      "date": "2026-11-22",
+      "q": "Q07-05",
+      "sources": [
+        "S-B03-008",
+        "S-B03-024"
+      ],
+      "query": "Prötzel original / Barends2025 full text and Figshare original metadata",
+      "result": "Prötzel本文取得。Barends本文とファイルは403、公式メタデータと要旨・補足キャプションまで。",
+      "urls": [
+        "https://research.vu.nl/ws/files/44414519/Pr_tzel_et_al_2018_Scientific_Reports.pdf",
+        "https://api.figshare.com/v2/articles/29135747"
+      ],
+      "method": "通常Web検索・原著公開本文/要旨・公式データ取得。取得失敗も記録。"
+    }
+  ],
+  "issue_updates": [
+    {
+      "id": "U-B03-019",
+      "question_ids": [
+        "Q07-03",
+        "Q07-04",
+        "Q08-02"
+      ],
+      "source_ids": [
+        "S-B03-013",
+        "S-B03-032"
+      ],
+      "source_origins": [
+        {
+          "source_id": "S-B03-013",
+          "record_path": "research/batches/B03/sources.json"
+        },
+        {
+          "source_id": "S-B03-032",
+          "record_path": "research/batches/B03/followups/2026-11-22-main-recovery/records.json"
+        }
+      ],
+      "claim_ids": [
+        "C-B03-083",
+        "C-B03-084"
+      ],
+      "status_before": "本文stripe・図headの不一致、部位未確定",
+      "status_after": "掲載単回帰の数値と部位の対応を解消。全モデル表・著者意図は継続",
+      "resolved_subquestion": {
+        "question": "掲載Fig.4bのR²/F/pを再現する原データ列は頭部か縞か",
+        "answer": "頭部Head.MaxBspd（AH）。n13、F(1,11)=6.424261771、R²=.368696353、p=.0277447275。縞AAでは一致しない。",
+        "resolved": true,
+        "evidence": "evidence/ligon-regression-inputs.json, evidence/ligon-regression-results.json, recalculate_ligon.py; 原図PDF p.8"
+      },
+      "closed": false,
+      "remaining": [
+        "本文と図の両表記は原著に残る。著者意図は推定しない。",
+        "補足Table8の多モデル対応、完全解析再現、実験独立性は未解決。"
+      ],
+      "independent_preliminary_check": "rootが原PDF・原xlsx・別計算を確認。docs/research/audits/2026-11-22/pr43-scientific-revision/ligon-independent-recalculation.json。これは固定原稿レビュー完了ではない。"
+    }
+  ],
+  "closed_issue_ids": [],
+  "additional_readings": [
+    {
+      "source_id": "S-B03-001",
+      "source_origin": "research/batches/B03/sources.json",
+      "access": "原著PDFの該当本文",
+      "locations": [
+        "Results: Colour-change abilities; In-vivo photometry and skin structure; Osmotic pressure experiments and optical modelling, pp.2–4",
+        "Methods: Skin structure and Raman spectroscopy; Photometry, p.6"
+      ],
+      "limitations": [
+        "今回補足PDFと動画本体は再取得・再視聴していない。既存台帳の補足読了履歴は保護。"
+      ],
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json",
+      "independent_new_study": false
+    },
+    {
+      "source_id": "S-B03-017",
+      "source_origin": "research/batches/B03/sources.json",
+      "access": "原著PDFの該当本文",
+      "locations": [
+        "Materials and Methods, pp.2–3",
+        "Results 3.2.2 Normal skin of the lateral flanks, p.4"
+      ],
+      "limitations": [
+        "組織の全原画像の再測定、動的な色変化（当該論文の測定外）"
+      ],
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json",
+      "independent_new_study": false
+    },
+    {
+      "source_id": "S-B03-013",
+      "source_origin": "research/batches/B03/sources.json",
+      "access": "著者公開原著PDF本文・図画像",
+      "locations": [
+        "Methods: Bite force performance; Testosterone measurement; Color measurement, advance pp.4–5",
+        "Results p.7（maximum stripe brightening speed）",
+        "Fig.4b p.8（head表記、R²=.37, p=.028）を画像で確認"
+      ],
+      "limitations": [
+        "補足Table8ほか全モデル表",
+        "全個体と2013年別研究の重なり"
+      ],
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json",
+      "independent_new_study": false
+    },
+    {
+      "source_id": "S-B03-007",
+      "source_origin": "research/batches/B03/sources.json",
+      "access": "原著公開要旨のみ",
+      "locations": [
+        "PubMed Abstract全体"
+      ],
+      "limitations": [
+        "原著Methods、個体数、投与濃度、処置時間、全対照条件",
+        "恒常条件で周期の継続を測る実験の有無と詳細は、取得した要旨から確認できない。細胞種別の受容体・結晶配列を直接動かす経路も、要旨の記述から確定できない。"
+      ],
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json",
+      "independent_new_study": false
+    },
+    {
+      "source_id": "S-B03-008",
+      "source_origin": "research/batches/B03/sources.json",
+      "access": "原著PDFの該当本文",
+      "locations": [
+        "Results: fluorescence spectra / bone-based fluorescence",
+        "Discussion: excitation, emission and epidermal windows; Fig.1説明"
+      ],
+      "limitations": [
+        "今回補足TableS1–S4は再取得しない",
+        "自然光の全環境測定、全標本の再集計"
+      ],
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json",
+      "independent_new_study": false
+    },
+    {
+      "source_id": "S-B03-024",
+      "source_origin": "research/batches/B03/sources.json",
+      "access": "原著要旨・出版社補足キャプション・公式データメタデータ",
+      "locations": [
+        "Abstract",
+        "公開補足図説明",
+        "Figshare article29135747/v1 metadata"
+      ],
+      "limitations": [
+        "原著Methodsと結果表全文",
+        "今回Figshareファイル取得は403で原表を再読できず",
+        "既存CSV集計は research/batches/B03/followups/2026-11-21-fluorescence/records.json に保持"
+      ],
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json",
+      "independent_new_study": false
+    },
+    {
+      "source_id": "S-B03-009",
+      "source_origin": "research/batches/B03/sources.json",
+      "access": "出版社原著要旨のみ",
+      "locations": [
+        "Abstract全体、反射範囲・温度・エネルギー収支模型"
+      ],
+      "limitations": [
+        "全文Methods、個体数、種別全測定条件"
+      ],
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json",
+      "independent_new_study": false
+    },
+    {
+      "source_id": "S-B03-020",
+      "source_origin": "research/batches/B03/sources.json",
+      "access": "著者公開原著PDFの本文",
+      "locations": [
+        "Results pp.1–4; Figs.1–2",
+        "Discussion pp.4–5"
+      ],
+      "limitations": [
+        "全個体IDの条件横断照合、補足生データの再解析"
+      ],
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json",
+      "independent_new_study": false
+    },
+    {
+      "source_id": "S-B03-002",
+      "source_origin": "research/batches/B03/sources.json",
+      "access": "原著PLOS全文の該当本文",
+      "locations": [
+        "Methods: Subjects, Colour measurements, Visual modelling",
+        "Results and Discussion"
+      ],
+      "limitations": [
+        "現行分類の未確定3ラベル対応の追加解決",
+        "独立な全科追試"
+      ],
+      "source_access_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json",
+      "independent_new_study": false
+    }
+  ],
+  "manuscript_dependency": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision",
+  "independent_studies_added": 2,
+  "scientific_completion": false,
+  "review_stage": "初稿の別担当AIレビューを受けて改訂。改訂版の別担当再確認待ち",
+  "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+  "initial_review_sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e",
+  "next_ids": {
+    "claim": "C-B03-105",
+    "search": "L-B03-134",
+    "source": "S-B03-034"
+  },
+  "depends_on_followups": [
+    "research/batches/B03/followups/2026-11-21-fluorescence/records.json"
+  ]
+}

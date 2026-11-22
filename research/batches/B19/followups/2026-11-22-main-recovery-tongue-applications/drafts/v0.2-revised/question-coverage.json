@@ -1,0 +1,440 @@
+{
+  "version": "v0.2-revised",
+  "edition_cutoff": "2026-11-20",
+  "formal_questions_count": 10,
+  "question_status_promotions": [],
+  "scientific_acceptance": false,
+  "chapter_acceptance": false,
+  "questions": [
+    {
+      "question_id": "Q10-01",
+      "question_text": "舌を狙い、伸ばし、獲物を保持し、戻して飲み込む各段階はどの器官で支えられるか。",
+      "source_question_ledger": "research/batches/B05/questions.json",
+      "existing_status": "限定的回答",
+      "status_changed": false,
+      "paragraph_ids": [
+        "CH10-RECOVERY-P001",
+        "CH10-RECOVERY-P020",
+        "CH10-RECOVERY-P021",
+        "CH10-RECOVERY-P022",
+        "CH10-RECOVERY-P023"
+      ],
+      "sections": [
+        "動きを測り、仕組みを推定する",
+        "保持して戻し、口の中で運ぶ",
+        "まだ比較できない範囲"
+      ],
+      "claim_ids": [
+        "C-B05-050",
+        "C-B05-069",
+        "C-B05-070",
+        "C-B05-071",
+        "C-B05-072"
+      ],
+      "source_ids": [
+        "S-B05-001",
+        "S-B05-004",
+        "S-B05-014",
+        "S-B05-016",
+        "S-B05-003",
+        "S-B05-010",
+        "S-B05-021"
+      ],
+      "additional_answer_scope": "動きを測り、仕組みを推定する / 保持して戻し、口の中で運ぶ / まだ比較できない範囲",
+      "remaining": "視覚の狙いはB04への接続が必要。食道内嚥下の定量と全種・全年齢の連続運動は未確認。",
+      "chapter_acceptance": false
+    },
+    {
+      "question_id": "Q10-02",
+      "question_text": "力を蓄えて放つ仕組みと、筋肉の働きはどの実験・計算で検証されるか。",
+      "source_question_ledger": "research/batches/B05/questions.json",
+      "existing_status": "限定的回答",
+      "status_changed": false,
+      "paragraph_ids": [
+        "CH10-RECOVERY-P001",
+        "CH10-RECOVERY-P002",
+        "CH10-RECOVERY-P003",
+        "CH10-RECOVERY-P004",
+        "CH10-RECOVERY-P005",
+        "CH10-RECOVERY-P006",
+        "CH10-RECOVERY-P008",
+        "CH10-RECOVERY-P015",
+        "CH10-RECOVERY-P016",
+        "CH10-RECOVERY-P023"
+      ],
+      "sections": [
+        "動きを測り、仕組みを推定する",
+        "温度と体格をそろえて比較する",
+        "粘液の測定と保持力のモデル",
+        "まだ比較できない範囲"
+      ],
+      "claim_ids": [
+        "C-B05-050",
+        "C-B05-051",
+        "C-B05-052",
+        "C-B05-053",
+        "C-B05-054",
+        "C-B05-055",
+        "C-B05-057",
+        "C-B05-064",
+        "C-B05-065",
+        "C-B05-072"
+      ],
+      "source_ids": [
+        "S-B05-001",
+        "S-B05-004",
+        "S-B05-014",
+        "S-B05-016",
+        "S-B05-002",
+        "S-B05-005",
+        "S-B05-020",
+        "S-B05-003",
+        "S-B05-010",
+        "S-B05-021"
+      ],
+      "additional_answer_scope": "動きを測り、仕組みを推定する / 温度と体格をそろえて比較する / 粘液の測定と保持力のモデル / まだ比較できない範囲",
+      "remaining": "2004電子付録と2025本文/式/補足を取得できず、モデル間の同一性・置換は未判定。鞘ひずみの直接測定は未解決。",
+      "chapter_acceptance": false
+    },
+    {
+      "question_id": "Q10-03",
+      "question_text": "舌の長さ、届く距離、速度、加速度、力を、体の大きさや温度の違いを保って比較できるか。",
+      "source_question_ledger": "research/batches/B05/questions.json",
+      "existing_status": "限定的回答",
+      "status_changed": false,
+      "paragraph_ids": [
+        "CH10-RECOVERY-P002",
+        "CH10-RECOVERY-P004",
+        "CH10-RECOVERY-P005",
+        "CH10-RECOVERY-P006",
+        "CH10-RECOVERY-P007",
+        "CH10-RECOVERY-P008",
+        "CH10-RECOVERY-P009",
+        "CH10-RECOVERY-P010",
+        "CH10-RECOVERY-P011",
+        "CH10-RECOVERY-P020"
+      ],
+      "sections": [
+        "動きを測り、仕組みを推定する",
+        "温度と体格をそろえて比較する",
+        "個体別の最高値を読む",
+        "保持して戻し、口の中で運ぶ"
+      ],
+      "claim_ids": [
+        "C-B05-051",
+        "C-B05-053",
+        "C-B05-054",
+        "C-B05-055",
+        "C-B05-056",
+        "C-B05-057",
+        "C-B05-058",
+        "C-B05-059",
+        "C-B05-060",
+        "C-B05-069"
+      ],
+      "source_ids": [
+        "S-B05-001",
+        "S-B05-002",
+        "S-B05-003",
+        "S-B05-021",
+        "S-B05-014"
+      ],
+      "additional_answer_scope": "動きを測り、仕組みを推定する / 温度と体格をそろえて比較する / 個体別の最高値を読む / 保持して戻し、口の中で運ぶ",
+      "remaining": "2010年15℃引戻し出力の不一致を維持。個体表の極値を同一試行へ結ぶ原系列なし。全種・全年齢の極値認定をしない。",
+      "chapter_acceptance": false
+    },
+    {
+      "question_id": "Q10-04",
+      "question_text": "獲物の保持には粘液、形、接触、引き戻しがどう関わり、それぞれの根拠は何か。",
+      "source_question_ledger": "research/batches/B05/questions.json",
+      "existing_status": "限定的回答",
+      "status_changed": false,
+      "paragraph_ids": [
+        "CH10-RECOVERY-P001",
+        "CH10-RECOVERY-P012",
+        "CH10-RECOVERY-P013",
+        "CH10-RECOVERY-P014",
+        "CH10-RECOVERY-P015",
+        "CH10-RECOVERY-P016",
+        "CH10-RECOVERY-P017",
+        "CH10-RECOVERY-P018",
+        "CH10-RECOVERY-P019"
+      ],
+      "sections": [
+        "動きを測り、仕組みを推定する",
+        "粘液の測定と保持力のモデル",
+        "保持して戻し、口の中で運ぶ"
+      ],
+      "claim_ids": [
+        "C-B05-050",
+        "C-B05-061",
+        "C-B05-062",
+        "C-B05-063",
+        "C-B05-064",
+        "C-B05-065",
+        "C-B05-066",
+        "C-B05-067",
+        "C-B05-068"
+      ],
+      "source_ids": [
+        "S-B05-001",
+        "S-B05-004",
+        "S-B05-014",
+        "S-B05-016",
+        "S-B05-005",
+        "S-B05-020"
+      ],
+      "additional_answer_scope": "動きを測り、仕組みを推定する / 粘液の測定と保持力のモデル / 保持して戻し、口の中で運ぶ",
+      "remaining": "全5個体の試行割付、自然捕食中の実接触面積・膜厚、吸引と粘性の同条件比較、2000年の統計対応は未確定。",
+      "chapter_acceptance": false
+    },
+    {
+      "question_id": "Q10-05",
+      "question_text": "成功率、届く範囲、失敗、幼体と成体、種間差から、この能力の制約をどう説明できるか。",
+      "source_question_ledger": "research/batches/B05/questions.json",
+      "existing_status": "限定的回答",
+      "status_changed": false,
+      "paragraph_ids": [
+        "CH10-RECOVERY-P009",
+        "CH10-RECOVERY-P011",
+        "CH10-RECOVERY-P016",
+        "CH10-RECOVERY-P017",
+        "CH10-RECOVERY-P018",
+        "CH10-RECOVERY-P022",
+        "CH10-RECOVERY-P023"
+      ],
+      "sections": [
+        "個体別の最高値を読む",
+        "粘液の測定と保持力のモデル",
+        "保持して戻し、口の中で運ぶ",
+        "まだ比較できない範囲"
+      ],
+      "claim_ids": [
+        "C-B05-058",
+        "C-B05-060",
+        "C-B05-065",
+        "C-B05-066",
+        "C-B05-067",
+        "C-B05-071",
+        "C-B05-072"
+      ],
+      "source_ids": [
+        "S-B05-003",
+        "S-B05-021",
+        "S-B05-020",
+        "S-B05-016",
+        "S-B05-001",
+        "S-B05-010"
+      ],
+      "additional_answer_scope": "個体別の最高値を読む / 粘液の測定と保持力のモデル / 保持して戻し、口の中で運ぶ / まだ比較できない範囲",
+      "remaining": "成功例選択/最高値表から失敗を含む全分母は得られない。野外距離別成功率、幼成体連続比較は追加できていない。",
+      "chapter_acceptance": false
+    },
+    {
+      "question_id": "Q30-01",
+      "question_text": "本書を通して、よくある誤解のどれを、どの対象・条件に限って訂正できたか。",
+      "source_question_ledger": "research/batches/B18/questions.json",
+      "existing_status": "調査中",
+      "status_changed": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P001",
+        "CH30-RECOVERY-P002",
+        "CH30-RECOVERY-P003",
+        "CH30-RECOVERY-P006",
+        "CH30-RECOVERY-P008",
+        "CH30-RECOVERY-P010",
+        "CH30-RECOVERY-P013",
+        "CH30-RECOVERY-P020",
+        "CH30-RECOVERY-P021"
+      ],
+      "sections": [
+        "何を生き物から借りたのか",
+        "人工の舌を飛ばして引く",
+        "触れた圧力を色へつなぐ",
+        "色が変わる材料の形を保つ",
+        "背景色を読み、温度で色を制御する",
+        "実物の試験と数値計算を分ける",
+        "誤解を直し、残る問いを示す"
+      ],
+      "claim_ids": [
+        "C-B18-050",
+        "C-B18-051",
+        "C-B18-052",
+        "C-B18-055",
+        "C-B18-057",
+        "C-B18-059",
+        "C-B18-062",
+        "C-B18-069",
+        "C-B18-070"
+      ],
+      "source_ids": [
+        "S-B18-001",
+        "S-B18-002",
+        "S-B18-004",
+        "S-B18-006",
+        "S-B18-007",
+        "S-B05-003",
+        "S-B05-020",
+        "S-B05-021"
+      ],
+      "additional_answer_scope": "何を生き物から借りたのか / 人工の舌を飛ばして引く / 触れた圧力を色へつなぐ / 色が変わる材料の形を保つ / 背景色を読み、温度で色を制御する / 実物の試験と数値計算を分ける / 誤解を直し、残る問いを示す",
+      "remaining": "舌・人工装置の測定量混同は訂正できるが、全書のよくある誤解の対象別総点検は未完。",
+      "chapter_acceptance": false
+    },
+    {
+      "question_id": "Q30-02",
+      "question_text": "生態、進化、感覚、繁殖、文化史で、現在の資料から答えられない問いは何か。",
+      "source_question_ledger": "research/batches/B18/questions.json",
+      "existing_status": "調査中",
+      "status_changed": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P005",
+        "CH30-RECOVERY-P012",
+        "CH30-RECOVERY-P020",
+        "CH30-RECOVERY-P022"
+      ],
+      "sections": [
+        "人工の舌を飛ばして引く",
+        "色が変わる材料の形を保つ",
+        "実物の試験と数値計算を分ける",
+        "誤解を直し、残る問いを示す"
+      ],
+      "claim_ids": [
+        "C-B18-054",
+        "C-B18-061",
+        "C-B18-069",
+        "C-B18-071"
+      ],
+      "source_ids": [
+        "S-B18-001",
+        "S-B18-004",
+        "S-B18-006",
+        "S-B18-007",
+        "S-B18-020"
+      ],
+      "additional_answer_scope": "人工の舌を飛ばして引く / 色が変わる材料の形を保つ / 実物の試験と数値計算を分ける / 誤解を直し、残る問いを示す",
+      "remaining": "人工装置の検知試験等の不足を示したのみ。生態・進化・感覚・繁殖・文化史の各分野の全未解決棚卸しは未完。",
+      "chapter_acceptance": false
+    },
+    {
+      "question_id": "Q30-03",
+      "question_text": "カメレオンを手掛かりにした材料、光学、機械などは、実証・試作・構想のどの段階にあるか。",
+      "source_question_ledger": "research/batches/B18/questions.json",
+      "existing_status": "限定的回答",
+      "status_changed": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P001",
+        "CH30-RECOVERY-P002",
+        "CH30-RECOVERY-P003",
+        "CH30-RECOVERY-P004",
+        "CH30-RECOVERY-P005",
+        "CH30-RECOVERY-P006",
+        "CH30-RECOVERY-P007",
+        "CH30-RECOVERY-P008",
+        "CH30-RECOVERY-P009",
+        "CH30-RECOVERY-P010",
+        "CH30-RECOVERY-P011",
+        "CH30-RECOVERY-P012",
+        "CH30-RECOVERY-P013",
+        "CH30-RECOVERY-P014",
+        "CH30-RECOVERY-P015",
+        "CH30-RECOVERY-P016",
+        "CH30-RECOVERY-P017",
+        "CH30-RECOVERY-P018",
+        "CH30-RECOVERY-P019",
+        "CH30-RECOVERY-P020"
+      ],
+      "sections": [
+        "何を生き物から借りたのか",
+        "人工の舌を飛ばして引く",
+        "触れた圧力を色へつなぐ",
+        "色が変わる材料の形を保つ",
+        "背景色を読み、温度で色を制御する",
+        "反復回数と公開表を読む",
+        "実物の試験と数値計算を分ける"
+      ],
+      "claim_ids": [
+        "C-B18-050",
+        "C-B18-051",
+        "C-B18-052",
+        "C-B18-053",
+        "C-B18-054",
+        "C-B18-055",
+        "C-B18-056",
+        "C-B18-057",
+        "C-B18-058",
+        "C-B18-059",
+        "C-B18-060",
+        "C-B18-061",
+        "C-B18-062",
+        "C-B18-063",
+        "C-B18-064",
+        "C-B18-065",
+        "C-B18-066",
+        "C-B18-067",
+        "C-B18-068",
+        "C-B18-069"
+      ],
+      "source_ids": [
+        "S-B18-001",
+        "S-B18-002",
+        "S-B18-004",
+        "S-B18-006",
+        "S-B18-003",
+        "S-B18-009",
+        "S-B18-007"
+      ],
+      "additional_answer_scope": "何を生き物から借りたのか / 人工の舌を飛ばして引く / 触れた圧力を色へつなぐ / 色が変わる材料の形を保つ / 背景色を読み、温度で色を制御する / 反復回数と公開表を読む / 実物の試験と数値計算を分ける",
+      "remaining": "4研究の範囲に限る。独立製作数、実使用試験、2015色対応/2019寸法/2021特性時間・SDの差は未解決。全後続研究の網羅ではない。",
+      "chapter_acceptance": false
+    },
+    {
+      "question_id": "Q30-04",
+      "question_text": "芸術や創作で生き物の特徴を使うとき、観察された事実、誇張、独自設定をどう整理できるか。",
+      "source_question_ledger": "research/batches/B18/questions.json",
+      "existing_status": "調査中",
+      "status_changed": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P023"
+      ],
+      "sections": [
+        "創作と更新のために根拠を残す"
+      ],
+      "claim_ids": [
+        "C-B18-072"
+      ],
+      "source_ids": [
+        "S-B18-001",
+        "S-B18-020"
+      ],
+      "additional_answer_scope": "創作と更新のために根拠を残す",
+      "remaining": "編集提案と短い架空例。B11～B13の個別作品・作者意図・歴史的意味の照合は本追補では行っていない。",
+      "chapter_acceptance": false
+    },
+    {
+      "question_id": "Q30-05",
+      "question_text": "新しい発見や分類改訂を受けて、この本のどの記録を更新すればよいか。",
+      "source_question_ledger": "research/batches/B18/questions.json",
+      "existing_status": "限定的回答",
+      "status_changed": false,
+      "paragraph_ids": [
+        "CH30-RECOVERY-P024",
+        "CH30-RECOVERY-P025"
+      ],
+      "sections": [
+        "創作と更新のために根拠を残す"
+      ],
+      "claim_ids": [
+        "C-B18-073",
+        "C-B18-074"
+      ],
+      "source_ids": [
+        "S-B18-020"
+      ],
+      "additional_answer_scope": "創作と更新のために根拠を残す",
+      "remaining": "編集方法を示した。実際の全台帳更新や分類版変更・全章受入は行わない。",
+      "chapter_acceptance": false
+    }
+  ],
+  "revision_note": "TA-R01の実験手順を本文・C-B05-069と同期。正式10問、段落の対応、質問状態は変更しない。"
+}

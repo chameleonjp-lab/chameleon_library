@@ -1,0 +1,78 @@
+{
+  "reviewer": "root, independent of color_vision author",
+  "scope": "Original XLSX XML cells checked independently against extracted inputs; linear regression using Python statistics and scipy F survival function. Original PDF pages 7 and 8 visually read.",
+  "dataset_doi": "10.5061/dryad.vv6rn82",
+  "article_doi": "10.1093/beheco/ary076",
+  "source_xlsx_sha256": "983d2dfe77d6803ba0a1bd0814c5c56def09dae35484f006cc78bf82095dd485",
+  "input_cell_mismatches": [],
+  "regressions": [
+    {
+      "column": "AH",
+      "body_region": "head",
+      "n": 13,
+      "rows": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        11,
+        17,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "r_squared": 0.36869635313329474,
+      "F": 6.424261771012013,
+      "p_two_sided": 0.027744727498837392,
+      "slope": -14.822624809986847,
+      "df": [
+        1,
+        11
+      ]
+    },
+    {
+      "column": "AA",
+      "body_region": "stripe",
+      "n": 13,
+      "rows": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        11,
+        17,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "r_squared": 0.07436654512764529,
+      "F": 0.8837537062842065,
+      "p_two_sided": 0.36736117260431156,
+      "slope": -6.657014422102309,
+      "df": [
+        1,
+        11
+      ]
+    }
+  ],
+  "figure_4b_reported": {
+    "r_squared": 0.37,
+    "p": 0.028
+  },
+  "article_p7_reported_F": 6.42,
+  "conclusion": "図4bは頭部AH列の13行で再現し、縞AA列では再現しない。本文p7のstripe表記と図4のhead表記を両方保存。これだけでモデル平均全体や著者意図は確定しない。",
+  "not_checked": [
+    "All multimodel summaries",
+    "Author corrections",
+    "All raw video/color measurement steps"
+  ],
+  "scientific_chapter_acceptance": false
+}

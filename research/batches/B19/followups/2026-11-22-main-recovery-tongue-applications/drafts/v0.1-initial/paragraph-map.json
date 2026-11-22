@@ -1,0 +1,1081 @@
+{
+  "schema_version": "1.0",
+  "version": "v0.1-initial",
+  "edition_cutoff": "2026-11-20",
+  "count_policy": "textからUnicode空白だけを除く。見出し・編集注・根拠注を含めない。",
+  "scientific_acceptance": false,
+  "chapter_acceptance": false,
+  "paragraphs": [
+    {
+      "paragraph_id": "CH10-RECOVERY-P001",
+      "chapter_id": "CH10",
+      "section": "動きを測り、仕組みを推定する",
+      "text": "舌の動きを理解するには、目に見える動作と、そこから計算する力の働きを結び付けたい。発射では、舌内の細長い骨格と周囲の筋や組織が動く。獲物に触れると、舌先の形と液体の層が保持に関わる。さらに、引き戻す筋が働き、口の中へ運ばれた餌は顎や舌骨の動きで処理される。ただし、これらを調べた論文は、別の個体を別の装置で測っている。一つの連続映像から全過程の力を直接測った結果としてつなげることはできない。",
+      "claim_ids": [
+        "C-B05-050"
+      ],
+      "source_ids": [
+        "S-B05-001",
+        "S-B05-004",
+        "S-B05-014",
+        "S-B05-016"
+      ],
+      "question_ids": [
+        "Q10-01",
+        "Q10-02",
+        "Q10-04"
+      ],
+      "exact_locations": "de Groot2004 §§3–5; Herrel2000 Fig.8/Table1; Herrel2001 Methods/Fig.2; So1992 Methods/Results",
+      "limitations": "視覚による狙いの決定と食道内嚥下をこの組合せだけで説明しない。",
+      "evidence_kind": "複数原著の範囲を保った統合",
+      "scientific_acceptance": false,
+      "text_sha256": "640804269aa461997add0de7e4e8d7eebccd32f0d69c3b45e8e734ea0b4835ef",
+      "body_characters_excluding_whitespace": 196
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P002",
+      "chapter_id": "CH10",
+      "section": "動きを測り、仕組みを推定する",
+      "text": "2004年の研究では、通常の高速撮影に加え、体の内部を透かして見るエックス線撮影を使った。通常撮影は原著名Chamaeleo pardalisの1個体で13記録、C. melleriの1個体で25記録であり、透視したのは後者と同じ個体だった。骨格や筋に置いた目印を追えば、外から見える舌先だけでなく、内部の各部がいつ前進するかを比べられる。通常映像は毎秒250コマ、透視映像は毎秒500コマであり、記録数38を動物38個体と読むことも、二つの撮影を独立した個体群と数えることもできない。",
+      "claim_ids": [
+        "C-B05-051"
+      ],
+      "source_ids": [
+        "S-B05-001"
+      ],
+      "question_ids": [
+        "Q10-02",
+        "Q10-03"
+      ],
+      "exact_locations": "§3 pp.764–765, Fig.5",
+      "limitations": "電子付録Aは未取得。原映像を再解析していない。",
+      "evidence_kind": "一次資料の該当箇所に基づく説明",
+      "scientific_acceptance": false,
+      "text_sha256": "c97892b3b0009bfa3fd8f374cc420414fa9c906643eef321c34a6dc39d253268",
+      "body_characters_excluding_whitespace": 241
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P003",
+      "chapter_id": "CH10",
+      "section": "動きを測り、仕組みを推定する",
+      "text": "透視像では、発射の約0.2秒前から、加速を担う筋を含む区間が長くなる様子が見えた。標識間の最大増加は約25％で、筋がその区間の約75％を占めるとして、筋自体の伸びを約33％と見積もっている。ここには、目印の移動を測る段階と、組織の長さへ換算する段階がある。骨格を包む薄い鞘に大きな目印を入れると滑りを妨げるため、鞘そのものの伸びは直接測れていない。変形に蓄えたエネルギーが発射を助けるという説明は、形態、動き、出力の計算を合わせた仮説として読む。",
+      "claim_ids": [
+        "C-B05-052"
+      ],
+      "source_ids": [
+        "S-B05-001"
+      ],
+      "question_ids": [
+        "Q10-02"
+      ],
+      "exact_locations": "§4b–c pp.765–767; §5 pp.767–769",
+      "limitations": "筋長換算を鞘の直接ひずみ計測としない。",
+      "evidence_kind": "一次資料の該当箇所に基づく説明",
+      "scientific_acceptance": false,
+      "text_sha256": "8226d4630775c5b2b07a3227ad6dee466d7a39f1ea51595e3c5cedd53492b059",
+      "body_characters_excluding_whitespace": 223
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P004",
+      "chapter_id": "CH10",
+      "section": "動きを測り、仕組みを推定する",
+      "text": "出力は、仕事をする速さを表す量である。この研究の計算では、舌の軟らかい部分を一つの質点とみなし、質量m、加速度a、速度vからP＝mavと置く。そして舌の速度を、骨格が進む速度と、その上を組織が滑る相対速度に分けた。ピーク出力の時点では、軟らかい部分を通る寄与が90％を超える。一方、運動全体で出力を時間に沿って足し合わせた仕事の割合は、軟らかい部分が約85％、骨格を通る部分が約15％だった。90％と85％は、異なる時点・量を比べた数字なので、互いの訂正値ではない。",
+      "claim_ids": [
+        "C-B05-053"
+      ],
+      "source_ids": [
+        "S-B05-001"
+      ],
+      "question_ids": [
+        "Q10-02",
+        "Q10-03"
+      ],
+      "exact_locations": "§4d p.767, Fig.6; Ptotal=m_tongue a_tongue v_tongue; vslide=vtongue−vent",
+      "limitations": "各経路の力を別々の力計で直接測定したものではない。",
+      "evidence_kind": "モデル式と図の照合",
+      "scientific_acceptance": false,
+      "text_sha256": "3a35fafdfc7e66e17a271ce2f2cc6f89e8a9a041348352b6a34ffe6af7ccf8a2",
+      "body_characters_excluding_whitespace": 233
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P005",
+      "chapter_id": "CH10",
+      "section": "動きを測り、仕組みを推定する",
+      "text": "同論文の数値を使って計算の意味を確かめると、4グラムの舌が毎秒6メートルで進む運動エネルギーは、質量×速度の二乗÷2により0.072ジュールになる。2グラムの筋が0.2秒かけてその全量を蓄えたと置くなら、準備中の平均出力は筋1キログラム当たり180ワットである。蓄える割合を80％と置いた場合は144ワットになる。いずれも、著者が置いた値から求める平均の計算である。発射中の短い時間に現れる最大出力と同じ欄へ並べると、蓄える時間と放つ時間の違いが消えてしまう。",
+      "claim_ids": [
+        "C-B05-054"
+      ],
+      "source_ids": [
+        "S-B05-001"
+      ],
+      "question_ids": [
+        "Q10-02",
+        "Q10-03"
+      ],
+      "exact_locations": "Discussion §5 pp.768–769; calculations.json deGroot2004_energy",
+      "limitations": "80％はこの計算の仮定。Fig.6全運動の85％を差し替えたものではない。",
+      "evidence_kind": "原著の仮定に基づく自作検算",
+      "scientific_acceptance": false,
+      "text_sha256": "68201c82e384eb48fea88ac337294422e545c3d3b3082df680e4188e992c71b1",
+      "body_characters_excluding_whitespace": 230
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P006",
+      "chapter_id": "CH10",
+      "section": "温度と体格をそろえて比較する",
+      "text": "温度の違いを調べた2010年の実験では、Chamaeleo calyptratusの5個体を15、25、35℃で撮影した。各温度に少なくとも1時間慣らし、撮影直後に口内で測った体温が目標から1℃以内の記録を使った。4個体では各温度10回、もう1個体では各温度5回で、合計135回となる。餌は糸で吊った網上のコオロギで、固定した標的が舌を急に止めないようにしていた。この条件があって初めて、温度による動きの差を比較できる。設定温度だけを取り出し、全種の飼育に適した温度と読み替えることはできない。",
+      "claim_ids": [
+        "C-B05-055"
+      ],
+      "source_ids": [
+        "S-B05-002"
+      ],
+      "question_ids": [
+        "Q10-02",
+        "Q10-03"
+      ],
+      "exact_locations": "Materials and Methods, Animals/Experimental design/Kinematics",
+      "limitations": "設定は実験比較用。飼育推奨ではない。個体間の試行数も均等ではない。",
+      "evidence_kind": "一次資料の該当箇所に基づく説明",
+      "scientific_acceptance": false,
+      "text_sha256": "774a49514302c3af99de332df90b4b0593956615b39dc2b63b0a038a07f62a2c",
+      "body_characters_excluding_whitespace": 246
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P007",
+      "chapter_id": "CH10",
+      "section": "温度と体格をそろえて比較する",
+      "text": "表に載る発射速度も、135回の映像をそのまま平均した値ではない。各個体について到達距離を12.5センチメートルにそろえるように予測し、その5個体の値をまとめている。15℃では毎秒3.4±0.1メートル、35℃では4.4±0.1メートルで、±は平均の推定に伴う標準誤差を示す。これを個体の全ばらつきや測定器の誤差と同一視しない。同じ論文の15℃の引戻し出力には本文と表の食い違いが残るため、そこだけ一方の値を選んで温度効果の説明を完成させることも避ける。",
+      "claim_ids": [
+        "C-B05-056"
+      ],
+      "source_ids": [
+        "S-B05-002"
+      ],
+      "question_ids": [
+        "Q10-03"
+      ],
+      "exact_locations": "Results; Table2 and caption",
+      "limitations": "引戻し15℃本文34.4と表69±12 W/kgは未解決のまま。",
+      "evidence_kind": "一次資料の該当箇所に基づく説明",
+      "scientific_acceptance": false,
+      "text_sha256": "d612dfe38f0a839b577fb697622a27cc82558f7ba998fe50afe1e59cb1c30a1f",
+      "body_characters_excluding_whitespace": 226
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P008",
+      "chapter_id": "CH10",
+      "section": "温度と体格をそろえて比較する",
+      "text": "映像から力の働きを求めるには、さらに手順がある。舌先の位置の列を滑らかにし、時間に対する変化から速度、速度の変化から加速度を求める。筋の質量当たりの出力には、同じ瞬間の速度と加速度の積を使い、動かされる質量と筋の質量の違いを補正する。2010年研究の質量比は、撮影とは別の7個体で測った。したがって、動画で見えた位置、処理して得た加速度、筋量を仮定して換算した出力は、順番につながる別の量である。「強い舌」という一語では、この違いを表せない。",
+      "claim_ids": [
+        "C-B05-057"
+      ],
+      "source_ids": [
+        "S-B05-002"
+      ],
+      "question_ids": [
+        "Q10-02",
+        "Q10-03"
+      ],
+      "exact_locations": "Materials and Methods, Kinematic analysis; tongue mass fractions in seven additional animals",
+      "limitations": "位置追跡や平滑化を本追補で独立再解析したわけではない。",
+      "evidence_kind": "一次資料の該当箇所に基づく説明",
+      "scientific_acceptance": false,
+      "text_sha256": "30bd5dd0bd0c28d763d4a001aa370c5d2d3343d331028f5623b9d709941321c0",
+      "body_characters_excluding_whitespace": 221
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P009",
+      "chapter_id": "CH10",
+      "section": "個体別の最高値を読む",
+      "text": "2016年の種間比較は、本文だけでなく補足の個体別表まで読むと、数字の由来がはっきりする。表S1の55個体についてn欄を合計すると、本文の279採食記録と一致する。ただし1個体当たりは1～10回で、同じ回数ずつ測ったわけではない。表は各個体の採用記録から最も高い性能を取り出し、発射時間だけは最短を示す。多く測った個体ほど高い値を得る機会も増え得るため、最高値の比較を、そのまま日常の平均的な性能の比較へ移すことはできない。",
+      "claim_ids": [
+        "C-B05-058"
+      ],
+      "source_ids": [
+        "S-B05-003",
+        "S-B05-021"
+      ],
+      "question_ids": [
+        "Q10-03",
+        "Q10-05"
+      ],
+      "exact_locations": "Supplement TableS1 pp.2–3; Methods; calculations.json anderson2016_table_s1",
+      "limitations": "各分類群の母集団平均や野外成功率の表ではない。",
+      "evidence_kind": "個体表の追加取得と自作集計",
+      "scientific_acceptance": false,
+      "text_sha256": "09fc15d3839e94c1f92a3470a92d682a5706df0f87f8078c49c253a739da12e9",
+      "body_characters_excluding_whitespace": 212
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P010",
+      "chapter_id": "CH10",
+      "section": "個体別の最高値を読む",
+      "text": "最大加速度毎秒毎秒2590メートルと、筋量当たりの最大出力14040ワットを示すのは、表のspinosus02というRhampholeon spinosusの雄である。この個体は尾を除く頭胴長が47ミリメートルで、8回の採食記録を持つ。最長到達距離116ミリメートルを頭胴長で割ると約2.47倍になる。約2.5倍という表現は、この個体、この距離の定義、この測定条件を伴う。一方、単独で最も高い速度、毎秒5.41メートルを示したのは、別種Rieppeleon brevicaudatusのBrev01という個体だった。",
+      "claim_ids": [
+        "C-B05-059"
+      ],
+      "source_ids": [
+        "S-B05-003",
+        "S-B05-021"
+      ],
+      "question_ids": [
+        "Q10-03"
+      ],
+      "exact_locations": "Supplement TableS1 p.3, spinosus02/Brev01; calculations.json anderson2016_table_s1",
+      "limitations": "種全体や科全体の上限値として認定しない。表の別列は同一試行とは限らない。",
+      "evidence_kind": "個体表の照合と比の検算",
+      "scientific_acceptance": false,
+      "text_sha256": "d0830db45a2b4f2fc5d0cc2d52cef9e631efc3dfa9dd34d4c0a6383e20c5fad2",
+      "body_characters_excluding_whitespace": 256
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P011",
+      "chapter_id": "CH10",
+      "section": "個体別の最高値を読む",
+      "text": "同じ行に載る数値でも、一回の発射をまとめた組とは限らない。最長距離を示した試行と最大加速度を示した試行が異なることを、表の作り方は許している。さらに一回の発射の中でも、最高速度の時刻と最大加速度の時刻は違い得る。別々に取り出した両者を掛けても、その舌が実際に出した最大出力にはならない。小さい種類で加速度や体格比の到達距離が大きいという傾向も、「小さいほど絶対速度が速い」「幼体は成体より速い」という二つの主張へ自動的には広がらない。",
+      "claim_ids": [
+        "C-B05-060"
+      ],
+      "source_ids": [
+        "S-B05-003",
+        "S-B05-021"
+      ],
+      "question_ids": [
+        "Q10-03",
+        "Q10-05"
+      ],
+      "exact_locations": "Supplement TableS1 p.3 note; Main Table2; Methods data analysis",
+      "limitations": "全年齢を追跡した成長実験ではない。",
+      "evidence_kind": "原表定義と計算手順からの限定的推論",
+      "scientific_acceptance": false,
+      "text_sha256": "2915d357f1e964f062e7f1bd77d437b6b0dc517bffcc1ecdb1702113106347c9",
+      "body_characters_excluding_whitespace": 217
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P012",
+      "chapter_id": "CH10",
+      "section": "粘液の測定と保持力のモデル",
+      "text": "粘液を扱った2016年の研究では、今回確認した補足に、実験全体でChamaeleo calyptratusを5個体使ったと記されている。水分の蒸発を調べるための5発射と、粘度を求めるための別の7発射も区別されていた。本文の粘度の図は3個体の7系列を示す。このため、5個体、3個体、7発射は互いに置き換えられない。全体の5個体と各測定の個体を完全に対応させる一覧は見つかっておらず、各発射を独立した動物の測定として増やして数えない。",
+      "claim_ids": [
+        "C-B05-061"
+      ],
+      "source_ids": [
+        "S-B05-005",
+        "S-B05-020"
+      ],
+      "question_ids": [
+        "Q10-04"
+      ],
+      "exact_locations": "Supplement §I p.1; Main Fig.1 p.2 in advance-online PDF",
+      "limitations": "全体個体と各系列の個体別対応は不明。",
+      "evidence_kind": "公式補足の新規取得",
+      "scientific_acceptance": false,
+      "text_sha256": "a70431d4bea39afd2c61f923cae1819e0c924bf2ac5e56c0e935620714e85b5b",
+      "body_characters_excluding_whitespace": 214
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P013",
+      "chapter_id": "CH10",
+      "section": "粘液の測定と保持力のモデル",
+      "text": "ここで測るのは、液体が流れるときの抵抗の大きさ、粘度である。舌先をスライドガラスへ触れさせて液を採り、10度傾けた面で鋼球が転がる速さを毎秒250コマで記録した。球の半径は1.75ミリメートル、質量は0.175グラムで、液膜の厚さは質量と写真の面積から見積もる。既知の粘度を持つシリコーン油で方法を確かめ、球の一定速度と膜厚などを式へ入れると、粘度は約0.4パスカル秒となる。本追補の中心値だけの代入は約0.39で、丸めた報告値と整合するが、誤差評価まで再現したことにはならない。",
+      "claim_ids": [
+        "C-B05-062"
+      ],
+      "source_ids": [
+        "S-B05-005",
+        "S-B05-020"
+      ],
+      "question_ids": [
+        "Q10-04"
+      ],
+      "exact_locations": "Main Eq.(1)/Fig.1; Supplement §I–II pp.1–2/Fig.2; calculations.json brau2016_model",
+      "limitations": "人の唾液は同時測定でない。0.4±0.1 Pa sの不確かさの独立再現ではない。",
+      "evidence_kind": "原著方法・較正・式の追加照合",
+      "scientific_acceptance": false,
+      "text_sha256": "b775e191778fc7ab634313f441dd817cf274b23a9cb8d46eae02241d4cf1b90f",
+      "body_characters_excluding_whitespace": 240
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P014",
+      "chapter_id": "CH10",
+      "section": "粘液の測定と保持力のモデル",
+      "text": "測定したガラス上の液膜と、生きた舌先に残る液の厚さも同じではない。ガラス上では25±10マイクロメートルと見積もり、モデルでは舌側の初期の厚さをその2倍と仮定した。薄く置きすぎると保持力を大きく予測してしまうためである。また、採取液の質量変化から求めた蒸発の代表時間は21±1秒で、鋼球を測る4～5秒より長かった。この確認は短い測定中の影響を評価するためのものだ。液がいつまでも乾かないことや、自然の舌先で膜厚が常に50マイクロメートルに保たれることを示してはいない。",
+      "claim_ids": [
+        "C-B05-063"
+      ],
+      "source_ids": [
+        "S-B05-005",
+        "S-B05-020"
+      ],
+      "question_ids": [
+        "Q10-04"
+      ],
+      "exact_locations": "Supplement §I p.1/Fig.1; Main viscosity measurement",
+      "limitations": "厚さ2倍は直接測定でなく仮定。環境全般への蒸発特性の外挿をしない。",
+      "evidence_kind": "一次資料の該当箇所に基づく説明",
+      "scientific_acceptance": false,
+      "text_sha256": "bd35e213d117eeed25e95db479214362e3b4315cce544114c601242f67d6c933",
+      "body_characters_excluding_whitespace": 234
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P015",
+      "chapter_id": "CH10",
+      "section": "粘液の測定と保持力のモデル",
+      "text": "付着の計算では、舌と獲物をそれぞれ質量を持つ点で表し、その間に液の層を置く。舌には引戻し力から付着力を引いた力が働き、獲物には付着力が働く、として両方の運動を追う。液の体積が一定という条件では、付着力は粘度、液の体積の二乗、液層が広がる速さに比例し、厚さの五乗で割る形になる。したがって、粘度が何倍かという比較だけで、保持力が何倍になるとは決められない。触れ合う面積や初期の厚さ、舌と獲物が離れようとする速さをそろえて考える必要がある。",
+      "claim_ids": [
+        "C-B05-064"
+      ],
+      "source_ids": [
+        "S-B05-005",
+        "S-B05-020"
+      ],
+      "question_ids": [
+        "Q10-02",
+        "Q10-04"
+      ],
+      "exact_locations": "Main Eqs.(2)–(4), Fig.2; Supplement §VII.C Eq.(16)",
+      "limitations": "液体を一定体積の粘性流体として扱うモデルで、実獲物の全形状を再現しない。",
+      "evidence_kind": "物理モデルの平易な説明",
+      "scientific_acceptance": false,
+      "text_sha256": "34cefa46c82a72dd6b975b3f469c767f946cf38e280b0185b3a8979f9745eabc",
+      "body_characters_excluding_whitespace": 218
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P016",
+      "chapter_id": "CH10",
+      "section": "粘液の測定と保持力のモデル",
+      "text": "補足には、保持できる最大の獲物質量を見積もる別の導き方もある。初期接触面積をΣ、初期厚さをh₀、粘度をη、引戻し力のする仕事をWとすると、予測質量はη²Σ⁴をh₀⁴Wで割った量に比例する。この近似は舌の運動エネルギーなどを省いた条件で成り立つ。例えば、他の値を固定して接触面積だけを半分にすると、予測質量は16分の1になる。接触面積の見積もりが結論に強く関わるとわかるが、これはモデル内の感度であり、実際の捕食で面積を半分にした比較実験ではない。",
+      "claim_ids": [
+        "C-B05-065"
+      ],
+      "source_ids": [
+        "S-B05-020"
+      ],
+      "question_ids": [
+        "Q10-02",
+        "Q10-04",
+        "Q10-05"
+      ],
+      "exact_locations": "Supplement §VII.C p.5 Eq.(16): m*p=9η²Σ⁴/(128π²h0⁴W); calculations.json brau2016_model",
+      "limitations": "舌の運動エネルギーと付着力の仕事を無視する近似。飼育時の餌の上限に使わない。",
+      "evidence_kind": "補足モデルの追加照合と自作検算",
+      "scientific_acceptance": false,
+      "text_sha256": "c790c90939871fa3cdd362e0d46c477f5e0005505389fb4415dd9a5fa3e82de6",
+      "body_characters_excluding_whitespace": 223
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P017",
+      "chapter_id": "CH10",
+      "section": "粘液の測定と保持力のモデル",
+      "text": "接触の向きも、モデルで別に検討されている。舌が獲物の表面に対して垂直に引く場合から45度ずれると、補足の式では予測する最大獲物の体積の立方根が約0.445倍になる。体積へ戻せば約0.088倍であり、「半分近い質量まで保持できる」という意味ではない。ただし、ここでは接触面積の向きによる変化を単純化している。45度での生体の成功率を測った値ではなく、獲物の形と引く向きを省いた推定に、どのような制約があり得るかを示す計算である。",
+      "claim_ids": [
+        "C-B05-066"
+      ],
+      "source_ids": [
+        "S-B05-020"
+      ],
+      "question_ids": [
+        "Q10-04",
+        "Q10-05"
+      ],
+      "exact_locations": "Supplement §VII.F pp.6–7, Eq.(23)/Figs11–12; calculations.json brau2016_model",
+      "limitations": "方向と有効接触面積の近似を置いた予測。角度別生体試行の成功率ではない。",
+      "evidence_kind": "補足式の追加照合と自作検算",
+      "scientific_acceptance": false,
+      "text_sha256": "32559d7993cb2a8228e8d32bb69ac62334d89bf4fb685595d1399b17fa17210a",
+      "body_characters_excluding_whitespace": 213
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P018",
+      "chapter_id": "CH10",
+      "section": "粘液の測定と保持力のモデル",
+      "text": "モデルに入れる形態の値にも出自がある。補足で使った105標本、論文表記23種の値は、既報の形態研究から持ち込んだ資料であり、この粘液研究で新たに105個体の捕食を撮影したわけではない。舌先の接触面積にも、舌の断面と半球状の形から近似する段階がある。モデル曲線と多様なカメレオンの値が比較できても、全種類で粘液の性質と実際の接触面積を測り終えたことにはならない。同じ資料の再利用を、新しい独立実験として数えないことが比較の土台になる。",
+      "claim_ids": [
+        "C-B05-067"
+      ],
+      "source_ids": [
+        "S-B05-020"
+      ],
+      "question_ids": [
+        "Q10-04",
+        "Q10-05"
+      ],
+      "exact_locations": "Supplement §III pp.2–3, Eqs.(2)–(8), reference7 (Anderson et al.2012)",
+      "limitations": "引用元の105標本全データを今回直接再取得したわけではない。補足に記す利用関係を確認した。",
+      "evidence_kind": "一次資料の該当箇所に基づく説明",
+      "scientific_acceptance": false,
+      "text_sha256": "5e8c4a6d30d7ba81f4d692fbf8f29847c0e8900504cb2f35a04e47201ea00261",
+      "body_characters_excluding_whitespace": 216
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P019",
+      "chapter_id": "CH10",
+      "section": "保持して戻し、口の中で運ぶ",
+      "text": "粘性の計算が十分な保持を説明できても、別の機構が存在しないとは決まらない。2000年の研究が吸引の寄与を調べたのは、麻酔した3個体の舌へガラス管を当て、管の開閉と筋刺激を変える試験だった。表の繰返し数を足すと56になるが、動物56個体の結果ではなく、本文の統計の自由度との対応にも未解決が残る。自然の獲物を引く状況、粘液の鋼球試験、ガラス管の保持試験は、それぞれ答えられる問いが異なる。各機構の割合を一つに決めるには、同じ接触条件での比較が必要になる。",
+      "claim_ids": [
+        "C-B05-068"
+      ],
+      "source_ids": [
+        "S-B05-004",
+        "S-B05-005",
+        "S-B05-020"
+      ],
+      "question_ids": [
+        "Q10-04"
+      ],
+      "exact_locations": "Herrel2000 p.3261 Fig.8/Table1; Brau2016 main model; calculations.json herrel2000_table1",
+      "limitations": "吸引約70％を自然捕食全般へ移さない。表のn和と統計自由度の不一致は解消しない。",
+      "evidence_kind": "異なる測定の比較",
+      "scientific_acceptance": false,
+      "text_sha256": "e4b849dbce03e9d162ff47451d08fbb7d8ca2882abe6b1101f8f021ddadb9d66",
+      "body_characters_excluding_whitespace": 226
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P020",
+      "chapter_id": "CH10",
+      "section": "保持して戻し、口の中で運ぶ",
+      "text": "引戻し筋を調べた2001年の実験では、力計につないだ餌を生体に捕らえさせた。原著名C. oustaletiの雌1個体とC. calyptratusの雌2個体で、各50回以上を測っている。図には距離ごとの大きい力を選んで示しており、その選択値を全採食の平均と読み替えない。生体の3個体とは別に、C. calyptratusの4個体から得た筋を刺激する実験も行った。生体が距離を変えて引く能力と、筋そのものが長さを変えながら力を出す性質を、異なる測定で確かめようとした研究である。",
+      "claim_ids": [
+        "C-B05-069"
+      ],
+      "source_ids": [
+        "S-B05-014"
+      ],
+      "question_ids": [
+        "Q10-01",
+        "Q10-03"
+      ],
+      "exact_locations": "Methods p.3622; Results/Figs2–3 p.3623",
+      "limitations": "距離ごとの大きい値の選別。筋収納時長・ほどいた長さ・最適長の倍率を混ぜない。",
+      "evidence_kind": "一次資料の該当箇所に基づく説明",
+      "scientific_acceptance": false,
+      "text_sha256": "b94e1eee13db20ab6a365b8b8a635147bde94665fb45e3aae690cadcd77bb19b",
+      "body_characters_excluding_whitespace": 235
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P021",
+      "chapter_id": "CH10",
+      "section": "保持して戻し、口の中で運ぶ",
+      "text": "餌が口へ戻った後を調べた1992年の研究は、原著名Chamaeleo jacksoniiのナイロビ産成体3個体を用いた。体温20～22℃でコオロギを与え、毎秒200フィールドの映像から、顎と舌骨の動き、餌の位置を追っている。餌を噛む動きと、咽頭の方へ運ぶ動きを比較するため、各個体・各行動から2～3周期、全体で15周期を選んだ。同じ採食から採る周期は各行動につき最多1回だった。ここでの15は、個体数でも発射数でもなく、口内の動きを比較した周期の数である。",
+      "claim_ids": [
+        "C-B05-070"
+      ],
+      "source_ids": [
+        "S-B05-016"
+      ],
+      "question_ids": [
+        "Q10-01"
+      ],
+      "exact_locations": "Methods pp.48–51; Results pp.52–53",
+      "limitations": "主に外部映像による分析で、食道内部の計測ではない。",
+      "evidence_kind": "一次資料の該当箇所に基づく説明",
+      "scientific_acceptance": false,
+      "text_sha256": "c81e53b718b366bfa328ecc5baf6ce4a3924fa43edf3960b61f20baeb97abde5",
+      "body_characters_excluding_whitespace": 227
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P022",
+      "chapter_id": "CH10",
+      "section": "保持して戻し、口の中で運ぶ",
+      "text": "この口内処理の研究では、二つの行動を明瞭に区別できる周期だけを解析した。著者自身、境目が曖昧な動きも多いと述べている。したがって、選んだ典型例に違いがあることを、あらゆる採食が必ず二種類の決まった運動へ分かれる証明にはしない。食道を通る嚥下の動きも、この15周期の分析では測り切れていない。獲物に舌が当たり、保持され、口へ戻り、最後に飲み込まれるという順序を追うと、よく測られた部分と、まだ説明をつなげられない部分の両方が見えてくる。",
+      "claim_ids": [
+        "C-B05-071"
+      ],
+      "source_ids": [
+        "S-B05-016"
+      ],
+      "question_ids": [
+        "Q10-01",
+        "Q10-05"
+      ],
+      "exact_locations": "Methods selection criteria pp.49–50; Discussion p.59",
+      "limitations": "選別基準を独立した分類成功の証拠に数えない。全種・幼体への一般化をしない。",
+      "evidence_kind": "一次資料の該当箇所に基づく説明",
+      "scientific_acceptance": false,
+      "text_sha256": "5d075e76431b76fd178b6524f7ca17dbc3231191282763ccf3ef1c8c3ee773f6",
+      "body_characters_excluding_whitespace": 217
+    },
+    {
+      "paragraph_id": "CH10-RECOVERY-P023",
+      "chapter_id": "CH10",
+      "section": "まだ比較できない範囲",
+      "text": "以上の測定からは、舌の能力を一つの最高記録や成功率へまとめない方が、仕組みを正確に理解できる。今回追加した個体表にも、距離や齢ごとの失敗を含む全試行の一覧はない。また、2025年の滑る構造を扱う原著は、出版社の本文と補足を取得できず、式を比べる段階へ進めなかった。2004年モデルを全面的に置き換えたとも、同一の説明だとも判定しない。幼体と成体の連続した比較、自然の獲物での機構別寄与、嚥下までの運動は、対応する原資料の確認を続ける課題として残る。",
+      "claim_ids": [
+        "C-B05-072"
+      ],
+      "source_ids": [
+        "S-B05-001",
+        "S-B05-003",
+        "S-B05-010",
+        "S-B05-016",
+        "S-B05-021"
+      ],
+      "question_ids": [
+        "Q10-01",
+        "Q10-02",
+        "Q10-05"
+      ],
+      "exact_locations": "Source-access.json の未取得・未再解析の範囲; Supplement TableS1 selection note",
+      "limitations": "本追補を章全体の受入やモデル比較完了としない。",
+      "evidence_kind": "取得範囲に基づく未解決の整理",
+      "scientific_acceptance": false,
+      "text_sha256": "810a1fe2ef7b43172e11ba57ca6933a7bd08652097a74e54a629c7947520b1bc",
+      "body_characters_excluding_whitespace": 224
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P001",
+      "chapter_id": "CH30",
+      "section": "何を生き物から借りたのか",
+      "text": "カメレオンを手掛かりにした装置を読むときは、生き物のどの特徴から着想を得て、実際には何を使って動かしたのかを確かめたい。遠くへ先端を飛ばす機械、触れた圧力を色へ変える電子皮膚、変形を抑えながら色が変わるゲル、背景色を測って表面の温度を調整するロボットは、目的も仕組みも違う。ここで扱う4研究はいずれも実験を伴うが、実証した部品の性質、組み合わせた試作品、将来の用途を同じ達成として並べることはできない。",
+      "claim_ids": [
+        "C-B18-050"
+      ],
+      "source_ids": [
+        "S-B18-001",
+        "S-B18-002",
+        "S-B18-004",
+        "S-B18-006"
+      ],
+      "question_ids": [
+        "Q30-01",
+        "Q30-03"
+      ],
+      "exact_locations": "Hatakeyama2013 Figs1–5; Chou2015 Figs4–7; Dong2019 Figs2–5; Kim2021 Figs1–4",
+      "limitations": "後続研究を網羅した一覧ではない。",
+      "evidence_kind": "一次資料間の比較",
+      "scientific_acceptance": false,
+      "text_sha256": "43bb89754e403337610d1e81fef63dd49aaef768caed5820e3a600a28c202a74",
+      "body_characters_excluding_whitespace": 201
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P002",
+      "chapter_id": "CH30",
+      "section": "人工の舌を飛ばして引く",
+      "text": "2013年に学会講演論文として報告された人工舌では、薄い柔らかな先端を対象へ当て、引くときに吸着する形を利用した。先端の質量は1.55グラムで、内径11ミリメートル、外径12ミリメートルの輪を含む。吸着する先端自体にポンプを置かなくても、装置全体では外部のモーターと弾性のある鋼板が働いている。「先端が受動的に吸着する」ことを「装置全体が電力を要しない」と読むと、動力の場所が消えてしまう。1.55グラムも、モーターを含む装置全体の重さではない。",
+      "claim_ids": [
+        "C-B18-051"
+      ],
+      "source_ids": [
+        "S-B18-001"
+      ],
+      "question_ids": [
+        "Q30-01",
+        "Q30-03"
+      ],
+      "exact_locations": "pp.1–3 §§2–3, Figs1–3",
+      "limitations": "独立製作機数や実用製品の重量・消費電力は確定できない。",
+      "evidence_kind": "一次資料の該当箇所に基づく説明",
+      "scientific_acceptance": false,
+      "text_sha256": "e29a742fcde3a285631e2107eb4c09c7a841e3dad3cd9ff78888af072318fdc2",
+      "body_characters_excluding_whitespace": 223
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P003",
+      "chapter_id": "CH30",
+      "section": "人工の舌を飛ばして引く",
+      "text": "図4の実演では、0.70メートル先の約16グラムのアルミニウム製対象を捕らえた。対象の質量は先端質量の約10.3倍になるが、生物の体重の10倍を運べたという比較ではない。本文の衝突速度約毎秒8メートルは、衝突の時点の速度を指す。距離を図の接触時刻で割った平均値とは定義が違うため、その割算だけで誤植と決められない。図から読める時刻、直接報告された速度、こちらで求めた質量比を分ければ、同じ実演の説明でも、どこまで確かめた値かがわかる。",
+      "claim_ids": [
+        "C-B18-052"
+      ],
+      "source_ids": [
+        "S-B18-001"
+      ],
+      "question_ids": [
+        "Q30-01",
+        "Q30-03"
+      ],
+      "exact_locations": "p.3 Fig.4 and text; calculations.json hatakeyama2013",
+      "limitations": "先端対対象の質量比であり装置全体・生体体重の性能比ではない。",
+      "evidence_kind": "図と本文の照合・自作検算",
+      "scientific_acceptance": false,
+      "text_sha256": "fa31a655126157014801748318eb882c03cd2b05d5aa140aacdbbcd7ab87e64e",
+      "body_characters_excluding_whitespace": 217
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P004",
+      "chapter_id": "CH30",
+      "section": "人工の舌を飛ばして引く",
+      "text": "別の比較実験は距離を0.72メートルとし、舌先が対象の表面へ付いたまま保持できることを成功とした。材質や曲面を変えた13条件で、各条件の試行は5回または10回だった。例えば、凸面の半径18ミリメートルでは10回中4回、19ミリメートルでは10回中10回が成功している。平らな金属、穴のある樹脂、紙、厚さの違うゴムも同じ結果ではなかった。半径や材質が変わると接触が変わる、という装置の制約を調べた表であり、「10回とも成功」の条件だけで万能な保持能力を表せない。",
+      "claim_ids": [
+        "C-B18-053"
+      ],
+      "source_ids": [
+        "S-B18-001"
+      ],
+      "question_ids": [
+        "Q30-03"
+      ],
+      "exact_locations": "p.4 Fig.5 and p.3 experimental procedure",
+      "limitations": "違う条件を混ぜた代表成功率や全対象保証を作らない。",
+      "evidence_kind": "一次資料の該当箇所に基づく説明",
+      "scientific_acceptance": false,
+      "text_sha256": "6c0f46a943b11e2a6b7aabd2ed43ff443f406765a2dc993c731e0c199700bbeb",
+      "body_characters_excluding_whitespace": 230
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P005",
+      "chapter_id": "CH30",
+      "section": "人工の舌を飛ばして引く",
+      "text": "この図の分母を合計すると115試行になる。ただし、13条件は日常に現れる対象の割合を代表するよう抽出した集団ではない。成功数を全部足して一つの百分率へ変えても、現場で何割の物を扱えるかという答えにはならない。さらに、何台を独立に製作して同じ結果を得たのかは、確認した論文からはわからない。試作品が指定された対象を扱えることは示せても、製品のばらつきや長期の使いやすさを判断するには、別の測定が要る。",
+      "claim_ids": [
+        "C-B18-054"
+      ],
+      "source_ids": [
+        "S-B18-001"
+      ],
+      "question_ids": [
+        "Q30-02",
+        "Q30-03"
+      ],
+      "exact_locations": "Fig.5全13条件; calculations.json hatakeyama2013",
+      "limitations": "独立製作数、ランダム化、現場対象分布は不明。",
+      "evidence_kind": "原表集計と適用範囲の推論",
+      "scientific_acceptance": false,
+      "text_sha256": "8b6c4cbd18fbbebb34ceec75a5ecb54c4ce89d1c33cb4b61ed7743ea5f1dce76",
+      "body_characters_excluding_whitespace": 199
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P006",
+      "chapter_id": "CH30",
+      "section": "触れた圧力を色へつなぐ",
+      "text": "2015年の電子皮膚は、触れた強さを電気抵抗の変化として受け取り、その電気的な変化を色の部品へつないだ装置である。電圧によって色を変える仕組みを、電気変色という。ここでは高分子の状態を変えて、暗い赤と淡い青を行き来させる。カメレオンの神経系や皮膚の結晶をそのまま再現した装置ではない。圧力を測る部品、色を変える部品、その二つを接続した試作品を分けて読むと、どの性能を測った報告なのかが追いやすくなる。",
+      "claim_ids": [
+        "C-B18-055"
+      ],
+      "source_ids": [
+        "S-B18-002"
+      ],
+      "question_ids": [
+        "Q30-01",
+        "Q30-03"
+      ],
+      "exact_locations": "Results, Figs1–7; Methods electrochromic device fabrication",
+      "limitations": "機能の着想と生体機構の一致を混同しない。",
+      "evidence_kind": "一次資料の該当箇所に基づく説明",
+      "scientific_acceptance": false,
+      "text_sha256": "904c0dc25f07565875ea486641e0d1aa638d9190610be133586c1ec3e5e19f2c",
+      "body_characters_excluding_whitespace": 200
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P007",
+      "chapter_id": "CH30",
+      "section": "触れた圧力を色へつなぐ",
+      "text": "色を変える部品単独では、伸ばさないときの赤への応答が1.4秒、青への応答が1.2秒だった。20％伸ばすと、それぞれ3.1秒と1.7秒になる。同じ報告値どうしの比は約2.21倍と1.42倍で、伸びても動くことと、速さが変わらないことは別である。これは電圧を切り替え、特定の波長の光の吸収から色の変化を追った測定だ。圧力を加えてから試作品全体の色が落ち着くまでの時間や、目で認識するまでの時間として使わない。",
+      "claim_ids": [
+        "C-B18-056"
+      ],
+      "source_ids": [
+        "S-B18-002"
+      ],
+      "question_ids": [
+        "Q30-03"
+      ],
+      "exact_locations": "Fig.4; electrochromic switching under ±1 V; calculations.json chou2015",
+      "limitations": "色部品の550 nm吸光測定であり、統合装置全体の応答時間ではない。",
+      "evidence_kind": "部品測定の照合・自作検算",
+      "scientific_acceptance": false,
+      "text_sha256": "1b6ae33427f1bb59c1bc61071cef22f8586cd5f6c87fa6fb9c6e8fde9958288a",
+      "body_characters_excluding_whitespace": 202
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P008",
+      "chapter_id": "CH30",
+      "section": "触れた圧力を色へつなぐ",
+      "text": "圧力と色をつないだ測定では、加える圧力だけでなく、何秒加え続けたかも結果に関わる。図6の比較は各圧力を10秒間加えた後の測定で、短く触れた場合と同じ換算表にはならない。また、追加の電圧をかけずに色を6時間保ったという結果は、色の状態を保持した測定である。圧力を読み続ける回路を含め、装置全体が常に消費電力ゼロで動いたという意味ではない。原著内の圧力と色の対応には図ごとの説明に未解決の違いがあるため、単純な一対一の色見本にはまとめない。",
+      "claim_ids": [
+        "C-B18-057"
+      ],
+      "source_ids": [
+        "S-B18-002"
+      ],
+      "question_ids": [
+        "Q30-01",
+        "Q30-03"
+      ],
+      "exact_locations": "Figs5–7, integrated tactile sensing/electrochromic measurements",
+      "limitations": "Fig6とFig7の圧力―色対応は未解決。著者の訂正として統一しない。",
+      "evidence_kind": "一次資料の該当箇所に基づく説明",
+      "scientific_acceptance": false,
+      "text_sha256": "d104e1f6ff0a86ec4222083298e152501c90573c44d783fabb7a6bc20a5f46c6",
+      "body_characters_excluding_whitespace": 218
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P009",
+      "chapter_id": "CH30",
+      "section": "触れた圧力を色へつなぐ",
+      "text": "補足にある300回を超える反復は、色を変える全装置の耐久試験ではなく、圧力センサーへ0と22キロパスカルを繰り返し加えた試験だった。1周期は約2分なので、300周期は約600分、10時間に相当する。先ほどの1秒台の色応答とは、測定対象も時間の刻みも違う。このように部品ごとの確認があるからこそ、次に統合した装置でどの性能を確かめる必要があるかを考えられる。反復回数が多いことだけで、製品としての長期信頼性が確立したとは判断しない。",
+      "claim_ids": [
+        "C-B18-058"
+      ],
+      "source_ids": [
+        "S-B18-002",
+        "S-B18-003"
+      ],
+      "question_ids": [
+        "Q30-03"
+      ],
+      "exact_locations": "Supplement Fig.2 p.1; calculations.json chou2015",
+      "limitations": "色部品の反復や全装置の寿命と同一視しない。独立製作数は未確定。",
+      "evidence_kind": "一次資料の該当箇所に基づく説明",
+      "scientific_acceptance": false,
+      "text_sha256": "80fb01c156aac539ff51fe9deeedbe997b192245f49986af90ca2812a8470bd4",
+      "body_characters_excluding_whitespace": 215
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P010",
+      "chapter_id": "CH30",
+      "section": "色が変わる材料の形を保つ",
+      "text": "2019年の材料研究は、色を変える部分と変形を受け止める部分を組み合わせた。細かな粒子の配列を含む、温度で縮むゲルを小さな区画に分け、別のゲルの中へ配置している。色の変化を起こす部分が縮んでも、試料全体の大きな変形を抑えようとする設計だった。カメレオンへの言及があっても、測定したのは人工材料であり、生体の皮膚を同じ条件で比較した実験ではない。どの構造上の考え方を参考にしたかと、人工材料が示した性質を分ける必要がある。",
+      "claim_ids": [
+        "C-B18-059"
+      ],
+      "source_ids": [
+        "S-B18-004"
+      ],
+      "question_ids": [
+        "Q30-01",
+        "Q30-03"
+      ],
+      "exact_locations": "Results/Figs1–2 pp.9918–9921; Methods",
+      "limitations": "生体の同条件対照ではない。補足資料は未取得。",
+      "evidence_kind": "一次資料の該当箇所に基づく説明",
+      "scientific_acceptance": false,
+      "text_sha256": "fce652300755730f2bf41a150ffe623f8a754ac33943f214aa27b078bea6ea1e",
+      "body_characters_excluding_whitespace": 210
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P011",
+      "chapter_id": "CH30",
+      "section": "色が変わる材料の形を保つ",
+      "text": "大きさの比較には、試料を2枚のシャーレで挟み、面から外れる変形を制限する条件があった。図2iの20℃と40℃で表示された一方向の長さは、従来材料で30.48から25.23ミリメートル、試作品で33.61から33.89ミリメートルである。初期長さを分母にすると約17.2％の減少と約0.83％の増加になる。本文にある従来材料の約23％減とは一致せず、原測定や別の算出方法は確認できていない。表示寸法からの検算を残しつつ、自由な空間で三次元の体積が完全に一定だったとは書かない。",
+      "claim_ids": [
+        "C-B18-060"
+      ],
+      "source_ids": [
+        "S-B18-004"
+      ],
+      "question_ids": [
+        "Q30-03"
+      ],
+      "exact_locations": "Fig.2i p.9920; confinement and about23% text p.9922; calculations.json dong2019",
+      "limitations": "図の表示数値からの検算。生データの再解析や著者による訂正ではない。",
+      "evidence_kind": "原図目視と自作検算",
+      "scientific_acceptance": false,
+      "text_sha256": "8a2567b3624b03c1b53fdce5a4bc79693c5d81804c04c0f64065a3838b30b084",
+      "body_characters_excluding_whitespace": 237
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P012",
+      "chapter_id": "CH30",
+      "section": "色が変わる材料の形を保つ",
+      "text": "光で色を変える速さも、光源を伴って読む必要がある。同研究には、白色発光ダイオードの照射で数分、自然光で10分、レーザーで数秒という異なる条件の観察がある。これらを組み合わせて「日光で数秒の応答」と説明してはいけない。葉や魚の形にした材料の写真は、色や外観を示す試作の証拠になる。ただし、その写真が人や捕食者に発見されにくいことを測った行動実験ではない。見た目の変化から、実際の隠れやすさへ進むには、観察者と比較条件を決めた試験が必要になる。",
+      "claim_ids": [
+        "C-B18-061"
+      ],
+      "source_ids": [
+        "S-B18-004"
+      ],
+      "question_ids": [
+        "Q30-02",
+        "Q30-03"
+      ],
+      "exact_locations": "Figs3–5 and Results pp.9922–9924",
+      "limitations": "光源間の値を合成しない。補足動画の再生・実際の検知試験は未確認。",
+      "evidence_kind": "一次資料の該当箇所に基づく説明",
+      "scientific_acceptance": false,
+      "text_sha256": "86bb46d334b03a2841c75f3f38c31ebbab9c15ad3edc98f0ec49fe59a369cde5",
+      "body_characters_excluding_whitespace": 220
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P013",
+      "chapter_id": "CH30",
+      "section": "背景色を読み、温度で色を制御する",
+      "text": "2021年のロボットは、温度によって反射する色が変わる液晶を、細い銀線のヒーターで温める仕組みだった。周囲の色を測り、必要な温度へ近づくよう電力を調整する。測定した値を使って次の操作を修正する制御を、フィードバック制御という。ここで色を変える直接の原因は液晶の温度である。生きたカメレオンが周囲の色を調べて体温をその色に合わせる、といった説明をこの装置から逆算することはできない。生体を参考にした目的と、機械で選んだ実装を区別して読む。",
+      "claim_ids": [
+        "C-B18-062"
+      ],
+      "source_ids": [
+        "S-B18-006"
+      ],
+      "question_ids": [
+        "Q30-01",
+        "Q30-03"
+      ],
+      "exact_locations": "Main Figs1–2, Results/Methods",
+      "limitations": "人工の実装から生体の色変化機構を推定しない。",
+      "evidence_kind": "一次資料の該当箇所に基づく説明",
+      "scientific_acceptance": false,
+      "text_sha256": "39437a33095f3db0543075a2ec25143232379e9b6f40c2a9731f0a337dfad825",
+      "body_characters_excluding_whitespace": 218
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P014",
+      "chapter_id": "CH30",
+      "section": "背景色を読み、温度で色を制御する",
+      "text": "著者が示す赤・緑・青の温度応答の特性時間は、制御を加えた場合に0.44、0.45、0.46秒で、比較した受動的な条件では3.04、3.44、3.52秒だった。公開された図のデータには時刻と温度の列があるが、この特性時間の定義と抽出手順は確認範囲で明瞭ではない。こちらで任意の温度への到達時間を計算しても、著者値を再現したと主張できない。温度応答の代表値、色が完成する時間、移動するロボット全体の認識と動作の時間を、一つの速さとして扱わない。",
+      "claim_ids": [
+        "C-B18-063"
+      ],
+      "source_ids": [
+        "S-B18-006",
+        "S-B18-009"
+      ],
+      "question_ids": [
+        "Q30-03"
+      ],
+      "exact_locations": "Main Fig.2a and Results; FIgure 2_Data.xlsx Fig.2a!A1:G37",
+      "limitations": "抽出定義・生データ処理の著者手順不明。値の完全再現を宣言しない。",
+      "evidence_kind": "一次資料の該当箇所に基づく説明",
+      "scientific_acceptance": false,
+      "text_sha256": "76fd95801713225613ca841565e4e0481e554c04fa0383f28b4dab5c6ed25cb5",
+      "body_characters_excluding_whitespace": 220
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P015",
+      "chapter_id": "CH30",
+      "section": "背景色を読み、温度で色を制御する",
+      "text": "使える周囲温度には制約もある。補足の低温実験で使った液晶の色の範囲は25.5～36℃であり、温める仕組みだけでは、周囲が下端の25.5℃を超えたときに全範囲の色を出しにくい。周囲がマイナス5、5、15℃の場合を試した一方、マイナス20℃では場所ごとの温度差によって均一な色が難しくなると説明している。冷却機構を加える案は将来の改善として読む。低温の例があることを、任意の寒冷地や高温環境で自由な色を出せる証明へ広げない。",
+      "claim_ids": [
+        "C-B18-064"
+      ],
+      "source_ids": [
+        "S-B18-007"
+      ],
+      "question_ids": [
+        "Q30-03"
+      ],
+      "exact_locations": "Supplement Note2/Fig.5 pp.8–10; low ambient temperature discussion",
+      "limitations": "補足での色目標値を主図の全条件へ移さない。冷却は追加提案。",
+      "evidence_kind": "一次資料の該当箇所に基づく説明",
+      "scientific_acceptance": false,
+      "text_sha256": "a98e07da35eb3d9975883742ced98be52ea8eec7d00c36f194c0e3d41b6f43c0",
+      "body_characters_excluding_whitespace": 210
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P016",
+      "chapter_id": "CH30",
+      "section": "反復回数と公開表を読む",
+      "text": "同論文には、1000回という数が現れる試験が二つある。本文の図2dは曲げを繰り返したときの抵抗を扱い、補足図23はオン・オフを繰り返したときの到達温度を扱う。公開表を読むと、後者は0回から1000回まで10回おきの101点だった。1000台の装置を独立に試した結果でも、1000個の温度値を全部示した表でもない。曲げに対する耐性と、温めたときの温度の再現性を分けることで、装置のどの性質が確かめられたかが見える。",
+      "claim_ids": [
+        "C-B18-065"
+      ],
+      "source_ids": [
+        "S-B18-006",
+        "S-B18-007",
+        "S-B18-009"
+      ],
+      "question_ids": [
+        "Q30-03"
+      ],
+      "exact_locations": "Main Fig.2d; Supplement Fig.23 p.35; Fig.2d!A3:D6009; fig.s23!A2:D102",
+      "limitations": "同じ回数を二つの独立した装置群の耐久評価と数えない。独立装置数不明。",
+      "evidence_kind": "本文・補足・公開表の追加照合",
+      "scientific_acceptance": false,
+      "text_sha256": "db17c657635912722c46bc2a280f7d035f31170968bdf758fbb18ea0981f4504",
+      "body_characters_excluding_whitespace": 206
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P017",
+      "chapter_id": "CH30",
+      "section": "反復回数と公開表を読む",
+      "text": "101点すべてから温度のばらつきを計算すると、標本標準偏差は赤、緑、青の順に約0.0456、0.0540、0.0708℃になった。これは各点の値が平均からどれほど散らばるかを表す計算である。補足図に印刷された0.04、0.05、0.07℃とは、特に赤の丸めがそのまま一致しない。分母を点数そのものに変えても赤は約0.0454℃となる。著者が使った行の選択や丸め方は不明なので、図を誤りと決めつけず、公開全行からの再計算結果と著者報告を別に残す。",
+      "claim_ids": [
+        "C-B18-066"
+      ],
+      "source_ids": [
+        "S-B18-007",
+        "S-B18-009"
+      ],
+      "question_ids": [
+        "Q30-03"
+      ],
+      "exact_locations": "Supplement Fig.23 p.35; fIgure S23_Data.xlsx fig.s23!A2:D102; calculations.json kim2021_on_off",
+      "limitations": "生の計測過程・表示点選択・丸め規則は未確認。著者訂正ではない。",
+      "evidence_kind": "公開データ全行からの自作検算",
+      "scientific_acceptance": false,
+      "text_sha256": "ecec19b8c1f831e28932c4d206a16649fac0be57bee440a147fa6b92e0478f16",
+      "body_characters_excluding_whitespace": 222
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P018",
+      "chapter_id": "CH30",
+      "section": "実物の試験と数値計算を分ける",
+      "text": "さらに補足は、模様を作る層を増やした場合を計算機上で調べている。1、2、4、8、16、32層を置き、最下部の発熱を波のように繰り返して、最上部の中央の温度がどれほど追随するかを求めた。発熱の振幅は1立方メートル当たり100億ワット、周囲への放熱係数は1平方メートル・1℃当たり30ワットとする設定で、細い銀線の熱容量などは小さいとして省いている。これは32層を実際に製作して全部測った結果ではなく、置いた材料値と境界条件の下での数値シミュレーションである。",
+      "claim_ids": [
+        "C-B18-067"
+      ],
+      "source_ids": [
+        "S-B18-007",
+        "S-B18-009"
+      ],
+      "question_ids": [
+        "Q30-03"
+      ],
+      "exact_locations": "Supplement Note5 pp.31–33/Fig.22 p.32; fIgure S22_Data.xlsx fig.s22c",
+      "limitations": "32層実物試験ではない。計算の境界条件を現場環境とみなさない。",
+      "evidence_kind": "今回追加取得した補足条件と公開計算表",
+      "scientific_acceptance": false,
+      "text_sha256": "b606cffc9d2d9d66379a8ba99bad2318d395e3b8fbff12ebb5c740d30538ead1",
+      "body_characters_excluding_whitespace": 228
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P019",
+      "chapter_id": "CH30",
+      "section": "実物の試験と数値計算を分ける",
+      "text": "計算の公開表では、各層数について毎秒0.1回の変化に対する温度の振幅を1と置き、速くしたときの比を示す。16層を毎秒約2.512回で動かした値は約0.506で、基準の約半分になる。同じ表の毎秒10回では、1層は約0.628、32層は約0.0739だった。これらは温度の揺れ幅の比であり、背景色の再現成功率や、観察者から見つからない確率ではない。層を増やして出せる模様を豊かにすると、熱が上の層へ伝わる応答が変わるという、設計上の比較を示している。",
+      "claim_ids": [
+        "C-B18-068"
+      ],
+      "source_ids": [
+        "S-B18-007",
+        "S-B18-009"
+      ],
+      "question_ids": [
+        "Q30-03"
+      ],
+      "exact_locations": "Supplement Fig.22; fIgure S22_Data.xlsx fig.s22c!A11:G11 and A14:G14; calculations.json kim2021_simulation_s22",
+      "limitations": "比の分母は各層の0.1 Hz振幅。30 Hzは表の離散点にないため著者30 Hz評価を再現したとしない。",
+      "evidence_kind": "公開計算値の直接照合",
+      "scientific_acceptance": false,
+      "text_sha256": "0b9cb1086b08405b384f7041c5b46efee69f2ed0f9b1aa6a43ec1b68de08b7d3",
+      "body_characters_excluding_whitespace": 223
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P020",
+      "chapter_id": "CH30",
+      "section": "実物の試験と数値計算を分ける",
+      "text": "ロボットの走行実演では、測った背景色に応じて表面の色を変える制御が働いた。一方、模様は複数のヒーターであらかじめ用意した形を出し分けるもので、周囲の模様を認識して自動で描き写す仕組みは、その走行実演には含まれない。著者も、模様認識がないため追加の模様用ヒーターを使わなかったと述べている。写真で背景と似た色が見えることと、多様な照明、見る向き、捕食者の感覚の下で発見を減らすことの間には、測定していない段階が残る。",
+      "claim_ids": [
+        "C-B18-069"
+      ],
+      "source_ids": [
+        "S-B18-006",
+        "S-B18-007"
+      ],
+      "question_ids": [
+        "Q30-01",
+        "Q30-02",
+        "Q30-03"
+      ],
+      "exact_locations": "Main Fig.4 / Discussion; Supplement Notes6–7 and pattern control figures",
+      "limitations": "走行動画本体を本追補では視聴していない。本文・静止図・説明の確認。",
+      "evidence_kind": "一次資料の該当箇所に基づく説明",
+      "scientific_acceptance": false,
+      "text_sha256": "bc6e8d118a00b4253c6edb85e4cce992a1a92987092b3a8a3efd0882b96aaea6",
+      "body_characters_excluding_whitespace": 207
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P021",
+      "chapter_id": "CH30",
+      "section": "誤解を直し、残る問いを示す",
+      "text": "この二つの領域だけでも、条件を添えることで直せる説明がある。舌の到達距離を頭胴長で割った値は、尾を含む全長との比にはならない。液の粘度は付着力そのものではなく、人工の色変化は生体と同じ仕組みであるとは限らない。ただし、本書の誤解をすべて訂正できた、という結論はここから出せない。どの原著の、どの個体や材料、どの測り方に対する訂正かを残すことで、新しい実験が現れたときにも、変更すべき説明を確かめられる。",
+      "claim_ids": [
+        "C-B18-070"
+      ],
+      "source_ids": [
+        "S-B05-003",
+        "S-B05-020",
+        "S-B05-021",
+        "S-B18-002",
+        "S-B18-006"
+      ],
+      "question_ids": [
+        "Q30-01"
+      ],
+      "exact_locations": "Anderson2016 Methods/TableS1; Brau2016 model; Chou2015/Kim2021 apparatus",
+      "limitations": "他章を含む全書の誤解一覧を完成した扱いにしない。",
+      "evidence_kind": "章横断の限定的な統合",
+      "scientific_acceptance": false,
+      "text_sha256": "39db70e59f24cbc61e7f844e75e0ff8af18a213d91b8391ab5d3a6084a8ee757",
+      "body_characters_excluding_whitespace": 201
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P022",
+      "chapter_id": "CH30",
+      "section": "誤解を直し、残る問いを示す",
+      "text": "工学研究が増えても、生態、進化、感覚、繁殖、文化史の未解決が一緒に埋まるわけではない。例えば背景に似せた人工材料の写真から、カメレオンが自然の相手にどう見られるかはわからない。必要なのは、誰が見るのか、その視覚で何が区別できるのか、どんな行動を成功と数えるのかを定めた研究である。今回の応用原著は、そのような問いを作る手掛かりにはなるが、全分野の答えを与える資料ではない。正式な問いのうち、今回補えた部分と未調査の領域を残しておく。",
+      "claim_ids": [
+        "C-B18-071"
+      ],
+      "source_ids": [
+        "S-B18-004",
+        "S-B18-006",
+        "S-B18-020"
+      ],
+      "question_ids": [
+        "Q30-02"
+      ],
+      "exact_locations": "Dong2019/Kim2021 demonstrations; docs/research/01-book-outline.md Q30-02; 09-chapter-acceptance.md",
+      "limitations": "生態・進化・繁殖・文化史の体系的な未解決整理を本追補だけで完了しない。",
+      "evidence_kind": "取得範囲に基づく課題の整理",
+      "scientific_acceptance": false,
+      "text_sha256": "063f1c05919d4026e1cb14987133e96a5196df504812a2906822c9118057fa68",
+      "body_characters_excluding_whitespace": 216
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P023",
+      "chapter_id": "CH30",
+      "section": "創作と更新のために根拠を残す",
+      "text": "創作に使う場合は、観察された特徴、条件を広げた誇張、作者が決めた設定を分けて書ける。例えば、遠くへ先端を飛ばして物を運ぶ人工舌には、距離や対象を決めた試作実験がある。その機能を、どんな重さの物も自在に引き寄せるゲームの能力へ広げるなら、そこは独自の設定である。この区別は表現を狭めるためではない。作品を楽しむ説明と、現実の生物や装置を紹介する説明を、それぞれの根拠で読めるようにする本書の編集上の提案である。",
+      "claim_ids": [
+        "C-B18-072"
+      ],
+      "source_ids": [
+        "S-B18-001",
+        "S-B18-020"
+      ],
+      "question_ids": [
+        "Q30-04"
+      ],
+      "exact_locations": "Hatakeyama2013 Figs4–5; docs/research/01-book-outline.md Q30-04; evidence rules",
+      "limitations": "既存作品・作者の意図を調査した結論ではない。",
+      "evidence_kind": "原著を例にした編集提案",
+      "scientific_acceptance": false,
+      "text_sha256": "3114b2662fceabc2d7797dc36121624f608b36e8346283c93a9f89fa542e3267",
+      "body_characters_excluding_whitespace": 204
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P024",
+      "chapter_id": "CH30",
+      "section": "創作と更新のために根拠を残す",
+      "text": "新しい論文や分類改訂が出たときは、まず資料の版と取得した範囲を記録し、それが変える主張を確かめる。次に、質問への答え、対象の同定、未解決の項目、本文の段落へ影響をたどる。同じ論文の補足や公開データを追加して読んだ場合は、確認が深まったことを記し、独立研究の数を増やさない。本版の情報締切は2026年11月20日、分類の基準は241種・12属のまま保ち、変更候補は理由とともに別に残す。",
+      "claim_ids": [
+        "C-B18-073"
+      ],
+      "source_ids": [
+        "S-B18-020"
+      ],
+      "question_ids": [
+        "Q30-05"
+      ],
+      "exact_locations": "docs/research/00-research-plan.md; 01-book-outline.md; 03-evidence-templates.md; 09-chapter-acceptance.md",
+      "limitations": "編集手順であり科学的な研究成果ではない。",
+      "evidence_kind": "プロジェクト編集規則の説明",
+      "scientific_acceptance": false,
+      "text_sha256": "4da0fd70eb962a3ebfb33cb2a976d8654953ae598e05623a30f851ec0499276b",
+      "body_characters_excluding_whitespace": 192
+    },
+    {
+      "paragraph_id": "CH30-RECOVERY-P025",
+      "chapter_id": "CH30",
+      "section": "創作と更新のために根拠を残す",
+      "text": "その際、古い原稿と当時のレビューを残しておくと、どの証拠で説明を変えたかが読める。今回も、原著の取得、式や数値の検算、文章への採用、別担当による確認を分けて記録する。保存先への統合や機械的な参照検査が済んでも、それだけで科学的な妥当性や章全体の完成を認めたことにはならない。未取得の補足、解けていない数値の違い、まだ答えられない正式質問を残すことも、後の読者と次の調査へつながる本文の一部になる。",
+      "claim_ids": [
+        "C-B18-074"
+      ],
+      "source_ids": [
+        "S-B18-020"
+      ],
+      "question_ids": [
+        "Q30-05"
+      ],
+      "exact_locations": "docs/research/09-chapter-acceptance.md; scripts/recount_post37.py",
+      "limitations": "科学的受入・章全体受入は未認定。",
+      "evidence_kind": "プロジェクト編集規則の説明",
+      "scientific_acceptance": false,
+      "text_sha256": "0dc27c9faa161822f3068767b2f2c26726c19357c71b144988df35eca2eab07e",
+      "body_characters_excluding_whitespace": 198
+    }
+  ]
+}

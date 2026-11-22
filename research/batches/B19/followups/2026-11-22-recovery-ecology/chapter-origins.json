@@ -1,0 +1,96 @@
+{
+  "base_main": "35fce6f3809cfe145c3b3bcf499f910b0931cfc6",
+  "source": "既存B06・B07・B08の調査台帳、報告、比較資料、追補。CH15では既存B09年周期追補も参照。",
+  "recovery_of_stopped_manuscript": false,
+  "newly_written": true,
+  "previous_180699_character_manuscript_recovered": false,
+  "chapter_ids": [
+    "CH11",
+    "CH12",
+    "CH13",
+    "CH14",
+    "CH15"
+  ],
+  "ledger_inputs": [
+    {
+      "path": "research/batches/B06/claims.json",
+      "sha256": "584f174c18e07cfa8a8e2cb083a23b38c005370880dedd20826f2a8ca70e7155"
+    },
+    {
+      "path": "research/batches/B06/sources.json",
+      "sha256": "610892319e9da4858577fbe5f05ab0df98c88429247baa344380ddd5e7ef0fab"
+    },
+    {
+      "path": "research/batches/B06/questions.json",
+      "sha256": "b21bbbf8249ecb1d30dcf6125925230ed979ef1e1c232d373312527830004501"
+    },
+    {
+      "path": "research/batches/B06/followups/2026-11-22-thermal-methods/records.json",
+      "sha256": "6ec60054fca5ad7663459b5efc199c21104f2feb957d98dfd46c004fe0e66286"
+    },
+    {
+      "path": "research/batches/B07/claims.json",
+      "sha256": "30dd5877676c23705bd2f8d5de2b1f4d49dcb6915d71b03d693d2b1c7a0bb81c"
+    },
+    {
+      "path": "research/batches/B07/sources.json",
+      "sha256": "7c9c054bf69a117049941e18694bc8b0ea1236d74ed770aa37ee9f9a83778a22"
+    },
+    {
+      "path": "research/batches/B07/questions.json",
+      "sha256": "5261a2c270df456af008019febddf3ee1255f48939c4f602a9b3f05c2629aaaa"
+    },
+    {
+      "path": "research/batches/B07/followups/2026-11-22-recovery-units/records.json",
+      "sha256": "9cb00f4cc412f4423d150cdff6485f50ec9e55fe6cb638e86fd75e6ca7b9d420"
+    },
+    {
+      "path": "research/batches/B07/followups/2026-11-22-table-image-check/records.json",
+      "sha256": "3fb54d0c7ecf56400231a1369d16ce396e042852e850bfaf6d406fd6e4d59355"
+    },
+    {
+      "path": "research/batches/B08/claims.json",
+      "sha256": "37c5a1f010d8080d17e6d5f853409d18aaa148bd1c0ac92064f6c9425a80a09b"
+    },
+    {
+      "path": "research/batches/B08/sources.json",
+      "sha256": "0eb3795e097fb137bfa45f81dabcb5ac069510684c7dfa51c4ec5617e83dd59b"
+    },
+    {
+      "path": "research/batches/B08/questions.json",
+      "sha256": "9fb9fe3525406a22310ce0b274da22454757a9ecafdee8e1808dfde6b5d82fdb"
+    },
+    {
+      "path": "research/batches/B08/followups/2026-11-22-recovery-life-history/records.json",
+      "sha256": "861fbccab4a42469c7274073389fd595da65aa51c2edc87d5289235615626e65"
+    },
+    {
+      "path": "research/batches/B08/followups/2026-11-22-sex-methods/records.json",
+      "sha256": "ca768fbc154f91ba7a833f0491641c07ad379405130dcec97c276f0916a8b5bb"
+    },
+    {
+      "path": "research/batches/B09/followups/2026-11-22-seasonal-reproduction/records.json",
+      "sha256": "d7a2636b7935ecd47c8e670294ed4816bc53206c016d870a91370bb682979c5e"
+    }
+  ],
+  "new_research_followups": [
+    "research/batches/B07/followups/2026-11-22-recovery-units/records.json",
+    "research/batches/B08/followups/2026-11-22-recovery-life-history/records.json"
+  ],
+  "source_aliases": [
+    {
+      "ids": [
+        "S-B06-005",
+        "S-B07-014"
+      ],
+      "reason": "同じ2025年の採食研究。独立研究を2件に数えない。"
+    }
+  ],
+  "study_reuse_notes": [
+    "S-B08-005は新実験とS-B08-004の再解析を含む。再解析を新実験に加算しない。",
+    "S-B08-014の旧研究との試料重複は未確認。独立反復と確定しない。",
+    "S-B08-015の染色体解析は過去公開データも用い、卵実験の条件は2016年研究と一致しない。",
+    "S-B08-010・011はB02の登録にも対応する既存原著。原著の再取得を研究追加に数えない。",
+    "S-B09-020は今回検索で再発見したがB09に登録済み。新しいS-B08番号を発行しない。"
+  ]
+}

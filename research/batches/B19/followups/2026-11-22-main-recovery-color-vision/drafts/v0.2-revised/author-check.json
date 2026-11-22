@@ -1,0 +1,85 @@
+{
+  "version": "v0.2-revised",
+  "checked_at_utc": "2026-11-22T15:38:05.510086+00:00",
+  "checker": "author self-check; not independent review",
+  "body_characters_by_chapter": {
+    "CH07": 3286,
+    "CH08": 3298,
+    "CH09": 3318
+  },
+  "total_body_characters": 9902,
+  "paragraph_count": 48,
+  "formal_questions": 15,
+  "question_texts_and_statuses_unchanged": true,
+  "all_texts_and_hashes_match": true,
+  "changed_body_paragraphs": [
+    "CH08-RCV-P004",
+    "CH08-RCV-P006"
+  ],
+  "initial_snapshot_hashes_preserved": true,
+  "ligon_inputs_code_results_unchanged": true,
+  "classification": {
+    "species": 241,
+    "genera": 12
+  },
+  "validation": {
+    "command": "python scripts/validate_research.py --json",
+    "report_path": "/workspace/scratch/357785cfe153/color-vision-source-cache/structure-check-v0.2.json",
+    "report_sha256": "6220172b7b69cd7a243e06d4a951720e9dcbbadd695e8733c7f3a6f6c0f741fa",
+    "whole_repository_summary": {
+      "errors": 3,
+      "warnings": 117,
+      "information": 5,
+      "json_files": 1536,
+      "outline_questions": 150,
+      "record_definitions": 3034,
+      "taxon_index_records": 241,
+      "reference_occurrences": 23397,
+      "archive_reference_occurrences": 164,
+      "relative_links": 32483
+    },
+    "whole_repository_passed": false,
+    "scoped_errors": [],
+    "scoped_error_count": 0,
+    "other_scope_errors": [
+      {
+        "severity": "error",
+        "code": "approved_change_hash_mismatch",
+        "path": "README.md",
+        "message": "独立レビュー後に記録した許可版のSHAと一致しません。",
+        "detail": {
+          "approved_sha256": "1e0ed6d8162eaddd3664d37dd1c315ba67859cf7f5e24d235cecbb9d850ca923",
+          "current_sha256": "cbc3866eaf6ae15ba3dbfa9fa172519f46eaf6a4514b78d19062bb125d1b5cef"
+        }
+      },
+      {
+        "severity": "error",
+        "code": "approved_change_hash_mismatch",
+        "path": "docs/research/00-research-plan.md",
+        "message": "独立レビュー後に記録した許可版のSHAと一致しません。",
+        "detail": {
+          "approved_sha256": "c3e67cdc1306e8269be820663bb4aeadcbef99ea54444c91d62929955e749fa1",
+          "current_sha256": "68acf62b2313917ca96893cd8eaa5d11271f6389ab716e5baeef8c8dcd9ef0b0"
+        }
+      },
+      {
+        "severity": "error",
+        "code": "approved_change_hash_mismatch",
+        "path": "docs/research/README.md",
+        "message": "独立レビュー後に記録した許可版のSHAと一致しません。",
+        "detail": {
+          "approved_sha256": "a0b116cb28a70820e965999c52ed43687f166c13695453115bb307e3703ded6f",
+          "current_sha256": "1f621a57b06806af9c4811817b576872084e933a368689428d04248dec110240"
+        }
+      }
+    ],
+    "scope_prefixes": [
+      "research/batches/B19/followups/2026-11-22-main-recovery-color-vision",
+      "research/batches/B03/followups/2026-11-22-main-recovery",
+      "research/batches/B04/followups/2026-11-22-main-recovery"
+    ]
+  },
+  "scientific_acceptance": false,
+  "chapter_acceptance": false,
+  "independent_recheck_pending": true
+}

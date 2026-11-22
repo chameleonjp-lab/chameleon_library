@@ -1,0 +1,66 @@
+{
+  "purpose": "PR42と同じ、既に作業を終えたブランチ宛てのPRをCIで検出する。マージ権限設定を変更するものではない。",
+  "red_phase": {
+    "test_count": 4,
+    "failures": 2,
+    "failed_tests": [
+      "test_completed_work_branch_cannot_be_the_submission_target",
+      "test_missing_target_is_not_assumed_to_be_main"
+    ],
+    "reason": "ガードのない状態で、main以外と空欄が許容された。"
+  },
+  "green_command_line_cases": [
+    {
+      "event": "pull_request",
+      "base": "research/recovery-audit-20261122",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "研究成果の提出先はmainです。PRのマージ先を確認してください。\n"
+    },
+    {
+      "event": "pull_request",
+      "base": "main",
+      "exit_code": 0,
+      "stdout": "Research submission target: OK\n",
+      "stderr": ""
+    },
+    {
+      "event": "pull_request",
+      "base": "",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "研究成果の提出先はmainです。PRのマージ先を確認してください。\n"
+    }
+  ],
+  "repository_suite_after_change": {
+    "tests": 54,
+    "result": "OK"
+  },
+  "limitations": "Actionsの失敗を検出する追加。GitHubのブランチ保護設定や管理者のマージ操作自体を禁止する設定変更はしていない。",
+  "independent_review_followup": {
+    "issue_id": "MGT-INITIAL-01",
+    "official_source": "https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#pull_request",
+    "observed_default_activity_types": [
+      "opened",
+      "synchronize",
+      "reopened"
+    ],
+    "added_activity_type": "edited",
+    "reason": "PRの宛先を後から変更したときも検査対象に含める。",
+    "red_phase": {
+      "tests": 5,
+      "failures": 1,
+      "failed_test": "test_workflow_rechecks_a_changed_pull_request_target"
+    },
+    "green_phase": {
+      "tests": 5,
+      "failures": 0
+    }
+  },
+  "final_candidate_test_suite": {
+    "tests": 59,
+    "seconds": 6.05,
+    "result": "OK",
+    "evidence": "unittest.md"
+  }
+}

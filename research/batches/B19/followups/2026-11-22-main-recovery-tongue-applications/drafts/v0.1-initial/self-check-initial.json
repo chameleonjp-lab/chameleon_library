@@ -1,0 +1,18 @@
+{
+  "role": "著者担当の構造・算術確認。独立レビューではない。",
+  "paragraphs": 48,
+  "body_characters": 10505,
+  "exact_text_match": true,
+  "text_sha256_match": true,
+  "claims_bijective": true,
+  "source_access_coverage": true,
+  "scientific_acceptance": false,
+  "structural_validation": {
+    "command": "python scripts/validate_research.py --output /outside-repo/structural-check-initial.json",
+    "errors": 0,
+    "warnings": 114,
+    "whole_repo_report_sha256": "0eb038de838c092d9970aa7fe3ba5d765e0efab3d85c6fc7c522bb5965e7b127",
+    "meaning": "阻害構造エラーなし。科学的正しさ・研究完了・外部URL到達を認める検査ではない。",
+    "repo_output_policy_note": "repo内任意パスへの検査結果出力は検査器が拒否したため、規則に従いrepo外へ出力した。"
+  }
+}

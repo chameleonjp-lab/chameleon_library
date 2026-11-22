@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "/root/evidence_audit",
+  "author": "/root",
+  "checked_at_utc": "2026-11-22T15:50:14.617786+00:00",
+  "target_manifest": "research/batches/B19/followups/2026-11-22-main-recovery-editorial/drafts/management-v0.2-review-revised-manifest.json",
+  "target_manifest_sha256": "2240409ef715fb9d38a7a6cfde16bdea7246f1c7a21d409d321bb937f015b798",
+  "target_archive_path": "research/batches/B19/followups/2026-11-22-main-recovery-editorial/drafts/management-v0.2-review-revised.zip",
+  "target_archive_sha256": "c0e267c4ad375132c4ace7670dc2210cde78425079d12dba6ecf96f3d25cb32b",
+  "target_files": 33,
+  "all_manifest_file_hashes_match": true,
+  "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-editorial/reviews/management-initial-review.json",
+  "initial_review_sha256": "6efefc843210ff334833d14ad3755ab7190e6f1e6e85fdd284c229c421d02ae0",
+  "results": [
+    {
+      "finding_id": "MGT-INITIAL-01",
+      "status": "resolved",
+      "evidence": "pull_requestのopened/synchronize/reopened/editedが明示された。関数4条件とイベント配線1条件の計5テストを独立実行し、保存版と同じファイルで成功した。"
+    },
+    {
+      "finding_id": "MGT-INITIAL-02",
+      "status": "resolved",
+      "evidence": "舌応用18行のaccess_limitsが資料取得範囲索引のscopeに同じ値で継承され、47資料番号の追加取得を保持した。"
+    }
+  ],
+  "independent_checks": {
+    "questions": 150,
+    "question_status_counts": {
+      "確認待ち": 3,
+      "回答あり": 13,
+      "限定的回答": 101,
+      "調査中": 33
+    },
+    "direct_question_mapping": 149,
+    "unmapped_questions": [
+      "Q20-01"
+    ],
+    "ch20_mapping_counts": {
+      "Q20-01": 0,
+      "Q20-02": 44,
+      "Q20-03": 80,
+      "Q20-04": 18,
+      "Q20-05": 89
+    },
+    "body_characters": 200235,
+    "paragraphs": 969,
+    "record_counts": {
+      "sources": 804,
+      "claims": 1711,
+      "searches": 860,
+      "unresolved": 417
+    },
+    "reading_source_rows": 804,
+    "new_reading_sources": 47,
+    "access_limits_preserved": 18,
+    "full_original_articles_read_to_completion": null,
+    "independent_study_count": null,
+    "protected_candidate_paths": [
+      "README.md",
+      "docs/research/README.md",
+      "docs/research/00-research-plan.md"
+    ],
+    "other_protection_semantics_unchanged": true,
+    "policy_change_metadata_note": "3件の承認SHA・理由と、承認レビューの参照履歴だけを更新。許容パス、基準、要件は不変。",
+    "independently_run_tests": {
+      "access_scopes": 4,
+      "pr_target": 5,
+      "failures": 0
+    },
+    "recorded_full_suite_tests": 59,
+    "validation_summary": {
+      "errors": 0,
+      "warnings": 117,
+      "information": 5,
+      "json_files": 1570,
+      "outline_questions": 150,
+      "record_definitions": 3034,
+      "taxon_index_records": 241,
+      "reference_occurrences": 23397,
+      "archive_reference_occurrences": 164,
+      "relative_links": 32493
+    },
+    "initial_management_zip_unchanged": true
+  },
+  "protected_hashes_evidence": {
+    "path": "research/batches/B19/followups/2026-11-22-main-recovery-editorial/reviews/management-protected-hashes-candidate.json",
+    "sha256": "3e91d519c104f7a6b4b67387d14aee36b22a7161bad9472806ef2b0961afbc39",
+    "all_three_exact_hashes_match": true,
+    "protection_semantics_unchanged": true,
+    "note": "承認SHA・変更理由とレビュー参照履歴を更新。その他の許容パス、基準、条件、承認ハッシュを要求する規則は不変。"
+  },
+  "warning_delta": {
+    "baseline_commit": "0e1af3103efe7e27b2075cd9b76ea99187b8beba",
+    "baseline_warning_count": 113,
+    "current_warning_count": 117,
+    "preserved_warning_count": 113,
+    "new_warnings": [
+      {
+        "severity": "warning",
+        "code": "historical_broken_relative_link",
+        "path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/drafts/v0.1-initial/unit-audit.md",
+        "message": "相対リンクの参照先がありません。",
+        "detail": {
+          "line": 240,
+          "target": "restoration-independent-check.md",
+          "historical_reason": "保存時点を固定した初稿・旧版。現行の根拠として新規採番しない。"
+        }
+      },
+      {
+        "severity": "warning",
+        "code": "historical_broken_relative_link",
+        "path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/drafts/v0.2-review-revised/unit-audit.md",
+        "message": "相対リンクの参照先がありません。",
+        "detail": {
+          "line": 240,
+          "target": "restoration-independent-check.md",
+          "historical_reason": "保存時点を固定した初稿・旧版。現行の根拠として新規採番しない。"
+        }
+      },
+      {
+        "severity": "warning",
+        "code": "historical_broken_relative_link",
+        "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.1-initial/README.md",
+        "message": "相対リンクの参照先がありません。",
+        "detail": {
+          "line": 5,
+          "target": "../../../B05/followups/2026-11-22-main-recovery/records.json",
+          "historical_reason": "保存時点を固定した初稿・旧版。現行の根拠として新規採番しない。"
+        }
+      },
+      {
+        "severity": "warning",
+        "code": "historical_broken_relative_link",
+        "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.1-initial/README.md",
+        "message": "相対リンクの参照先がありません。",
+        "detail": {
+          "line": 5,
+          "target": "../../../B18/followups/2026-11-22-main-recovery/records.json",
+          "historical_reason": "保存時点を固定した初稿・旧版。現行の根拠として新規採番しない。"
+        }
+      }
+    ],
+    "resolved_baseline_warnings": [],
+    "errors": [],
+    "new_warning_policy": "新規4件は保存した初稿/改訂固定コピー内の相対リンク基準の移動による。初稿・改訂稿のハッシュを維持し、現行導線はレビューの記録を参照する。警告を消すために固定版を書き換えない。",
+    "scientific_completion": false
+  },
+  "preservation_independently_recomputed": {
+    "independently_checked": true,
+    "main": "e982b94cdf6e7c57e885ea0ac2a986b13b633cd1",
+    "source_pr42": "0b5041b20a93fccd294bf7e675cc474d3334700b",
+    "recovery": "0e1af3103efe7e27b2075cd9b76ea99187b8beba",
+    "pr42_changed_files": 193,
+    "source_equals_recovery_files": 193,
+    "current_matches_pr42": 192,
+    "current_intentional_selection_update": [
+      "docs/research/current-manuscript-additions.json"
+    ],
+    "protected_existing_files": 2272,
+    "protected_current_unchanged": 2272,
+    "unexpected_changes": [],
+    "method": "Git ls-treeのblob IDと、現行ファイルから独立計算したGit blob SHA-1を全指定ファイルについて照合。"
+  },
+  "scientific_scope_counts": {
+    "formal_questions": 150,
+    "questions_with_direct_paragraph_mapping": 149,
+    "unmapped_question_ids": [
+      "Q20-01"
+    ],
+    "scientifically_accepted_questions": 0,
+    "whole_chapters_accepted": 0,
+    "full_original_articles_read_to_completion": null,
+    "independent_study_count": null
+  },
+  "validation_scope": "固定版の59テスト成功ログと0エラー/117警告を確認。別に再実行したのは宛先5＋取得範囲4の計9テスト。全59テストを再実行したとは記録しない。",
+  "remaining_blocking_findings_in_this_review": [],
+  "decision": "管理初稿の2指摘は解消。字数、状態、未確認、mainと未マージ提案の区分を保った管理改訂版として保存・提出することに異論なし。",
+  "scientific_acceptance_completed": false,
+  "human_peer_review": false
+}

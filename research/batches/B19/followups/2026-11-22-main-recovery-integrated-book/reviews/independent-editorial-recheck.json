@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "/root/evidence_audit",
+  "author": "/root",
+  "checked_at_utc": "2026-11-22T15:50:14.617786+00:00",
+  "target_manifest": "research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/drafts/v0.2-review-revised-manifest.json",
+  "target_manifest_sha256": "fc346deb24fe9c764d68d92d9accaeb23810eae7951196758a6952cb270d5cc4",
+  "target_archive_path": "research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/drafts/v0.2-review-revised.zip",
+  "target_archive_sha256": "b65e4ccceb0ec561d90ef1811b41af43c9e0a76fd4ec25c450d2c489f2892d13",
+  "target_files": 56,
+  "all_manifest_file_hashes_match": true,
+  "initial_review_path": "research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/reviews/independent-editorial-review.json",
+  "initial_review_sha256": "a4dfb1ab42d29572df37ff5382fb140cd18a40f54c6387e2a6884da668531135",
+  "results": [
+    {
+      "finding_id": "BOOK-INITIAL-01",
+      "status": "resolved",
+      "evidence": "今回のsource-accessに記録された47資料番号をすべて直接参考文献へ接続。欠落0、同一パス・同一記録の二重接続0。初稿で欠けた28資料番号も含む。"
+    },
+    {
+      "finding_id": "BOOK-INITIAL-02",
+      "status": "resolved",
+      "evidence": "access_limitsの18行をすべて読者向け参考文献表示で文字列照合。色視覚の未取得・設計限界、primary-auditのunread_or_unverifiedも各資料節に残る。元記録の値も保持される。"
+    }
+  ],
+  "independent_checks": {
+    "body_characters": 200235,
+    "paragraphs": 969,
+    "unchanged_paragraphs": 966,
+    "changed_paragraphs": [
+      {
+        "id": "CH08-RCV-P004",
+        "before_text_sha256": "a5e2e7786007ff680cf7686e578aa13845a5c8c0e578041185ffd9569a6390cd",
+        "after_text_sha256": "4d8cdedca25ec24966c1811faa6e3c01277da78b8eaa0f9f091e56d1690e41dd",
+        "before": "繁殖期の色を調べるには、繁殖状態と一緒に色が変わるという観察だけでは足りない。Cuadradoの研究は、Chamaeleo chamaeleonの雌を塗り分け、雄の反応が変わるかを野外で試した。使ったのは、緑地に線のある対照、受容的な雌に似せた緑地に黄色い斑点、妊娠した雌に似せた黒地に黄色い斑点という三条件だった。元の自然な色が似た成熟雌を選び、水性の絵の具で体の約七割を塗っている。色を変える処置があるため、単なる同時発生より一歩踏み込んだ比較になる。",
+        "after": "繁殖期の色を調べるには、繁殖状態と一緒に色が変わるという観察だけでは足りない。Cuadradoの研究は、Chamaeleo chamaeleonの雌を塗り分け、雄の反応が変わるかを野外で試した。使ったのは、緑地に黄色い線のある対照、受容的な雌に似せた緑地に黄色い斑点、妊娠した雌に似せた黒地に黄色と青の斑点という三条件だった。元の自然な色が似た成熟雌を選び、水性の絵の具で体の約七割を塗っている。色を変える処置があるため、単なる同時発生より一歩踏み込んだ比較になる。",
+        "delta_characters": 5
+      },
+      {
+        "id": "CH08-RCV-P006",
+        "before_text_sha256": "560689285e8a848d44ce1cfb52f7b3d6276fb0abb9d03627ec37af28e5a138cc",
+        "after_text_sha256": "0ecb1ee5235fbc6bbc0ba324df6e125baccdee3474e95798bfb4b87b2285dde8",
+        "before": "この結果は、調べた集団と繁殖期に、雌の見かけの色が雄の求愛に影響するという説明を支える。ただし、塗料の色は自然な色に見えるように作られており、カメレオンの視覚での一致を全波長にわたって校正した試験ではない。また、最初の自然な体色が似ていても、全ての雌の生理状態が同一だったと直接確認したわけではない。黒い斑点模様を見ただけで、どの種のどの雌でも妊娠を判定できるという結果には広げられない。",
+        "after": "この結果は、調べた集団と繁殖期に、雌の見かけの色が雄の求愛に影響するという説明を支える。ただし、塗料の色は自然な色に見えるように作られており、カメレオンの視覚での一致を全波長にわたって校正した試験ではない。また、最初の自然な体色が似ていても、全ての雌の生理状態が同一だったと直接確認したわけではない。黒地に斑点のある体色を見ただけで、どの種のどの雌でも妊娠を判定できるという結果には広げられない。",
+        "delta_characters": 4
+      },
+      {
+        "id": "CH10-RECOVERY-P020",
+        "before_text_sha256": "b94e1eee13db20ab6a365b8b8a635147bde94665fb45e3aae690cadcd77bb19b",
+        "after_text_sha256": "d8bd7f41a334ad2ac5239d7616d840bfeea18ab08623943a5d268fc76edb1fd2",
+        "before": "引戻し筋を調べた2001年の実験では、力計につないだ餌を生体に捕らえさせた。原著名C. oustaletiの雌1個体とC. calyptratusの雌2個体で、各50回以上を測っている。図には距離ごとの大きい力を選んで示しており、その選択値を全採食の平均と読み替えない。生体の3個体とは別に、C. calyptratusの4個体から得た筋を刺激する実験も行った。生体が距離を変えて引く能力と、筋そのものが長さを変えながら力を出す性質を、異なる測定で確かめようとした研究である。",
+        "after": "引戻し筋を調べた2001年の実験では、力計につないだ餌を生体に捕らえさせた。原著名C. oustaletiの雌1個体とC. calyptratusの雌2個体で、各50回以上を測っている。図には距離ごとの大きい力を選んで示しており、その選択値を全採食の平均と読み替えない。餌を捕らえる実験の3個体とは別に、C. calyptratusの成体4個体を麻酔し、体温を32℃に保って引戻し筋を電気刺激した。筋を体内に残し、体を固定して舌の長さを変えながら力を測っている。自分で引く動作と、刺激された筋の長さによる力の変化を、異なる測定で確かめようとした研究である。",
+        "delta_characters": 40
+      }
+    ],
+    "source_manuscripts_checked": 41,
+    "input_hashes_checked": 177,
+    "explicit_replacements_unchanged": 3,
+    "direct_source_ids_unchanged": 456,
+    "source_ids_with_new_reading_preserved": [
+      "S-B00-027",
+      "S-B01-001",
+      "S-B01-011",
+      "S-B01-041",
+      "S-B01-073",
+      "S-B03-001",
+      "S-B03-002",
+      "S-B03-007",
+      "S-B03-008",
+      "S-B03-009",
+      "S-B03-013",
+      "S-B03-017",
+      "S-B03-020",
+      "S-B03-024",
+      "S-B03-031",
+      "S-B03-032",
+      "S-B03-033",
+      "S-B04-001",
+      "S-B04-004",
+      "S-B04-006",
+      "S-B04-007",
+      "S-B04-009",
+      "S-B04-015",
+      "S-B04-016",
+      "S-B04-017",
+      "S-B04-019",
+      "S-B05-001",
+      "S-B05-002",
+      "S-B05-003",
+      "S-B05-004",
+      "S-B05-005",
+      "S-B05-010",
+      "S-B05-014",
+      "S-B05-016",
+      "S-B05-020",
+      "S-B05-021",
+      "S-B07-006",
+      "S-B09-005",
+      "S-B10-021",
+      "S-B18-001",
+      "S-B18-002",
+      "S-B18-003",
+      "S-B18-004",
+      "S-B18-006",
+      "S-B18-007",
+      "S-B18-009",
+      "S-B18-020"
+    ],
+    "new_reading_scope_sources": 47,
+    "access_limits_sources": [
+      "S-B05-001",
+      "S-B05-002",
+      "S-B05-003",
+      "S-B05-004",
+      "S-B05-005",
+      "S-B05-010",
+      "S-B05-014",
+      "S-B05-016",
+      "S-B05-020",
+      "S-B05-021",
+      "S-B18-001",
+      "S-B18-002",
+      "S-B18-003",
+      "S-B18-004",
+      "S-B18-006",
+      "S-B18-007",
+      "S-B18-009",
+      "S-B18-020"
+    ],
+    "access_limits_source_count": 18,
+    "missing_new_readings": [],
+    "duplicate_reading_records": [],
+    "timeline_figures_species_json_byte_identical_to_initial": true,
+    "index_changes": [
+      {
+        "term": "舌",
+        "added_paragraph_ids": [
+          "CH10-RECOVERY-P020"
+        ],
+        "reason": "修正本文に語が加わったことに対応する索引参照。"
+      }
+    ],
+    "links": {
+      "relative_checked": 16117,
+      "broken": [],
+      "fragments": []
+    },
+    "initial_review_and_zip_unchanged": true
+  },
+  "limited_scientific_intake_note": "本文966段落は不変。変更はCH08-RCV-P004/P006とCH10-RECOVERY-P020の3段落だけで+49字。これらの科学内容の独立原資料確認は分野別の既存レビューに従い、本再確認は統合文字列と表示の継承を対象とする。",
+  "source_scope_tests": {
+    "tests": 4,
+    "passed": 4,
+    "independently_executed": true,
+    "frozen_test_bytes_verified_against_management_v02": true
+  },
+  "preservation_crosscheck": {
+    "independently_checked": true,
+    "main": "e982b94cdf6e7c57e885ea0ac2a986b13b633cd1",
+    "source_pr42": "0b5041b20a93fccd294bf7e675cc474d3334700b",
+    "recovery": "0e1af3103efe7e27b2075cd9b76ea99187b8beba",
+    "pr42_changed_files": 193,
+    "source_equals_recovery_files": 193,
+    "current_matches_pr42": 192,
+    "current_intentional_selection_update": [
+      "docs/research/current-manuscript-additions.json"
+    ],
+    "protected_existing_files": 2272,
+    "protected_current_unchanged": 2272,
+    "unexpected_changes": [],
+    "method": "Git ls-treeのblob IDと、現行ファイルから独立計算したGit blob SHA-1を全指定ファイルについて照合。"
+  },
+  "scope": "固定改訂版の統合と表示の再確認。全原著の新規全文読了や全書の科学的受入ではない。",
+  "remaining_blocking_findings_in_this_review": [],
+  "decision": "初稿の統合に関する2指摘は解消。指定改訂版を、未解決を明記した部分稿として保存・提出することに異論なし。",
+  "scientific_acceptance_completed": false,
+  "whole_chapters_accepted": 0,
+  "human_peer_review": false
+}

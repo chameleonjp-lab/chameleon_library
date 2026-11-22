@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0",
+  "review_id": "color-vision-v0.2-independent-recheck",
+  "reviewed_at_utc": "2026-11-22T15:39:54.188683+00:00",
+  "reviewer": {
+    "agent": "/root/tongue_applications",
+    "independent_of_target_author": true,
+    "author_self_review": false,
+    "human_scholarly_peer_review": false
+  },
+  "target_manifest": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-manifest.json",
+  "target_manifest_sha256": "c026e1022677a8f3ddc6649f7c62a4fc09fdb419f57d447ed48dee7de2bf35c5",
+  "target_version": "v0.2-revised",
+  "previous_review": {
+    "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/reviews/color-vision-v0.1-review.json",
+    "sha256": "42384ee5215203189d9e13e2bb16c66cc306dbba06f364428483a42b6f20c90e"
+  },
+  "author_response": {
+    "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/reviews/response-to-color-vision-v0.1-review.json",
+    "sha256": "f2b7d91a61385a70a87565b5152247c2a30c31d26a042995f8a557dd36f28edb"
+  },
+  "verdict": "identified_revisions_verified_with_limits",
+  "scientific_acceptance": false,
+  "chapter_acceptance": false,
+  "accepted_as_complete_chapter": false,
+  "file_checks": [
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/CH07-additions.md",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-revised/CH07-additions.md",
+      "sha256": "b6dec9082abd79a6ae6b0d14695894023b54aff2f7218700e86927bdcc34da67",
+      "current_and_frozen_match": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/CH08-additions.md",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-revised/CH08-additions.md",
+      "sha256": "d37301b8f0865ec0a781e652093540aa00f6fd59289902452677801c645a3822",
+      "current_and_frozen_match": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/CH09-additions.md",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-revised/CH09-additions.md",
+      "sha256": "4cb38c3d926fe68451c83e414bbade63f071fdd0afce74a24dba4cd6af482fe0",
+      "current_and_frozen_match": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/README.md",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-revised/README.md",
+      "sha256": "a46068f6e23a07e86eda5e5c6d556366445784fe9c1e508ce0fbaf8443b9b1c3",
+      "current_and_frozen_match": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/author-check.json",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-revised/author-check.json",
+      "sha256": "8d4f2709d38e282f260037d4c9543f0df88fc3a12a2203688510e7f3128068b8",
+      "current_and_frozen_match": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/build_records.py",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-revised/build_records.py",
+      "sha256": "e8495342d30b427b3e11c94428c3694e5b135a8a518a74c2391cd5a4cf4650bf",
+      "current_and_frozen_match": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/compose.py",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-revised/compose.py",
+      "sha256": "e0e1cf2f5de69ae66b14855e7a143174d1e94810d6a716451fd037051669ee44",
+      "current_and_frozen_match": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/evidence/ligon-regression-inputs.json",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-revised/evidence/ligon-regression-inputs.json",
+      "sha256": "97dabe3afdf343a32a7662028fbd330d932f9abe5b23f807ee91f0379ceefdf9",
+      "current_and_frozen_match": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/evidence/ligon-regression-results.json",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-revised/evidence/ligon-regression-results.json",
+      "sha256": "cf2176adb47a1afd7535446a269c57be40be9c043b2a3de78e7edd257e3db932",
+      "current_and_frozen_match": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/paragraph-map.json",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-revised/paragraph-map.json",
+      "sha256": "4b0cac77869f62fdede4fbb982740fbac5169f30e369546b69389f94d242c8dc",
+      "current_and_frozen_match": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/question-map.json",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-revised/question-map.json",
+      "sha256": "3301abc342c0b164ce12e4073385802a37a22f137159ec85b665f86e62813119",
+      "current_and_frozen_match": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/recalculate_ligon.py",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-revised/recalculate_ligon.py",
+      "sha256": "325084fc94a82b7efe9991608347c71d9a157c7f59e31b1c042d44ad8a04defb",
+      "current_and_frozen_match": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/report.md",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-revised/report.md",
+      "sha256": "dfc066a34564f9a8611f8403b4e9b60794c9dd143ec008fc8f46ebe68b6c18ac",
+      "current_and_frozen_match": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-revised/source-access.json",
+      "sha256": "06792b0308b0722b8b86de3284b03b3ed969d52238dfc2841370dc171165bffe",
+      "current_and_frozen_match": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-cache-manifest.json",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-revised/source-cache-manifest.json",
+      "sha256": "9026d612bbe40e3ff2686035eed4798c58b8c7aa90ca25e120070e14ef472f7e",
+      "current_and_frozen_match": true
+    },
+    {
+      "path": "research/batches/B03/followups/2026-11-22-main-recovery/records.json",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-revised/B03/records.json",
+      "sha256": "5669819ef6c2cf91e36e01bf20e55a4fae8036ad1ca3b4c454f27c32edd1c764",
+      "current_and_frozen_match": true
+    },
+    {
+      "path": "research/batches/B03/followups/2026-11-22-main-recovery/README.md",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-revised/B03/README.md",
+      "sha256": "d0ae6fcafd16d9e2ae7dba686802ae9b702712812d8d3e0a60e391f9652544a7",
+      "current_and_frozen_match": true
+    },
+    {
+      "path": "research/batches/B04/followups/2026-11-22-main-recovery/records.json",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-revised/B04/records.json",
+      "sha256": "286101182b1cd9e3e6d8c32104b63e70f73b0944594a180594a74005b7ed271c",
+      "current_and_frozen_match": true
+    },
+    {
+      "path": "research/batches/B04/followups/2026-11-22-main-recovery/README.md",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-revised/B04/README.md",
+      "sha256": "f6105e7b5513aaa5f6fdfdcd000b2cae22173565dd4f4941f819049a2488c491",
+      "current_and_frozen_match": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/reviews/response-to-color-vision-v0.1-review.json",
+      "frozen_path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/drafts/v0.2-revised/reviews/response-to-color-vision-v0.1-review.json",
+      "sha256": "f2b7d91a61385a70a87565b5152247c2a30c31d26a042995f8a557dd36f28edb",
+      "current_and_frozen_match": true
+    }
+  ],
+  "initial_frozen_file_count": 19,
+  "initial_hashes_preserved": true,
+  "body_paragraph_count": 48,
+  "body_characters_by_chapter": {
+    "CH07": 3286,
+    "CH08": 3298,
+    "CH09": 3318
+  },
+  "body_characters_total": 9902,
+  "changed_body_paragraphs": [
+    "CH08-RCV-P004",
+    "CH08-RCV-P006"
+  ],
+  "formal_question_count": 15,
+  "formal_questions_text_unchanged": true,
+  "question_status_promotions": [],
+  "new_source_or_claim_ids_in_revision": [],
+  "paragraph_claim_texts_synchronized": true,
+  "paragraph_text_hashes_verified": true,
+  "unchanged_ligon_calculation_files_verified": true,
+  "finding_results": [
+    {
+      "finding_id": "CV-R01",
+      "status": "resolved_for_reviewed_additions",
+      "checked_locations": [
+        "CH08-RCV-P004",
+        "CH08-RCV-P006",
+        "C-B03-092",
+        "C-B03-094",
+        "source-access.json / S-B03-031 / conditions",
+        "compose.py",
+        "build_records.py"
+      ],
+      "evidence": "Cuadrado2000 p.83を再度原画像で確認。緑地には黄色い線、別条件は黄色い斑点、黒地には黄色と青い斑点。改訂本文・claim・取得条件・生成元が一致する。接近割合と接近後反応の区別は維持。",
+      "source_id": "S-B03-031",
+      "doi": "10.1046/j.1439-0310.2000.00493.x",
+      "remaining_limit": "当該種・条件の色操作であり、全種の妊娠色診断を認定しない。"
+    },
+    {
+      "finding_id": "CV-R02",
+      "status": "resolved_for_reviewed_additions",
+      "checked_locations": [
+        "source-access.json / S-B03-007",
+        "question-map.json / Q08-03",
+        "B03/records.json / additional_readings",
+        "CH08-RCV-P010",
+        "C-B03-098",
+        "build_records.py"
+      ],
+      "evidence": "恒常条件実験の有無・詳細は取得要旨から確認できないと未取得欄へ移した。神経系全体の非関与や昼夜差からの体内時計の証明を結論できない、という推論上の限界と分かれた。本文の限定は元から適切で、維持されている。",
+      "source_id": "S-B03-007",
+      "doi": "10.1016/0016-6480(86)90018-3",
+      "remaining_limit": "原著Methods未取得は解消していない。今回の修正は取得範囲の分類と言い方を直したもの。"
+    }
+  ],
+  "other_changed_materials_reviewed": [
+    "3章の編集注のレビュー段階表示",
+    "report/READMEの字数・指摘採否・固定先の表示",
+    "B03/B04台帳とsource-accessの初稿レビュー参照・再確認待ち表示",
+    "生成コードの該当段落と取得限界・質問対応"
+  ],
+  "scope_limit": "初稿で記録した21資料の取得範囲と未確認事項を引き継ぐ。改訂差分、指摘対応、固定ハッシュ、文字数と参照整合を再確認したものであり、全原著の再取得・全統計の再解析・全章の科学的受入ではない。固定稿の再確認待ち表示は固定時点の状態として保持し、最新結果はこの別記録で追う。",
+  "additional_blocking_findings": []
+}

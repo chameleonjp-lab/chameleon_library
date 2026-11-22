@@ -1,0 +1,36 @@
+{
+  "problem": "新source-accessのsource_records形式とsource_ids配列が統合参考文献に入らず、古い3ファイルが重複して取り込まれる。",
+  "affected": "統合参考文献の取得範囲。正本本文文字数・科学台帳の資料数は変わらない。",
+  "tests": "tests/test_book_access_scopes.py",
+  "red_before_fix": {
+    "tests": 3,
+    "failures": 3,
+    "details": [
+      "source_recordsのS-B03-001が欠落",
+      "複数source_idsのS-B01-001/073が欠落",
+      "旧取得記録が2回入る"
+    ]
+  },
+  "green_after_fix": {
+    "tests": 3,
+    "failures": 0
+  },
+  "fix": "対応済みの読み取り形式を明示して正規化。原項目を保持し、指定範囲と未確認・設計限界を表示する。同じファイル同じ取得記録を重複させない。",
+  "scientific_acceptance_completed": false,
+  "independent_review_followup": {
+    "issue_ids": [
+      "MGT-INITIAL-02",
+      "BOOK-INITIAL-02"
+    ],
+    "test": "test_an_unread_supplement_remains_visible_in_the_reading_summary",
+    "red_phase": {
+      "tests": 4,
+      "failures": 1
+    },
+    "green_phase": {
+      "tests": 4,
+      "failures": 0
+    },
+    "fix": "access_statusを取得範囲へ、access_limitsと全ての未取得・設計限界を留保へ継承する。元のrecordも保持し、既存limitationsで別の留保を隠さない。"
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "version": "v0.2-review-revised",
+  "created_at_jst": "2026-11-23T00:45:02+09:00",
+  "scope": "自作統合成果のZIP固定。files.pathはZIP内の相対パス。現行ファイルの今後の更新は別の版として保存する。",
+  "archive": {
+    "path": "drafts/v0.2-review-revised.zip",
+    "sha256": "b65e4ccceb0ec561d90ef1811b41af43c9e0a76fd4ec25c450d2c489f2892d13",
+    "bytes": 1675624
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "45feac0adb80f4e1633296720338d0408688606278a8283374de803282b467a7",
+      "bytes": 595
+    },
+    {
+      "path": "bibliography.json",
+      "sha256": "e2db08cda3eea3bfcf815cc3d71ccf00cb10a209ba2992205b8ccf5d1f71aa3d",
+      "bytes": 1352346
+    },
+    {
+      "path": "build_integrated_book.py",
+      "sha256": "3acc215fdd65e0edfc38efc4ea19914fa6eeb4295ede6c75841425924836ac2d",
+      "bytes": 57613
+    },
+    {
+      "path": "chameleon-library-integrated.md",
+      "sha256": "fdf2c7a9da80e66ff681d93ec689a16fbd5e40b0033552d75d922461c4d80b5b",
+      "bytes": 1699759
+    },
+    {
+      "path": "chapter-list.md",
+      "sha256": "f01d8aa945371733f871836b4e74b2531cd30221d82550fd06b150fc5e846d9f",
+      "bytes": 2785
+    },
+    {
+      "path": "chapters/CH01.md",
+      "sha256": "24de6c0b4af46202fd174e056ea300bbce98342adf1db42b0e1922a447e95978",
+      "bytes": 29810
+    },
+    {
+      "path": "chapters/CH02.md",
+      "sha256": "f54efe7f991769430c9a7e980f044ebc2d1aed5047082ce816f6a2fc03a88feb",
+      "bytes": 30912
+    },
+    {
+      "path": "chapters/CH03.md",
+      "sha256": "6db5e1ddda1b859c8df49dab72f3e128c6e52bfd6acb135d5dcfb5cafce6f469",
+      "bytes": 37926
+    },
+    {
+      "path": "chapters/CH04.md",
+      "sha256": "eacfaf65d22867c36745f28946df41d41e11ff949f32a1ff5785fee970383da1",
+      "bytes": 29855
+    },
+    {
+      "path": "chapters/CH05.md",
+      "sha256": "696cf745d889a5946049d2d8e0ece8b2f6e1280eb50e8a0e3f41d6ed66c7adb5",
+      "bytes": 28881
+    },
+    {
+      "path": "chapters/CH06.md",
+      "sha256": "9b9de5f83d1668da054c024acd09f8d51666344cbaeeaa6765bbc2b24df3f9c6",
+      "bytes": 38397
+    },
+    {
+      "path": "chapters/CH07.md",
+      "sha256": "22f29db05a500332086a75450a951961308ce5e596d6d1c9c94d1d888425899d",
+      "bytes": 28913
+    },
+    {
+      "path": "chapters/CH08.md",
+      "sha256": "ea3b5848a531879d591c819b3f9feb1512315b1ea6a5e47e7709db123e6c4126",
+      "bytes": 27691
+    },
+    {
+      "path": "chapters/CH09.md",
+      "sha256": "872fa696e406ea0baa882818e84573c59be0cf5b78ffb3ba372855b80178f4c0",
+      "bytes": 27280
+    },
+    {
+      "path": "chapters/CH10.md",
+      "sha256": "ac9514cadc2b84e546b29ea715d44c85518ca8d47138195bd96ca42311626ee6",
+      "bytes": 32781
+    },
+    {
+      "path": "chapters/CH11.md",
+      "sha256": "c09cf5c57c5e75fa0d4c8d58ca81a86db225a2d7285a08afae596033a6a3972b",
+      "bytes": 27712
+    },
+    {
+      "path": "chapters/CH12.md",
+      "sha256": "18a4f7a5d6e12ec7689cf9e6660f3eca556cfb4941d27788e7d3bab343eae142",
+      "bytes": 27270
+    },
+    {
+      "path": "chapters/CH13.md",
+      "sha256": "1d86d6560b18fa5de4f8580f0316dc204838dd1dc9a2f2e71a5523e796ab6fed",
+      "bytes": 27468
+    },
+    {
+      "path": "chapters/CH14.md",
+      "sha256": "d53f8fb7086742ff0219dc109dca6dc9e31df2da7964958d0a696c05afe15c0b",
+      "bytes": 27533
+    },
+    {
+      "path": "chapters/CH15.md",
+      "sha256": "c22a5e5558d9d664288a13eec458fa34865f1568371ca731c23294465c0aef2e",
+      "bytes": 29940
+    },
+    {
+      "path": "chapters/CH16.md",
+      "sha256": "25abf39f8d635711c6a70a48f6b3abe65af4a8ddac933b2d73111c768a74403b",
+      "bytes": 25848
+    },
+    {
+      "path": "chapters/CH17.md",
+      "sha256": "d93c162a73417369708dce65f0d680967b464d47a3491348d321931b28467068",
+      "bytes": 26563
+    },
+    {
+      "path": "chapters/CH18.md",
+      "sha256": "4456e1473ab3fe06d6c36da693e31457fb4b3189f5cc98da5d9f9b5b8a62d615",
+      "bytes": 28695
+    },
+    {
+      "path": "chapters/CH19.md",
+      "sha256": "10dddb7c6df4f309225b87460a266e6d9b7272acee7f4f61ffac38f91cd3ad09",
+      "bytes": 27405
+    },
+    {
+      "path": "chapters/CH20.md",
+      "sha256": "bdc2a797ff35a58dc8cd61d36ef4bbb8c4b4815660f29352d9cd6f40c030a0e4",
+      "bytes": 96612
+    },
+    {
+      "path": "chapters/CH21.md",
+      "sha256": "b4096f5d56ed0cfd51fcbc53a4a4d98f7e13623e508f694a0503c5dcfb4a7769",
+      "bytes": 22229
+    },
+    {
+      "path": "chapters/CH22.md",
+      "sha256": "735813c11a56f7608b80308b2f6c64d89011017a3a00133ff1306cefead1c9d7",
+      "bytes": 24187
+    },
+    {
+      "path": "chapters/CH23.md",
+      "sha256": "57d0ba6f11d6590c87856d8f5cfcb488fbdf4cdd6aafb4c1c79f37e03b820db9",
+      "bytes": 24676
+    },
+    {
+      "path": "chapters/CH24.md",
+      "sha256": "1eee023ece2d9b024b9eaf88a272d869457869cdba7d6d0e7367a21f868cb008",
+      "bytes": 31843
+    },
+    {
+      "path": "chapters/CH25.md",
+      "sha256": "f474ecadb4bc00bfb177d4fb8e71bf4717f9cde905b43363868aed82fd6892fa",
+      "bytes": 27043
+    },
+    {
+      "path": "chapters/CH26.md",
+      "sha256": "c7028441182c76fc753a8b998459228d816ad69bba1b6f42d82d2806d79836b2",
+      "bytes": 33521
+    },
+    {
+      "path": "chapters/CH27.md",
+      "sha256": "9f0330c1c4f8917d4ba23fe782c852af5302f55d232e9b410c090a5d636510f1",
+      "bytes": 25783
+    },
+    {
+      "path": "chapters/CH28.md",
+      "sha256": "a04a4b4862e16e1395532ff45f0f770be55d91413639002fd34d8cb45cdb0824",
+      "bytes": 29887
+    },
+    {
+      "path": "chapters/CH29.md",
+      "sha256": "3ca739a990c9a16f9d6a29f9dd7c572ffdec6bb12fd15541bf069924bb22cbb4",
+      "bytes": 38333
+    },
+    {
+      "path": "chapters/CH30.md",
+      "sha256": "c4107fe14749d1bd7e16a4102ad6498e9096e788cf15d39f871f8a5fbcb89d94",
+      "bytes": 32069
+    },
+    {
+      "path": "figure-plan.json",
+      "sha256": "04d014b219db6b4200cc0472b36dc3f61385984fe026b16a69ff14e3180bed74",
+      "bytes": 108605
+    },
+    {
+      "path": "figure-plan.md",
+      "sha256": "bd2b015e9178389eb733b7066c06d3236fb3d48eb0271e2ba3f01c102e02a1df",
+      "bytes": 23890
+    },
+    {
+      "path": "handoff.md",
+      "sha256": "4902b3354313ba4294142bc709a5128c4f7d01df31f46e3386987d668b36f93c",
+      "bytes": 788
+    },
+    {
+      "path": "index-candidates.json",
+      "sha256": "798f993d6b72a48cbe4511331f8bc300d68e369486f8b2023ec3162f1f8987ee",
+      "bytes": 65811
+    },
+    {
+      "path": "index-candidates.md",
+      "sha256": "ff03a73be9812dfad47e4872cad814b8b295d033f865cd08f49f6b65696ca50a",
+      "bytes": 93638
+    },
+    {
+      "path": "input-manifest.json",
+      "sha256": "9025f6c2d46f1c9b77c4c226041282b9a889fc26d01f047d1da81d83ae1a8d38",
+      "bytes": 47541
+    },
+    {
+      "path": "manuscript-state.json",
+      "sha256": "4e5c2763e3b3f687282c12c669f3a2947d80fc11f22fd11ad98ca6bb9c5abf13",
+      "bytes": 43322
+    },
+    {
+      "path": "paragraph-map.json",
+      "sha256": "e06b0a067915911b1022963a347307884c727ffe0c07bd0f003f0ff7cf6a9604",
+      "bytes": 3640289
+    },
+    {
+      "path": "records.json",
+      "sha256": "8badf84a5c28206fc12b433a3a104f797b23c50584c8ad28c5a5e5566982f8e7",
+      "bytes": 2188
+    },
+    {
+      "path": "references.md",
+      "sha256": "75ca5e54445f911920c8b2130140051e78e7e216afe10dc87a5ee55a388e384e",
+      "bytes": 652584
+    },
+    {
+      "path": "report.md",
+      "sha256": "493ae3b572d4e4c3ef30cd396f9c1d26ed75dd57ea139d8a16364ee91385312c",
+      "bytes": 2986
+    },
+    {
+      "path": "reviews/author-validation.json",
+      "sha256": "145347b2471e66c11e88129fd329247e1843d7c65bd77022d489fea13bdae50f",
+      "bytes": 1048
+    },
+    {
+      "path": "reviews/independent-editorial-review.json",
+      "sha256": "a4dfb1ab42d29572df37ff5382fb140cd18a40f54c6387e2a6884da668531135",
+      "bytes": 35265
+    },
+    {
+      "path": "reviews/independent-editorial-review.md",
+      "sha256": "495812dc655fb2b267eed293b58ea189cc351c495dd5e4e755d07d2fd925253a",
+      "bytes": 3814
+    },
+    {
+      "path": "reviews/review-response.json",
+      "sha256": "7a35c6b4c8b2a74a5286f3f7babfa26d38c4020e6357f4c13cbab75549e4933b",
+      "bytes": 1221
+    },
+    {
+      "path": "reviews/review-response.md",
+      "sha256": "475162f3be44abf4f7e1f8193a1169f5405bddac602f17b74aa776f24eb50934",
+      "bytes": 618
+    },
+    {
+      "path": "species-index.json",
+      "sha256": "df77359dec4f067843536767ec7429ae16865fd28ffb2a372f24ceeb3ee30c3b",
+      "bytes": 131327
+    },
+    {
+      "path": "species-index.md",
+      "sha256": "7462785b9b87598ad45fd28f7002b1e2031fde23f69eb1051f86b116ef84f084",
+      "bytes": 45306
+    },
+    {
+      "path": "timeline-candidates.json",
+      "sha256": "3f89be0406dfc3652a60aed468eabfb53067c6274145db3d43dc056362a5e01c",
+      "bytes": 21506
+    },
+    {
+      "path": "timeline-candidates.md",
+      "sha256": "fd6b6d2a53c2fc3ee5173875492ba1624b6ec9ae3255727459c5f7292d4e06fd",
+      "bytes": 9162
+    },
+    {
+      "path": "verification.json",
+      "sha256": "145347b2471e66c11e88129fd329247e1843d7c65bd77022d489fea13bdae50f",
+      "bytes": 1048
+    }
+  ]
+}

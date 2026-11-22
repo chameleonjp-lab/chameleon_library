@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "repository": "chameleonjp-lab/chameleon_library",
-  "observed_main": "6dcf4125033b68b701e249ffefe08ce70841f27a",
+  "observed_main": "e982b94cdf6e7c57e885ea0ac2a986b13b633cd1",
   "question_definition": "docs/research/01-book-outline.md",
   "initial_question_count": 150,
-  "note": "PR37/38/39を含む開始mainの原台帳150問を再計数。質問状態・科学的受入・章受入・提案・マージを分ける。過去稿は変更せずGitと監査記録に保持。",
+  "note": "最新mainとmain向けDraft PR43を分けて記録。PR42は作業ブランチにマージされたためmainへ未反映。本文存在、質問状態、科学的受入、章受入、マージは別。",
   "questions": [
     {
       "question_id": "Q01-01",
@@ -16,7 +16,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "確認待ち",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -30,7 +30,7 @@
           "S-B00-049",
           "S-B00-051"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -54,7 +54,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "確認待ち",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -69,7 +69,7 @@
           "S-B00-022",
           "S-B00-023"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -95,7 +95,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "確認待ち",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -108,7 +108,7 @@
           "S-B00-014",
           "S-B00-018"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -133,7 +133,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -151,7 +151,7 @@
           "S-B00-041",
           "S-B00-042"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -173,7 +173,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -186,7 +186,7 @@
           "S-B00-012",
           "S-B00-019"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -208,7 +208,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -228,7 +228,7 @@
           "S-B00-158",
           "S-B00-252"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -257,7 +257,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -283,7 +283,7 @@
           "S-B00-270",
           "S-B00-284"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -307,7 +307,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -326,7 +326,7 @@
           "S-B00-132",
           "S-B00-157"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -353,7 +353,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -378,7 +378,7 @@
           "S-B00-155",
           "S-B00-179"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -405,7 +405,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -422,7 +422,7 @@
           "S-B00-047",
           "S-B00-048"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -447,7 +447,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -462,7 +462,7 @@
           "S-B01-017",
           "S-B01-076"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -486,7 +486,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -508,7 +508,7 @@
           "S-B01-024",
           "S-B01-075"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -534,7 +534,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -552,7 +552,7 @@
           "S-B01-015",
           "S-B01-020"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -576,7 +576,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -590,7 +590,7 @@
           "S-B01-011",
           "S-B01-073"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -617,7 +617,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -633,7 +633,7 @@
           "S-B01-075",
           "S-B01-076"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -659,7 +659,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -686,7 +686,7 @@
           "S-B01-048",
           "S-B01-069"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -713,7 +713,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -731,7 +731,7 @@
           "S-B01-067",
           "S-B01-073"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -756,7 +756,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -774,7 +774,7 @@
           "S-B01-068",
           "S-B01-069"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -799,7 +799,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -821,7 +821,7 @@
           "S-B01-069",
           "S-B01-072"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -847,7 +847,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -874,7 +874,7 @@
           "S-B01-069",
           "S-B01-072"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -905,7 +905,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -926,7 +926,7 @@
           "S-B01-068",
           "S-B01-074"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -954,7 +954,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -971,7 +971,7 @@
           "S-B01-056",
           "S-B01-074"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -996,7 +996,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1015,7 +1015,7 @@
           "S-B01-060",
           "S-B01-076"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1040,7 +1040,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1057,7 +1057,7 @@
           "S-B01-069",
           "S-B01-072"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1088,7 +1088,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1115,7 +1115,7 @@
           "S-B01-069",
           "S-B01-074"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1142,7 +1142,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1178,7 +1178,7 @@
           "S-B02-067",
           "S-B02-069"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1221,7 +1221,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1240,7 +1240,7 @@
           "S-B02-035",
           "S-B02-039"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1270,7 +1270,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1293,7 +1293,7 @@
           "S-B02-036",
           "S-B02-037"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1322,7 +1322,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1345,7 +1345,7 @@
           "S-B02-061",
           "S-B02-068"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1374,7 +1374,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1400,7 +1400,7 @@
           "S-B02-065",
           "S-B02-066"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1432,7 +1432,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1445,7 +1445,7 @@
           "S-B03-016",
           "S-B03-017"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1465,7 +1465,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1476,7 +1476,7 @@
           "S-B03-001",
           "S-B03-012"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1496,7 +1496,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1509,7 +1509,7 @@
           "S-B03-010",
           "S-B03-011"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1529,7 +1529,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1543,7 +1543,7 @@
           "S-B03-014",
           "S-B03-018"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1563,7 +1563,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1579,7 +1579,7 @@
           "S-B03-028",
           "S-B03-029"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1599,7 +1599,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1611,7 +1611,7 @@
           "S-B03-004",
           "S-B03-006"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1631,7 +1631,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1645,7 +1645,7 @@
           "S-B03-019",
           "S-B03-021"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1665,7 +1665,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1677,7 +1677,7 @@
           "S-B03-009",
           "S-B03-025"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1697,7 +1697,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1714,7 +1714,7 @@
           "S-B03-025",
           "S-B03-026"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1734,7 +1734,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1750,7 +1750,7 @@
           "S-B03-020",
           "S-B03-024"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1770,7 +1770,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1784,7 +1784,7 @@
           "S-B04-010",
           "S-B04-011"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1810,7 +1810,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1823,7 +1823,7 @@
           "S-B04-007",
           "S-B04-008"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1846,7 +1846,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1863,7 +1863,7 @@
           "S-B04-021",
           "S-B04-022"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1888,7 +1888,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1907,7 +1907,7 @@
           "S-B04-024",
           "S-B04-025"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1933,7 +1933,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1951,7 +1951,7 @@
           "S-B04-016",
           "S-B04-024"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -1977,7 +1977,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -1990,7 +1990,7 @@
           "S-B05-011",
           "S-B05-014"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2014,7 +2014,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2028,7 +2028,7 @@
           "S-B05-010",
           "S-B05-013"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2051,7 +2051,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2064,7 +2064,7 @@
           "S-B05-010",
           "S-B05-014"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2089,7 +2089,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2100,7 +2100,7 @@
           "S-B05-004",
           "S-B05-005"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2123,7 +2123,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2138,7 +2138,7 @@
           "S-B05-009",
           "S-B05-012"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2162,7 +2162,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2175,7 +2175,7 @@
           "S-B06-003",
           "S-B06-010"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2197,7 +2197,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2208,7 +2208,7 @@
           "S-B06-001",
           "S-B06-002"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2230,7 +2230,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2242,7 +2242,7 @@
           "S-B06-005",
           "S-B06-017"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2264,7 +2264,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2275,7 +2275,7 @@
           "S-B06-001",
           "S-B06-004"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2297,7 +2297,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2308,7 +2308,7 @@
           "S-B06-003",
           "S-B06-006"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2330,7 +2330,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2342,7 +2342,7 @@
           "S-B06-007",
           "S-B06-008"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2364,7 +2364,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2377,7 +2377,7 @@
           "S-B06-009",
           "S-B06-016"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2399,7 +2399,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2409,7 +2409,7 @@
         "source_ids": [
           "S-B06-010"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2431,7 +2431,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2444,7 +2444,7 @@
           "S-B06-012",
           "S-B06-014"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2467,7 +2467,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2478,7 +2478,7 @@
           "S-B06-001",
           "S-B06-013"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2500,7 +2500,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2511,7 +2511,7 @@
           "S-B07-001",
           "S-B07-002"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2539,7 +2539,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2550,7 +2550,7 @@
           "S-B07-003",
           "S-B07-014"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2576,7 +2576,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2590,7 +2590,7 @@
           "S-B07-015",
           "S-B07-017"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2618,7 +2618,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2630,7 +2630,7 @@
           "S-B07-007",
           "S-B07-015"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2662,7 +2662,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2675,7 +2675,7 @@
           "S-B07-008",
           "S-B07-014"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2701,7 +2701,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2712,7 +2712,7 @@
           "S-B07-003",
           "S-B07-016"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2738,7 +2738,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2753,7 +2753,7 @@
           "S-B07-012",
           "S-B07-017"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2781,7 +2781,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2796,7 +2796,7 @@
           "S-B07-013",
           "S-B07-014"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2824,7 +2824,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2839,7 +2839,7 @@
           "S-B07-013",
           "S-B07-016"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2867,7 +2867,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2882,7 +2882,7 @@
           "S-B07-012",
           "S-B07-014"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2910,7 +2910,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2927,7 +2927,7 @@
           "S-B08-014",
           "S-B08-015"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2955,7 +2955,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -2966,7 +2966,7 @@
           "S-B08-007",
           "S-B08-013"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -2990,7 +2990,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3002,7 +3002,7 @@
           "S-B08-009",
           "S-B08-010"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3027,7 +3027,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3038,7 +3038,7 @@
           "S-B08-011",
           "S-B08-013"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3063,7 +3063,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3075,7 +3075,7 @@
           "S-B08-011",
           "S-B08-012"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3101,7 +3101,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3113,7 +3113,7 @@
           "S-B09-006",
           "S-B09-018"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3135,7 +3135,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3147,7 +3147,7 @@
           "S-B09-004",
           "S-B09-016"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3170,7 +3170,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3182,7 +3182,7 @@
           "S-B09-004",
           "S-B09-016"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3205,7 +3205,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3216,7 +3216,7 @@
           "S-B09-002",
           "S-B09-016"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3238,7 +3238,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3249,7 +3249,7 @@
           "S-B09-004",
           "S-B09-016"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3272,7 +3272,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3285,7 +3285,7 @@
           "S-B09-013",
           "S-B09-018"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3309,7 +3309,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3320,7 +3320,7 @@
           "S-B09-005",
           "S-B09-013"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3343,7 +3343,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3354,7 +3354,7 @@
           "S-B09-013",
           "S-B09-014"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3377,7 +3377,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3387,7 +3387,7 @@
         "source_ids": [
           "S-B09-005"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3411,7 +3411,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3421,7 +3421,7 @@
         "source_ids": [
           "S-B09-005"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3446,7 +3446,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3460,7 +3460,7 @@
           "S-B09-012",
           "S-B09-017"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3484,7 +3484,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3498,7 +3498,7 @@
           "S-B09-009",
           "S-B09-010"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3522,7 +3522,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3534,7 +3534,7 @@
           "S-B09-020",
           "S-B09-021"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3558,7 +3558,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3571,7 +3571,7 @@
           "S-B09-010",
           "S-B09-017"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3595,7 +3595,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3608,7 +3608,7 @@
           "S-B09-009",
           "S-B09-010"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3632,7 +3632,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3644,7 +3644,7 @@
           "S-B09-004",
           "S-B09-018"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3667,7 +3667,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3679,7 +3679,7 @@
           "S-B09-013",
           "S-B09-014"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3701,7 +3701,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3711,7 +3711,7 @@
         "source_ids": [
           "S-B09-015"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3733,7 +3733,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3745,7 +3745,7 @@
           "S-B09-005",
           "S-B09-016"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3769,7 +3769,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3781,7 +3781,7 @@
           "S-B09-004",
           "S-B09-018"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3804,7 +3804,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3816,7 +3816,7 @@
           "S-B10-002",
           "S-B10-027"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3840,7 +3840,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3875,7 +3875,7 @@
           "S-B10-036",
           "S-B10-037"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3906,7 +3906,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3944,7 +3944,7 @@
           "S-B10-036",
           "S-B10-037"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -3984,7 +3984,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -3998,7 +3998,7 @@
           "S-B10-024",
           "S-B10-028"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -4026,7 +4026,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4067,7 +4067,7 @@
           "S-B10-036",
           "S-B10-037"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -4103,7 +4103,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4120,11 +4120,11 @@
           "S-B11-008",
           "S-B11-012"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
-        "chapter_written": false,
+        "chapter_written": true,
         "whole_chapter_accepted": false,
         "unresolved_ids": [
           "U-B11-001",
@@ -4145,7 +4145,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4157,11 +4157,11 @@
           "S-B11-002",
           "S-B11-003"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
-        "chapter_written": false,
+        "chapter_written": true,
         "whole_chapter_accepted": false,
         "unresolved_ids": [
           "U-B11-002",
@@ -4181,7 +4181,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4194,11 +4194,11 @@
           "S-B11-003",
           "S-B11-004"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
-        "chapter_written": false,
+        "chapter_written": true,
         "whole_chapter_accepted": false,
         "unresolved_ids": [
           "U-B11-004",
@@ -4217,7 +4217,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4234,11 +4234,11 @@
           "S-B11-017",
           "S-B11-018"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
-        "chapter_written": false,
+        "chapter_written": true,
         "whole_chapter_accepted": false,
         "unresolved_ids": [
           "U-B11-002",
@@ -4259,7 +4259,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4273,11 +4273,11 @@
           "S-B11-012",
           "S-B11-015"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
-        "chapter_written": false,
+        "chapter_written": true,
         "whole_chapter_accepted": false,
         "unresolved_ids": [
           "U-B11-005"
@@ -4295,7 +4295,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4308,11 +4308,11 @@
           "S-B11-019",
           "S-B11-020"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
-        "chapter_written": false,
+        "chapter_written": true,
         "whole_chapter_accepted": false,
         "unresolved_ids": [
           "U-B11-008",
@@ -4333,7 +4333,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4345,11 +4345,11 @@
           "S-B11-010",
           "S-B11-012"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
-        "chapter_written": false,
+        "chapter_written": true,
         "whole_chapter_accepted": false,
         "unresolved_ids": [
           "U-B11-011",
@@ -4368,7 +4368,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4385,11 +4385,11 @@
           "S-B11-014",
           "S-B11-020"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
-        "chapter_written": false,
+        "chapter_written": true,
         "whole_chapter_accepted": false,
         "unresolved_ids": [
           "U-B11-011",
@@ -4410,7 +4410,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4425,11 +4425,11 @@
           "S-B11-014",
           "S-B11-016"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
-        "chapter_written": false,
+        "chapter_written": true,
         "whole_chapter_accepted": false,
         "unresolved_ids": [
           "U-B11-010",
@@ -4449,7 +4449,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4464,11 +4464,11 @@
           "S-B11-013",
           "S-B11-014"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
-        "chapter_written": false,
+        "chapter_written": true,
         "whole_chapter_accepted": false,
         "unresolved_ids": [
           "U-B11-011",
@@ -4487,7 +4487,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4500,7 +4500,7 @@
           "S-B12-004",
           "S-B12-006"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -4526,7 +4526,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4540,7 +4540,7 @@
           "S-B12-004",
           "S-B12-006"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -4565,7 +4565,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4578,7 +4578,7 @@
           "S-B12-004",
           "S-B12-006"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -4606,7 +4606,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4622,7 +4622,7 @@
           "S-B12-006",
           "S-B12-007"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -4656,7 +4656,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4672,7 +4672,7 @@
           "S-B12-006",
           "S-B12-007"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -4704,7 +4704,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4716,7 +4716,7 @@
           "S-B13-002",
           "S-B13-004"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -4739,7 +4739,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4758,7 +4758,7 @@
           "S-B13-014",
           "S-B13-015"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -4783,7 +4783,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4794,7 +4794,7 @@
           "S-B13-005",
           "S-B13-006"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -4818,7 +4818,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4838,7 +4838,7 @@
           "S-B13-017",
           "S-B13-018"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -4864,7 +4864,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4886,7 +4886,7 @@
           "S-B13-017",
           "S-B13-018"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -4913,7 +4913,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4927,7 +4927,7 @@
           "S-B14-004",
           "S-B14-005"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -4963,7 +4963,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -4976,7 +4976,7 @@
           "S-B14-004",
           "S-B14-005"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -5012,7 +5012,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -5030,7 +5030,7 @@
           "S-B14-013",
           "S-B14-017"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -5069,7 +5069,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -5081,7 +5081,7 @@
           "S-B14-011",
           "S-B14-012"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -5116,7 +5116,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -5134,7 +5134,7 @@
           "S-B14-015",
           "S-B14-017"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -5173,7 +5173,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -5186,7 +5186,7 @@
           "S-B15-008",
           "S-B15-009"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -5223,7 +5223,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -5236,7 +5236,7 @@
           "S-B15-010",
           "S-B15-019"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -5272,7 +5272,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -5288,7 +5288,7 @@
           "S-B15-013",
           "S-B15-020"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -5324,7 +5324,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -5336,7 +5336,7 @@
           "S-B15-002",
           "S-B15-013"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -5372,7 +5372,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -5386,7 +5386,7 @@
           "S-B15-007",
           "S-B15-020"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -5422,7 +5422,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -5435,11 +5435,11 @@
           "S-B15-015",
           "S-B15-016"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
-        "chapter_written": false,
+        "chapter_written": true,
         "whole_chapter_accepted": false,
         "unresolved_ids": [
           "U-B15-007",
@@ -5471,7 +5471,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -5488,11 +5488,11 @@
           "S-B15-017",
           "S-B15-019"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
-        "chapter_written": false,
+        "chapter_written": true,
         "whole_chapter_accepted": false,
         "unresolved_ids": [
           "U-B15-004",
@@ -5527,7 +5527,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -5542,11 +5542,11 @@
           "S-B15-013",
           "S-B15-018"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
-        "chapter_written": false,
+        "chapter_written": true,
         "whole_chapter_accepted": false,
         "unresolved_ids": [
           "U-B15-003",
@@ -5579,7 +5579,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -5591,11 +5591,11 @@
           "S-B15-014",
           "S-B15-015"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
-        "chapter_written": false,
+        "chapter_written": true,
         "whole_chapter_accepted": false,
         "unresolved_ids": [
           "U-B15-012",
@@ -5627,7 +5627,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -5643,11 +5643,11 @@
           "S-B15-017",
           "S-B15-018"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
-        "chapter_written": false,
+        "chapter_written": true,
         "whole_chapter_accepted": false,
         "unresolved_ids": [
           "U-B15-006",
@@ -5684,7 +5684,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -5709,7 +5709,7 @@
           "S-B16-025",
           "S-B16-026"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -5734,7 +5734,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -5750,7 +5750,7 @@
           "S-B16-020",
           "S-B16-021"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -5775,7 +5775,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -5789,7 +5789,7 @@
           "S-B16-009",
           "S-B16-020"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -5813,7 +5813,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -5830,7 +5830,7 @@
           "S-B16-022",
           "S-B16-023"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -5854,7 +5854,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -5877,7 +5877,7 @@
           "S-B16-025",
           "S-B16-026"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -5902,7 +5902,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -5917,7 +5917,7 @@
           "S-B17-005",
           "S-B17-006"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -5942,7 +5942,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -5960,7 +5960,7 @@
           "S-B17-016",
           "S-B17-017"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -5987,7 +5987,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -6003,7 +6003,7 @@
           "S-B17-012",
           "S-B17-013"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -6030,7 +6030,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -6047,7 +6047,7 @@
           "S-B17-014",
           "S-B17-015"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -6070,7 +6070,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -6092,7 +6092,7 @@
           "S-B17-014",
           "S-B17-015"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -6127,7 +6127,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -6142,7 +6142,7 @@
           "S-B06-011",
           "S-B18-008"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -6165,7 +6165,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -6179,7 +6179,7 @@
           "S-B08-015",
           "S-B18-008"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -6202,7 +6202,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -6217,7 +6217,7 @@
           "S-B18-006",
           "S-B18-007"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -6246,7 +6246,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -6256,7 +6256,7 @@
         "source_ids": [
           "S-B18-008"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -6279,7 +6279,7 @@
       "proposal": null,
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "開始main6dcf412の正式質問レコードを再計数。以前の分野別確認を継承し、この管理監査を原著全面再読とはしない。",
+        "basis": "観測main e982b94cdf6e7c57e885ea0ac2a986b13b633cd1 の正式質問台帳を再計数。管理更新を原著全件再読とはしない。",
         "answer_record_exists": true,
         "answer_text_field_exists": true,
         "answer_fields": [
@@ -6289,7 +6289,7 @@
         "source_ids": [
           "S-B18-008"
         ],
-        "source_reading_inventory": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json#/sources",
+        "source_reading_inventory": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false,
         "important_claim_recheck": "既存の分野別検証を継承。今回は参照の実在と記録状態の監査で、全主張の原著再読は未実施。",
         "scientific_acceptance_completed": false,
@@ -6303,16 +6303,18 @@
       }
     }
   ],
-  "updated_at": "2026-11-22T05:11:57.920110+09:00",
+  "updated_at": "2026-11-23T00:42:23.603696+09:00",
   "status_label_note": "依頼の「根拠を確認できた回答」に対応する13件は、元台帳の限定範囲の根拠確認記録を継承した状態。今回全原著を独立再読した件数ではない。",
-  "observed_at_jst": "2026-11-22 04:18:44",
-  "updated_at_jst": "2026-11-22T05:11:57.920110+09:00",
-  "recount_evidence": "docs/research/audits/2026-11-22/post37-reconciliation/start-recount-v2.json",
+  "observed_at_jst": "2026-11-23T00:04:58.172761+09:00",
+  "updated_at_jst": "2026-11-23T00:42:23.603696+09:00",
+  "recount_evidence": "docs/research/audits/2026-11-22/pr43-scientific-revision/main-recount.json",
   "current_branch_additions": {
-    "branch": "research/post37-evidence-book-20261122",
+    "branch": "research/restore-pr42-main-20261122",
+    "pr_number": 43,
+    "base": "main",
     "merged": false,
-    "recount": "docs/research/audits/2026-11-22/post37-reconciliation/proposal-recount-final-v2.json",
+    "recount": "docs/research/audits/2026-11-22/pr43-scientific-revision/current-recount.json",
     "question_status_changes": 0,
-    "note": "追加根拠と本文があるが、正式質問状態と科学的受入は据え置く。"
+    "note": "復旧と追加根拠・本文の提案。正式質問状態と科学的受入は据え置く。"
   }
 }

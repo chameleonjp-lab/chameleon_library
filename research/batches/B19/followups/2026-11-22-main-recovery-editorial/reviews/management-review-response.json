@@ -1,0 +1,23 @@
+{
+  "respondent": "/root",
+  "responded_at_jst": "2026-11-23T00:44:02.986569+09:00",
+  "review_path": "research/batches/B19/followups/2026-11-22-main-recovery-editorial/reviews/management-initial-review.json",
+  "review_sha256": "6efefc843210ff334833d14ad3755ab7190e6f1e6e85fdd284c229c421d02ae0",
+  "responses": [
+    {
+      "finding_id": "MGT-INITIAL-01",
+      "decision": "採用",
+      "reason_and_change": "PRの宛先を後から変更する場合も検査する必要があるため採用。既存3活動を保ってeditedを追加し、配線テストを追加。",
+      "validation_path": "tests/test_pr_target.py"
+    },
+    {
+      "finding_id": "MGT-INITIAL-02",
+      "decision": "採用",
+      "reason_and_change": "一覧で原資料の取得限界が見えなくなるため採用。access_limitsとfailed_or_limited_accessを元の文字列のままscopeへ継承。",
+      "validation_path": "scripts/build_pr43_audits.py"
+    }
+  ],
+  "revised_independent_recheck": "改訂固定版を別担当へ提出し、別の再確認記録で判断する。",
+  "scientific_acceptance_completed": false,
+  "whole_chapter_acceptance_completed": false
+}

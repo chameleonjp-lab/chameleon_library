@@ -1,0 +1,392 @@
+{
+  "schema_version": "1.0",
+  "reviewer": "/root/evidence_audit",
+  "author": "/root",
+  "independent_of_author": true,
+  "reviewed_at_utc": "2026-11-22T15:42:53.800441+00:00",
+  "target_manifest": "research/batches/B19/followups/2026-11-22-main-recovery-editorial/drafts/management-v0.1-initial-manifest.json",
+  "target_manifest_sha256": "33c816d7d284658aeb5492118200388b4416e311b990e13996b38e987d33e4c1",
+  "target_archive": {
+    "path": "research/batches/B19/followups/2026-11-22-main-recovery-editorial/drafts/management-v0.1-initial.zip",
+    "sha256": "0cfa6b446e4579703ff1b8f5ef087a850958b7b42151b2f91c6442d3753d9213",
+    "bytes": 482116
+  },
+  "scope": "管理初稿25ファイルの固定性、mainと未マージ提案、全150問と30章、原資料取得範囲、番号・資料数・本文計数、PR提出先の検査を確認。原資料全件の新規再読や全章の科学的受入ではない。",
+  "manifest_file_count": 25,
+  "all_archive_member_hashes_match": true,
+  "independent_checks": {
+    "question_count": 150,
+    "five_questions_per_chapter": true,
+    "formal_question_texts_match_outline": true,
+    "question_status_counts": {
+      "確認待ち": 3,
+      "回答あり": 13,
+      "限定的回答": 101,
+      "調査中": 33
+    },
+    "formal_scientific_acceptance": 0,
+    "whole_chapters_accepted": 0,
+    "record_counts": {
+      "main": {
+        "S": 796,
+        "C": 1580,
+        "L": 802,
+        "U": 408
+      },
+      "proposal_initial": {
+        "S": 804,
+        "C": 1711,
+        "L": 860,
+        "U": 417
+      }
+    },
+    "record_counts_by_batch": {
+      "main": {
+        "B00": {
+          "S": 293,
+          "C": 522,
+          "L": 30,
+          "U": 19
+        },
+        "B01": {
+          "S": 76,
+          "C": 152,
+          "L": 0,
+          "U": 47
+        },
+        "B02": {
+          "S": 73,
+          "C": 140,
+          "L": 107,
+          "U": 52
+        },
+        "B03": {
+          "S": 29,
+          "C": 71,
+          "L": 124,
+          "U": 19
+        },
+        "B04": {
+          "S": 29,
+          "C": 50,
+          "L": 60,
+          "U": 14
+        },
+        "B05": {
+          "S": 17,
+          "C": 41,
+          "L": 39,
+          "U": 14
+        },
+        "B06": {
+          "S": 17,
+          "C": 29,
+          "L": 20,
+          "U": 12
+        },
+        "B07": {
+          "S": 19,
+          "C": 39,
+          "L": 39,
+          "U": 18
+        },
+        "B08": {
+          "S": 15,
+          "C": 32,
+          "L": 26,
+          "U": 15
+        },
+        "B09": {
+          "S": 21,
+          "C": 43,
+          "L": 27,
+          "U": 20
+        },
+        "B10": {
+          "S": 38,
+          "C": 92,
+          "L": 36,
+          "U": 29
+        },
+        "B11": {
+          "S": 25,
+          "C": 50,
+          "L": 35,
+          "U": 20
+        },
+        "B12": {
+          "S": 7,
+          "C": 26,
+          "L": 15,
+          "U": 14
+        },
+        "B13": {
+          "S": 19,
+          "C": 30,
+          "L": 24,
+          "U": 12
+        },
+        "B14": {
+          "S": 26,
+          "C": 65,
+          "L": 41,
+          "U": 24
+        },
+        "B15": {
+          "S": 38,
+          "C": 94,
+          "L": 62,
+          "U": 31
+        },
+        "B16": {
+          "S": 26,
+          "C": 34,
+          "L": 24,
+          "U": 11
+        },
+        "B17": {
+          "S": 19,
+          "C": 35,
+          "L": 22,
+          "U": 15
+        },
+        "B18": {
+          "S": 9,
+          "C": 35,
+          "L": 30,
+          "U": 14
+        },
+        "B19": {
+          "S": 0,
+          "C": 0,
+          "L": 41,
+          "U": 8
+        }
+      },
+      "proposal_initial": {
+        "B00": {
+          "S": 293,
+          "C": 522,
+          "L": 30,
+          "U": 19
+        },
+        "B01": {
+          "S": 76,
+          "C": 156,
+          "L": 0,
+          "U": 47
+        },
+        "B02": {
+          "S": 73,
+          "C": 140,
+          "L": 107,
+          "U": 52
+        },
+        "B03": {
+          "S": 32,
+          "C": 103,
+          "L": 132,
+          "U": 19
+        },
+        "B04": {
+          "S": 29,
+          "C": 66,
+          "L": 66,
+          "U": 14
+        },
+        "B05": {
+          "S": 19,
+          "C": 64,
+          "L": 46,
+          "U": 17
+        },
+        "B06": {
+          "S": 17,
+          "C": 29,
+          "L": 20,
+          "U": 12
+        },
+        "B07": {
+          "S": 19,
+          "C": 40,
+          "L": 42,
+          "U": 18
+        },
+        "B08": {
+          "S": 15,
+          "C": 34,
+          "L": 30,
+          "U": 15
+        },
+        "B09": {
+          "S": 22,
+          "C": 49,
+          "L": 32,
+          "U": 21
+        },
+        "B10": {
+          "S": 39,
+          "C": 114,
+          "L": 46,
+          "U": 31
+        },
+        "B11": {
+          "S": 25,
+          "C": 50,
+          "L": 35,
+          "U": 20
+        },
+        "B12": {
+          "S": 7,
+          "C": 26,
+          "L": 15,
+          "U": 14
+        },
+        "B13": {
+          "S": 19,
+          "C": 30,
+          "L": 24,
+          "U": 12
+        },
+        "B14": {
+          "S": 26,
+          "C": 65,
+          "L": 41,
+          "U": 24
+        },
+        "B15": {
+          "S": 38,
+          "C": 94,
+          "L": 62,
+          "U": 31
+        },
+        "B16": {
+          "S": 26,
+          "C": 34,
+          "L": 24,
+          "U": 11
+        },
+        "B17": {
+          "S": 19,
+          "C": 35,
+          "L": 22,
+          "U": 15
+        },
+        "B18": {
+          "S": 10,
+          "C": 60,
+          "L": 36,
+          "U": 17
+        },
+        "B19": {
+          "S": 0,
+          "C": 0,
+          "L": 50,
+          "U": 8
+        }
+      }
+    },
+    "recount_method": "初稿の入力manifestでSHAを固定した実ファイルから、IDの定義行を独自コードで数えた。B00/B01の旧キーsource_id/claim_id/search_id/unresolved_idを含め、参照IDや複製を追加件数にしない。",
+    "main_prose": {
+      "commit": "e982b94cdf6e7c57e885ea0ac2a986b13b633cd1",
+      "paragraphs": 255,
+      "characters": 51232,
+      "chapters": 11
+    },
+    "proposal_prose": {
+      "paragraphs": 969,
+      "characters_excluding_whitespace": 200186,
+      "chapters": 30
+    },
+    "initial_direct_question_coverage": 145,
+    "initial_questions_without_direct_mapping": [
+      "Q20-01",
+      "Q20-02",
+      "Q20-03",
+      "Q20-04",
+      "Q20-05"
+    ],
+    "initial_coverage_note": "CH20の5問を候補状態として区別する初稿の記録と一致。後続の作者通読対応表v0.3はこの管理初稿には未収録であり、149/150への接続は改訂で再確認する。",
+    "source_inventory_count": 804,
+    "source_inventory_with_new_access": 46,
+    "full_original_articles_read_to_completion": null,
+    "independent_study_count": null,
+    "source_record_pointers_and_titles_checked": 804,
+    "management_does_not_mark_all_sources_reopened": true,
+    "pr_target_function_test": {
+      "command": "python -m unittest discover -s tests -p test_pr_target.py -v",
+      "environment": "管理初稿ZIPをリポジトリ外へ展開した保存版",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "independently_executed": true
+    },
+    "full_suite_log": {
+      "path": "docs/research/audits/2026-11-22/pr43-scientific-revision/unittest.md",
+      "recorded_tests": 54,
+      "recorded_result": "OK",
+      "independently_reran_full_suite": false
+    },
+    "approved_hashes_gate": "管理3ファイルの承認SHAは別担当レビュー後に更新する予定とrootが明示。検査を緩める修正はこのレビューの対象・勧告に含めない。",
+    "github_observation_scope": "ZIP中のgithub-observed.jsonを確認。最新のGitHub状態はこの管理レビューでは再取得していない。",
+    "links_checked_with_integrated_package": {
+      "checked_relative_links": 16176,
+      "broken_paths": [],
+      "fragment_issues": []
+    }
+  },
+  "findings": [
+    {
+      "finding_id": "MGT-INITIAL-01",
+      "severity": "minor",
+      "target_path": ".github/workflows/research-validation.yml",
+      "location": "on.pull_request / types未指定",
+      "observation": "初稿はpull_requestの活動種別を明示せず、既定のopened/synchronize/reopenedだけが起点になる。関数の4テストは実行時のbase判定を検証するが、editedで再実行する配線を検証しない。",
+      "impact": "PR編集時にも提出先を再確認する意図がある場合、初稿の起点設定だけではその範囲を含められない。",
+      "requested_change": "opened/synchronize/reopenedを維持してeditedを追加し、workflowの活動種別の設定を確認するテストを追加する。",
+      "evidence": {
+        "workflow_sha256": "2f348a7e1f1451f29fd014878a283520ca5f6aa142606ced194c77bd2860f9f6",
+        "official_document": "https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#pull_request",
+        "checked_at_utc": "2026-11-22T15:42:53.800441+00:00",
+        "web_reference": "turn211767870view1",
+        "read_location": "pull_request節、既定の活動種別とtypesの説明",
+        "scope_limit": "GitHub上でPRの宛先を実際に変更した試験ではない。ブランチ保護やマージ権限を変更する指摘でもない。"
+      },
+      "state_at_review": "初稿の指摘。rootは採用を報告したが、改訂固定版は別途再確認する。"
+    },
+    {
+      "finding_id": "MGT-INITIAL-02",
+      "severity": "medium",
+      "target_path": "scripts/build_pr43_audits.py",
+      "location": "source-reading-inventory.jsonへのscope抽出キー",
+      "observation": "舌応用のsource-access.jsonの18資料行にあるaccess_limitsがscope抽出対象に含まれず、初稿の資料取得範囲索引から追加取得の留保が落ちる。原台帳へのパスとポインタは残っている。",
+      "impact": "索引だけでは未取得補足・未視聴動画・全頁画像を見ていない範囲が読み取れない。全文読了へ格上げしたという断定はしないが、確認範囲の表示が不足する。",
+      "requested_change": "access_limitsを取得範囲索引へ継承する。原資料確認を進めた箇所と、未取得・未確認の箇所を同じ行で追えるようにする。",
+      "evidence": {
+        "source_path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/source-access.json",
+        "initial_frozen_source": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/drafts/v0.1-initial/source-access.json",
+        "rows_with_access_limits": 18,
+        "examples": [
+          {
+            "source_id": "S-B05-020",
+            "access_limits": "動画未視聴。全5個体の発射割付、実接触面積の全試行直接計測なし。引用元105標本の原表自体は今回未取得。"
+          },
+          {
+            "source_id": "S-B18-007",
+            "access_limits": "補足図を全頁画像確認したわけではない。32層実物試験ではない。MOESM2/動画本体は未読/未視聴。"
+          }
+        ]
+      },
+      "state_at_review": "改訂・独立再確認待ち"
+    }
+  ],
+  "decision": "計数・状態区分は初稿の範囲で一致。2件を直して改訂固定版を独立再確認する。",
+  "scientific_acceptance_completed": false,
+  "human_peer_review": false,
+  "limitations": [
+    "計数とID・文字列の照合は原著の内容の真偽を全件確認するものではない。",
+    "未解決票417は登録数であり、現在開いている論点数の確定ではない。",
+    "B01の非公開検索102件は再計数可能な公開検索へ加えていない。",
+    "レビュー中の現行ファイルとの差は過去固定コピーで解決し、初稿と改訂稿を混ぜて評価していない。"
+  ]
+}
