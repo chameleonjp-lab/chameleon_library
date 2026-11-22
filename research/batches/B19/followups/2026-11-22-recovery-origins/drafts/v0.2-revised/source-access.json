@@ -1,0 +1,4086 @@
+{
+  "access_date": "2026-11-22",
+  "book_cutoff": "2026-11-20",
+  "principle": "過去の報告を読んだことを原著の今回読了に変換しない。出版社の索引抜粋、著者稿、本文、図説明、原図画像、入力、失敗を分ける。",
+  "access_attempts": [
+    {
+      "access_id": "A01",
+      "source_ids": [
+        "S-B01-001",
+        "S-B00-011"
+      ],
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3619509/",
+      "status": "原著本文の一部を今回再確認",
+      "locations": [
+        "Abstract",
+        "Introduction",
+        "§2(a–c) 冒頭、表示行0–115"
+      ],
+      "observed": [
+        "174分類単位・6領域と25分類単位・13領域を確認",
+        "8較正点を用いる方法記述の冒頭を確認"
+      ],
+      "not_read": [
+        "補足原PDF画像",
+        "補足の図節点との対応",
+        "全標本表と年代計算XML"
+      ],
+      "failures": [
+        "後続のfind/openは確認画面となった"
+      ],
+      "web_refs": [
+        "turn534414636view0",
+        "turn717961134view2",
+        "turn732247271view0"
+      ]
+    },
+    {
+      "access_id": "A02",
+      "source_ids": [
+        "S-B01-001",
+        "S-B00-011"
+      ],
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.11350",
+      "status": "公開データの一覧と説明を確認・ファイル本文未取得",
+      "locations": [
+        "Data files 12項目",
+        "Usage notes"
+      ],
+      "observed": [
+        "2件のNEXUSを含む12ファイルの名前を確認",
+        "ChamsReduced_13geneBEASTinputNoInt5sum.treesは一覧上の樹形出力でありXML入力とは扱えない",
+        "この版の表示一覧にBEAST XMLは確認できなかった"
+      ],
+      "download_attempts": [
+        {
+          "url": "https://datadryad.org/downloads/file_stream/84145",
+          "file": "ChamsReduced_13genesMBbygene_20110229.nex",
+          "result": "403 Forbidden"
+        }
+      ],
+      "not_read": [
+        "NEXUS本文",
+        "BEAST XML",
+        "較正を含む解析の実行結果"
+      ],
+      "web_refs": [
+        "turn717961134view0",
+        "turn732247271search3",
+        "turn264902875view2"
+      ]
+    },
+    {
+      "access_id": "A03",
+      "source_ids": [
+        "S-B01-010"
+      ],
+      "url": "https://doi.org/10.1093/sysbio/syaf088",
+      "status": "出版社が提供する組版前著者稿の該当箇所を確認",
+      "version": "原資料表示 ORIGINAL UNEDITED MANUSCRIPT。今回の読了は最終組版版全体ではない",
+      "locations": [
+        "Taxon sampling/解析方法の表示部分",
+        "Table 1、抽出行1230–1316",
+        "Data availability 行760–766"
+      ],
+      "observed": [
+        "Table 1にChamaeleo andrusovi / KNM-RU18340 / offset 16.9 Ma / mean 23.1 Ma / SD .2 / Čerňanský2010 / MRCA Chamaeleo–Trioceros の組合せがある",
+        "公開データdoi:10.5061/dryad.ngf1vhj62を確認"
+      ],
+      "failures": [
+        "PMC13445634は確認画面",
+        "出版社HTML https://academic.oup.com/sysbio/article/75/5/844/8379438 はリダイレクト500",
+        "PDF p.39 screenshotは400。表画像を目視したとは扱わない"
+      ],
+      "not_read": [
+        "最終組版版の全頁",
+        "BEAST入力内容",
+        "Table 1不一致が実計算へ与える影響"
+      ],
+      "web_refs": [
+        "turn717961134search5",
+        "turn682919348view0",
+        "turn383160847view0",
+        "turn861137358view0",
+        "turn534414636view1"
+      ]
+    },
+    {
+      "access_id": "A04",
+      "source_ids": [
+        "S-B01-003"
+      ],
+      "url": "https://www.nature.com/articles/s41598-019-57014-5",
+      "status": "出版社の検索索引上の原著該当箇所を確認・直接本文取得失敗",
+      "locations": [
+        "Systematic palaeontology",
+        "Holotype の検索取得本文",
+        "Fig.2 caption の検索取得本文"
+      ],
+      "observed": [
+        "Calumma benovskyi のHolotypeがKNM-RU18340であること",
+        "頭骨・下顎・連結した3頸椎という記載"
+      ],
+      "failures": [
+        "直接openは500とCookie認証リダイレクト"
+      ],
+      "not_read": [
+        "原著全文の今回通読",
+        "全補足原図",
+        "原測年論文"
+      ],
+      "web_refs": [
+        "turn238427662search0",
+        "turn534414636view3",
+        "turn821766360view2"
+      ]
+    },
+    {
+      "access_id": "A05",
+      "source_ids": [
+        "S-B01-010"
+      ],
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.ngf1vhj62",
+      "status": "データ一覧とREADMEの説明を今回確認",
+      "locations": [
+        "Files",
+        "README 説明"
+      ],
+      "observed": [
+        "公開日2026-01-29",
+        "Supplemental_File_14_50RELEC_50UCE_BEAST2_HAmphib.xml",
+        "Supplemental_File_15_50RELEC_50UCE_BEAST2_HOut.xml",
+        "Supplemental_File_16_Addexons_50per_400bp_BEAST2.xml",
+        "File 17 diffuse clock prior とFile 18 BD tree priorも年代入力として列挙"
+      ],
+      "not_read": [
+        "XMLファイル本文",
+        "各較正節点の実設定"
+      ],
+      "web_refs": [
+        "turn127884666view0"
+      ]
+    },
+    {
+      "access_id": "A06",
+      "source_ids": [
+        "S-B01-010"
+      ],
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.ngf1vhj62",
+      "status": "公開XML二件の取得失敗",
+      "locations": [
+        "File 15 download link",
+        "File 16 download link"
+      ],
+      "download_attempts": [
+        {
+          "url": "https://datadryad.org/downloads/file_stream/4577333",
+          "file": "Supplemental_File_15_50RELEC_50UCE_BEAST2_HOut.xml",
+          "result": "403 Forbidden"
+        },
+        {
+          "url": "https://datadryad.org/downloads/file_stream/4577332",
+          "file": "Supplemental_File_16_Addexons_50per_400bp_BEAST2.xml",
+          "result": "403 Forbidden"
+        }
+      ],
+      "observed": [
+        "公開入力の所在を確認した範囲にとどまる"
+      ],
+      "not_read": [
+        "XML内容",
+        "較正のコードと結果の再実行"
+      ],
+      "web_refs": [
+        "turn264902875view0",
+        "turn264902875view1"
+      ]
+    },
+    {
+      "access_id": "A07",
+      "source_ids": [
+        "S-B01-011"
+      ],
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0154144",
+      "status": "原著の方法・結果・補足一覧の該当箇所を今回再確認",
+      "locations": [
+        "Species tree reconstruction and divergence dating 行208–212",
+        "Results 行270–273",
+        "Supporting information 行379–431"
+      ],
+      "observed": [
+        "本文のminimum18 MYAとlognormal mean18 SD0.13",
+        "化石較正5.6 [3.7–7.8] Ma、ND2rate8.5 [6.6–10.4] Ma",
+        "Chamaeleo16.7 [12.8–20.8] Maという結果",
+        "表示された補足8項目はFig S1–S4とTable S1–S4でXMLは列挙されていない"
+      ],
+      "not_read": [
+        "XML実装",
+        "補足画像の目視",
+        "表の全行独立照合"
+      ],
+      "web_refs": [
+        "turn127884666view1",
+        "turn264902875view3",
+        "turn264902875view4"
+      ]
+    },
+    {
+      "access_id": "A08",
+      "source_ids": [
+        "S-B02-006"
+      ],
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10049746/",
+      "status": "原著の方法と表冒頭を今回再確認",
+      "locations": [
+        "Abstract",
+        "Introduction",
+        "§2.1",
+        "Table 1の表示冒頭、表示行0–131"
+      ],
+      "observed": [
+        "28種の対象",
+        "Methodsの19 arboreal / 9 ground",
+        "Table 1に混合的生活区分を扱う種がある"
+      ],
+      "limitations": [
+        "Table 1全行の20/8再計数は今回未実施。既存C-B02-020の照合記録を引用する",
+        "後続アクセスは確認画面"
+      ],
+      "not_read": [
+        "補足入力資料",
+        "実解析へ投入された群分け",
+        "全表画像の目視"
+      ],
+      "web_refs": [
+        "turn534414636view2",
+        "turn717961134view3",
+        "turn732247271view1"
+      ]
+    },
+    {
+      "access_id": "A09",
+      "source_ids": [
+        "S-B02-006"
+      ],
+      "url": "https://doi.org/10.6084/m9.figshare.c.6476656",
+      "status": "補足資料取得失敗",
+      "locations": [
+        "figshare collection"
+      ],
+      "attempted_urls": [
+        "https://rs.figshare.com/collections/Supplementary_material_from_Morphological_and_functional_regionalization_of_trunk_vertebrae_as_an_adaptation_for_arboreal_locomotion_in_chameleons_/6476656",
+        "https://api.figshare.com/v2/collections/6476656/articles"
+      ],
+      "failures": [
+        "doiリダイレクト失敗",
+        "collectionページ取得失敗",
+        "API取得失敗"
+      ],
+      "observed": [
+        "取得できた入力はない"
+      ],
+      "not_read": [
+        "補足表・解析コード・群ラベル"
+      ],
+      "web_refs": [
+        "turn717961134view1",
+        "turn682919348view1",
+        "turn398098072view0"
+      ]
+    },
+    {
+      "access_id": "A10",
+      "source_ids": [
+        "S-B02-020"
+      ],
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13398984/",
+      "status": "2026年原著のMethodsとTable 1等を今回再確認",
+      "locations": [
+        "Introduction",
+        "§2 Methods",
+        "Table 1",
+        "Results冒頭",
+        "Figs.2/7 captions"
+      ],
+      "observed": [
+        "Chamaeleo sp. UAMZ R375はmicroCT対象",
+        "Trioceros sp. UAMZ R958は新しい組織切片対象",
+        "R375のdilepisとの近さは種同定の確定ではない",
+        "成熟の判断と完全な成長完了は同義ではない"
+      ],
+      "not_read": [
+        "全Discussionの今回通読",
+        "原切片の独立再判定",
+        "全図画像の目視"
+      ],
+      "web_refs": [
+        "turn861137358view1"
+      ]
+    },
+    {
+      "access_id": "A11",
+      "source_ids": [
+        "S-B02-004"
+      ],
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/joa.70059",
+      "status": "原著Methods・Results冒頭・補足所在を今回再確認",
+      "locations": [
+        "§2.1–2.8",
+        "§3.1冒頭",
+        "Supporting Information"
+      ],
+      "observed": [
+        "対象Chamaeleo calyptratus",
+        "幼体の蛍光標識2群各4、3日と6日の間隔",
+        "microCTの胚顎5標本は研究全個体数ではない",
+        "補足Table S1–S3は55KB docとして列挙"
+      ],
+      "not_read": [
+        "補足Table S1の全標本一覧",
+        "全文全図の今回通読"
+      ],
+      "web_refs": [
+        "turn821766360view0",
+        "turn494233120view1"
+      ]
+    },
+    {
+      "access_id": "A12",
+      "source_ids": [
+        "S-B02-004"
+      ],
+      "url": "https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Fjoa.70059&file=joa70059-sup-0009-TableS1-S3.doc",
+      "status": "補足表取得失敗",
+      "locations": [
+        "joa70059-sup-0009-TableS1-S3.doc"
+      ],
+      "failures": [
+        "403 Forbidden"
+      ],
+      "observed": [
+        "S1標本一覧、S2抗体、S3microCT設定という所在の説明まで"
+      ],
+      "not_read": [
+        "Table S1–S3の内容"
+      ],
+      "web_refs": [
+        "turn127884666view2"
+      ]
+    },
+    {
+      "access_id": "A13",
+      "source_ids": [
+        "S-B02-003"
+      ],
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/joa.12490",
+      "status": "2016年原著の再取得失敗",
+      "locations": [
+        "Methods取得を目的にアクセス"
+      ],
+      "failures": [
+        "PMC4974546は確認画面",
+        "Wiley全文403",
+        "旧NCBI経路も取得不可"
+      ],
+      "not_read": [
+        "Methodsの対象種を今回再確認できず",
+        "未確認の種名・T番号を補わない"
+      ],
+      "web_refs": [
+        "turn682919348view3",
+        "turn821766360view1",
+        "turn494233120view0"
+      ]
+    }
+  ],
+  "used_source_inventory": [
+    {
+      "source_id": "S-B00-001",
+      "title": "Search results — Chamaeleonidae",
+      "doi": null,
+      "urls": [
+        "https://reptile-database.reptarium.cz/advanced_search?taxon=Chamaeleonidae&submit=Search"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "科指定検索の全241受理種行（取得表示行16〜256）",
+      "prior_limitations": "単純なキーワード検索ではない。全原記載の独立検証ではない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-002",
+      "title": "Reptile checklist Oct 2026",
+      "doi": null,
+      "urls": [
+        "https://www.reptile-database.org/data/reptile_checklist_2026_10.xlsx"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "reptile checklist Oct 2026シートのFamily=Chamaeleonidae全241行、release notes全6項目",
+      "prior_limitations": "氏名はExcelのsuggested citationに従う。サイトの編集者表示とは差がある。元ファイル全文は成果ZIPに再配布しない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-004",
+      "title": "News",
+      "doi": null,
+      "urls": [
+        "https://www.reptile-database.org/db-info/news.html"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "2026-10-10のnew release項目",
+      "prior_limitations": "Excel内部の公開日とは異なる。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-005",
+      "title": "Introduction / How does the database deal with new taxonomies and species concepts?",
+      "doi": null,
+      "urls": [
+        "https://www.reptile-database.org/db-info/introduction.html"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "Introduction、新分類・species conceptsの扱い",
+      "prior_limitations": "この古いページの種数は現行集計に使わない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-008",
+      "title": "odoleon 調査計画 v1.0・詳細目次・調査単位と引継ぎ",
+      "doi": null,
+      "urls": [
+        "https://github.com/chameleonjp-lab/chameleon_library/blob/35fce6f3809cfe145c3b3bcf499f910b0931cfc6/research/archives/B00-original/original/sources.json"
+      ],
+      "navigation_note": "現在のリンクは正規リポジトリに保存した当該S番号の記録へ案内する。歴史的な資料URLは元台帳に保存し、今回そのURLへ到達したという表示にはしない。",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "00-research-plan.md、01-book-outline.md、02-research-batches.md、03-evidence-templates.md、04-deep-research-prompts.md",
+      "prior_limitations": "計画は編集方針の根拠であり、生物学的知見を実証する資料ではない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-010",
+      "title": "Hand/foot splitting and the ‘re-evolution’ of mesopodial skeletal elements during the evolution and radiation of chameleons",
+      "doi": "10.1186/s12862-015-0464-4",
+      "urls": [
+        "https://doi.org/10.1186/s12862-015-0464-4",
+        "https://link.springer.com/article/10.1186/s12862-015-0464-4"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "Background、図1、Methods（Embryos、MicroCT、skeletal preparations、Animal research）、Resultsの該当箇所",
+      "prior_limitations": "全胚数、成体の総個体数・性別、補足資料の標本表は未照合。発生機構全体や全属の例外を確認済みとはしない。当時の属数を現在の属数に転用しない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-011",
+      "title": "Large-scale phylogeny of chameleons suggests African origins and Eocene diversification",
+      "doi": "10.1098/rspb.2013.0184",
+      "urls": [
+        "https://doi.org/10.1098/rspb.2013.0184",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3619509/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "§1 Introduction、§2 Material and methods、§3(a)(b)、図1・2説明、§4 Discussionの該当段落",
+      "prior_limitations": "補足表の全標本・全採集条件は未照合。174は解析の分類単位数であり、そのまま独立した個体数にしない。現在の属数・種数、分岐年代の確定値、2026年時点の全種を含む系統樹には転用しない。",
+      "this_pass_access_ids": [
+        "A01",
+        "A02"
+      ],
+      "this_pass_summary": "今回の原資料確認あり（列挙した箇所のみ）",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-012",
+      "title": "Data from: Large-scale phylogeny of chameleons suggests African origins and Eocene diversification",
+      "doi": "10.5061/dryad.11350",
+      "urls": [
+        "https://doi.org/10.5061/dryad.11350",
+        "https://datadryad.org/dataset/doi:10.5061/dryad.11350"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "書誌のみ",
+      "prior_recorded_locations": "データ登録ページの書誌、要旨、ファイル一覧",
+      "prior_limitations": "データ実体のダウンロード・内容検証・再解析は未実施。登録ページを読んだこととデータを検証したことを分ける。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-013",
+      "title": "Assisted walking in Malagasy dwarf chamaeleons",
+      "doi": "10.1098/rsbl.2010.0322",
+      "urls": [
+        "https://doi.org/10.1098/rsbl.2010.0322",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3001364/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "要旨、Introduction、§2(a)〜(c)、§3の支持面・尾接触に関する結果、図1説明",
+      "prior_limitations": "歩行群全9個体の性・齢は確認節に記載がない。18〜23°Cは飼育条件で、実験時の体温と同一視しない。全Brookesiaの把握能力や全地表性種へ一般化しない。原文の比較標本名「Calumna tigris」は採用名との照合が必要。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-014",
+      "title": "Photonic crystals cause active colour change in chameleons",
+      "doi": "10.1038/ncomms7368",
+      "urls": [
+        "https://doi.org/10.1038/ncomms7368",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4366488/",
+        "https://www.nature.com/articles/ncomms7368"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "Results、Discussion、Methods（Animals、Skin structure、Nanocrystal measurements、Photometry、Optical modelling）の該当箇所、図1〜3説明",
+      "prior_limitations": "補足資料は未照合。比較した他3種の性・個体数、主対象個体が野生由来か飼育繁殖かは未確認。分子レベルの制御は当該論文で未解決。深層の反射を野外での体温調節の確定実証としない。成体雄の鮮やかな色合い変化を全科・全性齢へ広げない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-015",
+      "title": "Selection for Social Signalling Drives the Evolution of Chameleon Colour Change",
+      "doi": "10.1371/journal.pbio.0060025",
+      "urls": [
+        "https://doi.org/10.1371/journal.pbio.0060025",
+        "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060025"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "Results、Discussion、Materials and Methods（Study system and spectroradiometry、Phylogenetic comparative analyses）の該当箇所",
+      "prior_limitations": "21集団・系統群を21の正式な種と数えない。総個体数と各解析の分母は補足Table S1未照合のため未確定。結果を背景へ紛れる働きの全面否定、全科の用途、変色の起源の確定へ広げない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-016",
+      "title": "Eye movements in chameleons are not truly independent – evidence from simultaneous monocular tracking of two targets",
+      "doi": "10.1242/jeb.113084",
+      "urls": [
+        "https://doi.org/10.1242/jeb.113084",
+        "https://journals.biologists.com/jeb/article/218/13/2097/13789/Eye-movements-in-chameleons-are-not-truly",
+        "https://pubmed.ncbi.nlm.nih.gov/26157161/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "要旨、Discussion、図9説明、Methods（Experimental animalsと実験装置）の該当箇所、論文pp.2097–2105",
+      "prior_limitations": "全個体の性・齢は確認節で不明。観察された協調と著者の上位神経制御モデルを区別する。眼球の動きから視野角や主観的な見え方を確定しない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-017",
+      "title": "Off like a shot: scaling of ballistic tongue projection reveals extremely high performance in small chameleons",
+      "doi": "10.1038/srep18625",
+      "urls": [
+        "https://doi.org/10.1038/srep18625",
+        "https://pubmed.ncbi.nlm.nih.gov/26725508/",
+        "https://www.nature.com/articles/srep18625",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4698635/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "要旨のみ",
+      "prior_recorded_locations": "PubMedの原要旨、図1・2説明。本文のMethods・Resultsは検索結果の抽出文のみで、本文ページは未取得",
+      "prior_limitations": "出版社は取得エラー、PMCは確認画面となり本文未取得。性・齢、種別n、個体の由来、投射距離の厳密な端点は本文照合待ち。検索抜粋を本文確認済みに格上げしない。精密な数値表の採用はB05へ保留。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-018",
+      "title": "Extreme miniaturization of a new amniote vertebrate and insights into the evolution of genital size in chameleons",
+      "doi": "10.1038/s41598-020-80955-1",
+      "urls": [
+        "https://doi.org/10.1038/s41598-020-80955-1",
+        "https://www.nature.com/articles/s41598-020-80955-1",
+        "https://www.markscherz.com/wp-content/uploads/Glaw-et-al.-2021-Extreme-miniaturization-of-a-new-amniote-vertebrate-and-insights-into-the-evolution-of-genital-size-in-chameleons.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "著者公開PDF pp.1–2（要旨・記載開始）、pp.4–8（記載・変異・表1）、pp.10–12（Discussion・Methods）の該当箇所",
+      "prior_limitations": "新種の2標本を種の平均、全個体の範囲、2026年現在の最小順位にしない。雄の成熟は生殖器の発達などに基づく推定。論文中の保全区分の提案を公式評価に置き換えない。補足表の全標本は未照合。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-019",
+      "title": "Diversification dynamics of chameleons (Chamaeleonidae)",
+      "doi": "10.1111/jzo.13019",
+      "urls": [
+        "https://doi.org/10.1111/jzo.13019",
+        "https://zslpublications.onlinelibrary.wiley.com/doi/full/10.1111/jzo.13019"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "要旨、Introductionのecomorphs、Materials and methods、Discussionの該当箇所",
+      "prior_limitations": "2022年本文の種数を2026年現在の種数にしない。本文の全解析・補足資料を検証したものではない。生態区分と多様化の因果関係を無条件に確定しない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-024",
+      "title": "Untangling the trees: Revision of the Calumma nasutum complex (Squamata: Chamaeleonidae)",
+      "doi": "10.26049/VZ70-1-2020-3",
+      "urls": [
+        "https://doi.org/10.26049/VZ70-1-2020-3",
+        "https://www.senckenberg.de/wp-content/uploads/2020/02/03_vertebrate_zoology_70_1_2020_Proetzel_hd.pdf",
+        "https://researchprofiles.ku.dk/en/publications/untangling-the-trees-revision-of-the-icalumma-nasutumi-complex-sq/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "要旨・導入、図2・3の説明、pp.35–38の分類再検討とCalumma nasutumの基準標本・系統対応。",
+      "prior_limitations": "37頁全体、全種記載、全補足を通読したわけではなく、生データも再解析していない。系統KをC. nasutumへ対応させた2020年の扱いはGlawほか2025で再検討されたため、現在の確定対応として流用できない。別掲訂正文が存在しないとの保証はしていない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-025",
+      "title": "Towards a revision of the Malagasy chameleons of the Calumma gallus complex: Redefinition of Calumma nasutum based on a museomics approach and descriptions of two new species",
+      "doi": "10.5281/zenodo.17482578",
+      "urls": [
+        "https://flore.unifi.it/bitstream/2158/1438867/1/Glaw_et_al_Salamandra_2025.pdf",
+        "https://doi.org/10.5281/zenodo.17482578",
+        "https://zenodo.org/records/17482578",
+        "https://zenodo.org/api/records/17482578"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "pp.442–443、DNAの方法、図1・2の説明、p.453の分類上の注記、pp.459–460のDiscussion（Species delimitation and reliance on mtDNA and morphology）。",
+      "prior_limitations": "全記載文、全補足、全図表は未通読で、生データの再解析もしていない。核配列に著者が記す制約がある。旧研究のC. nasutumを一括してC. hofreiteriへ置き換えられない。出版社独自DOIは未確認。本文の10.5281/zenodo.17145003はデータ保管先であり、論文保管版DOIとは別。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-026",
+      "title": "Genome-scale molecular systematics of Madagascar’s occipital-lobed chameleons reveals polyphyly and mito-nuclear discordances",
+      "doi": "10.1016/j.ympev.2026.108689",
+      "urls": [
+        "https://doi.org/10.1016/j.ympev.2026.108689",
+        "https://researchprofiles.ku.dk/en/publications/genome-scale-molecular-systematics-of-madagascars-occipital-lobed/",
+        "https://pubmed.ncbi.nlm.nih.gov/42431244/",
+        "https://researchprofiles.ku.dk/files/563850706/1-s2.0-S1055790326001594-main.pdf",
+        "https://www.sciencedirect.com/science/article/pii/S1055790326001594"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "要旨のみ",
+      "prior_recorded_locations": "著者所属機関の書誌・Abstract、PubMedの原論文Abstractと書誌。原論文本文の頁・診断節は未読。",
+      "prior_limitations": "出版社と機関PDFが403で全文を取得できなかった。具体的標本数、診断形質、解析条件、補足、brevicorne／crypticum群などの詳細は未検証。要旨でまとまりに問題が示された種を、自動的に統合・無効化したと解釈しない。過去の交雑を確定した原因としない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-027",
+      "title": "Sky Islands of Mozambique harbour cryptic species of chameleons: Description of four new species of sylvan chameleons (Squamata: Chamaeleonidae: Nadzikambia Tilbury, Tolley & Branch, 2006)",
+      "doi": "10.3897/vz.76.e178403",
+      "urls": [
+        "https://doi.org/10.3897/vz.76.e178403",
+        "https://vertebrate-zoology.arphahub.com/article/178403/",
+        "https://zenodo.org/records/19704774",
+        "https://zenodo.org/records/19704774/files/VZ_article_178403.xml?download=1"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "Methods: Phylogenetic Dataset、Phylogenetic analyses and species delimitation、Morphology。Results: Phylogenetics、Morphology。Discussion。本文XMLの当該節。",
+      "prior_limitations": "出版社本体は403、PDFはツール容量制限のため本文XMLを使用。各新種の全記載節、全図表、付録は未通読。形態・核・ミトコンドリアがすべて明瞭に同じ境界を証明したとまとめない。著者の保全上の懸念は正式な保全評価と区別する。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-028",
+      "title": "A re-appraisal of the systematics of the African genus Chamaeleo (Reptilia: Chamaeleonidae)",
+      "doi": "10.11646/zootaxa.2079.1.2",
+      "urls": [
+        "https://doi.org/10.11646/zootaxa.2079.1.2",
+        "https://mapress.com/zootaxa/2009/f/z02079p068f.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "出版社が公開する原論文p.57の要旨・導入のみ。",
+      "prior_limitations": "pp.58–68の本文診断、各形質の比較、付表は未読。詳細な属の見分け方や全種の移動一覧をこの閲覧範囲から作れない。対応するZenodo記録には全文ファイルがなかった。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-029",
+      "title": "A new genus name for an ancient Malagasy chameleon clade and a PDF-embedded 3D model of its skeleton",
+      "doi": null,
+      "urls": [
+        "https://www.salamandra-journal.com/index.php/contents/2013-vol-49/349-glaw-f-o-hawlitschek-b-ruthensteiner/file"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "pp.237–238の属新設、含む種、診断の主要部分。",
+      "prior_limitations": "DOIは未確認のためnull。埋め込み3Dモデルは操作しておらず、先行分子研究の再解析や標本の再検査もしていない。尾の使用法を属全体の確定した行動的特徴として記述しない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-030",
+      "title": "A phylogenetic review of the African leaf chameleons: genus Rhampholeon (Chamaeleonidae): the role of vicariance and climate change in speciation",
+      "doi": "10.1098/rspb.2004.2806",
+      "urls": [
+        "https://doi.org/10.1098/rspb.2004.2806",
+        "https://citeseerx.ist.psu.edu/document?doi=29d6934f6ade96ec4ccdc68408b27cf2a6c20bd5&repid=rep1&type=pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/15347522/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "early-view原論文PDFの要旨、導入、Discussion内のRevised taxonomy of the genus Rhampholeon、新属ブロック（04PB0173.7付近）。",
+      "prior_limitations": "全解析結果と、完全な属診断を記す付録Cは未読。後年のrobecchiiの種／亜種扱いまでこの2004年論文で確定することはできない。古気候や隔離の原因の議論を、直接観測された種分化過程としない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-031",
+      "title": "Eastward from Africa: palaeocurrent-mediated chameleon dispersal to the Seychelles islands",
+      "doi": "10.1098/rsbl.2010.0701",
+      "urls": [
+        "https://doi.org/10.1098/rsbl.2010.0701",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3061160/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "Material and methods、Results and discussion、図1説明、Archaius Gray, 1865の復活を提案する段落。",
+      "prior_limitations": "全補足、標本番号一覧、年代推定の再計算は未確認。属復活の根拠の確認と、海流による移動史全体の検証は別。生息場所の比較を全種・全生活段階へ一般化しない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-032",
+      "title": "The New Mysterious Highland Flap-Necked Chameleons from East Africa, with remarks on the status of Chamaeleo roperi Boulenger, 1890 and Chamaeleo martensi Mertens, 1964 (Sauria: Chamaeleonidae)",
+      "doi": "10.5281/zenodo.14986488",
+      "urls": [
+        "https://doi.org/10.5281/zenodo.14986488",
+        "https://zenodo.org/records/14986488",
+        "https://zenodo.org/api/records/14986488",
+        "https://www.archaius.eu/the-highland-flap-necked-chameleons/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "Introduction、Status of Chamaeleo roperi、Status of Chamaeleo martensi、incognitusのDiagnosis・Distribution、Discussion。取得PDFはウェブ組版を保存した2頁で、通常の雑誌頁範囲とは未照合。",
+      "prior_limitations": "出版社ページは登録者限定で、その先には入っていない。初版と保管version 2の差は未比較。図の目視再検査、全表・全標本の検証は未完。ZooBank識別子urn:lsid:zoobank.org:pub:D48754CA-ED40-4331-9487-0A0CA12B8068を本文で確認したが、公式登録ページが取得不可で登録日時は独立照合していない。日付差のみから命名上の扱いを確定しない。Main & Tilbury 2026による反論がある。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-033",
+      "title": "Chamaeleo incognitus or Chamaeleo ignotus? Questioning the taxonomic validity of a new chameleon species",
+      "doi": "10.1080/21564574.2025.2595158",
+      "urls": [
+        "https://doi.org/10.1080/21564574.2025.2595158",
+        "https://nisc.com/products/abstracts/39233",
+        "https://www.tandfonline.com/eprint/CPNFZDXI2E265XIANUTM/full?target=10.1080%2F21564574.2025.2595158"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "要旨のみ",
+      "prior_recorded_locations": "出版社NISCのAbstractを直接確認。Taylor & Francisの検索取得本文にIntroductionと分類・命名上の反論が展開されたが、同本文への直接openは403。",
+      "prior_limitations": "公開共有リンクと直接openは403で、原論文全文の直接取得は未完。原図・全参考文献・ZooBank履歴の独立照合は未実施。反論する著者の判断であり、高地集団の生物学的な地位が最終決着したと書かない。命名上の利用可否と、形態・遺伝に基づく種の区切りの判断を分ける。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-034",
+      "title": "International Code of Zoological Nomenclature: Article 8. What constitutes published work",
+      "doi": null,
+      "urls": [
+        "https://code.iczn.org/criteria-of-publication/article-8-what-constitutes-published-work/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "改正後のArticle 8.5（Works issued and distributed electronically）、8.5.3、8.5.3.3と認められない誤りの例。ページには旧条文と改正条文の両方が表示されるため区別する。",
+      "prior_limitations": "一般規則の確認であり、Nečas 2025の有効な公表日、ZooBank登録日時、版間の差を個別に証明したものではない。この条文だけで生物学的な種の範囲を判定しない。条文ページの公表・更新年と固有DOIは未確認。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-035",
+      "title": "International Code of Zoological Nomenclature. Fourth Edition",
+      "doi": null,
+      "urls": [
+        "https://code.iczn.org/",
+        "https://code.iczn.org/preamble/",
+        "https://code.iczn.org/chapter-2-the-number-of-words-in-the-scientific-names-of-animals/article-5-principle-of-binominal-nomenclature/",
+        "https://code.iczn.org/date-of-publication/article-22-citation-of-date/",
+        "https://code.iczn.org/authorship/article-50-authors-of-names-and-nomenclatural-acts/",
+        "https://code.iczn.org/authorship/article-51-citation-of-names-of-authors/",
+        "https://code.iczn.org/glossary/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "表紙、Preamble、第5条5.1–5.3、第22条・勧告22A、第50条50.1、第51条51.1–51.3.2・勧告51G、Glossaryのavailable name / valid name / vernacular name / subspecies / taxonomic taxon；Glossaryのname-bearing type／type（統合担当が追加確認）",
+      "prior_limitations": "規約全文・全改訂を精査したわけではない。1999年紙版のままの本文とは扱わない。個別のカメレオンの命名者・年や受理名をこの記録では確定しない。第8条は今回の確認・登録対象外。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-036",
+      "title": "What is taxonomy?",
+      "doi": null,
+      "urls": [
+        "https://www.nhm.ac.uk/discover/what-is-taxonomy.html"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "Taxonomy definitionと分類階級の一覧",
+      "prior_limitations": "博物館の教育解説であり、カメレオンの分類改訂を提案する原著論文ではない。公開・更新年は確認できていない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-037",
+      "title": "What is a species, and how many species are there?",
+      "doi": null,
+      "urls": [
+        "https://www.nhm.ac.uk/discover/what-is-a-species.html"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "種の定義、生物学的種概念とその限界、形態・遺伝情報を用いる説明",
+      "prior_limitations": "初回の本文取得で該当箇所を確認。再取得では一度timeoutが生じた。公開・更新年は未確認。特定のカメレオンの種境界を実証する資料ではない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-038",
+      "title": "An introduction to evolution",
+      "doi": null,
+      "urls": [
+        "https://evolution.berkeley.edu/evolution-101/an-introduction-to-evolution/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "The definition",
+      "prior_limitations": "一般教育用の説明。個別の体色変化や個体の成長を進化と呼ばないという本文案は、この定義からの説明として記録する。初出・更新年はこのページでは確定していない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-039",
+      "title": "Natural Selection",
+      "doi": null,
+      "urls": [
+        "https://evolution.berkeley.edu/evolution-101/mechanisms-the-processes-of-evolution/natural-selection/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "冒頭、特徴の違い・繁殖の差・遺伝を扱う例とまとめ",
+      "prior_limitations": "図解を用いた一般教育資料。カメレオンの特定の特徴が自然選択で進化したことの実証ではない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-040",
+      "title": "Adaptation（補助確認：Misconceptions about natural selection and adaptation）",
+      "doi": null,
+      "urls": [
+        "https://evolution.berkeley.edu/evolution-101/mechanisms-the-processes-of-evolution/adaptation/",
+        "https://evolution.berkeley.edu/misconceptions-about-natural-selection-and-adaptation/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "Adaptationの冒頭・More Details、補助ページの冒頭",
+      "prior_limitations": "適応に関する一般教材。カメレオンの個別の特徴や特定の機能を実証する根拠にはしない。補助ページの初出・更新年は未確認。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-041",
+      "title": "Glossary",
+      "doi": null,
+      "urls": [
+        "https://www.catalogueoflife.org/building/glossary"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "Taxonomic Status、Taxonomic Scrutiny、Nomenclatural Status、Vernacular Names",
+      "prior_limitations": "Catalogue of Life自身のデータ項目の定義。今回のカメレオンの採用分類一覧として使ったものではない。個々の用語を全データベースに無条件に当てはめない。用語ページ自体の公開・更新年は未確認。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-042",
+      "title": "Decision VI/23: Alien species that threaten ecosystems, habitats or species",
+      "doi": null,
+      "urls": [
+        "https://www.cbd.int/decision/cop?id=7197",
+        "https://www.cbd.int/doc/decisions/cop-06-dec-23-en.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "附属書Introduction、注57(1)–(6)。PDFはUNEP/CBD/COP/6/20印刷頁249以降の抜粋",
+      "prior_limitations": "用語の意味のための確認。現在の各国の規制や個別種の分布・移入史を示す資料として採用していない。採択年の書誌確認を統合担当へ残す。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-043",
+      "title": "動物を探す（検索結果31頁）",
+      "doi": null,
+      "urls": [
+        "https://www.jaza.jp/animal/search?_method=true&page=31"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "エボシカメレオン、パンサーカメレオン、ジャクソンカメレオンの和名・学名欄",
+      "prior_limitations": "各資料中の名称使用として記録する。世界共通の『公式和名』の決定とはしない。取得本文でこの3項目の英名欄は空欄。現在展示されていることの証明には使わない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-044",
+      "title": "エボシカメレオン",
+      "doi": null,
+      "urls": [
+        "https://www.city.sapporo.jp/zoo/b_f/b_24/veiledchameleon.html"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "見出し、英名・学名を併記した名称欄",
+      "prior_limitations": "名称欄のみ採用。科名のローマ字表記や雌雄の説明などに追加照合が必要な記載があるため、生態・分類・分布の全記述を一括で検証済みと扱わない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-045",
+      "title": "爬虫類（パンサーカメレオン項目）",
+      "doi": null,
+      "urls": [
+        "https://noichizoo.or.jp/park/zoo/savanna/reptiles.html"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "パンサーカメレオンの見出し、英名・学名欄",
+      "prior_limitations": "名称の対応のみ採用。展示状況、体色機構、条約区分の検証はこの確認範囲に含まない。初出・更新年は未確認。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-046",
+      "title": "果実を食べるトカゲが森を育む―マダガスカルの熱帯乾燥林におけるトカゲ3種の果実食の実態を解明―",
+      "doi": null,
+      "urls": [
+        "https://www.kyoto-u.ac.jp/ja/research-news/2025-06-10-1"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "モモタマナ属の果実を食べる個体の写真説明",
+      "prior_limitations": "名称使用の確認。元のBiotropica論文の本文・方法・結果をこの担当では精査していない。研究の結論全体をこの資料確認だけで確定しない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-047",
+      "title": "絶滅のおそれのある野生動植物の種の保存に関する法律施行令",
+      "doi": null,
+      "urls": [
+        "https://www.env.go.jp/content/000395814.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "印刷頁31＝PDF第31ページ（pageno:30）、別表第二、三 爬虫綱・ハ とかげ亜目・(3)カメレオン科",
+      "prior_limitations": "名称使用例のみとして採用。取得版の改正時点・法令の現行性・個々の規制の適用範囲は未確認。この和名をすべての文献に共通する公式和名とはしない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-048",
+      "title": "週末まで全力で駆け抜けろ！ マニクラ直前入荷リスト！【マダガスカル＋α】",
+      "doi": null,
+      "urls": [
+        "https://hachikuraohmiya.doorblog.jp/archives/51895388.html"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "入荷リストのパンサーカメレオン3項目",
+      "prior_limitations": "販売表示の存在のみの一次記録。該当個体の学名の併記や同定検証はない。分類、原産地、血統、現在の在庫、飼育法を裏付ける資料にはしない。タマタブ等を種名・亜種名にしない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-049",
+      "title": "Anolis carolinensis at Bishop Museum",
+      "doi": null,
+      "urls": [
+        "https://explore.bishopmuseum.org/taxa/Anolis_carolinensis"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "種名の見出しと直下のAmerican Chameleon",
+      "prior_limitations": "通称の使用例として採用。ページの分類階層はDactyloidae表記のため、今回採用するAnolidaeの根拠とは分ける。green chameleonの表記はこのページでは未確認。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-051",
+      "title": "Anolis carolinensis",
+      "doi": null,
+      "urls": [
+        "https://reptile-database.reptarium.cz/Anolis/carolinensis"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "Higher Taxa、Common Names",
+      "prior_limitations": "科への所属と表示名の確認。この担当で命名者・年や同種の亜種を新規確定しない。green chameleonという表記の根拠ではない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-063",
+      "title": "Bradypodion melanocephalum | The Reptile Database",
+      "doi": null,
+      "urls": [
+        "https://reptile-database.reptarium.cz/Bradypodion/melanocephalum"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "見出し、Higher Taxa、Subspecies、Common Names、Synonym、Distribution、取得できたComment",
+      "prior_limitations": "これはDBの該当欄の確認。全参考文献・原記載の読了ではない。非公開の診断文は未取得。DBの分布欄を確定自然分布としない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-117",
+      "title": "Calumma gallus | The Reptile Database",
+      "doi": null,
+      "urls": [
+        "https://reptile-database.reptarium.cz/Calumma/gallus"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "見出し、Higher Taxa、Subspecies、Common Names、Synonym、Distribution、取得できたComment",
+      "prior_limitations": "これはDBの該当欄の確認。全参考文献・原記載の読了ではない。非公開の診断文は未取得。DBの分布欄を確定自然分布としない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-129",
+      "title": "Calumma krystalae | The Reptile Database",
+      "doi": null,
+      "urls": [
+        "https://reptile-database.reptarium.cz/Calumma/krystalae"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "見出し、Higher Taxa、Subspecies、Common Names、Synonym、Distribution、取得できたComment",
+      "prior_limitations": "これはDBの該当欄の確認。全参考文献・原記載の読了ではない。非公開の診断文は未取得。DBの分布欄を確定自然分布としない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-132",
+      "title": "Calumma malthe | The Reptile Database",
+      "doi": null,
+      "urls": [
+        "https://reptile-database.reptarium.cz/Calumma/malthe"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "見出し、Higher Taxa、Subspecies、Common Names、Synonym、Distribution、取得できたComment",
+      "prior_limitations": "これはDBの該当欄の確認。全参考文献・原記載の読了ではない。非公開の診断文は未取得。DBの分布欄を確定自然分布としない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-136",
+      "title": "Calumma parsonii | The Reptile Database",
+      "doi": null,
+      "urls": [
+        "https://reptile-database.reptarium.cz/Calumma/parsonii"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "見出し、Higher Taxa、Subspecies、Common Names、Synonym、Distribution、取得できたComment",
+      "prior_limitations": "これはDBの該当欄の確認。全参考文献・原記載の読了ではない。非公開の診断文は未取得。DBの分布欄を確定自然分布としない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-157",
+      "title": "Chamaeleo dilepis | The Reptile Database",
+      "doi": null,
+      "urls": [
+        "https://reptile-database.reptarium.cz/Chamaeleo/dilepis"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "見出し、Higher Taxa、Subspecies、Common Names、Synonym、Distribution、取得できたComment",
+      "prior_limitations": "これはDBの該当欄の確認。全参考文献・原記載の読了ではない。非公開の診断文は未取得。DBの分布欄を確定自然分布としない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-158",
+      "title": "Chamaeleo gracilis | The Reptile Database",
+      "doi": null,
+      "urls": [
+        "https://reptile-database.reptarium.cz/Chamaeleo/gracilis"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "見出し、Higher Taxa、Subspecies、Common Names、Synonym、Distribution、取得できたComment",
+      "prior_limitations": "これはDBの該当欄の確認。全参考文献・原記載の読了ではない。非公開の診断文は未取得。DBの分布欄を確定自然分布としない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-252",
+      "title": "Rieppeleon kerstenii | The Reptile Database",
+      "doi": null,
+      "urls": [
+        "https://reptile-database.reptarium.cz/Rieppeleon/kerstenii"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "見出し、Higher Taxa、Subspecies、Common Names、Synonym、Distribution、取得できたComment",
+      "prior_limitations": "これはDBの該当欄の確認。全参考文献・原記載の読了ではない。非公開の診断文は未取得。DBの分布欄を確定自然分布としない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B00-284",
+      "title": "Trioceros quadricornis | The Reptile Database",
+      "doi": null,
+      "urls": [
+        "https://reptile-database.reptarium.cz/Trioceros/quadricornis"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B00-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": "見出し、Higher Taxa、Subspecies、Common Names、Synonym、Distribution、取得できたComment",
+      "prior_limitations": "これはDBの該当欄の確認。全参考文献・原記載の読了ではない。非公開の診断文は未取得。DBの分布欄を確定自然分布としない。",
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-001",
+      "title": "Large-scale phylogeny of chameleons suggests African origins and Eocene diversification",
+      "doi": "10.1098/rspb.2013.0184",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3619509/",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3619509/",
+        "https://www.researchgate.net/publication/236088052_Large_scale_phylogeny_of_chameleons_suggests_African_origins_and_rapid_Eocene_radiation",
+        "https://doi.org/10.1098/rspb.2013.0184"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Abstract; §2(a–d); §3(a,b); §4; Fig.1説明；追加確認：著者公開補足 Calibrations for Bayesian divergence-dating analyses の番号1–8、Table S3、Table S4、Table S6bと脚注",
+        "Abstract、Results: Biogeography and dating、Discussionのアフリカ起源・Madagascar・Socotraの段落。B00は§1–4の該当節も確認。",
+        "§2(a) Inference of ancestral area and habitat; §3(b); Fig2; Discussion; web lines118–175",
+        "著者公開補足Table S9/S10、ResearchGate本文抽出lines9631–9792。根の地表0.98/0.73、森林1.0/1.0を確認。"
+      ],
+      "prior_limitations": [
+        "補足の原PDF画像、出版社版との全行同一性、全標本表、入力ファイル、各較正化石の現代的再評価と原測年論文は未検証。S3の中央値・区間は事前分布で、事後分岐年代ではない。抽出の18 nodesと列挙8の差は原著誤記と断定しない。S6bの図S10との対応画像は未照合。90Maの区間未採録。174は2026年全種数ではなく現在のPalleonを旧Brookesiaに含む。",
+        "本担当のPMC直接openは確認画面となった。補足全標本は未照合。174を現在の種数または全解析の個体数にしない。節の読了はB00と本担当で区別。",
+        "6遺伝子174taxaは2013年の系統単位。2026年の241受理種の完全標本ではない。",
+        "補足S9/S10は著者公開テキストを閲覧。原PDF表画像は未照合。本文のunequivocalという表現を、そのまま全樹形で確定としない。",
+        "現在のBrookesiaと旧Brookesia（Palleonを含む）を区別。"
+      ],
+      "this_pass_access_ids": [
+        "A01",
+        "A02"
+      ],
+      "this_pass_summary": "今回の原資料確認あり（列挙した箇所のみ）",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-003",
+      "title": "The only complete articulated early Miocene chameleon skull (Rusinga Island, Kenya) suggests an African origin for Madagascar’s endemic chameleons",
+      "doi": "10.1038/s41598-019-57014-5",
+      "urls": [
+        "https://www.nature.com/articles/s41598-019-57014-5",
+        "https://static-content.springer.com/esm/art:10.1038%2Fs41598-019-57014-5/MediaObjects/41598_2019_57014_MOESM2_ESM.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Systematic palaeontology; Diagnosis; Phylogenetic analysis; Discussion; Methods; Supplementary Data1 §1 Geological setting（PDF pp2–3）"
+      ],
+      "prior_limitations": [
+        "化石の性・成長段階は確定採録できず。1標本。比較全標本リスト、43形質の各符号、47頁補足全体は未精読。年代は既報の地質研究に依存し、その測年原著は未読。系統内の直近姉妹関係は固定条件で変化。"
+      ],
+      "this_pass_access_ids": [
+        "A04"
+      ],
+      "this_pass_summary": "今回の原資料確認あり（列挙した箇所のみ）",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-004",
+      "title": "Mid-Cretaceous amber fossils illuminate the past diversity of tropical lizards",
+      "doi": "10.1126/sciadv.1501080",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4783129/",
+        "https://www.researchgate.net/publication/296706990_Mid-Cretaceous_amber_fossils_illuminate_the_past_diversity_of_tropical_lizards"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "一部",
+      "prior_recorded_locations": [
+        "書誌・Abstract・Introduction冒頭；初稿後追加：著者公開版 Fig.2K、Fig.3説明（p.3）"
+      ],
+      "prior_limitations": [
+        "旧標本の診断全体・図版画像・全形態行列は未精読。本文の読めた一部と2020年の再同定を区別する。現在のカメレオン化石として採用しない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-005",
+      "title": "Enigmatic amphibians in mid-Cretaceous amber were chameleon-like ballistic feeders",
+      "doi": "10.1126/science.abb6005",
+      "urls": [
+        "https://discovery.ucl.ac.uk/id/eprint/10114312/",
+        "https://discovery.ucl.ac.uk/id/eprint/10114312/1/2020%20Enigmatic%20amphibians%20in%20Mid-Cretaceous%20amber%20were%20chameleon-like%20and%20had%20ballistic%20feeding.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "UCL著者受理稿main pp3–7; Systematic Palaeontology; Supplementary S2.2.7–S2.3, S3.1–S3.2"
+      ],
+      "prior_limitations": [
+        "読んだ本文は受理稿で、正式版とはタイトルなどに差がある。書誌はUCL正式レコードで確認。琥珀年代の同位体測定原著は未読。両生類内部の位置は行列間で違うため、現生サンショウウオなどの直接祖先とはしない。舌の速度値は採用しない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-006",
+      "title": "Chameleon radiation by oceanic dispersal",
+      "doi": "10.1038/415784a",
+      "urls": [
+        "https://lukejharmon.github.io/herpclass/assets/papers/415784a.pdf",
+        "https://www.nature.com/articles/415784a",
+        "https://hdl.handle.net/2027.42/62614"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "原著PDF pp784–786、Fig1、Table1、Methodsのデータ説明",
+        "pp.784–787、系統の比較と生物地理の説明（特にp.784の対象・p.786の分散議論）。"
+      ],
+      "prior_limitations": [
+        "古い分類概念と年代を現行へ流用しない。全形質符号・全比較を再解析していない。掲載PDF冒頭には前論文の末尾が含まれるため混同しない。",
+        "当時の分類・標本抽出・系統推定に依存する。現行のアフリカ起源を支持した論文として引用しない。古い科の扱いも現行分類へ転用しない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-007",
+      "title": "A revision of chamaeleonids from the Lower Miocene of the Czech Republic with description of a new species of Chamaeleo (Squamata, Chamaeleonidae)",
+      "doi": "10.1016/j.geobios.2010.04.001",
+      "urls": [
+        "https://www.em-consulte.com/es/article/275027/a-revision-of-chamaeleonids-from-the-lower-miocene"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "要旨",
+      "prior_recorded_locations": [
+        "出版社系EM-consulteの英語・フランス語要旨、書誌"
+      ],
+      "prior_limitations": [
+        "購読対象の本文pp605–613は未入手。タイプ番号、全診断、nomen dubiumの本文の定式文は未照合。現生種への類似を同種とする結論に変えない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-008",
+      "title": "Notes on Chameleons IV. A New Chameleon, from the Miocene of Fort Ternan, Kenya (Chamaeleonidae, Reptilia)",
+      "doi": null,
+      "urls": [
+        "https://repository.naturalis.nl/pub/504813",
+        "https://repository.naturalis.nl/pub/504813/BEAU1978028343001.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "原著pp.9–14。p.9 Abstract、p.10保存・年代説明、p.11 Type specimen / Locality、pp.13–14現生との比較"
+      ],
+      "prior_limitations": [
+        "産出層の正確な位置を採集現場で記録した化石ではない。旧Chamaeleoの種概念は現行より広い。43mmは保存部位であり全長ではない。DOIは未確認。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-009",
+      "title": "Taxonomic revision of lizards from the Paleocene deposits of the Qianshan Basin, Anhui, China",
+      "doi": null,
+      "urls": [
+        "https://discovery.ucl.ac.uk/id/eprint/1497018/7/Evans_P020160713525368148943.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Abstract; Table1; Anqingosaurus brevicephalus節 pp258–261"
+      ],
+      "prior_limitations": [
+        "最初のHou1976原記載は未読。別科との類似を確定配属としない。DOIは未確認。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-010",
+      "title": "The Evolutionary History of Dragon Lizards (Squamata: Agamidae) Revealed by Phylogenomics",
+      "doi": "10.1093/sysbio/syaf088",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13445634/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Introduction; Taxon Sampling; Phylogenomic Divergence Time Analyses; Table1; Supermatrix Tree and Timetree"
+      ],
+      "prior_limitations": [
+        "当該番号はS-B01-003ではCalumma benovskyi。本文表の不一致が計算入力に及ぶか未解決。補足入力ファイルと正式訂正は確認できていない。全科の12属を網羅するゲノム系統としない。Palleon nassusは本文表記で、B00のP. nasusとの綴り差も保留記録。"
+      ],
+      "this_pass_access_ids": [
+        "A03",
+        "A05",
+        "A06"
+      ],
+      "this_pass_summary": "今回の原資料確認あり（列挙した箇所のみ）",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-011",
+      "title": "A Phylogeographic Assessment of the Malagasy Giant Chameleons (Furcifer verrucosus and Furcifer oustaleti)",
+      "doi": "10.1371/journal.pone.0154144",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4892496/",
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0154144"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Focal species sampling; Phylogeographic analyses; Methods: Species tree reconstruction and divergence dating; Results: Phylogenetic and phylogeographic analysis / Species tree analysis and divergence dating; Fig.2A（化石）; S3Fig.（ND2速度）; Discussion。Table2はプライマー表であり年代の根拠には用いない。"
+      ],
+      "prior_limitations": [
+        "原著の種群・内部クレードをB00現生採用名だけへ置換しない。129は対象2種群の個体数で、外群を含む解析全体の総数とは別。性・齢別の遺伝標本構成と全表は未照合。較正方法にminimum18Maとmean18Ma・SD0.13の両記述がある。入力XMLのoffset・分布実装は未確認で、厳密な下限を破る計算と断定しない。原著区間を標準誤差へ変換しない。"
+      ],
+      "this_pass_access_ids": [
+        "A07"
+      ],
+      "this_pass_summary": "今回の原資料確認あり（列挙した箇所のみ）",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-012",
+      "title": "Phylogeny of iguanian lizards inferred from 29 nuclear loci, and a comparison of concatenated and species-tree approaches for an ancient, rapid radiation",
+      "doi": "10.1016/j.ympev.2011.07.008",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/21787873/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "要旨",
+      "prior_recorded_locations": [
+        "PubMed正式書誌・Abstract"
+      ],
+      "prior_limitations": [
+        "本文・各節点支持値・全種一覧未読。Pleurodonta内の不一致をカメレオン属間の問題と混同しない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-013",
+      "title": "Morphometric analysis of chameleon fossil fragments from the Early Pliocene of South Africa: a new piece of the chamaeleonid history",
+      "doi": "10.1007/s00114-014-1254-3",
+      "urls": [
+        "https://biblio.ugent.be/publication/5964456"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "要旨",
+      "prior_recorded_locations": [
+        "Ghent University機関登録Abstract、Article number、BibTeX、DOI書誌"
+      ],
+      "prior_limitations": [
+        "本文PDFは機関アクセス限定。標本番号・n・年代測定・系統配属細部未確認。類似だけからTrioceros/Kinyongia/Archaius/Furciferの確実な当地化石としない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-014",
+      "title": "A first possible chameleon from the late Miocene of India (the hominoid site of Haritalyangar): a tentative evidence for an Asian dispersal of chameleons",
+      "doi": "10.1007/s00114-016-1419-3",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/27796428/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "要旨",
+      "prior_recorded_locations": [
+        "PubMed Abstract, lines240–243"
+      ],
+      "prior_limitations": [
+        "標本番号、図、比較標本、測年原著は未読。化石帰属を確定にしない。要旨内の分子移動13Ma等は引用研究の値で、直接観察として採らない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-015",
+      "title": "World’s oldest chameleon",
+      "doi": null,
+      "urls": [
+        "https://www.floridamuseum.ufl.edu/science/worlds-oldest-chameleon/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "記事題名・冒頭Editor’s note・2020年記事へのリンク"
+      ],
+      "prior_limitations": [
+        "科学的同定の根拠には使わず、当該機関が自分の記事を更新した事実のみ。全媒体調査ではない。編集注の追記日までは確定しない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-017",
+      "title": "A new genus name for an ancient Malagasy chameleon clade and a PDF-embedded 3D model of its skeleton",
+      "doi": null,
+      "urls": [
+        "https://www.salamandra-journal.com/index.php/contents/2013-vol-49/349-glaw-f-o-hawlitschek-b-ruthensteiner/file"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp237–238、導入・Palleon属の提案・Content"
+      ],
+      "prior_limitations": [
+        "既往分子研究を引用する属新設であり、新規独立分子解析ではない。埋め込み3Dモデル未操作。DOI未確認。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-018",
+      "title": "Eastward from Africa: palaeocurrent-mediated chameleon dispersal to the Seychelles islands",
+      "doi": "10.1098/rsbl.2010.0701",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3061160/",
+        "https://doi.org/10.1098/rsbl.2010.0701",
+        "https://pubmed.ncbi.nlm.nih.gov/20826471/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "一部",
+      "prior_recorded_locations": [
+        "B01では検索結果の要旨抜粋。本文openはreCAPTCHA",
+        "Abstract、Introductionの分布・系統的位置の説明。"
+      ],
+      "prior_limitations": [
+        "B00全文読解を自分の再閲覧と偽って記録しない。今回の本文の新規主張の中心出典にはしない。",
+        "本文全体・補足の標本数・全較正条件は未読。漂流の実測や上陸地点の特定ではない。要旨から精密な渡海年月を作らない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-019",
+      "title": "First description of a fossil chamaeleonid from Greece and its relevance for the European biogeographic history of the group",
+      "doi": "10.1007/s00114-016-1336-5",
+      "urls": [
+        "https://folia.unifr.ch/unifr/documents/304955"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "要旨",
+      "prior_recorded_locations": [
+        "Fribourg大学公式登録・Abstract"
+      ],
+      "prior_limitations": [
+        "原著PDFへの複数経路は403または未対応content-type。標本数・全診断・個別年代未読。cf.を除かない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-021",
+      "title": "Chamaeleo caroliquarti (Chamaeleonidae, Sauria): a new species from the Lower Miocene of Central Europe",
+      "doi": null,
+      "urls": [
+        "https://www.nature.com/articles/s41598-019-57014-5",
+        "http://rocek.gli.cas.cz/Reprints/Chamaeleo.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "書誌",
+      "prior_recorded_locations": [
+        "S-B01-003 References7。著者公開PDF候補は取得失敗"
+      ],
+      "prior_limitations": [
+        "原記載全文・タイプ一覧・正式DOI未確認。二次データの頁85–96とは食い違うため採録は一次後続引用の85–92に限定。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-022",
+      "title": "A revision of the chameleon species Chamaeleo pfeili Schleich (Squamata; Chamaeleonidae) with description of new material of chamaeleonids from the Miocene deposits of southern Germany",
+      "doi": "10.3140/bull.geosci.1259",
+      "urls": [
+        "https://www.geology.cz/bulletin/fulltext/1259_Cernansky.pdf",
+        "https://www.geology.cz/bulletin/contents/art1259"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "書誌",
+      "prior_recorded_locations": [
+        "S-B01-003 References10と検索書誌。指定PDF・論文ページは今回取得失敗"
+      ],
+      "prior_limitations": [
+        "原著本文・要旨を直接読めていない。後続論文がnomen dubiumと引用しても、今回の正式結論として確定採用しない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-023",
+      "title": "Neue Reptilienfunde aus dem Tertiär Deutschlands. 2. Chamaeleo pfeili sp. nov. von der untermiozänen Fossilfundstelle Rauscheröd/Niederbayern (Reptilia, Sauria, Chamaeleonidae)",
+      "doi": null,
+      "urls": [
+        "https://www.zobodat.at/pdf/Mitt-Bayer-Staatsslg-Pal-hist-Geol_24_0097-0103.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "書誌",
+      "prior_recorded_locations": [
+        "検索結果とS-B01-003 References9で書誌確認。PDF本文未読"
+      ],
+      "prior_limitations": [
+        "最新再検討S-B01-022が未読のため本書の確定種一覧に使わない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-025",
+      "title": "The double origin of Iberian peninsular chameleons",
+      "doi": "10.1046/j.1095-8312.2002.00002.x",
+      "urls": [
+        "https://doi.org/10.1046/j.1095-8312.2002.00002.x",
+        "https://fenix.ciencias.ulisboa.pt/downloadFile/2814887206062932/Paulo%20et%20al._2002_Biological%20Journal%20of%20the%20Linnean%20Society.pdf",
+        "https://orca.cardiff.ac.uk/id/eprint/63911/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.1–3の対象・方法、pp.5–6 Discussion。特にp.6の三つの起源仮説と未採集地域。"
+      ],
+      "prior_limitations": [
+        "標本密度は不均一でRabat–Tangier等が未採集。性・成長段階の全内訳未整理。移入年代・経路の確定ではない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-026",
+      "title": "Eastern Mediterranean chameleons (Chamaeleo chamaeleon, Ch. africanus) are distinct",
+      "doi": "10.1163/156853808786230415",
+      "urls": [
+        "https://doi.org/10.1163/156853808786230415",
+        "https://www.senckenberg.de/wp-content/uploads/2019/08/dimaki_2008_chamaeleon.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.535–536 Abstract/Methods/Table1、pp.537–539 Results/DiscussionのAssuan対Pylos。"
+      ],
+      "prior_limitations": [
+        "追加エジプト試料はAssuanの1個体で、デルタ各地を直接網羅していない。全補足・元標本は未監査。人為移入時期を確定しない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-027",
+      "title": "Multiple origins of the common chameleon in southern Italy",
+      "doi": "10.3897/herpetozoa.32.e35611",
+      "urls": [
+        "https://herpetozoa.pensoft.net/article/35611/",
+        "https://www.zobodat.at/pdf/HER_32_0011-0019.pdf",
+        "https://zenodo.org/records/3066534"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.12–15 Methods/Results/Discussion、pp.17–18 Appendix1 Table S1。"
+      ],
+      "prior_limitations": [
+        "方法とAppendixで最終標本年、本文と表で群別数が一致しない。CAM15（2018）の寄与やどちらの記載が正しいか未解決で、由来群の比率を作らない。古い年代には聞き取りもあり、17世紀導入を確定しない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-028",
+      "title": "Jackson’s Chameleon",
+      "doi": null,
+      "urls": [
+        "https://dlnr.hawaii.gov/hisc/info/invasive-species-profiles/jacksons-chameleon/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Distribution項、1972年の導入およびHawaiʻi/Maui/OʻahuとKauaʻi/Lānaʻiの区別。"
+      ],
+      "prior_limitations": [
+        "原調査の年・全調査努力は表示されない。1972年の詳細経路は当時の原記録を未照合。Molokaʻi等の記載なしを不在に置き換えない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-029",
+      "title": "Florida’s Nonnative Herpetofauna: Veiled Chameleon (Chamaeleo calyptratus), Oustalet’s Chameleon (Furcifer oustaleti), and Panther Chameleon (Furcifer pardalis)",
+      "doi": "10.32473/edis-uw501-2022",
+      "urls": [
+        "https://ask.ifas.ufl.edu/publication/UW501",
+        "https://ask.ifas.ufl.edu/publication/UW501/about",
+        "https://doi.org/10.32473/edis-uw501-2022",
+        "https://edis.ifas.ufl.edu/publication/UW501/pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "PDF p.1 Introductionの8記録種/3繁殖定着種（as of 2022）、Aboutの書誌・2025-12-15 review。"
+      ],
+      "prior_limitations": [
+        "HTML直接openのredirect loopという以前の失敗は保持。後にPDF経路で該当箇所を閲覧できた。全7頁を通読したとはしない。2025年見直しを2025/2026年の新規全州調査と扱わない。正式引用の4著者を保持。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-030",
+      "title": "The Panther Chameleon, Furcifer pardalis (Cuvier 1829) (Chamaeleonidae), Another Introduced Chameleon Species in Florida",
+      "doi": "10.17161/randa.v20i4.13974",
+      "urls": [
+        "https://journals.ku.edu/reptilesandamphibians/article/view/13974",
+        "https://journals.ku.edu/reptilesandamphibians/article/download/13974/12903"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.205–207、個体記録と最後の定着可能性の段落。"
+      ],
+      "prior_limitations": [
+        "6個体だけでは繁殖と反復放逐を区別していない。2008年の最初の記録を定着開始年へ変換しない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-031",
+      "title": "Extreme male color polymorphism supports the introduction of multiple native-range Panther Chameleon (Furcifer pardalis) lineages to Florida, USA",
+      "doi": "10.17161/randa.v28i2.15599",
+      "urls": [
+        "https://journals.ku.edu/reptilesandamphibians/article/view/15599",
+        "https://journals.ku.edu/reptilesandamphibians/article/download/15599/14030"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.257–260、導入史・20成体雄の写真比較、分類手順。"
+      ],
+      "prior_limitations": [
+        "この研究が7郡すべての繁殖を独自確認したわけではない。色で推定した系統の遺伝的同定ではない。B/C2等を一意識別できない場合がある。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-032",
+      "title": "Protocole technique de sauvetage des caméléons Furcifer pardalis présents sur une emprise de travaux, et son inscription dans la procédure de dérogation à la protection stricte de cette espèce",
+      "doi": null,
+      "urls": [
+        "https://www.reunion.gouv.fr/contenu/telechargement/28018/210135/file/annexe02__deal_protocole_cameleon.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "冒頭の原産・移入・Réunion分布、末尾Version DEAL Réunion du 04/01/2021。"
+      ],
+      "prior_limitations": [
+        "直接openの502という以前の失敗と、検索ref経由での後の成功を区別する。1830年は推測。島の広範囲にいるという記述は2021版の説明で、2026年の全島野外センサスではない。歴史導入年の原記録未読。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-033",
+      "title": "Specimen MNHN-RA-0.6520: Furcifer pardalis (Cuvier, 1829)",
+      "doi": null,
+      "urls": [
+        "https://science.mnhn.fr/institution/mnhn/collection/ra/item/0.6520?listIndex=156",
+        "http://coldb.mnhn.fr/catalognumber/mnhn/ra/0.6520"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Origin: Country label、Verbatim locality、Determination history。"
+      ],
+      "prior_limitations": [
+        "この一標本の履歴はMauritiusの現代の野外定着の有無を解決しない。古いCuvier/Lesson原文自体は未読。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-034",
+      "title": "A Field Guide to the Reptiles and Amphibians of Mauritius",
+      "doi": null,
+      "urls": [
+        "https://books.google.com/books/about/A_Field_Guide_to_the_Reptiles_and_Amphib.html?id=L24OMwEACAAJ",
+        "https://research-information.bris.ac.uk/en/publications/a-field-guide-to-the-reptiles-and-amphibians-of-mauritius/",
+        "https://www.mauritian-wildlife.org/mwf-files/files/files/MWF%20Annual%20Report%202011-2012%281%29.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "書誌",
+      "prior_recorded_locations": [
+        "書誌情報のみ。F. pardalis当該頁は未入手。"
+      ],
+      "prior_limitations": [
+        "当該種の本文、標本・野外繁殖記録を未読。書誌確認から分布の事実を採用しない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-035",
+      "title": "Mitochondrial DNA sequence data suggests two independent colonizations of the Comoros archipelago by Chameleons of the genus Furcifer",
+      "doi": null,
+      "urls": [
+        "https://biblio.naturalsciences.be/associated_publications/bjz/135-1/volume-135-1-pp-39-42.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.39–42、Abstract、Materials and methods、Results/Discussion。"
+      ],
+      "prior_limitations": [
+        "単一ミトコンドリア領域中心。2種間の差は現在の島の分離時点の直接測定ではない。序論のF. pardalis Réunion/Mauritius自然到達説を現行判断へ採用しない。DOI未確認。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-036",
+      "title": "Integrating field surveys and remote sensing data to study distribution, habitat use and conservation status of the herpetofauna of the Comoro Islands",
+      "doi": "10.3897/zookeys.144.1648",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3233692/",
+        "https://zookeys.pensoft.net/article/1648/",
+        "https://www.researchgate.net/publication/51971399_Integrating_field_surveys_and_remote_sensing_data_to_study_distribution_habitat_use_and_conservation_status_of_the_herpetofauna_of_the_Comoro_Islands"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "p.21 Abstract、pp.35–37識別表・Fig.6、p.48 Fig.12説明、p.61 Furcifer cephalolepis / F. polleni評価節。"
+      ],
+      "prior_limitations": [
+        "調査は2000–2010年の資料等を統合。2026年の全島再調査ではない。種別の全標本・全位置・全表を照合していない。現行保全区分としては使わない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-037",
+      "title": "Ancient forest fragmentation or recent radiation? Testing refugial speciation models in chameleons within an African biodiversity hotspot",
+      "doi": "10.1111/j.1365-2699.2011.02529.x",
+      "urls": [
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1365-2699.2011.02529.x",
+        "https://www.researchgate.net/publication/229868073_Tolley_KA_Tilbury_CR_Measey_GJ_Menegon_M_Branch_WR_Matthee_CA_Ancient_forest_fragmentation_or_recent_radiation_Testing_refugial_speciation_models_in_chameleons_within_an_African_biodiversity_hotspot_J",
+        "https://opus.sanbi.org/sanbiserver/api/core/bitstreams/47cf0a6d-b91a-4729-a883-57a6d4f405f2/content"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "一部",
+      "prior_recorded_locations": [
+        "p.1748 Abstract、pp.1750–1752 MethodsのPhylogenetic analyses / Biogeographic analyses。"
+      ],
+      "prior_limitations": [
+        "全Results、年代推定感度・補足は未読。報告年代はモデル依存。2011年の15種を2026年の属全種に広げない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-038",
+      "title": "Sequential Fragmentation of Pleistocene Forests in an East Africa Biodiversity Hotspot: Chameleons as a Model to Track Forest History",
+      "doi": "10.1371/journal.pone.0026606",
+      "urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026606"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Sampling、Divergence times、Results、Discussion、Fig.1–3説明。"
+      ],
+      "prior_limitations": [
+        "解析ごとの有効個体数を分ける。人口拡大推定は世代時間2年などの仮定、モデルのmigration=0等に依存。川沿いの森林と根株に付いた卵の移入は推論。 0.22–1.84Maは3区間の外側をまとめた幅であり、単一分岐の95%区間として示さない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-040",
+      "title": "Pygmy chameleons of the Rhampholeon platyceps compex (Squamata: Chamaeleonidae): Description of four new species from isolated ‘sky islands’ of northern Mozambique",
+      "doi": "10.11646/zootaxa.3814.1.1",
+      "urls": [
+        "https://mapress.com/zt/article/view/zootaxa.3814.1.1",
+        "https://www.sanbi.org/wp-content/uploads/2018/04/branch-bayliss-tolley-2014-pygmy-chameleons-rhampholeon-platyceps-complex-squamata-chamaeleonidae-de.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.4–6 Methods、pp.13–14 Discussion、表1の対象。"
+      ],
+      "prior_limitations": [
+        "4種の全記載・全タイプ一覧は未読。44を全形態標本数にしない。地域全体の空白を埋めた研究ではない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-041",
+      "title": "Sky Islands of Mozambique harbour cryptic species of chameleons: Description of four new species of sylvan chameleons (Squamata: Chamaeleonidae: Nadzikambia Tilbury, Tolley & Branch, 2006)",
+      "doi": "10.3897/vz.76.e178403",
+      "urls": [
+        "https://doi.org/10.3897/vz.76.e178403",
+        "https://vertebrate-zoology.arphahub.com/article/178403/",
+        "https://zenodo.org/records/19704774",
+        "https://zenodo.org/records/19704774/files/VZ_article_178403.xml?download=1"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Methods: Phylogenetic Dataset / Morphology、Results: Morphology、Discussion、およびN. nubilaのHabitat/Distribution。Zenodo本文XML。",
+        "XML SECID0E5HAC (phylogenetic dataset), SECID0EVVBG (analyses), SECID0EUYBG (morphology methods), SECID0ESAAI and SECID0EWXBI (results), SECID0ETNFK (discussion)",
+        "4新種のType material/Diagnosis/Description該当箇所"
+      ],
+      "prior_limitations": [
+        "本文の標本数は分析別。表3の主要計測個体数は46と同じ意味ではない。全記載・付録・遺伝配列は未通覧。N. nubilaの採集高度を生理的限界としない。",
+        "今回Web再取得は403/429等。B00で取得済みの原著XML本文を読んだ。書誌のみを全文扱いしていない。",
+        "量的形態は雌のみ。Chiperoneの雄なし。mPTPとND2の距離は独立した追加実験ではない。",
+        "N.goodallaeの本文とTable6で個別標本の雌雄表記に不一致あり。個別性の再照合は保留。",
+        "初稿後レビューでMethodsの形態46とTable3合計43の差を確認。対象差・除外・誤記のいずれかは未確定。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-042",
+      "title": "Clinging to survival: Critically Endangered Chapman’s pygmy chameleon Rhampholeon chapmanorum persists in shrinking forest patches",
+      "doi": "10.1017/S0030605320000952",
+      "urls": [
+        "https://doi.org/10.1017/S0030605320000952",
+        "https://www.cambridge.org/core/journals/oryx/article/clinging-to-survival-critically-endangered-chapmans-pygmy-chameleon-rhampholeon-chapmanorum-persists-in-shrinking-forest-patches/29F333043481BA6F54A7DEA029EDDD8A"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "p.451 Abstract/Introduction（マーカーの感度と移植）、pp.452–455 Methods/Results/Discussion、出版社の初公開日と巻号。"
+      ],
+      "prior_limitations": [
+        "刊行号は2022だが初回公開2021。野外状況は2016年で2026年現況ではない。ミトコンドリア1領域から現在の核遺伝子流や新種分化を確定しない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-043",
+      "title": "Testing Species-Level Diversification Hypotheses in Madagascar: The Case of Microendemic Brookesia Leaf Chameleons",
+      "doi": "10.1093/sysbio/syp073",
+      "urls": [
+        "https://doi.org/10.1093/sysbio/syp073",
+        "https://mvences.de/p/p1/Vences_A169.pdf",
+        "https://academic.oup.com/sysbio/article-abstract/58/6/641/1636411"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.643–644 Methods、pp.651–653 Results/Discussion、Abstract。"
+      ],
+      "prior_limitations": [
+        "当時Brookesiaとした群に現Palleonを含む。全形態・全地点・補足未照合。古い分岐と分布の消去が仮説検出を弱める可能性がある。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-044",
+      "title": "Georeferencing Best Practices",
+      "doi": "10.15468/doc-gg7h-s853",
+      "urls": [
+        "https://doi.org/10.15468/doc-gg7h-s853",
+        "https://docs.gbif.org/georeferencing-best-practices/1.0/en/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "§§2.13–2.14・2.17、§3.2のUsing Date Constraints、§3.3.2 Point-radius Method、§3.4冒頭、§6.3.1歴史的地名の調査。",
+        "§1.6 Accuracy, Error, Bias, Precision, False Precision, and Uncertainty; §3.4.3; §3.4.4; Colophon"
+      ],
+      "prior_limitations": [
+        "版表示に揺れがある動的文書。全節を読んだとはしない。カメレオンの生物学的分布を証明する資料ではない。",
+        "引用推奨年2020。見出しはv1.1.2と日付プレースホルダー、Document controlはv1.2.1/2025-07-10で不一致。取得ページを基準に双方を保持。カメレオンの分布を実証する資料ではなく、位置記録の処理指針。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-045",
+      "title": "Towards a revision of the Malagasy chameleons of the Calumma gallus complex: Redefinition of Calumma nasutum based on a museomics approach and descriptions of two new species",
+      "doi": "10.5281/zenodo.17482578",
+      "urls": [
+        "https://flore.unifi.it/bitstream/2158/1438867/1/Glaw_et_al_Salamandra_2025.pdf",
+        "https://doi.org/10.5281/zenodo.17482578",
+        "https://zenodo.org/records/17482578",
+        "https://zenodo.org/api/records/17482578",
+        "https://www.mvences.de/p/p1/Vences_A578.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.456–461、C. hofreiteri / C. pinocchioのDistribution、Discussion: Distribution of the C. gallus complex。B00のpp.442–443・453・459–460確認と相補。",
+        "pp.444–447 Materials and methods/Table1; pp.449–452 molecular results/nasutum identity; pp.459–463 Discussion; new species diagnoses",
+        "shared author PDF text lines138–193,245–284,333–439,723–759,844–887,963–997"
+      ],
+      "prior_limitations": [
+        "核配列の技術的問題を著者が認め、今後の新鮮試料を求める。旧nasutum/gallus全記録の自動置換は不可。本文DOI17145003はデータ保管、論文保管版は17482578。",
+        "論文リポジトリDOIとデータDOI10.5281/zenodo.17145003を区別。",
+        "新規の核遺伝子データは再現性不良・汚染疑いで不採用。本文はmtDNA＋形態の部分改訂と位置づける。",
+        "1974年の鼻突起切除実験はこの論文による引用であり、本調査で原著未読。直接根拠にしない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-046",
+      "title": "Genome-scale molecular systematics of Madagascar’s occipital-lobed chameleons reveals polyphyly and mito-nuclear discordances",
+      "doi": "10.1016/j.ympev.2026.108689",
+      "urls": [
+        "https://doi.org/10.1016/j.ympev.2026.108689",
+        "https://researchprofiles.ku.dk/en/publications/genome-scale-molecular-systematics-of-madagascars-occipital-lobed/",
+        "https://pubmed.ncbi.nlm.nih.gov/42431244/",
+        "https://researchprofiles.ku.dk/files/563850706/1-s2.0-S1055790326001594-main.pdf",
+        "https://www.sciencedirect.com/science/article/pii/S1055790326001594",
+        "https://www.mvences.de/p/p1/Vences_A597.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "本文pp.7・9のMA1/MA2/MA3、p.13のMA3暫定割当て、pp.14–15 C. krystalae記載・Distribution。§2の解析別標本構成を一部確認。",
+        "pp.3–6 §2.1–2.13 Methods; pp.7–13 §3.1–3.7 Results/discussion; §4 type series/Diagnosis",
+        "Supplementary Tables/Figuresは本文中の説明のみ。独立取得・再解析なし。"
+      ],
+      "prior_limitations": [
+        "全解析・全補足は未読。旧malthe全記録を一括移動しない。77等は解析別の対象数で、すべての解析に共通するnではない。本文の世界236種/Calumma44はB00固定241/45を上書きしない。 Sorataは分布節に含まれるが、新種との対応は暫定。6地点を同じ確信度で描かない。",
+        "B00段階の全文未取得は今回著者公開PDFで進展。自身のweb直接openは失敗したが、分布担当の取得ファイルを読んだ。",
+        "MethodsとFig.4でbootstrap回数2000/500、BPP事前値0.005/0.0005等の表記不一致。数値再現を伴う図は原データ確認後。",
+        "核データ全体77試料、枝群解析60ingroup＋1outgroup。解析別フィルタと試料集合を混同しない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-047",
+      "title": "Bradypodion melanocephalum | The Reptile Database",
+      "doi": null,
+      "urls": [
+        "https://reptile-database.reptarium.cz/Bradypodion/melanocephalum"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "B00保存版 Distribution / Comment: B. kentanicum分離後の分布未修正という注記。"
+      ],
+      "prior_limitations": [
+        "これは原分類改訂論文ではなくDBの編集上の注意。現行の両種分布を独立確定した証拠ではない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-048",
+      "title": "Taxonomic checklist of chameleons (Squamata: Chamaeleonidae)",
+      "doi": "10.3897/vz.65.e31518",
+      "urls": [
+        "https://doi.org/10.3897/vz.65.e31518",
+        "https://www.researchgate.net/publication/289630189_Taxonomic_checklist_of_chameleons_Squamata_Chamaeleonidae",
+        "https://inpn.mnhn.fr/docs-web/docs/download/146648"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Archaius tigris項: Distribution。原本文の頁は今回のHTML表示から確定できず、節名で指定。"
+      ],
+      "prior_limitations": [
+        "原記録2冊は未読。2015年の非確認を2026年の不在とみなさない。全202種等の旧総数は現在の名簿に使わない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-049",
+      "title": "Sexual Dimorphism in Bite Performance Drives Morphological Variation in Chameleons",
+      "doi": "10.1371/journal.pone.0086846",
+      "urls": [
+        "https://doi.org/10.1371/journal.pone.0086846",
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0086846"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Methods: Sampling, Morphology and performance, Statistical analyses",
+        "Results: Sexual dimorphism, Ecomorphological differences; Tables 1–3",
+        "Discussion; web lines 183–311"
+      ],
+      "prior_limitations": [
+        "4形態群155個体。Type A/Bを2026年の受理種へ自動対応しない。捕食・交尾成功・食性を直接検証していない。",
+        "S-B01-050および2013年形態研究と採集個体・調査系列が重なる。独立した反復研究として数えない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-050",
+      "title": "Linking microhabitat structure, morphology and locomotor performance traits in a recent radiation of dwarf chameleons (Bradypodion)",
+      "doi": "10.1111/1365-2435.12210",
+      "urls": [
+        "https://doi.org/10.1111/1365-2435.12210",
+        "https://www.academia.edu/4956211/Linking_microhabitat_structure_morphology_and_locomotor_performance_traits_in_a_recent_radiation_of_dwarf_chameleons_Bradypodion_"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Author manuscript: Materials and methods; Results; Table 1 and performance tables; web lines 20–71",
+        "Discussionは全段落未精読"
+      ],
+      "prior_limitations": [
+        "本文171個体、表の形態数の合計169。解析ごとに対象が異なる可能性があるため数を統一しない。",
+        "夜間の止まり枝を測定。昼の全活動場所を代表するとしない。前足の力から後足の力を直接推定しない。",
+        "原著を再掲した本文を読んだ。Academiaの自動要約・関連論文欄は根拠にしない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-051",
+      "title": "Morphology, ornaments and performance in two chameleon ecomorphs: is the casque bigger than the bite?",
+      "doi": "10.1016/j.zool.2008.09.005",
+      "urls": [
+        "https://doi.org/10.1016/j.zool.2008.09.005",
+        "https://www.academia.edu/9286325/Morphology_ornaments_and_performance_in_two_chameleon_ecomorphs_is_the_casque_bigger_than_the_bite"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp. 220–224, Materials and methods, Results, Discussion; Tables 1–3; Fig.1",
+        "web lines 34–85"
+      ],
+      "prior_limitations": [
+        "105成体、47雌58雄。遺伝子はND2 43個体。咬合力と勝敗・適応度の関係自体は未検証と明記。",
+        "共通環境飼育による遺伝性は他者の未公刊の私信。一次実験結果として採用しない。",
+        "OCRが2段組を交互に並べる。表の細かな数値は図版再確認なしに転載しない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-052",
+      "title": "Multiple signals in chameleon contests: designing and analysing animal contests as a tournament",
+      "doi": "10.1016/j.anbehav.2005.07.028",
+      "urls": [
+        "https://doi.org/10.1016/j.anbehav.2005.07.028",
+        "https://devistuartfox.com/wp-content/uploads/2013/06/stuart-fox-et-al-2006-anim-behav_-multiple-signals-in-chameleon-contests.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.1264–1267 Methods; pp.1267–1270 Results/Discussion; Tables1–3"
+      ],
+      "prior_limitations": [
+        "36雄による107争いであり107個体ではない。形態の雌比較は20雌。頭飾りを実験操作していない。",
+        "最小の雄を除外した標本範囲。大きさの効果が全条件で存在しないとはいえない。",
+        "81%の予測的中は同じ観測資料への当てはまりで、独立標本への予測試験ではない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-053",
+      "title": "Sexual selection on body size and secondary sexual characters in 2 closely related, sympatric chameleons in Madagascar",
+      "doi": "10.1093/beheco/arp100",
+      "urls": [
+        "https://doi.org/10.1093/beheco/arp100",
+        "https://www.academia.edu/24633330/Sexual_selection_on_body_size_and_secondary_sexual_characters_in_2_closely_related_sympatric_chameleons_in_Madagascar"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.1080–1084 Materials and methods/Results; Tables1–5; Discussion pp.1084–1086"
+      ],
+      "prior_limitations": [
+        "F. verrucosusの雄同士は7組のみ。交尾試行から拒否色を示した36試行を除外。",
+        "形態を操作していない。交尾成立は父性・生涯繁殖成功と同義ではない。",
+        "表と本文のAICc小差などOCR・本文内不整合があるため主要結論と確実な標本数を用いる。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-054",
+      "title": "Little if any role of male gonadal androgens in ontogeny of sexual dimorphism in body size and cranial casque in chameleons",
+      "doi": "10.1038/s41598-020-59501-6",
+      "urls": [
+        "https://doi.org/10.1038/s41598-020-59501-6",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7021717/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Materials and Methods; Results: Body size, Head shape; Figs1–3; Discussion",
+        "web lines105–140,168–223"
+      ],
+      "prior_limitations": [
+        "初期40個体、成長解析33。2匹の血縁のある母由来、単独飼育。頭長・後肢長を体サイズ代理とし、吻端肛門長は測っていない。",
+        "出生前・処置前のホルモン作用や小さい効果を排除しない。卵巣ホルモン説は本研究では直接検証していない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-055",
+      "title": "The functional basis for variable antipredatory behavioral strategies in the chameleon Chamaeleo calyptratus",
+      "doi": "10.1242/jeb.242955",
+      "urls": [
+        "https://doi.org/10.1242/jeb.242955",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9167576/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Materials and Methods and Results, web lines106–213; Tables1–2"
+      ],
+      "prior_limitations": [
+        "雄26個体、模型への反応。実際の捕食率や生存率は測っていない。",
+        "大きい個体等はフロリダ移入集団採集、新生仔は繁殖業者由来。年齢差と由来差を完全には分離しない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-056",
+      "title": "Extreme miniaturization of a new amniote vertebrate and insights into the evolution of genital size in chameleons",
+      "doi": "10.1038/s41598-020-80955-1",
+      "urls": [
+        "https://doi.org/10.1038/s41598-020-80955-1",
+        "https://www.markscherz.com/wp-content/uploads/Glaw-et-al.-2021-Extreme-miniaturization-of-a-new-amniote-vertebrate-and-insights-into-the-evolution-of-genital-size-in-chameleons.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.2–11 Taxonomy, Table1, Figs1–6, genital allometry, Discussion, Methods",
+        "Table1はPDF8ページ目のスクリーンショットも確認"
+      ],
+      "prior_limitations": [
+        "B.nanaは雄1雌1。種の平均、通常サイズ、世界最小の基準日順位を確定しない。",
+        "尾長/吻端肛門長の性別比率が本文とTable1で逆。実測値のみ使用し比率の引用は保留。",
+        "比較97雄52種4属の順位相関は系統補正なし。雌生殖器との機械的適合は未検証。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-057",
+      "title": "Ecological factors promote convergent evolution and ecological speciation in dwarf chameleons (Bradypodion)",
+      "doi": "10.3897/zse.101.151926",
+      "urls": [
+        "https://doi.org/10.3897/zse.101.151926",
+        "https://zenodo.org/records/16405013",
+        "https://zenodo.org/records/16405013/media-files/application/vnd.taxpub.v1%2Bxml?download=1"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "XML Materials and methods SECID0E1FAC; Results SECID0EVUAE; Discussion SECID0E45AK; Tables1–10のうち本文で参照した比較",
+        "Morphology, Habitat, Population geneticsの方法・結果全段落"
+      ],
+      "prior_limitations": [
+        "形態232個体。遺伝子の本文総数144と内訳59+31+53=143に不一致。未解決として保持。",
+        "夜間止まり枝を測定。環境間移植・共通環境飼育・繁殖隔離実験・選択勾配の測定はない。",
+        "groendalは未記載の研究単位。受理種IDに変換しない。核とmtDNAの個体は全て同一ではない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-058",
+      "title": "Is variation in tail vertebral morphology linked to habitat use in chameleons?",
+      "doi": "10.1002/jmor.21093",
+      "urls": [
+        "https://doi.org/10.1002/jmor.21093",
+        "https://www.academia.edu/107781066/Is_variation_in_tail_vertebral_morphology_linked_to_habitat_use_in_chameleons",
+        "https://biblio.ugent.be/publication/8641332"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Author manuscript pp.2–10; §2.1–2.4 Methods, §3.1–3.3 Results, §4.1–4.3 Discussion, Table1"
+      ],
+      "prior_limitations": [
+        "13種の標本を列挙し各1標本。Palleon未採用。T.melleriを外れ値として除外、F.pardalis/K.fischeriは解像度の制約で縮小解析から除外。性・成熟度の明記を確認できず。",
+        "脊椎の個数を独立個体数として扱わない。形態から筋の力・捻じれ抵抗を直接実証していない。",
+        "K.fischeriなど歴史的標本の種概念再照合は未了。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-059",
+      "title": "Hand/foot splitting and the ‘re-evolution’ of mesopodial skeletal elements during the evolution and radiation of chameleons",
+      "doi": "10.1186/s12862-015-0464-4",
+      "urls": [
+        "https://doi.org/10.1186/s12862-015-0464-4",
+        "https://bmcevolbiol.biomedcentral.com/track/pdf/10.1186/s12862-015-0464-4",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4574539/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "PDF pp.2–5 Methods/Fig1; pp.15–17 comparative anatomy; pp.19–23 Discussion; Figs15,18"
+      ],
+      "prior_limitations": [
+        "8属を標本比較、Palleonは他論文の3D画像参照。全種全個体に均一な骨数とはしない。",
+        "実験胚の全個体数は今回読んだ本文に明瞭な集約値なし。補足7未読。",
+        "生体の握力を測っていない。大きさ・骨数・樹上性の関係は因果実験ではない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-060",
+      "title": "Macroevolution of sexually selected weapons: weapon evolution in chameleons",
+      "doi": "10.1093/evolut/qpad138",
+      "urls": [
+        "https://doi.org/10.1093/evolut/qpad138",
+        "https://academic.oup.com/evolut/article/77/10/2277/7229978",
+        "https://www.wienslab.com/Publications_files/van%20Kleeck-Hann_%26_Wiens%20Evolution_2023.pdf",
+        "https://wienslab.com/Publications_files/van%20Kleeck-Hann_%26_Wiens%20Evolution_2023.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "出版社の検索取得本文: Data collection; Gains and losses; Hotspots and coldspots; Weapon evolution in males and females; corresponding Results/Discussion",
+        "初稿後: 著者PDF pp.2278–2280 Data collection/Statistical analyses/Gains and losses、p.2283関連Results。全補足は未確認。"
+      ],
+      "prior_limitations": [
+        "全種の機能実験ではない。11形質の有無を図鑑等から符号化。尾稜・尾棘の機能研究は著者も未確認とする。",
+        "等率モデルの採用、単一樹形、尤度復元と確率的写像による結果差に依存する。全補足や生データの再解析は行っていない。",
+        "初稿時の本文取得失敗は履歴として残す。今回の公開PDF取得成功と混同しない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-061",
+      "title": "Selection for Social Signalling Drives the Evolution of Chameleon Colour Change",
+      "doi": "10.1371/journal.pbio.0060025",
+      "urls": [
+        "https://doi.org/10.1371/journal.pbio.0060025",
+        "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060025"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Introduction lines134–164; Results/Discussion; Methods lines237–272"
+      ],
+      "prior_limitations": [
+        "21系統（当時記載14種＋7系統）、成体雄中心、1集団平均5.5±2.6。21受理種とはしない。",
+        "視覚モデルと系統比較であり直接の捕食率測定ではない。頭飾りの性差は性選択の代理。背景合わせが無効とは結論しない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-065",
+      "title": "Modelling reveals the effect of climate and land use change on Madagascar’s chameleons fauna",
+      "doi": "10.1038/s42003-024-06597-5",
+      "urls": [
+        "https://link.springer.com/article/10.1038/s42003-024-06597-5",
+        "https://iris.unina.it/retrieve/eecbd945-5b55-411b-bfda-bffec9f94072/s42003-024-06597-5.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Materials and methods: Chamaeleonidae occurrences / Environmental variables / Species distribution models; Discussion; Data availability; Supplementary Data 1–3"
+      ],
+      "prior_limitations": [
+        "解析を再実行していない。GBIF原ダウンロードの全レコード、位置の不確かさ、同定の正否は独立照合していない。予測を観察分布や絶滅率と呼ばない。 敵対的レビューでResults地図総数の算術不一致とData3の2行の手法閾値との不対応を確認。U-B01-044/U-B01-045で保留する。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-066",
+      "title": "Supplementary Data 1–3 for Modelling reveals the effect of climate and land use change on Madagascar’s chameleons fauna",
+      "doi": null,
+      "urls": [
+        "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06597-5/MediaObjects/42003_2024_6597_MOESM4_ESM.txt",
+        "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06597-5/MediaObjects/42003_2024_6597_MOESM5_ESM.xlsx",
+        "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06597-5/MediaObjects/42003_2024_6597_MOESM6_ESM.xlsx"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Data1: Newickの134末端名。Data2: occurrences A1:E6916。Data3: mild/severe A15:K71（凡例A1:B13）"
+      ],
+      "prior_limitations": [
+        "ファイル全体を取得して解析対象名・件数・表見出しを抽出。座標の妥当性の全行検証、予測値の再計算、解析コード実行は未実施。原著S-B01-065と同じ研究であり独立な裏付けではない。 mild/severe行53–54のF.angeli/F.antimenaの件数・手法ラベルは原表どおり保持する。原著Methodsの閾値との単純対応が成立しない理由は未解決。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-067",
+      "title": "Peer Review File for Modelling reveals the effect of climate and land use change on Madagascar’s chameleons fauna",
+      "doi": null,
+      "urls": [
+        "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-024-06597-5/MediaObjects/42003_2024_6597_MOESM1_ESM.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "PDF pp4–8: Reviewer #2の少数記録・疑似在地点・モデル評価への質問と著者回答。p10最終判断"
+      ],
+      "prior_limitations": [
+        "刊行前の査読履歴。最終版への正式な訂正通知でも、独立した追試でもない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-068",
+      "title": "Habitat use, selection, and population density of chameleon communities (Calumma spp.) in the fragmented central highlands forests of Madagascar",
+      "doi": "10.1186/s12862-025-02479-4",
+      "urls": [
+        "https://link.springer.com/article/10.1186/s12862-025-02479-4",
+        "https://pubmed.ncbi.nlm.nih.gov/41366644/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Methods: Study area / Sampling approach / Statistical analyses; Results: Species richness and seasonal variation / Population structure and density; Figs4–6注; Conclusion; Data availability"
+      ],
+      "prior_limitations": [
+        "2022–2023の中央高地3調査地、夜間の休息場所。C. nasutum groupは候補種を含む可能性。本文の調査線数表現に不一致（Methodsの各地14本とResultsの全域14本）、Data availabilityの記述と実測報告に不整合。生データ未入手。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-069",
+      "title": "Diversity, Distribution, and Microclimatic Conditions Experienced by the Chameleons of the Vohimana Reserve, Madagascar",
+      "doi": null,
+      "urls": [
+        "https://www.herpconbio.org/Volume_21/Issue_1/Marquis_etal_2026.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp103–105 Material and Methods; pp105–108 Results / Discussion; p107 Table1注; pp112–113 Discussion (habitat preferences / detectability)"
+      ],
+      "prior_limitations": [
+        "195調査日、577観察。標識なしのため577別個体としない。道路・小道による探索努力の偏り、群単位の同定、性・成長の判定の限界あり。補足写真は本資料確認時点では未読。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-072",
+      "title": "odoleon B00 基礎・分類 成果一式 B00-v1.0",
+      "doi": null,
+      "urls": [
+        "https://github.com/chameleonjp-lab/chameleon_library/blob/35fce6f3809cfe145c3b3bcf499f910b0931cfc6/research/archives/B01-original/original/sources.json"
+      ],
+      "navigation_note": "現在のリンクは正規リポジトリに保存した当該S番号の記録へ案内する。歴史的な資料URLは元台帳に保存し、今回そのURLへ到達したという表示にはしない。",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "添付ZIP24ファイル。taxa.json 241件; sources.json293件; unresolved.json19件; snapshots3一覧とmanifest; 07-handoff.md; 08-range-cautions.md"
+      ],
+      "prior_limitations": [
+        "ZIP SHA256=9d012c9def8d895d40747d086e14c31974fe624600516e983e3fb880b33e5305。台帳読み込み・集計であり、B00に載る293原資料の独立再読を意味しない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-073",
+      "title": "Electronic supplementary material for Large-scale phylogeny of chameleons suggests African origins and Eocene diversification",
+      "doi": "10.1098/rspb.2013.0184",
+      "urls": [
+        "https://www.researchgate.net/publication/236088052_Large_scale_phylogeny_of_chameleons_suggests_African_origins_and_rapid_Eocene_radiation"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Supplement: Topological constraints; Calibrations for Bayesian divergence-dating analyses (nodes 1–8); Tables S3, S4, S6b, S9, S10"
+      ],
+      "prior_limitations": [
+        "著者公開ファイルからのテキスト抽出を読解。原PDF画像と出版社版の全行同一性は未照合。S6bの列の図S10対応は原図照合待ち。化石年代の原著と設定ファイル・全解析の再実行は未確認。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B01-076",
+      "title": "Diversification dynamics of chameleons (Chamaeleonidae)",
+      "doi": "10.1111/jzo.13019",
+      "urls": [
+        "https://doi.org/10.1111/jzo.13019",
+        "https://zslpublications.onlinelibrary.wiley.com/doi/full/10.1111/jzo.13019",
+        "https://cronfa.swansea.ac.uk/Record/cronfa61016",
+        "https://cronfa.swansea.ac.uk/Record/cronfa61016/Download/61016__25232__e9492415e710441d969c5bbc6319c9f5.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/archives/B01-original/original/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "出版社HTML: Abstract; Introductionの仮説と検定上の制約; Materials and methods全段落; Results全段落; Discussion全段落; Figs.2–6説明。大学公開PDFの内部頁: p.1要旨、pp.2–4仮説、p.5方法、pp.6–7結果、pp.8–10考察。PDF内部頁は雑誌の241–252頁表記と区別する。"
+      ],
+      "prior_limitations": [
+        "Supplementary Figs.S1–S2本体、解析入力・コード、図画像の全ラベルは未確認。解析の再実行、174末端とB00 TIDの全照合はしていない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-001",
+      "title": "3D anatomical atlas of the heads of male and female adult Chamaeleo calyptratus",
+      "doi": "10.1002/ar.70077",
+      "urls": [
+        "https://anatomypubs.onlinelibrary.wiley.com/doi/10.1002/ar.70077",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13331541/",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13331541/fullTextXML",
+        "https://anatomypubs.onlinelibrary.wiley.com/doi/full/10.1002/ar.70077"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "§2.1–2.3",
+        "§3.1.1–3.1.6",
+        "§3.2.1–3.2.7",
+        "§4.1",
+        "Figs 1–7; Tables 1–4",
+        "Methods; §3.1.4 casque; §3.4 bite model; §4.4 limitations",
+        "頭骨のepipterygoid記載",
+        "3.3 Nervous system / Fig.13",
+        "3.4 / Table 4",
+        "4.1比較"
+      ],
+      "prior_limitations": [
+        "2個体の差を種全体の性差と同一視できない",
+        "頭骨運動・咬む力は生体実測していない",
+        "神経・筋を未同定とする箇所は器官欠如の証拠ではない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-002",
+      "title": "Odontogenesis in the Veiled Chameleon (Chamaeleo calyptratus)",
+      "doi": "10.1016/j.archoralbio.2012.10.019",
+      "urls": [
+        "https://is.muni.cz/publication/1083965/Odontogenesis_in_the_veiled_chameleon.pdf",
+        "https://www.med.muni.cz/en/research-and-development/research/publishing/publikace-lf-mu/1083965",
+        "https://www.academia.edu/27339456/Odontogenesis_in_the_Veiled_Chameleon_Chamaeleo_calyptratus_"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.119–120 Methods",
+        "pp.120–128 Results; Figs 1–9"
+      ],
+      "prior_limitations": [
+        "成体の歯数は1個体の値",
+        "全属全種の交換様式を実験した研究ではない",
+        "接着組織の細胞・組織解釈は2026年の2論文と突合が必要"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-003",
+      "title": "Age-related changes in the tooth–bone interface area of acrodont dentition in the chameleon",
+      "doi": "10.1111/joa.12490",
+      "urls": [
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/joa.12490",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4974546/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Materials and methods: Animals, micro-CT, histology, elemental analyses",
+        "Results: tooth–bone interface; post-hatching stages; Figs 1–7"
+      ],
+      "prior_limitations": [
+        "原文での種同定の明示確認が必要；T0103を自動付与しない",
+        "発生・成長の断面比較であり同一個体追跡ではない",
+        "現在の接着組織命名にはS-B02-004と020の解釈差がある"
+      ],
+      "this_pass_access_ids": [
+        "A13"
+      ],
+      "this_pass_summary": "今回の原資料確認あり（列挙した箇所のみ）",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-004",
+      "title": "Tooth–bone attachment tissue is produced by cells with a mixture of odontoblastic and osteoblastic features in reptiles",
+      "doi": "10.1111/joa.70059",
+      "urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/joa.70059",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12779411/",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12779411/fullTextXML"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "§2.1–2.9",
+        "§3.1–3.6",
+        "§4.1–4.5",
+        "Supplement Table S1は未取得"
+      ],
+      "prior_limitations": [
+        "マーカーの一致は細胞系譜追跡ではない",
+        "完全な標本数はTable S1未読のため不明",
+        "Sukkert et al.2026は成体組織を三成分の歯周組織と解釈する；単一組織説を確定しない"
+      ],
+      "this_pass_access_ids": [
+        "A11",
+        "A12"
+      ],
+      "this_pass_summary": "今回の原資料確認あり（列挙した箇所のみ）",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-005",
+      "title": "X-ray microtomography imaging of craniofacial hard tissues in selected reptile species with different types of dentition",
+      "doi": "10.1093/gigascience/giac016",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8900495/",
+        "https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giac016/6543636"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Methods",
+        "Tables 1,3,4",
+        "Results: tooth implantation and embryo scans"
+      ],
+      "prior_limitations": [
+        "各種1頭では種内変異を推定できない",
+        "既報の標本・データを含み完全な独立追試ではない",
+        "未染色CTで軟部組織がないとは判断できない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-006",
+      "title": "Morphological and functional regionalization of trunk vertebrae as an adaptation for arboreal locomotion in chameleons",
+      "doi": "10.1098/rsos.221509",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10049746/",
+        "https://royalsocietypublishing.org/doi/10.1098/rsos.221509",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10049746/fullTextXML",
+        "https://doi.org/10.6084/m9.figshare.c.6476656"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "§2.1–2.4; Table 1",
+        "§3.1–3.3",
+        "§4.1–4.3; Figs 2–5",
+        "改訂時再読：§3.1/Fig.3a図注（領域数）、§3.2本文（p=.056）。補足表は再照合していない"
+      ],
+      "prior_limitations": [
+        "§2.1は樹上19/地上9、Table 1の集計は20/8（mixedを地上扱い）で不一致",
+        "各種1標本；運動・硬さの推定と直接機能試験を分ける",
+        "旧種概念を含む標本を全て現T IDへ直結しない"
+      ],
+      "this_pass_access_ids": [
+        "A08",
+        "A09"
+      ],
+      "this_pass_summary": "今回の原資料確認あり（列挙した箇所のみ）",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-007",
+      "title": "The Atlas-Axis Complex in Chamaeleonids (Squamata: Chamaeleonidae), with Description of a New Anatomical Structure of the Skull",
+      "doi": "10.1002/ar.22859",
+      "urls": [
+        "https://anatomypubs.onlinelibrary.wiley.com/doi/10.1002/ar.22859"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Materials and methods; Tables 1–2",
+        "Results: Chamaeleo calyptratus",
+        "Discussion: posterodorsal process; parietal process",
+        "Tables 3–5"
+      ],
+      "prior_limitations": [
+        "力学・闘争機能は形態からの解釈",
+        "全科で一律の頸椎数を確定する研究として使わない",
+        "著者名Le Noir Nicolasは出版社の掲載順を保存"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-008",
+      "title": "Computed tomography of the coelomic cavity in healthy veiled chameleons (Chamaeleo calyptratus) and panther chameleons (Furcifer pardalis)",
+      "doi": "10.5455/OVJ.2023.v13.i9.2",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10576585/",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10576585/fullTextXML",
+        "https://www.openveterinaryjournal.com/fulltext/100-1663012388.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Materials and methods: Study population; CT; anatomical postmortem study",
+        "Results: Lungs–Urinary bladder",
+        "Discussion; Tables 1–3; Figs 1–6"
+      ],
+      "prior_limitations": [
+        "種比較は性比・体格が交絡する",
+        "無症候病変を完全除外できない",
+        "2020超音波研究と同じ集団で独立反復ではない",
+        "心室・心房をCTで分けられなかったことは構造欠如を意味しない",
+        "脾臓・膵臓・副腎の先行死後解剖結果はS-B02-069の本文で未確認。2023年の解剖2個体に帰属させない",
+        "F. pardalis膀胱4/13の原文26.7%、総排泄腔2/13の原文13.3%は、それぞれ分数から計算した30.77%、15.38%と不一致。numeric-audit.jsonに原値と計算値を分離保存し、母集団の正常率に使わない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-009",
+      "title": "Morphological changes and two Nodal paralogs drive left-right asymmetry in the squamate veiled chameleon (C. calyptratus)",
+      "doi": "10.3389/fcell.2023.1132166",
+      "urls": [
+        "https://www.frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2023.1132166/full",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10126504/fullTextXML"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Results: Left-right patterning features in veiled chameleons; Fig.1",
+        "Methods: Animal husbandry; Embryo collection and fixation; Histological stains"
+      ],
+      "prior_limitations": [
+        "図示個体の憩室本数を種固定値にしない",
+        "憩室がカメレオン固有という本文一般化はHill2026の比較に照らし不採用",
+        "血流の完全分離や成体循環機能をこの形態図から断定しない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-010",
+      "title": "Lung-anatomy: aid in Chameleon-taxonomy",
+      "doi": null,
+      "urls": [
+        "https://repository.naturalis.nl/pub/504814",
+        "https://repository.naturalis.nl/pub/504814/BEAU1973020269001.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "一部",
+      "prior_recorded_locations": [
+        "pp.155–163（導入・方法・前半の種別記載）"
+      ],
+      "prior_limitations": [
+        "17種を現Chamaeleo属17種としない",
+        "系統・地理起源の古い推論はB00/B01の現行枠組みに置換せず除外",
+        "全頁読了とはしない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-011",
+      "title": "Comparative lung-morphology in the genus Chamaeleo Laurenti, 1768 (Sauria: Chamaeleonidae) with a discussion of taxonomic and zoogeographic implications",
+      "doi": null,
+      "urls": [
+        "https://repository.naturalis.nl/pub/505191",
+        "https://repository.naturalis.nl/pub/505191/BEAU1977025327001.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "一部",
+      "prior_recorded_locations": [
+        "pp.167–179の方法・標本・種別記載（部分読了）",
+        "p.168 方法・喉の袋；p.169 C. calyptratus；p.173 C. affinis；p.174 C. pumilus；p.178 C. fallax/C. guibei"
+      ],
+      "prior_limitations": [
+        "46旧種を現在の種数と同一視しない",
+        "旧pumilusのGreat Namaqualand標本は現B. pumilumへ自動対応不可",
+        "古い系統樹・起源推論は採用しない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-012",
+      "title": "Biophysical processes of morphogenesis in lizard lungs",
+      "doi": "10.1002/dvdy.70097",
+      "urls": [
+        "https://anatomypubs.onlinelibrary.wiley.com/doi/10.1002/dvdy.70097",
+        "https://doi.org/10.1101/2025.09.01.673487"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "§2 Results; Figs 2–6",
+        "§3 Discussion",
+        "§4.1–4.5",
+        "Table S1補足は取得試行中"
+      ],
+      "prior_limitations": [
+        "機構の一部は形態・標識＋モデルからの推定",
+        "成体憩室の機能は未解明",
+        "初出2025年プレプリントと最終論文を別実験として数えない",
+        "特定孵卵日数と形態段階を同一視しない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-013",
+      "title": "Skin pattern structure and function of juvenile ages of Chameleo chameleon",
+      "doi": "10.1016/j.ejbas.2017.01.002",
+      "urls": [
+        "https://www.tandfonline.com/doi/pdf/10.1016/j.ejbas.2017.01.002",
+        "https://www.tandfonline.com/doi/full/10.1016/j.ejbas.2017.01.002",
+        "https://www.sciencedirect.com/science/article/pii/S2314808X16301440"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.22–24 Methods; Table 1",
+        "pp.24–28 Results; Figs 2–6; Table 2",
+        "pp.28–29 Discussion"
+      ],
+      "prior_limitations": [
+        "G1–G3は実日齢ではない",
+        "Table 1はmm表記と体長数値に疑義。単位を推測して換算しない",
+        "Schwann細胞・oligodendrocyteをneuronと呼ぶ同定・記述に問題が残る",
+        "感覚種、免疫能、色変化機能は本研究の直接試験でない",
+        "脱皮の時間系列は測定していない",
+        "Table 1のSVL+TLとTBLの平均差はG1 +0.65、G2 +0.04、G3 +0.91（原表単位mm）。同じ定義・対象なら加算不一致だが測定起終点・原データ未確認のため誤りの所在は決めない。numeric-audit.json参照"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-014",
+      "title": "Gross and Histomorphology of the Skin of the Indian Chameleon (Chamaeleo zeylanicus)",
+      "doi": null,
+      "urls": [
+        "https://epubs.icar.org.in/index.php/IJVA/article/view/59528",
+        "https://epubs.icar.org.in/index.php/IJVA/article/download/59528/24557/148939"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "要旨のみ",
+      "prior_recorded_locations": [
+        "出版社要旨と書誌；本文未取得"
+      ],
+      "prior_limitations": [
+        "原著本文・個体数・採材部位・年齢未確認のため種全体の結論にしない",
+        "二種類の色素細胞しか見ないことを当該種の全色素細胞の欠如証拠にしない",
+        "S-B02-013の重なり合う鱗との相違は部位・標本・用語差を検証する必要"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-015",
+      "title": "Features of topography and macroscopic structure of the digestive organs of the Yemeni chameleon (Chamaeleo calyptratus)",
+      "doi": "10.31548/veterinary2.2024.138",
+      "urls": [
+        "https://veterinaryscience.com.ua/en/journals/tom-15-2-2024/osoblivosti-topografiyi-i-makroskopichnoyi-budovi-organiv-travlennya-yemenskogo-khameleonu-chamaeleo-calyptratus",
+        "https://veterinaryscience.com.ua/uk/article/download/osoblivosti-topografiyi-i-makroskopichnoyi-budovi-organiv-travlennya-yemenskogo-khameleonu-chamaeleo-calyptratus"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "一部",
+      "prior_recorded_locations": [
+        "pp.138–145、特にpp.140–141 Methodsとpp.142–145の臓器記載"
+      ],
+      "prior_limitations": [
+        "健康個体の標準値集団ではない",
+        "同じ腸部位をjejunum/caecumと呼ぶ記述不整合がある",
+        "胃の左右はS-B02-009と記述が異なり図・部位定義を要照合",
+        "読了した箇所以外の数値は採用しない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-020",
+      "title": "A description of dental microanatomy and implantation geometry in Chamaeleonidae",
+      "doi": "10.1111/joa.70194",
+      "urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/joa.70194"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "§2; Table 1",
+        "§3.1–3.3.2; Figs 2–7",
+        "§4.2–4.4; Fig.8"
+      ],
+      "prior_limitations": [
+        "同定未確定2標本を任意の種T IDへ割り当てない",
+        "T. johnstoni再検切片では石灰化歯根膜を確認できず、全4標本で同じ組織を実証したわけではない",
+        "plicidentine様構造の形成過程・強化機能は仮説",
+        "本文の左右歯骨有無と成熟度表現に不整合がある",
+        "脳頭蓋癒合が最大成体サイズに先行し得るという§2の留保を保持する"
+      ],
+      "this_pass_access_ids": [
+        "A10"
+      ],
+      "this_pass_summary": "今回の原資料確認あり（列挙した箇所のみ）",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-021",
+      "title": "Hand/foot splitting and the ‘re-evolution’ of mesopodial skeletal elements during the evolution and radiation of chameleons",
+      "doi": "10.1186/s12862-015-0464-4",
+      "urls": [
+        "https://link.springer.com/article/10.1186/s12862-015-0464-4",
+        "https://bmcevolbiol.biomedcentral.com/track/pdf/10.1186/s12862-015-0464-4",
+        "https://static-content.springer.com/esm/art%3A10.1186%2Fs12862-015-0464-4/MediaObjects/12862_2015_464_MOESM7_ESM.docx"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "本文pp.5–9 Methods/Results、Figs 1,8–10、骨格比較節、補足7全文"
+      ],
+      "prior_limitations": [
+        "握力実験ではない。比較図の11標本を全研究標本数としない。8属という本文表現に外部Palleon資料を含む範囲は図別に追う必要がある。",
+        "過去の骨数減少を単純な骨の消失とみなさず、軟骨・融合を区別。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-022",
+      "title": "Comparative musculoskeletal anatomy of chameleon limbs, with implications for the evolution of arboreal locomotion in lizards and for teratology",
+      "doi": "10.1002/jmor.20708",
+      "urls": [
+        "https://www.ruidiogolab.org/articles/comparative-musculoskeletal-anatomy-of-chameleon-limbs,-with-implications-for-the-evolution-of-arboreal-locomotion-in-lizards-and-for-teratology",
+        "https://www.ruidiogolab.org/_files/ugd/558ef3_c87e3467d589495aa554699eec4823d9.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "著者版pp.2–5 Table1/Methods、pp.14–18手足の筋・Discussion、Tables2–3、Figs2,4"
+      ],
+      "prior_limitations": [
+        "筋活動・個別筋力は測定していない。C.calyptratusの第4–5中手骨間筋欠如とT.melleriでの存在など種差がある。",
+        "導入のadultという包括表現より標本表の亜成体指定を優先。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-023",
+      "title": "Experimental evidence for friction-enhancing integumentary modifications of chameleons and associated functional and evolutionary implications",
+      "doi": "10.1098/rspb.2013.2334",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3866397"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "§2(a–c)、§3(a–c)、Fig2b、Fig4、Discussion冒頭"
+      ],
+      "prior_limitations": [
+        "尾の摩擦力は未測定。脱皮段階間の摩擦比較でもない。7鱗というMethodsと検定自由度7の整合は未解決。",
+        "個体2と複数接触反復を混同しない。接着力の証明ではない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-024",
+      "title": "Subdigital setae of chameleon feet: Friction-enhancing microstructures for a wide range of substrate roughness",
+      "doi": "10.1038/srep05481",
+      "urls": [
+        "https://www.nature.com/articles/srep05481",
+        "https://www.nature.com/articles/srep05481.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4073164/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Methods、Tables1–2、Figs4–6、Discussion",
+        "Methods pp.7–8：脱皮後の実施時期、摩擦測定の温湿度。改訂時にPDFページを画像化して目視。"
+      ],
+      "prior_limitations": [
+        "粒子径1 µmと面の粗さRq0.47±0.06 µmは別値。死体数の図と方法差は未解決。",
+        "爪を除去した操作ではないため爪の寄与の定量分離はできない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-025",
+      "title": "Slow but tenacious: an analysis of running and gripping performance in chameleons",
+      "doi": "10.1242/jeb.078618",
+      "urls": [
+        "https://doi.org/10.1242/jeb.078618",
+        "https://www.academia.edu/2556598/Slow_but_tenacious_an_analysis_of_running_and_gripping_performance_in_chameleons"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.1026–1030、Methods、Results、Figs2–4、Discussion"
+      ],
+      "prior_limitations": [
+        "4種、属内2種ずつ。生息地分類と温度の選び方に依存。C.dilepisをより地上性とする他資料もあり著者が留保。",
+        "尾の巻き数未計測。指だけの筋力ではない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-026",
+      "title": "Linking microhabitat structure, morphology and locomotor performance traits in a recent radiation of dwarf chameleons (Bradypodion)",
+      "doi": "10.1111/1365-2435.12210",
+      "urls": [
+        "https://www.academia.edu/4956211/Linking_microhabitat_structure_morphology_and_locomotor_performance_traits_in_a_recent_radiation_of_dwarf_chameleons_Bradypodion_",
+        "https://doi.org/10.1111/1365-2435.12210"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "著者版pp.3–7（誌面pp.704–708相当）Methods、Results、Tables1–3、Fig3"
+      ],
+      "prior_limitations": [
+        "後足性能を推測する記述はあるが測っていない。尾全般の閉鎖生息地優位としない。",
+        "既報の形態／咬合研究と個体群・資料が重なり独立反復とは限らない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-027",
+      "title": "Branching out: perch diameter and orientation affect pull strength in chameleons (genus: Bradypodion)",
+      "doi": "10.1093/biolinnean/blae003",
+      "urls": [
+        "https://academic.oup.com/biolinnean/article/143/3/blae003/7613321",
+        "https://academic.oup.com/biolinnean/article-abstract/143/3/blae003/7613321",
+        "https://opus.sanbi.org/items/f08e9b41-c6bf-43dc-a003-e54a7bd21dbf/full"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "一部",
+      "prior_recorded_locations": [
+        "Abstract；Methods animals/morphology/pull strength取得部分；Results Tables1,2,7；Discussion取得部分"
+      ],
+      "prior_limitations": [
+        "出版社本文への再アクセスが不安定で、取得できたMethods前半・Results/Table1,2,7・要旨の範囲。PDF全文通読と記載しない。",
+        "orientationを実際の枝の鉛直設置と読み替えない。引く方向と枝角度の野外観測を別々に扱う。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-028",
+      "title": "Is variation in tail vertebral morphology linked to habitat use in chameleons?",
+      "doi": "10.1002/jmor.21093",
+      "urls": [
+        "https://www.academia.edu/107781066/Is_variation_in_tail_vertebral_morphology_linked_to_habitat_use_in_chameleons",
+        "https://biblio.ugent.be/publication/8641332"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "著者版pp.3–9 Methods/Results/Discussion、Table1、Figs3–6。補足S1/S2自体の全表は未取得"
+      ],
+      "prior_limitations": [
+        "各種1個体で種内分散を評価できない。生活区分は文献による分類で同標本の行動計測ではない。",
+        "尾椎数平均26対56.8はこの標本集合の群平均。形態上のprehenisile/nonprehensile区分を全種の実測性能に変換しない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-029",
+      "title": "Regional Patterning in Tail Vertebral Form and Function in Chameleons (Chamaeleo calyptratus)",
+      "doi": "10.1093/icb/icab125",
+      "urls": [
+        "https://www.academia.edu/129969150/Regional_Patterning_in_Tail_Vertebral_Form_and_Function_in_Chameleons_Chamaeleo_calyptratus_",
+        "https://www.academia.edu/112764617/Regional_Patterning_in_Tail_Vertebral_Form_and_Function_in_Chameleons_Chamaeleo_calyptratus_",
+        "https://doi.org/10.1093/icb/icab125"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "査読受理後著者稿の版注記、Abstract、Methods、Results（筋付着・効率）、Discussion、主図1–2の説明。正式版pp.455–463の本文・図番号は未照合。",
+        "出版社の正式版公開Synopsis・巻号頁・公開日。正式要旨の最低効率組合せは著者稿要旨と同じ。"
+      ],
+      "prior_limitations": [
+        "生体の尾全体の発揮力予測を目的とせず、実測の活性化データもない。",
+        "査読受理後著者稿で、ilio-caudalis背側部の最も非効率な組合せはAbstract（基部骨＋先端筋）とResults/Discussion（先端骨＋基部筋）で逆。正式版公開Synopsisも著者稿Abstractと同じだが、正式版本文は未照合。固有組合せの優劣は保留。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-030",
+      "title": "Do substrate roughness and gap distance impact gap-bridging strategies in arboreal chameleons?",
+      "doi": "10.26496/bjz.2021.83",
+      "urls": [
+        "https://backoffice.biblio.ugent.be/download/8694312/8694313",
+        "https://doi.org/10.26496/bjz.2021.83"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.33–40 Methods/Results/Discussion、Figs2–6、pp.43–45 Supplementary Tables1–2。p44はPDF画像でも確認"
+      ],
+      "prior_limitations": [
+        "成功した試行だけを集計し、成功率や絶対限界を出せない。肩–腰長をSVLと呼ばない。",
+        "本文の雌の到達距離とS2の雌9 mm紙やすり1.75倍3回が不一致。S2雄25 mm紙やすり1倍の8/5回と80/20%も不一致。本文男性1倍13 mmは130 mmとの整合確認待ち。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-031",
+      "title": "Patterns of morphological variation and correlates of habitat use in Chameleons",
+      "doi": "10.1111/j.1095-8312.2002.tb01717.x",
+      "urls": [
+        "https://bpb-us-e2.wpmucdn.com/sites.wustl.edu/dist/6/1127/files/2018/12/Patterns-of-morphological-variation-and-correlates-of-habitat-use-in-chameleons.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.92–97 Methods/Results、尾長分析、Appendixの位置確認"
+      ],
+      "prior_limitations": [
+        "完全な系統比較ではない。短尾系統の含め方に結論が依存する。",
+        "旧学名を現在241種へ一括変換しない。力・支持行動は測定していない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-032",
+      "title": "Tail growth in Chamaeleo dilepis (Sauria: Chamaeleonidae): functional implications of segmental patterns",
+      "doi": "10.1017/S095283690300428X",
+      "urls": [
+        "https://wordpress.clarku.edu/pbergmann/wp-content/uploads/sites/885/2024/10/Bergmann-et-al-2003.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.417–423 Methods/Results、Table1、Figs2–5"
+      ],
+      "prior_limitations": [
+        "異なる個体を並べた成長比較で、同じ個体の経時測定ではない。",
+        "全椎に対する相対成長とSVLに対する相対成長を混同しない。支持・巻きつき力の直接測定なし。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-033",
+      "title": "On caudal prehensility and phylogenetic constraint in lizards: The influence of ancestral anatomy on function in Corucia and Furcifer",
+      "doi": "10.1002/(SICI)1097-4687(199902)239:2<143::AID-JMOR3>3.0.CO;2-O",
+      "urls": [
+        "https://onlinelibrary.wiley.com/doi/abs/10.1002/%28SICI%291097-4687%28199902%29239%3A2%3C143%3A%3AAID-JMOR3%3E3.0.CO%3B2-O",
+        "https://pubmed.ncbi.nlm.nih.gov/29847883/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "要旨のみ",
+      "prior_recorded_locations": [
+        "出版社AbstractとReferences、書誌"
+      ],
+      "prior_limitations": [
+        "全文の標本・図・神経記載は未確認。先行系統の自切との関係は著者の進化解釈であり、現生全種の自切実験ではない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-034",
+      "title": "Assisted walking in Malagasy dwarf chamaeleons",
+      "doi": "10.1098/rsbl.2010.0322",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3001364"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Methods、Results/Discussion、Table1、Figs1–2、誌面pp.740–743"
+      ],
+      "prior_limitations": [
+        "支持範囲の計算は地面反力や推進力の測定ではない。最細基質は材質も変わる。",
+        "約207.3%という原文を『207.3%増加』へ変更しない。Brookesia全種へ広げない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-035",
+      "title": "Functional consequences of morphological differentiation between populations of the Cape Dwarf Chameleon (Bradypodion pumilum)",
+      "doi": "10.1111/j.1095-8312.2011.01764.x",
+      "urls": [
+        "https://www.academia.edu/17484114/Functional_consequences_of_morphological_differentiation_between_populations_of_the_Cape_Dwarf_Chameleon_Bradypodion_pumilum_",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1095-8312.2011.01764.x"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.694–699 Methods/Results/Discussion、Table1、Figs2–5"
+      ],
+      "prior_limitations": [
+        "夜間枝径を日中の全行動に拡張できない。形と生息地・性能の相関であり適応度を直接測定していない。",
+        "手と尾の各検定で個体数が異なる。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-036",
+      "title": "Got It Clipped? The Effect of Tail Clipping on Tail Gripping Performance in Chameleons",
+      "doi": "10.1670/10-301",
+      "urls": [
+        "https://opus.sanbi.org/sanbiserver/api/core/bitstreams/3f01433b-402b-469e-a8b2-ed8e90cd740b/content"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.91–93 Materials and Methods/Results/Discussion"
+      ],
+      "prior_limitations": [
+        "短期の小標本で有意差を検出しなかった結果。無影響の証明ではない。",
+        "全尾損傷、短尾種、生存・繁殖、再生の有無を検証していない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-037",
+      "title": "Studies on the anatomy of the tail in Sauria and Rhynchocephalia. II. Chameleon zeylanicus Laurenti",
+      "doi": "10.1007/BF03049956",
+      "urls": [
+        "https://link.springer.com/article/10.1007/BF03049956"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "要旨のみ",
+      "prior_recorded_locations": [
+        "出版社Summary・著者情報・About this article・References"
+      ],
+      "prior_limitations": [
+        "全文未取得のため神経走行・標本数を断定しない。",
+        "1947年9月9日は原稿受領日（Received）、出版は1948年11月。後続資料の1947表記は受領日の年と一致するが、その由来は断定しない。"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-040",
+      "title": "Morphology, ornaments and performance in two chameleon ecomorphs: is the casque bigger than the bite?",
+      "doi": "10.1016/j.zool.2008.09.005",
+      "urls": [
+        "https://doi.org/10.1016/j.zool.2008.09.005",
+        "https://www.academia.edu/9286325/Morphology_ornaments_and_performance_in_two_chameleon_ecomorphs_is_the_casque_bigger_than_the_bite"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Methods: sampling, morphology, bite performance; Results; Discussion; Tables 1–4"
+      ],
+      "prior_limitations": [
+        "争い・交尾・生存率は直接測定していない",
+        "環境型、性、体サイズで比較範囲を限定する"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-042",
+      "title": "Multiple signals in chameleon contests: designing and analysing animal contests as a tournament",
+      "doi": "10.1016/j.anbehav.2005.07.028",
+      "urls": [
+        "https://devistuartfox.com/wp-content/uploads/2013/06/stuart-fox-et-al-2006-anim-behav_-multiple-signals-in-chameleon-contests.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.1264–1268 Methods/Results; Table 1; contest model"
+      ],
+      "prior_limitations": [
+        "関連からカスクの単独因果作用や選択の起源は決定できない",
+        "当てはまり87/107を外部検証精度と呼ばない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-043",
+      "title": "Sexual selection on body size and secondary sexual characters in 2 closely related, sympatric chameleons in Madagascar",
+      "doi": "10.1093/beheco/arp100",
+      "urls": [
+        "https://doi.org/10.1093/beheco/arp100",
+        "https://www.academia.edu/24633330/Sexual_selection_on_body_size_and_secondary_sexual_characters_in_2_closely_related_sympatric_chameleons_in_Madagascar"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.1080–1085: Methods, arena trials, models and discussion"
+      ],
+      "prior_limitations": [
+        "F. verrucosusの雄間試行は7と少数",
+        "相関モデル、雌の受容色で条件付けされた交尾解析",
+        "背部コーン数は全ての鱗の個数でも年齢の実測でもない",
+        "2種比較であっても、鼻突起の変数はF. labordiのみに対応する"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-044",
+      "title": "Little if any role of male gonadal androgens in ontogeny of sexual dimorphism in body size and cranial casque in chameleons",
+      "doi": "10.1038/s41598-020-59501-6",
+      "urls": [
+        "https://www.nature.com/articles/s41598-020-59501-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7021717/fullTextXML"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Methods; Results; Fig.1–3; Table1; Supplementary references where described in main text"
+      ],
+      "prior_limitations": [
+        "胚期・処置前・他ホルモンの関与を除外しない",
+        "小さい効果や家系・飼育条件の一般化は不可"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-045",
+      "title": "The functional basis for variable antipredatory behavioral strategies in the chameleon Chamaeleo calyptratus",
+      "doi": "10.1242/jeb.242955",
+      "urls": [
+        "https://journals.biologists.com/jeb/article/225/10/jeb242955/275459/The-functional-basis-for-variable-antipredatory",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9167576/fullTextXML"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Methods: animals, behavioural trials, performance, morphometrics; Results"
+      ],
+      "prior_limitations": [
+        "模擬捕食者への行動であり実際の生残を測った試験ではない",
+        "全サイズで測定精度が同じではない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-046",
+      "title": "Macroevolution of sexually selected weapons: weapon evolution in chameleons",
+      "doi": "10.1093/evolut/qpad138",
+      "urls": [
+        "https://academic.oup.com/evolut/article/77/10/2277/7229978",
+        "https://wienslab.com/Publications_files/van%20Kleeck-Hann_%26_Wiens%20Evolution_2023.pdf"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Methods; Table1 and footnotes; Results; Discussion/limitations"
+      ],
+      "prior_limitations": [
+        "固定版241種の全数解析ではない",
+        "現機能と形質成立時の選択圧は別問題",
+        "旧種概念・最大値・符号化・進化モデルに依存"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-047",
+      "title": "Extreme miniaturization of a new amniote vertebrate and insights into the evolution of genital size in chameleons",
+      "doi": "10.1038/s41598-020-80955-1",
+      "urls": [
+        "https://www.nature.com/articles/s41598-020-80955-1",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7844282/fullTextXML"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Methods: fieldwork/morphology; B. nana description; Table1; Fig.2"
+      ],
+      "prior_limitations": [
+        "種平均ではなく各1模式標本。生体から保存後への補正係数は示されない",
+        "97雄・52種の比較は別の生殖器解析でB. nanaの標本数ではない",
+        "尾比の正式訂正は今回確認できず"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-048",
+      "title": "Rising from the ashes: resurrection of the Malagasy chameleons Furcifer monoceras and F. voeltzkowi (Squamata: Chamaeleonidae), based on micro-CT scans and external morphology",
+      "doi": "10.11646/zootaxa.4483.3.7",
+      "urls": [
+        "https://www.mapress.com/zt/article/view/zootaxa.4483.3.7",
+        "https://www.researchgate.net/publication/327846286_Rising_from_the_ashes_Resurrection_of_the_Malagasy_chameleons_Furcifer_monoceras_and_F_Voeltzkowi_Squamata_Chamaeleonidae_based_on_micro-CT_scans_and_external_morphology"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.551–555 Methods, Table1, Figs1–5; osteology",
+        "改訂再確認：Methods p.551の13標本の段階内訳、Results p.559の亜成体の形態計測比較除外"
+      ],
+      "prior_limitations": [
+        "F. monocerasは成体雄1標本。雌形態はこの比較では不明",
+        "F. “voeltzkowi” ZSM25/1921は現行種へ確定割当てしない",
+        "CT対象9と結果の特定比較6、代表図4を混同しない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-049",
+      "title": "Towards a revision of the Malagasy chameleons of the Calumma gallus complex: Redefinition of Calumma nasutum based on a museomics approach and descriptions of two new species",
+      "doi": "10.5281/zenodo.17482578",
+      "urls": [
+        "https://www.mvences.de/p/p1/Vences_A578.pdf",
+        "https://doi.org/10.5281/zenodo.17482578"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.442–443 diagnosis; Table1; pp.449–457 species treatments; pp.461–462 discussion"
+      ],
+      "prior_limitations": [
+        "この論文自身に鼻突起除去や配偶選択の操作実験はない",
+        "Parcher1974の旧nasutumはhofreiteriの可能性と記すが確定ではない",
+        "柔らかさを全Furcifer・全Calummaへ一般化しない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-050",
+      "title": "Integrative taxonomy of the Central African forest chameleon, Kinyongia adolfifriderici (Sauria: Chamaeleonidae), reveals underestimated species diversity in the Albertine Rift",
+      "doi": "10.1093/zoolinnean/zlx005",
+      "urls": [
+        "https://doi.org/10.1093/zoolinnean/zlx005",
+        "https://www.researchgate.net/publication/317068367_Integrative_taxonomy_of_the_Central_African_forest_chameleon_Kinyongia_adolfifriderici_Sauria_Chamaeleonidae_reveals_underestimated_species_diversity_in_the_Albertine_Rift"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "一部",
+      "prior_recorded_locations": [
+        "pp.406–407 Morphological analyses、measurement definitions、分類概念"
+      ],
+      "prior_limitations": [
+        "旧adolfifriderici全標本をT0137へ付けない",
+        "本担当では各標本の新種への割当てを全件検証していない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-051",
+      "title": "A new dwarf forest chameleon (Sauria: Rhampholeon Günther 1874) from Malawi, central Africa",
+      "doi": "10.1080/03946975.1992.10539176",
+      "urls": [
+        "https://www.tandfonline.com/doi/pdf/10.1080/03946975.1992.10539176"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "書誌のみ",
+      "prior_recorded_locations": [
+        "書誌・検索表示のみ。保存前測定の表は未閲覧"
+      ],
+      "prior_limitations": [
+        "本文表は取得できず、収縮量や補正式の根拠にしない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-054",
+      "title": "Universality of indeterminate growth in lizards rejected: the micro-CT reveals contrasting timing of growth cartilage persistence in iguanas, agamas, and chameleons",
+      "doi": "10.1038/s41598-019-54573-5",
+      "urls": [
+        "https://www.nature.com/articles/s41598-019-54573-5",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6908584/fullTextXML"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Methods: Data collection/micro-CT; Results; Table1 Chamaeleonidae46行; Discussion"
+      ],
+      "prior_limitations": [
+        "軟骨の存在は伸長能力の指標で、実際の成長速度を縦断測定していない",
+        "本文全体150と群数合計151、C. parsoniiの分解状態/性の記載は確認待ち。40+と2±をpresentに含める二値化はMethodsで確認でき、科内42と整合",
+        "F. oustaletiの軟骨欠失例には代謝性骨疾患の記載がある。2例のC. calyptratusはその所見なし",
+        "最大サイズの資料値は年齢の代用品ではない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-055",
+      "title": "First evidence of yearly allochrony in a terrestrial vertebrate: A case study of an annual chameleon",
+      "doi": "10.1002/ecy.70144",
+      "urls": [
+        "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.70144"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Methods: field study, estimating age; Results; Table1"
+      ],
+      "prior_limitations": [
+        "個体数と観察数は異なる",
+        "交差検証の損失を年齢の誤差日数と読み替えない",
+        "亜種musae・当地の季節性から他種の年齢を推定できない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-056",
+      "title": "Highly variable lifespan in an annual reptile, Labord’s chameleon (Furcifer labordi)",
+      "doi": "10.1038/s41598-017-11701-3",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5595997/",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5595997/fullTextXML"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Results: capture-mark-recapture; Methods; Discussion; Fig1"
+      ],
+      "prior_limitations": [
+        "地域差の原因を雨量・遺伝・食物の単一要因に確定する比較実験ではない",
+        "寿命・成熟はB07/B08へ引き渡す"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-058",
+      "title": "Widespread bone-based fluorescence in chameleons",
+      "doi": "10.1038/s41598-017-19070-7",
+      "urls": [
+        "https://www.nature.com/articles/s41598-017-19070-7",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5768862/fullTextXML"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Results: bone and skin; Methods: specimens, micro-CT, histology; Figs1–3"
+      ],
+      "prior_limitations": [
+        "全ての鱗・全ての背部突起が骨性という意味ではない",
+        "2018年Calumma旧種概念は最新種概念へ一括変換不可",
+        "性差解析や組織解析の各分母を区別する",
+        "組織標本ZSM503/2014を成体とする直接記載は未確認。成体126の別集計から推定しない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-059",
+      "title": "Elevated testosterone is required for male sexual behaviour and dynamic colour change in veiled chameleons",
+      "doi": "10.1159/000548930",
+      "urls": [
+        "https://karger.com/sxd/article/doi/10.1159/000548930/937682/Elevated-testosterone-is-required-for-male-sexual"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "要旨のみ",
+      "prior_recorded_locations": [
+        "出版社abstract。PDF本文は403"
+      ],
+      "prior_limitations": [
+        "要旨のみ。2020年個体群との重複は未確認、独立再現試験として数えない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-061",
+      "title": "Do dwarf chameleons (Bradypodion) show developmental plasticity?",
+      "doi": "10.1080/15627020.2009.11407438",
+      "urls": [
+        "https://nisc.com/products/abstracts/21194/do-dwarf-chameleons-embradypodionem-show-developmental-plasticity",
+        "https://www.researchgate.net/publication/232685260_Do_Dwarf_Chameleons_Bradypodion_Show_Developmental_Plasticity",
+        "https://doi.org/10.3377/004.044.0105"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "pp.47–50 Methods, Results, Discussion; Table1"
+      ],
+      "prior_limitations": [
+        "温度と足場を同時に変えたため各要因を分離できない",
+        "母体効果・生前環境、全環境範囲を除外できない",
+        "ResearchGate書誌と出版社でDOIが異なるため両方を同一研究のリンクとして保存",
+        "個体数48は独立な飼育容器48の反復ではない。同居集団について独立容器の反復数を本文から確定できない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-062",
+      "title": "A new twist in the evolution of chameleons uncovers an extremely specialized optic nerve morphology",
+      "doi": "10.1038/s41598-025-20357-3",
+      "urls": [
+        "https://www.nature.com/articles/s41598-025-20357-3",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12603110/fullTextXML",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12603110/supplementaryFiles"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Results",
+        "Materials and methods: MicroCT / Dissection / Morphometrics",
+        "Discussion",
+        "Supplementary Information Table S1（DOCX表を直接抽出）",
+        "Change history"
+      ],
+      "prior_limitations": [
+        "曲がった経路の機能を直接力学試験していない",
+        "1個体／種を種内範囲・科の全種へ広げない",
+        "補足表の比の不整合はdata/optic-data-audit.jsonで保持",
+        "epipterygoid喪失を前提にした説明はLeavey et al.の存在報告と要比較"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-063",
+      "title": "Correction: A new twist in the evolution of chameleons uncovers an extremely specialized optic nerve morphology",
+      "doi": "10.1038/s41598-026-37237-z",
+      "urls": [
+        "https://www.nature.com/articles/s41598-026-37237-z",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12848111/fullTextXML"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "訂正本文（2026-01-27）"
+      ],
+      "prior_limitations": [
+        "画像そのものの視覚的照合は未実施",
+        "独立した追試・結果の訂正・撤回として数えない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-064",
+      "title": "Distribution of GFAP in Squamata: Extended Immunonegative Areas, Astrocytes, High Diversity, and Their Bearing on Evolution",
+      "doi": "10.3389/fnana.2020.00049",
+      "urls": [
+        "https://www.frontiersin.org/journals/neuroanatomy/articles/10.3389/fnana.2020.00049/full",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7457009/fullTextXML"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Materials and Methods",
+        "Table 1",
+        "Results: Medulla and Spinal Cord",
+        "Fig.13f,m",
+        "Discussion: Immunonegative Areas"
+      ],
+      "prior_limitations": [
+        "標識されない領域に支持細胞が存在しないとは言えない",
+        "知能・全神経経路・他種の状態は測定していない",
+        "全体の3個体と、脊髄部位別の観察個体数を同一視しない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-065",
+      "title": "Filling in the phylogenetic gaps: Induction, migration, and differentiation of neural crest cells in a squamate reptile, the veiled chameleon (Chamaeleo calyptratus)",
+      "doi": "10.1002/dvdy.38",
+      "urls": [
+        "https://anatomypubs.onlinelibrary.wiley.com/doi/full/10.1002/dvdy.38"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "全文の該当箇所",
+      "prior_recorded_locations": [
+        "Results 2.1–2.2, 2.4–2.6",
+        "Figs.1,5,6と図注",
+        "Conclusions",
+        "Experimental Procedures 5.1–5.3"
+      ],
+      "prior_limitations": [
+        "HNK1は神経冠候補細胞に特異的な永久標識ではない",
+        "個々の細胞の後裔を追う系譜追跡とは区別",
+        "日数のみを温度・種の異なる胚へ当てはめない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-066",
+      "title": "A Quantitative Ultrastructural Study of the Optic Nerve of the Chameleon",
+      "doi": "10.1159/000047261",
+      "urls": [
+        "https://doi.org/10.1159/000047261",
+        "https://www.academia.edu/88069140/A_Quantitative_Ultrastructural_Study_of_the_Optic_Nerve_of_the_Chameleon"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "一部",
+      "prior_recorded_locations": [
+        "著者公開リプリントのpp.49–58（本文・方法・Tables 1–2の抽出テキスト）",
+        "図の画像と単位の組版は未照合"
+      ],
+      "prior_limitations": [
+        "数値の画像検証が未了。抽出テキストに単位・総数の不整合候補があるため線維総数や百分率は保留",
+        "固定による収縮を補正していない",
+        "現行C. chamaeleon T0104との関係は原綴・地域からの候補であり、標本の再同定は未了"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-067",
+      "title": "Scanning electron microscopy of changes in epidermal structure occurring during the shedding cycle in squamate reptiles",
+      "doi": "10.1002/jmor.1051970108",
+      "urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1002/jmor.1051970108",
+        "https://pubmed.ncbi.nlm.nih.gov/29890790/"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "要旨のみ",
+      "prior_recorded_locations": [
+        "出版社要旨・書誌・参考文献。方法・結果本文は未入手"
+      ],
+      "prior_limitations": [
+        "特定カメレオン種の周期・日数・個体数は読めていない",
+        "直接証拠はKhannoon et al. 2014等と分ける"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-068",
+      "title": "An exceptionally preserved armored dinosaur reveals the morphology and allometry of osteoderms and their horny epidermal coverings",
+      "doi": "10.7717/peerj.4066",
+      "urls": [
+        "https://peerj.com/articles/4066/",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5712211/fullTextXML",
+        "https://dfzljdn9uc3pi.cloudfront.net/2017/4066/1/fig-15-full.png"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "一部",
+      "prior_recorded_locations": [
+        "Discussionの現生角の比較、PDF換算pp.28–31に対応する原著XML",
+        "Fig.14/15図注、両図の出版社配信原PNG画像を直接目視",
+        "補足Table S3の存在・ファイル名は確認、表本体は未読"
+      ],
+      "prior_limitations": [
+        "恐竜を主対象とする論文の比較資料で、カメレオンの発生・性差・機械強度の実験ではない",
+        "n=1標本と複数の角・部位・点を分ける",
+        "本文は両成分の寄与をほぼ等しいと要約するがFig.15は角部位で比が異なる。Table S3未取得のため一定比・正確な原寸値を採用しない",
+        "本文の回帰R²=.93、傾き1.4は複数の哺乳類と有鱗類をまとめた比較であり、この1標本や種内成長の回帰ではない",
+        "Fig.15Bは組織切片写真ではない。細胞組成・個別の骨の同定・鱗の枚数までは確認できない",
+        "角が骨芯を持つことと、全科の角や鼻突起が同じ構造であることは別",
+        "主要対象の恐竜のMethodsにある器具・精度を、このTrioceros標本の計測条件へ転用しない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    },
+    {
+      "source_id": "S-B02-069",
+      "title": "Ultrasonographic appearance of the coelomic cavity organs in healthy veiled chameleons (Chamaeleo calyptratus) and panther chameleons (Furcifer pardalis)",
+      "doi": "10.1111/vru.12820",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/31794122/",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/vru.12820"
+      ],
+      "navigation_note": "",
+      "source_record_path": "research/batches/B02/sources.json",
+      "prior_recorded_scope": "要旨のみ",
+      "prior_recorded_locations": [
+        "PubMed:書誌、Abstract（本文・解剖方法は未取得）"
+      ],
+      "prior_limitations": [
+        "本文未読。2023年論文が参照する死後解剖の同定を直接検証していない",
+        "2023年CT Methodsは本研究をCT前の超音波検査として参照する。集団を独立追試として合算しない",
+        "2023年論文の性・齢内訳を2020年要旨で確認した値として転記しない"
+      ],
+      "this_pass_access_ids": [],
+      "this_pass_summary": "既存台帳・報告の確認記録を利用。原著の今回読了は主張しない。",
+      "independent_study_count_increment": 0
+    }
+  ],
+  "additional_acquisition_failures": [
+    {
+      "method": "scratch Python urllib取得",
+      "targets": "EBI/figshare外部取得候補",
+      "result": "タイムアウト等で原資料の保存を確認できず。依拠資料として使わない。"
+    },
+    {
+      "method": "Python requests案",
+      "result": "requests未導入のため未実施。原資料のアクセス成功とは数えない。"
+    }
+  ],
+  "new_primary_data_or_specimens": 0,
+  "independent_replications": 0,
+  "source_images_examined_in_this_pass": 0,
+  "third_party_pdf_or_extracted_fulltext_in_repository": false
+}

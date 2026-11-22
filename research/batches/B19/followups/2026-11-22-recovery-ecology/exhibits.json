@@ -1,0 +1,647 @@
+[
+  {
+    "exhibit_id": "R2-CH11-T01",
+    "chapter_id": "CH11",
+    "title": "場所と観察時間をそろえて読む",
+    "question_ids": [
+      "Q11-01",
+      "Q11-02",
+      "Q11-05"
+    ],
+    "claim_ids": [
+      "C-B06-001",
+      "C-B06-003",
+      "C-B06-009",
+      "C-B06-017"
+    ],
+    "source_ids": [
+      "S-B06-001",
+      "S-B06-002",
+      "S-B06-003",
+      "S-B06-011"
+    ],
+    "source_locations": [
+      {
+        "claim_id": "C-B06-001",
+        "source_ids": [
+          "S-B06-001"
+        ],
+        "locations": [
+          "pp.103–105、Figs. 2・5"
+        ]
+      },
+      {
+        "claim_id": "C-B06-003",
+        "source_ids": [
+          "S-B06-002"
+        ],
+        "locations": [
+          "Methods: Habitat data、Perch and morphological data、Discussion第1–2段落"
+        ]
+      },
+      {
+        "claim_id": "C-B06-009",
+        "source_ids": [
+          "S-B06-003"
+        ],
+        "locations": [
+          "pp.94–95 Methods・Results、Table 1"
+        ]
+      },
+      {
+        "claim_id": "C-B06-017",
+        "source_ids": [
+          "S-B06-011"
+        ],
+        "locations": [
+          "Methods 2、Results Table 1・schubotzi行、Discussion p.239/Fig. 3"
+        ]
+      }
+    ],
+    "markdown": "| 例 | 観察した場所・時間 | 読み取れること | この記録だけでは決めないこと |\n|---|---|---|---|\n| VohimanaのCalumma furciferなど | 森林型を分けた野外探索 | 調査で見つかった環境との対応 | 林の外では生きられないという断定 |\n| 南アフリカのBradypodion | 夜の止まり枝と利用可能な枝 | 体格等を考慮した枝利用の比較 | 昼の採食経路や湿度の好み |\n| Brookesia decaryi | 19〜22時に低い草木など | 昼の地表利用と異なる寝場所 | 同じ高さで一日中活動すること |\n| ケニア高地のTrioceros schubotzi | 晴れ始めた日と曇雨天の日 | 気象条件付きの体温の記録 | 全季節に共通する適温 |",
+    "markdown_sha256": "be9a868cc441057d81e7ace72bf140ff761e9fb57f33ba7853b5b8544f9b924a",
+    "included_in_body_character_count": false,
+    "rights": "本プロジェクトが事実関係を再構成した日本語表。原図・原表画像の転載ではない。",
+    "scientifically_accepted": false
+  },
+  {
+    "exhibit_id": "R2-CH11-T02",
+    "chapter_id": "CH11",
+    "title": "一日のどこを調べた記録か",
+    "question_ids": [
+      "Q11-03",
+      "Q11-05"
+    ],
+    "claim_ids": [
+      "C-B06-005",
+      "C-B06-006",
+      "C-B06-009",
+      "C-B06-010"
+    ],
+    "source_ids": [
+      "S-B06-005",
+      "S-B06-003",
+      "S-B06-006"
+    ],
+    "source_locations": [
+      {
+        "claim_id": "C-B06-005",
+        "source_ids": [
+          "S-B06-005"
+        ],
+        "locations": [
+          "採択稿 Results、Fig. 3b"
+        ]
+      },
+      {
+        "claim_id": "C-B06-006",
+        "source_ids": [
+          "S-B06-005"
+        ],
+        "locations": [
+          "Results: Foraging behavior、Fig. 4"
+        ]
+      },
+      {
+        "claim_id": "C-B06-009",
+        "source_ids": [
+          "S-B06-003"
+        ],
+        "locations": [
+          "pp.94–95 Methods・Results、Table 1"
+        ]
+      },
+      {
+        "claim_id": "C-B06-010",
+        "source_ids": [
+          "S-B06-006"
+        ],
+        "locations": [
+          "刊行者要旨"
+        ]
+      }
+    ],
+    "markdown": "| 研究の対象 | 午前 | 午後 | 夜 | 空白として残る部分 |\n|---|---|---|---|---|\n| StellenboschのB. pumilum、昼間追跡 | 直射日光下で静止する時間の個体平均41% | 同11% | 同じ追跡による一晩全体の記録ではない | 個体ごとの24時間の配分 |\n| AmpijoroaのB. decaryi、寝場所調査 | 昼の地表利用を別に記述 | 同左 | 19〜22時に探索し寝場所を測定 | 眠り始め・覚醒時刻、睡眠時間 |\n| B. pumilum、昼夜の枝の比較 | 昼の止まり枝 | 昼の止まり枝 | 夜の止まり枝 | 要旨では枝径に差を検出せず。時間配分は不明 |",
+    "markdown_sha256": "ef90813e5185c06eb560b3759ae6ab9225236f35cc723ae34155306bc07626b1",
+    "included_in_body_character_count": false,
+    "rights": "本プロジェクトが事実関係を再構成した日本語表。原図・原表画像の転載ではない。",
+    "scientifically_accepted": false
+  },
+  {
+    "exhibit_id": "R2-CH12-T01",
+    "chapter_id": "CH12",
+    "title": "食べた証拠によって、数の意味が違う",
+    "question_ids": [
+      "Q12-01",
+      "Q12-02"
+    ],
+    "claim_ids": [
+      "C-B06-006",
+      "C-B06-011",
+      "C-B06-012",
+      "C-B06-014"
+    ],
+    "source_ids": [
+      "S-B06-005",
+      "S-B06-007",
+      "S-B06-008",
+      "S-B06-009"
+    ],
+    "source_locations": [
+      {
+        "claim_id": "C-B06-006",
+        "source_ids": [
+          "S-B06-005"
+        ],
+        "locations": [
+          "Results: Foraging behavior、Fig. 4"
+        ]
+      },
+      {
+        "claim_id": "C-B06-011",
+        "source_ids": [
+          "S-B06-007"
+        ],
+        "locations": [
+          "pp.268–270 Methods/Results、Table 1"
+        ]
+      },
+      {
+        "claim_id": "C-B06-012",
+        "source_ids": [
+          "S-B06-008"
+        ],
+        "locations": [
+          "pp.398–400 Methods/Results、Table 1。Fig. 1の地名を留保"
+        ]
+      },
+      {
+        "claim_id": "C-B06-014",
+        "source_ids": [
+          "S-B06-009"
+        ],
+        "locations": [
+          "p.224 Floral feeding、Fig. 4"
+        ]
+      }
+    ],
+    "markdown": "| 方法と例 | 数えたもの | 主にわかること | 主な限界 |\n|---|---|---|---|\n| B. pumilumの直接観察 | 採食を記録した26個体、110事象 | 攻撃前の行動や動き方 | 観察時間外の食事は含まない |\n| スペインC. chamaeleonの糞 | 34試料、777節足動物項目 | 排出物に残った餌の構成 | 13試料は地面で採集し個体不明。平均値の分母33/34差は保留 |\n| ハワイ島T. jacksoniiの消化管 | 34個体中33に内容物、795項目 | 節足動物のほか貝・トカゲも確認 | 検出された構成を野外の好みとしない |\n| B. damaranumの植物摂食観察 | 一雄の果実2事象、一雌の花1事象 | 植物を食べることがあった | 全個体の必要量や日常の比率ではない |",
+    "markdown_sha256": "f77f4d59e145230db0fd1105825695c7dd3b2804189e87babf072f0b6de9b332",
+    "included_in_body_character_count": false,
+    "rights": "本プロジェクトが事実関係を再構成した日本語表。原図・原表画像の転載ではない。",
+    "scientifically_accepted": false
+  },
+  {
+    "exhibit_id": "R2-CH12-T02",
+    "chapter_id": "CH12",
+    "title": "水・温度・光の研究条件を分ける",
+    "question_ids": [
+      "Q12-03",
+      "Q12-04",
+      "Q12-05"
+    ],
+    "claim_ids": [
+      "C-B06-015",
+      "C-B06-016",
+      "C-B06-017",
+      "C-B06-018",
+      "C-B06-020",
+      "C-B06-024"
+    ],
+    "source_ids": [
+      "S-B06-010",
+      "S-B06-011",
+      "S-B06-012",
+      "S-B06-013"
+    ],
+    "source_locations": [
+      {
+        "claim_id": "C-B06-015",
+        "source_ids": [
+          "S-B06-010"
+        ],
+        "locations": [
+          "p.85 Drinking"
+        ]
+      },
+      {
+        "claim_id": "C-B06-016",
+        "source_ids": [
+          "S-B06-010"
+        ],
+        "locations": [
+          "Water storage and conservation、Table 24、Summary p.144"
+        ]
+      },
+      {
+        "claim_id": "C-B06-017",
+        "source_ids": [
+          "S-B06-011"
+        ],
+        "locations": [
+          "Methods 2、Results Table 1・schubotzi行、Discussion p.239/Fig. 3"
+        ]
+      },
+      {
+        "claim_id": "C-B06-018",
+        "source_ids": [
+          "S-B06-012"
+        ],
+        "locations": [
+          "出版社要旨"
+        ]
+      },
+      {
+        "claim_id": "C-B06-020",
+        "source_ids": [
+          "S-B06-013"
+        ],
+        "locations": [
+          "Material and Methods、Fig. 1・2説明、Results"
+        ]
+      },
+      {
+        "claim_id": "C-B06-024",
+        "source_ids": [
+          "S-B06-011"
+        ],
+        "locations": [
+          "Methods、誌面pp.235–236 / 公開著者版PDF2–3枚目"
+        ]
+      }
+    ],
+    "markdown": "| 要因 | 確認された条件 | 説明できる関係 | 飼育値へ移す前に残ること |\n|---|---|---|---|\n| 水 | ナミブの観察と、水を与えない実験 | 表面の水をなめること、餌条件を分けた体重等の変化 | 野外の年間収支、安全な絶水期間ではない |\n| 温度 | ケニアの野外測定と別の室内測定 | 気象、日光、処置条件と測定体温 | 未処置個体の全季節の最適温度ではない |\n| 代謝 | エボシカメレオンの20〜35°C、要旨確認 | 体重・温度と酸素消費等の関係 | 呼吸回数、全種の式、飼育推奨値は不明 |\n| 紫外線と栄養 | F. pardalis幼体、餌条件3個体ずつ | 餌のビタミンD3条件と推定曝露の差 | 血液値の直接測定や家庭の照射処方ではない |",
+    "markdown_sha256": "dc66c0d8faa1b9fd9030216387d07c64b3b8639916af86f2d3aa501fa6ef89d8",
+    "included_in_body_character_count": false,
+    "rights": "本プロジェクトが事実関係を再構成した日本語表。原図・原表画像の転載ではない。",
+    "scientifically_accepted": false
+  },
+  {
+    "exhibit_id": "R2-CH13-T01",
+    "chapter_id": "CH13",
+    "title": "行動が見えた条件と、確かめた働き",
+    "question_ids": [
+      "Q13-01",
+      "Q13-02",
+      "Q13-03",
+      "Q13-04",
+      "Q13-05"
+    ],
+    "claim_ids": [
+      "C-B07-001",
+      "C-B07-003",
+      "C-B07-004",
+      "C-B07-006",
+      "C-B07-007",
+      "C-B07-010",
+      "C-B08-034"
+    ],
+    "source_ids": [
+      "S-B07-002",
+      "S-B07-001",
+      "S-B07-003",
+      "S-B07-005",
+      "S-B07-004",
+      "S-B07-015",
+      "S-B08-010"
+    ],
+    "source_locations": [
+      {
+        "claim_id": "C-B07-001",
+        "source_ids": [
+          "S-B07-002"
+        ],
+        "locations": [
+          "S-B07-002 Methods: experimental set-up / Results: behavioural strategies / Figures"
+        ]
+      },
+      {
+        "claim_id": "C-B07-003",
+        "source_ids": [
+          "S-B07-001"
+        ],
+        "locations": [
+          "S-B07-001 Discussion（rare dropping and leaf-mimicking behaviours）"
+        ]
+      },
+      {
+        "claim_id": "C-B07-004",
+        "source_ids": [
+          "S-B07-003"
+        ],
+        "locations": [
+          "S-B07-003 Methods: radio-tracking, territory size / Results: spatial behaviour"
+        ]
+      },
+      {
+        "claim_id": "C-B07-006",
+        "source_ids": [
+          "S-B07-005"
+        ],
+        "locations": [
+          "S-B07-005 Methods: experimental set-up / controls A,B / Results"
+        ]
+      },
+      {
+        "claim_id": "C-B07-007",
+        "source_ids": [
+          "S-B07-004"
+        ],
+        "locations": [
+          "S-B07-004 Methods / Results / Figures1–2 / Discussion"
+        ]
+      },
+      {
+        "claim_id": "C-B07-010",
+        "source_ids": [
+          "S-B07-015"
+        ],
+        "locations": [
+          "S-B07-015 pp.327–328, Figures1–2"
+        ]
+      },
+      {
+        "claim_id": "C-B08-034",
+        "source_ids": [
+          "S-B08-010"
+        ],
+        "locations": [
+          "Discussion: worsening body condition paragraph; mortality during brief mating phase paragraph"
+        ]
+      }
+    ],
+    "markdown": "| 観察・実験 | 対象と単位 | 確かめた範囲 | ここからは決めないこと |\n|---|---|---|---|\n| 枝間移動 | エボシ成体9個体、成功327試行 | 枝の条件と渡り方 | 失敗を含む成功率 |\n| 揺れる動き | 模型実験で少数の観察 | 行動が生じたこと | 葉への擬態や捕食防止の効果 |\n| 安定した利用区域 | C. chamaeleon雄15個体の面積 | 繁殖期の平面上の区域 | 一年の総移動距離、雌・幼体の分散 |\n| 棒の反対側へ回る | 人の脅威位置・回転棒の操作 | 視覚的な手掛かりとの関係 | 自然界での捕食回避率 |\n| 捕食者模型と色 | B. taeniabronchum成体16個体 | 同じ視覚モデルでの背景との色差 | 実捕食者の発見・捕獲率 |\n| ヘビの捕食過程 | Calummaを捕える2例 | 捕食者との接触と過程 | 2例とも最終生死が既知とはしない |\n| 野外の死亡追跡 | F. labordi7個体中4死亡 | 捕食または不明原因という記録 | 原因不明の死を老化へ確定しない |",
+    "markdown_sha256": "ce4f0b4427336d1094b6e118e30005a01f81c59a85b75dbbe3caa45170670bb3",
+    "included_in_body_character_count": false,
+    "rights": "本プロジェクトが事実関係を再構成した日本語表。原図・原表画像の転載ではない。",
+    "scientifically_accepted": false
+  },
+  {
+    "exhibit_id": "R2-CH14-T01",
+    "chapter_id": "CH14",
+    "title": "社会行動の研究で測っているもの",
+    "question_ids": [
+      "Q14-01",
+      "Q14-02",
+      "Q14-03",
+      "Q14-04",
+      "Q14-05"
+    ],
+    "claim_ids": [
+      "C-B07-020",
+      "C-B07-022",
+      "C-B07-023",
+      "C-B07-027",
+      "C-B07-028",
+      "C-B07-030",
+      "C-B07-040"
+    ],
+    "source_ids": [
+      "S-B07-003",
+      "S-B07-009",
+      "S-B07-010",
+      "S-B07-012",
+      "S-B07-008",
+      "S-B07-013",
+      "S-B07-011"
+    ],
+    "source_locations": [
+      {
+        "claim_id": "C-B07-020",
+        "source_ids": [
+          "S-B07-003"
+        ],
+        "locations": [
+          "S-B07-003 Methods: removal experiment / Results: removal experiment"
+        ]
+      },
+      {
+        "claim_id": "C-B07-022",
+        "source_ids": [
+          "S-B07-009"
+        ],
+        "locations": [
+          "S-B07-009 Methods / Results / Supplementary methods"
+        ]
+      },
+      {
+        "claim_id": "C-B07-023",
+        "source_ids": [
+          "S-B07-010"
+        ],
+        "locations": [
+          "S-B07-010 Methods: colour manipulation / Results / Tables1–2"
+        ]
+      },
+      {
+        "claim_id": "C-B07-027",
+        "source_ids": [
+          "S-B07-012"
+        ],
+        "locations": [
+          "S-B07-012 Methods: intraspecific variation / Results / Discussion"
+        ]
+      },
+      {
+        "claim_id": "C-B07-028",
+        "source_ids": [
+          "S-B07-008"
+        ],
+        "locations": [
+          "S-B07-008 Methods / Results / Table2 / Figure2"
+        ]
+      },
+      {
+        "claim_id": "C-B07-030",
+        "source_ids": [
+          "S-B07-013"
+        ],
+        "locations": [
+          "S-B07-013 p.1557 Methods / Results / Discussion"
+        ]
+      },
+      {
+        "claim_id": "C-B07-040",
+        "source_ids": [
+          "S-B07-011"
+        ],
+        "locations": [
+          "Methods: Chameleon collection and husbandry / Experimental design",
+          "Results: individual variation paragraph",
+          "Table 1 / Discussion"
+        ]
+      }
+    ],
+    "markdown": "| 調べ方 | 直接の対象 | 残る別の問い |\n|---|---|---|\n| 雄を取り除き、扱って戻す対照と比べる | 雌の近くへの他雄の進入 | 全季節・両性で同じ縄張り制度か |\n| 対戦中の色を測る | 体の部位の明るさと接近・勝敗 | 色だけで勝敗を決めたか |\n| 色を塗って操作する | 色と行動の不一致への相手の反応 | 人のように嘘を見抜いたか |\n| 11個体で対面と振動を記録する | 足場へ伝わる振動と場面 | 受け手が読む意味、未解決の合計差 |\n| 同じ個体を24時間後に撮る | 個体ごとの模様の違いと類似 | カメレオン自身の個体認識 |\n| 幼体の初期飼育条件を分ける | 後の色、降参、餌への反応 | 社会接触だけの効果、飼い主への好意 |\n| 過去の勝敗を含めて解析する | 経験を含むモデルとの適合 | 無作為に与えた勝敗経験の因果効果 |",
+    "markdown_sha256": "45975f764cb0f4c44de2d6eb102e873b5977f42d2581afc5f602e276e2d13709",
+    "included_in_body_character_count": false,
+    "rights": "本プロジェクトが事実関係を再構成した日本語表。原図・原表画像の転載ではない。",
+    "scientifically_accepted": false
+  },
+  {
+    "exhibit_id": "R2-CH15-T01",
+    "chapter_id": "CH15",
+    "title": "一生の時間を、段階と観察場所で分ける",
+    "question_ids": [
+      "Q15-03",
+      "Q15-04",
+      "Q15-05"
+    ],
+    "claim_ids": [
+      "C-B08-014",
+      "C-B08-016",
+      "C-B08-017",
+      "C-B08-019",
+      "C-B08-020",
+      "C-B09-041"
+    ],
+    "source_ids": [
+      "S-B08-010",
+      "S-B08-011",
+      "S-B09-020"
+    ],
+    "source_locations": [
+      {
+        "claim_id": "C-B08-014",
+        "source_ids": [
+          "S-B08-010"
+        ],
+        "locations": [
+          "原著Abstract; 独立レビューで追加到達したDiscussionの産卵期と孵化期の説明"
+        ]
+      },
+      {
+        "claim_id": "C-B08-016",
+        "source_ids": [
+          "S-B08-011"
+        ],
+        "locations": [
+          "Discussionのmaturation; Figure 1説明"
+        ]
+      },
+      {
+        "claim_id": "C-B08-017",
+        "source_ids": [
+          "S-B08-011"
+        ],
+        "locations": [
+          "Results Capture-mark-recapture"
+        ]
+      },
+      {
+        "claim_id": "C-B08-019",
+        "source_ids": [
+          "S-B08-011"
+        ],
+        "locations": [
+          "Results Experimental field enclosures; Methods同項; Figure 2"
+        ]
+      },
+      {
+        "claim_id": "C-B08-020",
+        "source_ids": [
+          "S-B08-011"
+        ],
+        "locations": [
+          "Results Capture-mark-recapture"
+        ]
+      },
+      {
+        "claim_id": "C-B09-041",
+        "source_ids": [
+          "S-B09-020"
+        ],
+        "locations": [
+          "Discussion終盤"
+        ]
+      }
+    ],
+    "markdown": "| 対象・条件 | 卵から孵化まで | 孵化後の活動・繁殖 | 時間の測り方 |\n|---|---|---|---|\n| F. labordi、Ranobe | 産卵期と孵化期から8〜9か月と推定 | 4〜5か月の活動期を報告 | 複数年の野外観察と標本を組み合わせた季節像 |\n| F. labordi、Kirindy | 同じ卵を追った期間ではない | 最初の孵化確認から成体初確認は雄79日、雌105日。再抱卵雌も記録 | 集団の最初の確認日と、標識個体の再捕獲を区別 |\n| F. labordi、Kirindyの保護飼育 | 卵内期間は寿命の数に加えていない | 雄20・雌20を若齢から追跡 | 季節から推定した孵化後年齢、生存曲線に打ち切りあり |\n| C. chamaeleon、イスラエルの年周期研究 | 長い卵期間も含める | 奇数・偶数年の繁殖群の時間的分離を推論 | 年齢群と生存のモデル。遺伝的分離の実証ではない |",
+    "markdown_sha256": "34e6d0d77006e55d0c645a393f00985c7257b35d942598c4dcbec98c74c3401c",
+    "included_in_body_character_count": false,
+    "rights": "本プロジェクトが事実関係を再構成した日本語表。原図・原表画像の転載ではない。",
+    "scientifically_accepted": false
+  },
+  {
+    "exhibit_id": "R2-CH15-T02",
+    "chapter_id": "CH15",
+    "title": "同じ「寿命」でも指標をそろえる",
+    "question_ids": [
+      "Q15-05"
+    ],
+    "claim_ids": [
+      "C-B08-014",
+      "C-B08-019",
+      "C-B08-020",
+      "C-B08-021",
+      "C-B08-022",
+      "C-B08-023"
+    ],
+    "source_ids": [
+      "S-B08-010",
+      "S-B08-011",
+      "S-B08-012"
+    ],
+    "source_locations": [
+      {
+        "claim_id": "C-B08-014",
+        "source_ids": [
+          "S-B08-010"
+        ],
+        "locations": [
+          "原著Abstract; 独立レビューで追加到達したDiscussionの産卵期と孵化期の説明"
+        ]
+      },
+      {
+        "claim_id": "C-B08-019",
+        "source_ids": [
+          "S-B08-011"
+        ],
+        "locations": [
+          "Results Experimental field enclosures; Methods同項; Figure 2"
+        ]
+      },
+      {
+        "claim_id": "C-B08-020",
+        "source_ids": [
+          "S-B08-011"
+        ],
+        "locations": [
+          "Results Capture-mark-recapture"
+        ]
+      },
+      {
+        "claim_id": "C-B08-021",
+        "source_ids": [
+          "S-B08-012"
+        ],
+        "locations": [
+          "Methods pp.544–558掲載版; Tables 5–6 notes"
+        ]
+      },
+      {
+        "claim_id": "C-B08-022",
+        "source_ids": [
+          "S-B08-012"
+        ],
+        "locations": [
+          "Table 6"
+        ]
+      },
+      {
+        "claim_id": "C-B08-023",
+        "source_ids": [
+          "S-B08-012"
+        ],
+        "locations": [
+          "Methods; Table 6列名・注"
+        ]
+      }
+    ],
+    "markdown": "| 対象 | 掲載・推定された値 | 起点・指標 | 条件と留保 |\n|---|---|---|---|\n| F. labordi、Ranobe | 孵化後4〜5か月、卵内8〜9か月 | 野外の季節像と卵期間の推定 | 全個体の死亡年齢を測った平均ではない |\n| 同種、Kirindyの飼育40個体 | 雄8.2か月、雌9.5か月 | 孵化後年齢の生存中央値 | 逃亡4・卵詰まり死3雌を打ち切り。全原因死亡中央値ではない |\n| 同じ飼育群 | 雄16か月、雌11.5か月 | 観察された最大 | 全種・全地域の上限ではない |\n| 別のKirindy雌1個体 | 推定16か月 | 再捕獲後に飼育した総年齢 | 全期間野外でも、40個体群の雌最大でもない |\n| エボシ、動物園記録 | 雄2.8年、雌1.9年 | モデル推定平均 | 出生日死亡などの除外あり。飼育推奨の目標値ではない |\n| F. pardalis、動物園記録 | 雄3.0年、雌2.1年 | モデル推定平均 | 同上。長寿側5%の到達年齢や最大値とは別 |",
+    "markdown_sha256": "bfde7e3dbae722b3f321a9109d3112d7d7a59a97fd7060a69746432a92f8e178",
+    "included_in_body_character_count": false,
+    "rights": "本プロジェクトが事実関係を再構成した日本語表。原図・原表画像の転載ではない。",
+    "scientifically_accepted": false
+  }
+]

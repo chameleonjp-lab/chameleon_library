@@ -1,0 +1,48 @@
+{
+  "checker": "origins_body author",
+  "independent_review": false,
+  "checked_at": "2026-11-22",
+  "scope": "ID存在、段落本文と対応表の一致、文字数、SHA256、正式30問の接続。科学的正しさの独立検証ではない。",
+  "checks": {
+    "unique_paragraph_ids": true,
+    "all_claim_ids_exist": true,
+    "all_source_ids_exist": true,
+    "all_30_formal_questions_mapped": true,
+    "all_hashes_match": true,
+    "all_counts_match": true,
+    "all_claim_source_edges_exist": true,
+    "manuscript_contains_exact_paragraphs": true,
+    "scientific_acceptance_zero": true,
+    "chapter_acceptance_zero": true
+  },
+  "counts": {
+    "CH01": {
+      "paragraphs": 31,
+      "body_characters_excluding_whitespace": 5991
+    },
+    "CH02": {
+      "paragraphs": 30,
+      "body_characters_excluding_whitespace": 6115
+    },
+    "CH03": {
+      "paragraphs": 29,
+      "body_characters_excluding_whitespace": 5955
+    },
+    "CH04": {
+      "paragraphs": 30,
+      "body_characters_excluding_whitespace": 6103
+    },
+    "CH05": {
+      "paragraphs": 30,
+      "body_characters_excluding_whitespace": 6007
+    },
+    "CH06": {
+      "paragraphs": 36,
+      "body_characters_excluding_whitespace": 7029
+    }
+  },
+  "body_characters_total": 37200,
+  "paragraphs_total": 186,
+  "distinct_claim_ids": 287,
+  "distinct_source_ids": 173
+}
