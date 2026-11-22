@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "audit_id": "recovery-search-20261122",
+  "recorded_at_utc": "2026-11-22T05:26:18.728614+00:00",
+  "repository": "chameleonjp-lab/chameleon_library",
+  "baseline_main": "35fce6f3809cfe145c3b3bcf499f910b0931cfc6",
+  "audit_mode": "読み取りのみの探索。結果ファイルだけを新設。",
+  "search_scopes": [
+    "/workspace/scratch",
+    "/home/agent",
+    "/tmp"
+  ],
+  "search_methods": [
+    "rg --files -uu による名前の探索",
+    "ローカルGit設定の接続先だけを照合",
+    "対象書籍と確認した旧フォルダのstatus/branch/log/reflog/cat-file/fsck",
+    "既知の書籍作業ファイル内の識別文字列探索"
+  ],
+  "search_terms": [
+    "chameleon_library",
+    "integrated-book",
+    "post40",
+    "recovery",
+    "180699",
+    "180,699",
+    "129467",
+    "129,467",
+    "35fce6f3809cfe145c3b3bcf499f910b0931cfc6",
+    "50 tests passed",
+    "50 passed"
+  ],
+  "excluded_from_recovery_discoveries": [
+    {
+      "path": "/workspace/scratch/75e45bd11e3e/chameleon_library",
+      "reason": "今回root担当が作成した現mainのcloneであり、過去の未送信成果の発見ではない。"
+    }
+  ],
+  "old_book_checkout": {
+    "path": "/workspace/scratch/6b091d4109fb/odoleon",
+    "identity_evidence": "READMEがカメレオンの進化・生態・種類・歴史・文化・人との関係を本にまとめる調査計画と明記。",
+    "head": "872e8648273942f5995bc2e77fdef910dbee656f",
+    "branch": "docs/chameleon-research-plan-20261120",
+    "worktree_changes": 0,
+    "stored_origin_main": "9e2118a180e988d377d3c7739bfe971469f4e7fa",
+    "stored_origin_main_subject": "Merge pull request #1 from chameleonjp-lab/docs/chameleon-research-plan-20261120",
+    "last_reflog_at": "2026-11-20T19:47:47+09:00",
+    "last_reflog_action": "fetch origin main: fast-forward",
+    "requested_base_commit_present": false,
+    "git_remote_contacted": false,
+    "unreachable_commits_found": 0,
+    "unreachable_blobs": [
+      {
+        "sha": "2983e457aff49882188d1834aed80a97dbd85c02",
+        "title": "カメレオン総合誌 調査計画書",
+        "unicode_characters": 8615
+      },
+      {
+        "sha": "408a639e630564c0fa26fe42917055fe03733bf4",
+        "title": "出典の案内と予備確認の記録",
+        "unicode_characters": 8725
+      },
+      {
+        "sha": "73a43114362401ebc54d3aeab7b40e618e1e2950",
+        "title": "本の詳細目次",
+        "unicode_characters": 13620
+      }
+    ]
+  },
+  "other_book_artifacts_found": [
+    "/workspace/scratch/6b091d4109fb/outputs/odoleon_b00_20261120/",
+    "/workspace/scratch/6b091d4109fb/outputs/odoleon_B00_20261120.zip",
+    "/workspace/scratch/6b091d4109fb/b00_work/"
+  ],
+  "reported_unpushed_work": {
+    "report": "30章180699字、追加129467字、50 tests passed、PR40後のローカルコミットとpush認証失敗",
+    "manuscript_found": false,
+    "commit_found": false,
+    "test_log_found": false,
+    "push_failure_log_found": false,
+    "recovery_confirmed": false,
+    "finding": "今回アクセスできた旧作業領域では実在を確認できなかった。消失・存在しなかったことの証明ではない。"
+  },
+  "question_count_check": {
+    "register_path": "docs/research/question-register.json",
+    "outline_path": "docs/research/01-book-outline.md",
+    "register_rows": 150,
+    "register_unique_ids": 150,
+    "outline_rows": 150,
+    "outline_unique_ids": 150,
+    "missing_expected_ids": [],
+    "additional_registered_ids": [],
+    "register_outline_sets_match": true,
+    "formal_question_count": 150,
+    "claimed_151st_question_identified": false,
+    "reason_for_151": "不明。正式台帳と正式目次はQ01-01〜Q30-05の150問。追加1件のID・質問文・追加履歴は確認できない。S-B00-151は出典番号であり質問番号ではない。",
+    "old_plan_rule": "150問は初期設計で追加の問いを母数へ含める規則はあるが、規則の存在は151件目の実在証拠ではない。"
+  },
+  "safety_and_scope": {
+    "external_connection_during_recovery_search": false,
+    "old_named_github_operations": false,
+    "other_game_content_read": false,
+    "source_artifacts_modified": false,
+    "checkout_fetch_reset_commit_push_executed": false,
+    "new_audit_files_only": true
+  },
+  "status": "未送信成果の復旧は未確認。別途の本文執筆は復旧と混同しない。"
+}

@@ -1,0 +1,213 @@
+{
+  "repository": "chameleonjp-lab/chameleon_library",
+  "observed_main": "35fce6f3809cfe145c3b3bcf499f910b0931cfc6",
+  "verified_prs": [
+    {
+      "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/40",
+      "number": 40,
+      "state": "closed",
+      "merged": true,
+      "mergeable": false,
+      "draft": false,
+      "body": "## 変更が必要な理由\n\nPR #37・#38・#39がマージされた後も、現在のREADMEと管理資料にPR37未マージ時点の集計が残っていました。開始main `6dcf4125033b68b701e249ffefe08ce70841f27a` の実ファイルを読み直し、150問・全20調査単位・本文・出典の出自を照合してから、追加の原資料確認と執筆を行いました。\n\n## 今回の成果\n\n- 管理資料をマージ後の状態へ訂正。質問は回答あり13／限定的回答101／調査中33／確認待ち3、未着手・調べても不明は各0。科学的受入0、章全体受入0を維持しました。\n- B07の原表画像と割合、B10の14種追加とNadzikambia原著の数値・標本番号、B11の古典・近世刊本と翻訳の版、B15の飼育研究と病理例を確認。資料7・主張66・検索41・未解決票12を追加しました。論文・学位論文・異版を独立研究として重ねて数えていません。\n- 第20章を拡充し、第21・22・27章を新規執筆。本文は30,706字から51,232字へ純増20,526字、11章の部分稿です。旧2段落は履歴へ残し、新2段落へ明示置換しました。統合稿を二重加算していません。\n- 通読用の統合稿、直接出典126件、索引候補92語、全241種索引、年表候補30件、図案113件の一覧を作成。PR39の159旧記録には出自を付け、開始mainと番号が重なる142件を区別しました。\n\n## 検証と修正履歴\n\n各追補と統合稿に初稿固定、別担当AIの敵対的確認、指摘の採否、修正版固定、独立再確認を保存しました。AIの確認を人間の学術査読とは扱いません。B07の別担当確認はHTML・抽出文・検算までで、原表画像の独立再閲覧は未達です。\n\n既存research 1,878ファイルの変更・削除は0。固定241種・12属、T0001〜T0241、情報締切2026-11-20を維持しています。第三者のPDF・画像・元測定データは追加していません。固定ZIPは自作の調査・原稿・検証ファイルだけです。\n\n追補の依存順、脚注内のリンク、旧新段落の置換に関する計数・検査の不具合を、再現テストを付けて修正しました。50件の単体テストは成功しています。構造検査もエラー0・既存警告113で成功しました。補助のgit diff --checkは、固定稿5か所と一致する現行2か所の末尾空行を指摘するため非0です。この書式上の結果も提出記録に残し、固定履歴は変更していません。GitHub Actionsは最終コミットでも成功しました。下記の実行記録を確認できます。過去の固定記録に由来する警告を消すための書換えは行いません。\n\n## 残る課題と引継ぎ\n\n本文未執筆19章、21万字まで158,768字が残ります。第20章も30候補のうち10種が本文未作成です。既存第7〜10・25〜26・30章の不足を含め、どの章も章全体の受入は未完了です。原著全文読了数と独立研究数の全書集計も未確定です。\n\nB07の掲載率の実分母、Nadzikambiaの標本数・表間値、古典の異読と引用経路、飼育研究の外挿、系統年代の較正、B18の補足と未再現計算などは未解決票へ残しました。全20単位の具体的な次の行動を引継ぎへ保存しています。\n\n主な入口は `docs/research/audits/2026-11-22/post37-reconciliation/report.md`、`docs/research/08-next-actions.md`、`research/batches/B19/followups/2026-11-22-integrated-book/README.md` です。\n\nこのPRは依頼に基づくDraftです。mainへの直接push、マージ、自動マージ、Ready for reviewへの変更は行いません。最初の科学成果コミットのPR・コミット・検査結果は `docs/research/audits/2026-11-22/post37-reconciliation/submission.json` に保存しました。その取得記録を加えた最終コミットの結果は、次の欄で区別して示します。\n\n## GitHubで確認した最終状態\n\n2026年11月22日05:26（日本時間）に確認。最終headは `01820b2f5fda4c0430ee8b1826df515980b8783c`、科学成果を追加した最初のコミットは `b227089a133e3aca3b47bea635596e19f23e05ef` です。後続コミットは提出記録2ファイルだけで、本文・科学台帳・固定稿・レビュー判断は不変です。\n\n[最終GitHub Actions（Research records #78）](https://github.com/chameleonjp-lab/chameleon_library/actions/runs/44946228532) はsuccess。ログでも50テスト成功、構造エラー0・既存警告113を確認しました。Draft・未マージを維持し、mainは開始時の `6dcf4125033b68b701e249ffefe08ce70841f27a` のままです。自動マージは有効化していません。\n\n[通読用の統合稿](https://github.com/chameleonjp-lab/chameleon_library/blob/01820b2f5fda4c0430ee8b1826df515980b8783c/research/batches/B19/followups/2026-11-22-integrated-book/chameleon-library-integrated.md)、[今回の調査・監査報告](https://github.com/chameleonjp-lab/chameleon_library/blob/01820b2f5fda4c0430ee8b1826df515980b8783c/docs/research/audits/2026-11-22/post37-reconciliation/report.md)、[次回の引継ぎ](https://github.com/chameleonjp-lab/chameleon_library/blob/01820b2f5fda4c0430ee8b1826df515980b8783c/docs/research/08-next-actions.md)から内容を確認できます。\n",
+      "title": "PR37〜39後の再集計・原資料検証と本文20,526字追加",
+      "base": "main",
+      "base_sha": "6dcf4125033b68b701e249ffefe08ce70841f27a",
+      "head": "research/post37-evidence-book-20261122",
+      "head_sha": "01820b2f5fda4c0430ee8b1826df515980b8783c",
+      "head_repo_id": 1465249634,
+      "head_repo_full_name": "chameleonjp-lab/chameleon_library",
+      "merge_commit_sha": "35fce6f3809cfe145c3b3bcf499f910b0931cfc6",
+      "user": {
+        "login": "chameleonjp-lab",
+        "name": "chameleonjp-lab",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/283055705?v=4",
+        "id": 283055705
+      },
+      "requested_reviewers": null,
+      "requested_team_reviewers": null,
+      "diff": null,
+      "comments": null,
+      "created_at": "2026-11-21T20:23:40Z",
+      "updated_at": "2026-11-21T20:36:51Z",
+      "closed_at": "2026-11-21T20:36:51Z",
+      "merged_at": "2026-11-21T20:36:51Z",
+      "commits": 2,
+      "changed_files": 298,
+      "additions": 476203,
+      "deletions": 2914,
+      "display_url": "https://github.com/chameleonjp-lab/chameleon_library/pull/40",
+      "display_title": "PR37〜39後の再集計・原資料検証と本文20,526字追加"
+    }
+  ],
+  "open_pull_requests": [],
+  "branches": [
+    {
+      "name": "docs/chameleon-research-plan-20261120",
+      "sha": "a5a502a5e4e70c69890b245ecf7fea3471fc852c"
+    },
+    {
+      "name": "main",
+      "sha": "35fce6f3809cfe145c3b3bcf499f910b0931cfc6"
+    },
+    {
+      "name": "maintenance/reconcile-20261121",
+      "sha": "16ab99800a2237309ebb3e69abf4885a7a65fa9d"
+    },
+    {
+      "name": "maintenance/reconcile-merged-20261121",
+      "sha": "5411c6de9359879eacc164296ddd85c46e931a6e"
+    },
+    {
+      "name": "maintenance/research-followup-20261121",
+      "sha": "da36bb4978338d43afddabac530a8050f37d0354"
+    },
+    {
+      "name": "maintenance/research-management-20261121",
+      "sha": "4081f65af332ef01fe591998e3659c1249a362ee"
+    },
+    {
+      "name": "research/B00-foundation-20261120",
+      "sha": "fb0ec6af92567446323b8dde5a4893dcf2c81058"
+    },
+    {
+      "name": "research/B01-evolution-distribution-20261121",
+      "sha": "a8d85c0520c0e473349550dba51d2e6378d395a3"
+    },
+    {
+      "name": "research/B02-anatomy-20261121",
+      "sha": "138e69fb92c10802230197c612b79a2e3fe86760"
+    },
+    {
+      "name": "research/B02-followup-20261121",
+      "sha": "827adc53ec926eb1ff61e666333c224fbeb01e97"
+    },
+    {
+      "name": "research/B02-growth-followup-20261121",
+      "sha": "f3d906d40e2201003e8c2134146e9ef35df8b3be"
+    },
+    {
+      "name": "research/B02-growth-thesis-20261122",
+      "sha": "af06b07e2d6fbc0caf6823ce35188eedb620eae0"
+    },
+    {
+      "name": "research/B03-color-evidence-initial-20261121",
+      "sha": "8838572a48dfb6d5a38ba7d7083dd0ad9794505d"
+    },
+    {
+      "name": "research/B03-color-followup-20261121",
+      "sha": "10264b16fbe99add1ab97d9ff442f9742bc12ede"
+    },
+    {
+      "name": "research/B03-followup-20261121",
+      "sha": "5fe957852da5b37bf46098f056e84545423533d8"
+    },
+    {
+      "name": "research/B04-followup-20261121",
+      "sha": "e50041ad47b27bab89c95b37077a3519ba6a3181"
+    },
+    {
+      "name": "research/B04-senses-20261121",
+      "sha": "c601e80d73e3465c35cfd3d6a1a8d78c35ca473b"
+    },
+    {
+      "name": "research/B04-voucher-recheck-20261122",
+      "sha": "07b8036f28cc65603100f49028979fb2c3aea2d4"
+    },
+    {
+      "name": "research/B05-feeding-20261121",
+      "sha": "d368b67c934572a05dd50e9e7eec81e33ab24f8d"
+    },
+    {
+      "name": "research/B05-followup-20261121",
+      "sha": "68375b92d03c9e39e73e46cd7f8159939e399805"
+    },
+    {
+      "name": "research/B06-environment-20261121",
+      "sha": "55418c961c63ca89474eb501c0cf359fffe4fce2"
+    },
+    {
+      "name": "research/B06-thermal-methods-20261122",
+      "sha": "9e54dafcc60c07f8d02236cd2bce69d7633cfb71"
+    },
+    {
+      "name": "research/B07-behavior-20261121",
+      "sha": "de5205192bb9c863543d6d962cac7855142f53f0"
+    },
+    {
+      "name": "research/B08-life-history-20261121",
+      "sha": "afbe3795cdfabc85f4cd4aa79ab06484f9038a62"
+    },
+    {
+      "name": "research/B08-sex-methods-20261122",
+      "sha": "02a3f54ae2d532186f1b4f5ca3bfe740315c9c59"
+    },
+    {
+      "name": "research/B09-regions-20261121",
+      "sha": "97c7e054c8fdc3ae4bb22d7578d34985f1568669"
+    },
+    {
+      "name": "research/B09-seasonal-followup-20261122",
+      "sha": "f6ce587f61f9951ac200aedc669716017872c933"
+    },
+    {
+      "name": "research/B11-history-20261122",
+      "sha": "7505468f1eaaf8948d78bf9894e976b82990cc46"
+    },
+    {
+      "name": "research/B12-culture-20261122",
+      "sha": "38c8db28260816729062c7b410d88bb325f68712"
+    },
+    {
+      "name": "research/B13-japan-culture-20261122",
+      "sha": "8dc30bc81bed3b78c331610123df056617530205"
+    },
+    {
+      "name": "research/B14-research-history-20261122",
+      "sha": "d40b6240d14f13b129a2917262ab84abcac7c440"
+    },
+    {
+      "name": "research/B15-observation-welfare-20261122",
+      "sha": "0ce861a03e2e486c92be4275dc0b6fa8bd181682"
+    },
+    {
+      "name": "research/B16-trade-20261121",
+      "sha": "b0364d1a6cbe0aea9aa7f6eb2a3ce02a121ea093"
+    },
+    {
+      "name": "research/B17-conservation-20261122",
+      "sha": "a7d8671d52a51d2b75a2fcc0f238852466f48d07"
+    },
+    {
+      "name": "research/B18-synthesis-applications-20261122",
+      "sha": "3b48cd745b4fb5d4ca62b15f8fb64b4bd6823759"
+    },
+    {
+      "name": "research/B19-B10-parallel-audit-20261122",
+      "sha": "0d8335a7d2642f306b54f2803dc12dfe013e86de"
+    },
+    {
+      "name": "research/B19-color-chapters-20261122",
+      "sha": "b600720a323388d17b5869a8db9a1e683cc0198f"
+    },
+    {
+      "name": "research/B19-intake-20261121",
+      "sha": "240005c9203c845c2feb54f41c824c0d767e088d"
+    },
+    {
+      "name": "research/B19-manuscript-expansion-20261121",
+      "sha": "df7eef6b5be8d021abee40ac54e356cb33941767"
+    },
+    {
+      "name": "research/post37-evidence-book-20261122",
+      "sha": "01820b2f5fda4c0430ee8b1826df515980b8783c"
+    },
+    {
+      "name": "research/reconcile-and-expand-20261122",
+      "sha": "c2854525e6e2e1cccc986dd389d412ecc474bc83"
+    }
+  ],
+  "method": "Connected GitHub GET plus git ls-remote; full PR40 response retained with main hash. No writes to main.",
+  "observed_at_jst": "2026-11-22T14:27:08.539157+09:00"
+}
