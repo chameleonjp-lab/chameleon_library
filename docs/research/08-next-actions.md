@@ -1,6 +1,6 @@
 # 次の作業と引継ぎ
 
-PR #44の成果を含む main `597a364dea4fc98d5d1d74b01aa897e7ab12919d` から調査を再開しました。[開始時の確認記録](audits/2026-11-23/scientific-continuation/github-observed.json) ／ [PR #44までの通読版](../../research/batches/B19/followups/2026-11-23-integrated-book/README.md) ／ [PR #44が保存した原資料の確認](audits/2026-11-23/recovery-continuation/mechanisms/README-recovery-continuation.md)
+PR #45のマージ後に、main `ee75b792849595dbe1e8cef13e555d11109b74d5` から再開しました。PR #45の最終送信版 `b311cf07facb5e0a50180b72306c2d1ef5a4a1bb` と、mainの全ファイルの内容は一致します。着手時に開いていたPRは0件でした。[PR #45の確認記録](https://github.com/chameleonjp-lab/chameleon_library/pull/45) ／ [PR #45の正本再集計](audits/2026-11-23/scientific-continuation/current-recount.json)
 
 各質問の受入を妨げる原資料から順に確認します。30章すべての質問別不足と開始資料は[章の点検](audits/2026-11-23/scientific-completion/chapter-acceptance-assessment.md)、全20単位の引継ぎは[担当別一覧](audits/2026-11-23/scientific-completion/batch-review.md)です。
 
@@ -20,9 +20,9 @@ B19内の共同研究記録は、独立確認した原文をscientific-records.j
 
 受入条件は[09-chapter-acceptance.md](09-chapter-acceptance.md)を維持します。本文に説明があるだけで受け入れず、重要な原資料の範囲、本文と主張の接続、未解決の影響、独立確認と対象版をそろえます。現状は150問中2問を個別受入し、章全体の受入は0章です。
 
-## Draft PR #45から再開する
+## PR #45から引き継いだ調査
 
-[現行本文の章一覧](current-reading.md)と[採用段落の記録](audits/2026-11-23/scientific-continuation/selected-paragraphs.json)から確認できます。同じDraft PRで、次に必要な原資料は以下です。
+[現行本文の章一覧](current-reading.md)と[採用段落の記録](audits/2026-11-23/scientific-continuation/selected-paragraphs.json)から確認できます。PR #45で確認した範囲と、追加で必要な原資料を示します。
 
 | 質問 | 今回確認した範囲 | 次に確かめる資料 |
 |---|---|---|
@@ -32,4 +32,4 @@ B19内の共同研究記録は、独立確認した原文をscientific-records.j
 | Q20-02・03・05 | 2024年地域目録の地域欄と新旧原記載。2010年原記載にある全長の不一致を追記。 | 標本台帳と原測定票・正式訂正。地域名だけで、旧記録の個体を現在の種に振り替えない。 |
 | Q22・Q23・Q25 | Belonの1588年パリ刊、2013年の伝承記事、Sibreeの英語刊本2件、Browneの指定頁。 | Belonの1554年・1555年パリ刊の該当頁、Browneが参照した版、Malagasy原語の底本と採録の情報。 |
 
-未採用だったPR #44の6段落は、確認範囲を付けて今回採用しました。当時の206,677字の統合ファイルは未取得のままです。[候補の照合と独立再確認](audits/2026-11-23/scientific-continuation/navigation-independent.json)
+未採用だったPR #44の6段落は、確認範囲を付けてPR #45で採用しました。当時の206,677字の統合ファイルは未取得のままです。[候補の照合と独立再確認](audits/2026-11-23/scientific-continuation/navigation-independent.json)
