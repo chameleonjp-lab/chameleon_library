@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "version": "v0.1-initial",
+  "edition_cutoff": "2026-11-20",
+  "paragraphs": [
+    {
+      "paragraph_id": "ACT-CH10-P001",
+      "chapter_id": "CH10",
+      "text": "舌が前へ出るとき、周りから押す力がどう前向きの力に変わるのか。Zengらの2025年の研究は、先が丸く、先端に向かってわずかに細くなる骨の棒を使って計算した。補足の図では、棒の側面を締めつける力と先端の面にかかる力を同じ強さと仮定すると、短い先端部でより大きな前向きの力が生じ、細くなる側面でも弱い力が長い距離にわたって働く。この説明は棒の形と力の向きに関する計算である。付属の表にはカメレオン9属の集計があり、種ごとの最高速度を平均した列と、最高値を載せた列が分かれている。各個体が何回試してどれだけ失敗したかは、その表からは分からない。論文の詳しい方法と計算コード、2004年研究の電子付録は未確認なので、両研究の計算条件をそろえた比較や、生きた個体での力の内訳の確認は残る。",
+      "question_ids": [
+        "Q10-02",
+        "Q10-05"
+      ],
+      "claim_ids": [
+        "C-B05-074",
+        "C-B05-075"
+      ],
+      "source_ids": [
+        "S-B05-022",
+        "S-B05-010"
+      ],
+      "claim_record_paths": [
+        "research/batches/B05/followups/2026-11-23-scientific-continuation/records.json"
+      ],
+      "exact_locations": [
+        "補足PDF第5頁 Figure S4A–D",
+        "付属Excel mmc2.xlsx chameleonシート A7:B8、E1:M10、C13"
+      ],
+      "limitations": "力と応力を区別する。補足図では、単位面積あたりの力が同じという仮定を置く。計算出力と生体の直接測定を混同しない。付属表の属行は独立個体数・試行数・成功率を示さない。",
+      "replaces_paragraph_id": "ME-CH10-P001",
+      "scientific_acceptance": false,
+      "text_sha256": "5ec990efe8cc82e92927fd51c2a185cecaffa7f276b43d95ac7147d5c1c3ed04",
+      "body_characters_excluding_whitespace": 340,
+      "source_manuscript": "research/batches/B05/followups/2026-11-23-scientific-continuation/CH10-revision.md"
+    }
+  ]
+}
