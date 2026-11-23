@@ -1,0 +1,60 @@
+{
+  "main": "597a364dea4fc98d5d1d74b01aa897e7ab12919d",
+  "main_tree": "7c558c1829ae2531810a42fdd4058f0a00ec1bdc",
+  "open_pull_requests_at_start": [],
+  "merged_pull_requests": [
+    {
+      "number": 41,
+      "base": "main",
+      "head_sha": "e47035fb6329d29eaa96a4786a649bead48ffdea",
+      "merge_commit_sha": "e982b94cdf6e7c57e885ea0ac2a986b13b633cd1",
+      "merged_at": "2026-11-22T06:15:10Z",
+      "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/41"
+    },
+    {
+      "number": 42,
+      "base": "research/recovery-audit-20261122",
+      "head_sha": "0b5041b20a93fccd294bf7e675cc474d3334700b",
+      "merge_commit_sha": "c3388819400f2cb22bf35cb178d74d7930efd376",
+      "merged_at": "2026-11-22T06:15:20Z",
+      "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/42"
+    },
+    {
+      "number": 43,
+      "base": "main",
+      "head_sha": "c7540be4b5f1dc206857de7937838d75a91256cd",
+      "merge_commit_sha": "1b91d3ebfc904563159bce564c10bdd705fd7035",
+      "merged_at": "2026-11-22T16:17:24Z",
+      "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/43"
+    },
+    {
+      "number": 44,
+      "base": "main",
+      "head_sha": "a0a82d4a30ec6189f4c3e22886ced03baea9f4b5",
+      "merge_commit_sha": "597a364dea4fc98d5d1d74b01aa897e7ab12919d",
+      "merged_at": "2026-11-23T07:48:33Z",
+      "url": "https://github.com/chameleonjp-lab/chameleon_library/pull/44"
+    }
+  ],
+  "all_four_pr_heads_are_ancestors_of_main": true,
+  "old_branch": {
+    "name": "research/scientific-completion-20261123",
+    "sha": "1b91d3ebfc904563159bce564c10bdd705fd7035",
+    "behind_main": 6,
+    "ahead_of_main": 0
+  },
+  "reported_later_manuscript": {
+    "characters": 206677,
+    "paragraphs": 987,
+    "status": "not_located",
+    "mention": "PR #44本文",
+    "scope": "公開ブランチの到達可能な履歴・先端、PR #41〜#44のhead、現環境の添付。未公開の作業環境は調べられない。"
+  },
+  "baseline_checks": {
+    "unittest_passed": 109,
+    "validation_errors": 0,
+    "validation_warnings": 117,
+    "historical_diff_range": "1b91d3e..597a364",
+    "historical_diff_check_output_lines": 85
+  }
+}
