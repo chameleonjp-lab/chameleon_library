@@ -1,0 +1,891 @@
+{
+  "reviewer": "/root/species_selection",
+  "author": "/root/mechanisms_evolution",
+  "checked_at_utc": "2026-11-22T18:26:38.475692+00:00",
+  "reviewed_version": "v0.3-revised",
+  "manifest_path": "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/v0.3-manifest.json",
+  "manifest_sha256": "4017c594813fd56c2ddf48834f61d4308eb5e9e09ac6b74f4b68754f0a750e2b",
+  "archive_path": "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/v0.3-revised.zip",
+  "archive_sha256": "f021baac1ace0b1afb0f58425834f3a46128ba0452e534066198092b4a1cbc33",
+  "reviewed_code_sha256": "30c04c56bfca16ed09f4969c3cd266ba6db5463308c2e4bfbe6123ad7ece6e33",
+  "inventory_sha256": "5f3ba36408d2e29d92738f5478a75a675e884df4b245a437d1590e55575ae47e",
+  "recount_sha256": "dac0735aaf0ff0252b36b6f8ed8c61f6bdadf1a8927647278b10bbf019abb511",
+  "scope": "取得記録の分類と同一刊行物の集約。原資料の新規閲読や独立研究数の確定ではない。",
+  "checks": [
+    {
+      "check": "archive SHA matches",
+      "pass": true,
+      "actual": "f021baac1ace0b1afb0f58425834f3a46128ba0452e534066198092b4a1cbc33",
+      "expected": "f021baac1ace0b1afb0f58425834f3a46128ba0452e534066198092b4a1cbc33"
+    },
+    {
+      "check": "all 17 payload members match manifest",
+      "pass": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "check": "inner manifest matches known SHA",
+      "pass": true,
+      "actual": "5f8bcc9b59520e4b6481936cc519cc3e02ffa15741148914c03e57e25d48e859",
+      "expected": "5f8bcc9b59520e4b6481936cc519cc3e02ffa15741148914c03e57e25d48e859"
+    },
+    {
+      "check": "archive contains exactly 18 members",
+      "pass": true,
+      "actual": 18,
+      "expected": 18
+    },
+    {
+      "check": "v0.2 fixed manifest unchanged",
+      "pass": true,
+      "actual": "03a27b621848f035d86146ed1d490dc1aa1488cae2e0d10ba6f4d4600fefde5e",
+      "expected": "03a27b621848f035d86146ed1d490dc1aa1488cae2e0d10ba6f4d4600fefde5e"
+    },
+    {
+      "check": "all v0.2 fixed files and logs unchanged",
+      "pass": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "check": "adoption binds exact independent review",
+      "pass": true,
+      "actual": "f6ecd2940cb37605882b2c5a26718ea0092d37fd9d4ad50df93e6ea9bc8fa8dc",
+      "expected": "f6ecd2940cb37605882b2c5a26718ea0092d37fd9d4ad50df93e6ea9bc8fa8dc"
+    },
+    {
+      "check": "adoption identifies precise finding",
+      "pass": true,
+      "actual": "SC-R01",
+      "expected": "SC-R01"
+    },
+    {
+      "check": "source data readings unchanged",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "publication groups unchanged",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "summary unchanged",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "only generation inputs differ",
+      "pass": true,
+      "actual": [
+        "generation_inputs"
+      ],
+      "expected": [
+        "generation_inputs"
+      ]
+    },
+    {
+      "check": "reading source input manifest remains unchanged",
+      "pass": true,
+      "actual": [
+        {
+          "path": "docs/research/audits/2026-11-23/scientific-completion/source-coverage-curation.json",
+          "sha256": "dab1cb0d5524d59ef0e7cd863928add97ffaf4cccec72cac286ab3ed4310dc9d"
+        },
+        {
+          "path": "research/archives/B00-original/original/sources.json",
+          "sha256": "e28bd5c6840255fcece5a6612c6e8ffa72da4d60b8978ef08003781d527fed11"
+        },
+        {
+          "path": "research/archives/B01-original/original/sources.json",
+          "sha256": "7d1a8946b1af08f714e4581ea0838257c48e53dc9b9a02bce47f51e1e63a973e"
+        },
+        {
+          "path": "research/batches/B00/followups/2026-11-21-feeding/records.json",
+          "sha256": "e269802aca7b17b4eb967773eb10fe1251f9c4cbe8c96d793446235d009c74a7"
+        },
+        {
+          "path": "research/batches/B00/followups/2026-11-21-senses/records.json",
+          "sha256": "9139e6398312ad605403992dbd872bda20ac00dc20792b39535dde53a3401d66"
+        },
+        {
+          "path": "research/batches/B01/followups/2026-11-22-main-recovery/records.json",
+          "sha256": "24e5ab589558c2648257112e0526af110661e09d2c25aeb27518ef25a08a1da2"
+        },
+        {
+          "path": "research/batches/B01/followups/2026-11-23-mechanisms-evolution/records.json",
+          "sha256": "76730c6d1e39c02dcd1e9e7e352ab5a3b33e20a829041263429a4697f742d821"
+        },
+        {
+          "path": "research/batches/B02/followups/2026-11-21-growth-comparison/records.json",
+          "sha256": "ddb52e9c9b9fa8894d4bdec58e35ec922acace2c38090d803c1aee9fee1b0639"
+        },
+        {
+          "path": "research/batches/B02/followups/2026-11-21/records.json",
+          "sha256": "379c8f4d74f1db8482785b661f7b485506741b36bad92d57b178a3c011c4426e"
+        },
+        {
+          "path": "research/batches/B02/followups/2026-11-22-growth-thesis/records.json",
+          "sha256": "8d1dfb9de91d981c6abd8bc287a453bfa47b89e7b8069c24b1bafb1b34f51133"
+        },
+        {
+          "path": "research/batches/B02/sources.json",
+          "sha256": "e8959781d966a40d015ee9093be86d5a62bc60f3afbd5b54ca2d6475f23e0a49"
+        },
+        {
+          "path": "research/batches/B03/followups/2026-11-21-fluorescence/records.json",
+          "sha256": "744af5b39fa0c2d047508e2cb6252b799d3223b7fa9d15a183a38ca8ed1e8ebe"
+        },
+        {
+          "path": "research/batches/B03/followups/2026-11-22-main-recovery/records.json",
+          "sha256": "5669819ef6c2cf91e36e01bf20e55a4fae8036ad1ca3b4c454f27c32edd1c764"
+        },
+        {
+          "path": "research/batches/B03/sources.json",
+          "sha256": "90466ceb6f26d927cec82823efedfa995ecf368b3fb0777d4ad03952f1bdda7e"
+        },
+        {
+          "path": "research/batches/B04/followups/2026-11-21-primary-recheck/records.json",
+          "sha256": "876ad5536b1dd9a99bda593e944c232c02bab74a9796bb4caa6f725a98ffdaba"
+        },
+        {
+          "path": "research/batches/B04/followups/2026-11-22-main-recovery/records.json",
+          "sha256": "286101182b1cd9e3e6d8c32104b63e70f73b0944594a180594a74005b7ed271c"
+        },
+        {
+          "path": "research/batches/B04/followups/2026-11-22-voucher-crosswalk/records.json",
+          "sha256": "5c9cc92bfe02b8e2c34a8105e14f0082e24027e97357491b39af77a5658b19e8"
+        },
+        {
+          "path": "research/batches/B04/sources.json",
+          "sha256": "a686e41522290fb31dd48de2e4abbe266bb412185a97314e676adb086c197a4e"
+        },
+        {
+          "path": "research/batches/B05/followups/2026-11-21-primary-recheck/records.json",
+          "sha256": "f9ad3435d83a9c64b8675c82b3b1a5ebe3b65c6416c7d10c3e02cdcb19ea6df3"
+        },
+        {
+          "path": "research/batches/B05/followups/2026-11-22-main-recovery/records.json",
+          "sha256": "c24e598fde660632e3ff4f1d51237f4fc0d18d6594e0377a027d3daac9aeb82a"
+        },
+        {
+          "path": "research/batches/B05/sources.json",
+          "sha256": "ae6c197f46e3f2113dba77aef693f490505c27eac8fc1536077b0cdde0bd0525"
+        },
+        {
+          "path": "research/batches/B06/followups/2026-11-22-thermal-methods/records.json",
+          "sha256": "6ec60054fca5ad7663459b5efc199c21104f2feb957d98dfd46c004fe0e66286"
+        },
+        {
+          "path": "research/batches/B06/sources.json",
+          "sha256": "610892319e9da4858577fbe5f05ab0df98c88429247baa344380ddd5e7ef0fab"
+        },
+        {
+          "path": "research/batches/B07/followups/2026-11-22-table-image-check/records.json",
+          "sha256": "3fb54d0c7ecf56400231a1369d16ce396e042852e850bfaf6d406fd6e4d59355"
+        },
+        {
+          "path": "research/batches/B07/sources.json",
+          "sha256": "7c9c054bf69a117049941e18694bc8b0ea1236d74ed770aa37ee9f9a83778a22"
+        },
+        {
+          "path": "research/batches/B08/followups/2026-11-22-sex-methods/records.json",
+          "sha256": "ca768fbc154f91ba7a833f0491641c07ad379405130dcec97c276f0916a8b5bb"
+        },
+        {
+          "path": "research/batches/B08/sources.json",
+          "sha256": "0eb3795e097fb137bfa45f81dabcb5ac069510684c7dfa51c4ec5617e83dd59b"
+        },
+        {
+          "path": "research/batches/B09/followups/2026-11-22-recovery-regions/records.json",
+          "sha256": "035259a4ae15543d34989ecd8420afc107dffb126087810c750955cb55a40c47"
+        },
+        {
+          "path": "research/batches/B09/followups/2026-11-22-seasonal-reproduction/records.json",
+          "sha256": "d7a2636b7935ecd47c8e670294ed4816bc53206c016d870a91370bb682979c5e"
+        },
+        {
+          "path": "research/batches/B09/sources.json",
+          "sha256": "928eb02948500af07b722b4972d15ca45dde2759f13e4d61184f69f588b22e66"
+        },
+        {
+          "path": "research/batches/B10/followups/2026-11-22-main-recovery/records.json",
+          "sha256": "206c59897a896c9bd465ddcebe03f749288bd3d598ae5ea4c2561e6b405a4ab3"
+        },
+        {
+          "path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "sha256": "3f09ec77a4516173557bd32b2fceb8aa11c41cae7fda8f48bc4233eb5d1c8600"
+        },
+        {
+          "path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/source-access.json",
+          "sha256": "6b06552d620c52b5ad932362644e9ecc95abea685f7c0a548f44a6197b499418"
+        },
+        {
+          "path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "sha256": "28e9aa887eb46a732cb2d2461459bcd81995fabe654c370d76d2efd02672c9ab"
+        },
+        {
+          "path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "sha256": "c0ca2a83e293cc67ee46ab1a47289e277ffddcc4a84c48bcbae53098be6dbd43"
+        },
+        {
+          "path": "research/batches/B10/followups/2026-11-23-selection-originals/source-access.json",
+          "sha256": "3244155b11dc3e03f0057b0166145b0926e19529d3aa5124ae1eeea710f22df4"
+        },
+        {
+          "path": "research/batches/B10/sources.json",
+          "sha256": "8b98a374671c26bff6869fbc9812c305a987390b94530635420bc560944925a5"
+        },
+        {
+          "path": "research/batches/B11/followups/2026-11-22-history-chapters/records.json",
+          "sha256": "2ea7ec7f73829b19c0c03f625df47f8c087981a1d77f487f69a2cae8af4789e3"
+        },
+        {
+          "path": "research/batches/B11/followups/2026-11-23-history-human/records.json",
+          "sha256": "441c5d700d1f61753ba908641c2ada5f53c55ed5bea81c045df7eff52d062402"
+        },
+        {
+          "path": "research/batches/B11/sources.json",
+          "sha256": "a634242fb267b43ee27f90f2fc538d9d9bfb0451cf5e8b9f0d1acdc2bc0ac35e"
+        },
+        {
+          "path": "research/batches/B12/sources.json",
+          "sha256": "96ec77198535cd9a296376829df5c32bbcea3042c92832595fe7302b4548f290"
+        },
+        {
+          "path": "research/batches/B13/followups/2026-11-23-history-human/records.json",
+          "sha256": "6336b663b564649ba3ee68d4dc916be8933d40553391ec4f197991be6363e097"
+        },
+        {
+          "path": "research/batches/B13/sources.json",
+          "sha256": "fcf26fa6f8f763b2efcfb56a62c4195139446b7dc6da5a8fc9bfbd070df3e7e0"
+        },
+        {
+          "path": "research/batches/B14/followups/2026-11-22-history-book/records.json",
+          "sha256": "5e14e8eb8c3f20c57d00b843d8f37593dfd98586266d11e7e1f62a62870cc0f9"
+        },
+        {
+          "path": "research/batches/B14/sources.json",
+          "sha256": "560437744c4b0c73ce6ad7b4ab9d8a149b8d2bcde0b3f28f0fb7b4ae8460846b"
+        },
+        {
+          "path": "research/batches/B15/followups/2026-11-22-husbandry-ch27/records.json",
+          "sha256": "631a7bd9a39bc66f1f3a319614164998c74c4691a7a20bd82abf21dd2fd4b931"
+        },
+        {
+          "path": "research/batches/B15/followups/2026-11-22-husbandry-ch27/source-access.json",
+          "sha256": "3fb982dd44fcb4e4e5c8373c3aa6cf2aa875d9fce6e9515a0810d3cbdb01e595"
+        },
+        {
+          "path": "research/batches/B15/followups/2026-11-22-observation-book/records.json",
+          "sha256": "3147a3e2bcba19a82b1d872e622a5b3f055f9dd2f6c6449128dbef2e7dade941"
+        },
+        {
+          "path": "research/batches/B15/sources.json",
+          "sha256": "30e70aac6549a4c4a623ef32ed2aa648645c5ca11955f2c048fce30cf0dd294a"
+        },
+        {
+          "path": "research/batches/B16/sources.json",
+          "sha256": "3a7133aba49ba918ea73c0db95d5fa5bbdc0a8291de9a0d3970f6acbc765e41c"
+        },
+        {
+          "path": "research/batches/B17/sources.json",
+          "sha256": "d4622735fd936ca3355999f5c7091e45c6fd8aaf3a3fad3fdc0cdb913b09e2c9"
+        },
+        {
+          "path": "research/batches/B18/followups/2026-11-22-data-recheck/records.json",
+          "sha256": "333709440be01595437ec11a739bb596617c109e0d5020c5f5d7764c2506e821"
+        },
+        {
+          "path": "research/batches/B18/followups/2026-11-22-main-recovery/records.json",
+          "sha256": "7c202590bf7301a4cbeb09366e950378c0ff027038251edd1a6f20319ad7dbf9"
+        },
+        {
+          "path": "research/batches/B18/sources.json",
+          "sha256": "98b697ab919a7458592a6a340f220539ec7feffdda028d14be4024fca9103012"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-b07-review/source-access.json",
+          "sha256": "8ad688006b5e3dc185dce0eaf1abaaeb85ac090022114d56ee7624278d586b39"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json",
+          "sha256": "06792b0308b0722b8b86de3284b03b3ed969d52238dfc2841370dc171165bffe"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json",
+          "sha256": "d58811bad74ab963c4d112330e1f0921dca6936ce12ba7dc3357a21e070d6b41"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/source-access.json",
+          "sha256": "03d6082ad95175ac0aa9694322ae75bc5b7883b9b811ad7adc5cc11824aa15b2"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion-color/source-access.json",
+          "sha256": "86fc19c38423e8aba2c1a0db7ee63c87a53d9859e61965faab87e2d04af5891a"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/source-access.json",
+          "sha256": "a804d322cac1cb6ffd694eafba5ad9851d12b61f241b4dba2a23857fc126b44b"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-recovery-culture-policy/records.json",
+          "sha256": "b2a76a4d0c68cd42413838a83ac641998b7281c49447efbc3e5a45356c2e3f67"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-recovery-culture-policy/source-access.json",
+          "sha256": "dd650610edd0f1ae7c41323245ea64e101a410d023a032a9256dc47f277a1898"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-recovery-ecology/source-access.json",
+          "sha256": "0334fa4e3cdeb5107f7d4809f1bb6bf00a870dba99ea761e10ae1d3516364a30"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-recovery-origins/source-access.json",
+          "sha256": "ba9509813a50cf66d5a4857530306d5ada31c88b9ad4117eaec8279555c9252b"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-recovery-regions/source-access.json",
+          "sha256": "ec6f272d35ab0216cbe545cc370360157c0f3abd84c2fc7e22da74a5a3ebb4fb"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-23-ecology-regions/source-access.json",
+          "sha256": "64931d86a5541f2a1cfe4662d15acbb47f4dac77b7407413fd397d84c7d7460d"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-23-history-human/source-access.json",
+          "sha256": "b3af99c4529ed45c3a01b14f12c5681d5befbff93456559526b29ace71aced9f"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/source-access.json",
+          "sha256": "19202aebdb5966f1d02ef5a3ec01462a1757b4b2b08b49410b28c0d212e610e7"
+        }
+      ],
+      "expected": [
+        {
+          "path": "docs/research/audits/2026-11-23/scientific-completion/source-coverage-curation.json",
+          "sha256": "dab1cb0d5524d59ef0e7cd863928add97ffaf4cccec72cac286ab3ed4310dc9d"
+        },
+        {
+          "path": "research/archives/B00-original/original/sources.json",
+          "sha256": "e28bd5c6840255fcece5a6612c6e8ffa72da4d60b8978ef08003781d527fed11"
+        },
+        {
+          "path": "research/archives/B01-original/original/sources.json",
+          "sha256": "7d1a8946b1af08f714e4581ea0838257c48e53dc9b9a02bce47f51e1e63a973e"
+        },
+        {
+          "path": "research/batches/B00/followups/2026-11-21-feeding/records.json",
+          "sha256": "e269802aca7b17b4eb967773eb10fe1251f9c4cbe8c96d793446235d009c74a7"
+        },
+        {
+          "path": "research/batches/B00/followups/2026-11-21-senses/records.json",
+          "sha256": "9139e6398312ad605403992dbd872bda20ac00dc20792b39535dde53a3401d66"
+        },
+        {
+          "path": "research/batches/B01/followups/2026-11-22-main-recovery/records.json",
+          "sha256": "24e5ab589558c2648257112e0526af110661e09d2c25aeb27518ef25a08a1da2"
+        },
+        {
+          "path": "research/batches/B01/followups/2026-11-23-mechanisms-evolution/records.json",
+          "sha256": "76730c6d1e39c02dcd1e9e7e352ab5a3b33e20a829041263429a4697f742d821"
+        },
+        {
+          "path": "research/batches/B02/followups/2026-11-21-growth-comparison/records.json",
+          "sha256": "ddb52e9c9b9fa8894d4bdec58e35ec922acace2c38090d803c1aee9fee1b0639"
+        },
+        {
+          "path": "research/batches/B02/followups/2026-11-21/records.json",
+          "sha256": "379c8f4d74f1db8482785b661f7b485506741b36bad92d57b178a3c011c4426e"
+        },
+        {
+          "path": "research/batches/B02/followups/2026-11-22-growth-thesis/records.json",
+          "sha256": "8d1dfb9de91d981c6abd8bc287a453bfa47b89e7b8069c24b1bafb1b34f51133"
+        },
+        {
+          "path": "research/batches/B02/sources.json",
+          "sha256": "e8959781d966a40d015ee9093be86d5a62bc60f3afbd5b54ca2d6475f23e0a49"
+        },
+        {
+          "path": "research/batches/B03/followups/2026-11-21-fluorescence/records.json",
+          "sha256": "744af5b39fa0c2d047508e2cb6252b799d3223b7fa9d15a183a38ca8ed1e8ebe"
+        },
+        {
+          "path": "research/batches/B03/followups/2026-11-22-main-recovery/records.json",
+          "sha256": "5669819ef6c2cf91e36e01bf20e55a4fae8036ad1ca3b4c454f27c32edd1c764"
+        },
+        {
+          "path": "research/batches/B03/sources.json",
+          "sha256": "90466ceb6f26d927cec82823efedfa995ecf368b3fb0777d4ad03952f1bdda7e"
+        },
+        {
+          "path": "research/batches/B04/followups/2026-11-21-primary-recheck/records.json",
+          "sha256": "876ad5536b1dd9a99bda593e944c232c02bab74a9796bb4caa6f725a98ffdaba"
+        },
+        {
+          "path": "research/batches/B04/followups/2026-11-22-main-recovery/records.json",
+          "sha256": "286101182b1cd9e3e6d8c32104b63e70f73b0944594a180594a74005b7ed271c"
+        },
+        {
+          "path": "research/batches/B04/followups/2026-11-22-voucher-crosswalk/records.json",
+          "sha256": "5c9cc92bfe02b8e2c34a8105e14f0082e24027e97357491b39af77a5658b19e8"
+        },
+        {
+          "path": "research/batches/B04/sources.json",
+          "sha256": "a686e41522290fb31dd48de2e4abbe266bb412185a97314e676adb086c197a4e"
+        },
+        {
+          "path": "research/batches/B05/followups/2026-11-21-primary-recheck/records.json",
+          "sha256": "f9ad3435d83a9c64b8675c82b3b1a5ebe3b65c6416c7d10c3e02cdcb19ea6df3"
+        },
+        {
+          "path": "research/batches/B05/followups/2026-11-22-main-recovery/records.json",
+          "sha256": "c24e598fde660632e3ff4f1d51237f4fc0d18d6594e0377a027d3daac9aeb82a"
+        },
+        {
+          "path": "research/batches/B05/sources.json",
+          "sha256": "ae6c197f46e3f2113dba77aef693f490505c27eac8fc1536077b0cdde0bd0525"
+        },
+        {
+          "path": "research/batches/B06/followups/2026-11-22-thermal-methods/records.json",
+          "sha256": "6ec60054fca5ad7663459b5efc199c21104f2feb957d98dfd46c004fe0e66286"
+        },
+        {
+          "path": "research/batches/B06/sources.json",
+          "sha256": "610892319e9da4858577fbe5f05ab0df98c88429247baa344380ddd5e7ef0fab"
+        },
+        {
+          "path": "research/batches/B07/followups/2026-11-22-table-image-check/records.json",
+          "sha256": "3fb54d0c7ecf56400231a1369d16ce396e042852e850bfaf6d406fd6e4d59355"
+        },
+        {
+          "path": "research/batches/B07/sources.json",
+          "sha256": "7c9c054bf69a117049941e18694bc8b0ea1236d74ed770aa37ee9f9a83778a22"
+        },
+        {
+          "path": "research/batches/B08/followups/2026-11-22-sex-methods/records.json",
+          "sha256": "ca768fbc154f91ba7a833f0491641c07ad379405130dcec97c276f0916a8b5bb"
+        },
+        {
+          "path": "research/batches/B08/sources.json",
+          "sha256": "0eb3795e097fb137bfa45f81dabcb5ac069510684c7dfa51c4ec5617e83dd59b"
+        },
+        {
+          "path": "research/batches/B09/followups/2026-11-22-recovery-regions/records.json",
+          "sha256": "035259a4ae15543d34989ecd8420afc107dffb126087810c750955cb55a40c47"
+        },
+        {
+          "path": "research/batches/B09/followups/2026-11-22-seasonal-reproduction/records.json",
+          "sha256": "d7a2636b7935ecd47c8e670294ed4816bc53206c016d870a91370bb682979c5e"
+        },
+        {
+          "path": "research/batches/B09/sources.json",
+          "sha256": "928eb02948500af07b722b4972d15ca45dde2759f13e4d61184f69f588b22e66"
+        },
+        {
+          "path": "research/batches/B10/followups/2026-11-22-main-recovery/records.json",
+          "sha256": "206c59897a896c9bd465ddcebe03f749288bd3d598ae5ea4c2561e6b405a4ab3"
+        },
+        {
+          "path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+          "sha256": "3f09ec77a4516173557bd32b2fceb8aa11c41cae7fda8f48bc4233eb5d1c8600"
+        },
+        {
+          "path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/source-access.json",
+          "sha256": "6b06552d620c52b5ad932362644e9ecc95abea685f7c0a548f44a6197b499418"
+        },
+        {
+          "path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+          "sha256": "28e9aa887eb46a732cb2d2461459bcd81995fabe654c370d76d2efd02672c9ab"
+        },
+        {
+          "path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "sha256": "c0ca2a83e293cc67ee46ab1a47289e277ffddcc4a84c48bcbae53098be6dbd43"
+        },
+        {
+          "path": "research/batches/B10/followups/2026-11-23-selection-originals/source-access.json",
+          "sha256": "3244155b11dc3e03f0057b0166145b0926e19529d3aa5124ae1eeea710f22df4"
+        },
+        {
+          "path": "research/batches/B10/sources.json",
+          "sha256": "8b98a374671c26bff6869fbc9812c305a987390b94530635420bc560944925a5"
+        },
+        {
+          "path": "research/batches/B11/followups/2026-11-22-history-chapters/records.json",
+          "sha256": "2ea7ec7f73829b19c0c03f625df47f8c087981a1d77f487f69a2cae8af4789e3"
+        },
+        {
+          "path": "research/batches/B11/followups/2026-11-23-history-human/records.json",
+          "sha256": "441c5d700d1f61753ba908641c2ada5f53c55ed5bea81c045df7eff52d062402"
+        },
+        {
+          "path": "research/batches/B11/sources.json",
+          "sha256": "a634242fb267b43ee27f90f2fc538d9d9bfb0451cf5e8b9f0d1acdc2bc0ac35e"
+        },
+        {
+          "path": "research/batches/B12/sources.json",
+          "sha256": "96ec77198535cd9a296376829df5c32bbcea3042c92832595fe7302b4548f290"
+        },
+        {
+          "path": "research/batches/B13/followups/2026-11-23-history-human/records.json",
+          "sha256": "6336b663b564649ba3ee68d4dc916be8933d40553391ec4f197991be6363e097"
+        },
+        {
+          "path": "research/batches/B13/sources.json",
+          "sha256": "fcf26fa6f8f763b2efcfb56a62c4195139446b7dc6da5a8fc9bfbd070df3e7e0"
+        },
+        {
+          "path": "research/batches/B14/followups/2026-11-22-history-book/records.json",
+          "sha256": "5e14e8eb8c3f20c57d00b843d8f37593dfd98586266d11e7e1f62a62870cc0f9"
+        },
+        {
+          "path": "research/batches/B14/sources.json",
+          "sha256": "560437744c4b0c73ce6ad7b4ab9d8a149b8d2bcde0b3f28f0fb7b4ae8460846b"
+        },
+        {
+          "path": "research/batches/B15/followups/2026-11-22-husbandry-ch27/records.json",
+          "sha256": "631a7bd9a39bc66f1f3a319614164998c74c4691a7a20bd82abf21dd2fd4b931"
+        },
+        {
+          "path": "research/batches/B15/followups/2026-11-22-husbandry-ch27/source-access.json",
+          "sha256": "3fb982dd44fcb4e4e5c8373c3aa6cf2aa875d9fce6e9515a0810d3cbdb01e595"
+        },
+        {
+          "path": "research/batches/B15/followups/2026-11-22-observation-book/records.json",
+          "sha256": "3147a3e2bcba19a82b1d872e622a5b3f055f9dd2f6c6449128dbef2e7dade941"
+        },
+        {
+          "path": "research/batches/B15/sources.json",
+          "sha256": "30e70aac6549a4c4a623ef32ed2aa648645c5ca11955f2c048fce30cf0dd294a"
+        },
+        {
+          "path": "research/batches/B16/sources.json",
+          "sha256": "3a7133aba49ba918ea73c0db95d5fa5bbdc0a8291de9a0d3970f6acbc765e41c"
+        },
+        {
+          "path": "research/batches/B17/sources.json",
+          "sha256": "d4622735fd936ca3355999f5c7091e45c6fd8aaf3a3fad3fdc0cdb913b09e2c9"
+        },
+        {
+          "path": "research/batches/B18/followups/2026-11-22-data-recheck/records.json",
+          "sha256": "333709440be01595437ec11a739bb596617c109e0d5020c5f5d7764c2506e821"
+        },
+        {
+          "path": "research/batches/B18/followups/2026-11-22-main-recovery/records.json",
+          "sha256": "7c202590bf7301a4cbeb09366e950378c0ff027038251edd1a6f20319ad7dbf9"
+        },
+        {
+          "path": "research/batches/B18/sources.json",
+          "sha256": "98b697ab919a7458592a6a340f220539ec7feffdda028d14be4024fca9103012"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-b07-review/source-access.json",
+          "sha256": "8ad688006b5e3dc185dce0eaf1abaaeb85ac090022114d56ee7624278d586b39"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-color-vision/source-access.json",
+          "sha256": "06792b0308b0722b8b86de3284b03b3ed969d52238dfc2841370dc171165bffe"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/source-access.json",
+          "sha256": "d58811bad74ab963c4d112330e1f0921dca6936ce12ba7dc3357a21e070d6b41"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-main-recovery-tongue-applications/source-access.json",
+          "sha256": "03d6082ad95175ac0aa9694322ae75bc5b7883b9b811ad7adc5cc11824aa15b2"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion-color/source-access.json",
+          "sha256": "86fc19c38423e8aba2c1a0db7ee63c87a53d9859e61965faab87e2d04af5891a"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-manuscript-expansion/source-access.json",
+          "sha256": "a804d322cac1cb6ffd694eafba5ad9851d12b61f241b4dba2a23857fc126b44b"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-recovery-culture-policy/records.json",
+          "sha256": "b2a76a4d0c68cd42413838a83ac641998b7281c49447efbc3e5a45356c2e3f67"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-recovery-culture-policy/source-access.json",
+          "sha256": "dd650610edd0f1ae7c41323245ea64e101a410d023a032a9256dc47f277a1898"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-recovery-ecology/source-access.json",
+          "sha256": "0334fa4e3cdeb5107f7d4809f1bb6bf00a870dba99ea761e10ae1d3516364a30"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-recovery-origins/source-access.json",
+          "sha256": "ba9509813a50cf66d5a4857530306d5ada31c88b9ad4117eaec8279555c9252b"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-22-recovery-regions/source-access.json",
+          "sha256": "ec6f272d35ab0216cbe545cc370360157c0f3abd84c2fc7e22da74a5a3ebb4fb"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-23-ecology-regions/source-access.json",
+          "sha256": "64931d86a5541f2a1cfe4662d15acbb47f4dac77b7407413fd397d84c7d7460d"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-23-history-human/source-access.json",
+          "sha256": "b3af99c4529ed45c3a01b14f12c5681d5befbff93456559526b29ace71aced9f"
+        },
+        {
+          "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/source-access.json",
+          "sha256": "19202aebdb5966f1d02ef5a3ec01462a1757b4b2b08b49410b28c0d212e610e7"
+        }
+      ]
+    },
+    {
+      "check": "all 68 source inputs match current retained evidence",
+      "pass": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "check": "all 272 recount inputs match current evidence",
+      "pass": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "check": "generation script matches reviewed code",
+      "pass": true,
+      "actual": "30c04c56bfca16ed09f4969c3cd266ba6db5463308c2e4bfbe6123ad7ece6e33",
+      "expected": "30c04c56bfca16ed09f4969c3cd266ba6db5463308c2e4bfbe6123ad7ece6e33"
+    },
+    {
+      "check": "generation recount matches archived input",
+      "pass": true,
+      "actual": "dac0735aaf0ff0252b36b6f8ed8c61f6bdadf1a8927647278b10bbf019abb511",
+      "expected": "dac0735aaf0ff0252b36b6f8ed8c61f6bdadf1a8927647278b10bbf019abb511"
+    },
+    {
+      "check": "live code has identical reviewed bytes",
+      "pass": true,
+      "actual": "30c04c56bfca16ed09f4969c3cd266ba6db5463308c2e4bfbe6123ad7ece6e33",
+      "expected": "30c04c56bfca16ed09f4969c3cd266ba6db5463308c2e4bfbe6123ad7ece6e33"
+    },
+    {
+      "check": "live recount has identical archived bytes",
+      "pass": true,
+      "actual": "dac0735aaf0ff0252b36b6f8ed8c61f6bdadf1a8927647278b10bbf019abb511",
+      "expected": "dac0735aaf0ff0252b36b6f8ed8c61f6bdadf1a8927647278b10bbf019abb511"
+    },
+    {
+      "check": "live curation has identical archived bytes",
+      "pass": true,
+      "actual": "dab1cb0d5524d59ef0e7cd863928add97ffaf4cccec72cac286ab3ed4310dc9d",
+      "expected": "dab1cb0d5524d59ef0e7cd863928add97ffaf4cccec72cac286ab3ed4310dc9d"
+    },
+    {
+      "check": "same counterexample fails on v0.2",
+      "pass": true,
+      "actual": "full_text_explicit",
+      "expected": "full_text_explicit"
+    },
+    {
+      "check": "same counterexample passes on v0.3",
+      "pass": true,
+      "actual": "abstract_only",
+      "expected": "abstract_only"
+    },
+    {
+      "check": "supplement full document reading remains a general record",
+      "pass": true,
+      "actual": "full_text_explicit",
+      "expected": "full_text_explicit"
+    },
+    {
+      "check": "counterexample no longer counts a fully read original",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "genuine body excerpt on untyped alias remains partial",
+      "pass": true,
+      "actual": "partial_text",
+      "expected": "partial_text"
+    },
+    {
+      "check": "explicit complete original body on untyped alias remains full",
+      "pass": true,
+      "actual": "full_text_explicit",
+      "expected": "full_text_explicit"
+    },
+    {
+      "check": "counts maintain registered versus original versus read distinctions",
+      "pass": true,
+      "actual": [
+        814,
+        689,
+        212,
+        4,
+        167,
+        30
+      ],
+      "expected": [
+        814,
+        689,
+        212,
+        4,
+        167,
+        30
+      ]
+    },
+    {
+      "check": "independent study and total full-reading counts remain null",
+      "pass": true,
+      "actual": [
+        null,
+        null
+      ],
+      "expected": [
+        null,
+        null
+      ]
+    },
+    {
+      "check": "MO-R01 remains fixed without original article promotion",
+      "pass": true,
+      "actual": [
+        "full_text_explicit",
+        null
+      ],
+      "expected": [
+        "full_text_explicit",
+        null
+      ]
+    },
+    {
+      "check": "27 fixed coverage tests pass",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "27 fixed coverage tests run",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "check": "independent inventory regeneration succeeds",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "regenerated inventory byte-identical to frozen candidate",
+      "pass": true,
+      "actual": "5f3ba36408d2e29d92738f5478a75a675e884df4b245a437d1590e55575ae47e",
+      "expected": "5f3ba36408d2e29d92738f5478a75a675e884df4b245a437d1590e55575ae47e"
+    }
+  ],
+  "check_count": 33,
+  "checks_passed": 33,
+  "closed_findings": [
+    {
+      "finding_id": "SC-R01",
+      "decision": "修正確認",
+      "before_original_article_reading": "full_text_explicit",
+      "after_original_article_reading": "abstract_only",
+      "general_document_reading_preserved": "full_text_explicit",
+      "actual_data_records_groups_summary_changed": false
+    }
+  ],
+  "remaining_required_findings": [],
+  "source_coverage_recheck_completed": true,
+  "tests": {
+    "fixed_suite_count": 27,
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_abstract_stays_abstract (test_source_coverage.SourceCoverageTests.test_abstract_stays_abstract) ... ok\ntest_alias_supplement_only_full_read_does_not_promote_article (test_source_coverage.SourceCoverageTests.test_alias_supplement_only_full_read_does_not_promote_article) ... ok\ntest_attached_data_correction_and_thesis_are_not_original_articles (test_source_coverage.SourceCoverageTests.test_attached_data_correction_and_thesis_are_not_original_articles) ... ok\ntest_cli_records_actual_recount_and_script_hashes (test_source_coverage.SourceCoverageTests.test_cli_records_actual_recount_and_script_hashes) ... ok\ntest_complete_abstract_is_not_body_excerpt (test_source_coverage.SourceCoverageTests.test_complete_abstract_is_not_body_excerpt) ... ok\ntest_complete_resolution_text_is_full_document_but_not_original_article (test_source_coverage.SourceCoverageTests.test_complete_resolution_text_is_full_document_but_not_original_article) ... ok\ntest_confirmed_article_uses_reading_from_same_doi_alias (test_source_coverage.SourceCoverageTests.test_confirmed_article_uses_reading_from_same_doi_alias) ... ok\ntest_cultural_fulltext_is_not_full_original_scientific_article (test_source_coverage.SourceCoverageTests.test_cultural_fulltext_is_not_full_original_scientific_article) ... ok\ntest_different_editions_are_not_merged_by_title (test_source_coverage.SourceCoverageTests.test_different_editions_are_not_merged_by_title) ... ok\ntest_download_alone_is_not_read (test_source_coverage.SourceCoverageTests.test_download_alone_is_not_read) ... ok\ntest_explicit_access_limits_override_unread_section_names (test_source_coverage.SourceCoverageTests.test_explicit_access_limits_override_unread_section_names) ... ok\ntest_explicit_family_requires_unchanged_pointer_and_relationship (test_source_coverage.SourceCoverageTests.test_explicit_family_requires_unchanged_pointer_and_relationship) ... ok\ntest_explicit_supplement_belongs_to_parent (test_source_coverage.SourceCoverageTests.test_explicit_supplement_belongs_to_parent) ... ok\ntest_failed_attempt_does_not_erase_reading (test_source_coverage.SourceCoverageTests.test_failed_attempt_does_not_erase_reading) ... ok\ntest_figshare_metadata_does_not_promote_abstract_only_parent (test_source_coverage.SourceCoverageTests.test_figshare_metadata_does_not_promote_abstract_only_parent) ... ok\ntest_figure_number_next_to_japanese_text_is_reading_evidence (test_source_coverage.SourceCoverageTests.test_figure_number_next_to_japanese_text_is_reading_evidence) ... ok\ntest_full_read_requires_explicit_evidence (test_source_coverage.SourceCoverageTests.test_full_read_requires_explicit_evidence) ... ok\ntest_full_supplement_never_promotes_abstract_only_parent_article (test_source_coverage.SourceCoverageTests.test_full_supplement_never_promotes_abstract_only_parent_article) ... ok\ntest_fulltext_named_section_is_partial (test_source_coverage.SourceCoverageTests.test_fulltext_named_section_is_partial) ... ok\ntest_indexed_methods_read_in_japanese_survive_unavailable_whole_text (test_source_coverage.SourceCoverageTests.test_indexed_methods_read_in_japanese_survive_unavailable_whole_text) ... ok\ntest_japanese_method_excerpt_counts_as_partial (test_source_coverage.SourceCoverageTests.test_japanese_method_excerpt_counts_as_partial) ... ok\ntest_multi_id_access_record_preserves_each_source_and_provenance (test_source_coverage.SourceCoverageTests.test_multi_id_access_record_preserves_each_source_and_provenance) ... ok\ntest_same_doi_formats_collapse (test_source_coverage.SourceCoverageTests.test_same_doi_formats_collapse) ... ok\ntest_search_result_bibliography_is_not_body_results_read (test_source_coverage.SourceCoverageTests.test_search_result_bibliography_is_not_body_results_read) ... ok\ntest_unknown_independence_is_null (test_source_coverage.SourceCoverageTests.test_unknown_independence_is_null) ... ok\ntest_unread_body_in_location_does_not_promote_abstract (test_source_coverage.SourceCoverageTests.test_unread_body_in_location_does_not_promote_abstract) ... ok\ntest_unread_fulltext_is_not_read_just_because_body_or_table_is_named (test_source_coverage.SourceCoverageTests.test_unread_fulltext_is_not_read_just_because_body_or_table_is_named) ... ok\n\n----------------------------------------------------------------------\nRan 27 tests in 0.095s\n\nOK\n"
+  },
+  "reproduction": {
+    "fixture": [
+      {
+        "source_id": "S-main",
+        "doi": "10.1234/paper",
+        "source_type": "実証原著",
+        "readings": [
+          {
+            "access": "要旨のみ"
+          }
+        ]
+      },
+      {
+        "source_id": "S-untyped-supplement",
+        "doi": "10.1234/paper",
+        "source_type": null,
+        "title": "Supplementary material for the same paper",
+        "readings": [
+          {
+            "whole_work_read": true,
+            "read_scope": "補足資料のみを全頁閲読。原著本文未読。",
+            "locations_read": [
+              "Supplementary Information pp.1–3"
+            ]
+          }
+        ]
+      }
+    ],
+    "v0_2_actual": {
+      "publication_group_id": "PG-S-main",
+      "source_ids": [
+        "S-main",
+        "S-untyped-supplement"
+      ],
+      "dois": [
+        "10.1234/paper"
+      ],
+      "best_documented_reading": "full_text_explicit",
+      "original_article_reading": "full_text_explicit",
+      "reading_levels_observed": [
+        "abstract_only",
+        "full_text_explicit"
+      ],
+      "original_research_article_confirmed": true,
+      "independence_from_other_publications": null,
+      "grouping_rule": "same normalized DOI or explicitly documented publication family; no title-only merging"
+    },
+    "v0_3_actual": {
+      "publication_group_id": "PG-S-main",
+      "source_ids": [
+        "S-main",
+        "S-untyped-supplement"
+      ],
+      "dois": [
+        "10.1234/paper"
+      ],
+      "best_documented_reading": "full_text_explicit",
+      "original_article_reading": "abstract_only",
+      "reading_levels_observed": [
+        "abstract_only",
+        "full_text_explicit"
+      ],
+      "original_research_article_confirmed": true,
+      "independence_from_other_publications": null,
+      "grouping_rule": "same normalized DOI or explicitly documented publication family; no title-only merging"
+    }
+  },
+  "regeneration": {
+    "exit_code": 0,
+    "output_sha256": "5f3ba36408d2e29d92738f5478a75a675e884df4b245a437d1590e55575ae47e",
+    "stdout": "{\"publication_identity_groups_provisional\": 689, \"confirmed_original_publication_groups\": 212, \"confirmed_full_original_publications_minimum\": 4, \"confirmed_partial_original_publications_minimum\": 167, \"confirmed_abstract_only_original_publications\": 30, \"original_article_identity_unknown_groups\": 428, \"group_reading_category_counts\": {\"partial_text\": 585, \"full_text_explicit\": 5, \"abstract_only\": 47, \"unavailable\": 10, \"metadata_only\": 14, \"scope_unspecified\": 28}, \"original_article_reading_category_counts\": {\"partial_text\": 167, \"full_text_explicit\": 4, \"abstract_only\": 30, \"metadata_only\": 6, \"unavailable\": 5}, \"independent_studies_total\": null, \"all_original_articles_fully_read_total\": null, \"why_totals_unknown\": \"原著種別や読了記録が未確定の資料と、論文間の同一個体・データ再利用が残る。登録件数、DOIでまとめた刊行物、独立した研究は別の数。読了記録は内容の再現性や科学的受入を保証しない。\", \"registered_source_records\": 814, \"source_record_category_counts\": {\"partial_text\": 692, \"metadata_only\": 17, \"abstract_only\": 61, \"unavailable\": 10, \"scope_unspecified\": 29, \"full_text_explicit\": 5}}\n",
+    "stderr": ""
+  },
+  "limits": [
+    "確認された全読了4群は明記から数えた最小数で、全書の原著読了総数ではない。",
+    "原著本文の読了は全図画像・補足・生データ解析の完了を意味しない。",
+    "689は同 DOI と明示関係による暫定刊行物群で、独立研究の数ではない。",
+    "同じ自由記述形式の全将来表現を保証するものではない。記録が曖昧なら元記録へ戻る。"
+  ],
+  "reviewer_modified_production_code": false,
+  "science_or_acceptance_expanded": false
+}

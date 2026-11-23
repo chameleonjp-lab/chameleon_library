@@ -16,6 +16,7 @@ import re
 import subprocess
 from urllib.parse import unquote
 from validate_research import Validator, next_identifier
+from acceptance_decisions import load_question_decisions, DECISION_PATH
 
 READING_FIELDS = (
     "access_level", "access", "read_scope", "access_scope", "access_category",
@@ -128,29 +129,37 @@ def inspect_book(root, docs, ids):
                          "body_characters_excluding_whitespace": size,
                          "claim_ids": row.get("claim_ids", []), "source_ids": row.get("source_ids", []),
                          "origin": spec["origin"]}
-            if pid in replace_old:
-                excluded.append({**reference, "replaced_by_paragraph_id": replace_old[pid],
-                                 "reason": "旧稿は保持し、明示選択した修正段落へ置換。本文字数に二重加算しない。"})
-                continue
             if pid in replace_new:
                 reference["replaces_paragraph_id"] = replace_new[pid]
                 if row.get("replaces_paragraph_id") != replace_new[pid]:
                     errors.append("replacement map disagrees with selected paragraph: " + pid)
             elif row.get("replaces_paragraph_id"):
                 errors.append("unselected paragraph replacement: " + pid)
+            if pid in replace_old:
+                excluded.append({**reference, "replaced_by_paragraph_id": replace_old[pid],
+                                 "reason": "旧稿は保持し、明示選択した修正段落へ置換。本文字数に二重加算しない。"})
+                continue
             references.append(reference)
             n += 1
             chars += size
         result.append({**spec, "paragraphs": n, "body_characters_excluding_whitespace": chars})
     selected_by_id = {r["paragraph_id"]: r for r in references}
     excluded_by_id = {r["paragraph_id"]: r for r in excluded}
+    all_by_id = {**selected_by_id, **excluded_by_id}
     for old, new in replace_old.items():
         if old not in excluded_by_id:
             errors.append("replacement original missing: " + old)
-        if new not in selected_by_id:
+        if new not in all_by_id:
             errors.append("replacement target missing: " + new)
-        elif old in excluded_by_id and excluded_by_id[old]["chapter_id"] != selected_by_id[new]["chapter_id"]:
+        elif old in excluded_by_id and excluded_by_id[old]["chapter_id"] != all_by_id[new]["chapter_id"]:
             errors.append("replacement changes chapter: " + old + " -> " + new)
+        trail, cursor = set(), old
+        while cursor in replace_old:
+            if cursor in trail:
+                errors.append("replacement cycle: " + old)
+                break
+            trail.add(cursor)
+            cursor = replace_old[cursor]
     chapters = []
     for chapter in state["chapters"]:
         ch = chapter["chapter_id"]
@@ -238,11 +247,23 @@ def audit(root):
                   "full_original_articles_read_to_completion": None,
                   "reason": "資料登録、同一出版物、同一実験、原著全体の読了は別。該当節閲覧や同DOI数から全書の読了数・独立研究数を推計しない。"}
     book, book_inputs = inspect_book(root, v.documents, locations)
+    decisions = load_question_decisions(root, book['paragraphs'], questions)
+    for question in questions:
+        decision = decisions.get(question['question_id'])
+        if decision:
+            question['historical_answer_status'] = question['status']
+            question['status'] = decision['answer_status']
+            question['scientific_acceptance_completed'] = decision['scientific_acceptance_completed']
+            question['acceptance_basis'] = decision.get('acceptance_scope', '明示した現行審査記録を参照。')
+            question['decision_path'] = DECISION_PATH
+    accepted_questions = sum(q['scientific_acceptance_completed'] for q in questions)
     files.update(book_inputs)
     files.update(["docs/research/01-book-outline.md", "docs/research/validation-policy.json", BASE_BOOK + "manuscript-state.json"])
     files.update(["research/archives/B01-original/original/project-state.json", "research/batches/B01/project-state.json"])
     if BOOK_ADDITIONS in v.documents:
         files.add(BOOK_ADDITIONS)
+    if decisions:
+        files.add(DECISION_PATH)
     per_batch = []
     for batch in sorted(v.policy["batch_chapters"]):
         ids = [rid for rid in records if re.match(r"[SCLU]-" + batch + r"-", rid)]
@@ -252,13 +273,14 @@ def audit(root):
         if batch == "B01":
             # These legacy searches are not in the public archive. Never recycle
             # L001 just because the available record array is empty.
-            candidates["L"] = "L-B01-103"
-            candidate_notes["L"] = "旧管理記録の102件申告に基づく予約候補。公開外の元台帳を照合するまで新規発行しない。"
+            next_number = max(103, int(candidates["L"].rsplit("-", 1)[1]))
+            candidates["L"] = f"L-B01-{next_number:03}"
+            candidate_notes["L"] = "旧管理記録の非公開102件を予約し、公開追補の最大番号も含めて次番号を計算する。旧1〜102は再利用しない。"
         per_batch.append({"batch": batch, "record_counts_recountable": dict(by_batch[batch]),
                           "question_status_counts": dict(Counter(q["status"] for q in rows)),
                           "next_ids": candidates, "next_id_limitations": candidate_notes,
                           "unresolved_ids": [u["unresolved_id"] for u in unresolved if u["unresolved_id"].startswith("U-" + batch + "-")],
-                          "scientific_acceptance": 0})
+                          "scientific_acceptance": sum(q['scientific_acceptance_completed'] for q in rows)})
     # B01's 102 search rows are not distributed; a saved declaration cannot be recounted.
     missing = {"B01_searches": {"reported_count": 102, "recountable_rows": 0,
                                 "basis": "research/archives/B01-original/manifest.json",
@@ -276,7 +298,7 @@ def audit(root):
                           "script_sha256": digest(Path(__file__).read_bytes()),
                           "method": "SHA確認済み元台帳＋標準台帳＋現行followupsの正式配列を読む。固定稿・レビュー・ZIP内資料・台帳ビューを除外。本文は選択した正本と段落対応だけを計数。"},
             "summary": {"question_count": len(questions), "question_status_counts": dict(Counter(q["status"] for q in questions)),
-                        "scientifically_accepted_questions": 0, "record_counts_recountable": dict(counts),
+                        "scientifically_accepted_questions": accepted_questions, "record_counts_recountable": dict(counts),
                         "reported_but_not_recountable": missing,
                         "independent_study_count": None, "full_original_articles_read_to_completion": None,
                         "manuscript_characters": book["body_characters"], "manuscript_paragraphs": book["paragraph_count"],

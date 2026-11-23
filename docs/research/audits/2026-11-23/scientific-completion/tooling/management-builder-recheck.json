@@ -1,0 +1,99 @@
+{
+  "reviewer": "/root/species_selection",
+  "author": "/root",
+  "checked_at_utc": "2026-11-22T17:44:19.755374+00:00",
+  "reviewed_files": [
+    {
+      "path": "docs/research/audits/2026-11-23/scientific-completion/tooling/management-builder-revised.py",
+      "sha256": "315bda214f0ba0c38c5e6a5a4b61b2759fb81d43a5312d8b1cc7476f8ef9d604"
+    },
+    {
+      "path": "docs/research/audits/2026-11-23/scientific-completion/tooling/management-builder-decisions.json",
+      "sha256": "2fb68aadacf60157a54bd1a41f2b1b9ca797e97b42382013125f681afb16e817"
+    },
+    {
+      "path": "docs/research/audits/2026-11-23/scientific-completion/tooling/management-builder-review.json",
+      "sha256": "7f5e458094aa47124f2396552f13a800fa56cf218aa62b7d65484e5f618599ec"
+    }
+  ],
+  "revised_script_equals_live_script": true,
+  "scope": "固定初稿レビューの3必須修正＋入力SHA改善の再確認。実際の正式集計がまだ未生成のため、初稿時のscratch入力で実関数を実行した。全書の実出力照合ではない。",
+  "fixture_note": "本文なしケースは修正前B10 Q20-04を試験入力として保持したもの。現在のB10 v0.5評価は本文対応あり・不足であり、この試験はそれを変更しない。候補7段落と仮集計を含む試験専用データ。",
+  "results": [
+    {
+      "case": "body_absent",
+      "pass": true,
+      "body_exists": false,
+      "display": "本文対応は未確認。説明：不足。科学的受入：未完。野外の脅威や過去の評価の限定例と、正式評価・制度資料との違いを説明する箇所はある。"
+    },
+    {
+      "case": "object_blockers_and_next_sources",
+      "pass": true,
+      "displayed_scope": "全12属の関係を一本の確定樹として示す段階ではない。2026年研究との全節点比較、旧試料の現行種対応が残る。",
+      "displayed_need": "Tolley2013と2026年系統研究の全節点図・試料表・元配列を同じ現行名へ対応させる。"
+    },
+    {
+      "case": "completed_workflow_not_repeated_as_current_scientific_blocker",
+      "pass": true,
+      "original_retained": true,
+      "scientific_blocker_retained": true
+    },
+    {
+      "case": "manifest_includes_selection_script_and_read_time_management_hashes",
+      "pass": true,
+      "previous_management_input_count": 3,
+      "script_sha256": "315bda214f0ba0c38c5e6a5a4b61b2759fb81d43a5312d8b1cc7476f8ef9d604"
+    },
+    {
+      "case": "unaccepted_decision_keeps_sufficiency_and_blockers",
+      "pass": true,
+      "sufficiency": "限定",
+      "blockers_remain": true
+    },
+    {
+      "case": "valid_acceptance_applies_only_with_scope",
+      "pass": true,
+      "question_id": "Q20-01",
+      "outside_scope_retained": true
+    },
+    {
+      "case": "changed_accepted_body_rejected_before_outputs",
+      "pass": true,
+      "error": "Acceptance body changed Q20-01 SEL-CH20-P001"
+    },
+    {
+      "case": "changed_review_evidence_rejected_before_outputs",
+      "pass": true,
+      "error": "Changed acceptance evidence research/batches/B10/followups/2026-11-23-selection-originals/reviews/final-mapping-recheck.json"
+    },
+    {
+      "case": "stale_recount_acceptance_flag_rejected_before_outputs",
+      "pass": true,
+      "error": "Recount acceptance differs from validated decision Q01-01"
+    },
+    {
+      "case": "stale_recount_answer_status_rejected_before_outputs",
+      "pass": true,
+      "error": "Recount status differs from validated decision Q03-01"
+    },
+    {
+      "case": "stale_recount_acceptance_total_rejected_before_outputs",
+      "pass": true,
+      "error": "Recount acceptance summary differs from question rows"
+    }
+  ],
+  "checks_passed": 11,
+  "findings_resolved": [
+    "MB-R01",
+    "MB-R02",
+    "MB-R03",
+    "MB-R04"
+  ],
+  "remaining_required_code_corrections": [],
+  "whole_book_output_review_completed": false,
+  "pending": "正式current-recount/source-reading-inventory/review-cyclesと生成出力の対応を確認する。",
+  "reproduction_script": {
+    "path": "/workspace/scratch/ff30c1aff7b2/recheck_management_builder.py",
+    "sha256": "f4da6fe0588b20e22430bb8027f4da66e4de87a770083b8c4d0eb5e56a03a435"
+  }
+}

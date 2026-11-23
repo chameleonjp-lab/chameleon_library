@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "version": "v0.2-revised",
+  "kind": "年表への編集用追加候補",
+  "cutoff": "2026-11-20",
+  "new_historical_ids": false,
+  "new_scientific_claims": false,
+  "independent_recheck_completed": false,
+  "scope_note": "既存の主張と今回既読の原資料だけを年表へつなぐ。刊行年、地層推定年代、解析の入力条件と出力、人工材料の実験と生体の実験を別の欄にする。",
+  "entries": [
+    {
+      "candidate_id": "ME-TL-2013",
+      "publication_year": 2013,
+      "event_type": "分子系統と年代推定の研究の刊行",
+      "text": "Tolleyらがカメレオンの大規模な系統・年代研究を公表した。較正に使う化石の地層年代、計算前に与える年代の分布、計算後に推定される分岐年代を区別して読む。",
+      "geological_age": null,
+      "input_output_limit": "補足表S3は事前分布、S4は推定結果。公開ファイル名にinputとあっても、説明が出力樹なら入力設定の入手とは扱わない。18節点/8項目の相違と実入力の取得は未解決。",
+      "source_ids": [
+        "S-B01-001",
+        "S-B01-002",
+        "S-B01-073"
+      ],
+      "claim_ids": [
+        "C-B01-155",
+        "C-B01-161"
+      ],
+      "primary_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3619509/",
+        "https://datadryad.org/dataset/doi:10.5061/dryad.11350",
+        "https://zenodo.org/records/5008464"
+      ],
+      "locations_read": [
+        "Supplement Calibrations/TableS3/TableS4のWeb文字抽出",
+        "Dryad Usage notes / Zenodo12件のファイル説明"
+      ],
+      "visual_scope": "補足原画像は未取得。データ一覧は文字確認、12本体は未取得。",
+      "paragraph_ids": [
+        "ME-CH03-P003"
+      ],
+      "scientific_acceptance": false
+    },
+    {
+      "candidate_id": "ME-TL-2016",
+      "publication_year": 2016,
+      "publication_date": "2016-06-03",
+      "event_type": "マダガスカル大型2種群の年代推定研究の刊行",
+      "text": "FlorioとRaxworthyがFurcifer oustaletiとF. verrucosusの系統地理研究を公表した。方法節の1800万年前という較正条件と、結果の1670万年前、条件を替えた補足図S4の1640万年前は、入力と出力の別の数値として記録する。",
+      "geological_age": null,
+      "input_output_limit": "本文はminimum18Maとlognormal mean18Ma/SD0.13を記すが、実入力XMLは未取得。出力が18Maより若いことだけで下限の実装を断定しない。S4X1=16.4Maは化石＋生物地理の条件。",
+      "source_ids": [
+        "S-B01-011"
+      ],
+      "claim_ids": [
+        "C-B01-160"
+      ],
+      "primary_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0154144",
+        "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0154144.s004"
+      ],
+      "locations_read": [
+        "Methods divergence dating;Results;Supporting Information一覧",
+        "Supplementary Fig.S3/S4 原TIF画像、特にS4X1"
+      ],
+      "visual_scope": "S3/S4原図を画像確認。配布8件取得は入力XMLの取得とは異なる。",
+      "paragraph_ids": [
+        "ME-CH03-P004",
+        "ME-CH03-P005"
+      ],
+      "scientific_acceptance": false
+    },
+    {
+      "candidate_id": "ME-TL-2019",
+      "publication_year": 2019,
+      "event_type": "カメレオンに着想した人工材料の実験報告",
+      "text": "Dongらが、色を変える人工材料の縮みを支える層で抑える研究を公表した。補足では40℃の水浴後の自由な曲がり、窓越しの日光試験、水中のレーザー試験を分けて記録している。これらは人工材料での実測であり、生きたカメレオンの性能値ではない。",
+      "geological_age": null,
+      "input_output_limit": "熱応力計算の50%縮みを与える仮定は別欄に置く。独立試作数・各実演の反復数は未確定で、図の同一寸法表示を測定誤差ゼロとしない。",
+      "source_ids": [
+        "S-B18-004",
+        "S-B18-005"
+      ],
+      "claim_ids": [
+        "C-B18-075",
+        "C-B18-076",
+        "C-B18-077",
+        "C-B18-078"
+      ],
+      "primary_urls": [
+        "https://doi.org/10.1021/acsnano.9b04231",
+        "https://acs.figshare.com/articles/journal_contribution/Chameleon-Inspired_Strain-Accommodating_Smart_Skin/9804542",
+        "https://ndownloader.figshare.com/files/17590409"
+      ],
+      "locations_read": [
+        "Supporting Information pp.4–8 計算条件",
+        "pp.11–12 照射・引張試験の方法",
+        "p.16 Fig.S9 / p.20 Fig.S12"
+      ],
+      "visual_scope": "補足22頁文字読取、pp.3/4/16/20画像確認。動画は未視聴。",
+      "paragraph_ids": [
+        "ME-CH30-P001",
+        "ME-CH30-P002",
+        "ME-CH30-P003",
+        "ME-CH30-P004"
+      ],
+      "scientific_acceptance": false
+    },
+    {
+      "candidate_id": "ME-TL-2020",
+      "publication_year": 2020,
+      "publication_date": "2020-01-10",
+      "event_type": "既存のルシンガ標本の再検討と新種記載の刊行",
+      "text": "Čerňanskýらが、ルシンガ島の標本KNM-RU18340をCalumma benovskyiの基準標本として記載した。約1800万年前は付着する岩石などから推定した地層の年代であり、この論文の刊行年2020年とも、骨の直接測年とも別である。",
+      "geological_age": {
+        "value": "約1800万年前",
+        "unit": "年",
+        "basis": "R107の地層境界と付着matrixから、Hiwegi層の基底付近に由来する可能性が高いとした判断",
+        "direct_fossil_date": false
+      },
+      "input_output_limit": "先行測年の引用や2016学会要旨のHiwegi全体18.0–18.3Maを、R107の直接測年や単一標本の厳密年代へ読み替えない。",
+      "source_ids": [
+        "S-B01-003"
+      ],
+      "claim_ids": [
+        "C-B01-158",
+        "C-B01-159"
+      ],
+      "primary_urls": [
+        "https://www.nature.com/articles/s41598-019-57014-5",
+        "https://static-content.springer.com/esm/art:10.1038%2Fs41598-019-57014-5/MediaObjects/41598_2019_57014_MOESM2_ESM.pdf"
+      ],
+      "locations_read": [
+        "main Holotype",
+        "Supplementary Data1 PDFp.2 Geological setting、pp.44–45 refs7–12"
+      ],
+      "visual_scope": "補足p.2原画像を確認。1992年原記載と1988年原測年全文は未取得。",
+      "paragraph_ids": [
+        "ME-CH03-P001",
+        "ME-CH03-P002"
+      ],
+      "scientific_acceptance": false
+    }
+  ]
+}

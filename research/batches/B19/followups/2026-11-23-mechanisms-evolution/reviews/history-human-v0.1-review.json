@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/mechanisms_evolution",
+  "reviewed_at_utc": "2026-11-22T17:09:49.442196+00:00",
+  "is_independent_ai_review": true,
+  "human_peer_review": false,
+  "target_manifest": "research/batches/B19/followups/2026-11-23-history-human/drafts/v0.1-initial/manifest.json",
+  "target_manifest_sha256": "e192852bd3b31ebe314d771c9b17dab27965050b70cc8eaec58e4b5d2192f37a",
+  "report_path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/reviews/history-human-v0.1-review.md",
+  "report_sha256": "aeeea9e0268bc8d8691281062dd1d680fa34e585dc77b0283741bdeae14cfc39",
+  "scope": {
+    "new_paragraphs_read": 12,
+    "formal_question_text_and_sufficiency_rows_read": 45,
+    "all_45_questions_primary_sources_reread": false,
+    "all_nine_chapters_scientifically_accepted": false,
+    "source_reading_scope": "MDの今期実読範囲を参照。CH21主要原典は再読せず。CITES決議は2頁本文テキスト、画像は未確認。"
+  },
+  "findings": [
+    {
+      "id": "HH-ME-R01",
+      "severity": "high",
+      "category": "integration",
+      "target": [
+        "research-records.json",
+        "README.md",
+        "paragraph-map.json",
+        "question-assessment.json"
+      ],
+      "summary": "正式台帳の名称・参照を統一し、各Bへの輸出は別途一致確認する。",
+      "required": true
+    },
+    {
+      "id": "HH-ME-R02",
+      "severity": "medium",
+      "category": "substantive",
+      "target": [
+        "HH-CH28-P011",
+        "C-B16-036"
+      ],
+      "summary": "2021年5月を取引年でなく報告様式改訂の境界と明記する。",
+      "required": true
+    },
+    {
+      "id": "HH-ME-R03",
+      "severity": "high",
+      "category": "substantive",
+      "target": [
+        "HH-CH28-P022",
+        "C-B16-038"
+      ],
+      "summary": "親の交配が管理環境内で行われることと、繁殖群取得・補充の野生での種の存続への非有害性を原文の範囲で記す。",
+      "required": true
+    },
+    {
+      "id": "HH-ME-R04",
+      "severity": "low",
+      "category": "source_locator",
+      "target": [
+        "SA-HH-006"
+      ],
+      "summary": "実在する見出しExperimental design／Immunohistochemistry／Immunohistochemical methodsへ修正する。",
+      "required": true
+    },
+    {
+      "id": "HH-ME-R05",
+      "severity": "medium",
+      "category": "assessment",
+      "target": [
+        "Q22-05",
+        "Q23-02",
+        "Q25-03",
+        "Q26-05",
+        "question-assessment.json"
+      ],
+      "summary": "正式質問に求められない網羅的調査未完だけで本文十分性を限定としない。実際の本文不足と原資料確認の不足を分け再判定。",
+      "required": true
+    }
+  ],
+  "question_acceptance": {
+    "Q28-02": {
+      "status": "修正後固定稿の再確認まで未受入",
+      "candidate": true,
+      "formal_question": "公式の取引記録は、年、輸出入の報告側、由来、目的、単位、対象物で何を数えているか。",
+      "six_fields_covered": true,
+      "required_findings": [
+        "HH-ME-R02",
+        "HH-ME-R03"
+      ],
+      "does_not_accept_entire_chapter": true,
+      "does_not_validate_actual_trade_counts": true
+    }
+  },
+  "manifest_file_checks": [
+    {
+      "path": "README.md",
+      "sha256": "55e7a8f755e7895432803d8d5bc27b2a2e8dfeebcde647007f389b5045ab753f",
+      "matches": true
+    },
+    {
+      "path": "research-records.json",
+      "sha256": "bbd8c7bddb8f7a1f439bd45629db91bd978d9ff6d81c9c7edb14de72193248d2",
+      "matches": true
+    },
+    {
+      "path": "source-access.json",
+      "sha256": "496392bdafe3bb025ce886872d4b7bfa8264c68a315c36dcb9d9832bd219078b",
+      "matches": true
+    },
+    {
+      "path": "paragraph-map.json",
+      "sha256": "4eef25a55551485a7b5885e01b7bc58c8a3db95997116653f15581810dccc67b",
+      "matches": true
+    },
+    {
+      "path": "question-assessment.json",
+      "sha256": "719727e61973ffde246d1d4769510481a9638b98dd1e6b2e24dcbf824f41aa76",
+      "matches": true
+    },
+    {
+      "path": "chapter-assessment.json",
+      "sha256": "aad73ac7cb9f922643bb7206770283834e2d9abc005c246d1f71e3c4874c17ff",
+      "matches": true
+    },
+    {
+      "path": "acceptance-candidate-Q28-02.md",
+      "sha256": "844448ca45902fe5c22fa47415f7e458f95611bd1a0b0ced1601a657d4ff7401",
+      "matches": true
+    },
+    {
+      "path": "priority-and-coverage.md",
+      "sha256": "2bef617cc99d2fe13934d992ed4707c708f9b4942ecf9af0449a9cb358ac46ec",
+      "matches": true
+    },
+    {
+      "path": "validation.json",
+      "sha256": "6aeb506f746d90054e8aae67c118a6ff858b42a7a663a64fd4b8262db1a64810",
+      "matches": true
+    },
+    {
+      "path": "chapters/CH21.md",
+      "sha256": "15f26626b7588b9fd19bcbd4413e9e675f85ce446abfba3b43f8ec4ec717139c",
+      "matches": true
+    },
+    {
+      "path": "chapters/CH22.md",
+      "sha256": "2c2cfb6dccf5dcbac3c6df37f800c6ca969a60df0a2fdb7caf311f7d658fc3a3",
+      "matches": true
+    },
+    {
+      "path": "chapters/CH23.md",
+      "sha256": "b91ef3d97061f88d60e22403144c8389536b51d9a8f40922dc6e337590346cc7",
+      "matches": true
+    },
+    {
+      "path": "chapters/CH24.md",
+      "sha256": "73c57cc14e90db39b79a1658b8b5c5b9d62d253519b62f82a8122322cbde4b53",
+      "matches": true
+    },
+    {
+      "path": "chapters/CH25.md",
+      "sha256": "de29bffd7be2eaff37a29b1cf9d42e78f5896537d0842f1dadeef1543ad1cbea",
+      "matches": true
+    },
+    {
+      "path": "chapters/CH26.md",
+      "sha256": "4929a0cda46d378a6f68da87278cc865a82921aa05b33744f4b552450209014c",
+      "matches": true
+    },
+    {
+      "path": "chapters/CH27.md",
+      "sha256": "32d070ec701452f9af9277a4059fe9e1f06bd967c354becc22205d566019e6ef",
+      "matches": true
+    },
+    {
+      "path": "chapters/CH28.md",
+      "sha256": "2b126bbf015d8121fb1be27cae097e8cd556a1dea5458982feee786650b759e6",
+      "matches": true
+    },
+    {
+      "path": "chapters/CH29.md",
+      "sha256": "3230dd239b45ba846f2d8e366a737daad9a7f5cc6e9e6a4a37998e4b026043c7",
+      "matches": true
+    }
+  ],
+  "source_file_checks": [
+    {
+      "source_id": "S-B11-023",
+      "filename": "gri_observations00belo.pdf",
+      "sha256": "eca3208e000c223f9a0ce218c63419d4443d5a05b81a31e6f7e47f0988f1ce9b",
+      "matches": true
+    },
+    {
+      "source_id": "S-B11-026",
+      "filename": "belon1555.pdf",
+      "sha256": "cea5722d9093eb73e029aabf7d396c0fc24104807577c558f422a1e4fd25f8d2",
+      "matches": true
+    },
+    {
+      "source_id": "S-B11-027",
+      "filename": "obseruationsdep00belo.pdf",
+      "sha256": "24108f1fa13577aef80f781c250dee748b74d985e5a34f0716a200cf2f9ae5c6",
+      "matches": true
+    },
+    {
+      "source_id": "S-B12-002",
+      "filename": "renel1910-II.pdf",
+      "sha256": "c233fce3993a9bdf071b72bb3d661e9d89c11696eb409d37bb841d35cfc990ce",
+      "matches": true
+    },
+    {
+      "source_id": "S-B15-009",
+      "filename": "haxhiu2014.xml",
+      "sha256": "09aa69e77a767d69097ddb9fc7c334c2bfcaf5fcae7c6d406da1719c270744ac",
+      "matches": true
+    },
+    {
+      "source_id": "S-B16-001",
+      "filename": "cites-guide.pdf",
+      "sha256": "b3127e84a5126bc6314ff9ac36c3b836474cc533d7f368f2a8cb986266244d89",
+      "matches": true
+    },
+    {
+      "source_id": "S-B17-016",
+      "filename": "holland2010.pdf",
+      "sha256": "3281e6d96a361f078af58523a57e0c4eb1ec654c47b96f4606791b116b8bfe7d",
+      "matches": true
+    }
+  ]
+}

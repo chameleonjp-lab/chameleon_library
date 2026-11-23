@@ -1,0 +1,426 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/history_culture",
+  "review_type": "別担当AIによる改訂固定稿の再確認",
+  "human_peer_review": false,
+  "reviewed_at_utc": "2026-11-22T17:35:59.963620+00:00",
+  "target_manifest": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.2-revised/manifest.json",
+  "target_manifest_sha256": "c79fe1a4b05adefc61115452fe63b285f607b690768d260de61a1ed6ae1c6ad2",
+  "initial_review_path": "research/batches/B19/followups/2026-11-23-history-human/review-of-mechanisms-v0.1.json",
+  "initial_review_sha256": "1b3bb6230b22486180dd5c19e7000ca3ae601fe14088fc80e8cbe3e5d22effd5",
+  "independent_recheck_completed": true,
+  "scope": {
+    "new_or_revised_paragraphs_read": 15,
+    "formal_question_texts_and_reason_records_read": 45,
+    "additional_inherited_paragraphs_read": 47,
+    "original_findings_rechecked": 4,
+    "timeline_entries_rechecked": 4,
+    "full_originals_for_all_45_questions_reread": false,
+    "description": "全15候補段落、45問の正式文と判定理由、初稿で軸の混同を指摘した4問の継承47段落を読む。原資料確認は下記の指定範囲。本文十分性を科学的受入に自動転換しない。"
+  },
+  "mechanical_checks": {
+    "fixed_files_checked": 20,
+    "all_target_files_match": true,
+    "target_file_checks": [
+      {
+        "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.2-revised/CH03-revision.md",
+        "expected_sha256": "ae127c28f6b8066419d128484e79a0a9e157573bd1a09ae74b451ae0106da008",
+        "actual_sha256": "ae127c28f6b8066419d128484e79a0a9e157573bd1a09ae74b451ae0106da008",
+        "match": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.2-revised/CH08-revision.md",
+        "expected_sha256": "1b06de86023436fe11ed587aee41e150c08c5c0cbe2cccb258b536d50f7975ed",
+        "actual_sha256": "1b06de86023436fe11ed587aee41e150c08c5c0cbe2cccb258b536d50f7975ed",
+        "match": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.2-revised/CH10-revision.md",
+        "expected_sha256": "1f27a79bd4fe519e6e9f9a07af092b5a786044cf2091de5fa3629fbe8ac54cce",
+        "actual_sha256": "1f27a79bd4fe519e6e9f9a07af092b5a786044cf2091de5fa3629fbe8ac54cce",
+        "match": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.2-revised/CH13-revision.md",
+        "expected_sha256": "fbf3017ffb5996fb8661a144b7633cf3bc8bd8052e913204984d447ab98b2023",
+        "actual_sha256": "fbf3017ffb5996fb8661a144b7633cf3bc8bd8052e913204984d447ab98b2023",
+        "match": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.2-revised/CH30-revision.md",
+        "expected_sha256": "e916f778bae7813ee4a34238c3a6d1f249b40c30d45ffaa517ebd79b82ce66b8",
+        "actual_sha256": "e916f778bae7813ee4a34238c3a6d1f249b40c30d45ffaa517ebd79b82ce66b8",
+        "match": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.2-revised/README.md",
+        "expected_sha256": "d6c7142b7eaadec9d71b97b87fd761f3b92814179a20b537bff27b05181df726",
+        "actual_sha256": "d6c7142b7eaadec9d71b97b87fd761f3b92814179a20b537bff27b05181df726",
+        "match": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.2-revised/acceptance-candidates-Q30-04-05.md",
+        "expected_sha256": "70a64689a37a9eedefbb2b8c4837452c4771862aeb25212042b741b5e24537bc",
+        "actual_sha256": "70a64689a37a9eedefbb2b8c4837452c4771862aeb25212042b741b5e24537bc",
+        "match": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.2-revised/calculations.json",
+        "expected_sha256": "c187faae8a367fdd6b80ca65f6b79e2ab0a29ea504ed5e7c8e944c1146686811",
+        "actual_sha256": "c187faae8a367fdd6b80ca65f6b79e2ab0a29ea504ed5e7c8e944c1146686811",
+        "match": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.2-revised/chapter-dispositions.json",
+        "expected_sha256": "a63b4b29006b63a71bb00f7863d310d16b2aac2c9777baeb5c1620c0f6f98c2c",
+        "actual_sha256": "a63b4b29006b63a71bb00f7863d310d16b2aac2c9777baeb5c1620c0f6f98c2c",
+        "match": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.2-revised/input-manifest.json",
+        "expected_sha256": "2a481effb36a3e1ce60c5590e8501b4b5c70997e37799339c0b5c626b50ceb4c",
+        "actual_sha256": "2a481effb36a3e1ce60c5590e8501b4b5c70997e37799339c0b5c626b50ceb4c",
+        "match": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.2-revised/paragraph-map.json",
+        "expected_sha256": "2597931fae227b624e46f96db065927e057e368881369df73a12fcd2d6bceba5",
+        "actual_sha256": "2597931fae227b624e46f96db065927e057e368881369df73a12fcd2d6bceba5",
+        "match": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.2-revised/question-assessment.json",
+        "expected_sha256": "034fb32a32cbdc0b618d7a6a4d270bd754d0013992cd2bba03a316baf5aad17d",
+        "actual_sha256": "034fb32a32cbdc0b618d7a6a4d270bd754d0013992cd2bba03a316baf5aad17d",
+        "match": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.2-revised/records.json",
+        "expected_sha256": "0911197a72d9f1f36a1238d8b80f6de1a948f9558cc594281d9a291413db20db",
+        "actual_sha256": "0911197a72d9f1f36a1238d8b80f6de1a948f9558cc594281d9a291413db20db",
+        "match": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.2-revised/review-response.json",
+        "expected_sha256": "da14e338b10713f2e3f1cc351306d09728f240291ba654eca0731598fd8b5231",
+        "actual_sha256": "da14e338b10713f2e3f1cc351306d09728f240291ba654eca0731598fd8b5231",
+        "match": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.2-revised/review-response.md",
+        "expected_sha256": "3c278011673c23de8b73578a4709f9d720b54898dda59924989721714559a5e1",
+        "actual_sha256": "3c278011673c23de8b73578a4709f9d720b54898dda59924989721714559a5e1",
+        "match": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.2-revised/revision-input-manifest.json",
+        "expected_sha256": "92dfa1353a63e3417ecd80c37b30ae32c07eb7844e5dd4256da71ef51213e49e",
+        "actual_sha256": "92dfa1353a63e3417ecd80c37b30ae32c07eb7844e5dd4256da71ef51213e49e",
+        "match": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.2-revised/source-access.json",
+        "expected_sha256": "19202aebdb5966f1d02ef5a3ec01462a1757b4b2b08b49410b28c0d212e610e7",
+        "actual_sha256": "19202aebdb5966f1d02ef5a3ec01462a1757b4b2b08b49410b28c0d212e610e7",
+        "match": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.2-revised/source-file-inventory.json",
+        "expected_sha256": "bb5711f643410f394e702aa36db8021965b067a2160a2f3d4f1c7045f921605d",
+        "actual_sha256": "bb5711f643410f394e702aa36db8021965b067a2160a2f3d4f1c7045f921605d",
+        "match": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.2-revised/timeline-additions.json",
+        "expected_sha256": "b121d2d1856f48e48aa7ed4db52cc427554087cf1992a2d16dde1e492851bb3e",
+        "actual_sha256": "b121d2d1856f48e48aa7ed4db52cc427554087cf1992a2d16dde1e492851bb3e",
+        "match": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.2-revised/verification.json",
+        "expected_sha256": "1f4e09ba23f628fa2dc626fa0d0aa043881eca187c9fe75bb3c5d222caf39694",
+        "actual_sha256": "1f4e09ba23f628fa2dc626fa0d0aa043881eca187c9fe75bb3c5d222caf39694",
+        "match": true
+      }
+    ],
+    "project_source_record": "S-B18-020",
+    "project_source_file_hashes_checked_before_report": 10,
+    "project_source_hashes_matched_when_read": true,
+    "formal_register_mutated_by_reviewer": false,
+    "project_source_file_checks": [
+      {
+        "record_path": "docs/research/01-book-outline.md",
+        "expected_sha256": "416341f499a26cde6f954a2d4d9e9c4d7ad7f039b4788ccb9b8d7348584d4415",
+        "actual_sha256": "416341f499a26cde6f954a2d4d9e9c4d7ad7f039b4788ccb9b8d7348584d4415",
+        "match": true
+      },
+      {
+        "record_path": "docs/research/03-evidence-templates.md",
+        "expected_sha256": "bddeebf7798fd4639dae87f6ad3308910768ec51f4e57966ab628919c9f0d296",
+        "actual_sha256": "bddeebf7798fd4639dae87f6ad3308910768ec51f4e57966ab628919c9f0d296",
+        "match": true
+      },
+      {
+        "record_path": "docs/research/09-chapter-acceptance.md",
+        "expected_sha256": "507ba9a2e90fea4ae20d16c341f9e462e6184b15d218fac81c4356d519c9e4c9",
+        "actual_sha256": "507ba9a2e90fea4ae20d16c341f9e462e6184b15d218fac81c4356d519c9e4c9",
+        "match": true
+      },
+      {
+        "record_path": "docs/research/chapter-register.json",
+        "expected_sha256": "0a82208921c7a5b68bdc3ed575248ea170598a4bba3fa84457cb5ed103db90a1",
+        "actual_sha256": "0a82208921c7a5b68bdc3ed575248ea170598a4bba3fa84457cb5ed103db90a1",
+        "match": true
+      },
+      {
+        "record_path": "docs/research/current-manuscript-additions.json",
+        "expected_sha256": "0e9971f8b1d533c1ee1048074f90c2589a43a9f9ea0d21f8b26b674e82ddce4c",
+        "actual_sha256": "0e9971f8b1d533c1ee1048074f90c2589a43a9f9ea0d21f8b26b674e82ddce4c",
+        "match": true
+      },
+      {
+        "record_path": "research/batches/B00/species-index.json",
+        "expected_sha256": "f7303caa2b4cceaa6f246e8989cba6f7d34c89f346c435444c08f49b2f51a9e9",
+        "actual_sha256": "f7303caa2b4cceaa6f246e8989cba6f7d34c89f346c435444c08f49b2f51a9e9",
+        "match": true
+      },
+      {
+        "record_path": "research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/paragraph-map.json",
+        "expected_sha256": "e06b0a067915911b1022963a347307884c727ffe0c07bd0f003f0ff7cf6a9604",
+        "actual_sha256": "e06b0a067915911b1022963a347307884c727ffe0c07bd0f003f0ff7cf6a9604",
+        "match": true
+      },
+      {
+        "record_path": "research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/manuscript-state.json",
+        "expected_sha256": "4e5c2763e3b3f687282c12c669f3a2947d80fc11f22fd11ad98ca6bb9c5abf13",
+        "actual_sha256": "4e5c2763e3b3f687282c12c669f3a2947d80fc11f22fd11ad98ca6bb9c5abf13",
+        "match": true
+      },
+      {
+        "record_path": "research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/species-index.md",
+        "expected_sha256": "7462785b9b87598ad45fd28f7002b1e2031fde23f69eb1051f86b116ef84f084",
+        "actual_sha256": "7462785b9b87598ad45fd28f7002b1e2031fde23f69eb1051f86b116ef84f084",
+        "match": true
+      },
+      {
+        "record_path": "research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/index-candidates.md",
+        "expected_sha256": "ff03a73be9812dfad47e4872cad814b8b295d033f865cd08f49f6b65696ca50a",
+        "actual_sha256": "ff03a73be9812dfad47e4872cad814b8b295d033f865cd08f49f6b65696ca50a",
+        "match": true
+      }
+    ]
+  },
+  "resolved_findings": [
+    {
+      "id": "ME-HH-R01",
+      "status": "解消",
+      "target": [
+        "ME-CH03-P003"
+      ],
+      "evidence": "Dryadと対応するZenodoの公開記録と修正し、移管という技術的・制度的関係を断定しない。ファイル名と説明、一覧閲覧と本体未取得を分けている。"
+    },
+    {
+      "id": "ME-HH-R02",
+      "status": "本文の不足を解消",
+      "target": [
+        "ME-CH30-P006",
+        "ME-CH30-P007"
+      ],
+      "evidence": "新発見の資料・主張・質問・未解決・段落と、分類改訂の旧名/採用名/T番号、統合分割、全種/用語索引候補、種解説・地域集計、章台帳・正本選択まで具体化。実在の編集規則・索引記録と照合した。科学的受入の決定とは別。"
+    },
+    {
+      "id": "ME-HH-R03",
+      "status": "本文の不足を解消",
+      "target": [
+        "ME-CH30-P005"
+      ],
+      "evidence": "人工舌の実証、到達範囲を拡大する誇張、非接触の光で引く独自設定の三者を同じ例で区別。公式原著の0.70m・0.016kgとFig.4を確認し、別試験の0.72mや生体能力と混ぜていない。"
+    },
+    {
+      "id": "ME-HH-R04",
+      "status": "解消",
+      "target": [
+        "Q03-05",
+        "Q04-04",
+        "Q05-05",
+        "Q09-05"
+      ],
+      "evidence": "正式問と実本文へ戻り、原著全面再読や正式問にない全件再解析を本文不足の理由にしない記述へ変更。継承47段落を実読し、本文十分と原資料・独立確認・科学的受入の別軸化を確認。"
+    }
+  ],
+  "new_findings": [],
+  "textual_sufficiency_rechecks": [
+    {
+      "question_id": "Q30-04",
+      "formal_question": "芸術や創作で生き物の特徴を使うとき、観察された事実、誇張、独自設定をどう整理できるか。",
+      "paragraphs": [
+        {
+          "paragraph_id": "ME-CH30-P005",
+          "text_sha256": "5e630a2b8f2be431fbd0a5df05b17da4ac5d765bda17584df01693d26eea538c"
+        }
+      ],
+      "answer_sufficiency": "十分",
+      "full_formal_question_text_scope_met": true,
+      "reason": "三者を一例で説明し、実験結果として扱える範囲と本書の編集提案を明示する。特定作品の作者意図を推定していない。",
+      "scientific_acceptance": {
+        "accepted": false,
+        "status": "保留",
+        "reason": "rootの個別受入判断に従い、今回は本文十分性と初稿指摘の解消を確認する。科学的受入台帳へ加算しない。"
+      }
+    },
+    {
+      "question_id": "Q30-05",
+      "formal_question": "新しい発見や分類改訂を受けて、この本のどの記録を更新すればよいか。",
+      "paragraphs": [
+        {
+          "paragraph_id": "ME-CH30-P006",
+          "text_sha256": "81059756b3d86cd8e87416af9bfa93ab90987b1cee335469b8e7727e88496c6f"
+        },
+        {
+          "paragraph_id": "ME-CH30-P007",
+          "text_sha256": "65febd8ab548f291967f822a536899d33b819d476bbdbe9d7110020e9be450cb"
+        }
+      ],
+      "answer_sufficiency": "十分",
+      "full_formal_question_text_scope_met": true,
+      "reason": "新発見と分類改訂の両方について、資料から本文・索引・種番号対応・地域集計・正本選択・状態/版記録まで具体的に答える。更新手順の一部に正式問を縮めていない。",
+      "scientific_acceptance": {
+        "accepted": false,
+        "status": "保留",
+        "reason": "rootの個別受入判断に従い、今回は本文十分性と初稿指摘の解消を確認する。全241種の分類や全索引を再検証した確認ではない。"
+      }
+    },
+    {
+      "question_id": "Q03-05",
+      "answer_sufficiency": "十分という本文判定に異論なし",
+      "scientific_acceptance": false,
+      "scope": "継承本文と正式問の対応。全引用原著の再読や一括科学受入はしていない。"
+    },
+    {
+      "question_id": "Q04-04",
+      "answer_sufficiency": "十分という本文判定に異論なし",
+      "scientific_acceptance": false,
+      "scope": "継承本文と正式問の対応。全引用原著の再読や一括科学受入はしていない。"
+    },
+    {
+      "question_id": "Q05-05",
+      "answer_sufficiency": "十分という本文判定に異論なし",
+      "scientific_acceptance": false,
+      "scope": "継承本文と正式問の対応。全引用原著の再読や一括科学受入はしていない。"
+    },
+    {
+      "question_id": "Q09-05",
+      "answer_sufficiency": "十分という本文判定に異論なし",
+      "scientific_acceptance": false,
+      "scope": "継承本文と正式問の対応。全引用原著の再読や一括科学受入はしていない。"
+    }
+  ],
+  "primary_rechecks": [
+    {
+      "source_ids": [
+        "S-B18-001"
+      ],
+      "title": "Hatakeyama et al. 2013 人工舌の原著",
+      "url": "https://www.jstage.jst.go.jp/article/jsmermd/2013/0/2013__1A2-A12_1/_pdf",
+      "retrieval_refs": [
+        "turn338420458view0"
+      ],
+      "locations_read": "PDF pp.2–3 §1.1–1.3、Fig.4の本文と実画像。全4頁の全科学事項を再検証したものではない。",
+      "cached_original_sha256": "42b6f5b4f33c30f63bfa486e963e1ab2a71077bd81dcb2df891bc550f457cd09",
+      "findings": "Fig.4側は0.70m、金属製対象0.016kg。§1.3の別試験は0.72mであり混同しない。図の捕獲・引き戻し連続像を確認。対象16gと装置1.55gを区別。"
+    },
+    {
+      "source_ids": [
+        "S-B18-020"
+      ],
+      "title": "本書の編集原記録",
+      "locations_read": [
+        "docs/research/09-chapter-acceptance.md 全文",
+        "docs/research/03-evidence-templates.md §1、§7.1–7.2、§8、§9、§11",
+        "docs/research/01-book-outline.md Q30-04/05、付録A–E、章間再利用説明",
+        "chapter-register/current-manuscript-additionsの構造とCH30指定",
+        "B00/species-index.jsonの241件とT0001項目",
+        "既存統合版species-index.md/index-candidates.mdの冒頭と項目例"
+      ],
+      "findings": "索引は現在の候補段階を維持。旧名・採用名・T対応と分割統合履歴、正本選択、機械検査と科学的受入の区別を確認。10参照ファイルのハッシュを照合した。全分類項目を再審査したわけではない。"
+    },
+    {
+      "source_ids": [
+        "S-B01-002"
+      ],
+      "title": "Tolley2013と公開補足",
+      "urls": [
+        "https://www.researchgate.net/publication/236088052_Large_scale_phylogeny_of_chameleons_suggests_African_origins_and_rapid_Eocene_radiation",
+        "https://doi.org/10.5061/dryad.11350",
+        "https://zenodo.org/records/5008464"
+      ],
+      "retrieval_refs": [
+        "turn938477340view0",
+        "turn938477340view1",
+        "turn938477340view2",
+        "turn747640449search1"
+      ],
+      "locations_read": "著者公開版のCalibrations、Table S3/S4、Fig.S4 legendの文字抽出。Dryad/Zenodoの対応は初稿時の一覧確認を継承。",
+      "findings": "補足の18 nodesという記述と主文・図側の8校正点を実見。Table S3は設定、S4は推定結果で、18対8は未解決を維持。ファイル本体の取得成功・全解析再現とはしない。",
+      "limitations": "PMC直接openはcaptcha。著者公開版全55頁や表画像を全面読了したとはしない。"
+    },
+    {
+      "source_ids": [
+        "S-B01-011"
+      ],
+      "title": "Florio2016",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0154144",
+      "retrieval_refs": [
+        "turn856491759view2"
+      ],
+      "locations_read": "公式Methodsの校正記述と刊行情報を再確認。補足S4画像のX1=16.4は初稿レビューで実読済み。",
+      "findings": "June3,2016刊行と推定入力/出力の区別を維持。S4の16.4を入力した下限としない。入力XML未取得と18Ma記述の問題を解決済みにしない。"
+    },
+    {
+      "title": "Dong2019公式補足",
+      "locations_read": "初稿独立レビューのPDF pp.4–8、11–12、16、20を継承。S9とS12は実画像確認済み。",
+      "findings": "50K/50%のモデル条件、拘束、自由曲げ、室内窓辺の日光と水中レーザー試験を分けた本文を再読。2019刊行を人工物の条件付き実験として年表に置き、生体性能や屋外耐候性へ広げない。",
+      "limitations": "今回全22頁を新たに全面再読したという扱いにはしない。"
+    },
+    {
+      "title": "Čerňanský2020の原著・地質補足",
+      "url": "https://www.nature.com/articles/s41598-019-57014-5",
+      "retrieval_refs": [
+        "turn747640449search0",
+        "turn747640449search3"
+      ],
+      "locations_read": "原著PDF pp.1–2（標題、ホロタイプ、産地・年代）を再読。地質補足p.2画像のprobableは初稿レビューを継承。",
+      "cached_original_sha256": "72a54382075dbdbacca2b9bcc391ff1755112a166150050c80ae4c95f220e4d0",
+      "findings": "2020年1月10日は刊行日。標本KNM-RU18340、R107、Hiwegi帰属とprobableの留保、層の年代と骨の直接測年を区別。",
+      "limitations": "出版社本文直接openは500だったため、既取得の原著PDFを読んだ。1992年原著を新たに読んだ確認ではない。"
+    }
+  ],
+  "timeline_rechecks": [
+    {
+      "candidate_id": "ME-TL-2013",
+      "verdict": "刊行年と内容の対応に新たな重大問題なし",
+      "scope": "設定/推定出力、18対8未解決、本体未取得を維持。"
+    },
+    {
+      "candidate_id": "ME-TL-2016",
+      "verdict": "刊行年と内容の対応に新たな重大問題なし",
+      "scope": "2016刊行。S4の16.4は推定出力として扱い、入力下限と断定しない。"
+    },
+    {
+      "candidate_id": "ME-TL-2019",
+      "verdict": "刊行年と内容の対応に新たな重大問題なし",
+      "scope": "人工物・モデル・指定実測環境を区別する。"
+    },
+    {
+      "candidate_id": "ME-TL-2020",
+      "verdict": "刊行年と内容の対応に新たな重大問題なし",
+      "scope": "2020刊行と中新世の堆積年代を分け、化石自体の直接測年としない。"
+    }
+  ],
+  "overall": "初稿4指摘の解消を確認し、改訂15段落と年表4件に新たな重大な逆転を認めない。Q30-04/05の正式問全体への本文十分性は確認できたが、rootの判断に合わせ科学的受入は保留する。全45問の原著全面再読、全章完成、全書受入を宣言しない。",
+  "whole_chapter_acceptance": false,
+  "scientific_acceptance_count_added": 0,
+  "root_adoption_decision": "Q30-04/05は本文十分性と分離して保留。Q28-02は別担当票に基づくrootの別判断。",
+  "report_path": "research/batches/B19/followups/2026-11-23-history-human/review-of-mechanisms-v0.2-recheck.md",
+  "report_sha256": "5dacafa1c34e9e2a4be29abf82d1acac7b3e9e21d155b65377e3472535a6fee6"
+}

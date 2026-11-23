@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "review_id": "report-v0.2-history-human-recheck",
+  "reviewer": "/root/history_culture",
+  "reviewed_at_jst": "2026-11-23T03:24:43.587101+09:00",
+  "human_peer_review": false,
+  "scope": "固定report v0.2の2段落差分を前後とともに読み、同ZIPで初固定した資料確認範囲まとめと巻末点検を全行確認。集計コードの反例・修正の最終審査は別担当の対象。",
+  "target_manifest": {
+    "path": "docs/research/audits/2026-11-23/scientific-completion/drafts/v0.2-report-revised-manifest.json",
+    "sha256": "1477eb38b423641a9a1a67a5497d0bb9969f5dac03b9318993b37e06d540b03c"
+  },
+  "target_archive": {
+    "path": "docs/research/audits/2026-11-23/scientific-completion/drafts/v0.2-report-revised.zip",
+    "sha256": "57bd94a684ae9289a65bece331a9cc3a0f24151c65c7d8679b71210330ce2383"
+  },
+  "target_files": [
+    {
+      "path": "docs/research/audits/2026-11-23/scientific-completion/report.md",
+      "sha256": "2b032e74933d29676a45b9013f918db1676c218bec7b694304aecb49479d0d03",
+      "bytes": 19920,
+      "archive_hash_verified": true,
+      "current_sha256_at_review": "4a90fad2e5b14c8faf9aa1c8a70f6f6ff9f2b3e0f6ea97f39441600673f0e9c8",
+      "current_matches_fixed": false,
+      "all_lines_read": true
+    },
+    {
+      "path": "docs/research/audits/2026-11-23/scientific-completion/report-decisions.json",
+      "sha256": "f45d96f47353438394e3142d26889d8bc3a6ff1bc53a3f04fabc6ac75f3d747c",
+      "bytes": 1768,
+      "archive_hash_verified": true,
+      "current_sha256_at_review": "f45d96f47353438394e3142d26889d8bc3a6ff1bc53a3f04fabc6ac75f3d747c",
+      "current_matches_fixed": true,
+      "all_lines_read": true
+    },
+    {
+      "path": "docs/research/audits/2026-11-23/scientific-completion/source-reading-summary.md",
+      "sha256": "51ad30fbe5b818ca7b5ac3e6439d6ecc8cf296aa3d679bd2d8e7b4a2496f8570",
+      "bytes": 7154,
+      "archive_hash_verified": true,
+      "current_sha256_at_review": "d83fd0eb45942f9ab5b39d798a36eac2f794b7688f371cecfa0829a389fe056e",
+      "current_matches_fixed": false,
+      "all_lines_read": true
+    },
+    {
+      "path": "docs/research/audits/2026-11-23/scientific-completion/backmatter-audit.json",
+      "sha256": "5219f984b23fbdb866d8d5240ed165d4cf02357ae95b691bfe630a2545702bb6",
+      "bytes": 3421,
+      "archive_hash_verified": true,
+      "current_sha256_at_review": "5219f984b23fbdb866d8d5240ed165d4cf02357ae95b691bfe630a2545702bb6",
+      "current_matches_fixed": true,
+      "all_lines_read": true
+    }
+  ],
+  "initial_review": {
+    "path": "docs/research/audits/2026-11-23/scientific-completion/report-review.json",
+    "sha256": "74951aed9fa59c9103651f7e79399cdb1e614141735bba0b1f57d49d8274b9d9"
+  },
+  "decisions_file": {
+    "path": "docs/research/audits/2026-11-23/scientific-completion/report-decisions.json",
+    "sha256": "f45d96f47353438394e3142d26889d8bc3a6ff1bc53a3f04fabc6ac75f3d747c"
+  },
+  "report_changed_blocks": 2,
+  "resolved_findings": [
+    {
+      "id": "REP-HH-R01",
+      "result": "resolved",
+      "basis": "Florio16.4 Maを解析後の結果、18 Maを方法節の最小年代/分布平均として明記。XML未取得のため実装した厳密な下限を確定しない。"
+    },
+    {
+      "id": "REP-HH-R02",
+      "result": "resolved",
+      "basis": "Renelの見出しを採録地と資料上の集団名に訂正。フランス語刊本から元の採録言語を確定しないと明記。"
+    },
+    {
+      "id": "REP-HH-R03",
+      "result": "resolved",
+      "basis": "Tolleyの配列2/樹10は公開一覧の説明によること、全12本体は取得できていないことを明記。"
+    }
+  ],
+  "source_summary_check": {
+    "inventory_path": "docs/research/audits/2026-11-23/scientific-completion/source-reading-inventory.json",
+    "inventory_sha256_at_review": "5f3ba36408d2e29d92738f5478a75a675e884df4b245a437d1590e55575ae47e",
+    "independently_recounted_from_rows": {
+      "registered_source_rows": 814,
+      "unique_source_ids": 814,
+      "doi_or_source_groups": 693,
+      "publication_groups": 689,
+      "confirmed_original_groups": 212,
+      "original_category_counts": {
+        "partial_text": 167,
+        "full_text_explicit": 4,
+        "abstract_only": 30,
+        "metadata_only": 6,
+        "unavailable": 5
+      },
+      "all_group_category_counts": {
+        "partial_text": 585,
+        "full_text_explicit": 5,
+        "abstract_only": 47,
+        "unavailable": 10,
+        "metadata_only": 14,
+        "scope_unspecified": 28
+      },
+      "unknown_original_groups": 428,
+      "reading_events": 1186,
+      "unique_provenance_locations": 1166,
+      "explicit_publication_families": 16,
+      "classification_changed_source_rows": 17,
+      "classification_changed_groups": 14
+    },
+    "five_full_text_groups": [
+      {
+        "source_ids": [
+          "S-B00-015",
+          "S-B01-061",
+          "S-B03-002"
+        ],
+        "original_research_article_confirmed": true,
+        "original_article_reading": "full_text_explicit"
+      },
+      {
+        "source_ids": [
+          "S-B03-006"
+        ],
+        "original_research_article_confirmed": true,
+        "original_article_reading": "full_text_explicit"
+      },
+      {
+        "source_ids": [
+          "S-B08-003"
+        ],
+        "original_research_article_confirmed": true,
+        "original_article_reading": "full_text_explicit"
+      },
+      {
+        "source_ids": [
+          "S-B09-012"
+        ],
+        "original_research_article_confirmed": true,
+        "original_article_reading": "full_text_explicit"
+      },
+      {
+        "source_ids": [
+          "S-B16-008"
+        ],
+        "original_research_article_confirmed": null,
+        "original_article_reading": "scope_unspecified"
+      }
+    ],
+    "text_interpretation": "原著全体読了の明記最小4は過去正本2と今回2に分け、原図・補足・再解析完了とは区別。決議1件を加えた一般資料5とも別。689刊行物群を独立研究数とせず、全書原著読了総数/独立研究総数を不明とする。",
+    "all_original_articles_newly_reread_by_this_reviewer": false,
+    "classification_algorithm_final_recheck": "別担当が追加反例の修正を確認中。本票は記録行と説明の対応・計数を確認し、コードの全条件成立を新規承認しない。最終コード/出力/概要の対象版をそろえる。"
+  },
+  "backmatter_check": {
+    "counts_match_independent_editorial_review": true,
+    "counts": {
+      "body_paragraphs": 985,
+      "body_characters": 205847,
+      "direct_sources": 466,
+      "keyword_candidates": 117,
+      "species": 241,
+      "genera": 12,
+      "timeline": 34,
+      "figure_designs": 113
+    },
+    "timeline_arithmetic": "旧30のうち1更新、5新候補、1現行表示から除外=34。旧候補を削除せず、新H採番なし。",
+    "canonical_reference_adjustments": {
+      "paragraphs": 11,
+      "fields": 43,
+      "independent_recheck": "research/batches/B19/followups/2026-11-23-integrated-book/reviews/independent-editorial-recheck-v0.2.json"
+    },
+    "all_6_output_hashes_match": true,
+    "input_files": [
+      {
+        "path": "research/batches/B19/followups/2026-11-23-integrated-book/bibliography.json",
+        "sha256": "ecb83256e4f7812ee84b77de3834b2f7f56e4107284d8e56acba9221aaff4740",
+        "current_hash_matches": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-integrated-book/species-index.json",
+        "sha256": "0e740ca27341cfcc97b24bcb65ee264e40fbb56d67c409fe7b8b50d7d7037b41",
+        "current_hash_matches": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-integrated-book/index-candidates.json",
+        "sha256": "d70ec48e1b82aa7831a5e7f54c7352d63a9bbfd292bfe0e08dcb842673442095",
+        "current_hash_matches": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-integrated-book/timeline-candidates.json",
+        "sha256": "4e446a6ab1e8a3b1d49021ae148a5238b9e6996f065daf827a9ea71161644542",
+        "current_hash_matches": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-integrated-book/figure-plan.json",
+        "sha256": "04d014b219db6b4200cc0472b36dc3f61385984fe026b16a69ff14e3180bed74",
+        "current_hash_matches": true
+      },
+      {
+        "path": "research/batches/B19/followups/2026-11-23-integrated-book/canonical-reference-adjustments.json",
+        "sha256": "e91fb3c8cb74d0d62c6d4f78bd87dbbc30d9eb42cc0b761929669f98cefee08b",
+        "current_hash_matches": true
+      }
+    ],
+    "fixed_B00_species_sha_matches": true,
+    "limits_preserved": "索引の全意味的言及収集、図版113件の完成/権利処理を完了扱いにしない。"
+  },
+  "link_check": [
+    {
+      "file": "report.md",
+      "link_occurrences": 31,
+      "missing_local_files": []
+    },
+    {
+      "file": "source-reading-summary.md",
+      "link_occurrences": 7,
+      "missing_local_files": []
+    }
+  ],
+  "known_followups": [
+    {
+      "item": "live_report_and_source_summary",
+      "status": "later_working_changes_not_part_of_v0.2",
+      "note": "現行report.md/source-reading-summary.mdは固定v0.2後に更新された。本票を後続版の未確認バイトへ流用しない。"
+    },
+    {
+      "item": "source_coverage_counterexamples",
+      "status": "separate_code_review",
+      "note": "別名の本文未読・補足のみ読了が原著全読了へ移る反例について、MEとspeciesが修正・再確認する。最終票を接続する。"
+    },
+    {
+      "item": "integrated_final_input_hashes",
+      "status": "v0.3_metadata_recheck_pending",
+      "note": "統合v0.2の本文/注/正規台帳は別票で確認済み。後続policy変更を含む入力固定はv0.3の対象。"
+    }
+  ],
+  "summary": {
+    "remaining_report_findings": 0,
+    "new_required_editorial_findings": 0,
+    "v0.2_report_recheck": "passed_for_fixed_text",
+    "source_summary_and_backmatter": "fixed_text_and_record_counts_checked",
+    "whole_book_scientific_acceptance": false,
+    "publication_or_ci_completion_claimed": false
+  },
+  "limitations": [
+    "本文の十分性や科学受入2問/0章は初稿と同じ。150問全体の受入へ広げない。",
+    "原著区分と読了明記は原台帳/取得記録に基づく。全814原本の新規再読や人間の査読ではない。",
+    "後続報告版・最終集計コード/出力・提出コミットとCIを未確認のまま成功扱いにしない。"
+  ]
+}

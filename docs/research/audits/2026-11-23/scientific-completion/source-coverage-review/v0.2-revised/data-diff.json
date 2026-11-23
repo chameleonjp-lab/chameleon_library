@@ -1,0 +1,479 @@
+{
+  "schema_version": 1,
+  "old_inventory_sha256": "31bbf368557f864c4cc8eed64a72146aaacccef6de78b2eb9f29ee073582e905",
+  "new_inventory_sha256": "8a9a87791557476ef056921aa1f08572b50ede2fe8d89171d68d9c8e583f2e30",
+  "counts_before": {
+    "publication_identity_groups_provisional": 689,
+    "confirmed_original_publication_groups": 215,
+    "confirmed_full_original_publications_minimum": 4,
+    "confirmed_partial_original_publications_minimum": 168,
+    "confirmed_abstract_only_original_publications": 32,
+    "original_article_identity_unknown_groups": 428,
+    "group_reading_category_counts": {
+      "partial_text": 587,
+      "full_text_explicit": 4,
+      "abstract_only": 46,
+      "unavailable": 9,
+      "metadata_only": 14,
+      "scope_unspecified": 29
+    },
+    "original_article_reading_category_counts": {
+      "partial_text": 168,
+      "full_text_explicit": 4,
+      "abstract_only": 32,
+      "metadata_only": 7,
+      "unavailable": 4
+    },
+    "independent_studies_total": null,
+    "all_original_articles_fully_read_total": null,
+    "why_totals_unknown": "原著種別や読了記録が未確定の資料と、論文間の同一個体・データ再利用が残る。登録件数、DOIでまとめた刊行物、独立した研究は別の数。読了記録は内容の再現性や科学的受入を保証しない。",
+    "registered_source_records": 814,
+    "source_record_category_counts": {
+      "partial_text": 698,
+      "metadata_only": 17,
+      "abstract_only": 56,
+      "unavailable": 9,
+      "scope_unspecified": 30,
+      "full_text_explicit": 4
+    }
+  },
+  "counts_after": {
+    "publication_identity_groups_provisional": 689,
+    "confirmed_original_publication_groups": 212,
+    "confirmed_full_original_publications_minimum": 4,
+    "confirmed_partial_original_publications_minimum": 167,
+    "confirmed_abstract_only_original_publications": 30,
+    "original_article_identity_unknown_groups": 428,
+    "group_reading_category_counts": {
+      "partial_text": 585,
+      "full_text_explicit": 5,
+      "abstract_only": 47,
+      "unavailable": 10,
+      "metadata_only": 14,
+      "scope_unspecified": 28
+    },
+    "original_article_reading_category_counts": {
+      "partial_text": 167,
+      "full_text_explicit": 4,
+      "abstract_only": 30,
+      "metadata_only": 6,
+      "unavailable": 5
+    },
+    "independent_studies_total": null,
+    "all_original_articles_fully_read_total": null,
+    "why_totals_unknown": "原著種別や読了記録が未確定の資料と、論文間の同一個体・データ再利用が残る。登録件数、DOIでまとめた刊行物、独立した研究は別の数。読了記録は内容の再現性や科学的受入を保証しない。",
+    "registered_source_records": 814,
+    "source_record_category_counts": {
+      "partial_text": 692,
+      "metadata_only": 17,
+      "abstract_only": 61,
+      "unavailable": 10,
+      "scope_unspecified": 29,
+      "full_text_explicit": 5
+    }
+  },
+  "source_changes": [
+    {
+      "source_id": "S-B00-028",
+      "title": "A re-appraisal of the systematics of the African genus Chamaeleo (Reptilia: Chamaeleonidae)",
+      "source_type": null,
+      "changes": {
+        "best_documented_reading": {
+          "before": "abstract_only",
+          "after": "partial_text"
+        }
+      }
+    },
+    {
+      "source_id": "S-B01-023",
+      "title": "Neue Reptilienfunde aus dem Tertiär Deutschlands. 2. Chamaeleo pfeili sp. nov. von der untermiozänen Fossilfundstelle Rauscheröd/Niederbayern (Reptilia, Sauria, Chamaeleonidae)",
+      "source_type": "未読原著の書誌候補",
+      "changes": {
+        "best_documented_reading": {
+          "before": "partial_text",
+          "after": "unavailable"
+        }
+      }
+    },
+    {
+      "source_id": "S-B01-062",
+      "title": "Slow but tenacious: an analysis of running and gripping performance in chameleons",
+      "source_type": "一次研究論文",
+      "changes": {
+        "best_documented_reading": {
+          "before": "partial_text",
+          "after": "abstract_only"
+        }
+      }
+    },
+    {
+      "source_id": "S-B01-063",
+      "title": "Branching out: perch diameter and orientation affect pull strength in chameleons (genus: Bradypodion)",
+      "source_type": "一次研究論文",
+      "changes": {
+        "best_documented_reading": {
+          "before": "partial_text",
+          "after": "abstract_only"
+        }
+      }
+    },
+    {
+      "source_id": "S-B01-066",
+      "title": "Supplementary Data 1–3 for Modelling reveals the effect of climate and land use change on Madagascar’s chameleons fauna",
+      "source_type": "原著付属の公開データ（直接取得して読取）",
+      "changes": {
+        "original_research_article_confirmed": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "source_id": "S-B02-063",
+      "title": "Correction: A new twist in the evolution of chameleons uncovers an extremely specialized optic nerve morphology",
+      "source_type": "原著の訂正通知",
+      "changes": {
+        "original_research_article_confirmed": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "source_id": "S-B02-073",
+      "title": "Sexual selection, social behavior, and conservation of chameleons in southwestern Madagascar",
+      "source_type": "著者の博士学位論文。雑誌の人間による学術査読の有無と別。",
+      "changes": {
+        "original_research_article_confirmed": {
+          "before": null,
+          "after": false
+        }
+      }
+    },
+    {
+      "source_id": "S-B03-024",
+      "title": "Body size, not habitat or sex, best explains the extent of ultraviolet fluorescence in African dwarf chameleons (Bradypodion)",
+      "source_type": null,
+      "changes": {
+        "best_documented_reading": {
+          "before": "partial_text",
+          "after": "abstract_only"
+        }
+      }
+    },
+    {
+      "source_id": "S-B04-012",
+      "title": "Correction: A new twist in the evolution of chameleons uncovers an extremely specialized optic nerve morphology",
+      "source_type": "訂正",
+      "changes": {
+        "original_research_article_confirmed": {
+          "before": null,
+          "after": false
+        }
+      }
+    },
+    {
+      "source_id": "S-B13-020",
+      "title": "Примечания: Чехов. Полное собрание сочинений и писем, Сочинения, т.3",
+      "source_type": "学術校訂版の注釈（電子化）",
+      "changes": {
+        "best_documented_reading": {
+          "before": "scope_unspecified",
+          "after": "partial_text"
+        }
+      }
+    },
+    {
+      "source_id": "S-B14-013",
+      "title": "Correction: A new twist in the evolution of chameleons uncovers an extremely specialized optic nerve morphology",
+      "source_type": "同一研究の正式訂正通知",
+      "changes": {
+        "original_research_article_confirmed": {
+          "before": null,
+          "after": false
+        }
+      }
+    },
+    {
+      "source_id": "S-B14-019",
+      "title": "World’s oldest chameleon",
+      "source_type": "博物館の研究紹介・訂正追記",
+      "changes": {
+        "original_research_article_confirmed": {
+          "before": null,
+          "after": false
+        }
+      }
+    },
+    {
+      "source_id": "S-B15-028",
+      "title": "Dry matter and calcium digestibility in captive veiled chameleons (Chamaeleo calyptratus)",
+      "source_type": "実証原著",
+      "changes": {
+        "best_documented_reading": {
+          "before": "partial_text",
+          "after": "abstract_only"
+        }
+      }
+    },
+    {
+      "source_id": "S-B15-030",
+      "title": "Is the natural UV zone important for successful captive propagation of the Panther Chameleon (Furcifer pardalis); are different UVB irradiance exposures that generate a similar dose equally successful?",
+      "source_type": "実証原著",
+      "changes": {
+        "best_documented_reading": {
+          "before": "partial_text",
+          "after": "abstract_only"
+        }
+      }
+    },
+    {
+      "source_id": "S-B15-037",
+      "title": "Indoor husbandry of the panther chameleon Chamaeleo [Furcifer] pardalis: Effects of dietary vitamins A and D and ultraviolet irradiation on pathology and life-history traits",
+      "source_type": "実証原著",
+      "changes": {
+        "best_documented_reading": {
+          "before": "partial_text",
+          "after": "abstract_only"
+        }
+      }
+    },
+    {
+      "source_id": "S-B15-038",
+      "title": "Évaluation de la distribution et de la viabilité des caméléons en milieu zoologique : analyse des causes de mortalité principales des Chamaeleonidae",
+      "source_type": "学位論文（既存原著と同じ研究を含む）",
+      "changes": {
+        "original_research_article_confirmed": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "source_id": "S-B16-008",
+      "title": "Resolution Conf. 10.16 (Rev. CoP19): Specimens of animal species bred in captivity",
+      "source_type": "締約国会議決議",
+      "changes": {
+        "best_documented_reading": {
+          "before": "partial_text",
+          "after": "full_text_explicit"
+        }
+      }
+    }
+  ],
+  "publication_group_changes": [
+    {
+      "publication_group_id": "PG-S-B00-023",
+      "source_ids": [
+        "S-B00-023",
+        "S-B02-063",
+        "S-B02-071",
+        "S-B04-012",
+        "S-B14-013"
+      ],
+      "changes": {
+        "original_article_reading": {
+          "before": "partial_text",
+          "after": "scope_unspecified"
+        },
+        "original_research_article_confirmed": {
+          "before": true,
+          "after": null
+        }
+      }
+    },
+    {
+      "publication_group_id": "PG-S-B00-028",
+      "source_ids": [
+        "S-B00-028"
+      ],
+      "changes": {
+        "best_documented_reading": {
+          "before": "abstract_only",
+          "after": "partial_text"
+        }
+      }
+    },
+    {
+      "publication_group_id": "PG-S-B01-023",
+      "source_ids": [
+        "S-B01-023"
+      ],
+      "changes": {
+        "best_documented_reading": {
+          "before": "partial_text",
+          "after": "unavailable"
+        },
+        "original_article_reading": {
+          "before": "partial_text",
+          "after": "unavailable"
+        }
+      }
+    },
+    {
+      "publication_group_id": "PG-S-B01-066",
+      "source_ids": [
+        "S-B01-066"
+      ],
+      "changes": {
+        "original_article_reading": {
+          "before": "partial_text",
+          "after": "scope_unspecified"
+        },
+        "original_research_article_confirmed": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "publication_group_id": "PG-S-B02-057",
+      "source_ids": [
+        "S-B02-057",
+        "S-B08-010"
+      ],
+      "changes": {
+        "original_article_reading": {
+          "before": "metadata_only",
+          "after": "partial_text"
+        }
+      }
+    },
+    {
+      "publication_group_id": "PG-S-B02-059",
+      "source_ids": [
+        "S-B02-059",
+        "S-B03-012"
+      ],
+      "changes": {
+        "original_article_reading": {
+          "before": "abstract_only",
+          "after": "partial_text"
+        }
+      }
+    },
+    {
+      "publication_group_id": "PG-S-B02-073",
+      "source_ids": [
+        "S-B02-073"
+      ],
+      "changes": {
+        "original_research_article_confirmed": {
+          "before": null,
+          "after": false
+        }
+      }
+    },
+    {
+      "publication_group_id": "PG-S-B03-024",
+      "source_ids": [
+        "S-B03-024",
+        "S-B04-022"
+      ],
+      "changes": {
+        "best_documented_reading": {
+          "before": "partial_text",
+          "after": "abstract_only"
+        }
+      }
+    },
+    {
+      "publication_group_id": "PG-S-B05-010",
+      "source_ids": [
+        "S-B05-010",
+        "S-B14-017"
+      ],
+      "changes": {
+        "original_article_reading": {
+          "before": "abstract_only",
+          "after": "partial_text"
+        }
+      }
+    },
+    {
+      "publication_group_id": "PG-S-B07-007",
+      "source_ids": [
+        "S-B07-007",
+        "S-B17-017"
+      ],
+      "changes": {
+        "original_article_reading": {
+          "before": "abstract_only",
+          "after": "partial_text"
+        }
+      }
+    },
+    {
+      "publication_group_id": "PG-S-B13-020",
+      "source_ids": [
+        "S-B13-020"
+      ],
+      "changes": {
+        "best_documented_reading": {
+          "before": "scope_unspecified",
+          "after": "partial_text"
+        }
+      }
+    },
+    {
+      "publication_group_id": "PG-S-B15-028",
+      "source_ids": [
+        "S-B15-028"
+      ],
+      "changes": {
+        "best_documented_reading": {
+          "before": "partial_text",
+          "after": "abstract_only"
+        },
+        "original_article_reading": {
+          "before": "partial_text",
+          "after": "abstract_only"
+        }
+      }
+    },
+    {
+      "publication_group_id": "PG-S-B15-038",
+      "source_ids": [
+        "S-B15-038"
+      ],
+      "changes": {
+        "original_article_reading": {
+          "before": "partial_text",
+          "after": "scope_unspecified"
+        },
+        "original_research_article_confirmed": {
+          "before": true,
+          "after": false
+        }
+      }
+    },
+    {
+      "publication_group_id": "PG-S-B16-008",
+      "source_ids": [
+        "S-B16-008"
+      ],
+      "changes": {
+        "best_documented_reading": {
+          "before": "partial_text",
+          "after": "full_text_explicit"
+        }
+      }
+    }
+  ],
+  "source_registration_delta": 0,
+  "publication_group_membership_delta": 0,
+  "raw_reading_and_bibliographic_fields_delta": 0,
+  "science_claims_delta": 0,
+  "scientific_acceptance_delta": 0,
+  "manuscript_delta": 0,
+  "explanations": [
+    "原著と明記できた刊行物は215→212。S-B01-066の公開データ、訂正5資料の1群、S-B15-038の学位論文を原著研究論文の区分から除いた。登録資料・刊行物群としては残した。",
+    "原著本文部分は168→167。上記3群、S-B01-023の本文未読、S-B15-028の要旨のみで計5群を外し、同一刊行物の別登録にある本文部分読解4群を継承した。",
+    "別登録から継承した4群はS-B02-057/S-B08-010、S-B02-059/S-B03-012、S-B05-010/S-B14-017、S-B07-007/S-B17-017。",
+    "原著要旨のみは32→30。S-B15-028が加わり、別登録で本文部分読解が分かった3群を部分へ移した。書誌のみ7→6、本文入手不能4→5。",
+    "一般資料の全文明記4→5はS-B16-008の2頁決議本文を反映したため。原著全文読了の最小4群は変わらない。",
+    "S-B03-024のFigshareメタデータを図本文の読解として数えず、同一刊行物S-B04-022の原著本文区分は要旨のまま保った。",
+    "S-B01-062/063およびS-B15-030/037の行を要旨へ正しても、同一刊行物の別登録にある部分読解は保持した。",
+    "一般資料ではS-B00-028の公開された要旨・導入1頁、S-B13-020の学術校訂版注釈の該当節を部分読解へ分類した。これを原著研究論文数や原著全文数へ足していない。"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "author": "/root/species_selection",
+  "date_jst": "2026-11-23",
+  "input_version": "v0.2-revised",
+  "input_manifest_sha256": "d236e1766a246fe4143733dbc30858605fde1d8447939198cfa8aef4ea19c762",
+  "prior_independent_recheck_sha256": "da0777997203c301ea0546003d1e954eab5595153cc64a66576f85caadb9b712",
+  "review_request": {
+    "reviewer": "/root",
+    "reason": "ValidatorがC-B10-126のQ02-04とC-B10-128のQ02-03を担当外と判定。本文の他章再利用は妥当なので、主担当と関連質問の欄を分けるメタデータ修正を依頼。",
+    "source": "今回の協働メッセージ。科学的記述の修正要求ではない。"
+  },
+  "decision": "採用",
+  "changes": [
+    {
+      "claim_id": "C-B10-126",
+      "before": {
+        "q_ids": [
+          "Q02-04",
+          "Q20-02",
+          "Q20-05"
+        ]
+      },
+      "after": {
+        "q_ids": [
+          "Q20-02",
+          "Q20-05"
+        ],
+        "related_questions_in_other_chapters": [
+          "Q02-04"
+        ]
+      },
+      "reason": "B10の主担当Q20をq_idsに残し、CH02への根拠の再利用は別欄で明示。番号も主張文も出典も変えない。"
+    },
+    {
+      "claim_id": "C-B10-128",
+      "before": {
+        "q_ids": [
+          "Q02-03",
+          "Q20-02",
+          "Q20-03",
+          "Q20-05"
+        ]
+      },
+      "after": {
+        "q_ids": [
+          "Q20-02",
+          "Q20-03",
+          "Q20-05"
+        ],
+        "related_questions_in_other_chapters": [
+          "Q02-03"
+        ]
+      },
+      "reason": "B10の主担当Q20をq_idsに残し、CH02への根拠の再利用は別欄で明示。番号も主張文も出典も変えない。"
+    }
+  ],
+  "unchanged_scientific_material": "14段落・30種表・主張文・source_ids・検索・資料取得範囲・旧未解決はv0.2から変更しない。",
+  "scientific_acceptance_handling": "rootのquestion-decisions.jsonでQ20-01を限定受入した事実と、v0.2固定物内の当時の未受入フラグを区別する。履歴のfalseを遡及変更しない。",
+  "additional_independent_recheck_pending": true
+}

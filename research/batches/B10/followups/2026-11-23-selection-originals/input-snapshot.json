@@ -1,0 +1,142 @@
+{
+  "created_at_jst": "2026-11-23",
+  "base_commit": "1b91d3ebfc904563159bce564c10bdd705fd7035",
+  "branch_expected": "research/scientific-completion-20261123",
+  "write_scope": "research/batches/B10/followups/2026-11-23-selection-originals/**",
+  "old_sources_modified": false,
+  "taxonomy": {
+    "species": 241,
+    "genera": 12,
+    "T_numbers_preserved": true,
+    "cutoff": "2026-11-20"
+  },
+  "review_scope": "新規・置換14段落、独立した30種表、14主張、4新source、15問点検。初稿レビュー3件への採否、追加Campbell2020、Q20-01限定受入候補と旧未解決への処理。",
+  "input_files": [
+    {
+      "path": "docs/research/09-chapter-acceptance.md",
+      "sha256": "507ba9a2e90fea4ae20d16c341f9e462e6184b15d218fac81c4356d519c9e4c9",
+      "bytes": 4354
+    },
+    {
+      "path": "docs/research/08-next-actions.md",
+      "sha256": "a70629fd12322dfe1f507c0e4e748aebe0c253d3e753998927a36eaff11d4b74",
+      "bytes": 14236
+    },
+    {
+      "path": "docs/research/question-register.json",
+      "sha256": "f0540277f786a238103b124ad776d863a5d682767d5d550c56a04208421945dd",
+      "bytes": 272017
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/pr43-scientific-revision/chapter-acceptance-assessment.json",
+      "sha256": "431b2aad2f5de02d95194ead4661a5e0c189d7a3b02bbdc320c483a3abaf4ab1",
+      "bytes": 251711
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/pr43-scientific-revision/source-reading-inventory.json",
+      "sha256": "82c89dfa5d1dd8cc956d1a56a1d779b4a3c2ecc6550fe165b5217313e9414444",
+      "bytes": 1440260
+    },
+    {
+      "path": "docs/research/audits/2026-11-22/pr43-scientific-revision/submission-ready.md",
+      "sha256": "78f4fde927597e16e8e57b6daf2d892415820eea69ed3d9e247b92e4683ab4d5",
+      "bytes": 2261
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/paragraph-map.json",
+      "sha256": "e06b0a067915911b1022963a347307884c727ffe0c07bd0f003f0ff7cf6a9604",
+      "bytes": 3640289
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/manuscript-state.json",
+      "sha256": "4e5c2763e3b3f687282c12c669f3a2947d80fc11f22fd11ad98ca6bb9c5abf13",
+      "bytes": 43322
+    },
+    {
+      "path": "research/batches/B00/species-index.json",
+      "sha256": "f7303caa2b4cceaa6f246e8989cba6f7d34c89f346c435444c08f49b2f51a9e9",
+      "bytes": 63866
+    },
+    {
+      "path": "docs/research/00-research-plan.md",
+      "sha256": "68acf62b2313917ca96893cd8eaa5d11271f6389ab716e5baeef8c8dcd9ef0b0",
+      "bytes": 25982
+    },
+    {
+      "path": "research/batches/B09/data/b10-representative-candidates.json",
+      "sha256": "a943ff08eaa7fd1a87b7db793828c00344bf02e0b0c8f704877b349188ade418",
+      "bytes": 46907
+    },
+    {
+      "path": "research/batches/B10/data/representative-candidates.json",
+      "sha256": "783e0b564cfb06919990eb840e733152fe97978ed9ced6da352e87681fa0adea",
+      "bytes": 62832
+    },
+    {
+      "path": "research/batches/B10/sources.json",
+      "sha256": "8b98a374671c26bff6869fbc9812c305a987390b94530635420bc560944925a5",
+      "bytes": 61396
+    },
+    {
+      "path": "research/batches/B10/claims.json",
+      "sha256": "8d3b84f7826440fc6db9d68f7000b4cf758da5f385b79549ce52cd4cea3e954f",
+      "bytes": 103707
+    },
+    {
+      "path": "research/batches/B10/followups/2026-11-22-species-expansion/records.json",
+      "sha256": "28e9aa887eb46a732cb2d2461459bcd81995fabe654c370d76d2efd02672c9ab",
+      "bytes": 173606
+    },
+    {
+      "path": "research/batches/B10/followups/2026-11-22-recovery-ten-species/records.json",
+      "sha256": "3f09ec77a4516173557bd32b2fceb8aa11c41cae7fda8f48bc4233eb5d1c8600",
+      "bytes": 62731
+    },
+    {
+      "path": "research/batches/B10/followups/2026-11-22-main-recovery/records.json",
+      "sha256": "206c59897a896c9bd465ddcebe03f749288bd3d598ae5ea4c2561e6b405a4ab3",
+      "bytes": 13832
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/chapters/CH01.md",
+      "sha256": "24de6c0b4af46202fd174e056ea300bbce98342adf1db42b0e1922a447e95978",
+      "bytes": 29810
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/chapters/CH20.md",
+      "sha256": "bdc2a797ff35a58dc8cd61d36ef4bbb8c4b4815660f29352d9cd6f40c030a0e4",
+      "bytes": 96612
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/chapters/CH02.md",
+      "sha256": "f54efe7f991769430c9a7e980f044ebc2d1aed5047082ce816f6a2fc03a88feb",
+      "bytes": 30912
+    }
+  ],
+  "historical_inputs": [
+    {
+      "commit": "e4ae2c43b1e4b68432f7c77390b70dbb8fe8ccee",
+      "path": "docs/research/00-research-plan.md",
+      "sha256": "5eb144b2c3ca147b2631b1f67a171949671dc288db6be2164db64bebf88d4832"
+    },
+    {
+      "commit": "97c7e054c8fdc3ae4bb22d7578d34985f1568669",
+      "path": "research/batches/B09/data/b10-representative-candidates.json",
+      "sha256": "a943ff08eaa7fd1a87b7db793828c00344bf02e0b0c8f704877b349188ade418"
+    }
+  ],
+  "third_party_binary_policy": "scratchにだけ保持。repoには取得URL・ハッシュ・抽出値・自作要約のみ。",
+  "independent_review_completed": false,
+  "initial_independent_review_completed": true,
+  "revision_inputs": [
+    {
+      "path": "research/batches/B10/followups/2026-11-23-selection-originals/drafts/v0.1-initial/manifest.json",
+      "sha256": "b37443f10b214d6bab888f723f7764f28724e4189569a4e142ff8b9316ff19c7"
+    },
+    {
+      "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+      "sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb"
+    }
+  ],
+  "revision_recheck_pending": true
+}

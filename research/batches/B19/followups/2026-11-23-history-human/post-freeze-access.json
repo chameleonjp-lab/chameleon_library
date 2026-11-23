@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-11-22T17:21:40.025142+00:00",
+  "relation_to_frozen_v02": "固定稿は変更していない。追加の取得確認のみで、新しい本文・数量・受入へ採用していない。",
+  "counts_as_new_source_or_independent_study": false,
+  "checks": [
+    {
+      "source_id": "S-B15-009",
+      "scope": "XMLのExperimental designを再度読み、ResultsのFigure1–3説明のn=56を確認。画像の染色判定ではない。",
+      "raw_sha256": "09aa69e77a767d69097ddb9fc7c334c2bfcaf5fcae7c6d406da1719c270744ac",
+      "finding": "全個体6か月の方法記述、早期終了の規定、図説明n=56が併存する。2010の早期終了と標本採材日を結ぶ個票は得られず、U-B15-032を解決しない。"
+    },
+    {
+      "source_id": "S-B15-027",
+      "query": "10.3945/jn.110.120998 pdf / Hoby calyptratus 2010 Table4 / site:zora.uzh.ch",
+      "retrieval_refs": [
+        "turn708766328search0",
+        "turn708766328search1",
+        "turn708766328search2",
+        "turn296858128view0",
+        "turn296858128view1"
+      ],
+      "urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0022316622071322/pdf",
+        "https://jn.nutrition.org/article/S0022-3166%2822%2907132-2/fulltext"
+      ],
+      "finding": "出版社PDFの取得はDisabledError、出版社本文は403。検索結果は既存書誌と本文抜粋を示すが、追加PDFや個票を読了した扱いにしない。",
+      "next": "適法な大学公開版・補足個票、2010/2014の組織標本採材記録。"
+    },
+    {
+      "source_ids": [
+        "S-B16-001",
+        "S-B16-008"
+      ],
+      "scope": "公式の現行目録・リンクの整合点検。締切日時点の保存版を新たに取得したのではない。",
+      "queries": [
+        "site:cites.org Conf.10.16 CoP20",
+        "site:cites.org Trade Database guide Version10"
+      ],
+      "retrieval_refs": [
+        "turn191919780search0",
+        "turn191919780search1",
+        "turn191919780search5",
+        "turn189672922view0",
+        "turn189672922view1"
+      ],
+      "urls": [
+        "https://cites.org/eng/res/index.php",
+        "https://trade.cites.org/"
+      ],
+      "finding": "公式の第20回会議後の決議一覧の検索結果では10.16をRev.CoP19として掲載。直接openは403で、目録全文読了ではない。Trade Databaseの現行ページから手引きの公式PDFリンクを確認。現行データ2026.1を締切時点の数量として採用しない。",
+      "adopted_as_new_body_or_question_acceptance_evidence": false
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "batch": "B09",
+  "edition_cutoff": "2026-11-20",
+  "scope": "別担当再確認を終えた研究記録の担当別正本。科学的主張・値・取得範囲は保存し、担当質問と他章への再利用を分ける。",
+  "new_sources": [],
+  "new_claims": [
+    {
+      "id": "C-B09-050",
+      "q": "Q18-03",
+      "sources": [
+        "S-B09-012"
+      ],
+      "claim": "2008年8月の北西スリランカ観察報告は、捕獲後10日の雌1個体の行動を詳述する。",
+      "conditions": "野外観察と飼育観察を区別。原表は雌2列・雄2列。",
+      "exact_locations": [
+        "pp.117–119",
+        "Table1/2"
+      ],
+      "limitations": "列と個体番号の対応なし、標本不保存、野外食性の比率には使わない。",
+      "evidence_type": "原著本文・表の確認",
+      "status": "条件付き",
+      "importance": "重要",
+      "date_checked": "2026-11-23",
+      "review_status": "初稿の独立指摘を改訂へ反映。改訂版固定・別担当再確認待ち。"
+    },
+    {
+      "id": "C-B09-051",
+      "q": "Q18-01",
+      "sources": [
+        "S-B09-012"
+      ],
+      "claim": "16地点の一覧は旧文献と観察を合わせ、原著もColombo周辺の記録に再確認を求める。",
+      "conditions": "2009年時点の分布総覧。",
+      "exact_locations": [
+        "pp.118–120 Current distribution"
+      ],
+      "limitations": "同一の体系的調査による16地点確認ではない。",
+      "evidence_type": "原著本文・表の確認",
+      "status": "条件付き",
+      "importance": "重要",
+      "date_checked": "2026-11-23",
+      "review_status": "初稿の独立指摘を改訂へ反映。改訂版固定・別担当再確認待ち。"
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B09-033",
+      "date": "2026-11-23",
+      "method": "公開検索と原著URLの直接取得",
+      "query": "Chamaeleo zeylanicus north western Sri Lanka 2009 Taprobanica PDF",
+      "result": "出版社PDF503、著者公開PDF取得。",
+      "sources": [
+        "S-B09-012"
+      ]
+    }
+  ],
+  "new_unresolved": [
+    {
+      "id": "U-B09-022",
+      "q_ids": [
+        "Q18-01",
+        "Q18-03"
+      ],
+      "sources": [
+        "S-B09-012"
+      ],
+      "topic": "Sri Lanka2009の個体と聞取分母",
+      "status": "未解決",
+      "remaining": "表4列と計測個体の識別、聞取の人数・質問票・言語、伝承引用の原採録は未確定。",
+      "next": "著者の原観察台帳と引用先Somaweera&Somaweera2009該当頁。連絡による資料請求は未実施。",
+      "date_updated": "2026-11-23",
+      "owner": "B09",
+      "related_questions_in_other_chapters": [
+        "Q23-03"
+      ]
+    }
+  ],
+  "new_figures": [],
+  "new_history_records": [],
+  "issue_updates": [],
+  "source_reviewed_records": "research/batches/B19/followups/2026-11-23-ecology-regions/scientific-records.json",
+  "source_reviewed_records_sha256": "b201c26dc1dfa5798bc84efdccbdcbffbb15b5e6cf6b356b5c0a0dc49bce9fa1",
+  "scientific_completion": false
+}

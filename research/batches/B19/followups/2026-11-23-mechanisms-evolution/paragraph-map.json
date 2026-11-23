@@ -1,0 +1,371 @@
+{
+  "schema_version": "1.0",
+  "version": "v0.2-revised",
+  "edition_cutoff": "2026-11-20",
+  "base_commit": "1b91d3ebfc904563159bce564c10bdd705fd7035",
+  "base_paragraph_map": "research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/paragraph-map.json",
+  "selection_note": "全て審査前候補。replaces_paragraph_idは一対一置換。insert_after_paragraph_idは差込位置。CH13はrootへの候補で担当45問には含めない。",
+  "paragraphs": [
+    {
+      "paragraph_id": "ME-CH03-P001",
+      "chapter_id": "CH03",
+      "text": "ケニアのルシンガ島から知られるKNM-RU18340は、2020年にCalumma benovskyiの基準標本として記載された。頭骨、下顎、つながった三つの頸椎を含む。産地R107には二つの地層の境界が露出するため、産地名だけでは地層を一つに決められない。2020年の補足資料は、標本に付く灰緑色の岩石と化石の産出状況から、Hiwegi層の底に近い部分に由来する可能性が高いと判断し、約1800万年前と位置づけた。これは骨そのものを直接測った年代ではなく、由来する地層を推定し、その地層へ年代を与えた結果である。",
+      "claim_ids": [
+        "C-B01-158"
+      ],
+      "source_ids": [
+        "S-B01-003"
+      ],
+      "question_ids": [
+        "Q03-02",
+        "Q03-03"
+      ],
+      "exact_locations": "Čerňanský2020 main Holotype; Supplementary Data1 PDF p.2 Geological setting（画像・文字確認）",
+      "limitations": "1992年原記載・発掘台帳・標本に付着する岩石の独立分析は未確認。",
+      "scientific_acceptance": false,
+      "text_sha256": "813dfe145c39de8bea10f661f416ee5156b1d5b7973080fd4bf52295fad576d8",
+      "body_characters_excluding_whitespace": 256,
+      "source_manuscript": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH03-revision.md",
+      "replaces_paragraph_id": "R2-CH03-P006",
+      "replacement_reason": "R107が地層境界であり、Hiwegi底部への帰属はprobableという限定を明示。",
+      "replaced_text_sha256": "f0624b96821549263d383f0977cca21fa63902ef8bc45949fa94dd30e01a904f"
+    },
+    {
+      "paragraph_id": "ME-CH03-P002",
+      "chapter_id": "CH03",
+      "text": "地層の年代を支える資料にも、測った結果と後からまとめた説明がある。2009年の地質研究は、1988年の研究による五つの測年値を平均1790万±16万年前と紹介した。この数値を2009年に測り直した結果とは数えない。その後、2012年の学会要旨はHiwegi層の四地点を比べ、化石を含む地層がすべて同時に堆積したとは扱えないと報告した。2016年の別の要旨は、この層全体を約1800万〜1830万年前とした。ただし、両要旨はカメレオン標本の産地R107を個別に測年した報告ではない。学会要旨に記された年代と、測定試料や誤差まで検討できる原データとを区別し、化石の年代を必要以上に細かく決めない。",
+      "claim_ids": [
+        "C-B01-159"
+      ],
+      "source_ids": [
+        "S-B01-003",
+        "S-B01-077",
+        "S-B01-078",
+        "S-B01-079"
+      ],
+      "question_ids": [
+        "Q03-02",
+        "Q03-04"
+      ],
+      "exact_locations": "Peppe2009 journal p.450/PDF p.5; McCollum2012 abstract全文; Peppe2016 abstract全文",
+      "limitations": "±16万年はPeppe2009が先行研究から示す値。1988年の原測定と誤差定義は未確認。2011/2017年の学会要旨全文も未取得。",
+      "scientific_acceptance": false,
+      "text_sha256": "0e3336a18baf23360879772aa1eec03fcb31b5714863690e8c82fa3ee7b0a046",
+      "body_characters_excluding_whitespace": 296,
+      "source_manuscript": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH03-revision.md",
+      "insert_after_paragraph_id": "ME-CH03-P001"
+    },
+    {
+      "paragraph_id": "ME-CH03-P003",
+      "chapter_id": "CH03",
+      "text": "公開資料を確認するときは、計算へ渡した設定と、計算後の出力を分ける。Tolleyらの2013年研究について、Dryadと対応するZenodoの公開記録に載る十二ファイルの説明は、配列を並べた二ファイルと、計算結果の系統樹十ファイルに分かれる。名前にBEASTinputと入るファイルも、説明では年代推定後の樹として扱われている。名前だけで入力設定を入手できたとはしない。今回、この一式の一覧と説明は確認したが、ファイル本体の取得には成功しておらず、年代の基準を指定した入力設定を再現する段階には達していない。",
+      "claim_ids": [
+        "C-B01-161"
+      ],
+      "source_ids": [
+        "S-B01-002"
+      ],
+      "question_ids": [
+        "Q03-04"
+      ],
+      "exact_locations": "Dryad DOI10.5061/dryad.11350 Usage notes; Zenodo5008464 files metadata全12件",
+      "limitations": "一覧にないファイルが他の公開先にも存在しないという結論ではない。",
+      "scientific_acceptance": false,
+      "text_sha256": "ba9fd298d3e40470023347f236bc90e10e299d7edc934aef193e9ca8cb7abc83",
+      "body_characters_excluding_whitespace": 254,
+      "source_manuscript": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH03-revision.md",
+      "replaces_paragraph_id": "R2-CH03-P020",
+      "replacement_reason": "公開先で実際に確認したファイル種別と取得失敗を特定。",
+      "replaced_text_sha256": "2b763f7ceac9b32ceffe65a6c55806900bbbcddda3af2ac9fc4c55d6be2231ac"
+    },
+    {
+      "paragraph_id": "ME-CH03-P004",
+      "chapter_id": "CH03",
+      "text": "FlorioとRaxworthyの2016年論文は、方法節で1800万年前を最小年代と述べる一方、年代に重みを与える分布の平均を1800万年、標準偏差を0.13と説明している。結果にはChamaeleoの分岐として1670万年前、区間1280万〜2080万年前が示される。化石と島の歴史の両方を基準にした補足図S4でも、化石を対応させた分岐X1に1640万年前という表示を確認できた。ただし、これらは計算後の結果である。どの値を厳密な下限として入力したかは図からはわからず、結果が1800万年より若いという理由だけで計算の実装を決めつけない。",
+      "claim_ids": [
+        "C-B01-160"
+      ],
+      "source_ids": [
+        "S-B01-011"
+      ],
+      "question_ids": [
+        "Q03-04"
+      ],
+      "exact_locations": "Florio2016 Methods divergence dating; Results; Supplementary Fig.S4原TIF画像のX1・16.4",
+      "limitations": "XML、実行記録、分布のoffset指定は未取得。",
+      "scientific_acceptance": false,
+      "text_sha256": "8273a258521166ace845e132314dcd9409ccadef015db9db8eb6593143067494",
+      "body_characters_excluding_whitespace": 271,
+      "source_manuscript": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH03-revision.md",
+      "replaces_paragraph_id": "EA-CH03-P008",
+      "replacement_reason": "補足原画像で確認した別条件の出力を追加し、入力とは区別。",
+      "replaced_text_sha256": "db403a5d0731bc62cce189ed6e4b7b73cc3dec68451efb6e5ebf0163d91f31af"
+    },
+    {
+      "paragraph_id": "ME-CH03-P005",
+      "chapter_id": "CH03",
+      "text": "同論文の出版社ページからは、補足図四点と補足表四点の実ファイルを取得できた。図S3とS4は条件を替えた年代推定の結果を描き、表の説明は標本と配列番号、環境比較、形態計測を扱う。この八件に、年代の下限などを解析プログラムへ渡す設定ファイルは含まれていない。遺伝子配列の登録先も、その設定ファイルとは別である。公開された図の確認は進んだが、別の場所に入力があるかどうかと、その中身の確認は残っている。",
+      "claim_ids": [
+        "C-B01-160"
+      ],
+      "source_ids": [
+        "S-B01-011"
+      ],
+      "question_ids": [
+        "Q03-04"
+      ],
+      "exact_locations": "出版社Supporting Information S1–S4 Fig/S1–S4 Table;8件を実取得、S3/S4のみ画像確認",
+      "limitations": "Excelは配布形式・ファイル整合性の確認まで。全セル・標本表・生態統計は再解析していない。",
+      "scientific_acceptance": false,
+      "text_sha256": "59092cbc6e57e5e2d515dcb83febab3c45249d2b3349e6ba25d0770784f6b9f8",
+      "body_characters_excluding_whitespace": 198,
+      "source_manuscript": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH03-revision.md",
+      "replaces_paragraph_id": "EA-CH03-P009",
+      "replacement_reason": "一覧確認だけだった旧稿を、8件の実取得と画像の確認範囲へ更新。",
+      "replaced_text_sha256": "99abec67faf16c10b674321180bec9d070c1147dfc40b4a5c9e0b8dae4c33fff"
+    },
+    {
+      "paragraph_id": "ME-CH08-P001",
+      "chapter_id": "CH08",
+      "text": "体の状態を色から考えるときは、何を独立に確認したかが重要になる。温度を変えた研究、採血した研究、繁殖期に求愛を観察した研究は、それぞれ違う状態を扱っている。これらの資料だけでは、特定の色を病名や感情の名前に一対一で置き換え、種や場面を超えて使える辞典を作る根拠は得られない。たとえば、雄の模型対面後の値と色の関連は、別の種の雌が休んでいるときの色の説明にはならない。比較する個体の種、性、時間帯、直前の出来事をそろえることが、解釈の出発点になる。",
+      "claim_ids": [
+        "C-B03-099"
+      ],
+      "source_ids": [
+        "S-B03-009",
+        "S-B03-013",
+        "S-B03-031"
+      ],
+      "question_ids": [
+        "Q08-03",
+        "Q08-04"
+      ],
+      "exact_locations": "既存C-B03-099とmain-recovery-color-visionの原著確認を継承。本改訂は根拠範囲の限定。",
+      "limitations": "新たな臨床診断研究・ホルモン原著の全面再読は実施していない。",
+      "scientific_acceptance": false,
+      "text_sha256": "d9bf4e52f0da37d4cc71370dfa8b4b3e0e81dcb963a1d7ac15161cf16f242f11",
+      "body_characters_excluding_whitespace": 223,
+      "source_manuscript": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH08-revision.md",
+      "replaces_paragraph_id": "CH08-RCV-P011",
+      "replacement_reason": "普遍的に不可能と読む余地を減らし、この資料からは根拠を得られないという範囲へ限定。",
+      "replaced_text_sha256": "bd6a9019e3cf5a2e8ef23cd360503a7584c6f37d215df6fd19df0e63e509c441"
+    },
+    {
+      "paragraph_id": "ME-CH10-P001",
+      "chapter_id": "CH10",
+      "text": "ここまでの測定からは、舌の能力を一つの最高記録や成功率へまとめない方が、仕組みを正確に理解できる。個体ごとの極値を示す表にも、失敗を含む全試行との対応は残る。2025年の研究はデータS1〜S3を案内し、計算コードは著者への依頼で得る方式と記すが、今回は本文、補足、コードを取得できていない。2004年研究の電子付録も未取得である。そのため、両研究で何が同じで何が変わったかを式や試行条件まで比べてはおらず、古い説明が全面的に置き換わったとは判断しない。幼体から成体への変化、自然の獲物での保持、嚥下までの運動も、対応する原資料の確認を続ける。",
+      "claim_ids": [
+        "C-B05-072",
+        "C-B05-073"
+      ],
+      "source_ids": [
+        "S-B05-001",
+        "S-B05-003",
+        "S-B05-010",
+        "S-B05-016",
+        "S-B05-021"
+      ],
+      "question_ids": [
+        "Q10-01",
+        "Q10-02",
+        "Q10-05"
+      ],
+      "exact_locations": "Zeng2025出版社検索抽出Data and code availability; deGroot2004 PMC Electronic Appendix Aリンクの取得失敗;既存C-B05-072",
+      "limitations": "出版社のデータ案内の抜粋を、本文・補足の読了やコード取得としない。",
+      "scientific_acceptance": false,
+      "text_sha256": "acbf1207436d697905d2718f28ddd95844676f17babedbbfd712be4fbb1b5401",
+      "body_characters_excluding_whitespace": 271,
+      "source_manuscript": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH10-revision.md",
+      "replaces_paragraph_id": "CH10-RECOVERY-P023",
+      "replacement_reason": "新旧モデルの比較に必要な配布先・コード方式と、未取得範囲を明確にする。",
+      "replaced_text_sha256": "810a1fe2ef7b43172e11ba57ca6933a7bd08652097a74e54a629c7947520b1bc"
+    },
+    {
+      "paragraph_id": "ME-CH30-P001",
+      "chapter_id": "CH30",
+      "text": "2019年の材料には、曲がりを制限しない試験もある。補足図S9では、室温でおよそ3.4センチメートル四方の材料を40℃の水浴で温め、取り出して撮影した。一枚の区画の材料は筒状に巻き上がり、八行八列の区画に分けた材料では曲がりが小さかった。これは平面内の長さを比べた試験とは別に、自由に曲がる様子を示す観察である。ただし、写真の例から独立した試料の数や変形量のばらつきまでは確認できず、三次元の体積が完全に一定だったという証拠にはしない。",
+      "claim_ids": [
+        "C-B18-075"
+      ],
+      "source_ids": [
+        "S-B18-005"
+      ],
+      "question_ids": [
+        "Q30-03"
+      ],
+      "exact_locations": "Dong2019 supplementary p.16 Fig.S9原画像・説明",
+      "limitations": "独立した試作個体数・反復数は該当図に明示されない。",
+      "scientific_acceptance": false,
+      "text_sha256": "5d4f5ae86956700dad125fcbdaf0740a0d45be7e9ff489eaeab49b852362c648",
+      "body_characters_excluding_whitespace": 218,
+      "source_manuscript": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH30-revision.md",
+      "insert_after_paragraph_id": "CH30-RECOVERY-P011"
+    },
+    {
+      "paragraph_id": "ME-CH30-P002",
+      "chapter_id": "CH30",
+      "text": "材料の変形を調べた計算にも、実物とは異なる条件がある。補足のモデルでは、温度差50度に対して長さが50％縮むという値を与え、実験より小さい寸法の材料で区画の数による違いを比べた。支持層の底の中央を固定する条件も置いている。さらに両方の層が破れないと仮定したため、実物の一枚区画を平らに挟んだときに生じた割れは再現できなかった。計算された応力や変形は、装置で力を直接測った結果ではなく、これらの条件に従う予測として読む。",
+      "claim_ids": [
+        "C-B18-076"
+      ],
+      "source_ids": [
+        "S-B18-005"
+      ],
+      "question_ids": [
+        "Q30-03"
+      ],
+      "exact_locations": "補足pp.4–8 Eq.S4–S8/モデル寸法/Fig.S4; p.16 Fig.S9のunbreakable条件",
+      "limitations": "50度は温度差50Kの説明。実験が全て50℃で行われたという意味ではない。元COMSOLモデルと感度計算は未取得。",
+      "scientific_acceptance": false,
+      "text_sha256": "026c568326bb19a2b43b520145378200daf5a2ec82cae61fd8437fe2afd4c605",
+      "body_characters_excluding_whitespace": 209,
+      "source_manuscript": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH30-revision.md",
+      "insert_after_paragraph_id": "ME-CH30-P001"
+    },
+    {
+      "paragraph_id": "ME-CH30-P003",
+      "chapter_id": "CH30",
+      "text": "光で色を変える速さは、光の当て方を添えて比べる必要がある。同研究の白色発光ダイオードは、光源の表示値が800ルーメンで、試料から3センチメートルに置いた。日光を使う試験は、約23℃に空調した室内で、6〜7月の午後1〜3時に行い、窓ガラスと樹脂膜を通った光を当てた。屋外にそのまま置いた試験ではない。補足図S12の魚形材料は10分後の写真であり、その時間をレーザー照射での数秒という観察と合わせて、「日光で数秒で変わる」と読み替えない。",
+      "claim_ids": [
+        "C-B18-077",
+        "C-B18-078"
+      ],
+      "source_ids": [
+        "S-B18-005"
+      ],
+      "question_ids": [
+        "Q30-03"
+      ],
+      "exact_locations": "補足pp.11–12 Characterization; p.20 Fig.S12原画像・10 min",
+      "limitations": "ルーメンを試料面の放射照度へ換算していない。別光源の時間を同一条件の応答速度として比較しない。",
+      "scientific_acceptance": false,
+      "text_sha256": "7a352024c4c74b4b4c1035542a8fcf24fef5ad11b26e942c85491b7d86daa117",
+      "body_characters_excluding_whitespace": 217,
+      "source_manuscript": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH30-revision.md",
+      "replaces_paragraph_id": "CH30-RECOVERY-P012",
+      "replacement_reason": "新取得補足で照射源・距離・室内条件を具体化。",
+      "replaced_text_sha256": "86bb46d334b03a2841c75f3f38c31ebbab9c15ad3edc98f0ec49fe59a369cde5"
+    },
+    {
+      "paragraph_id": "ME-CH30-P004",
+      "chapter_id": "CH30",
+      "text": "レーザーを使う試験は、波長532ナノメートル、出力50〜80ミリワットで、材料を完全に水へ浸して行われた。加熱と放熱の条件も、空気中の試作品とは異なる。一方、日光の写真に表示された魚形材料の長さは、従来型で41.19から33.72ミリメートル、改良型で54.72から54.72ミリメートルだった。後者の表示が同じでも、測定誤差までゼロとはわからない。どちらも実際の試作を示すが、写真を撮った回数、別々に作った材料の数、捕食者から見つかりにくくなる効果は、それぞれ別に確かめる必要がある。",
+      "claim_ids": [
+        "C-B18-077",
+        "C-B18-078"
+      ],
+      "source_ids": [
+        "S-B18-005"
+      ],
+      "question_ids": [
+        "Q30-03"
+      ],
+      "exact_locations": "補足p.12 laser conditions;p.20 Fig.S12寸法表示",
+      "limitations": "写真の一例を平均や全試料の再現性としない。動画ファイルは未視聴。",
+      "scientific_acceptance": false,
+      "text_sha256": "a7e8d76cc947b37ba33e581e18dc38c49db0bcf1398e66e51eace6c0c9a69482",
+      "body_characters_excluding_whitespace": 243,
+      "source_manuscript": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH30-revision.md",
+      "insert_after_paragraph_id": "ME-CH30-P003"
+    },
+    {
+      "paragraph_id": "ME-CH13-P001",
+      "chapter_id": "CH13",
+      "text": "この研究の糞は、捕獲時の袋や個体の扱いの際に得た試料であり、同じ個体からの反復も含む。血液では小さな個体や産卵直前の雌を対象から外している。したがって、糞と血液の陽性率を同じ集団の同じ時期の値として比べられない。原著の表には種別の試料数と雌雄の合計が合わない箇所があり、掲載率との対応も未確定である。採便の延べ回数を陽性個体数へ読み替えて分母を補うことはせず、季節との関係を著者が報告した範囲で述べる。",
+      "claim_ids": [
+        "C-B07-011",
+        "C-B07-013",
+        "C-B07-038",
+        "C-B07-039",
+        "C-B07-041"
+      ],
+      "source_ids": [
+        "S-B07-006"
+      ],
+      "question_ids": [
+        "Q13-04"
+      ],
+      "exact_locations": "Eckhardt2019 Methods2.3–2.6; Results3/Table1;本追補calculations.json",
+      "limitations": "独立個体数、陽性数、割合の解析集団は未確定。詳細な847/883、8/57.1%は本文でなく調査記録へ置く。",
+      "scientific_acceptance": false,
+      "text_sha256": "431ff6d0aae943eefa96d293fcf8dff5c6356610aae199733a35831adac55709",
+      "body_characters_excluding_whitespace": 201,
+      "source_manuscript": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH13-revision.md",
+      "replaces_paragraph_id": "R2-CH13-P019",
+      "replacement_reason": "rootへの候補。採便数を陽性数と仮定した分母の逆算を説明へ混入させない。",
+      "replaced_text_sha256": "cdea1f84bb0f47880356a8911e78934cb81c483a39eb970ae94cbbaf377cc9ec"
+    },
+    {
+      "paragraph_id": "ME-CH30-P005",
+      "chapter_id": "CH30",
+      "text": "生き物の特徴を作品に使うときは、観察された事実、誇張、作者が決めた設定を分けて記録できる。例えば、カメレオンから着想した道具を描くなら、2013年の人工舌が0.70メートル先の約16グラムの金属製対象を捕らえたことは、条件のある実験の記録である。その接触して引き戻す動きを、建物の間へ届くほど大きく描く部分は誇張、物へ触れずに光だけで引き寄せる能力を加える部分は独自設定として示せる。誇張した距離や加えた能力を、原著が確かめた性能の欄には入れない。これは本書の整理方法の提案であり、特定の作品や作者の意図を判定した結果ではない。",
+      "claim_ids": [
+        "C-B18-072"
+      ],
+      "source_ids": [
+        "S-B18-001",
+        "S-B18-020"
+      ],
+      "question_ids": [
+        "Q30-04"
+      ],
+      "exact_locations": "Hatakeyama2013 pp.2–3/Fig.4; docs/research/01-book-outline.md Q30-04;編集上の例",
+      "limitations": "本書の編集提案。人工舌の実証条件を超える描写は、実験で確認した性能として扱わない。分類・索引の更新方法は、全件の分類再審査を完了した宣言ではない。",
+      "scientific_acceptance": false,
+      "source_manuscript": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH30-revision.md",
+      "replaces_paragraph_id": "CH30-RECOVERY-P023",
+      "replacement_reason": "観察/誇張/独自設定の三者が一つの例で区別できるよう、初稿の二者の例を補う。",
+      "replaced_text_sha256": "3114b2662fceabc2d7797dc36121624f608b36e8346283c93a9f89fa542e3267",
+      "text_sha256": "5e630a2b8f2be431fbd0a5df05b17da4ac5d765bda17584df01693d26eea538c",
+      "body_characters_excluding_whitespace": 264
+    },
+    {
+      "paragraph_id": "ME-CH30-P006",
+      "chapter_id": "CH30",
+      "text": "新しい発見が出たら、まず資料の版、読んだ箇所、対象を記録し、変わる主張と、その主張を使う質問、未解決票、本文段落をたどる。同じ論文の補足を読んだ場合は、確認が深まったことを記し、独立研究の数は増やさない。分類改訂では、原資料の旧名を消さず、採用名と種番号との対応、異名、統合先や分割先を変更候補として残す。その対応を使って、全種索引、代表種の説明、地域ごとの種数や固有性、他章の種名を見直す。用語索引の候補も、旧名から新しい説明へ進めるよう参照を点検する。本版の締切2026年11月20日と241種・12属、既存の種番号は保ち、変更は理由と影響範囲を付けた次版候補として管理する。",
+      "claim_ids": [
+        "C-B18-073",
+        "C-B18-080"
+      ],
+      "source_ids": [
+        "S-B18-020"
+      ],
+      "question_ids": [
+        "Q30-05"
+      ],
+      "exact_locations": "docs/research/03-evidence-templates.md §7.1;09-chapter-acceptance.md;B00/species-index.json;現行本species-index/index-candidates",
+      "limitations": "本書の編集提案。人工舌の実証条件を超える描写は、実験で確認した性能として扱わない。分類・索引の更新方法は、全件の分類再審査を完了した宣言ではない。",
+      "scientific_acceptance": false,
+      "source_manuscript": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH30-revision.md",
+      "replaces_paragraph_id": "CH30-RECOVERY-P024",
+      "replacement_reason": "新発見と分類改訂の両方で更新する具体的記録を本文に示す。用語索引は現在の候補段階を明示する。",
+      "replaced_text_sha256": "4da0fd70eb962a3ebfb33cb2a976d8654953ae598e05623a30f851ec0499276b",
+      "text_sha256": "81059756b3d86cd8e87416af9bfa93ab90987b1cee335469b8e7727e88496c6f",
+      "body_characters_excluding_whitespace": 290
+    },
+    {
+      "paragraph_id": "ME-CH30-P007",
+      "chapter_id": "CH30",
+      "text": "変更を本文へ採るときは、古い原稿と当時のレビューを残し、指摘の採否、変更前後、理由、別担当による再確認を記録する。採用後は、章ごとの状態を記す章台帳と、どの本文段落を正本にするかの指定を合わせ、段落対応表、参考文献、索引の参照先も確かめる。本文の版を識別する値と字数を取り直し、旧稿や閲覧用の複製を二重に数えない。ただし、保存先への統合や参照の機械検査が済むことは、科学的な受入や章全体の完成とは別である。未取得の資料や解けていない数値の違いは、その説明に与える影響とともに残す。",
+      "claim_ids": [
+        "C-B18-074",
+        "C-B18-080"
+      ],
+      "source_ids": [
+        "S-B18-020"
+      ],
+      "question_ids": [
+        "Q30-05"
+      ],
+      "exact_locations": "docs/research/09-chapter-acceptance.md;chapter-register.json;current-manuscript-additions.json;固定正本paragraph-map/manuscript-state",
+      "limitations": "本書の編集提案。人工舌の実証条件を超える描写は、実験で確認した性能として扱わない。分類・索引の更新方法は、全件の分類再審査を完了した宣言ではない。",
+      "scientific_acceptance": false,
+      "source_manuscript": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH30-revision.md",
+      "replaces_paragraph_id": "CH30-RECOVERY-P025",
+      "replacement_reason": "索引と正本選択、版/字数と受入の分離を本文で接続する。",
+      "replaced_text_sha256": "0dc27c9faa161822f3068767b2f2c26726c19357c71b144988df35eca2eab07e",
+      "text_sha256": "65febd8ab548f291967f822a536899d33b819d476bbdbe9d7110020e9be450cb",
+      "body_characters_excluding_whitespace": 240
+    }
+  ]
+}

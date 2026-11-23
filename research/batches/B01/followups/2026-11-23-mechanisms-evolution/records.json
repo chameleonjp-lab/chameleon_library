@@ -1,0 +1,340 @@
+{
+  "schema_version": 1,
+  "batch": "B01",
+  "edition_cutoff": "2026-11-20",
+  "scope": "別担当再確認を終えた研究記録の担当別正本。科学的主張・値・取得範囲は保存し、担当質問と他章への再利用を分ける。",
+  "new_sources": [
+    {
+      "id": "S-B01-077",
+      "title": "Stratigraphic interpretation of the Kulu Formation (Early Miocene, Rusinga Island, Kenya) and its implications for primate evolution",
+      "authors": [
+        "Daniel J. Peppe",
+        "Kieran P. McNulty",
+        "Susanne M. Cote",
+        "William E. H. Harcourt-Smith",
+        "Holly M. Dunsworth",
+        "John A. Van Couvering"
+      ],
+      "year": 2009,
+      "publication": "Journal of Human Evolution 56:447–461",
+      "doi": "10.1016/j.jhevol.2009.02.006",
+      "url": "https://www.mcnultylab.org/uploads/3/7/7/0/37706361/2009_peppe_et_al_jhe.pdf",
+      "urls": [
+        "https://www.mcnultylab.org/uploads/3/7/7/0/37706361/2009_peppe_et_al_jhe.pdf"
+      ],
+      "source_type": "一次研究",
+      "read_scope": "著者研究室配布の組版PDFを取得。pp.447、448、450の地層配置と旧測年値の来歴、引用文献を文字で確認。",
+      "access_scope": "著者研究室配布の組版PDFを取得。pp.447、448、450の地層配置と旧測年値の来歴、引用文献を文字で確認。",
+      "limitations": "全16 PDF頁の通読ではない。17.9±0.16MaはDrake1988からの引用で、2009年の新規測定ではない。",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "publication_date": "2009",
+      "independent_study": false,
+      "independent_study_note": "原資料の追加登録。既読研究とのデータ依存まで確定していないため、新しい独立追試として加算しない。"
+    },
+    {
+      "id": "S-B01-078",
+      "title": "Magnetostratigraphy of the Early Miocene Hiwegi Formation (Rusinga Island, Lake Victoria, Kenya)",
+      "authors": [
+        "Mark Samson McCollum",
+        "Daniel J. Peppe",
+        "Kieran P. McNulty",
+        "Holly M. Dunsworth",
+        "William E. H. Harcourt-Smith",
+        "Alexandra L. Andrews"
+      ],
+      "year": 2012,
+      "publication": "Geological Society of America Abstracts with Programs 44(7):241",
+      "doi": null,
+      "url": "https://studio.m-anage.com/gsa/2012AM/webprogram/Paper212036.html",
+      "urls": [
+        "https://studio.m-anage.com/gsa/2012AM/webprogram/Paper212036.html"
+      ],
+      "source_type": "一次学会要旨",
+      "read_scope": "公式学会ページの要旨全文（文字）を取得・読了。",
+      "access_scope": "公式学会ページの要旨全文（文字）を取得・読了。",
+      "limitations": "学会要旨であり完全な測定報告ではない。R1/R2/R3/R5を列挙。R107も18Maという数値もこの要旨では示さない。",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "publication_date": "2012-11-05",
+      "independent_study": false,
+      "independent_study_note": "原資料の追加登録。既読研究とのデータ依存まで確定していないため、新しい独立追試として加算しない。"
+    },
+    {
+      "id": "S-B01-079",
+      "title": "Early Miocene paleoenvironments of the Hiwegi Formation on Rusinga Island (equatorial Africa, Lake Victoria, Kenya) and their implications for hominoid evolution",
+      "authors": [
+        "Daniel J. Peppe",
+        "Kieran P. McNulty",
+        "Alan L. Deino",
+        "Lauren A. Michel",
+        "Mark S. McCollum",
+        "Steven G. Driese",
+        "Holly M. Dunsworth",
+        "William E. H. Harcourt-Smith",
+        "Kirsten E. Jenkins",
+        "Thomas Lehmann"
+      ],
+      "year": 2016,
+      "publication": "Geological Society of America Abstracts with Programs 48(7)",
+      "doi": "10.1130/abs/2016AM-280981",
+      "url": "https://studio.m-anage.com/gsa/2016AM/webprogram/Paper280981.html",
+      "urls": [
+        "https://studio.m-anage.com/gsa/2016AM/webprogram/Paper280981.html"
+      ],
+      "source_type": "一次学会要旨",
+      "read_scope": "公式学会ページの要旨全文（文字）を取得・読了。",
+      "access_scope": "公式学会ページの要旨全文（文字）を取得・読了。",
+      "limitations": "学会要旨。Hiwegi全体18.0–18.3Ma、古い化石層18.1–18.2Maという報告で、R107の直接測年や試料別誤差ではない。",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "publication_date": "2016-09-26",
+      "independent_study": false,
+      "independent_study_note": "原資料の追加登録。既読研究とのデータ依存まで確定していないため、新しい独立追試として加算しない。"
+    }
+  ],
+  "new_claims": [
+    {
+      "id": "C-B01-158",
+      "q_ids": [
+        "Q03-02",
+        "Q03-03"
+      ],
+      "sources": [
+        "S-B01-003"
+      ],
+      "source_ids": [
+        "S-B01-003"
+      ],
+      "claim": "KNM-RU18340のR107はRusinga AgglomerateとHiwegiの境界を露出する。付着灰緑色matrix等からHiwegi基底付近がprobableとされる。骨の直接測年ではない。",
+      "exact_locations": [
+        "Supplementary Data1 PDFp.2;main Holotype"
+      ],
+      "importance": "本文の中心",
+      "kind": "原資料該当範囲の確認",
+      "limits": "Rieppel1992・原採集台帳・Drake1988は未取得。",
+      "sample_size_or_trials": "化石1標本 KNM-RU18340。地層推定の不確かさを個体数で解消しない。",
+      "status": "裏付けあり（限定範囲）",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [
+        "ME-CH03-P001"
+      ],
+      "independent_review": "v0.1の別担当確認済み。対象範囲はreview-of-mechanisms-v0.1参照。v0.2固定稿の再確認前。",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    },
+    {
+      "id": "C-B01-159",
+      "q_ids": [
+        "Q03-02",
+        "Q03-04"
+      ],
+      "sources": [
+        "S-B01-003",
+        "S-B01-077",
+        "S-B01-078",
+        "S-B01-079"
+      ],
+      "source_ids": [
+        "S-B01-003",
+        "S-B01-077",
+        "S-B01-078",
+        "S-B01-079"
+      ],
+      "claim": "Peppe2009の17.9±0.16MaはDrake1988の5測年値の紹介。McCollum2012はR1/2/3/5の非同時性を要旨で報告。Peppe2016要旨はHiwegi18.0–18.3Ma。R107への直接測年の代用としない。",
+      "exact_locations": [
+        "Peppe2009 p.450 / PDFp.5",
+        "McCollum2012 abstract",
+        "Peppe2016 abstract",
+        "Čerňanský2020 SIpp.44–45 references7–12"
+      ],
+      "importance": "本文の中心",
+      "kind": "原資料該当範囲の確認",
+      "limits": "2012/2016は学会要旨。原測定値・誤差・R107対応未取得。",
+      "sample_size_or_trials": "1988年引用5測年値。2012年4地点。化石5個体/4個体ではない。",
+      "status": "裏付けあり（限定範囲）",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [
+        "ME-CH03-P002"
+      ],
+      "independent_review": "v0.1の別担当確認済み。対象範囲はreview-of-mechanisms-v0.1参照。v0.2固定稿の再確認前。",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    },
+    {
+      "id": "C-B01-160",
+      "q_ids": [
+        "Q03-04"
+      ],
+      "sources": [
+        "S-B01-011"
+      ],
+      "source_ids": [
+        "S-B01-011"
+      ],
+      "claim": "Florio2016補足8ファイルを取得。S4のX1に16.4Maが表示される。原図の事後値からminimum18/mean18/SD0.13の入力実装は確定できない。",
+      "exact_locations": [
+        "出版社Supporting Information全8配布項目",
+        "S3/S4 TIF原画像",
+        "Methods/Results divergence dating"
+      ],
+      "importance": "本文の中心",
+      "kind": "原資料該当範囲の確認",
+      "limits": "Excel全セル・データ再解析は未実施。BEAST XML未取得。他所にもないとは結論しない。",
+      "sample_size_or_trials": "図4ファイル・表4ファイルは配布物数で、独立研究数・動物数ではない。",
+      "status": "裏付けあり（限定範囲）",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [
+        "ME-CH03-P004",
+        "ME-CH03-P005"
+      ],
+      "independent_review": "v0.1の別担当確認済み。対象範囲はreview-of-mechanisms-v0.1参照。v0.2固定稿の再確認前。",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    },
+    {
+      "id": "C-B01-161",
+      "q_ids": [
+        "Q03-04"
+      ],
+      "sources": [
+        "S-B01-002"
+      ],
+      "source_ids": [
+        "S-B01-002"
+      ],
+      "claim": "Dryad/Zenodoの12ファイル説明は2配列行列と10系統樹出力。BEASTinputと名付けたtreesも出力樹の説明。今回本体は未取得で入力条件再現未達。",
+      "exact_locations": [
+        "DryadUsage notes;Zenodo API record5008464 files/description"
+      ],
+      "importance": "本文の中心",
+      "kind": "原資料該当範囲の確認",
+      "limits": "Zenodo12ファイル403、Dryaddataset download401。PDF画像の18/8問題は未解決。",
+      "sample_size_or_trials": "12配布ファイル。解析対象174/25分類単位や独立研究数とは別。",
+      "status": "裏付けあり（限定範囲）",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [
+        "ME-CH03-P003"
+      ],
+      "independent_review": "v0.1の別担当確認済み。対象範囲はreview-of-mechanisms-v0.1参照。v0.2固定稿の再確認前。",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B01-103",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q03-04"
+      ],
+      "sources": [
+        "S-B01-001",
+        "S-B01-002",
+        "S-B01-073"
+      ],
+      "query": "Tolley2013 supplement S3/S4 18 nodes 8; Dryad11350 BEASTinput XML",
+      "query_note": "実際に行った一連の検索・一次公開先照合の要約。反復のHTTP試行ごとには増番しない。",
+      "method": "Web検索、公開原資料の取得、指定箇所の読取",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3619509/",
+        "https://datadryad.org/dataset/doi:10.5061/dryad.11350",
+        "https://zenodo.org/records/5008464"
+      ],
+      "result": "表抽出と12ファイル一覧を確認。原PDF画像と12本体は未取得。18/8未解決。"
+    },
+    {
+      "id": "L-B01-104",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q03-04"
+      ],
+      "sources": [
+        "S-B01-011"
+      ],
+      "query": "Florio2016 18Ma BEAST calibration XML supplementary files",
+      "query_note": "実際に行った一連の検索・一次公開先照合の要約。反復のHTTP試行ごとには増番しない。",
+      "method": "Web検索、公開原資料の取得、指定箇所の読取",
+      "urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0154144",
+        "https://api.figshare.com/v2/articles/3415675"
+      ],
+      "result": "8実ファイル取得。S3/S4画像確認。X1=16.4出力確認。入力XML未取得。"
+    },
+    {
+      "id": "L-B01-105",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q03-02",
+        "Q03-04"
+      ],
+      "sources": [
+        "S-B01-003",
+        "S-B01-077",
+        "S-B01-078",
+        "S-B01-079"
+      ],
+      "query": "Rusinga KNM-RU18340 R107 Hiwegi formation age original references",
+      "query_note": "実際に行った一連の検索・一次公開先照合の要約。反復のHTTP試行ごとには増番しない。",
+      "method": "Web検索、公開原資料の取得、指定箇所の読取",
+      "urls": [
+        "https://www.nature.com/articles/s41598-019-57014-5",
+        "https://static-content.springer.com/esm/art:10.1038%2Fs41598-019-57014-5/MediaObjects/41598_2019_57014_MOESM2_ESM.pdf",
+        "https://www.mcnultylab.org/uploads/3/7/7/0/37706361/2009_peppe_et_al_jhe.pdf",
+        "https://studio.m-anage.com/gsa/2012AM/webprogram/Paper212036.html",
+        "https://studio.m-anage.com/gsa/2016AM/webprogram/Paper280981.html"
+      ],
+      "result": "R107のprobableと地質の引用経路、2009PDF指定頁、2012/2016学会要旨全文を確認。"
+    },
+    {
+      "id": "L-B01-106",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q03-02",
+        "Q03-03"
+      ],
+      "sources": [
+        "S-B01-020"
+      ],
+      "query": "Rieppel Walker Odhiambo1992 fossil chamaeleonine skull; Drake1988 Rusinga geochronology",
+      "query_note": "実際に行った一連の検索・一次公開先照合の要約。反復のHTTP試行ごとには増番しない。",
+      "method": "Web検索、公開原資料の取得、指定箇所の読取",
+      "urls": [
+        "https://www.jstor.org/stable/i270478",
+        "https://www.lyellcollection.org/doi/10.1144/gsjgs.145.3.0479"
+      ],
+      "result": "1992原記載全文未取得。Drake1988出版社403。原記載/測定を読了扱いにしない。"
+    }
+  ],
+  "new_unresolved": [],
+  "new_figures": [],
+  "new_history_records": [],
+  "issue_updates": [
+    {
+      "id": "U-B01-004",
+      "status": "未解決",
+      "closed": false,
+      "new_evidence": "Florioの8配布ファイルを取得、S4のX1=16.4Maを画像照合。",
+      "remaining": "minimum18/mean18の実装XMLと実行記録。",
+      "sources": [
+        "S-B01-011"
+      ]
+    },
+    {
+      "id": "U-B01-006",
+      "status": "一部具体化・未解決",
+      "closed": false,
+      "new_evidence": "2020SIp2のR107帰属、2009PDFが引用するDrakeの5値、2012/2016一次学会要旨を確認。",
+      "remaining": "1988原測定表、1992原記載、2011/2017要旨とR107の試料接続。",
+      "sources": [
+        "S-B01-003",
+        "S-B01-077",
+        "S-B01-078",
+        "S-B01-079"
+      ]
+    }
+  ],
+  "source_reviewed_records": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/scientific-records.json",
+  "source_reviewed_records_sha256": "0911197a72d9f1f36a1238d8b80f6de1a948f9558cc594281d9a291413db20db",
+  "scientific_completion": false
+}

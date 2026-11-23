@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "batch": "B14",
+  "edition_cutoff": "2026-11-20",
+  "scope": "別担当再確認を終えた研究記録の担当別正本。科学的主張・値・取得範囲は保存し、担当質問と他章への再利用を分ける。",
+  "new_sources": [],
+  "new_claims": [
+    {
+      "id": "C-B14-066",
+      "q_ids": [
+        "Q25-01",
+        "Q25-02"
+      ],
+      "sources": [
+        "S-B11-023",
+        "S-B11-027",
+        "S-B14-018",
+        "S-B11-008"
+      ],
+      "claim": "ベロン本人の解剖記述の存在は1553年II.25へ遡れる。一方、Browneがどの版を直接又は間接に使ったかは、この対応文の発見だけでは確定しない。",
+      "evidence_type": "原資料と引用文を比較した判断",
+      "exact_locations": [
+        "Belon1553 II.25 f.100r–v",
+        "Belon1554 II.25 f.98r–v",
+        "Browne III.21のBelon言及（既存1646・1672版確認）"
+      ],
+      "conditions": "指定した版・対象・閲覧範囲に限定。",
+      "limitations": "Browneの引用経路、Belonの解剖実施日・種・個体数は未解決。最初の観察者という優先権は主張しない。",
+      "importance": "重要",
+      "status": "条件付き",
+      "adoption": "制限を明記して採用",
+      "date_checked": "2026-11-23",
+      "source_recheck": "作成者の原資料確認と、v0.3本文への別担当再確認。原資料の独立再読範囲はレビュー票に限定する。",
+      "independent_review": {
+        "status": "本主張を用いたv0.3段落への別担当再確認済み。v0.4差分は確認待ち。",
+        "reviewer": "/root/mechanisms_evolution",
+        "review_path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/reviews/history-human-v0.3-recheck.json",
+        "review_sha256": "623f94c89b3238efc50a186b377041d54dc9e90d2eb9dd6ada76b882a2a812ce",
+        "human_peer_review": false,
+        "v03_recheck_completed": true,
+        "v04_delta_recheck_completed": false
+      },
+      "updates_existing_claims": [
+        "C-B14-038"
+      ]
+    }
+  ],
+  "new_searches": [],
+  "new_unresolved": [],
+  "new_figures": [],
+  "new_history_records": [],
+  "issue_updates": [
+    {
+      "existing_id": "U-B14-002",
+      "candidate_status": "一部進展・未解決",
+      "resolved_scope": "Belonの胃内容物原記述とBrowne言及を区別できた。参照版・引用経路は未確定。",
+      "remaining_id": "U-B11-021",
+      "closed": false
+    }
+  ],
+  "source_reviewed_records": "research/batches/B19/followups/2026-11-23-history-human/scientific-records.json",
+  "source_reviewed_records_sha256": "3fb692f6de2f9721f7ef6e748ce5e3abc43c0a9d9144c33476f025e0ab8cb8da",
+  "scientific_completion": false
+}

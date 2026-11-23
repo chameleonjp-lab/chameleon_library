@@ -1,0 +1,49 @@
+{
+  "reviewer": "/root",
+  "checked_at_jst": "2026-11-23T02:28:11.205756+09:00",
+  "scope": "Q28-02の六項目を受け入れる前の必要箇所の独立照合。数量系列・個別許可の適法性・CH28全体を含めない。",
+  "sources": [
+    {
+      "source_id": "S-B16-001",
+      "url": "https://trade.cites.org/cites_trade_guidelines/en-CITES_Trade_Database_Guide.pdf",
+      "edition": "Version9, September2022",
+      "read_scope": "§3.1、§4.2、Annex1 Table A1.1、Annex2 LIV/NAR/note13、Annex3目的・由来の該当PDFテキスト。rootは当該表画像を今回別途開いていない。",
+      "refs": [
+        "turn442371113view0",
+        "turn198852999view1",
+        "turn992351726view0"
+      ],
+      "findings": [
+        "比較表は一致条件で集約する。輸出入の数量は各報告側で別。",
+        "年は取引年という欄定義。許可量や年差などデータの限界を同じ手引きが説明する。",
+        "単位空欄とNARは標本数。対象物LIVを併せないと生体個体数にならない。",
+        "2021年5月は様式改訂の時点であり、一律に取引年を切る指示ではない。"
+      ]
+    },
+    {
+      "source_id": "S-B16-008",
+      "url": "https://www.informea.org/sites/default/files/decisions/cites/b0f1f983-29c7-40da-b1c0-1c7c31119684/E-Res-10-16-R19.pdf",
+      "edition": "Conf.10.16 Rev.CoP19",
+      "read_scope": "2頁のPDF本文テキスト72行と脚注。画像ではなく抽出テキスト。直接URL失敗後、既取得原文の参照を開いて成功。",
+      "refs": [
+        "turn198852999view0"
+      ],
+      "findings": [
+        "管理された環境と親の交配、適法な繁殖群、野生の種への非有害性、繁殖群維持と例外、F2以降の生産実績又は能力を確認。",
+        "取引対象1匹が必ずF2であるという条件に言い換えない。"
+      ]
+    }
+  ],
+  "whole_guideline_read_by_root": false,
+  "new_source_ids_issued": false,
+  "new_scientific_claims": false,
+  "new_required_text_changes": [],
+  "edition_crosscheck": {
+    "url": "https://cites.org/eng/res/index.php",
+    "ref": "turn783036161search0",
+    "checked_date_jst": "2026-11-23",
+    "finding": "CITES公式の第20回会議後の有効決議一覧でも10.16はRev.CoP19と表示された。",
+    "scope_limit": "締切後に観測した動的な一覧を、締切時点の保存版や全制度の監査と扱わない。受入対象本文は版を明示した原文の説明。",
+    "new_manuscript_claim": false
+  }
+}

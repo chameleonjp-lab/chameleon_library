@@ -1,0 +1,69 @@
+{
+  "updated_at_jst": "2026-11-23T03:22:12+09:00",
+  "inputs": [
+    {
+      "path": "docs/research/audits/2026-11-23/scientific-completion/main-recount.json",
+      "sha256": "cf76c9cf4e76acc2f53ed94418c8c9e3a3b6f5a0addc4702c9a669fa8d10a682"
+    },
+    {
+      "path": "docs/research/audits/2026-11-23/scientific-completion/current-recount.json",
+      "sha256": "dac0735aaf0ff0252b36b6f8ed8c61f6bdadf1a8927647278b10bbf019abb511"
+    },
+    {
+      "path": "docs/research/audits/2026-11-23/scientific-completion/source-reading-inventory.json",
+      "sha256": "5f3ba36408d2e29d92738f5478a75a675e884df4b245a437d1590e55575ae47e"
+    },
+    {
+      "path": "docs/research/audits/2026-11-23/scientific-completion/review-cycles.json",
+      "sha256": "1fc5ae8bc59076deb22fedac7b3f3650263bc66839cdaec7a42dca377f588f78"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-23-integrated-book/paragraph-map.json",
+      "sha256": "24a473f9e278b2663d3b2c7d4a6bba0308498aaca64d1ba318c63c93b78804a7"
+    },
+    {
+      "path": "docs/research/question-decisions.json",
+      "sha256": "ceb7b7a5cc1492761758a51b145e66dfb282cf5c51443e0b85039bf14450c47a"
+    },
+    {
+      "path": "docs/research/current-manuscript-additions.json",
+      "sha256": "9a74381970a239c4a229872b35ae072439b5d9ee2036eb7ce43c457035eada0b"
+    },
+    {
+      "path": "scripts/build_scientific_management.py",
+      "sha256": "c02afe785507c0f9dcc2a20584037d35c2aaa726b96bbbb28c2eeb008fa73a19"
+    },
+    {
+      "path": "research/batches/B10/followups/2026-11-23-selection-originals/question-assessment.json",
+      "sha256": "0227118da87ee72e9b68a400992500e6556126bc26e4cf1a6e6c6985120ffcdc"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "sha256": "034fb32a32cbdc0b618d7a6a4d270bd754d0013992cd2bba03a316baf5aad17d"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-23-ecology-regions/question-assessment.json",
+      "sha256": "4c2f5ff66d7d0780dd34e8a2f25c3c43001d622849b862e247b7097dae01d64b"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-23-history-human/question-assessment.json",
+      "sha256": "a941c2bb1adff4e3950317ff54524a5024aad90c6be402ca4b61f681efbc797f"
+    }
+  ],
+  "previous_management_inputs": [
+    {
+      "path": "docs/research/question-register.json",
+      "sha256_at_start": "e3f4e0807ac33f5145de32c409ae9f0fa5560297c2c73d8a45f30df48ebac270"
+    },
+    {
+      "path": "docs/research/chapter-register.json",
+      "sha256_at_start": "979ca9c95f2b469190e0acc2795743aa5d802ee8f5dd6f26e48416149a6628ac"
+    },
+    {
+      "path": "docs/research/progress.json",
+      "sha256_at_start": "25a69add4403e63fcce7f5180632c4e06501dcc1c86f0e30de3b3a500c169cc6"
+    }
+  ],
+  "previous_input_note": "管理台帳3件は読込前のSHAを保存し、今回の正本から再生成した。出力後の現行SHAと比較する対象ではない。",
+  "count_policy": "正本のみ。mainと提案、回答と受入、資料と独立研究を分離。"
+}

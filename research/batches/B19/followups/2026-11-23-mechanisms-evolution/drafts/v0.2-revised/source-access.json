@@ -1,0 +1,1016 @@
+{
+  "schema_version": "1.0",
+  "version": "v0.2-revised",
+  "base_commit": "1b91d3ebfc904563159bce564c10bdd705fd7035",
+  "edition_cutoff": "2026-11-20",
+  "checked_at_utc": "2026-11-22T16:49:49.235844+00:00",
+  "research_date_jst": "2026-11-23",
+  "scope": "今回の実作業範囲。継承した原著確認は別の台帳として区別し、全45問の全面再読としない。",
+  "sources": [
+    {
+      "source_ids": [
+        "S-B01-003"
+      ],
+      "title": "The only complete articulated early Miocene chameleon skull (Rusinga Island, Kenya) suggests an African origin for Madagascar’s endemic chameleons",
+      "authors": [],
+      "primary_urls": [
+        "https://www.nature.com/articles/s41598-019-57014-5",
+        "https://static-content.springer.com/esm/art:10.1038%2Fs41598-019-57014-5/MediaObjects/41598_2019_57014_MOESM2_ESM.pdf"
+      ],
+      "publication_date": "2020-01-10",
+      "checked_at_utc": "2026-11-22T16:49:49.235844+00:00",
+      "checked_date_jst": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "actual_access": "出版社本文・補足PDF取得。本文の標本欄、補足の地質節と参照文献を対象読取。",
+      "locations_read": "main Holotype; SI PDFp.2 Geological setting、pp.44–45 references7–12",
+      "image_checked_pages": [
+        "SI PDFp.2"
+      ],
+      "target_taxa_or_material": "Calumma benovskyi KNM-RU18340",
+      "individuals_trials_denominators_units": "化石1標本。地質の試料数とは別。",
+      "conditions_and_method": "R107は二層境界。付着matrixからHiwegi底部がprobable。",
+      "unread_or_unverified": "1992年原記載・発掘台帳・Drake1988全文・2011/2017要旨全文。形態行列全体の再解析はしない。",
+      "files": [
+        {
+          "file": "cernansky2020.pdf",
+          "bytes": 4139417,
+          "sha256": "72a54382075dbdbacca2b9bcc391ff1755112a166150050c80ae4c95f220e4d0",
+          "md5": "846ad1ef027c93c765ef024362d02df9",
+          "redistributed": false
+        },
+        {
+          "file": "cernansky2020-supp.pdf",
+          "bytes": 4664945,
+          "sha256": "508028c73346175979cb85340513862242334b208f88b6b28dba04e1a28312d6",
+          "md5": "236630bcc29af8201a45f2659821d9d4",
+          "redistributed": false
+        }
+      ],
+      "full_article_read": false,
+      "independent_confirmation": "v0.1の別担当確認の対象範囲はreview-of-mechanisms-v0.1を参照。全原著独立再読を意味しない。",
+      "qcu": {
+        "question_ids": [
+          "Q03-02",
+          "Q03-03",
+          "Q03-04"
+        ],
+        "claim_ids": [
+          "C-B01-158",
+          "C-B01-159"
+        ],
+        "unresolved_ids": [
+          "U-B01-005",
+          "U-B01-006",
+          "U-B01-046"
+        ]
+      },
+      "bibliography": [
+        {
+          "source_id": "S-B01-003",
+          "title": "The only complete articulated early Miocene chameleon skull (Rusinga Island, Kenya) suggests an African origin for Madagascar’s endemic chameleons",
+          "authors": [
+            "Andrej Čerňanský",
+            "Anthony Herrel",
+            "Job M. Kibii",
+            "Christopher V. Anderson",
+            "Renaud Boistel",
+            "Thomas Lehmann"
+          ],
+          "year": 2020,
+          "publication": "Scientific Reports 10:109; published 10 January 2020",
+          "doi": "10.1038/s41598-019-57014-5",
+          "record_path": "research/archives/B01-original/original/sources.json"
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        "S-B01-077"
+      ],
+      "title": "Stratigraphic interpretation of the Kulu Formation (Early Miocene, Rusinga Island, Kenya) and its implications for primate evolution",
+      "authors": [
+        "Daniel J. Peppe",
+        "Kieran P. McNulty",
+        "Susanne M. Cote",
+        "William E. H. Harcourt-Smith",
+        "Holly M. Dunsworth",
+        "John A. Van Couvering"
+      ],
+      "primary_urls": [
+        "https://www.mcnultylab.org/uploads/3/7/7/0/37706361/2009_peppe_et_al_jhe.pdf"
+      ],
+      "publication_date": "2009",
+      "checked_at_utc": "2026-11-22T16:49:49.235844+00:00",
+      "checked_date_jst": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "actual_access": "PDF全体取得、指定頁のみ文字読取。journal p.450/PDFp.5の画像で5測年値・17.9±0.16Maも確認。",
+      "locations_read": "journal p.447/PDFp.2 題名・要旨; journal p.448/PDFp.3 地質図Fig1; journal p.450/PDFp.5 Geological setting and previous workの5測年値・17.9±0.16Ma",
+      "image_checked_pages": [
+        "PDFp.3 / journalp.448 Fig1",
+        "PDFp.5 / journalp.450 地質節・5測年値"
+      ],
+      "target_taxa_or_material": "Rusinga/Hiwegi/Kuluの地層",
+      "individuals_trials_denominators_units": "Drake1988から引用する5測年値。新規5測定ではない。",
+      "conditions_and_method": "化石産出層の地質・年代の根拠を調べる。",
+      "unread_or_unverified": "Drake1988原測定/誤差定義・2009本文後半の全地質図は未精査。",
+      "files": [
+        {
+          "file": "peppe2009.pdf",
+          "bytes": 1621890,
+          "sha256": "d4cfffec95577881d8c141d61a7f933984992745d2f3ef13b197a9b3d29f5823",
+          "md5": "16d8d9c496f406ed2e076a68881216ef",
+          "redistributed": false
+        }
+      ],
+      "full_article_read": false,
+      "independent_confirmation": "v0.1の別担当確認の対象範囲はreview-of-mechanisms-v0.1を参照。全原著独立再読を意味しない。",
+      "qcu": {
+        "question_ids": [
+          "Q03-02",
+          "Q03-04"
+        ],
+        "claim_ids": [
+          "C-B01-159"
+        ],
+        "unresolved_ids": [
+          "U-B01-006",
+          "U-B01-046"
+        ]
+      },
+      "full_abstract_read": false,
+      "source_type": "一次研究",
+      "bibliography": [
+        {
+          "source_id": "S-B01-077",
+          "title": "Stratigraphic interpretation of the Kulu Formation (Early Miocene, Rusinga Island, Kenya) and its implications for primate evolution",
+          "authors": [
+            "Daniel J. Peppe",
+            "Kieran P. McNulty",
+            "Susanne M. Cote",
+            "William E. H. Harcourt-Smith",
+            "Holly M. Dunsworth",
+            "John A. Van Couvering"
+          ],
+          "year": 2009,
+          "publication": "Journal of Human Evolution 56:447–461",
+          "doi": "10.1016/j.jhevol.2009.02.006",
+          "record_path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/records.json"
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        "S-B01-078"
+      ],
+      "title": "Magnetostratigraphy of the Early Miocene Hiwegi Formation (Rusinga Island, Lake Victoria, Kenya)",
+      "authors": [
+        "Mark Samson McCollum",
+        "Daniel J. Peppe",
+        "Kieran P. McNulty",
+        "Holly M. Dunsworth",
+        "William E. H. Harcourt-Smith",
+        "Alexandra L. Andrews"
+      ],
+      "primary_urls": [
+        "https://studio.m-anage.com/gsa/2012AM/webprogram/Paper212036.html"
+      ],
+      "publication_date": "2012-11-05",
+      "checked_at_utc": "2026-11-22T16:49:49.235844+00:00",
+      "checked_date_jst": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "actual_access": "公式学会要旨全文の文字",
+      "locations_read": "要旨全文、発表日・著者・書誌",
+      "image_checked_pages": [],
+      "target_taxa_or_material": "Rusinga/Hiwegi/Kuluの地層",
+      "individuals_trials_denominators_units": "R1/R2/R3/R5の4地点。R107は列挙されない。",
+      "conditions_and_method": "化石産出層の地質・年代の根拠を調べる。",
+      "unread_or_unverified": "試料別極性と測定値、完全な測定報告。",
+      "files": [
+        {
+          "file": "mccollum2012.html",
+          "bytes": 9283,
+          "sha256": "d5a8f18068bee8d0ae910727aec7e2a44f9fab5ce10429ceee46bf45fc1d6fc0",
+          "md5": "bfe7adbeb69ce40440f0e5f6df9a446f",
+          "redistributed": false
+        }
+      ],
+      "full_article_read": false,
+      "independent_confirmation": "v0.1の別担当確認の対象範囲はreview-of-mechanisms-v0.1を参照。全原著独立再読を意味しない。",
+      "qcu": {
+        "question_ids": [
+          "Q03-02",
+          "Q03-04"
+        ],
+        "claim_ids": [
+          "C-B01-159"
+        ],
+        "unresolved_ids": [
+          "U-B01-006",
+          "U-B01-046"
+        ]
+      },
+      "full_abstract_read": true,
+      "source_type": "一次学会要旨",
+      "bibliography": [
+        {
+          "source_id": "S-B01-078",
+          "title": "Magnetostratigraphy of the Early Miocene Hiwegi Formation (Rusinga Island, Lake Victoria, Kenya)",
+          "authors": [
+            "Mark Samson McCollum",
+            "Daniel J. Peppe",
+            "Kieran P. McNulty",
+            "Holly M. Dunsworth",
+            "William E. H. Harcourt-Smith",
+            "Alexandra L. Andrews"
+          ],
+          "year": 2012,
+          "publication": "Geological Society of America Abstracts with Programs 44(7):241",
+          "doi": null,
+          "record_path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/records.json"
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        "S-B01-079"
+      ],
+      "title": "Early Miocene paleoenvironments of the Hiwegi Formation on Rusinga Island (equatorial Africa, Lake Victoria, Kenya) and their implications for hominoid evolution",
+      "authors": [
+        "Daniel J. Peppe",
+        "Kieran P. McNulty",
+        "Alan L. Deino",
+        "Lauren A. Michel",
+        "Mark S. McCollum",
+        "Steven G. Driese",
+        "Holly M. Dunsworth",
+        "William E. H. Harcourt-Smith",
+        "Kirsten E. Jenkins",
+        "Thomas Lehmann"
+      ],
+      "primary_urls": [
+        "https://studio.m-anage.com/gsa/2016AM/webprogram/Paper280981.html"
+      ],
+      "publication_date": "2016-09-26",
+      "checked_at_utc": "2026-11-22T16:49:49.235844+00:00",
+      "checked_date_jst": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "actual_access": "公式学会要旨全文の文字",
+      "locations_read": "要旨全文、発表日・著者・書誌",
+      "image_checked_pages": [],
+      "target_taxa_or_material": "Rusinga/Hiwegi/Kuluの地層",
+      "individuals_trials_denominators_units": "Hiwegi50–80mの層序、18.0–18.3Ma。標本数/測定数不明。",
+      "conditions_and_method": "化石産出層の地質・年代の根拠を調べる。",
+      "unread_or_unverified": "試料別数値年代と誤差、R107への直接対応。",
+      "files": [
+        {
+          "file": "peppe2016.html",
+          "bytes": 7240,
+          "sha256": "be8f0429a5986f4daa45ba5f0218005bb2d4dd258aa4fedff248c30181b80479",
+          "md5": "0117dd5accb9f5075ab02b972104b7be",
+          "redistributed": false
+        }
+      ],
+      "full_article_read": false,
+      "independent_confirmation": "v0.1の別担当確認の対象範囲はreview-of-mechanisms-v0.1を参照。全原著独立再読を意味しない。",
+      "qcu": {
+        "question_ids": [
+          "Q03-02",
+          "Q03-04"
+        ],
+        "claim_ids": [
+          "C-B01-159"
+        ],
+        "unresolved_ids": [
+          "U-B01-006",
+          "U-B01-046"
+        ]
+      },
+      "full_abstract_read": true,
+      "source_type": "一次学会要旨",
+      "bibliography": [
+        {
+          "source_id": "S-B01-079",
+          "title": "Early Miocene paleoenvironments of the Hiwegi Formation on Rusinga Island (equatorial Africa, Lake Victoria, Kenya) and their implications for hominoid evolution",
+          "authors": [
+            "Daniel J. Peppe",
+            "Kieran P. McNulty",
+            "Alan L. Deino",
+            "Lauren A. Michel",
+            "Mark S. McCollum",
+            "Steven G. Driese",
+            "Holly M. Dunsworth",
+            "William E. H. Harcourt-Smith",
+            "Kirsten E. Jenkins",
+            "Thomas Lehmann"
+          ],
+          "year": 2016,
+          "publication": "Geological Society of America Abstracts with Programs 48(7)",
+          "doi": "10.1130/abs/2016AM-280981",
+          "record_path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/records.json"
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        "S-B01-011"
+      ],
+      "title": "Florio & Raxworthy2016, A Phylogeographic Assessment of the Malagasy Giant Chameleons (Furcifer verrucosus and Furcifer oustaleti)",
+      "authors": [],
+      "primary_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0154144",
+        "https://api.figshare.com/v2/articles/3415675"
+      ],
+      "publication_date": "2016-06-03",
+      "checked_at_utc": "2026-11-22T16:49:49.235844+00:00",
+      "checked_date_jst": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "actual_access": "出版社HTMLの該当節と全補足8ファイル取得。S3/S4はTIFF原図をPNG表示して目視。",
+      "locations_read": "Methods divergence dating;Results;Supporting Information;S3/S4原図",
+      "image_checked_pages": [
+        "S3全画像",
+        "S4全画像"
+      ],
+      "target_taxa_or_material": "F.oustaleti/F.verrucosus中心の種系統樹",
+      "individuals_trials_denominators_units": "既報の対象129個体と配布8ファイルは別。S4はX1=16.4Ma、2種群分岐5.5Ma。",
+      "conditions_and_method": "4図TIFF/4表XLSX。Excelは署名/サイズ/ハッシュ照合まで。図S3はND2rate、S4はfossil+biogeographic。",
+      "unread_or_unverified": "BEAST XML・実行log・コード・Excel全セル・S1/S2画像内容の検証・配列再解析。",
+      "files": [],
+      "full_article_read": false,
+      "independent_confirmation": "v0.1の別担当確認の対象範囲はreview-of-mechanisms-v0.1を参照。全原著独立再読を意味しない。",
+      "qcu": {
+        "question_ids": [
+          "Q03-04"
+        ],
+        "claim_ids": [
+          "C-B01-160"
+        ],
+        "unresolved_ids": [
+          "U-B01-004"
+        ]
+      },
+      "downloaded_supplement_files": [
+        {
+          "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0154144.s001",
+          "file": "florio-s001.tif",
+          "bytes": 870982,
+          "sha256": "e96433c8177420ee04d16f65b7cfabf2c158016dbaa7beb09c01a3361e812549",
+          "header": "49492a004efd0c00803fe0400824160d",
+          "ok": true
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0154144.s002",
+          "file": "florio-s002.tif",
+          "bytes": 382827,
+          "sha256": "e3804f64d05fafd13c4b544b7537351ffdb39b9c7b7706679da73e66908ff9f8",
+          "header": "49492a0006820500803fc0103824160d",
+          "ok": true
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0154144.s003",
+          "file": "florio-s003.tif",
+          "bytes": 343782,
+          "sha256": "2a40bce2d65456c20a55521e019b962fdb22d48ecf8cbf2f52f0a5f1fa11bbb2",
+          "header": "4d4d002a00000008001000fe00040000",
+          "ok": true
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0154144.s004",
+          "file": "florio-s004.tif",
+          "bytes": 320388,
+          "sha256": "1d2f0167ea0c2170a86cd567d4712a2c74d8639efdf16b592cbef6105018a0a7",
+          "header": "49492a00080000001000fe0004000100",
+          "ok": true
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0154144.s005",
+          "file": "florio-s005.xlsx",
+          "bytes": 54632,
+          "sha256": "9cd8ac2b104aae6687c3e7fce084634b8d64d78b7ca7018310bffc3dc8316290",
+          "header": "504b0304140006000800000021003b48",
+          "ok": true
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0154144.s006",
+          "file": "florio-s006.xlsx",
+          "bytes": 106736,
+          "sha256": "97c23812b96c4de1d5c490da0b7384db33e67f71e294d3ab35bda9c2ab97fcb4",
+          "header": "504b0304140006000800000021000d5b",
+          "ok": true
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0154144.s007",
+          "file": "florio-s007.xlsx",
+          "bytes": 188725,
+          "sha256": "965a286d5c06f1a9f4b67428188c0bcd1c8269d6c868990753b65454ad09ff6b",
+          "header": "504b03041400060008000000210032b9",
+          "ok": true
+        },
+        {
+          "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0154144.s008",
+          "file": "florio-s008.xlsx",
+          "bytes": 53609,
+          "sha256": "bca12cd87166ed2a013d20d012b32fdd82c2da6aab8d3fef360a9a7712c7931d",
+          "header": "504b0304140006000800000021003b48",
+          "ok": true
+        }
+      ],
+      "redistributed_original_files": false,
+      "failure_note": "Figshare配布8件は403。出版社本文に実際にある公開リンクから同8件を取得。",
+      "bibliography": [
+        {
+          "source_id": "S-B01-011",
+          "title": "A Phylogeographic Assessment of the Malagasy Giant Chameleons (Furcifer verrucosus and Furcifer oustaleti)",
+          "authors": [
+            "Antonia M. Florio",
+            "Christopher J. Raxworthy"
+          ],
+          "year": 2016,
+          "publication": "PLOS ONE 11(6):e0154144",
+          "doi": "10.1371/journal.pone.0154144",
+          "record_path": "research/archives/B01-original/original/sources.json"
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        "S-B01-001",
+        "S-B01-002",
+        "S-B01-073"
+      ],
+      "title": "Tolley2013 paper/Supplement/Dryad data",
+      "authors": [],
+      "primary_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3619509/",
+        "https://datadryad.org/dataset/doi:10.5061/dryad.11350",
+        "https://zenodo.org/records/5008464"
+      ],
+      "publication_date": "2013-04-11（データの原公開日）",
+      "checked_at_utc": "2026-11-22T16:49:49.235844+00:00",
+      "checked_date_jst": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "actual_access": "著者公開55頁PDFのWeb文字抽出と公開データの一覧・APIメタデータ。PDF画像の取得は未成功。",
+      "locations_read": "補足Calibrations/TableS3/TableS4を対象再確認;DryadUsage notes;Zenodo12件一覧",
+      "image_checked_pages": [],
+      "target_taxa_or_material": "chameleon phylogeny/outgroups",
+      "individuals_trials_denominators_units": "174/25はカメレオン側分類単位。12は配布ファイル数。",
+      "conditions_and_method": "表S3は事前分布、S4は結果。BEASTinputというtrees名をXML入力としない。",
+      "unread_or_unverified": "PDF原画像、18nodes/8項目の相違、入力設定、各化石の原記載・測年、全12ファイル本体。",
+      "files": [
+        {
+          "file": "tolley-zenodo.json",
+          "bytes": 12730,
+          "sha256": "e700295cb489259da9693eb5ee1eceec508a62b2d76f0287435e5a398810ad17",
+          "md5": "9f007e0e162ab7a0331d529b1d49efbd",
+          "redistributed": false
+        }
+      ],
+      "full_article_read": false,
+      "independent_confirmation": "v0.1の別担当確認の対象範囲はreview-of-mechanisms-v0.1を参照。全原著独立再読を意味しない。",
+      "qcu": {
+        "question_ids": [
+          "Q03-04"
+        ],
+        "claim_ids": [
+          "C-B01-161"
+        ],
+        "unresolved_ids": [
+          "U-B01-001",
+          "U-B01-002",
+          "U-B01-003"
+        ]
+      },
+      "failure_note": "ResearchGate直接PDF403。RoyalSociety403。Zenodo全12files403。Dryaddownload401。Web screenshotの出力は画像ではなく文字マーカーのみで、目視済みとしない。",
+      "metadata_files": [
+        {
+          "name": "allcham_expOut20120319NoInt3sum.trees",
+          "bytes_reported": 224334,
+          "md5_reported": "md5:c137cee3e0a0585d6306d9bb6193277a",
+          "url": "https://zenodo.org/api/records/5008464/files/allcham_expOut20120319NoInt3sum.trees/content"
+        },
+        {
+          "name": "allchamExpOut20120319NoIntMadMono123SUM.trees",
+          "bytes_reported": 224816,
+          "md5_reported": "md5:1d061c8b73ae24495273730e51ea55a2",
+          "url": "https://zenodo.org/api/records/5008464/files/allchamExpOut20120319NoIntMadMono123SUM.trees/content"
+        },
+        {
+          "name": "allcham_expOut2NoInt_MadMonoConstraint_bygene_a_boot.trees",
+          "bytes_reported": 16752,
+          "md5_reported": "md5:c539b157d0b7eb6a1066a488f5f03436",
+          "url": "https://zenodo.org/api/records/5008464/files/allcham_expOut2NoInt_MadMonoConstraint_bygene_a_boot.trees/content"
+        },
+        {
+          "name": "ChamsRed_13genesIncD_20110229MLboot.trees",
+          "bytes_reported": 4099,
+          "md5_reported": "md5:2dbf81b8fbd4f986ccfd43f7b6cc9b41",
+          "url": "https://zenodo.org/api/records/5008464/files/ChamsRed_13genesIncD_20110229MLboot.trees/content"
+        },
+        {
+          "name": "allcham_expOut20120319.nex",
+          "bytes_reported": 1112814,
+          "md5_reported": "md5:6d74929b0df0f7e3b8f02884f2ceaf6a",
+          "url": "https://zenodo.org/api/records/5008464/files/allcham_expOut20120319.nex/content"
+        },
+        {
+          "name": "0allcham_expOut20120319NoIntSum.trees",
+          "bytes_reported": 228284,
+          "md5_reported": "md5:6f3f102c52d30db3ff3f02bb50f48de7",
+          "url": "https://zenodo.org/api/records/5008464/files/0allcham_expOut20120319NoIntSum.trees/content"
+        },
+        {
+          "name": "allcham_expOut20120319NoIntMadMonoB.con",
+          "bytes_reported": 22146,
+          "md5_reported": "md5:833bbd8a0a837cbef7f59f2ce3f55518",
+          "url": "https://zenodo.org/api/records/5008464/files/allcham_expOut20120319NoIntMadMonoB.con/content"
+        },
+        {
+          "name": "ChamsReduced_13geneBEASTinputNoInt5sum.trees",
+          "bytes_reported": 59361,
+          "md5_reported": "md5:7c691f3a86e4e0125019a3d55eae718d",
+          "url": "https://zenodo.org/api/records/5008464/files/ChamsReduced_13geneBEASTinputNoInt5sum.trees/content"
+        },
+        {
+          "name": "ChamsReduced_13genesMB_20110229MBcon.trees",
+          "bytes_reported": 5474,
+          "md5_reported": "md5:2aa97f776eec82747f03698e3b0121ec",
+          "url": "https://zenodo.org/api/records/5008464/files/ChamsReduced_13genesMB_20110229MBcon.trees/content"
+        },
+        {
+          "name": "allcham_expOut20120319con.trees",
+          "bytes_reported": 22116,
+          "md5_reported": "md5:d21d7851b4c33f0494310ff0b8707331",
+          "url": "https://zenodo.org/api/records/5008464/files/allcham_expOut20120319con.trees/content"
+        },
+        {
+          "name": "ChamsReduced_13genesMBbygene_20110229.nex",
+          "bytes_reported": 825626,
+          "md5_reported": "md5:00eb39e9240711535414b67a6c1721e2",
+          "url": "https://zenodo.org/api/records/5008464/files/ChamsReduced_13genesMBbygene_20110229.nex/content"
+        },
+        {
+          "name": "allcham_expOut2NoInt_MLbygene_a_boot.trees",
+          "bytes_reported": 16756,
+          "md5_reported": "md5:b0e02e67fa969cbfaba64f144d941409",
+          "url": "https://zenodo.org/api/records/5008464/files/allcham_expOut2NoInt_MLbygene_a_boot.trees/content"
+        }
+      ],
+      "bibliography": [
+        {
+          "source_id": "S-B01-001",
+          "title": "Large-scale phylogeny of chameleons suggests African origins and Eocene diversification",
+          "authors": [
+            "Krystal A. Tolley",
+            "Ted M. Townsend",
+            "Miguel Vences"
+          ],
+          "year": 2013,
+          "publication": "Proceedings of the Royal Society B 280(1759):20130184",
+          "doi": "10.1098/rspb.2013.0184",
+          "record_path": "research/archives/B01-original/original/sources.json"
+        },
+        {
+          "source_id": "S-B01-002",
+          "title": "Data from: Large-scale phylogeny of chameleons suggests African origins and Eocene diversification",
+          "authors": [
+            "Krystal A. Tolley",
+            "Ted M. Townsend",
+            "Miguel Vences"
+          ],
+          "year": 2013,
+          "publication": "Dryad dataset, published 11 April 2013",
+          "doi": "10.5061/dryad.11350",
+          "record_path": "research/archives/B01-original/original/sources.json"
+        },
+        {
+          "source_id": "S-B01-073",
+          "title": "Electronic supplementary material for Large-scale phylogeny of chameleons suggests African origins and Eocene diversification",
+          "authors": [
+            "Krystal A. Tolley",
+            "Ted M. Townsend",
+            "Miguel Vences"
+          ],
+          "year": 2013,
+          "publication": "Proceedings of the Royal Society B 280(1759):20130184, electronic supplementary material",
+          "doi": "10.1098/rspb.2013.0184",
+          "record_path": "research/archives/B01-original/original/sources.json"
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        "S-B18-005"
+      ],
+      "title": "Dong et al.2019, Chameleon-Inspired Strain-Accommodating Smart Skin — Supporting Information",
+      "authors": [
+        "Yixiao Dong",
+        "Alisina Bazrafshan",
+        "Anastassia Pokutta",
+        "Fatiesa Sulejmani",
+        "Wei Sun",
+        "J. Dale Combs",
+        "Kimberly C. Clarke",
+        "Khalid Salaita"
+      ],
+      "primary_urls": [
+        "https://doi.org/10.1021/acsnano.9b04231",
+        "https://acs.figshare.com/articles/journal_contribution/Chameleon-Inspired_Strain-Accommodating_Smart_Skin/9804542",
+        "https://ndownloader.figshare.com/files/17590409"
+      ],
+      "publication_date": "2019-09-11T12:08:35Z",
+      "checked_at_utc": "2026-11-22T16:49:49.235844+00:00",
+      "checked_date_jst": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "actual_access": "公式ACS Figshare補足PDF22頁を取得し本文文字を通読。指定頁は画像でも確認。",
+      "locations_read": "pp.1–22文字;特にp.3Eq.S1–S3、pp.4–8計算、pp.11–12方法、p.16Fig.S9、p.20Fig.S12",
+      "image_checked_pages": [
+        "PDFp.3 Eq.S1–S3",
+        "PDFp.4 Eq.S4",
+        "PDFp.16 Fig.S9",
+        "PDFp.20 Fig.S12"
+      ],
+      "target_taxa_or_material": "人工光子ゲルSASS/比較ゲル。生体の比較ではない。",
+      "individuals_trials_denominators_units": "1×1/8×8/9×9は区画数。DLS5回やTEM>100粒子を独立ゲル数としない。独立試作数・各実演反復nは未確定。",
+      "conditions_and_method": "温度・照射・水中・模型条件はC-B18-075〜078に記録。",
+      "unread_or_unverified": "動画s002〜s006はメタデータのみで未視聴。COMSOL入力・元寸法データ・23%の別計算法・独立反復台帳。",
+      "files": [
+        {
+          "file": "dong-supp.pdf",
+          "bytes": 1062951,
+          "sha256": "658908482985021a45937d288425c6f3724a230323c8cb97ffa4cf450cf8b9ce",
+          "md5": "0db52a24aa7f890e7c46d30f26a81bf1",
+          "redistributed": false
+        }
+      ],
+      "full_article_read": false,
+      "independent_confirmation": "v0.1の別担当確認の対象範囲はreview-of-mechanisms-v0.1を参照。全原著独立再読を意味しない。",
+      "qcu": {
+        "question_ids": [
+          "Q30-03"
+        ],
+        "claim_ids": [
+          "C-B18-075",
+          "C-B18-076",
+          "C-B18-077",
+          "C-B18-078",
+          "C-B18-079"
+        ],
+        "unresolved_ids": [
+          "U-B18-006",
+          "U-B18-007",
+          "U-B18-023"
+        ]
+      },
+      "full_supplement_text_read": true,
+      "doi": "10.1021/acsnano.9b04231.s001",
+      "same_study_as": "S-B18-004（本論文）;独立研究追加0",
+      "md5_matches_official_metadata": true,
+      "bibliography": [
+        {
+          "source_id": "S-B18-005",
+          "title": "Supporting Information to acsnano.9b04231",
+          "authors": "Dong et al.",
+          "year": 2019,
+          "publication": null,
+          "doi": "10.1021/acsnano.9b04231.s001",
+          "record_path": "research/batches/B18/sources.json"
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        "S-B07-006"
+      ],
+      "title": "Eckhardt et al.2019, Parasite burden in a short-lived chameleon, Furcifer labordi",
+      "authors": [],
+      "primary_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812308/"
+      ],
+      "publication_date": "2019-09-30",
+      "checked_at_utc": "2026-11-22T16:49:49.235844+00:00",
+      "checked_date_jst": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "actual_access": "PMC公開HTML本文の方法と結果Table1を再取得・再読。新しい原データや表のPDF画像は取得していない。",
+      "locations_read": "Methods2.2–2.6;Results3/Table1",
+      "image_checked_pages": [],
+      "target_taxa_or_material": "F.labordi/F.cf.nicosiai、Kirindy、2013–2015調査",
+      "individuals_trials_denominators_units": "便試料の延べ数と再捕獲個体、血液の除外条件を区別。Table1の847/883と6月8。",
+      "conditions_and_method": "Table1種/性別月数を本追補で検算。8は陽性数ではない。",
+      "unread_or_unverified": "生の個体別採便表・陽性数・割合の実分母・原PDF画像・訂正の網羅確認。",
+      "files": [],
+      "full_article_read": false,
+      "independent_confirmation": "v0.1の別担当確認の対象範囲はreview-of-mechanisms-v0.1を参照。全原著独立再読を意味しない。",
+      "qcu": {
+        "question_ids": [
+          "Q13-04"
+        ],
+        "claim_ids": [
+          "C-B07-041"
+        ],
+        "unresolved_ids": [
+          "U-B07-006"
+        ]
+      },
+      "bibliography": [
+        {
+          "source_id": "S-B07-006",
+          "title": "Parasite burden in a short-lived chameleon, Furcifer labordi",
+          "authors": [
+            "Falk Eckhardt",
+            "Christina Strube",
+            "Karina A. Mathes",
+            "Frank Mutschmann",
+            "Hauke Thiesler",
+            "Cornelia Kraus",
+            "Peter M. Kappeler"
+          ],
+          "year": 2019,
+          "publication": null,
+          "doi": "10.1016/j.ijppaw.2019.09.010",
+          "record_path": "research/batches/B07/sources.json"
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        "S-B05-001",
+        "S-B05-010"
+      ],
+      "title": "de Groot2004 electronic appendix / Zeng2025 model and data availability",
+      "authors": [],
+      "primary_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1691657/",
+        "https://www.sciencedirect.com/science/article/pii/S0960982225010309",
+        "https://yuzeng.org/publications/"
+      ],
+      "publication_date": "2004 / 2025-08-28 online",
+      "checked_at_utc": "2026-11-22T16:49:49.235844+00:00",
+      "checked_date_jst": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "actual_access": "2004補足の公開案内と2025出版社要旨・Data and code availability検索抜粋、著者公開一覧。本文・補足本体の新規取得は未達。",
+      "locations_read": "PMC Electronic Appendix A (15209111s01.pdf);Zeng publisher abstract/Data and code availability",
+      "image_checked_pages": [],
+      "target_taxa_or_material": "カメレオン・両生類の舌モデル",
+      "individuals_trials_denominators_units": "2025要旨の2–5.5m/s、300–5740m/s²は両群の幅でありカメレオン単独の最大としない。個体/試行n不明。",
+      "conditions_and_method": "2004本文は前回の指定頁検証を継承。今回電子付録と2025モデルの取得を狙った。",
+      "unread_or_unverified": "2004電子付録、2025全文/STAR Methods/DataS1–S3/コード/個体試行表。出版社403、EBI500/timeout、補足リンクはHTMLchallenge。",
+      "files": [],
+      "full_article_read": false,
+      "independent_confirmation": "v0.1の別担当確認の対象範囲はreview-of-mechanisms-v0.1を参照。全原著独立再読を意味しない。",
+      "qcu": {
+        "question_ids": [
+          "Q10-02",
+          "Q10-05"
+        ],
+        "claim_ids": [
+          "C-B05-073"
+        ],
+        "unresolved_ids": [
+          "U-B05-001",
+          "U-B05-010"
+        ]
+      },
+      "bibliography": [
+        {
+          "source_id": "S-B05-001",
+          "title": "Evidence for an elastic projection mechanism in the chameleon tongue",
+          "authors": [
+            "Jurriaan H. de Groot",
+            "Johan L. van Leeuwen"
+          ],
+          "year": 2004,
+          "publication": null,
+          "doi": "10.1098/rspb.2003.2637",
+          "record_path": "research/batches/B05/sources.json"
+        },
+        {
+          "source_id": "S-B05-010",
+          "title": "Convergently evolved linear actuators in ballistic tongues",
+          "authors": [
+            "Yu Zeng",
+            "Christopher V. Anderson",
+            "Stephen M. Deban"
+          ],
+          "year": 2025,
+          "publication": null,
+          "doi": "10.1016/j.cub.2025.07.085",
+          "record_path": "research/batches/B05/sources.json"
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        "S-B04-001"
+      ],
+      "title": "Bowmaker et al.2005 visual pigments",
+      "authors": [],
+      "primary_urls": [
+        "https://link.springer.com/article/10.1007/s00359-005-0014-4"
+      ],
+      "publication_date": "2005",
+      "checked_at_utc": "2026-11-22T16:49:49.235844+00:00",
+      "checked_date_jst": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "actual_access": "要旨を再検索。全文の新規取得なし。",
+      "locations_read": "PubMed/出版社要旨の公開範囲",
+      "image_checked_pages": [],
+      "target_taxa_or_material": "四種を含む受容細胞研究。全種名は未確定。",
+      "individuals_trials_denominators_units": "四つの受容群を四色だけの知覚としない。各種個体n不明。",
+      "conditions_and_method": "要旨と全文の区別を維持。",
+      "unread_or_unverified": "全4種・標本数・方法・眼光学の全文、受容細胞と行動色弁別の接続。",
+      "files": [],
+      "full_article_read": false,
+      "independent_confirmation": "v0.1の別担当確認の対象範囲はreview-of-mechanisms-v0.1を参照。全原著独立再読を意味しない。",
+      "qcu": {
+        "question_ids": [
+          "Q09-03"
+        ],
+        "claim_ids": [],
+        "unresolved_ids": [
+          "U-B04-005",
+          "U-B04-006"
+        ]
+      },
+      "bibliography": [
+        {
+          "source_id": "S-B04-001",
+          "title": "The cone photoreceptors and visual pigments of chameleons",
+          "authors": [
+            "James K. Bowmaker",
+            "Ellis R. Loew",
+            "Matthias Ott"
+          ],
+          "year": 2005,
+          "publication": null,
+          "doi": "10.1007/s00359-005-0014-4",
+          "record_path": "research/batches/B04/sources.json"
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        "S-B18-001"
+      ],
+      "title": "Biologically Inspired Artificial Suction Tongue",
+      "authors": [
+        "Tomofumi Hatakeyama",
+        "Hiromi Mochiyama"
+      ],
+      "primary_urls": [
+        "https://www.jstage.jst.go.jp/article/jsmermd/2013/0/2013__1A2-A12_1/_article/-char/en",
+        "https://www.jstage.jst.go.jp/article/jsmermd/2013/0/2013__1A2-A12_1/_pdf"
+      ],
+      "publication_date": "2013-05-22（公開2017-06-19）",
+      "checked_at_utc": "2026-11-22T17:23:55.298072+00:00",
+      "checked_date_jst": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "actual_access": "公式書誌と4頁PDFを取得。Q30-04の例に必要なpp.2–3の本文とFig.4を確認。",
+      "locations_read": "PDFpp.2–3 §1.1–1.3、Fig.4。書誌の刊行日/公開日。",
+      "image_checked_pages": [
+        "PDFp.3 Fig.4"
+      ],
+      "target_taxa_or_material": "人工吸着舌とアルミニウム対象。生きたカメレオンの性能試験ではない。",
+      "individuals_trials_denominators_units": "先端1.55g、Fig.4対象0.016kg、距離0.70m。実演例を独立試作数と同一視しない。",
+      "conditions_and_method": "モーター/弾性鋼板で引き戻す装置。別のFig.5試験の0.72mと区別。",
+      "unread_or_unverified": "今回Fig.5画像全13条件の再検算、装置個体数、全繰返しの生データは確認していない。前回確認を継承する範囲と区別。",
+      "files": [
+        {
+          "file": "hatakeyama2013.pdf",
+          "bytes": 522026,
+          "sha256": "42b6f5b4f33c30f63bfa486e963e1ab2a71077bd81dcb2df891bc550f457cd09",
+          "md5": "a27743c971d95faa7bcc700f57a16f93",
+          "redistributed": false
+        }
+      ],
+      "full_article_read": false,
+      "independent_confirmation": "本改訂者による原資料確認。別担当の固定稿再確認待ち。",
+      "qcu": {
+        "question_ids": [
+          "Q30-04"
+        ],
+        "claim_ids": [
+          "C-B18-072"
+        ],
+        "unresolved_ids": []
+      },
+      "bibliography": [
+        {
+          "source_id": "S-B18-001",
+          "title": "Biologically Inspired Artificial Suction Tongue",
+          "authors": [
+            "Tomofumi Hatakeyama",
+            "Hiromi Mochiyama"
+          ],
+          "year": 2013,
+          "publication": "日本機械学会ロボティクス・メカトロニクス講演会、1A2-A12(1–4)",
+          "doi": "10.1299/jsmermd.2013._1A2-A12_1",
+          "record_path": "research/batches/B18/sources.json"
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        "S-B18-020"
+      ],
+      "title": "本書の固定入力と30章の完成・受入・更新規則",
+      "authors": [
+        "カメレオンライブラリーの編集原記録"
+      ],
+      "primary_urls": [
+        "https://github.com/chameleonjp-lab/chameleon_library/tree/1b91d3ebfc904563159bce564c10bdd705fd7035/docs/research"
+      ],
+      "publication_date": "2026-11-22時点のプロジェクト原記録。生物知識の締切とは別。",
+      "checked_at_utc": "2026-11-22T17:23:55.298072+00:00",
+      "checked_date_jst": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "actual_access": "同じrepoの指定原記録。正式Q30-04/05、全種一覧必須欄、受入基準、正本選択/段落と種/索引の構造を照合。",
+      "locations_read": "01-book-outlineのQ30-04/05と索引要件;03-evidence-templates§7.1;09-chapter-acceptance全文;章台帳/追加本文指定と旧統合本文の状態/対応表、全種索引のT対応、index-candidates冒頭と旧名を含む語の例。",
+      "image_checked_pages": [],
+      "target_taxa_or_material": "編集規則と固定241種12属の記録。全種の原記載再読ではない。",
+      "individuals_trials_denominators_units": "編集対象45問、分類基準241種12属。実験nは該当しない。",
+      "conditions_and_method": "新発見と分類改訂を別に追い、固定版の上書きと次版候補を区別。索引候補は完成した用語索引としない。",
+      "unread_or_unverified": "全241種の異名・分割対応の完成、全索引語の意味校訂、全章の科学的受入は今回確定しない。",
+      "files": [
+        {
+          "record_path": "docs/research/01-book-outline.md",
+          "sha256": "416341f499a26cde6f954a2d4d9e9c4d7ad7f039b4788ccb9b8d7348584d4415",
+          "bytes": 33356
+        },
+        {
+          "record_path": "docs/research/03-evidence-templates.md",
+          "sha256": "bddeebf7798fd4639dae87f6ad3308910768ec51f4e57966ab628919c9f0d296",
+          "bytes": 14194
+        },
+        {
+          "record_path": "docs/research/09-chapter-acceptance.md",
+          "sha256": "507ba9a2e90fea4ae20d16c341f9e462e6184b15d218fac81c4356d519c9e4c9",
+          "bytes": 4354
+        },
+        {
+          "record_path": "docs/research/chapter-register.json",
+          "sha256": "0a82208921c7a5b68bdc3ed575248ea170598a4bba3fa84457cb5ed103db90a1",
+          "bytes": 68262
+        },
+        {
+          "record_path": "docs/research/current-manuscript-additions.json",
+          "sha256": "0e9971f8b1d533c1ee1048074f90c2589a43a9f9ea0d21f8b26b674e82ddce4c",
+          "bytes": 27406
+        },
+        {
+          "record_path": "research/batches/B00/species-index.json",
+          "sha256": "f7303caa2b4cceaa6f246e8989cba6f7d34c89f346c435444c08f49b2f51a9e9",
+          "bytes": 63866
+        },
+        {
+          "record_path": "research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/paragraph-map.json",
+          "sha256": "e06b0a067915911b1022963a347307884c727ffe0c07bd0f003f0ff7cf6a9604",
+          "bytes": 3640289
+        },
+        {
+          "record_path": "research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/manuscript-state.json",
+          "sha256": "4e5c2763e3b3f687282c12c669f3a2947d80fc11f22fd11ad98ca6bb9c5abf13",
+          "bytes": 43322
+        },
+        {
+          "record_path": "research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/species-index.md",
+          "sha256": "7462785b9b87598ad45fd28f7002b1e2031fde23f69eb1051f86b116ef84f084",
+          "bytes": 45306
+        },
+        {
+          "record_path": "research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/index-candidates.md",
+          "sha256": "ff03a73be9812dfad47e4872cad814b8b295d033f865cd08f49f6b65696ca50a",
+          "bytes": 93638
+        }
+      ],
+      "full_article_read": false,
+      "independent_confirmation": "自分の本文提案は独立確認待ち。指定原記録は本改訂者が再確認。",
+      "qcu": {
+        "question_ids": [
+          "Q30-04",
+          "Q30-05"
+        ],
+        "claim_ids": [
+          "C-B18-072",
+          "C-B18-073",
+          "C-B18-074",
+          "C-B18-080"
+        ],
+        "unresolved_ids": []
+      },
+      "bibliography": [
+        {
+          "source_id": "S-B18-020",
+          "title": "本書の固定入力と30章の完成・受入・更新規則",
+          "authors": "プロジェクト原記録",
+          "year": 2026,
+          "publication": "同一repo、基準main 1b91d3e",
+          "doi": null,
+          "record_path": "research/batches/B18/followups/2026-11-22-main-recovery/records.json"
+        }
+      ]
+    }
+  ],
+  "third_party_original_files_in_repository": false,
+  "third_party_cache_location": "workspace scratch（repo外）",
+  "independent_studies_added": 0,
+  "independent_studies_added_note": "新規登録の地質資料3件を含むが、既存研究との原データ依存を確定しておらず新しい独立追試数にはしない。"
+}

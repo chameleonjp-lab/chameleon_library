@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "batch": "B12",
+  "edition_cutoff": "2026-11-20",
+  "scope": "別担当再確認を終えた研究記録の担当別正本。科学的主張・値・取得範囲は保存し、担当質問と他章への再利用を分ける。",
+  "new_sources": [],
+  "new_claims": [
+    {
+      "id": "C-B12-027",
+      "q_ids": [
+        "Q23-02",
+        "Q23-04",
+        "Q23-05"
+      ],
+      "sources": [
+        "S-B12-002"
+      ],
+      "claim": "Renel129話は競走後に他の動物の鳴き声で逃げ惑うsanglierが人と犬に殺され、刊本は小さなカメレオンの知恵を結びにする。148話は競走の同着後にsanglierが相手の力を認めて終わる。",
+      "evidence_type": "原資料確認",
+      "exact_locations": [
+        "129話pp.229–232",
+        "148話pp.296–297"
+      ],
+      "conditions": "指定した版・対象・閲覧範囲に限定。",
+      "limitations": "1910年のフランス語刊本の筋・結末。話者の意図や地域全体の思想、現代の信仰を示すものではない。",
+      "importance": "重要",
+      "status": "条件付き",
+      "adoption": "制限を明記して採用",
+      "date_checked": "2026-11-23",
+      "source_recheck": "作成者の原資料確認と、v0.3本文への別担当再確認。原資料の独立再読範囲はレビュー票に限定する。",
+      "independent_review": {
+        "status": "本主張を用いたv0.3段落への別担当再確認済み。v0.4差分は確認待ち。",
+        "reviewer": "/root/mechanisms_evolution",
+        "review_path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/reviews/history-human-v0.3-recheck.json",
+        "review_sha256": "623f94c89b3238efc50a186b377041d54dc9e90d2eb9dd6ada76b882a2a812ce",
+        "human_peer_review": false,
+        "v03_recheck_completed": true,
+        "v04_delta_recheck_completed": false
+      },
+      "updates_existing_claims": [
+        "C-B12-010",
+        "C-B12-013"
+      ]
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B12-016",
+      "date": "2026-11-23",
+      "utc_date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "method": "Web検索・公開原資料の取得／該当箇所閲読",
+      "query": "Renel1910 Contes Madagascar II CXXIX CXLVIII; 現地語資料",
+      "q_ids": [
+        "Q23-02",
+        "Q23-04",
+        "Q23-05"
+      ],
+      "sources": [
+        "S-B12-002",
+        "S-B12-005",
+        "S-B12-006"
+      ],
+      "urls": [
+        "https://archive.org/details/contesdemadagasc02rene"
+      ],
+      "result": "129・148話を全文再読、結末画像を確認。現地語追加候補は今回採用に至らず。",
+      "limitations": "記載した取得・閲読範囲のみ。未取得資料を読了としない。",
+      "next": "語り手・採録年月・原語原帳。2016Jinghpawの再取得失敗は別に保持。"
+    }
+  ],
+  "new_unresolved": [],
+  "new_figures": [],
+  "new_history_records": [],
+  "issue_updates": [],
+  "source_reviewed_records": "research/batches/B19/followups/2026-11-23-history-human/scientific-records.json",
+  "source_reviewed_records_sha256": "3fb692f6de2f9721f7ef6e748ce5e3abc43c0a9d9144c33476f025e0ab8cb8da",
+  "scientific_completion": false
+}

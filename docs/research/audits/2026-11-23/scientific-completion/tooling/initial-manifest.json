@@ -1,0 +1,47 @@
+{
+  "phase": "initial-tooling",
+  "author": "/root",
+  "purpose": "資料取得範囲・同一刊行物整理、明示受入の証拠結合、連続改訂と表ブロックの統合。科学的妥当性を機械だけで受入しない。",
+  "files": [
+    {
+      "path": "scripts/source_coverage.py",
+      "sha256": "45b0e7d29b30beeec7c6d3bb3ab18f44d255f7def23793e96a4915797df76f78"
+    },
+    {
+      "path": "scripts/manuscript_order.py",
+      "sha256": "058b5a8c6b3254e8d35b4be61295f7cdeb2da8a379906a6017fd2239c67cab68"
+    },
+    {
+      "path": "scripts/acceptance_decisions.py",
+      "sha256": "ce73027f146c3bdd942b88b5e06074a2b01dc0abfa6240a062d20c9280467378"
+    },
+    {
+      "path": "scripts/recount_post37.py",
+      "sha256": "a9f946057bfce4242f5cfecbbb03e86de81a58c4d5ac85fcef7d1adac2f618c2"
+    },
+    {
+      "path": "tests/test_source_coverage.py",
+      "sha256": "35a8099eeb99bc6aba9082a1df105f0373aba16fb80efc72bdcbab3e90c4a1dd"
+    },
+    {
+      "path": "tests/test_manuscript_order.py",
+      "sha256": "8bd3831f5f6214e5d172a61f3f7c022a53f22890d31760298fa4b19e39844294"
+    },
+    {
+      "path": "tests/test_acceptance_decisions.py",
+      "sha256": "d9b1cac41ee197ea85f36ba45dc7a41c83d12f595dc45c0322a2271295f167f9"
+    },
+    {
+      "path": "tests/test_post37_recount.py",
+      "sha256": "b98d64cb2f6032ac6094e3463b373aa75405a8f2844782e79fa4078e868adf2b"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-23-integrated-book/build_integrated_book.py",
+      "sha256": "d5c585f7173f47513015e385216421d4b3b06a661e1b2cafdb86376f921c73e7"
+    },
+    {
+      "path": "docs/research/audits/2026-11-23/scientific-completion/source-coverage-curation.json",
+      "sha256": "dced013ce230a50db37d8bd30f49c66138f2d0e5f2485f8e86a71d2919793094"
+    }
+  ]
+}
