@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "initial_version": "v0.1-initial",
-  "revised_version": "v0.2-revised",
-  "initial_commit": "b26bfc7",
+  "revised_version": "v0.3-revised",
+  "initial_commit": "b26bfc7b0792c4a1348d6e62f82b9008212248be",
   "initial_manifest_sha256": "d400747938070110730537f7575196fbcaaedf64afbbf9c6add3f5e46f976233",
   "reviewer": "/root/review_fossils",
   "author": "/root/evolution",
@@ -27,9 +27,17 @@
       "id": "BF-04",
       "decision": "採用",
       "change": "Pickfordのリンクと誌面頁を訂正し、地点と層・標本の区別を維持した。"
+    },
+    {
+      "id": "BF-05",
+      "decision": "採用",
+      "evidence": "Čerňanský et al. 2020 printed pp.2, 6。1992年予報の結果を後から紹介した箇所。",
+      "change": "C-B01-163の「最も近い」を、Rhampholeon属の初期の一員である可能性を提案したという2020年論文の紹介へ訂正。本文の文面は変更しない。"
     }
   ],
-  "related_changes": "Drakeの調査対象と期間、Peppeが引用する集約値を再区別し、1988年の正式書誌と公開要旨を個別に記録した。二つの測年原資料の取得ハッシュを加えた。",
+  "related_changes": "Drakeの調査対象と期間、Peppeが引用する集約値を再区別し、1988年の正式書誌と公開要旨を個別に記録した。二つの測年原資料の取得ハッシュを加えた。 印刷頁第375頁で1965年のLeakeyのコメントを確認し、参照箇所を絞った。",
   "independent_recheck_completed": false,
-  "scientific_acceptance_completed": false
+  "scientific_acceptance_completed": false,
+  "previous_revised_version": "v0.2-revised",
+  "previous_revised_manifest_sha256": "97fde82ae2ea2f02cd8a6d2f6938f2f3859ce9a3345ddf6a6675ffdf39cde323"
 }

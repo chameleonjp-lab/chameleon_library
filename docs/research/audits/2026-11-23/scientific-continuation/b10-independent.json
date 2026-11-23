@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/review_specimens",
+  "author": "/root/specimens",
+  "review_type": "別担当AIによる原資料・固定稿・台帳の照合",
+  "recorded_at_utc": "2026-11-23T12:43:19+00:00",
+  "scope": "第20章の限定追補2段落と公刊資料の取得範囲、Q20-02/03/05の主張、測定値・元票の留保。過去の質問受入や他の種の科学的審査は対象外。",
+  "initial": {
+    "commit": "b26bfc7b0792c4a1348d6e62f82b9008212248be",
+    "target": {
+      "version": "v0.1-initial",
+      "manifest_path": "research/batches/B10/followups/2026-11-23-scientific-continuation/drafts/v0.1-initial/manifest.json",
+      "manifest_sha256": "6cdbc8d1363ca6bf9caafef206450451bcf598b29a546f6d1e7bf1dce58ab5a8",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "e7e9b5ac2d17cfb1f623757813a67b9fc37a24b63e624bb79c2a4302acf9ab21",
+          "bytes": 767
+        },
+        {
+          "path": "CH20-additions.md",
+          "sha256": "adb71c6db2d1770d784512b548c2ed2fc6790e418bbefbb8c2e2d8c34dbf1bb1",
+          "bytes": 1487
+        },
+        {
+          "path": "paragraph-map.json",
+          "sha256": "1d78ffd31ce575597329ab0c73d1d8f03cb899d857e2ba2642e3df91c2c7feb7",
+          "bytes": 5595
+        },
+        {
+          "path": "records.json",
+          "sha256": "690836a7f34de2468b57f28e634308fcba280bd233c2f0264a257fa6b320f25e",
+          "bytes": 12703
+        }
+      ]
+    },
+    "decision": "changes_requested",
+    "checks": "固定4ファイルのバイト数とSHA256の一致、段落本文・SHA256・文字数の一致を確認。"
+  },
+  "independent_source_checks": [
+    {
+      "source_id": "S-B10-046",
+      "urls": [
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC10933300.1/41598_2024_54671_MOESM1_ESM.xlsx",
+        "https://repository.up.ac.za/server/api/core/bitstreams/1a278c70-07dd-4a2b-aa57-81b7c43e714d/content"
+      ],
+      "sha256": "00d6be80ac7a6d747440af4d8358afdf07c98a61e62a8b1d1e0ab15e7cd0a380",
+      "md5": "078038a43ad38d0ec2f961e9dbd891b0",
+      "bytes": 56751,
+      "locators": "Table S1 Reptilesの列見出しとC11/P11、C12/L12、C13/E13/G13/H13/O13/Q13/T13/U13",
+      "check": "公的な2つの配布先から別々に取得して同一バイト列を確認。旧表のマブ、ムランジェとムチェセ、N. aff. baylissiの集約地域の区別を確認。U列はRibáuèとMpaluweの併合列。1を個体数として集計できず、個体別再同定、個別産地、標高、保全評価へ展開できない。"
+    },
+    {
+      "source_id": "S-B10-021",
+      "urls": [
+        "https://vertebrate-zoology.arphahub.com/article/178403/download/xml/",
+        "https://vertebrate-zoology.arphahub.com/article/178403/download/pdf/1601991"
+      ],
+      "file_hashes": [
+        {
+          "format": "XML",
+          "sha256": "12900c406b6cb900621191d0f9a6086ce2bd4c209e8d8179b9f335d3bdf6a5cb"
+        },
+        {
+          "format": "PDF",
+          "sha256": "c2b6ab79f4e531c6e288cee39af20593621b08d15200f75fa1829bee68edb4d9"
+        }
+      ],
+      "locators": "四新種の分類記載のHolotypeとBayliss et al. (2024: table SI1)への参照",
+      "check": "公式XMLを独立に取得して、R24249/Chiperone、R21165/Namuli、R24372/Inago、R24394/Ribáuèの対応を確認。集約表がムパルウェの個体別分類も支えるとは認めない。PDFは対象記述の照合にのみ使用。"
+    },
+    {
+      "source_id": "S-B10-047",
+      "urls": [
+        "https://www.sanbi.org/wp-content/uploads/2018/03/branch-and-tolley-2010-ajh-nadzikambia.pdf"
+      ],
+      "sha256": "cc5c06ebe077ef5dce99e44ed131f605f53879e50332fb65583317de64b660f7",
+      "bytes": 703343,
+      "locators": "印刷169頁Variation（PDF14頁）、170頁Table 3（PDF15頁）、PDF1頁書誌",
+      "check": "原誌PDFを独立に取得し、対象頁の描画画像と文字を確認。R18055の部位値は70.5・84.0 mm、和は154.5 mmで、本文154.5 mm対表159.00 mm。R18445は部位値83・87 mm、和170 mm対本文190 mm。印刷箇所の差であり、元値や誤差原因の判定には使えない。"
+    }
+  ],
+  "findings": [
+    {
+      "id": "RS-01",
+      "finding": "依存先2件にrecords.jsonがなく、検査が先行台帳を認識しない。",
+      "fixed_check": "同じ調査単位の既存records.jsonに至る2つのパスを確認。"
+    },
+    {
+      "id": "RS-02",
+      "finding": "四つの山とする記述と仮の名前が、併合欄、タイプ産地、暫定表記を混同させる。",
+      "fixed_check": "併合欄、aff.の暫定性、2026年記載のタイプ産地、個体単位の置換不可を本文・台帳で確認。v0.2に残った仮の名前をv0.3で改訂。"
+    },
+    {
+      "id": "RS-03",
+      "finding": "印刷された数値と元の測定の値の帰属が曖昧。",
+      "fixed_check": "原記載が記した値として本文を書き、算術和と区別。v0.2に残った未解決票の書き方をv0.3で修正。元測定値と差の理由は引き続き未確認。"
+    }
+  ],
+  "recheck": {
+    "target": {
+      "version": "v0.3-revised",
+      "manifest_path": "research/batches/B10/followups/2026-11-23-scientific-continuation/drafts/v0.3-revised/manifest.json",
+      "manifest_sha256": "1e4c79cabb6bad0fd89951be6cf3bb1f97ccb6ac110bf4f47e2475faac3b9782",
+      "files": [
+        {
+          "path": "README.md",
+          "bytes": 1075,
+          "sha256": "0797ea767c986be4b860d9266a316b4861aeb0050928372474adb09371843f67"
+        },
+        {
+          "path": "CH20-additions.md",
+          "bytes": 1714,
+          "sha256": "5ddaf7c9f944f775e23e6d568b573ce57f2b9452ac5f38bfeb95b03130fd3c9a"
+        },
+        {
+          "path": "paragraph-map.json",
+          "bytes": 5952,
+          "sha256": "f728327f836cbddf2817fbfdc96dfca4d12b631b34975f4f3411510005bfee56"
+        },
+        {
+          "path": "records.json",
+          "bytes": 13748,
+          "sha256": "e4e788e525ccc9711d851d954c0eb74dec1a976bc17493bd45751da3875213ed"
+        },
+        {
+          "path": "recheck-response.json",
+          "bytes": 1052,
+          "sha256": "61d141c078e2610013f183844c81cc097a96c22db601e90c8c06c58c9e2099c2"
+        }
+      ]
+    },
+    "decision": "scoped_manuscript_evidence_cleared",
+    "checks": "固定5ファイルのバイト数・SHA256、現行稿との同一性、段落本文・SHA256・文字数、v0.1保存状態を確認。",
+    "paragraphs": [
+      {
+        "id": "NAD-CH20-P001",
+        "characters": 311
+      },
+      {
+        "id": "NAD-CH20-P002",
+        "characters": 245
+      }
+    ],
+    "scientific_acceptance_changes": [],
+    "whole_chapter_acceptance": false,
+    "remaining": "U-B10-033を未解決のまま保持。一次の測定票、正式な訂正、旧記録の個体別標本番号が必要。"
+  }
+}

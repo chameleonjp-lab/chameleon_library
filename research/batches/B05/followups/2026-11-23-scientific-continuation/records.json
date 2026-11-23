@@ -3,8 +3,8 @@
   "batch": "B05",
   "base_main": "597a364dea4fc98d5d1d74b01aa897e7ab12919d",
   "edition_cutoff": "2026-11-20",
-  "version": "v0.1-initial",
-  "scope": "Zengら2025年の出版社配布補足4ファイルを取得した新規確認。本文・コード・原撮影の取得とは区別する。",
+  "version": "v0.2-revised",
+  "scope": "Zengら2025年の出版社配布補足4ファイルを取得した新規確認。本文・コード・原撮影の取得とは区別する。 初稿への別担当指摘を反映した修正稿。",
   "depends_on_followups": [
     "research/batches/B05/followups/2026-11-23-mechanisms-evolution/records.json"
   ],
@@ -86,9 +86,9 @@
         "S-B05-022",
         "S-B05-010"
       ],
-      "claim": "Figure S4Aは棒の丸い端面に垂直な応力と棒の側面に沿って作用する半径方向の応力を同じ大きさと仮定する。S4Bでは、丸い端部と緩く細くなる側面の両方で前向きの推力を生じ、端部はより大きな力、側面は小さな力が長い距離にわたって働くと整理する。",
+      "claim": "Figure S4Aは棒の丸い端部の表面に垂直な応力と、側面から中心に向かう半径方向の応力を同じ大きさと仮定する。S4Bでは、丸い端部と緩く細くなる側面の両方で前向きの推力を生じ、端部はより大きな力、側面は小さな力が長い距離にわたって働くと整理する。",
       "exact_locations": [
-        "補足PDF第5頁 Figure S4A–D"
+        "補足PDF第5頁 Figure S4A–B"
       ],
       "limits": "力と応力を区別する。補足図では、単位面積あたりの力が同じという仮定を置く。計算出力と生体の直接測定を混同しない。付属表の属行は独立個体数・試行数・成功率を示さない。",
       "status": "裏付けあり（限定範囲）",
@@ -108,7 +108,7 @@
         "S-B05-022",
         "S-B05-010"
       ],
-      "claim": "mmc2.xlsxのchameleonシートには属のデータ行が9行ある。A7:B8の変数説明で u.max.m と acc.max.m は種ごとの極値の平均。K列の u.max.max とM列の acc.max.max は別に掲載される。C13はAnderson2016を明示引用する。",
+      "claim": "mmc2.xlsxのchameleonシートには属のデータ行が9行ある。A7:B8の変数説明で u.max.m と acc.max.m は種ごとの極値の平均。別にK・M列の見出しに u.max.max と acc.max.max がある。後二列の集計手順はこのシートには示されない。C13はAnderson2016を引用する。",
       "exact_locations": [
         "付属Excel mmc2.xlsx chameleonシート A7:B8、E1:M10、C13"
       ],
@@ -180,5 +180,6 @@
   ],
   "new_unresolved": [],
   "scientific_completion": false,
-  "independent_review_completed": false
+  "independent_review_completed": false,
+  "independent_initial_review": "/root/evolution"
 }

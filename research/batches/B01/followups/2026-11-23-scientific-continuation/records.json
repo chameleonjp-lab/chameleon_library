@@ -3,8 +3,8 @@
   "batch": "B01",
   "edition_cutoff": "2026-11-20",
   "base_commit": "597a364dea4fc98d5d1d74b01aa897e7ab12919d",
-  "version": "v0.2-revised",
-  "scope": "R107頭骨の初出と地質年代。旧番号を維持し、同一標本、同じ鉱物試料、他の地点の地質年代を区別する。v0.1に対する別担当の指摘を反映。v0.2の独立再確認はこれから。",
+  "version": "v0.3-revised",
+  "scope": "R107頭骨の初出と地質年代。旧番号を維持し、同一標本、同じ鉱物試料、他の地点の地質年代を区別する。v0.1に対する別担当の指摘を反映。v0.2の独立再確認で指摘された主張台帳の表現も修正した。v0.3の独立再確認はこれから。",
   "new_sources": [
     {
       "id": "S-B01-080",
@@ -57,8 +57,8 @@
         "https://www.jstor.org/stable/2740328"
       ],
       "source_type": "一次研究と同時代の討論",
-      "read_scope": "出版社とJSTORの登録書誌、誌面PDFのp.351 Table 4、p.360 AppendixのKA 336, 336R、L. S. B. Leakeyによるコメント（pp.374–375）の該当範囲を確認。",
-      "access_scope": "出版社とJSTORの登録書誌、誌面PDFのp.351 Table 4、p.360 AppendixのKA 336, 336R、L. S. B. Leakeyによるコメント（pp.374–375）の該当範囲を確認。",
+      "read_scope": "出版社とJSTORの登録書誌、誌面PDFのp.351 Table 4、p.360 AppendixのKA 336, 336R、L. S. B. Leakeyによるコメント（p.375）の該当範囲を確認。",
+      "access_scope": "出版社とJSTORの登録書誌、誌面PDFのp.351 Table 4、p.360 AppendixのKA 336, 336R、L. S. B. Leakeyによるコメント（p.375）の該当範囲を確認。",
       "limitations": "KA 336と336Rの掲載値を照合した範囲。1964年と異なる集約表示の経緯、原帳票、頭骨との対応は未確認。",
       "date_checked": "2026-11-23",
       "edition_cutoff": "2026-11-20",
@@ -192,7 +192,7 @@
         "S-B01-020",
         "S-B01-003"
       ],
-      "claim": "1992年予報p.77は標本KNM-RU 18340を地点R107のHiwegi Formationとして扱い、風化した石灰質の硬い層（calcrete）の上に残った、骨が集まる堆積物から採取されたと記す。暫定記載は原標本の型から作った複製と原標本の写真に基づく。2020年の頭骨の再調査は同じ番号の標本であり、研究はマイクロCTを使い新種の基準標本とした。 2020年の研究は、1992年の比較についてRhampholeonに最も近いと提案したと振り返る。",
+      "claim": "1992年予報p.77は標本KNM-RU 18340を地点R107のHiwegi Formationとして扱い、風化した石灰質の硬い層（calcrete）の上に残った、骨が集まる堆積物から採取されたと記す。暫定記載は原標本の型から作った複製と原標本の写真に基づく。2020年の頭骨の再調査は同じ番号の標本であり、研究はマイクロCTを使い新種の基準標本とした。 2020年の研究は、1992年の比較についてRhampholeon属の初期の一員である可能性を提案したと紹介する。",
       "exact_locations": [
         "Rieppel et al. 1992 p.77 左欄の標本、採集状況、記載材料の段落",
         "Čerňanský et al. 2020 Abstract、Systematic palaeontologyのHolotype、Fig. 2、Taxonomic allocation of KNM-RU 18340"
@@ -208,7 +208,7 @@
         "SCF-CH03-P001",
         "SCF-CH03-P002"
       ],
-      "independent_review": "別担当によるv0.1の指摘を反映。v0.2は再確認待ち。"
+      "independent_review": "v0.1の独立レビューとv0.2の再確認による指摘を反映。v0.3は別担当の再確認待ち。"
     },
     {
       "id": "C-B01-164",
@@ -239,7 +239,7 @@
       "paragraph_ids": [
         "SCF-CH03-P002"
       ],
-      "independent_review": "別担当によるv0.1の指摘を反映。v0.2は再確認待ち。"
+      "independent_review": "v0.1の独立レビューとv0.2の再確認による指摘を反映。v0.3は別担当の再確認待ち。"
     },
     {
       "id": "C-B01-165",
@@ -273,7 +273,7 @@
       "paragraph_ids": [
         "SCF-CH03-P003"
       ],
-      "independent_review": "別担当によるv0.1の指摘を反映。v0.2は再確認待ち。"
+      "independent_review": "v0.1の独立レビューとv0.2の再確認による指摘を反映。v0.3は別担当の再確認待ち。"
     },
     {
       "id": "C-B01-166",
@@ -302,7 +302,7 @@
       "scientific_acceptance": false,
       "date_checked": "2026-11-23",
       "paragraph_ids": [],
-      "independent_review": "別担当によるv0.1の指摘を反映。v0.2は再確認待ち。"
+      "independent_review": "v0.1の独立レビューとv0.2の再確認による指摘を反映。v0.3は別担当の再確認待ち。"
     }
   ],
   "new_searches": [
