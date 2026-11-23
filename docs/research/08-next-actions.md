@@ -1,5 +1,13 @@
 # 次の作業と引継ぎ
 
+## Draft PR #48から再開するとき
+
+[確認済み原資料と残る原票](audits/2026-11-24/post47-primary-sources/search-results.md)に、新たに取得した刊本画像、学位論文、電子付録、標本データの参照箇所を記録しました。Eckhardtの学位論文、1992年化石報告の該当誌面、2004年電子付録A、1555年パリ刊のバイエルン所蔵本は取得済みです。
+
+次の照合は、採否・計測の原票、Drakeらの試料別測年と層準、Tolley・Florioの計算入力、Dahleの個別話の原語頁、Zeng・Dongの原記録を優先します。[本文の採用一覧](current-manuscript-additions.json)と[質問別の確認](audits/2026-11-24/post47-primary-sources/chapter-status.json)を起点に再開します。
+
+## PR #45〜#47時点の引継ぎ記録
+
 PR #45のマージ後に、main `ee75b792849595dbe1e8cef13e555d11109b74d5` から再開しました。PR #45の最終送信版 `b311cf07facb5e0a50180b72306c2d1ef5a4a1bb` と、mainの全ファイルの内容は一致します。着手時に開いていたPRは0件でした。[PR #45の確認記録](https://github.com/chameleonjp-lab/chameleon_library/pull/45) ／ [PR #45の正本再集計](audits/2026-11-23/scientific-continuation/current-recount.json)
 
 各質問の受入を妨げる原資料から順に確認します。30章すべての質問別不足と開始資料は[章の点検](audits/2026-11-23/scientific-completion/chapter-acceptance-assessment.md)、全20単位の引継ぎは[担当別一覧](audits/2026-11-23/scientific-completion/batch-review.md)です。

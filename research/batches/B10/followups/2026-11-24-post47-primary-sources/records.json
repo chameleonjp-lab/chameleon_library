@@ -61,7 +61,7 @@
     {
       "id": "S-B10-051",
       "title": "GenBank 16S配列の提出者項目（PX857951.1、PX857960.1、PX857961.1、PX857962.1）",
-      "publication_date": "2026-08-01（配布レコードのLOCUS日付。提出日は2026-01-13）",
+      "publication_date": "2026-08-01（4件のEntrez create/update dateとLOCUS日付。提出日は2026-01-13）",
       "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=PX857951%2CPX857960%2CPX857961%2CPX857962&rettype=gb&retmode=text",
       "read_scope": "4配列のLOCUS、SOURCE、source feature（isolate、specimen_voucher、collection_date）、Direct Submission。",
       "date_checked": "2026-11-24",
@@ -76,7 +76,8 @@
         "https://www.ncbi.nlm.nih.gov/nuccore/PX857951.1",
         "https://www.ncbi.nlm.nih.gov/nuccore/PX857960.1",
         "https://www.ncbi.nlm.nih.gov/nuccore/PX857961.1",
-        "https://www.ncbi.nlm.nih.gov/nuccore/PX857962.1"
+        "https://www.ncbi.nlm.nih.gov/nuccore/PX857962.1",
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=nuccore&id=PX857951%2CPX857960%2CPX857961%2CPX857962&retmode=json"
       ],
       "retrieval": {
         "http_status": 200,
@@ -132,7 +133,7 @@
         "PEM occurrence.csv 21150–21153、21174–21176、21653",
         "PX857951.1 source feature"
       ],
-      "limitations": "所蔵館一覧と2019年の刊行目録は独立した測定ではない。二経路の誤記が同じ原因かは不明。登録原票、ラベル、測定票、正式訂正は未取得。",
+      "limitations": "公開元の行と著者提出データの照合。登録原票と正式訂正、長さの測定原票は未取得。博物館側の記録番号WC-3417と著者の野外番号MOZ14-257を同じ欄と扱わない。",
       "status": "条件付き",
       "date_checked": "2026-11-24"
     },
@@ -154,7 +155,7 @@
         "PEM occurrence.csv 23568、24393、24395",
         "PX857960.1、PX857961.1、PX857962.1 source feature"
       ],
-      "limitations": "配列の提出欄はNHMUKの所蔵台帳の独立照合ではない。46/43の測定対象、3274の性、抱卵の8個という報告が指す標本と繁殖月は未確定。",
+      "limitations": "配列の提出欄はNHMUKの所蔵台帳の独立照合ではない。46/43の測定対象、3273・3274の性、抱卵の8個という報告が指す標本と繁殖月は未確定。",
       "status": "条件付き",
       "date_checked": "2026-11-24"
     }
@@ -175,7 +176,8 @@
         "https://api.gbif.org/v1/occurrence/6392056645/verbatim?locale=en",
         "https://specify.bayworld.saiab.ac.za/static/depository/export_feed/pem_dwcr.zip",
         "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=PX857951%2CPX857960%2CPX857961%2CPX857962&rettype=gb&retmode=text",
-        "https://api.gbif.org/v1/occurrence/2234227398/verbatim"
+        "https://api.gbif.org/v1/occurrence/2234227398/verbatim",
+        "https://data.nhm.ac.uk/api/3/action/vds_multi_query"
       ],
       "search_service": "公開資料の取得・ウェブ検索・該当箇所の照合",
       "candidate_source_ids": [
@@ -186,7 +188,7 @@
         "S-B10-021",
         "S-B10-051"
       ],
-      "result": "所蔵館ページを直接取得。2019年目録の転記本文と同ファイルの構造化項目、および別経路のPEM提供項目を照合した。 PEMの直接配布元CSVと著者提出4配列を取得。旧GBIF番号2234227398の通常表示と提供項目はともに404。",
+      "result": "所蔵館ページを直接取得。2019年目録の転記本文と同ファイルの構造化項目、および別経路のPEM提供項目を照合した。 PEMの直接配布元CSVと著者提出4配列を取得。旧GBIF番号2234227398の通常表示と提供項目はともに404。 NHMUKの公開検索は2025.3273/3274とMOZ17-295/297で0件。比較用番号2022.612で1行が返ることを確認した。公開検索の0件は内部台帳にないという意味ではない。",
       "next_direction": "PEMのR18056原登録票・標本ラベル、R18055・R18445の全長測定票を照会。連絡は依頼者の同意後。",
       "all_hits_retained": false
     }

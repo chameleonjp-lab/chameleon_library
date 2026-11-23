@@ -17,7 +17,8 @@
       ],
       "sources": [
         "S-B02-056",
-        "S-B02-074"
+        "S-B02-074",
+        "S-B07-020"
       ],
       "claim": "補足の野外捕獲表は全齢で年欄と日付年が異なる4行がある。日付欄だけで原論文の三季に分けると886・435・144行、年欄と日付欄の月日を組み合わせると882・439・144行。同条件で頭胴長を数値行に絞ると881・439・144行。論文図1にある成長曲線の母数881・439・142を再現しない。1408・1409行では年・日付・識別番号・捕獲回・齢・性が一致して頭胴長が4.4と6.1 cmである。",
       "exact_locations": [
@@ -25,6 +26,26 @@
         "Dataset 1の野外捕獲表、行893–894、1104–1105、1408–1409、列A・C・F・G・I"
       ],
       "limitations": "行数の比較。識別番号の同じ行を同一個体と確定せず、成長曲線と成体の平均の採用条件を分けて扱う。計算に使った行の一覧は未取得。",
+      "status": "条件付き",
+      "date_checked": "2026-11-24"
+    },
+    {
+      "id": "C-B02-146",
+      "q_ids": [
+        "Q06-05"
+      ],
+      "sources": [
+        "S-B02-056",
+        "S-B02-074",
+        "S-B07-020"
+      ],
+      "claim": "学位論文第2章p.25は成体の雄344・雌500および頭胴長の平均100.3・73.3 mmを2017年論文と同じように掲載。対応する解析対象の行、再捕獲処理、標識番号の対応は論文の成体の平均から識別できない。",
+      "exact_locations": [
+        "2017年論文p.2 Resultsとp.4 Methods",
+        "学位論文p.25と章末p.29",
+        "学位論文第3章p.32／PDF36、序論"
+      ],
+      "limitations": "学位論文は同じ著者の同じ調査。確認した章から分母を元の捕獲行へ結べない。 学位論文第3章p.32の序論では雄の標準偏差が8.52 mm、同第2章p.25では8.62 mm。値が異なる理由と標本行の対応は不明。",
       "status": "条件付き",
       "date_checked": "2026-11-24"
     }
@@ -39,14 +60,16 @@
       "query": [
         "https://pmc-oa-opendata.s3.amazonaws.com/PMC5595997.1/41598_2017_11701_MOESM1_ESM.xlsx",
         "https://doi.org/10.1038/s41598-017-11701-3",
-        "https://ediss.uni-goettingen.de/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:ediss.uni-goettingen.de:21.11130/00-1735-0000-0005-151A-7"
+        "https://ediss.uni-goettingen.de/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:ediss.uni-goettingen.de:21.11130/00-1735-0000-0005-151A-7",
+        "https://web.archive.org/web/20240605170734id_/ediss.uni-goettingen.de/bitstream/handle/21.11130/00-1735-0000-0005-151A-7/Dissertation_Falk_Eckhardt.pdf"
       ],
       "search_service": "公開資料の取得・ウェブ検索・該当箇所の照合",
       "candidate_source_ids": [
         "S-B02-056",
-        "S-B02-074"
+        "S-B02-074",
+        "S-B07-020"
       ],
-      "result": "野外表の全齢の行を二つの年の読み方で再集計し、成人に限定した前回の照合と区別した。",
+      "result": "野外表の全齢の行を二つの年の読み方で再集計し、成体に限った前回の照合と区別。取得した学位論文p.25にも論文と同じ344・500があり、分析対象の行番号は追えない。",
       "next_direction": "論文の図1と成体の平均に採用した行、標識・再捕獲・除外の対応を著者の原票で確認。",
       "all_hits_retained": false
     }
@@ -60,20 +83,55 @@
       ],
       "source_ids": [
         "S-B02-056",
-        "S-B02-074"
+        "S-B02-074",
+        "S-B07-020"
       ],
       "claim_ids": [
-        "C-B02-145"
+        "C-B02-145",
+        "C-B02-146"
       ],
       "status_after": "部分前進・継続",
       "closed": false,
-      "progress": "全齢の行では年欄と日付年に4件の差。同日・同じ番号でも異なる長さがあり、同じ鍵だけで上書きできないと確認。",
+      "progress": "全齢の行では年欄と日付年に4件の差。同日・同じ番号でも異なる長さがあり、同じ鍵だけで上書きできないと確認。 学位論文で344・500が繰り返されることを確認。",
       "remaining": "雄344・雌500の解析対象と再捕獲処理、野外の個体キーを特定できない。",
       "next": "責任著者の捕獲原票、採用・除外と再捕獲の処理、図1と平均の入力表。同意後に照会。"
     }
   ],
   "closed_issue_ids": [],
-  "additional_readings": [],
+  "additional_readings": [
+    {
+      "source_id": "S-B02-074",
+      "date_checked": "2026-11-24",
+      "publication_date": "2017-09-12（論文公開）",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5595997.1/41598_2017_11701_MOESM1_ESM.xlsx",
+      "read_scope": "野外捕獲表のデータ1,465行。飼育シートは除く。日付列、識別番号、捕獲回、頭胴長の確認。",
+      "retrieval": {
+        "sha256": "f10e643c5aa298ee3740cbcabca32a73e28f3459fae7eb7ccb9073db5e1cb812",
+        "bytes": 73172
+      },
+      "computation": "日付の年を使う集計と、年欄＋日付の月日で分類する集計を比較。原論文p.2の野外調査期は2013-11-19〜2014-07-09、2015-01-11〜7月、2015-10-12〜12-17。 集計の第2期は2015-07-31までとした。方法節p.4は初回開始を11月18日、次期の終了を7月15日と記す。表の最初は11月20日、7月の最終行は15日で、両方の範囲で行数は同じ。"
+    },
+    {
+      "source_id": "S-B07-020",
+      "date_checked": "2026-11-24",
+      "url": "https://web.archive.org/web/20240605170734id_/ediss.uni-goettingen.de/bitstream/handle/21.11130/00-1735-0000-0005-151A-7/Dissertation_Falk_Eckhardt.pdf",
+      "publication_date": "2020-12-10（大学公開）、2019-12-11（受理・口頭試問日）",
+      "edition": "大学配布PDFの2024-06-05T17:07:34Z保存版（146 PDF頁）。",
+      "read_scope": "目次、第2章の成体の平均値と章末、第4章の結果・表の比較に必要な部分。全論文読了ではない。",
+      "locations_read": [
+        "表紙と口頭試問日（PDF1–2）、目次（PDF3–4）",
+        "第2章p.25／PDF29、章末p.29",
+        "第4章p.59／PDF63、p.60／PDF64 表3、p.62／PDF66 表4、p.72／PDF76 表6A",
+        "第3章p.32／PDF36、序論"
+      ],
+      "retrieval": {
+        "http_status": 200,
+        "bytes": 2305915,
+        "sha256": "4a9e91815dd976bddd72feb7f0f399ae58e0e05b58cf0d5c62b367e3affe9d6c"
+      },
+      "limitations": "著者が自身の研究をまとめた学位論文として照合。目次に付録の見出しはなく、PDF埋め込みファイルは0件。別配布の原票が存在しないという判断はしない。"
+    }
+  ],
   "scientific_acceptance_changes": [],
   "third_party_originals_republished": false,
   "review_record": "docs/research/audits/2026-11-24/post47-primary-sources/review-cycles.json"
