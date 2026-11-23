@@ -1,0 +1,29 @@
+{
+  "reviewer": "/root/review_specimens",
+  "review_type": "別担当AIによる初稿確認",
+  "scope": "指定原資料と第23章の二段落。指摘への対応。改訂後の独立再確認は別に記録する。",
+  "initial_manifest": {
+    "path": "research/batches/B12/followups/2026-11-23-scientific-continuation/drafts/v0.1-initial/manifest.json",
+    "sha256": "5cf4b3f33cb542fb703b57b53a96f3f443abfa1257164c5ea4b05d7909a53e6f"
+  },
+  "decisions": [
+    {
+      "id": "RH-01",
+      "decision": "採用",
+      "change": "2013年機関誌p.23の競走と結末を上部右段へ訂正し、右段原文に沿って「相手の前へ飛び出す」とした。"
+    },
+    {
+      "id": "RH-02",
+      "decision": "採用",
+      "change": "C-B12-027の出典位置からB12の正規台帳へのパスに修正した。129話の刊本自体が示す小さなカメレオンの知恵という結びを保持した。"
+    },
+    {
+      "id": "RH-03",
+      "decision": "採用",
+      "change": "Sibreeの段落をR2-CH23-P023直後へ加えて既存のCallaway説明を保持した。二つの公刊を確認した範囲に限定し、刊行間の経路と逐語一致を保留した。"
+    }
+  ],
+  "followup_recheck": "改訂版固定済み。指定資料の独立再確認待ち。",
+  "human_peer_review": false,
+  "scientific_acceptance_completed": false
+}

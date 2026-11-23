@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/evolution",
+  "date_checked_jst": "2026-11-23",
+  "author": "/root",
+  "target_version": "v0.2-revised",
+  "target_manifest_path": "research/batches/B05/followups/2026-11-23-scientific-continuation/drafts/v0.2-revised/manifest.json",
+  "target_manifest_sha256": "f5946c98ef498d964be18b466cbe4ef7103ab7ab7e5a5d3cab0c0e70c37d39d0",
+  "all_manifest_files_match": true,
+  "initial_review_sha256": "440384d250ec5fad9d2d7c6e9771a8f0b1311c14e7763ed833ce86a3bcda3d8f",
+  "decision": "pass_with_limits",
+  "verification": "固定マニフェストと構成ファイルのハッシュ・バイト数を照合。改訂本文、段落台帳の本文文字列・SHA256・字数を確認。初稿レビュー時に出版社から独立取得した同一バイト列4件（再計算したSHA256・ファイルサイズと正規台帳が一致）を用い、Figure S4の原画像と該当セルを再確認。",
+  "recheck": [
+    {
+      "id": "BA-01",
+      "result": "resolved",
+      "locations": "CH10-revision.md、ACT-CH10-P001、C-B05-074。補足PDF第5頁 Fig. S4AとB。",
+      "evidence": "本文は応力を単位面積あたりの力と定義した。側面の半径方向の応力と丸い先端の表面に垂直な応力の大きさを等しいと仮定する。端部の大きな推力と側面の小さい推力を計算結果に限定した。台帳にも側面から中心に向かう方向が記される。"
+    },
+    {
+      "id": "BA-02",
+      "result": "resolved",
+      "locations": "ACT-CH10-P001、C-B05-075。mmc2.xlsx chameleon E2:E10、A7:B8、J1:M10、C13。",
+      "evidence": "属の9行、定義の明記がある平均列、maxの見出しを持つ別列を区別した。定義にない計算内訳や個体・試行の数、失敗数を本文で補っていない。台帳はAnderson 2016の引用を示し、補足資料を別研究として扱わない。"
+    },
+    {
+      "id": "BA-03",
+      "result": "resolved",
+      "locations": "C-B05-074とS-B05-022の取得記録。",
+      "evidence": "主張の位置はFigure S4A–B。取得して確認した範囲では図全体A–Dと記録しており、異なる目的の位置指定を混同していない。"
+    }
+  ],
+  "paragraph_scope": "ACT-CH10-P001の学術的な説明範囲に限って本文採用可能。",
+  "scientific_acceptance_completed": false,
+  "questions_accepted_in_this_review": [],
+  "chapters_accepted_in_this_review": [],
+  "remaining": "Q10-02とQ10-05全体の受入は保留。ZengらのSTAR Methodsと計算入力・コード、元動画の試行単位の情報、de Grootら2004年の電子付録と、個体ごとの同時計測を確認していない。"
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "author": "/root/specimens",
+  "reviewer": "/root/review_specimens",
+  "review_target": "drafts/v0.2-revised/manifest.json",
+  "target_manifest": {
+    "bytes": 1086,
+    "sha256": "da583f80efa0b8fe97295b3ea257fb31c7799dbab7bc57ebe9730c9772d3b4eb"
+  },
+  "decisions": [
+    {
+      "finding_id": "RS-02",
+      "disposition": "採用",
+      "finding": "仮の名前という説明に実際の表記と暫定性を明記し、旧記録を個別に改名できないことを明確にする。",
+      "fix": "Nadzikambia aff. baylissiを示し、aff.の意味と個体別対応の限界を本文へ追記した。"
+    },
+    {
+      "finding_id": "RS-03",
+      "disposition": "採用",
+      "finding": "未解決票に掲載値の一つが必ず実測値と対応するかのような表現が残っていた。",
+      "fix": "元の全長と不一致の理由が未確認と記し、選択肢を公刊資料の記載やその算術和に限らない。"
+    }
+  ],
+  "revised_independent_recheck_completed": false
+}

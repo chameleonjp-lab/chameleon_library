@@ -1,0 +1,23 @@
+{
+  "target_version": "v0.1-initial",
+  "revised_version": "v0.2-revised",
+  "author": "/root",
+  "reviewer": "/root/evolution",
+  "decisions": [
+    {
+      "id": "BA-01",
+      "decision": "採用",
+      "change": "本文とC-B05-074で、棒の形のモデル、および力と応力、側面での半径方向を明示した。"
+    },
+    {
+      "id": "BA-02",
+      "decision": "採用",
+      "change": "列名と定義を区別し、別列の集計方法、分母、失敗の数を推定しない。"
+    },
+    {
+      "id": "BA-03",
+      "decision": "採用",
+      "change": "力の主張の根拠をFigure S4A–Bに限定した。"
+    }
+  ]
+}

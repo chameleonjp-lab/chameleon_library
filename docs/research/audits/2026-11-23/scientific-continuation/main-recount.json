@@ -1,0 +1,207 @@
+{
+  "metadata": {
+    "observed_commit": "597a364dea4fc98d5d1d74b01aa897e7ab12919d",
+    "audited_at_jst": "2026-11-23T21:27:07.944193+09:00",
+    "worktree_dirty": false,
+    "snapshot_kind": "committed-snapshot",
+    "commit_scope_note": "変更を含む作業領域ではobserved_commitは基点であり、全入力内容はinput_manifestのSHA256で固定する。",
+    "repository": "chameleonjp-lab/chameleon_library",
+    "edition_cutoff": "2026-11-20",
+    "script_sha256": "a9f946057bfce4242f5cfecbbb03e86de81a58c4d5ac85fcef7d1adac2f618c2",
+    "method": "SHA確認済み元台帳＋標準台帳＋現行followupsの正式配列を読む。固定稿・レビュー・ZIP内資料・台帳ビューを除外。本文は選択した正本と段落対応だけを計数。"
+  },
+  "summary": {
+    "question_count": 150,
+    "question_status_counts": {
+      "確認待ち": 3,
+      "回答あり": 15,
+      "限定的回答": 99,
+      "調査中": 33
+    },
+    "scientifically_accepted_questions": 2,
+    "record_counts_recountable": {
+      "sources": 816,
+      "claims": 1766,
+      "searches": 903,
+      "unresolved": 424
+    },
+    "reported_but_not_recountable": {
+      "B01_searches": {
+        "reported_count": 102,
+        "recountable_rows": 0,
+        "basis": "research/archives/B01-original/manifest.json",
+        "reported_count_basis": "research/archives/B01-original/original/project-state.json#/counts/search_record_groups",
+        "reservation_basis": "research/batches/B01/project-state.json#/next_search_id",
+        "availability_basis": "research/archives/B01-original/manifest.json（検索台帳は非公開）",
+        "note": "非公開の元検索台帳の報告値。実ファイル再集計の合計に加算しない。"
+      }
+    },
+    "independent_study_count": null,
+    "full_original_articles_read_to_completion": null,
+    "manuscript_characters": 205847,
+    "manuscript_paragraphs": 985,
+    "partially_written_chapters": 30,
+    "whole_chapters_accepted": 0
+  },
+  "chapter_counts": [
+    {
+      "chapter_id": "CH01",
+      "paragraphs": 31,
+      "body_characters_excluding_whitespace": 5991
+    },
+    {
+      "chapter_id": "CH02",
+      "paragraphs": 30,
+      "body_characters_excluding_whitespace": 6150
+    },
+    {
+      "chapter_id": "CH03",
+      "paragraphs": 40,
+      "body_characters_excluding_whitespace": 8663
+    },
+    {
+      "chapter_id": "CH04",
+      "paragraphs": 30,
+      "body_characters_excluding_whitespace": 6103
+    },
+    {
+      "chapter_id": "CH05",
+      "paragraphs": 30,
+      "body_characters_excluding_whitespace": 6007
+    },
+    {
+      "chapter_id": "CH06",
+      "paragraphs": 36,
+      "body_characters_excluding_whitespace": 7029
+    },
+    {
+      "chapter_id": "CH07",
+      "paragraphs": 31,
+      "body_characters_excluding_whitespace": 6370
+    },
+    {
+      "chapter_id": "CH08",
+      "paragraphs": 31,
+      "body_characters_excluding_whitespace": 6128
+    },
+    {
+      "chapter_id": "CH09",
+      "paragraphs": 29,
+      "body_characters_excluding_whitespace": 6276
+    },
+    {
+      "chapter_id": "CH10",
+      "paragraphs": 36,
+      "body_characters_excluding_whitespace": 7667
+    },
+    {
+      "chapter_id": "CH11",
+      "paragraphs": 30,
+      "body_characters_excluding_whitespace": 6287
+    },
+    {
+      "chapter_id": "CH12",
+      "paragraphs": 29,
+      "body_characters_excluding_whitespace": 5925
+    },
+    {
+      "chapter_id": "CH13",
+      "paragraphs": 30,
+      "body_characters_excluding_whitespace": 6123
+    },
+    {
+      "chapter_id": "CH14",
+      "paragraphs": 29,
+      "body_characters_excluding_whitespace": 5891
+    },
+    {
+      "chapter_id": "CH15",
+      "paragraphs": 32,
+      "body_characters_excluding_whitespace": 6467
+    },
+    {
+      "chapter_id": "CH16",
+      "paragraphs": 22,
+      "body_characters_excluding_whitespace": 6065
+    },
+    {
+      "chapter_id": "CH17",
+      "paragraphs": 23,
+      "body_characters_excluding_whitespace": 6403
+    },
+    {
+      "chapter_id": "CH18",
+      "paragraphs": 25,
+      "body_characters_excluding_whitespace": 6595
+    },
+    {
+      "chapter_id": "CH19",
+      "paragraphs": 24,
+      "body_characters_excluding_whitespace": 6221
+    },
+    {
+      "chapter_id": "CH20",
+      "paragraphs": 126,
+      "body_characters_excluding_whitespace": 24932
+    },
+    {
+      "chapter_id": "CH21",
+      "paragraphs": 23,
+      "body_characters_excluding_whitespace": 4679
+    },
+    {
+      "chapter_id": "CH22",
+      "paragraphs": 24,
+      "body_characters_excluding_whitespace": 5089
+    },
+    {
+      "chapter_id": "CH23",
+      "paragraphs": 27,
+      "body_characters_excluding_whitespace": 5036
+    },
+    {
+      "chapter_id": "CH24",
+      "paragraphs": 29,
+      "body_characters_excluding_whitespace": 5342
+    },
+    {
+      "chapter_id": "CH25",
+      "paragraphs": 28,
+      "body_characters_excluding_whitespace": 5955
+    },
+    {
+      "chapter_id": "CH26",
+      "paragraphs": 28,
+      "body_characters_excluding_whitespace": 6358
+    },
+    {
+      "chapter_id": "CH27",
+      "paragraphs": 28,
+      "body_characters_excluding_whitespace": 5325
+    },
+    {
+      "chapter_id": "CH28",
+      "paragraphs": 31,
+      "body_characters_excluding_whitespace": 6001
+    },
+    {
+      "chapter_id": "CH29",
+      "paragraphs": 37,
+      "body_characters_excluding_whitespace": 7120
+    },
+    {
+      "chapter_id": "CH30",
+      "paragraphs": 36,
+      "body_characters_excluding_whitespace": 7649
+    }
+  ],
+  "accepted_questions": [
+    "Q20-01",
+    "Q28-02"
+  ],
+  "errors": [],
+  "input_manifest_count": 277,
+  "input_manifest_sha256": "46bf9ace78b35bd260b3d485a67d2a643ffbae4a8ccd99e63494c1070e888061",
+  "reproduce": "git worktree add --detach <場所> 597a364dea4fc98d5d1d74b01aa897e7ab12919d; PYTHONDONTWRITEBYTECODE=1 python3 scripts/recount_post37.py --repo <場所> --output <場所の外のJSON>",
+  "manifest_digest_method": "json.dumps(input_manifest, ensure_ascii=False, separators=(',', ':'), sort_keys=True).encode('utf-8') の SHA-256"
+}

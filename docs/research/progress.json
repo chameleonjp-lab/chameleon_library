@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "chameleonjp-lab/chameleon_library",
-  "updated_at": "2026-11-23T03:22:12+09:00",
-  "observed_main": "1b91d3ebfc904563159bce564c10bdd705fd7035",
+  "updated_at": "2026-11-23T21:49:53+09:00",
+  "observed_main": "597a364dea4fc98d5d1d74b01aa897e7ab12919d",
   "edition_cutoff": "2026-11-20",
   "classification": {
     "species": 241,
@@ -20,8 +20,8 @@
   "manuscript": {
     "chapters_planned": 30,
     "target_characters": 210000,
-    "body_characters": 200235,
-    "paragraphs": 969,
+    "body_characters": 205847,
+    "paragraphs": 985,
     "chapters_written": 30,
     "partially_written_chapters": [
       "CH01",
@@ -59,8 +59,8 @@
     "chapters_accepted": 0,
     "complete_chapters_written": 0,
     "remaining_to_180000": 0,
-    "remaining_to_210000": 9765,
-    "remaining_to_240000": 39765,
+    "remaining_to_210000": 4153,
+    "remaining_to_240000": 34153,
     "state": "全30章が部分稿。質問の個別受入と章全体の受入を分ける。",
     "original_sources_fully_verified": false,
     "whole_book_rechecked": false,
@@ -160,8 +160,8 @@
       ],
       "next_action": "nasutum群とdilepis群の旧名・標本・採集地・配列を固定T番号へ対応し、各質問の分類上の例外を原図で再確認する。",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
-        "pr_number": null,
+        "branch": "research/scientific-continuation-20261123",
+        "pr_number": 45,
         "base": "main",
         "merged": false,
         "record_additions": {
@@ -177,7 +177,7 @@
           "U": "U-B00-020"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
         "research_complete": false
       },
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
@@ -260,9 +260,9 @@
         "回答あり": 9
       },
       "record_counts": {
-        "sources": 76,
-        "claims": 156,
-        "searches": 102,
+        "sources": 79,
+        "claims": 161,
+        "searches": 5,
         "unresolved": 47,
         "figures": 18
       },
@@ -316,31 +316,31 @@
       ],
       "next_action": "Tolley2013とFlorio2016の実際のBEAST入力XMLを著者配布先・データ保管庫で探す。Florio S4の16.4 Maと本文18 Maの関係、18と8の設定対応、原化石の標本番号と原記載を確定する。",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
-        "pr_number": null,
+        "branch": "research/scientific-continuation-20261123",
+        "pr_number": 45,
         "base": "main",
         "merged": false,
         "record_additions": {
-          "sources": 3,
+          "sources": 5,
           "claims": 4,
-          "searches": 4,
-          "unresolved": 0
+          "unresolved": 0,
+          "searches": 2
         },
         "next_ids_after_proposal": {
-          "S": "S-B01-080",
-          "C": "C-B01-162",
-          "L": "L-B01-107",
+          "S": "S-B01-085",
+          "C": "C-B01-167",
+          "L": "L-B01-110",
           "U": "U-B01-048"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
         "research_complete": false
       },
       "counts_note": "資料76/主張152/未解決47は復旧原物で照合。検索102は元申告値で、公開保管外台帳の個別再集計は未実施。",
       "next_ids": {
-        "S": "S-B01-077",
-        "C": "C-B01-158",
-        "L": "L-B01-103",
+        "S": "S-B01-080",
+        "C": "C-B01-163",
+        "L": "L-B01-108",
         "U": "U-B01-048",
         "M": "M-B01-001",
         "H": "H-B01-001"
@@ -365,9 +365,10 @@
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "record_counts_recountable": {
-        "sources": 76,
-        "claims": 156,
-        "unresolved": 47
+        "sources": 79,
+        "claims": 161,
+        "unresolved": 47,
+        "searches": 5
       },
       "search_count_status": "102件は公開保管外の申告値。実ファイル再計数不可。",
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
@@ -482,24 +483,24 @@
       ],
       "next_action": "歯の補足Table S1、2016年Methodsの対象種、体幹の19/9対20/8の解析入力を取得し、第6章の限定範囲から書く。",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
-        "pr_number": null,
+        "branch": "research/scientific-continuation-20261123",
+        "pr_number": 45,
         "base": "main",
         "merged": false,
         "record_additions": {
-          "sources": 0,
-          "claims": 0,
-          "searches": 0,
+          "sources": 1,
+          "claims": 2,
+          "searches": 1,
           "unresolved": 0
         },
         "next_ids_after_proposal": {
-          "S": "S-B02-074",
-          "C": "C-B02-141",
-          "L": "L-B02-108",
+          "S": "S-B02-075",
+          "C": "C-B02-143",
+          "L": "L-B02-109",
           "U": "U-B02-053"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
         "research_complete": false
       },
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
@@ -674,8 +675,8 @@
       ],
       "next_action": "全属・雌雄齢の色細胞、色変化の神経分子過程、自然光での蛍光受信を分け、Barends本文・補足と撮影条件を照合する。",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
-        "pr_number": null,
+        "branch": "research/scientific-continuation-20261123",
+        "pr_number": 45,
         "base": "main",
         "merged": false,
         "record_additions": {
@@ -691,7 +692,7 @@
           "U": "U-B03-020"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
         "research_complete": false
       },
       "last_merged_submission": {
@@ -774,7 +775,7 @@
       "record_counts": {
         "sources": 29,
         "claims": 66,
-        "searches": 66,
+        "searches": 67,
         "unresolved": 14,
         "figures": 6
       },
@@ -864,14 +865,14 @@
       ],
       "next_action": "Bowmakerの4種表・標本数、Harkness/Ottの直接測定、Ketter Katzの選別と反復単位を原著全文と補足で確かめる。",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
-        "pr_number": null,
+        "branch": "research/scientific-continuation-20261123",
+        "pr_number": 45,
         "base": "main",
         "merged": false,
         "record_additions": {
           "sources": 0,
           "claims": 0,
-          "searches": 1,
+          "searches": 0,
           "unresolved": 0
         },
         "next_ids_after_proposal": {
@@ -881,7 +882,7 @@
           "U": "U-B04-015"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
         "research_complete": false
       },
       "source_access_counts": {
@@ -926,7 +927,7 @@
       "next_ids": {
         "S": "S-B04-030",
         "C": "C-B04-068",
-        "L": "L-B04-068",
+        "L": "L-B04-069",
         "U": "U-B04-015",
         "M": "M-B04-001",
         "H": "H-B04-001"
@@ -949,7 +950,7 @@
       "record_counts_recountable": {
         "sources": 29,
         "claims": 66,
-        "searches": 66,
+        "searches": 67,
         "unresolved": 14
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
@@ -968,8 +969,8 @@
       },
       "record_counts": {
         "sources": 19,
-        "claims": 64,
-        "searches": 46,
+        "claims": 65,
+        "searches": 48,
         "unresolved": 17,
         "figures": 4
       },
@@ -1044,24 +1045,24 @@
       ],
       "next_action": "2010年15°Cの本文と表、2000年の56反復、2025年と2004年モデルの入力・蓄積部位を照合し、再利用データを追試に数えない。",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
-        "pr_number": null,
+        "branch": "research/scientific-continuation-20261123",
+        "pr_number": 45,
         "base": "main",
         "merged": false,
         "record_additions": {
-          "sources": 0,
-          "claims": 1,
-          "searches": 2,
+          "sources": 1,
+          "claims": 2,
+          "searches": 1,
           "unresolved": 0
         },
         "next_ids_after_proposal": {
-          "S": "S-B05-022",
-          "C": "C-B05-074",
-          "L": "L-B05-059",
+          "S": "S-B05-023",
+          "C": "C-B05-076",
+          "L": "L-B05-060",
           "U": "U-B05-023"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
         "research_complete": false
       },
       "source_access_counts": {
@@ -1104,8 +1105,8 @@
       },
       "next_ids": {
         "S": "S-B05-022",
-        "C": "C-B05-073",
-        "L": "L-B05-057",
+        "C": "C-B05-074",
+        "L": "L-B05-059",
         "U": "U-B05-023",
         "M": "M-B05-001",
         "H": "H-B05-001"
@@ -1125,8 +1126,8 @@
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "record_counts_recountable": {
         "sources": 19,
-        "claims": 64,
-        "searches": 46,
+        "claims": 65,
+        "searches": 48,
         "unresolved": 17
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
@@ -1146,9 +1147,9 @@
       },
       "record_counts": {
         "sources": 17,
-        "claims": 29,
-        "searches": 20,
-        "unresolved": 12,
+        "claims": 31,
+        "searches": 22,
+        "unresolved": 13,
         "figures": 3
       },
       "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
@@ -1210,15 +1211,15 @@
       ],
       "next_action": "高地調査2025の行別原データ・除外した調査線・季節別努力量・密度の信頼区間を取得する。昼夜の枝利用は利用可能な枝を含む対照と比較する。",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
-        "pr_number": null,
+        "branch": "research/scientific-continuation-20261123",
+        "pr_number": 45,
         "base": "main",
         "merged": false,
         "record_additions": {
           "sources": 0,
-          "claims": 2,
-          "searches": 2,
-          "unresolved": 1
+          "claims": 0,
+          "searches": 0,
+          "unresolved": 0
         },
         "next_ids_after_proposal": {
           "S": "S-B06-018",
@@ -1227,7 +1228,7 @@
           "U": "U-B06-014"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
         "research_complete": false
       },
       "last_merged_submission": {
@@ -1257,9 +1258,9 @@
       },
       "next_ids": {
         "S": "S-B06-018",
-        "C": "C-B06-030",
-        "L": "L-B06-021",
-        "U": "U-B06-013",
+        "C": "C-B06-032",
+        "L": "L-B06-023",
+        "U": "U-B06-014",
         "M": "M-B06-001",
         "H": "H-B06-001"
       },
@@ -1281,9 +1282,9 @@
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "record_counts_recountable": {
         "sources": 17,
-        "claims": 29,
-        "searches": 20,
-        "unresolved": 12
+        "claims": 31,
+        "searches": 22,
+        "unresolved": 13
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
     },
@@ -1303,8 +1304,8 @@
       },
       "record_counts": {
         "sources": 19,
-        "claims": 40,
-        "searches": 42,
+        "claims": 41,
+        "searches": 43,
         "unresolved": 18,
         "figures": 4
       },
@@ -1408,30 +1409,30 @@
       ],
       "next_action": "Eckhardt2019の原集計・訂正情報から847と883、6月8試料と57.1％の分母を確認する。反復回数・個体数・記録数を混同しない。",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
-        "pr_number": null,
+        "branch": "research/scientific-continuation-20261123",
+        "pr_number": 45,
         "base": "main",
         "merged": false,
         "record_additions": {
-          "sources": 0,
-          "claims": 1,
-          "searches": 1,
+          "sources": 1,
+          "claims": 0,
+          "searches": 2,
           "unresolved": 0
         },
         "next_ids_after_proposal": {
-          "S": "S-B07-020",
+          "S": "S-B07-021",
           "C": "C-B07-042",
-          "L": "L-B07-044",
+          "L": "L-B07-046",
           "U": "U-B07-019"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
         "S": "S-B07-020",
-        "C": "C-B07-041",
-        "L": "L-B07-043",
+        "C": "C-B07-042",
+        "L": "L-B07-044",
         "U": "U-B07-019",
         "M": "M-B07-009",
         "H": "H-B07-001"
@@ -1454,8 +1455,8 @@
       },
       "record_counts_recountable": {
         "sources": 19,
-        "claims": 40,
-        "searches": 42,
+        "claims": 41,
+        "searches": 43,
         "unresolved": 18
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
@@ -1474,9 +1475,9 @@
       },
       "record_counts": {
         "sources": 15,
-        "claims": 34,
-        "searches": 30,
-        "unresolved": 15,
+        "claims": 36,
+        "searches": 32,
+        "unresolved": 16,
         "figures": 3
       },
       "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
@@ -1587,15 +1588,15 @@
       ],
       "next_action": "染色体2024研究のS2行選択・S3丸め前データと解析コード、S4対応を確認する。2016年4卵塊の母親IDと2005年試験の個体対応も未確定。",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
-        "pr_number": null,
+        "branch": "research/scientific-continuation-20261123",
+        "pr_number": 45,
         "base": "main",
         "merged": false,
         "record_additions": {
           "sources": 0,
-          "claims": 2,
-          "searches": 2,
-          "unresolved": 1
+          "claims": 0,
+          "searches": 0,
+          "unresolved": 0
         },
         "next_ids_after_proposal": {
           "S": "S-B08-016",
@@ -1604,7 +1605,7 @@
           "U": "U-B08-017"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
         "research_complete": false
       },
       "last_merged_submission": {
@@ -1634,9 +1635,9 @@
       },
       "next_ids": {
         "S": "S-B08-016",
-        "C": "C-B08-035",
-        "L": "L-B08-031",
-        "U": "U-B08-016",
+        "C": "C-B08-037",
+        "L": "L-B08-033",
+        "U": "U-B08-017",
         "M": "M-B08-001",
         "H": "H-B08-001"
       },
@@ -1657,9 +1658,9 @@
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "record_counts_recountable": {
         "sources": 15,
-        "claims": 34,
-        "searches": 30,
-        "unresolved": 15
+        "claims": 36,
+        "searches": 32,
+        "unresolved": 16
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
     },
@@ -1682,9 +1683,9 @@
       },
       "record_counts": {
         "sources": 22,
-        "claims": 49,
-        "searches": 32,
-        "unresolved": 21,
+        "claims": 51,
+        "searches": 33,
+        "unresolved": 22,
         "figures": 4
       },
       "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
@@ -1800,15 +1801,15 @@
       ],
       "next_action": "自然分布・移入を241種の固定番号へ照合し、地域別の観察努力と自然史の対象数を補う。スリランカの聞取り割合の回答者数と対象集団は原記録が必要。",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
-        "pr_number": null,
+        "branch": "research/scientific-continuation-20261123",
+        "pr_number": 45,
         "base": "main",
         "merged": false,
         "record_additions": {
           "sources": 0,
-          "claims": 2,
-          "searches": 1,
-          "unresolved": 1
+          "claims": 0,
+          "searches": 0,
+          "unresolved": 0
         },
         "next_ids_after_proposal": {
           "S": "S-B09-023",
@@ -1817,14 +1818,14 @@
           "U": "U-B09-023"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
         "S": "S-B09-023",
-        "C": "C-B09-050",
-        "L": "L-B09-033",
-        "U": "U-B09-022",
+        "C": "C-B09-052",
+        "L": "L-B09-034",
+        "U": "U-B09-023",
         "M": "M-B09-001",
         "H": "H-B09-001"
       },
@@ -1848,9 +1849,9 @@
       },
       "record_counts_recountable": {
         "sources": 22,
-        "claims": 49,
-        "searches": 32,
-        "unresolved": 21
+        "claims": 51,
+        "searches": 33,
+        "unresolved": 22
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
     },
@@ -1868,9 +1869,9 @@
         "調査中": 2
       },
       "record_counts": {
-        "sources": 39,
-        "claims": 114,
-        "searches": 46,
+        "sources": 45,
+        "claims": 131,
+        "searches": 57,
         "unresolved": 31,
         "figures": 3
       },
@@ -1974,30 +1975,30 @@
       ],
       "next_action": "30種の原記載確認行列で未取得の原刊とタイプ台帳を優先する。Nadzikambiaは博物館の実台帳・計測票・正式訂正で46/43、5/6、性別・月・全長を照合する。選定理由の受入を全30種の完成と扱わない。",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
-        "pr_number": null,
+        "branch": "research/scientific-continuation-20261123",
+        "pr_number": 45,
         "base": "main",
         "merged": false,
         "record_additions": {
-          "sources": 4,
-          "claims": 14,
-          "searches": 7,
-          "unresolved": 0
+          "sources": 2,
+          "claims": 3,
+          "searches": 3,
+          "unresolved": 1
         },
         "next_ids_after_proposal": {
-          "S": "S-B10-044",
-          "C": "C-B10-130",
-          "L": "L-B10-054",
-          "U": "U-B10-033"
+          "S": "S-B10-048",
+          "C": "C-B10-136",
+          "L": "L-B10-061",
+          "U": "U-B10-034"
         },
         "scientific_acceptance": 1,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
-        "S": "S-B10-040",
-        "C": "C-B10-116",
-        "L": "L-B10-047",
+        "S": "S-B10-046",
+        "C": "C-B10-133",
+        "L": "L-B10-058",
         "U": "U-B10-033",
         "M": "M-B10-001",
         "H": "H-B10-001"
@@ -2016,9 +2017,9 @@
         "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "record_counts_recountable": {
-        "sources": 39,
-        "claims": 114,
-        "searches": 46,
+        "sources": 45,
+        "claims": 131,
+        "searches": 57,
         "unresolved": 31
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
@@ -2038,10 +2039,10 @@
         "調査中": 1
       },
       "record_counts": {
-        "sources": 25,
-        "claims": 50,
-        "searches": 35,
-        "unresolved": 20,
+        "sources": 27,
+        "claims": 52,
+        "searches": 37,
+        "unresolved": 21,
         "figures": 4
       },
       "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
@@ -2093,31 +2094,31 @@
       ],
       "next_action": "Belon1554年II.34と別の1555年刊本、電子抜粋の底本を照合し、追記の初出と引用経路を調べる。観察年月・現代種の同定は不明を維持する。",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
-        "pr_number": null,
+        "branch": "research/scientific-continuation-20261123",
+        "pr_number": 45,
         "base": "main",
         "merged": false,
         "record_additions": {
-          "sources": 2,
-          "claims": 2,
-          "searches": 2,
-          "unresolved": 1
+          "sources": 1,
+          "claims": 1,
+          "searches": 1,
+          "unresolved": 0
         },
         "next_ids_after_proposal": {
-          "S": "S-B11-028",
-          "C": "C-B11-053",
-          "L": "L-B11-038",
+          "S": "S-B11-029",
+          "C": "C-B11-054",
+          "L": "L-B11-039",
           "U": "U-B11-022"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
-        "S": "S-B11-026",
-        "C": "C-B11-051",
-        "L": "L-B11-036",
-        "U": "U-B11-021",
+        "S": "S-B11-028",
+        "C": "C-B11-053",
+        "L": "L-B11-038",
+        "U": "U-B11-022",
         "M": "M-B11-009",
         "H": "H-B11-012"
       },
@@ -2138,10 +2139,10 @@
         "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "record_counts_recountable": {
-        "sources": 25,
-        "claims": 50,
-        "searches": 35,
-        "unresolved": 20
+        "sources": 27,
+        "claims": 52,
+        "searches": 37,
+        "unresolved": 21
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
     },
@@ -2159,8 +2160,8 @@
       },
       "record_counts": {
         "sources": 7,
-        "claims": 26,
-        "searches": 15,
+        "claims": 28,
+        "searches": 16,
         "unresolved": 14,
         "figures": 3
       },
@@ -2216,30 +2217,30 @@
       ],
       "next_action": "Renel129/148の原ノート・話者・採録言語、Callawayの採録日、Dahle原語刊本を照合する。刊年を採録年や伝承の発生年へ置換しない。",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
-        "pr_number": null,
+        "branch": "research/scientific-continuation-20261123",
+        "pr_number": 45,
         "base": "main",
         "merged": false,
         "record_additions": {
-          "sources": 0,
-          "claims": 2,
-          "searches": 1,
-          "unresolved": 0
+          "sources": 3,
+          "claims": 4,
+          "searches": 2,
+          "unresolved": 1
         },
         "next_ids_after_proposal": {
-          "S": "S-B12-008",
-          "C": "C-B12-029",
-          "L": "L-B12-017",
-          "U": "U-B12-015"
+          "S": "S-B12-011",
+          "C": "C-B12-033",
+          "L": "L-B12-019",
+          "U": "U-B12-016"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
         "S": "S-B12-008",
-        "C": "C-B12-027",
-        "L": "L-B12-016",
+        "C": "C-B12-029",
+        "L": "L-B12-017",
         "U": "U-B12-015",
         "M": "M-B12-004",
         "H": "H-B12-009"
@@ -2261,8 +2262,8 @@
       },
       "record_counts_recountable": {
         "sources": 7,
-        "claims": 26,
-        "searches": 15,
+        "claims": 28,
+        "searches": 16,
         "unresolved": 14
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
@@ -2281,9 +2282,9 @@
         "調査中": 2
       },
       "record_counts": {
-        "sources": 19,
-        "claims": 30,
-        "searches": 24,
+        "sources": 20,
+        "claims": 31,
+        "searches": 25,
         "unresolved": 12,
         "figures": 4
       },
@@ -2339,14 +2340,14 @@
       ],
       "next_action": "楢林雑話の別写本、和蘭字彙・言海・動物小学の実項目、動物園年報と映像現物を調べ、輸入・到着・展示の初出を分離する。",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
-        "pr_number": null,
+        "branch": "research/scientific-continuation-20261123",
+        "pr_number": 45,
         "base": "main",
         "merged": false,
         "record_additions": {
-          "sources": 1,
-          "claims": 1,
-          "searches": 1,
+          "sources": 0,
+          "claims": 0,
+          "searches": 0,
           "unresolved": 0
         },
         "next_ids_after_proposal": {
@@ -2356,13 +2357,13 @@
           "U": "U-B13-013"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
-        "S": "S-B13-020",
-        "C": "C-B13-031",
-        "L": "L-B13-025",
+        "S": "S-B13-021",
+        "C": "C-B13-032",
+        "L": "L-B13-026",
         "U": "U-B13-013",
         "M": "M-B13-001",
         "H": "H-B13-015"
@@ -2383,9 +2384,9 @@
         "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "record_counts_recountable": {
-        "sources": 19,
-        "claims": 30,
-        "searches": 24,
+        "sources": 20,
+        "claims": 31,
+        "searches": 25,
         "unresolved": 12
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
@@ -2405,8 +2406,8 @@
       },
       "record_counts": {
         "sources": 26,
-        "claims": 65,
-        "searches": 41,
+        "claims": 67,
+        "searches": 43,
         "unresolved": 24,
         "figures": 6
       },
@@ -2472,30 +2473,30 @@
       ],
       "next_action": "Browne初版と第6版、引用観察者の原著、学会記録と書簡の公開版を照合する。締切後ウェブ観測の主張は本版に入れない。",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
-        "pr_number": null,
+        "branch": "research/scientific-continuation-20261123",
+        "pr_number": 45,
         "base": "main",
         "merged": false,
         "record_additions": {
           "sources": 0,
-          "claims": 1,
+          "claims": 0,
           "searches": 0,
           "unresolved": 0
         },
         "next_ids_after_proposal": {
           "S": "S-B14-027",
-          "C": "C-B14-067",
-          "L": "L-B14-042",
+          "C": "C-B14-068",
+          "L": "L-B14-044",
           "U": "U-B14-025"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
         "S": "S-B14-027",
-        "C": "C-B14-066",
-        "L": "L-B14-042",
+        "C": "C-B14-068",
+        "L": "L-B14-044",
         "U": "U-B14-025",
         "M": "M-B14-008",
         "H": "H-B14-016"
@@ -2525,8 +2526,8 @@
       ],
       "record_counts_recountable": {
         "sources": 26,
-        "claims": 65,
-        "searches": 41,
+        "claims": 67,
+        "searches": 43,
         "unresolved": 24
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
@@ -2547,9 +2548,9 @@
       },
       "record_counts": {
         "sources": 38,
-        "claims": 94,
-        "searches": 62,
-        "unresolved": 31,
+        "claims": 96,
+        "searches": 65,
+        "unresolved": 32,
         "figures": 10
       },
       "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
@@ -2615,15 +2616,15 @@
       ],
       "next_action": "Hoby2010既報の56個体・6群の実験とHaxhiu2014との個体ごとの対応・介入条件、Fergusonの卵・母親・反復、Adurizの学位論文原章を照合する。一般家庭の全飼育条件へ広げない。",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
-        "pr_number": null,
+        "branch": "research/scientific-continuation-20261123",
+        "pr_number": 45,
         "base": "main",
         "merged": false,
         "record_additions": {
           "sources": 0,
-          "claims": 2,
-          "searches": 3,
-          "unresolved": 1
+          "claims": 0,
+          "searches": 0,
+          "unresolved": 0
         },
         "next_ids_after_proposal": {
           "S": "S-B15-039",
@@ -2632,14 +2633,14 @@
           "U": "U-B15-033"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
         "S": "S-B15-039",
-        "C": "C-B15-095",
-        "L": "L-B15-063",
-        "U": "U-B15-032",
+        "C": "C-B15-097",
+        "L": "L-B15-066",
+        "U": "U-B15-033",
         "M": "M-B15-009",
         "H": "H-B15-001"
       },
@@ -2668,9 +2669,9 @@
       ],
       "record_counts_recountable": {
         "sources": 38,
-        "claims": 94,
-        "searches": 62,
-        "unresolved": 31
+        "claims": 96,
+        "searches": 65,
+        "unresolved": 32
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
     },
@@ -2688,8 +2689,8 @@
       },
       "record_counts": {
         "sources": 26,
-        "claims": 34,
-        "searches": 24,
+        "claims": 40,
+        "searches": 28,
         "unresolved": 11,
         "figures": 4
       },
@@ -2742,30 +2743,30 @@
       ],
       "next_action": "欄定義のQ28-02と数量系列を分け、2026-11-20以前の保存版、CITES名と241種、国別報告・実量/許可量・再輸出を確認する。",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
-        "pr_number": null,
+        "branch": "research/scientific-continuation-20261123",
+        "pr_number": 45,
         "base": "main",
         "merged": false,
         "record_additions": {
           "sources": 0,
-          "claims": 4,
-          "searches": 2,
+          "claims": 0,
+          "searches": 0,
           "unresolved": 0
         },
         "next_ids_after_proposal": {
           "S": "S-B16-027",
-          "C": "C-B16-039",
-          "L": "L-B16-027",
+          "C": "C-B16-041",
+          "L": "L-B16-029",
           "U": "U-B16-012"
         },
         "scientific_acceptance": 1,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
         "S": "S-B16-027",
-        "C": "C-B16-035",
-        "L": "L-B16-025",
+        "C": "C-B16-041",
+        "L": "L-B16-029",
         "U": "U-B16-012",
         "M": "M-B16-001",
         "H": "H-B16-001"
@@ -2787,8 +2788,8 @@
       },
       "record_counts_recountable": {
         "sources": 26,
-        "claims": 34,
-        "searches": 24,
+        "claims": 40,
+        "searches": 28,
         "unresolved": 11
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
@@ -2807,8 +2808,8 @@
       },
       "record_counts": {
         "sources": 19,
-        "claims": 35,
-        "searches": 22,
+        "claims": 36,
+        "searches": 24,
         "unresolved": 15,
         "figures": 4
       },
@@ -2862,14 +2863,14 @@
       ],
       "next_action": "公式保全評価の版・日付・分類概念を241種へ対応する。tarzan原票、森林表と本文の不一致、保全措置後の長期効果を優先する。",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
-        "pr_number": null,
+        "branch": "research/scientific-continuation-20261123",
+        "pr_number": 45,
         "base": "main",
         "merged": false,
         "record_additions": {
           "sources": 0,
-          "claims": 1,
-          "searches": 2,
+          "claims": 0,
+          "searches": 0,
           "unresolved": 0
         },
         "next_ids_after_proposal": {
@@ -2879,13 +2880,13 @@
           "U": "U-B17-016"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
         "S": "S-B17-020",
-        "C": "C-B17-036",
-        "L": "L-B17-023",
+        "C": "C-B17-037",
+        "L": "L-B17-025",
         "U": "U-B17-016",
         "M": "M-B17-001",
         "H": "H-B17-001"
@@ -2907,8 +2908,8 @@
       },
       "record_counts_recountable": {
         "sources": 19,
-        "claims": 35,
-        "searches": 22,
+        "claims": 36,
+        "searches": 24,
         "unresolved": 15
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
@@ -2928,9 +2929,9 @@
       },
       "record_counts": {
         "sources": 10,
-        "claims": 60,
-        "searches": 36,
-        "unresolved": 17,
+        "claims": 69,
+        "searches": 39,
+        "unresolved": 19,
         "figures": 4
       },
       "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
@@ -2994,31 +2995,31 @@
       ],
       "next_action": "Dong2019の動画計測・装置の温度分布と独立装置数、2021年Fig.2aの固有設定、時系列とばらつきを取得する。動物の測定値と装置条件を別に保つ。",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
-        "pr_number": null,
+        "branch": "research/scientific-continuation-20261123",
+        "pr_number": 45,
         "base": "main",
         "merged": false,
         "record_additions": {
           "sources": 0,
-          "claims": 6,
-          "searches": 2,
-          "unresolved": 1
+          "claims": 0,
+          "searches": 0,
+          "unresolved": 0
         },
         "next_ids_after_proposal": {
           "S": "S-B18-021",
-          "C": "C-B18-081",
-          "L": "L-B18-058",
-          "U": "U-B18-024"
+          "C": "C-B18-084",
+          "L": "L-B18-059",
+          "U": "U-B18-025"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
         "S": "S-B18-021",
-        "C": "C-B18-075",
-        "L": "L-B18-056",
-        "U": "U-B18-023",
+        "C": "C-B18-084",
+        "L": "L-B18-059",
+        "U": "U-B18-025",
         "M": "M-B18-005",
         "H": "H-B18-001"
       },
@@ -3039,9 +3040,9 @@
       },
       "record_counts_recountable": {
         "sources": 10,
-        "claims": 60,
-        "searches": 36,
-        "unresolved": 17
+        "claims": 69,
+        "searches": 39,
+        "unresolved": 19
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
     },
@@ -3230,13 +3231,11 @@
       ],
       "next_action": "150問の個別不足一覧から原資料を追跡し、改訂ごとに固定・別担当AI検証・再確認を続ける。残る刊行物の同定・全文読了記録・同一標本再利用、用語索引と図表権利を確認する。",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
-        "pr_number": null,
+        "branch": "research/scientific-continuation-20261123",
+        "pr_number": 45,
         "base": "main",
         "merged": false,
         "record_additions": {
-          "sources": 0,
-          "claims": 0,
           "searches": 0,
           "unresolved": 0
         },
@@ -3247,7 +3246,7 @@
           "U": "U-B19-009"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
         "research_complete": false
       },
       "integration_scope": "他バッチ所有の150問を照合する。初期質問総数へ二重加算しない。",
@@ -3334,20 +3333,20 @@
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
     }
   ],
-  "github_observation": "docs/research/audits/2026-11-23/scientific-completion/github-observed.json",
+  "github_observation": "docs/research/audits/2026-11-23/scientific-continuation/github-observed.json",
   "main_assessment_counts": {
-    "scientifically_accepted_questions": 0,
+    "scientifically_accepted_questions": 2,
     "recorded_questions": 150
   },
   "source_reading_note": "原著本文読了の明記による確認済み最小数、部分確認、要旨のみを分離。全書の読了総数と独立研究総数は不明。",
   "assessment_label_note": "依頼の「根拠を確認できた回答」に対応する13件は、元台帳の限定範囲の根拠確認記録を継承した状態。今回全原著を独立再読した件数ではない。",
-  "previous_management_snapshot": "https://github.com/chameleonjp-lab/chameleon_library/tree/1b91d3ebfc904563159bce564c10bdd705fd7035/docs/research",
-  "main_recount": "docs/research/audits/2026-11-23/scientific-completion/main-recount.json",
+  "previous_management_snapshot": "https://github.com/chameleonjp-lab/chameleon_library/tree/597a364dea4fc98d5d1d74b01aa897e7ab12919d/docs/research",
+  "main_recount": "docs/research/audits/2026-11-23/scientific-continuation/main-recount.json",
   "main_record_counts_recountable": {
-    "sources": 804,
-    "claims": 1711,
-    "searches": 860,
-    "unresolved": 417
+    "sources": 816,
+    "claims": 1766,
+    "searches": 903,
+    "unresolved": 424
   },
   "reported_but_not_recountable": {
     "B01_searches": {
@@ -3363,11 +3362,11 @@
   "independent_study_count": null,
   "full_original_articles_read_to_completion": null,
   "current_branch_proposal": {
-    "branch": "research/scientific-completion-20261123",
-    "pr_number": null,
+    "branch": "research/scientific-continuation-20261123",
+    "pr_number": 45,
     "base": "main",
     "merged": false,
-    "recount": "docs/research/audits/2026-11-23/scientific-completion/current-recount.json",
+    "recount": "docs/research/audits/2026-11-23/scientific-continuation/current-recount.json",
     "summary": {
       "question_count": 150,
       "question_status_counts": {
@@ -3378,10 +3377,10 @@
       },
       "scientifically_accepted_questions": 2,
       "record_counts_recountable": {
-        "sources": 814,
-        "claims": 1756,
-        "searches": 893,
-        "unresolved": 423
+        "sources": 830,
+        "claims": 1782,
+        "searches": 915,
+        "unresolved": 426
       },
       "reported_but_not_recountable": {
         "B01_searches": {
@@ -3396,8 +3395,8 @@
       },
       "independent_study_count": null,
       "full_original_articles_read_to_completion": null,
-      "manuscript_characters": 205847,
-      "manuscript_paragraphs": 985,
+      "manuscript_characters": 208492,
+      "manuscript_paragraphs": 993,
       "partially_written_chapters": 30,
       "whole_chapters_accepted": 0
     }
@@ -3405,8 +3404,8 @@
   "proposed_manuscript": {
     "chapters_planned": 30,
     "target_characters": 210000,
-    "body_characters": 205847,
-    "paragraphs": 985,
+    "body_characters": 208492,
+    "paragraphs": 993,
     "chapters_written": 30,
     "partially_written_chapters": [
       "CH01",
@@ -3444,18 +3443,20 @@
     "chapters_accepted": 0,
     "complete_chapters_written": 0,
     "remaining_to_180000": 0,
-    "remaining_to_210000": 4153,
-    "remaining_to_240000": 34153,
+    "remaining_to_210000": 1508,
+    "remaining_to_240000": 31508,
     "state": "全30章が部分稿。質問の個別受入と章全体の受入を分ける。",
     "original_sources_fully_verified": false,
     "whole_book_rechecked": false,
     "chapter_register": "docs/research/chapter-register.json",
-    "branch": "research/scientific-completion-20261123",
+    "branch": "research/scientific-continuation-20261123",
     "base": "main",
-    "pr_number": null,
+    "pr_number": 45,
     "merged": false,
-    "integrated_manuscript": "research/batches/B19/followups/2026-11-23-integrated-book/chameleon-library-integrated.md",
-    "scientifically_accepted_questions": 2
+    "scientifically_accepted_questions": 2,
+    "current_reading_index": "docs/research/current-reading.md",
+    "prior_integrated_manuscript": "research/batches/B19/followups/2026-11-23-integrated-book/chameleon-library-integrated.md",
+    "prior_integrated_manuscript_scope": "PR #44時点の通読版。今回改訂した章は現行章一覧を参照。"
   },
   "current_source_reading_summary": {
     "publication_identity_groups_provisional": 689,
@@ -4376,8 +4377,12 @@
         ],
         "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
       }
-    ]
+    ],
+    "scope": "PR #44中の回収時点に行った資料814件の取得範囲集計。今回の正式台帳の総数は830件。",
+    "current_registered_source_records": 830,
+    "source_reading_audit": "docs/research/audits/2026-11-23/scientific-completion/source-reading-inventory.json",
+    "continuation_counts": "docs/research/audits/2026-11-23/scientific-continuation/current-recount.json"
   },
-  "current_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
-  "chapter_acceptance": "docs/research/audits/2026-11-23/scientific-completion/chapter-acceptance-assessment.json"
+  "current_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+  "chapter_acceptance": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json"
 }

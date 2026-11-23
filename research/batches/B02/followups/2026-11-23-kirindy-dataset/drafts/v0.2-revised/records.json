@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0",
+  "batch": "B02",
+  "base_commit": "597a364dea4fc98d5d1d74b01aa897e7ab12919d",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-23",
+  "research_date_timezone": "Asia/Tokyo",
+  "version": "v0.2-revised",
+  "author": "/root/specimens",
+  "scope": "Q06-05のKirindy成体頭胴長について、原論文の補足表を取得し、集計単位を探るためCapture-mark-recaptureの行を数える。",
+  "new_sources": [
+    {
+      "id": "S-B02-074",
+      "title": "Dataset 1 accompanying Highly variable lifespan in an annual reptile, Labord’s chameleon (Furcifer labordi)",
+      "authors": [
+        "Falk Eckhardt",
+        "Peter M. Kappeler",
+        "Cornelia Kraus"
+      ],
+      "year": 2017,
+      "published_at": "2017-09-12",
+      "publication": "Scientific Reports 7, 11397. Dataset 1",
+      "parent_article_doi": "10.1038/s41598-017-11701-3",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5595997.1/41598_2017_11701_MOESM1_ESM.xlsx",
+      "same_study_as": [
+        "S-B02-056"
+      ],
+      "source_type": "原論文が公開した補足データ表",
+      "read_scope": "野外捕獲シートの対象行と再捕獲例に限定。別シート Experimental housing data は解析していない。",
+      "locations_read": [
+        "Dataset 1「Capure-mark-recapture study」A1:J1466。列Dのspecies、Eのsex、FのID、Gのcapture nr、Hのage、IのSVL (cm)。",
+        "Dataset 1「Capure-mark-recapture study」の行623・640と145・213。列Cのdate、FのID、Gのcapture nr、IのSVL (cm)。"
+      ],
+      "limitations": [
+        "捕獲行の照合と公開表の算術再計算。集計対象の選び方、繰り返し測定をどう扱ったか、掲載の344・500の単位、表作成から論文の集計への経路は確定しない。"
+      ],
+      "retrieval_record": {
+        "metadata_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5595997.1/PMC5595997.1.json",
+        "locally_calculated_md5": "86f1f6a3e27c79d7d8ef5056cd9e322e",
+        "bytes": 73172,
+        "sha256": "f10e643c5aa298ee3740cbcabca32a73e28f3459fae7eb7ccb9073db5e1cb812"
+      },
+      "public_copy_policy": "原XLSXやPDF・原図はリポジトリに転載しない。",
+      "date_checked": "2026-11-23",
+      "accessed_at": "2026-11-23T12:41:35.421992+00:00",
+      "edition_cutoff": "2026-11-20"
+    }
+  ],
+  "additional_readings": [
+    {
+      "source_id": "S-B02-056",
+      "claim_references": [
+        "C-B02-141",
+        "C-B02-142"
+      ],
+      "primary_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5595997.1/PMC5595997.1.pdf",
+      "locations_read": [
+        "2017年原論文 印刷p.2 Results / Capture-mark-recapture studyの成体頭胴長平均、印刷p.4 Methods / Capture-mark-recaptureの測定と個体標識。"
+      ],
+      "new_independent_study": false
+    }
+  ],
+  "new_claims": [
+    {
+      "id": "C-B02-141",
+      "q_ids": [
+        "Q06-05"
+      ],
+      "source_ids": [
+        "S-B02-074",
+        "S-B02-056"
+      ],
+      "claim": "Kirindyの野外捕獲補足表に、同一の個体番号で捕獲回1と2に別の日付が記録された成体の例がある。行数をそのまま独立した個体の数として読めない。",
+      "exact_locations": [
+        "Dataset 1「Capure-mark-recapture study」の行623・640と145・213。列Cのdate、FのID、Gのcapture nr、IのSVL (cm)。",
+        "2017年原論文 印刷p.2 Results / Capture-mark-recapture studyの成体頭胴長平均、印刷p.4 Methods / Capture-mark-recaptureの測定と個体標識。"
+      ],
+      "nature": "公開原資料と原著の照合",
+      "target_taxa": [
+        "Furcifer labordi"
+      ],
+      "sample_size_or_trials": "例に用いた雄1・雌1のID、それぞれ2行。",
+      "evidence_status": "作成担当が原資料を確認。別担当の独立確認待ち。",
+      "limitations": "捕獲行の照合と公開表の算術再計算。集計対象の選び方、繰り返し測定をどう扱ったか、掲載の344・500の単位、表作成から論文の集計への経路は確定しない。",
+      "related_unresolved": [
+        "U-B02-040"
+      ],
+      "date_checked": "2026-11-23",
+      "scientific_acceptance_completed": false,
+      "record_path": "research/batches/B02/followups/2026-11-23-kirindy-dataset/records.json"
+    },
+    {
+      "id": "C-B02-142",
+      "q_ids": [
+        "Q06-05"
+      ],
+      "source_ids": [
+        "S-B02-074",
+        "S-B02-056"
+      ],
+      "claim": "野外捕獲シートで種labordi、年齢adult、性male/femaleの全記録を数えると雄398行、雌526行。数値の頭胴長がある行は雄397、雌526。これらの行数は論文記載の成体平均のn=344/500と一致しない。",
+      "exact_locations": [
+        "Dataset 1「Capure-mark-recapture study」A1:J1466。列Dのspecies、Eのsex、FのID、Gのcapture nr、Hのage、IのSVL (cm)。",
+        "2017年原論文 印刷p.2 Results / Capture-mark-recapture studyの成体頭胴長平均、印刷p.4 Methods / Capture-mark-recaptureの測定と個体標識。"
+      ],
+      "nature": "公開原資料と原著の照合",
+      "target_taxa": [
+        "Furcifer labordi"
+      ],
+      "sample_size_or_trials": "紙面のn344/500の単位は未確定。",
+      "evidence_status": "作成担当が原資料を確認。別担当の独立確認待ち。",
+      "limitations": "捕獲行の照合と公開表の算術再計算。集計対象の選び方、繰り返し測定をどう扱ったか、掲載の344・500の単位、表作成から論文の集計への経路は確定しない。",
+      "related_unresolved": [
+        "U-B02-040"
+      ],
+      "date_checked": "2026-11-23",
+      "scientific_acceptance_completed": false,
+      "record_path": "research/batches/B02/followups/2026-11-23-kirindy-dataset/records.json"
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B02-108",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q06-05"
+      ],
+      "query": "Eckhardt2017 Highly variable lifespan Labord supplementary Dataset 1",
+      "urls": [
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC5595997.1/PMC5595997.1.json",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC5595997.1/41598_2017_11701_MOESM1_ESM.xlsx",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5595997/supplementaryFiles"
+      ],
+      "method": "Web検索・公的配布元のファイル取得・MD5および別配布版内容照合",
+      "candidate_source_ids": [
+        "S-B02-056",
+        "S-B02-074"
+      ],
+      "result": "原補足表を取得し、成体の野外捕獲行と再捕例を確認した。公刊のnの再現はできなかった。",
+      "next_direction": "論文に用いた対象行、分析用元表、繰り返し測定の集計法を確認する。"
+    }
+  ],
+  "new_unresolved": [],
+  "issue_updates": [
+    {
+      "issue_id": "U-B02-040",
+      "question_ids": [
+        "Q06-05"
+      ],
+      "source_ids": [
+        "S-B02-056",
+        "S-B02-074",
+        "S-B07-020"
+      ],
+      "claim_ids": [
+        "C-B02-141",
+        "C-B02-142"
+      ],
+      "status_before": "部分前進・継続",
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "progress": "2017年Kirindyの個体番号・捕獲日・頭胴長を掲載する補足表を取得。成体行の素朴な合計は論文の344/500と一致せず、同じ個体を複数回測った例も確認。 Eckhardt学位論文の公的書誌S-B07-020により、2019-12-11は受理、2020-12-10は公開の記録と確認した。学位論文本文は未取得。",
+      "remaining": "論文の成体平均に選ばれた行と繰り返し測定の扱い。Ranobeの個体別資料、成長百分率の算式、両地点の測定条件、保存補正は本追補の対象外で未解決。",
+      "next": "集計用データか集計コードを探し、学位論文本文・付録が入手できれば論文の表と照合する。"
+    }
+  ],
+  "closed_issue_ids": [],
+  "question_acceptance_changes": [],
+  "scientific_completion": false,
+  "independent_studies_added": 0,
+  "next_ids": {
+    "source": "S-B02-075",
+    "claim": "C-B02-143",
+    "search": "L-B02-109",
+    "unresolved": "U-B02-053"
+  },
+  "depends_on_followups": [
+    "research/batches/B02/followups/2026-11-22-growth-thesis/records.json",
+    "research/batches/B07/followups/2026-11-23-thesis-catalogue/records.json"
+  ],
+  "review_status": "固定v0.1の別担当AIの指摘を反映。固定v0.2の独立再確認待ち。",
+  "review_workflow": {
+    "initial_fixed": true,
+    "initial_version": "drafts/v0.1-initial/manifest.json",
+    "independent_review_completed": true,
+    "independent_reviewer": "/root/review_fossils",
+    "decisions_path": "review-response.json",
+    "revised_version": "drafts/v0.2-revised/manifest.json",
+    "revised_independent_recheck_completed": false
+  }
+}

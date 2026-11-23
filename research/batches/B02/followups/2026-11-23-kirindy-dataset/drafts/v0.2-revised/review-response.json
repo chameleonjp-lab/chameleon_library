@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "author": "/root/specimens",
+  "reviewer": "/root/review_fossils",
+  "review_target": "drafts/v0.1-initial/manifest.json",
+  "target_manifest": {
+    "bytes": 1029,
+    "sha256": "3e06231e381d79df75ae9e5c999e88c911117ccd744721df0ed96c9f86859573"
+  },
+  "decisions": [
+    {
+      "finding_id": "BD-01",
+      "disposition": "採用",
+      "finding": "本文で成体の全行を数えた件数と頭胴長が数値の行数を区別し、論文の平均に添えたnとは測定行数を比較する。",
+      "fix": "雄398行のうち頭胴長が数値の行は397、雌は526のうち526と本文に記した。雄の一行の欠落を示し、論文の数344/500との比較対象を明確にした。"
+    },
+    {
+      "finding_id": "BD-02",
+      "disposition": "採用",
+      "finding": "B07で新たに照合した大学のeDiss書誌が、既存B02記録の学位論文の2019/2020年の違いを説明できる。",
+      "fix": "U-B02-040の進捗にS-B07-020を接続。受理日と公開日を記録し、学位論文本文の改訂根拠には使わない。"
+    }
+  ],
+  "scientific_acceptance_changes": [],
+  "revised_independent_recheck_completed": false
+}
