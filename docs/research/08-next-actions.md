@@ -33,3 +33,7 @@ B19内の共同研究記録は、独立確認した原文をscientific-records.j
 | Q22・Q23・Q25 | Belonの1588年パリ刊、2013年の伝承記事、Sibreeの英語刊本2件、Browneの指定頁。 | Belonの1554年・1555年パリ刊の該当頁、Browneが参照した版、Malagasy原語の底本と採録の情報。 |
 
 未採用だったPR #44の6段落は、確認範囲を付けてPR #45で採用しました。当時の206,677字の統合ファイルは未取得のままです。[候補の照合と独立再確認](audits/2026-11-23/scientific-continuation/navigation-independent.json)
+
+## Draft PR #47の確認と再開
+
+[原資料で確認した範囲と次に必要なもの](audits/2026-11-23/post45-primary-sources/search-results.md)に、今回の進展と不足を記録しました。初稿を保存したPR #46が作業中にマージされたため、最新のmainからDraft PR #47へ改訂を引き継ぎました。捕獲表は年欄・日付欄を分け、第20章は所蔵館の公開項目と原記載を照合し、第22章は1554年パリ刊の当該画像を確認しました。次の作業は[Draft PR #47](https://github.com/chameleonjp-lab/chameleon_library/pull/47)の状態と先端を確認して始めます。マージ済みの場合は、最新のmainから再開します。

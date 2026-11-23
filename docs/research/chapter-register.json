@@ -1,9 +1,9 @@
 {
-  "observed_main": "597a364dea4fc98d5d1d74b01aa897e7ab12919d",
-  "updated_at_jst": "2026-11-23T21:49:53+09:00",
+  "observed_main": "058b0a13fdf988e1eb883ae25b417b2adbf45293",
+  "updated_at_jst": "2026-11-23T22:37:03+09:00",
   "count_method": "選択した本文だけのUnicode文字から空白を除く。見出し・注・索引・旧稿・統合複製は加算しない。",
   "acceptance_criteria": "docs/research/09-chapter-acceptance.md",
-  "acceptance_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+  "acceptance_assessment": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
   "chapters": [
     {
       "chapter_id": "CH01",
@@ -26,7 +26,7 @@
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH01",
         "planned_title": "カメレオンという生き物を知る",
@@ -47,11 +47,11 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
         "added_body_characters": 0
       }
     },
@@ -85,7 +85,7 @@
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH02",
         "planned_title": "名前と分類を整理する",
@@ -115,11 +115,11 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
         "added_body_characters": 0
       }
     },
@@ -128,8 +128,8 @@
       "planned_title": "起源と進化を、証拠からたどる",
       "written": true,
       "state": "部分稿",
-      "paragraphs": 40,
-      "body_characters_excluding_whitespace": 8663,
+      "paragraphs": 42,
+      "body_characters_excluding_whitespace": 9328,
       "segments": [
         {
           "chapter_id": "CH03",
@@ -137,8 +137,8 @@
           "manuscript_path": "research/batches/B19/followups/2026-11-22-recovery-origins/CH03.md",
           "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-origins/paragraph-map.json",
           "selected": true,
-          "paragraphs": 27,
-          "body_characters_excluding_whitespace": 5540
+          "paragraphs": 26,
+          "body_characters_excluding_whitespace": 5327
         },
         {
           "chapter_id": "CH03",
@@ -155,14 +155,40 @@
           "manuscript_path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH03-revision.md",
           "paragraph_map": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/paragraph-map.json",
           "selected": true,
-          "paragraphs": 5,
-          "body_characters_excluding_whitespace": 1275
+          "paragraphs": 4,
+          "body_characters_excluding_whitespace": 1021
+        },
+        {
+          "chapter_id": "CH03",
+          "origin": "2026-11-23-B01-scientific-continuation",
+          "manuscript_path": "research/batches/B01/followups/2026-11-23-scientific-continuation/CH03-revision.md",
+          "paragraph_map": "research/batches/B01/followups/2026-11-23-scientific-continuation/paragraph-map.json",
+          "paragraph_ids": [
+            "SCF-CH03-P001",
+            "SCF-CH03-P002",
+            "SCF-CH03-P003"
+          ],
+          "selected": true,
+          "paragraphs": 3,
+          "body_characters_excluding_whitespace": 772
+        },
+        {
+          "chapter_id": "CH03",
+          "origin": "2026-11-23-B01-recovery-inputs",
+          "manuscript_path": "research/batches/B01/followups/2026-11-23-recovery-inputs/CH03-replacement.md",
+          "paragraph_map": "research/batches/B01/followups/2026-11-23-recovery-inputs/paragraph-map.json",
+          "paragraph_ids": [
+            "RCI-CH03-P001"
+          ],
+          "selected": true,
+          "paragraphs": 1,
+          "body_characters_excluding_whitespace": 360
         }
       ],
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH03",
         "planned_title": "起源と進化を、証拠からたどる",
@@ -227,12 +253,12 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
-        "added_body_characters": 665
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
+        "added_body_characters": 0
       }
     },
     {
@@ -256,7 +282,7 @@
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH04",
         "planned_title": "大陸と島へ、どのように広がったか",
@@ -277,11 +303,11 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
         "added_body_characters": 0
       }
     },
@@ -306,7 +332,7 @@
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH05",
         "planned_title": "多様な姿はなぜ生まれたのか",
@@ -327,11 +353,11 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
         "added_body_characters": 0
       }
     },
@@ -340,8 +366,8 @@
       "planned_title": "骨格、手足、尾が支える体",
       "written": true,
       "state": "部分稿",
-      "paragraphs": 36,
-      "body_characters_excluding_whitespace": 7029,
+      "paragraphs": 37,
+      "body_characters_excluding_whitespace": 7277,
       "segments": [
         {
           "chapter_id": "CH06",
@@ -351,19 +377,31 @@
           "selected": true,
           "paragraphs": 36,
           "body_characters_excluding_whitespace": 7029
+        },
+        {
+          "chapter_id": "CH06",
+          "origin": "2026-11-23-B02-kirindy-dataset",
+          "manuscript_path": "research/batches/B02/followups/2026-11-23-kirindy-dataset/CH06-additions.md",
+          "paragraph_map": "research/batches/B02/followups/2026-11-23-kirindy-dataset/paragraph-map.json",
+          "paragraph_ids": [
+            "KIR-CH06-P001"
+          ],
+          "selected": true,
+          "paragraphs": 1,
+          "body_characters_excluding_whitespace": 248
         }
       ],
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH06",
         "planned_title": "骨格、手足、尾が支える体",
         "written": true,
         "state": "部分稿",
         "paragraphs": 37,
-        "body_characters_excluding_whitespace": 7277,
+        "body_characters_excluding_whitespace": 7333,
         "segments": [
           {
             "chapter_id": "CH06",
@@ -383,18 +421,27 @@
               "KIR-CH06-P001"
             ],
             "selected": true,
+            "paragraphs": 0,
+            "body_characters_excluding_whitespace": 0
+          },
+          {
+            "chapter_id": "CH06",
+            "origin": "post45-primary-sources-b02",
+            "manuscript_path": "research/batches/B02/followups/2026-11-23-post45-primary-sources/CH06-revision.md",
+            "paragraph_map": "research/batches/B02/followups/2026-11-23-post45-primary-sources/paragraph-map.json",
+            "selected": true,
             "paragraphs": 1,
-            "body_characters_excluding_whitespace": 248
+            "body_characters_excluding_whitespace": 304
           }
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
-        "added_body_characters": 248
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
+        "added_body_characters": 56
       }
     },
     {
@@ -427,7 +474,7 @@
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH07",
         "planned_title": "色はどこから生まれるのか",
@@ -457,11 +504,11 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
         "added_body_characters": 0
       }
     },
@@ -504,7 +551,7 @@
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH08",
         "planned_title": "色を変える場面と、その意味",
@@ -543,11 +590,11 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
         "added_body_characters": 0
       }
     },
@@ -581,7 +628,7 @@
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH09",
         "planned_title": "眼と感覚がとらえる世界",
@@ -611,11 +658,11 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
         "added_body_characters": 0
       }
     },
@@ -625,7 +672,7 @@
       "written": true,
       "state": "部分稿",
       "paragraphs": 36,
-      "body_characters_excluding_whitespace": 7667,
+      "body_characters_excluding_whitespace": 7761,
       "segments": [
         {
           "chapter_id": "CH10",
@@ -651,21 +698,33 @@
           "manuscript_path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH10-revision.md",
           "paragraph_map": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/paragraph-map.json",
           "selected": true,
+          "paragraphs": 0,
+          "body_characters_excluding_whitespace": 0
+        },
+        {
+          "chapter_id": "CH10",
+          "origin": "2026-11-23-B05-scientific-continuation",
+          "manuscript_path": "research/batches/B05/followups/2026-11-23-scientific-continuation/CH10-revision.md",
+          "paragraph_map": "research/batches/B05/followups/2026-11-23-scientific-continuation/paragraph-map.json",
+          "paragraph_ids": [
+            "ACT-CH10-P001"
+          ],
+          "selected": true,
           "paragraphs": 1,
-          "body_characters_excluding_whitespace": 271
+          "body_characters_excluding_whitespace": 365
         }
       ],
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH10",
         "planned_title": "舌で獲物を捕らえる仕組み",
         "written": true,
         "state": "部分稿",
         "paragraphs": 36,
-        "body_characters_excluding_whitespace": 7761,
+        "body_characters_excluding_whitespace": 7819,
         "segments": [
           {
             "chapter_id": "CH10",
@@ -703,18 +762,27 @@
               "ACT-CH10-P001"
             ],
             "selected": true,
+            "paragraphs": 0,
+            "body_characters_excluding_whitespace": 0
+          },
+          {
+            "chapter_id": "CH10",
+            "origin": "post45-primary-sources-b05",
+            "manuscript_path": "research/batches/B05/followups/2026-11-23-post45-primary-sources/CH10-revision.md",
+            "paragraph_map": "research/batches/B05/followups/2026-11-23-post45-primary-sources/paragraph-map.json",
+            "selected": true,
             "paragraphs": 1,
-            "body_characters_excluding_whitespace": 365
+            "body_characters_excluding_whitespace": 423
           }
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
-        "added_body_characters": 94
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
+        "added_body_characters": 58
       }
     },
     {
@@ -747,7 +815,7 @@
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH11",
         "planned_title": "森、草地、山地で暮らす",
@@ -777,11 +845,11 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
         "added_body_characters": 0
       }
     },
@@ -815,7 +883,7 @@
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH12",
         "planned_title": "食べる、飲む、体を調節する",
@@ -845,11 +913,11 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
         "added_body_characters": 0
       }
     },
@@ -892,7 +960,7 @@
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH13",
         "planned_title": "移動し、身を守り、生き延びる",
@@ -931,11 +999,11 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
         "added_body_characters": 0
       }
     },
@@ -969,7 +1037,7 @@
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH14",
         "planned_title": "他の個体とどう関わるか",
@@ -999,11 +1067,11 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
         "added_body_characters": 0
       }
     },
@@ -1037,7 +1105,7 @@
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH15",
         "planned_title": "卵、子ども、繁殖、寿命",
@@ -1067,11 +1135,11 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
         "added_body_characters": 0
       }
     },
@@ -1105,7 +1173,7 @@
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH16",
         "planned_title": "マダガスカルのカメレオン",
@@ -1135,11 +1203,11 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
         "added_body_characters": 0
       }
     },
@@ -1173,7 +1241,7 @@
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH17",
         "planned_title": "アフリカ大陸のカメレオン",
@@ -1203,11 +1271,11 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
         "added_body_characters": 0
       }
     },
@@ -1241,7 +1309,7 @@
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH18",
         "planned_title": "インド洋の島々、地中海、中東、アジア、移入先",
@@ -1271,11 +1339,11 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
         "added_body_characters": 0
       }
     },
@@ -1309,7 +1377,7 @@
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH19",
         "planned_title": "大きさと暮らし方から比べる",
@@ -1339,11 +1407,11 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
         "added_body_characters": 0
       }
     },
@@ -1352,8 +1420,8 @@
       "planned_title": "代表種を詳しく読む",
       "written": true,
       "state": "部分稿",
-      "paragraphs": 126,
-      "body_characters_excluding_whitespace": 24932,
+      "paragraphs": 128,
+      "body_characters_excluding_whitespace": 25488,
       "segments": [
         {
           "chapter_id": "CH20",
@@ -1408,19 +1476,32 @@
           "selected": true,
           "paragraphs": 13,
           "body_characters_excluding_whitespace": 3009
+        },
+        {
+          "chapter_id": "CH20",
+          "origin": "2026-11-23-B10-scientific-continuation",
+          "manuscript_path": "research/batches/B10/followups/2026-11-23-scientific-continuation/CH20-additions.md",
+          "paragraph_map": "research/batches/B10/followups/2026-11-23-scientific-continuation/paragraph-map.json",
+          "paragraph_ids": [
+            "NAD-CH20-P001",
+            "NAD-CH20-P002"
+          ],
+          "selected": true,
+          "paragraphs": 2,
+          "body_characters_excluding_whitespace": 556
         }
       ],
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH20",
         "planned_title": "代表種を詳しく読む",
         "written": true,
         "state": "部分稿",
-        "paragraphs": 128,
-        "body_characters_excluding_whitespace": 25488,
+        "paragraphs": 129,
+        "body_characters_excluding_whitespace": 25890,
         "segments": [
           {
             "chapter_id": "CH20",
@@ -1464,8 +1545,8 @@
             "manuscript_path": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/CH20-additions.md",
             "paragraph_map": "research/batches/B19/followups/2026-11-22-main-recovery-primary-audit/paragraph-map.json",
             "selected": true,
-            "paragraphs": 11,
-            "body_characters_excluding_whitespace": 2402
+            "paragraphs": 9,
+            "body_characters_excluding_whitespace": 1944
           },
           {
             "chapter_id": "CH20",
@@ -1488,16 +1569,25 @@
             "selected": true,
             "paragraphs": 2,
             "body_characters_excluding_whitespace": 556
+          },
+          {
+            "chapter_id": "CH20",
+            "origin": "post45-primary-sources-b10",
+            "manuscript_path": "research/batches/B10/followups/2026-11-23-post45-primary-sources/CH20-revision.md",
+            "paragraph_map": "research/batches/B10/followups/2026-11-23-post45-primary-sources/paragraph-map.json",
+            "selected": true,
+            "paragraphs": 3,
+            "body_characters_excluding_whitespace": 860
           }
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
-        "added_body_characters": 556
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
+        "added_body_characters": 402
       }
     },
     {
@@ -1530,7 +1620,7 @@
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH21",
         "planned_title": "古代の観察と、名前の由来",
@@ -1560,11 +1650,11 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
         "added_body_characters": 0
       }
     },
@@ -1574,7 +1664,7 @@
       "written": true,
       "state": "部分稿",
       "paragraphs": 24,
-      "body_characters_excluding_whitespace": 5089,
+      "body_characters_excluding_whitespace": 5132,
       "segments": [
         {
           "chapter_id": "CH22",
@@ -1591,21 +1681,33 @@
           "manuscript_path": "research/batches/B19/followups/2026-11-23-history-human/chapters/CH22.md",
           "paragraph_map": "research/batches/B19/followups/2026-11-23-history-human/paragraph-map.json",
           "selected": true,
-          "paragraphs": 2,
-          "body_characters_excluding_whitespace": 504
+          "paragraphs": 1,
+          "body_characters_excluding_whitespace": 260
+        },
+        {
+          "chapter_id": "CH22",
+          "origin": "2026-11-23-B11-scientific-continuation",
+          "manuscript_path": "research/batches/B11/followups/2026-11-23-scientific-continuation/CH22.md",
+          "paragraph_map": "research/batches/B11/followups/2026-11-23-scientific-continuation/paragraph-map.json",
+          "paragraph_ids": [
+            "SC-CH22-P001"
+          ],
+          "selected": true,
+          "paragraphs": 1,
+          "body_characters_excluding_whitespace": 287
         }
       ],
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH22",
         "planned_title": "中世・近世の図像、象徴、解剖",
         "written": true,
         "state": "部分稿",
         "paragraphs": 24,
-        "body_characters_excluding_whitespace": 5132,
+        "body_characters_excluding_whitespace": 5119,
         "segments": [
           {
             "chapter_id": "CH22",
@@ -1634,18 +1736,27 @@
               "SC-CH22-P001"
             ],
             "selected": true,
+            "paragraphs": 0,
+            "body_characters_excluding_whitespace": 0
+          },
+          {
+            "chapter_id": "CH22",
+            "origin": "post45-primary-sources-b11",
+            "manuscript_path": "research/batches/B11/followups/2026-11-23-post45-primary-sources/CH22-revision.md",
+            "paragraph_map": "research/batches/B11/followups/2026-11-23-post45-primary-sources/paragraph-map.json",
+            "selected": true,
             "paragraphs": 1,
-            "body_characters_excluding_whitespace": 287
+            "body_characters_excluding_whitespace": 274
           }
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
-        "added_body_characters": 43
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
+        "added_body_characters": -13
       }
     },
     {
@@ -1653,8 +1764,8 @@
       "planned_title": "地域ごとの物語、信仰、暮らし",
       "written": true,
       "state": "部分稿",
-      "paragraphs": 27,
-      "body_characters_excluding_whitespace": 5036,
+      "paragraphs": 28,
+      "body_characters_excluding_whitespace": 5351,
       "segments": [
         {
           "chapter_id": "CH23",
@@ -1671,14 +1782,27 @@
           "manuscript_path": "research/batches/B19/followups/2026-11-23-history-human/chapters/CH23.md",
           "paragraph_map": "research/batches/B19/followups/2026-11-23-history-human/paragraph-map.json",
           "selected": true,
-          "paragraphs": 4,
-          "body_characters_excluding_whitespace": 812
+          "paragraphs": 3,
+          "body_characters_excluding_whitespace": 575
+        },
+        {
+          "chapter_id": "CH23",
+          "origin": "2026-11-23-B12-scientific-continuation",
+          "manuscript_path": "research/batches/B12/followups/2026-11-23-scientific-continuation/CH23.md",
+          "paragraph_map": "research/batches/B12/followups/2026-11-23-scientific-continuation/paragraph-map.json",
+          "paragraph_ids": [
+            "SC-CH23-P001",
+            "SC-CH23-P002"
+          ],
+          "selected": true,
+          "paragraphs": 2,
+          "body_characters_excluding_whitespace": 552
         }
       ],
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH23",
         "planned_title": "地域ごとの物語、信仰、暮らし",
@@ -1721,12 +1845,12 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
-        "added_body_characters": 315
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
+        "added_body_characters": 0
       }
     },
     {
@@ -1759,7 +1883,7 @@
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH24",
         "planned_title": "日本への受容と現代の表現",
@@ -1789,11 +1913,11 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
         "added_body_characters": 0
       }
     },
@@ -1803,7 +1927,7 @@
       "written": true,
       "state": "部分稿",
       "paragraphs": 28,
-      "body_characters_excluding_whitespace": 5955,
+      "body_characters_excluding_whitespace": 6008,
       "segments": [
         {
           "chapter_id": "CH25",
@@ -1811,8 +1935,8 @@
           "paragraph_map": "research/batches/B19/followups/2026-11-22-research-to-book/paragraph-map.json",
           "origin": "merged-through-PR37",
           "selected": true,
-          "paragraphs": 27,
-          "body_characters_excluding_whitespace": 5682
+          "paragraphs": 26,
+          "body_characters_excluding_whitespace": 5471
         },
         {
           "chapter_id": "CH25",
@@ -1831,12 +1955,24 @@
           "selected": true,
           "paragraphs": 1,
           "body_characters_excluding_whitespace": 273
+        },
+        {
+          "chapter_id": "CH25",
+          "origin": "2026-11-23-B14-recovery-browne",
+          "manuscript_path": "research/batches/B14/followups/2026-11-23-recovery-browne/chapters/CH25.md",
+          "paragraph_map": "research/batches/B14/followups/2026-11-23-recovery-browne/paragraph-map.json",
+          "paragraph_ids": [
+            "RB-CH25-P006"
+          ],
+          "selected": true,
+          "paragraphs": 1,
+          "body_characters_excluding_whitespace": 264
         }
       ],
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH25",
         "planned_title": "カメレオン研究と、知識の訂正",
@@ -1887,12 +2023,12 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
-        "added_body_characters": 53
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
+        "added_body_characters": 0
       }
     },
     {
@@ -1925,7 +2061,7 @@
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH26",
         "planned_title": "観察する、記録する、研究する",
@@ -1955,11 +2091,11 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
         "added_body_characters": 0
       }
     },
@@ -1993,7 +2129,7 @@
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH27",
         "planned_title": "飼育の歴史と、動物の福祉",
@@ -2023,11 +2159,11 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
         "added_body_characters": 0
       }
     },
@@ -2037,7 +2173,7 @@
       "written": true,
       "state": "部分稿",
       "paragraphs": 31,
-      "body_characters_excluding_whitespace": 6001,
+      "body_characters_excluding_whitespace": 6146,
       "segments": [
         {
           "chapter_id": "CH28",
@@ -2045,8 +2181,8 @@
           "manuscript_path": "research/batches/B19/followups/2026-11-22-recovery-culture-policy/CH28.md",
           "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-culture-policy/paragraph-map.json",
           "selected": true,
-          "paragraphs": 27,
-          "body_characters_excluding_whitespace": 4952
+          "paragraphs": 26,
+          "body_characters_excluding_whitespace": 4834
         },
         {
           "chapter_id": "CH28",
@@ -2054,14 +2190,27 @@
           "manuscript_path": "research/batches/B19/followups/2026-11-23-history-human/chapters/CH28.md",
           "paragraph_map": "research/batches/B19/followups/2026-11-23-history-human/paragraph-map.json",
           "selected": true,
-          "paragraphs": 4,
-          "body_characters_excluding_whitespace": 1049
+          "paragraphs": 3,
+          "body_characters_excluding_whitespace": 733
+        },
+        {
+          "chapter_id": "CH28",
+          "origin": "2026-11-23-B16-recovery-trade",
+          "manuscript_path": "research/batches/B16/followups/2026-11-23-recovery-trade/chapters/CH28.md",
+          "paragraph_map": "research/batches/B16/followups/2026-11-23-recovery-trade/paragraph-map.json",
+          "paragraph_ids": [
+            "RT-CH28-P021",
+            "RT-CH28-P022"
+          ],
+          "selected": true,
+          "paragraphs": 2,
+          "body_characters_excluding_whitespace": 579
         }
       ],
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH28",
         "planned_title": "取引と制度を、記録から読む",
@@ -2104,12 +2253,12 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
-        "added_body_characters": 145
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
+        "added_body_characters": 0
       }
     },
     {
@@ -2142,7 +2291,7 @@
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH29",
         "planned_title": "生息地とカメレオンを守る",
@@ -2172,11 +2321,11 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
         "added_body_characters": 0
       }
     },
@@ -2185,8 +2334,8 @@
       "planned_title": "わかったこと、残った謎、広がる着想",
       "written": true,
       "state": "部分稿",
-      "paragraphs": 36,
-      "body_characters_excluding_whitespace": 7649,
+      "paragraphs": 38,
+      "body_characters_excluding_whitespace": 8175,
       "segments": [
         {
           "chapter_id": "CH30",
@@ -2214,12 +2363,25 @@
           "selected": true,
           "paragraphs": 7,
           "body_characters_excluding_whitespace": 1681
+        },
+        {
+          "chapter_id": "CH30",
+          "origin": "2026-11-23-B18-recovery-videos",
+          "manuscript_path": "research/batches/B18/followups/2026-11-23-recovery-videos/CH30-additions.md",
+          "paragraph_map": "research/batches/B18/followups/2026-11-23-recovery-videos/paragraph-map.json",
+          "paragraph_ids": [
+            "RCV-CH30-P001",
+            "RCV-CH30-P002"
+          ],
+          "selected": true,
+          "paragraphs": 2,
+          "body_characters_excluding_whitespace": 526
         }
       ],
       "whole_chapter_accepted": false,
       "complete_chapter_written": false,
       "question_record_count": 5,
-      "source_version_note": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の選択本文。提案版はproposalに記録。",
+      "source_version_note": "観測main 058b0a13fdf988e1eb883ae25b417b2adbf45293 の選択本文。",
       "proposal": {
         "chapter_id": "CH30",
         "planned_title": "わかったこと、残った謎、広がる着想",
@@ -2271,65 +2433,16 @@
         ],
         "whole_chapter_accepted": false,
         "complete_chapter_written": false,
-        "branch": "research/scientific-continuation-20261123",
+        "branch": "research/post46-primary-sources-20261123",
         "base": "main",
-        "pr_number": 45,
+        "pr_number": 47,
         "merged": false,
-        "review_evidence": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
-        "added_body_characters": 526
+        "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
+        "added_body_characters": 0
       }
     }
   ],
   "main_summary": {
-    "chapters_planned": 30,
-    "target_characters": 210000,
-    "body_characters": 205847,
-    "paragraphs": 985,
-    "chapters_written": 30,
-    "partially_written_chapters": [
-      "CH01",
-      "CH02",
-      "CH03",
-      "CH04",
-      "CH05",
-      "CH06",
-      "CH07",
-      "CH08",
-      "CH09",
-      "CH10",
-      "CH11",
-      "CH12",
-      "CH13",
-      "CH14",
-      "CH15",
-      "CH16",
-      "CH17",
-      "CH18",
-      "CH19",
-      "CH20",
-      "CH21",
-      "CH22",
-      "CH23",
-      "CH24",
-      "CH25",
-      "CH26",
-      "CH27",
-      "CH28",
-      "CH29",
-      "CH30"
-    ],
-    "unwritten_chapters": [],
-    "chapters_accepted": 0,
-    "complete_chapters_written": 0,
-    "remaining_to_180000": 0,
-    "remaining_to_210000": 4153,
-    "remaining_to_240000": 34153,
-    "state": "全30章が部分稿。質問の個別受入と章全体の受入を分ける。",
-    "original_sources_fully_verified": false,
-    "whole_book_rechecked": false,
-    "chapter_register": "docs/research/chapter-register.json"
-  },
-  "current_branch_summary": {
     "chapters_planned": 30,
     "target_characters": 210000,
     "body_characters": 208492,
@@ -2377,13 +2490,65 @@
     "original_sources_fully_verified": false,
     "whole_book_rechecked": false,
     "chapter_register": "docs/research/chapter-register.json",
-    "branch": "research/scientific-continuation-20261123",
+    "scientifically_accepted_questions": 2,
+    "whole_chapters_accepted": 0
+  },
+  "current_branch_summary": {
+    "chapters_planned": 30,
+    "target_characters": 210000,
+    "body_characters": 208995,
+    "paragraphs": 994,
+    "chapters_written": 30,
+    "partially_written_chapters": [
+      "CH01",
+      "CH02",
+      "CH03",
+      "CH04",
+      "CH05",
+      "CH06",
+      "CH07",
+      "CH08",
+      "CH09",
+      "CH10",
+      "CH11",
+      "CH12",
+      "CH13",
+      "CH14",
+      "CH15",
+      "CH16",
+      "CH17",
+      "CH18",
+      "CH19",
+      "CH20",
+      "CH21",
+      "CH22",
+      "CH23",
+      "CH24",
+      "CH25",
+      "CH26",
+      "CH27",
+      "CH28",
+      "CH29",
+      "CH30"
+    ],
+    "unwritten_chapters": [],
+    "chapters_accepted": 0,
+    "complete_chapters_written": 0,
+    "remaining_to_180000": 0,
+    "remaining_to_210000": 1005,
+    "remaining_to_240000": 31005,
+    "state": "全30章が部分稿。質問の個別受入と章全体の受入を分ける。",
+    "original_sources_fully_verified": false,
+    "whole_book_rechecked": false,
+    "chapter_register": "docs/research/chapter-register.json",
+    "branch": "research/post46-primary-sources-20261123",
     "base": "main",
-    "pr_number": 45,
+    "pr_number": 47,
     "merged": false,
     "scientifically_accepted_questions": 2,
     "current_reading_index": "docs/research/current-reading.md",
     "prior_integrated_manuscript": "research/batches/B19/followups/2026-11-23-integrated-book/chameleon-library-integrated.md",
-    "prior_integrated_manuscript_scope": "PR #44時点の通読版。今回改訂した章は現行章一覧を参照。"
+    "prior_integrated_manuscript_scope": "PR #44時点の通読版。今回改訂した章は現行章一覧を参照。",
+    "whole_chapters_accepted": 0
   }
 }

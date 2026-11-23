@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "batch": "B02",
+  "base_commit": "ee75b792849595dbe1e8cef13e555d11109b74d5",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-23",
+  "research_date_timezone": "Asia/Tokyo",
+  "version": "v0.3-revised",
+  "author": "/root",
+  "scope": "Kirindyの成体の頭胴長集計を、論文と同時公開の捕獲表から再点検。",
+  "new_sources": [],
+  "new_claims": [
+    {
+      "id": "C-B02-143",
+      "q_ids": [
+        "Q06-05"
+      ],
+      "sources": [
+        "S-B02-056",
+        "S-B02-074"
+      ],
+      "claim": "頭胴長が数値で記録された野外の成体Furcifer labordiは雄397行・雌526行。ID欄の異なる値だけを数えると雄327・雌373、列Aの年とIDを組にすると雄363・雌461、列Cの日付の年とIDを組にすると雄363・雌459、捕獲回が1の行は雄361・雌460。いずれも本文のn=344/500の組を再現しない。",
+      "exact_locations": [
+        "Dataset 1「Capure-mark-recapture study」A2:J1466。列A年、D種、E性、F ID、G捕獲回、H齢、I頭胴長",
+        "原論文印刷p.2 Results / Capture-mark-recapture study",
+        "列Aの年と列Cの日付の年が異なる成体雌は1104、1105行。対応する2014年の同ID成体行は218、219行。"
+      ],
+      "limitations": "数えた単位は行か異なるキー。個体の実数や著者の除外行は未確定。複数回の測定の扱いを推定して採用しない。 1104・1105行は列A=2015、列C=2014-06-02。どちらを正しい年とするかは決めていない。",
+      "status": "条件付き",
+      "date_checked": "2026-11-23",
+      "sample_size_or_trials": "野外の成体の頭胴長数値行は雄397・雌526。雄I883の非数値は除外。飼育シートは対象外。",
+      "record_path": "research/batches/B02/followups/2026-11-23-post45-primary-sources/records.json"
+    },
+    {
+      "id": "C-B02-144",
+      "q_ids": [
+        "Q06-05"
+      ],
+      "sources": [
+        "S-B02-056",
+        "S-B02-074"
+      ],
+      "claim": "Dataset 1のLM111は2014年1月9日と2015年3月11日の両方に捕獲回1で現れる。Methodsは標識法、成体区分、幼体の再捕獲による成長計算を説明する。成体の平均に用いた行選択・再捕獲処理は同節で確認できない。 雌LF394は列Aの年もIDも同じ447・452行で、ともに捕獲回1と記録される。",
+      "exact_locations": [
+        "Dataset 1 行580、1238、列A・C・F・G",
+        "原論文印刷p.4 Methods / Capture-mark-recapture",
+        "Dataset 1 行447、452。列A・C・F・G。"
+      ],
+      "limitations": "同じ番号の別年での初回記録から番号だけの名寄せに問題があると判断した。現場の標識台帳がないため両行の個体同一性は確定しない。 年×IDの件数も標識済み個体の実数には使用しない。",
+      "status": "条件付き",
+      "date_checked": "2026-11-23",
+      "record_path": "research/batches/B02/followups/2026-11-23-post45-primary-sources/records.json"
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B02-109",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q06-05"
+      ],
+      "query": [
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC5595997.1/41598_2017_11701_MOESM1_ESM.xlsx",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC5595997.1/PMC5595997.1.pdf"
+      ],
+      "search_service": "配布元の公開資料、ウェブ検索、取得できたファイルの照合",
+      "candidate_source_ids": [
+        "S-B02-056",
+        "S-B02-074"
+      ],
+      "result": "同じハッシュの公開表を再取得し、数値行、ID、年欄または日付欄の年とID、捕獲回1を照合した。二つの年の欄が一致しない行があり、全条件で論文の集計は再現できなかった。",
+      "next_direction": "著者の成体頭胴長集計に渡した成体行の一覧、年をまたぐ個体対応、除外規則と集計コードを確認。",
+      "all_hits_retained": false
+    }
+  ],
+  "new_unresolved": [],
+  "issue_updates": [
+    {
+      "issue_id": "U-B02-040",
+      "question_ids": [
+        "Q06-05"
+      ],
+      "source_ids": [
+        "S-B02-056",
+        "S-B02-074"
+      ],
+      "claim_ids": [
+        "C-B02-143",
+        "C-B02-144"
+      ],
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "progress": "公表数に対して五つの集計を点検。成体雌2行では年欄と日付欄の年が一致しない。",
+      "remaining": "雄344・雌500の数え方、集計対象の行と再捕獲処理は未確定。",
+      "next": "各年度の識別番号の対応と最終解析の行選択を著者の記録で照合。"
+    }
+  ],
+  "closed_issue_ids": [],
+  "additional_readings": [
+    {
+      "source_id": "S-B02-056",
+      "read_scope": "全文PDFを取得。印刷pp.2, 4の成体頭胴長と方法の該当節を読んだ。",
+      "retrieval": {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5595997.1/PMC5595997.1.pdf",
+        "bytes": 1126612,
+        "sha256": "731cba4fe46b66dacc239cc50f54dc11988368b44fc4fca40fad5073e5f5a121",
+        "scope": "原論文の誌面PDF"
+      }
+    },
+    {
+      "source_id": "S-B02-074",
+      "read_scope": "野外捕獲シートのみ。D=labordi、E=male/female、H=adult、Iが数値の行を抽出。",
+      "retrieval": {
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5595997.1/41598_2017_11701_MOESM1_ESM.xlsx",
+        "bytes": 73172,
+        "sha256": "f10e643c5aa298ee3740cbcabca32a73e28f3459fae7eb7ccb9073db5e1cb812",
+        "scope": "原論文の付属表"
+      }
+    }
+  ],
+  "scientific_acceptance_changes": [],
+  "third_party_originals_republished": false,
+  "depends_on_followups": [
+    "research/batches/B02/followups/2026-11-21/records.json",
+    "research/batches/B02/followups/2026-11-21-growth-comparison/records.json",
+    "research/batches/B02/followups/2026-11-22-growth-thesis/records.json",
+    "research/batches/B02/followups/2026-11-23-kirindy-dataset/records.json"
+  ],
+  "review_record": "docs/research/audits/2026-11-23/post45-primary-sources/reviews/review-cycles.json"
+}
