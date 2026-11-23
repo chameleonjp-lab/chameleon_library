@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "review_evidence": "docs/research/audits/2026-11-24/post47-primary-sources/review-cycles.json",
+  "paragraphs": [
+    {
+      "batch": "B10",
+      "chapter_id": "CH20",
+      "paragraph_id": "P47-CH20-P001",
+      "replaces_paragraph_id": "P45-CH20-P003",
+      "section": "Nadzikambiaの古い分布記録と測定値を読む",
+      "question_ids": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "claim_ids": [
+        "C-B10-139"
+      ],
+      "source_ids": [
+        "S-B10-047",
+        "S-B10-048",
+        "S-B10-049",
+        "S-B10-050"
+      ],
+      "text": "マブ山のNadzikambia baylissiでは、2010年の原記載が雄R18055を名前の基準とする。一緒に記載された雌R18056は、2009年6月2日採集の追加標本である。2019年の標本目録を転記した文章と、ポート・エリザベス博物館の公開一覧も、R18056を追加標本に置く。一方、その転記をデータとして扱うための欄と、博物館が別に公開したデータの二つの欄には、R18056を基準標本とする記載がある。二つの配布経路を確認できたが、食い違いが生じた経緯は、登録原票や標本ラベルを見なければわからない。",
+      "text_sha256": "5e466a4af95c0a632a02c226e49e748bcc5944a099f5c2897078c3425d15b8f4",
+      "body_characters_excluding_whitespace": 255,
+      "replaces_text_sha256": "31ca31905009838dde7859cc7c8c4be8f462dff3bbbfbec26eec6d817c5f20b6",
+      "source_locations": [
+        {
+          "claim_id": "C-B10-139",
+          "source_ids": [
+            "S-B10-047",
+            "S-B10-048",
+            "S-B10-049",
+            "S-B10-050"
+          ],
+          "exact_locations": [
+            "2010年原記載pp.167–168、Holotype・Paratypes、p.170 Table 3",
+            "Bayworld公開一覧 Nadzikambia baylissi 節の Holotype・Paratypes",
+            "2019年目録p.5相当のPlazi転記。Paratypes (3) と2234227398を指す構造化項目",
+            "PEM提供元のR18056（6392056645）typeStatus、identificationRemarks、sex、eventDate"
+          ],
+          "record_path": "research/batches/B10/followups/2026-11-24-post47-primary-sources/records.json"
+        }
+      ]
+    }
+  ]
+}

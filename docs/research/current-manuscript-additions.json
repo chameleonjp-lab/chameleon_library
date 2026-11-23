@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "edition_cutoff": "2026-11-20",
-  "base_main": "058b0a13fdf988e1eb883ae25b417b2adbf45293",
-  "note": "PR #46の初稿だけを取り込んだmainを起点とするDraft PR #47の採用本文。閲覧用の複製・固定稿・置換前の段落は字数へ加算しない。",
+  "base_main": "c6c42b4927e0f209596eed12940701341a772387",
+  "note": "PR #47マージ後の採用本文。閲覧用の複製、固定稿、置換前の段落は字数へ加算しない。",
   "segments": [
     {
       "chapter_id": "CH20",
@@ -543,6 +543,13 @@
       "manuscript_path": "research/batches/B10/followups/2026-11-23-post45-primary-sources/CH20-revision.md",
       "paragraph_map": "research/batches/B10/followups/2026-11-23-post45-primary-sources/paragraph-map.json",
       "selected": true
+    },
+    {
+      "chapter_id": "CH20",
+      "origin": "2026-11-24-post47-primary-sources-B10",
+      "manuscript_path": "research/batches/B10/followups/2026-11-24-post47-primary-sources/CH20-revision.md",
+      "paragraph_map": "research/batches/B10/followups/2026-11-24-post47-primary-sources/paragraph-map.json",
+      "selected": true
     }
   ],
   "replacements": [
@@ -820,6 +827,11 @@
       "old_paragraph_id": "EA-CH20-P008",
       "new_paragraph_id": "P45-CH20-P002",
       "reason": "博物館公開データとの番号・採集日・タイプ欄の照合を反映。"
+    },
+    {
+      "old_paragraph_id": "P45-CH20-P003",
+      "new_paragraph_id": "P47-CH20-P001",
+      "reason": "確認した公開原資料の範囲を反映。"
     }
   ],
   "editorial_inserts": [

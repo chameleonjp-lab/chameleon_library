@@ -1,6 +1,6 @@
 # 現行本文を章ごとに読む
 
-全30章、208,995字・994段落です。情報の締切は2026年11月20日です。章全体の受入は0章です。
+全30章、209,027字・994段落です。情報の締切は2026年11月20日です。章全体の受入は0章です。
 
 最新の本文を章ごとに読めます。閲覧用の複製は本文字数に加えません。
 
@@ -25,7 +25,7 @@
 | CH17 | [アフリカ大陸のカメレオン](../../research/batches/B19/followups/2026-11-23-integrated-book/chapters/CH17.md) | 6,403 | 23 |
 | CH18 | [インド洋の島々、地中海、中東、アジア、移入先](../../research/batches/B19/followups/2026-11-23-integrated-book/chapters/CH18.md) | 6,595 | 25 |
 | CH19 | [大きさと暮らし方から比べる](../../research/batches/B19/followups/2026-11-23-integrated-book/chapters/CH19.md) | 6,221 | 24 |
-| CH20 | [代表種を詳しく読む](../../research/batches/B19/followups/2026-11-23-post45-primary-sources-book/chapters/CH20.md) | 25,890 | 129 |
+| CH20 | [代表種を詳しく読む](../../research/batches/B19/followups/2026-11-24-post47-primary-sources-book/chapters/CH20.md) | 25,922 | 129 |
 | CH21 | [古代の観察と、名前の由来](../../research/batches/B19/followups/2026-11-23-integrated-book/chapters/CH21.md) | 4,679 | 23 |
 | CH22 | [中世・近世の図像、象徴、解剖](../../research/batches/B19/followups/2026-11-23-post45-primary-sources-book/chapters/CH22.md) | 5,119 | 24 |
 | CH23 | [地域ごとの物語、信仰、暮らし](../../research/batches/B19/followups/2026-11-23-scientific-continuation-book/chapters/CH23.md) | 5,351 | 28 |
