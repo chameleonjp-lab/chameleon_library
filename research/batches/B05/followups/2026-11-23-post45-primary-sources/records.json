@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "batch": "B05",
+  "base_commit": "ee75b792849595dbe1e8cef13e555d11109b74d5",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-23",
+  "research_date_timezone": "Asia/Tokyo",
+  "version": "v0.3-revised",
+  "author": "/root",
+  "scope": "Zengらの原論文の公開抜粋からコードとデータの配布範囲を確認。",
+  "new_sources": [],
+  "new_claims": [],
+  "new_searches": [
+    {
+      "id": "L-B05-060",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q10-02",
+        "Q10-05"
+      ],
+      "query": [
+        "https://www.sciencedirect.com/science/article/pii/S0960982225010309",
+        "https://yuzeng.org/publications/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1691657/",
+        "https://research.wur.nl/en/publications/evidence-for-an-elastic-projection-mechanism-in-the-chameleon-ton/",
+        "https://www.sciencedirect.com/science/article/abs/pii/S0960982225010309",
+        "https://pmc.ncbi.nlm.nih.gov/articles/instance/1691657/bin/15209111s01.pdf",
+        "https://web.archive.org/web/20220120095341/https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1691657/bin/15209111s01.pdf"
+      ],
+      "search_service": "配布元の公開資料、ウェブ検索、取得できたファイルの照合",
+      "candidate_source_ids": [
+        "S-B05-010",
+        "S-B05-022"
+      ],
+      "result": "出版社のSection snippetsでData and code availabilityを確認。詳細本文の直接取得は403、著者の公開一覧には別のコード配布先を確認できなかった。2004年原論文の付録A告知を確認したが付録の実体は未取得。 PMCのファイル名15209111s01.pdfと公開アーカイブの保存日時を照合。再生先は503でPDF本体は未取得。",
+      "next_direction": "Zengの責任著者に研究コード・実行条件・全試行との対応を照会するには事前同意が必要。2004年のRoyal Society電子付録Aは出版社の公開アーカイブを継続探索。",
+      "all_hits_retained": false
+    }
+  ],
+  "new_unresolved": [],
+  "issue_updates": [
+    {
+      "issue_id": "U-B05-001",
+      "question_ids": [
+        "Q10-02",
+        "Q10-05"
+      ],
+      "source_ids": [
+        "S-B05-010",
+        "S-B05-022"
+      ],
+      "claim_ids": [
+        "C-B05-073"
+      ],
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "progress": "PR #45以前のコード配布条件を再照合し、本文と既存主張を結び付ける。",
+      "remaining": "実行条件とコード、全撮影・除外、2004年電子付録A、模型条件を生体に当てはめる検証。",
+      "next": "論文に示された責任著者とRoyal Societyの保管先。外部照会は事前同意後。"
+    }
+  ],
+  "closed_issue_ids": [],
+  "additional_readings": [
+    {
+      "source_id": "S-B05-010",
+      "publication_date": "2025-09-08（巻号刊行日）",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0960982225010309",
+      "read_scope": "出版社のSection snippetsでData and code availabilityとLead contactを確認した。詳細方法本文の全節は未取得。",
+      "date_checked": "2026-11-23"
+    }
+  ],
+  "scientific_acceptance_changes": [],
+  "third_party_originals_republished": false,
+  "depends_on_followups": [
+    "research/batches/B05/followups/2026-11-21-primary-recheck/records.json",
+    "research/batches/B05/followups/2026-11-22-main-recovery/records.json",
+    "research/batches/B05/followups/2026-11-23-mechanisms-evolution/records.json",
+    "research/batches/B05/followups/2026-11-23-scientific-continuation/records.json"
+  ],
+  "review_record": "docs/research/audits/2026-11-23/post45-primary-sources/reviews/review-cycles.json"
+}

@@ -1,0 +1,440 @@
+{
+  "version": "v0.2-revised",
+  "date_checked_jst": "2026-11-23",
+  "base_commit": "ee75b792849595dbe1e8cef13e555d11109b74d5",
+  "data": {
+    "body": {
+      "CH06": {
+        "batch": "B02",
+        "chapter_id": "CH06",
+        "paragraph_id": "P45-CH06-P001",
+        "replaces_paragraph_id": "KIR-CH06-P001",
+        "section": "長さ、成長、年齢を測り分ける",
+        "question_ids": [
+          "Q06-05"
+        ],
+        "claim_ids": [
+          "C-B02-141",
+          "C-B02-142",
+          "C-B02-143",
+          "C-B02-144"
+        ],
+        "source_ids": [
+          "S-B02-056",
+          "S-B02-074"
+        ],
+        "text": "2017年のキリンディの研究で、成体ラボードカメレオンの捕獲表には雄398行、雌526行がある。雄の1行は頭胴長が数値で記されず、測定値のある行は雄397、雌526だった。同じ番号で日付や捕獲回が違う記録があり、LM111は2014年と2015年の両方に捕獲回1と記される。番号の種類を数えると雄327、雌373、年欄と番号を組にすると雄363、雌461になる。雌2行は年欄と日付欄の年が食い違い、日付を使うと雌は459になる。捕獲回が1の行は雄361、雌460だった。どの集計でも、論文の成体の平均値に添えられた雄344、雌500は再現できない。平均に使った行と、再捕獲や年をまたぐ個体の扱いは分からない。"
+      },
+      "CH22": {
+        "batch": "B11",
+        "chapter_id": "CH22",
+        "paragraph_id": "P45-CH22-P001",
+        "replaces_paragraph_id": "SC-CH22-P001",
+        "section": "ベロンの本で、虫を捕らえる",
+        "question_ids": [
+          "Q22-03",
+          "Q22-04"
+        ],
+        "claim_ids": [
+          "C-B11-051",
+          "C-B11-053",
+          "C-B11-054"
+        ],
+        "source_ids": [
+          "S-B11-023",
+          "S-B11-026",
+          "S-B11-028",
+          "S-B11-029"
+        ],
+        "text": "ベロンの『観察記』第2巻第34章は、1553年のパリのコロゼ本では、舌で虫を捕らえる話で終わる。1554年パリ刊の確認できた個体本では、舌・胃・腸を備えた動物が食べずに生きると考えるのは不合理だ、という趣旨の文がその後に続き、すぐ次の章に移る。1555年アントウェルペンのステールシウス本と1588年パリのマルネフとカヴェラ未亡人の刊本にも、同じ趣旨の文がある。この文が1554年には載っていたと確かめられた。最初に載った刊本や、刊本から刊本へどう伝わったかは分からない。1555年のパリ刊の該当頁と、同年の表示がある電子抜粋の底本は未確認である。"
+      },
+      "CH10": {
+        "batch": "B05",
+        "chapter_id": "CH10",
+        "paragraph_id": "P45-CH10-P001",
+        "replaces_paragraph_id": "ACT-CH10-P001",
+        "section": "舌の発射を説明する計算",
+        "question_ids": [
+          "Q10-02",
+          "Q10-05"
+        ],
+        "claim_ids": [
+          "C-B05-074",
+          "C-B05-075",
+          "C-B05-076"
+        ],
+        "source_ids": [
+          "S-B05-010",
+          "S-B05-022"
+        ],
+        "text": "舌が前へ出るとき、周りから押す力がどう前向きの力に変わるのか。Zengらは2025年に、骨の形を写した棒のモデルで計算した。棒は先が丸く、先端に向かってわずかに細くなる。単位面積あたりにかかる力を応力という。研究では、側面を中心に向けて締める応力と、丸い先端の表面を垂直に押す応力の大きさが等しいと仮定した。この計算では、先端部でより大きな前向きの力が生まれる。細くなる側面でも、弱い前向きの力が長い距離にわたって働く。付属の表にはカメレオン9属の集計がある。種ごとの最高速度を平均した列と、最大値と名の付いた列が別にある。表だけでは、それぞれの集計に入った個体や試行の数、失敗の数までは分からない。原論文の公開抜粋によると、データの配布先は三つの補足表で、コードは責任著者に請求できると案内している。詳しい方法の全節、実行に使ったコード、2004年研究の電子付録は未確認である。両研究の条件をそろえた比較と、生きた個体での力の内訳の確認は残る。"
+      }
+    },
+    "batch_records": {
+      "B02": {
+        "schema_version": 1,
+        "batch": "B02",
+        "base_commit": "ee75b792849595dbe1e8cef13e555d11109b74d5",
+        "edition_cutoff": "2026-11-20",
+        "research_date": "2026-11-23",
+        "research_date_timezone": "Asia/Tokyo",
+        "version": "v0.2-revised",
+        "author": "/root",
+        "scope": "Kirindyの成体の頭胴長集計を、論文と同時公開の捕獲表から再点検。",
+        "new_sources": [],
+        "new_claims": [
+          {
+            "id": "C-B02-143",
+            "q_ids": [
+              "Q06-05"
+            ],
+            "sources": [
+              "S-B02-056",
+              "S-B02-074"
+            ],
+            "claim": "頭胴長が数値で記録された野外の成体Furcifer labordiは雄397行・雌526行。ID欄の異なる値だけを数えると雄327・雌373、列Aの年とIDを組にすると雄363・雌461、列Cの日付の年とIDを組にすると雄363・雌459、捕獲回が1の行は雄361・雌460。いずれも本文のn=344/500の組を再現しない。",
+            "exact_locations": [
+              "Dataset 1「Capure-mark-recapture study」A2:J1466。列A年、D種、E性、F ID、G捕獲回、H齢、I頭胴長",
+              "原論文印刷p.2 Results / Capture-mark-recapture study",
+              "列Aの年と列Cの日付の年が異なる成体雌は1104、1105行。対応する2014年の同ID成体行は218、219行。"
+            ],
+            "limitations": "数えた単位は行か異なるキー。個体の実数や著者の除外行は未確定。複数回の測定の扱いを推定して採用しない。 1104・1105行は列A=2015、列C=2014-06-02。どちらを正しい年とするかは決めていない。",
+            "status": "条件付き",
+            "date_checked": "2026-11-23",
+            "sample_size_or_trials": "野外の成体の頭胴長数値行は雄397・雌526。雄I883の非数値は除外。飼育シートは対象外。"
+          },
+          {
+            "id": "C-B02-144",
+            "q_ids": [
+              "Q06-05"
+            ],
+            "sources": [
+              "S-B02-056",
+              "S-B02-074"
+            ],
+            "claim": "Dataset 1のLM111は2014年1月9日と2015年3月11日の両方に捕獲回1で現れる。Methodsは標識法、成体区分、幼体の再捕獲による成長計算を説明する。成体の平均に用いた行選択・再捕獲処理は同節で確認できない。 雌LF394は列Aの年もIDも同じ447・452行で、ともに捕獲回1と記録される。",
+            "exact_locations": [
+              "Dataset 1 行580、1238、列A・C・F・G",
+              "原論文印刷p.4 Methods / Capture-mark-recapture",
+              "Dataset 1 行447、452。列A・C・F・G。"
+            ],
+            "limitations": "同じ番号の別年での初回記録から番号だけの名寄せに問題があると判断した。現場の標識台帳がないため両行の個体同一性は確定しない。 年×IDの件数も標識済み個体の実数には使用しない。",
+            "status": "条件付き",
+            "date_checked": "2026-11-23"
+          }
+        ],
+        "new_searches": [
+          {
+            "id": "L-B02-109",
+            "date": "2026-11-23",
+            "q_ids": [
+              "Q06-05"
+            ],
+            "query": [
+              "https://pmc-oa-opendata.s3.amazonaws.com/PMC5595997.1/41598_2017_11701_MOESM1_ESM.xlsx",
+              "https://pmc-oa-opendata.s3.amazonaws.com/PMC5595997.1/PMC5595997.1.pdf"
+            ],
+            "search_service": "配布元の公開資料、ウェブ検索、取得できたファイルの照合",
+            "candidate_source_ids": [
+              "S-B02-056",
+              "S-B02-074"
+            ],
+            "result": "同じハッシュの公開表を再取得し、数値行、ID、年欄または日付欄の年とID、捕獲回1を照合した。二つの年の欄が一致しない行があり、全条件で論文の集計は再現できなかった。",
+            "next_direction": "著者の成体頭胴長集計に渡した成体行の一覧、年をまたぐ個体対応、除外規則と集計コードを確認。",
+            "all_hits_retained": false
+          }
+        ],
+        "new_unresolved": [],
+        "issue_updates": [
+          {
+            "issue_id": "U-B02-040",
+            "question_ids": [
+              "Q06-05"
+            ],
+            "source_ids": [
+              "S-B02-056",
+              "S-B02-074"
+            ],
+            "claim_ids": [
+              "C-B02-143",
+              "C-B02-144"
+            ],
+            "status_after": "部分前進・継続",
+            "closed": false,
+            "progress": "公表数に対して五つの集計を点検。成体雌2行では年欄と日付欄の年が一致しない。",
+            "remaining": "雄344・雌500の数え方、集計対象の行と再捕獲処理は未確定。",
+            "next": "各年度の識別番号の対応と最終解析の行選択を著者の記録で照合。"
+          }
+        ],
+        "closed_issue_ids": [],
+        "additional_readings": [
+          {
+            "source_id": "S-B02-056",
+            "read_scope": "全文PDFを取得。印刷pp.2, 4の成体頭胴長と方法の該当節を読んだ。",
+            "retrieval": {
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5595997.1/PMC5595997.1.pdf",
+              "bytes": 1126612,
+              "sha256": "731cba4fe46b66dacc239cc50f54dc11988368b44fc4fca40fad5073e5f5a121",
+              "scope": "原論文の誌面PDF"
+            }
+          },
+          {
+            "source_id": "S-B02-074",
+            "read_scope": "野外捕獲シートのみ。D=labordi、E=male/female、H=adult、Iが数値の行を抽出。",
+            "retrieval": {
+              "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5595997.1/41598_2017_11701_MOESM1_ESM.xlsx",
+              "bytes": 73172,
+              "sha256": "f10e643c5aa298ee3740cbcabca32a73e28f3459fae7eb7ccb9073db5e1cb812",
+              "scope": "原論文の付属表"
+            }
+          }
+        ],
+        "scientific_acceptance_changes": [],
+        "third_party_originals_republished": false
+      },
+      "B11": {
+        "schema_version": 1,
+        "batch": "B11",
+        "base_commit": "ee75b792849595dbe1e8cef13e555d11109b74d5",
+        "edition_cutoff": "2026-11-20",
+        "research_date": "2026-11-23",
+        "research_date_timezone": "Asia/Tokyo",
+        "version": "v0.2-revised",
+        "author": "/root",
+        "scope": "1554年パリ刊の第2巻第34章と刊記を現物画像で照合。",
+        "new_sources": [
+          {
+            "id": "S-B11-029",
+            "title": "Les obseruations de plusieurs singularitez et choses memorables",
+            "authors": [
+              "Pierre Belon"
+            ],
+            "year": 1554,
+            "publication_date": "1554",
+            "edition": "Paris, Benoist Preuost for Gilles Corrozet and Guillaume Cauellat. Smithsonian Libraries 39088003019908.",
+            "doi": "10.5962/bhl.title.127374",
+            "url": "https://archive.org/details/obseruationsdep00belo",
+            "urls": [
+              "https://archive.org/details/obseruationsdep00belo",
+              "https://archive.org/metadata/obseruationsdep00belo"
+            ],
+            "source_type": "原刊本のデジタル画像",
+            "read_scope": "第2巻第34章を通読。直前頁の第2巻の柱、第35章冒頭の見出し、巻末の刊記と直後の特許頁を目視。標題紙はこの個体本で欠けている。",
+            "locations_read": [
+              "f.103v（閲覧n233）の第2巻の柱",
+              "f.104r–v（閲覧n234–235）の第34〜35章の境界",
+              "f.211v（閲覧n445）の刊記",
+              "その直後のn446の王の特許頁と旧印刷完了日"
+            ],
+            "date_checked": "2026-11-23",
+            "edition_cutoff": "2026-11-20",
+            "retrieval_records": [
+              {
+                "url": "https://archive.org/download/obseruationsdep00belo/page/n234",
+                "bytes": 1417721,
+                "sha256": "5f58eab9f642b735844f609d5a7e779e98282321fdf8eabb6c03cbee4e0544ae",
+                "scope": "印刷f.104r。下部の第34章見出し"
+              },
+              {
+                "url": "https://archive.org/download/obseruationsdep00belo/page/n235",
+                "bytes": 1317440,
+                "sha256": "d07d7b5b0ef07b8e39146cd394c4194849af1e749273351cad3ea5cf2862c96c",
+                "scope": "f.104v。第34章本文・反論文・第35章見出し"
+              },
+              {
+                "url": "https://iiif.archive.org/image/iiif/3/obseruationsdep00belo%2Fobseruationsdep00belo_jp2.zip%2Fobseruationsdep00belo_jp2%2Fobseruationsdep00belo_0446.jp2/full/1400,/0/default.jpg",
+                "bytes": 620889,
+                "sha256": "cad986ea1262381a2bc61981827bdfb165b26702ae24e0536f2f6aa5b4104c89",
+                "scope": "閲覧画像n445、印刷f.211vの刊記"
+              },
+              {
+                "url": "https://iiif.archive.org/image/iiif/3/obseruationsdep00belo%2Fobseruationsdep00belo_jp2.zip%2Fobseruationsdep00belo_jp2%2Fobseruationsdep00belo_0234.jp2/full/1400,/0/default.jpg",
+                "bytes": 549445,
+                "sha256": "69a5f3733c70de48714f72d38bbdff6d28dba2b2e1bbd877eb5621b8cb3558bd",
+                "scope": "f.103vの第2巻の柱"
+              },
+              {
+                "url": "https://archive.org/download/obseruationsdep00belo/page/n446",
+                "bytes": 1578871,
+                "sha256": "53aca0391ebb25e132d4897d734c9b375079285d9c4812584e715b66ee8a99fe",
+                "scope": "n446の王の特許と1553年印刷完了日の記載"
+              }
+            ],
+            "limitations": "全巻通読なし。f.104vの柱はPremier livreと組まれている。直前のf.103vの柱はSecond livreで、章の並びも第2巻に対応。n446の特許頁末の1553年印刷完了日と、この本のn445の刊記1554年を区別する。同じ記述を独立した観察として数えない。"
+          }
+        ],
+        "new_claims": [
+          {
+            "id": "C-B11-054",
+            "q_ids": [
+              "Q22-03",
+              "Q22-04"
+            ],
+            "sources": [
+              "S-B11-023",
+              "S-B11-026",
+              "S-B11-028",
+              "S-B11-029"
+            ],
+            "claim": "1554年パリ刊の第2巻第34章末尾に、舌・胃・腸を挙げて摂食不要説に反論する文があり、直後に第35章が始まる。原刊確認済みの1555年アントウェルペン刊と1588年パリ刊にも同趣旨の一文がある。",
+            "exact_locations": [
+              "1554年f.104r–v、刊記f.211v",
+              "1553年S-B11-023 f.106v",
+              "1555年Anvers S-B11-026 p.186末",
+              "1588年S-B11-028 pp.232–233"
+            ],
+            "limitations": "確認した4個体本での比較。1555年パリ刊の当該画像、初出が1554年かどうか、Browneの参照版、電子抜粋の底本は未確定。直接の系譜や観察の増加を導かない。",
+            "status": "条件付き",
+            "date_checked": "2026-11-23"
+          }
+        ],
+        "new_searches": [
+          {
+            "id": "L-B11-039",
+            "date": "2026-11-23",
+            "q_ids": [
+              "Q22-03",
+              "Q22-04"
+            ],
+            "query": [
+              "https://archive.org/details/obseruationsdep00belo",
+              "https://batyr.univ-tours.fr/fr/ouvrage/728/",
+              "https://bibale.irht.cnrs.fr/numelyo.php/93857",
+              "https://books.google.com/books?id=T6chccJmAwYC",
+              "https://catalogue.bnf.fr/ark:/12148/cb458158601"
+            ],
+            "search_service": "配布元の公開資料、ウェブ検索、取得できたファイルの照合",
+            "candidate_source_ids": [
+              "S-B11-023",
+              "S-B11-026",
+              "S-B11-028",
+              "S-B11-029"
+            ],
+            "result": "Smithsonian所蔵の1554個体本の章と刊記を確認。GallicaのArsenal個体本は取得できず、1555年パリ刊はLyonの書誌記述とGoogle Booksの書誌表示の範囲。1555年パリ刊の章末画像は未取得。 BnF書誌番号cb458158601も照合候補に加えた。",
+            "next_direction": "Lyon市立図書館 Rés 147413 などの1555年パリ刊で刊記と第34章末尾を照合。",
+            "all_hits_retained": false
+          }
+        ],
+        "new_unresolved": [],
+        "issue_updates": [
+          {
+            "issue_id": "U-B11-021",
+            "question_ids": [
+              "Q22-03",
+              "Q22-04"
+            ],
+            "source_ids": [
+              "S-B11-023",
+              "S-B11-026",
+              "S-B11-028",
+              "S-B11-029"
+            ],
+            "claim_ids": [
+              "C-B11-054"
+            ],
+            "status_after": "部分前進・継続",
+            "closed": false,
+            "progress": "反論文を1554年パリ刊の第34章末尾まで遡って確認。",
+            "remaining": "1555年パリ刊の第34章、文の初出、電子抜粋の底本、Browneの参照版と引用経路。",
+            "next": "1555年パリ刊の刊記と第2巻第34章の画像、Browneの出典指定を照合。"
+          }
+        ],
+        "closed_issue_ids": [],
+        "additional_readings": [],
+        "scientific_acceptance_changes": [],
+        "third_party_originals_republished": false
+      },
+      "B05": {
+        "schema_version": 1,
+        "batch": "B05",
+        "base_commit": "ee75b792849595dbe1e8cef13e555d11109b74d5",
+        "edition_cutoff": "2026-11-20",
+        "research_date": "2026-11-23",
+        "research_date_timezone": "Asia/Tokyo",
+        "version": "v0.2-revised",
+        "author": "/root",
+        "scope": "Zengらの原論文の公開抜粋からコードとデータの配布範囲を確認。",
+        "new_sources": [],
+        "new_claims": [
+          {
+            "id": "C-B05-076",
+            "q_ids": [
+              "Q10-02",
+              "Q10-05"
+            ],
+            "sources": [
+              "S-B05-010",
+              "S-B05-022"
+            ],
+            "claim": "Zengらの出版社ページのData and code availabilityは研究で生成したデータをData S1–S3に案内し、研究を支えるコードは責任著者に請求できると記す。",
+            "exact_locations": [
+              "Current Biology 35:4229–4240.e5、Resource availability / Data and code availabilityの出版社公開抜粋"
+            ],
+            "limitations": "実行コード・環境設定・全生体試行の原記録・詳細方法の全節は未取得。補足表と別の生体実測として加算しない。",
+            "status": "条件付き",
+            "date_checked": "2026-11-23"
+          }
+        ],
+        "new_searches": [
+          {
+            "id": "L-B05-060",
+            "date": "2026-11-23",
+            "q_ids": [
+              "Q10-02",
+              "Q10-05"
+            ],
+            "query": [
+              "https://www.sciencedirect.com/science/article/pii/S0960982225010309",
+              "https://yuzeng.org/publications/",
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC1691657/",
+              "https://research.wur.nl/en/publications/evidence-for-an-elastic-projection-mechanism-in-the-chameleon-ton/",
+              "https://www.sciencedirect.com/science/article/abs/pii/S0960982225010309"
+            ],
+            "search_service": "配布元の公開資料、ウェブ検索、取得できたファイルの照合",
+            "candidate_source_ids": [
+              "S-B05-010",
+              "S-B05-022"
+            ],
+            "result": "出版社のSection snippetsでData and code availabilityを確認。詳細本文の直接取得は403、著者の公開一覧には別のコード配布先を確認できなかった。2004年原論文の付録A告知を確認したが付録の実体は未取得。",
+            "next_direction": "Zengの責任著者に研究コード・実行条件・全試行との対応を照会するには事前同意が必要。2004年のRoyal Society電子付録Aは出版社の公開アーカイブを継続探索。",
+            "all_hits_retained": false
+          }
+        ],
+        "new_unresolved": [],
+        "issue_updates": [
+          {
+            "issue_id": "U-B05-001",
+            "question_ids": [
+              "Q10-02",
+              "Q10-05"
+            ],
+            "source_ids": [
+              "S-B05-010",
+              "S-B05-022"
+            ],
+            "claim_ids": [
+              "C-B05-076"
+            ],
+            "status_after": "部分前進・継続",
+            "closed": false,
+            "progress": "Zeng2025の元論文にコードの請求先とデータの配布区分が明記される。",
+            "remaining": "実行条件とコード、全撮影・除外、2004年電子付録A、模型条件を生体に当てはめる検証。",
+            "next": "論文に示された責任著者とRoyal Societyの保管先。外部照会は事前同意後。"
+          }
+        ],
+        "closed_issue_ids": [],
+        "additional_readings": [
+          {
+            "source_id": "S-B05-010",
+            "publication_date": "2025-09-08（巻号刊行日）",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S0960982225010309",
+            "read_scope": "出版社のSection snippetsでData and code availabilityとLead contactを確認した。詳細方法本文の全節は未取得。",
+            "date_checked": "2026-11-23"
+          }
+        ],
+        "scientific_acceptance_changes": [],
+        "third_party_originals_republished": false
+      }
+    }
+  }
+}

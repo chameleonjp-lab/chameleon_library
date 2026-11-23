@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "edition_cutoff": "2026-11-20",
-  "base_main": "597a364dea4fc98d5d1d74b01aa897e7ab12919d",
-  "note": "PR #44をマージしたmainを起点に、原資料または現行候補の再確認を済ませた段落をDraft PR #45へ採用する。既存の本文・固定稿・番号を残し、章別閲覧用の複製は本文字数に加算しない。",
+  "base_main": "058b0a13fdf988e1eb883ae25b417b2adbf45293",
+  "note": "PR #46の初稿だけを取り込んだmainを起点とするDraft PR #47の採用本文。閲覧用の複製・固定稿・置換前の段落は字数へ加算しない。",
   "segments": [
     {
       "chapter_id": "CH20",
@@ -515,6 +515,34 @@
         "RCV-CH30-P002"
       ],
       "selected": true
+    },
+    {
+      "chapter_id": "CH06",
+      "origin": "post45-primary-sources-b02",
+      "manuscript_path": "research/batches/B02/followups/2026-11-23-post45-primary-sources/CH06-revision.md",
+      "paragraph_map": "research/batches/B02/followups/2026-11-23-post45-primary-sources/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH22",
+      "origin": "post45-primary-sources-b11",
+      "manuscript_path": "research/batches/B11/followups/2026-11-23-post45-primary-sources/CH22-revision.md",
+      "paragraph_map": "research/batches/B11/followups/2026-11-23-post45-primary-sources/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH10",
+      "origin": "post45-primary-sources-b05",
+      "manuscript_path": "research/batches/B05/followups/2026-11-23-post45-primary-sources/CH10-revision.md",
+      "paragraph_map": "research/batches/B05/followups/2026-11-23-post45-primary-sources/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH20",
+      "origin": "post45-primary-sources-b10",
+      "manuscript_path": "research/batches/B10/followups/2026-11-23-post45-primary-sources/CH20-revision.md",
+      "paragraph_map": "research/batches/B10/followups/2026-11-23-post45-primary-sources/paragraph-map.json",
+      "selected": true
     }
   ],
   "replacements": [
@@ -767,6 +795,31 @@
       "old_paragraph_id": "HH-CH28-P022",
       "new_paragraph_id": "RT-CH28-P022",
       "reason": "公式手引きと対象版決議の条件を精密化。"
+    },
+    {
+      "old_paragraph_id": "KIR-CH06-P001",
+      "new_paragraph_id": "P45-CH06-P001",
+      "reason": "捕獲表を五つの条件で再集計し、年欄と日付欄の不一致を本文へ反映。"
+    },
+    {
+      "old_paragraph_id": "SC-CH22-P001",
+      "new_paragraph_id": "P45-CH22-P001",
+      "reason": "1554年パリ刊の該当頁と刊記を画像で照合。"
+    },
+    {
+      "old_paragraph_id": "ACT-CH10-P001",
+      "new_paragraph_id": "P45-CH10-P001",
+      "reason": "原論文につながる出版社の配布案内と2004年付録の確認範囲を明示。"
+    },
+    {
+      "old_paragraph_id": "EA-CH20-P010",
+      "new_paragraph_id": "P45-CH20-P001",
+      "reason": "博物館公開データとの番号・採集日・タイプ欄の照合を反映。"
+    },
+    {
+      "old_paragraph_id": "EA-CH20-P008",
+      "new_paragraph_id": "P45-CH20-P002",
+      "reason": "博物館公開データとの番号・採集日・タイプ欄の照合を反映。"
     }
   ],
   "editorial_inserts": [

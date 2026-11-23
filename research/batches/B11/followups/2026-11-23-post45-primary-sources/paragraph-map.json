@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "review_evidence": "docs/research/audits/2026-11-23/post45-primary-sources/reviews/review-cycles.json",
+  "paragraphs": [
+    {
+      "batch": "B11",
+      "chapter_id": "CH22",
+      "paragraph_id": "P45-CH22-P001",
+      "replaces_paragraph_id": "SC-CH22-P001",
+      "section": "ベロンの本で、虫を捕らえる",
+      "question_ids": [
+        "Q22-03",
+        "Q22-04"
+      ],
+      "claim_ids": [
+        "C-B11-051",
+        "C-B11-053",
+        "C-B11-054"
+      ],
+      "source_ids": [
+        "S-B11-023",
+        "S-B11-026",
+        "S-B11-028",
+        "S-B11-027"
+      ],
+      "text": "ベロンの『観察記』第2巻第34章は、1553年のパリのコロゼ本では、舌で虫を捕らえる話で終わる。1554年パリ刊の確認できた個体本では、舌・胃・腸を備えた動物が食べずに生きると考えるのは不合理だ、という趣旨の文がその後に続き、すぐ次の章に移る。1555年アントウェルペンのステールシウス本と1588年パリのマルネフとカヴェラ未亡人の刊本にも、同じ趣旨の文がある。この文が1554年には載っていたと確かめられた。最初に載った刊本や、刊本から刊本へどう伝わったかは分からない。1555年のパリ刊の該当頁と、同年の表示がある電子抜粋の底本は未確認である。",
+      "text_sha256": "79032daf5211ee8ec84b3a02f2a0148f68f4fd0f33f7def60bbc0251f79e2c85",
+      "body_characters_excluding_whitespace": 274,
+      "replaces_text_sha256": "e18c02048d2db80d5094b961db478bd9d6dd6e42470d8b166cf17a505a0b2704",
+      "source_locations": [
+        {
+          "claim_id": "C-B11-051",
+          "record_path": "research/batches/B11/followups/2026-11-23-history-human/records.json",
+          "exact_locations": [
+            "既存の主張の該当箇所を引き継ぐ。"
+          ]
+        },
+        {
+          "claim_id": "C-B11-053",
+          "record_path": "research/batches/B11/followups/2026-11-23-scientific-continuation/records.json",
+          "exact_locations": [
+            "既存の主張の該当箇所を引き継ぐ。"
+          ]
+        },
+        {
+          "claim_id": "C-B11-054",
+          "source_ids": [
+            "S-B11-023",
+            "S-B11-026",
+            "S-B11-028",
+            "S-B11-027"
+          ],
+          "exact_locations": [
+            "1554年f.104r–v、刊記f.211v",
+            "1553年S-B11-023 f.106v",
+            "1555年Anvers S-B11-026 p.186末",
+            "1588年S-B11-028 pp.232–233"
+          ],
+          "record_path": "research/batches/B11/followups/2026-11-23-post45-primary-sources/records.json"
+        }
+      ]
+    }
+  ]
+}

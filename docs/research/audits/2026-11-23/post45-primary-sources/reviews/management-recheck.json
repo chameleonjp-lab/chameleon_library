@@ -1,0 +1,34 @@
+{
+  "date_jst": "2026-11-23",
+  "reviewer": "/root/review_capture",
+  "scope": "管理案内、正本再集計、段落配置と開始点の第三者照合",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "31a6ff1d689adfa45dff0023a10cd7e05ff38ffb2e0fb4bdef0123ed748fcff4"
+    },
+    {
+      "path": "docs/research/README.md",
+      "sha256": "bfdcccadfd341c49ef2f9312ba1efe67ad1e6008619101db356751bb9cff6d4b"
+    }
+  ],
+  "reading_index_sha256": "2becf02f25e7892f84d811819167deb0a7620fd559ad2109520ae188a9a9d3e3",
+  "findings": [
+    {
+      "id": "RG-01",
+      "issue": "章台帳の残り字数に前版の値が残っていた。",
+      "decision": "採用。開始点1508/31508、改訂後1005/31005に訂正。"
+    },
+    {
+      "id": "RG-02",
+      "issue": "研究の入口に最新版の字数・段落数の表示がなかった。",
+      "decision": "採用し、208995字・994段落を明記。"
+    },
+    {
+      "id": "RG-03",
+      "issue": "作業中に初稿のPR #46がmainへ入り、再開点が動いた。",
+      "decision": "最新mainの初稿と引き継ぎを保持し、改訂分を次のDraftに移す。"
+    }
+  ],
+  "result": "別担当が章一覧の30章、208995字・994段落、受入2/150・0/30、章台帳の残り字数、提出先を再照合。案内の提出番号はDraft作成時にも確認する。"
+}

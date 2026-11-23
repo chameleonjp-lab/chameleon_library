@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "batch": "B11",
+  "base_commit": "ee75b792849595dbe1e8cef13e555d11109b74d5",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-23",
+  "research_date_timezone": "Asia/Tokyo",
+  "version": "v0.3-revised",
+  "author": "/root",
+  "scope": "1554年パリ刊の第2巻第34章と刊記を現物画像で照合。",
+  "new_sources": [],
+  "new_claims": [
+    {
+      "id": "C-B11-054",
+      "q_ids": [
+        "Q22-03",
+        "Q22-04"
+      ],
+      "sources": [
+        "S-B11-023",
+        "S-B11-026",
+        "S-B11-028",
+        "S-B11-027"
+      ],
+      "claim": "1554年パリ刊の第2巻第34章末尾に、舌・胃・腸を挙げて摂食不要説に反論する文があり、直後に第35章が始まる。原刊確認済みの1555年アントウェルペン刊と1588年パリ刊にも同趣旨の一文がある。",
+      "exact_locations": [
+        "1554年f.104r–v、刊記f.211v",
+        "1553年S-B11-023 f.106v",
+        "1555年Anvers S-B11-026 p.186末",
+        "1588年S-B11-028 pp.232–233"
+      ],
+      "limitations": "確認した4個体本での比較。1555年パリ刊の当該画像、初出が1554年かどうか、Browneの参照版、電子抜粋の底本は未確定。直接の系譜や観察の増加を導かない。",
+      "status": "条件付き",
+      "date_checked": "2026-11-23",
+      "record_path": "research/batches/B11/followups/2026-11-23-post45-primary-sources/records.json"
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B11-039",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q22-03",
+        "Q22-04"
+      ],
+      "query": [
+        "https://archive.org/details/obseruationsdep00belo",
+        "https://batyr.univ-tours.fr/fr/ouvrage/728/",
+        "https://bibale.irht.cnrs.fr/numelyo.php/93857",
+        "https://books.google.com/books?id=T6chccJmAwYC",
+        "https://catalogue.bnf.fr/ark:/12148/cb458158601",
+        "https://www.enssib.fr/bibliotheque-numerique/documents/63176-relations-de-voyages-en-egypte-xvie-xviiie-siecle-catalogue-collectif-de-la-bibliotheque-municipale-de-lyon-et-de-la-bibliotheque-de-l-institut-d-egyptologie-de-l-universite-lyon-ii.pdf",
+        "https://brill.com/fileasset/downloads_products/31765_Guide.pdf"
+      ],
+      "search_service": "配布元の公開資料、ウェブ検索、取得できたファイルの照合",
+      "candidate_source_ids": [
+        "S-B11-023",
+        "S-B11-026",
+        "S-B11-028",
+        "S-B11-027"
+      ],
+      "result": "Smithsonian所蔵の1554個体本の章と刊記を確認。GallicaのArsenal個体本は取得できず、1555年パリ刊はLyonの書誌記述とGoogle Booksの書誌表示の範囲。1555年パリ刊の章末画像は未取得。 BnF書誌番号cb458158601も照合候補に加えた。",
+      "next_direction": "Lyon市立図書館 Rés 147413 などの1555年パリ刊で刊記と第34章末尾を照合。 Lyonの別個体本317.783、SOAS EB 55.1(60220)も目録で該当する。",
+      "all_hits_retained": false
+    }
+  ],
+  "new_unresolved": [],
+  "issue_updates": [
+    {
+      "issue_id": "U-B11-021",
+      "question_ids": [
+        "Q22-03",
+        "Q22-04"
+      ],
+      "source_ids": [
+        "S-B11-023",
+        "S-B11-026",
+        "S-B11-028",
+        "S-B11-027"
+      ],
+      "claim_ids": [
+        "C-B11-054"
+      ],
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "progress": "反論文を1554年パリ刊の第34章末尾まで遡って確認。",
+      "remaining": "1555年パリ刊の第34章、文の初出、電子抜粋の底本、Browneの参照版と引用経路。",
+      "next": "1555年パリ刊の刊記と第2巻第34章の画像、Browneの出典指定を照合。"
+    }
+  ],
+  "closed_issue_ids": [],
+  "additional_readings": [
+    {
+      "title": "Les obseruations de plusieurs singularitez et choses memorables",
+      "authors": [
+        "Pierre Belon"
+      ],
+      "year": 1554,
+      "publication_date": "1554",
+      "edition": "Paris, Benoist Preuost for Gilles Corrozet and Guillaume Cauellat. Smithsonian Libraries 39088003019908.",
+      "doi": "10.5962/bhl.title.127374",
+      "url": "https://archive.org/details/obseruationsdep00belo",
+      "urls": [
+        "https://archive.org/details/obseruationsdep00belo",
+        "https://archive.org/metadata/obseruationsdep00belo"
+      ],
+      "source_type": "原刊本のデジタル画像",
+      "read_scope": "第2巻第34章を通読。直前頁の第2巻の柱、第35章冒頭の見出し、巻末の刊記と直後の特許頁を目視。標題紙はこの個体本で欠けている。",
+      "locations_read": [
+        "f.103v（閲覧n233）の第2巻の柱",
+        "f.104r–v（閲覧n234–235）の第34〜35章の境界",
+        "f.211v（閲覧n445）の刊記",
+        "その直後のn446の王の特許頁と旧印刷完了日"
+      ],
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "retrieval_records": [
+        {
+          "url": "https://archive.org/download/obseruationsdep00belo/page/n234",
+          "bytes": 1417721,
+          "sha256": "5f58eab9f642b735844f609d5a7e779e98282321fdf8eabb6c03cbee4e0544ae",
+          "scope": "印刷f.104r。下部の第34章見出し"
+        },
+        {
+          "url": "https://archive.org/download/obseruationsdep00belo/page/n235",
+          "bytes": 1317440,
+          "sha256": "d07d7b5b0ef07b8e39146cd394c4194849af1e749273351cad3ea5cf2862c96c",
+          "scope": "f.104v。第34章本文・反論文・第35章見出し"
+        },
+        {
+          "url": "https://iiif.archive.org/image/iiif/3/obseruationsdep00belo%2Fobseruationsdep00belo_jp2.zip%2Fobseruationsdep00belo_jp2%2Fobseruationsdep00belo_0446.jp2/full/1400,/0/default.jpg",
+          "bytes": 620889,
+          "sha256": "cad986ea1262381a2bc61981827bdfb165b26702ae24e0536f2f6aa5b4104c89",
+          "scope": "閲覧画像n445、印刷f.211vの刊記"
+        },
+        {
+          "url": "https://iiif.archive.org/image/iiif/3/obseruationsdep00belo%2Fobseruationsdep00belo_jp2.zip%2Fobseruationsdep00belo_jp2%2Fobseruationsdep00belo_0234.jp2/full/1400,/0/default.jpg",
+          "bytes": 549445,
+          "sha256": "69a5f3733c70de48714f72d38bbdff6d28dba2b2e1bbd877eb5621b8cb3558bd",
+          "scope": "f.103vの第2巻の柱"
+        },
+        {
+          "url": "https://archive.org/download/obseruationsdep00belo/page/n446",
+          "bytes": 1578871,
+          "sha256": "53aca0391ebb25e132d4897d734c9b375079285d9c4812584e715b66ee8a99fe",
+          "scope": "n446の王の特許と1553年印刷完了日の記載"
+        }
+      ],
+      "limitations": "全巻通読なし。f.104vの柱はPremier livreと組まれている。直前のf.103vの柱はSecond livreで、章の並びも第2巻に対応。n446の特許頁末の1553年印刷完了日と、この本のn445の刊記1554年を区別する。同じ記述を独立した観察として数えない。",
+      "source_id": "S-B11-027",
+      "read_date": "2026-11-23",
+      "previous_read_scope": "同じSmithsonian個体本でII.25 f.98r–vを確認済み。今回II.34 f.104r–vを追加確認。"
+    }
+  ],
+  "scientific_acceptance_changes": [],
+  "third_party_originals_republished": false,
+  "depends_on_followups": [
+    "research/batches/B11/followups/2026-11-22-history-chapters/records.json",
+    "research/batches/B11/followups/2026-11-23-history-human/records.json",
+    "research/batches/B11/followups/2026-11-23-scientific-continuation/records.json"
+  ],
+  "review_record": "docs/research/audits/2026-11-23/post45-primary-sources/reviews/review-cycles.json"
+}

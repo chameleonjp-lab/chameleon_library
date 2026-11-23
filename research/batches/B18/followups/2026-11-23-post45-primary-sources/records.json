@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "batch": "B18",
+  "base_commit": "ee75b792849595dbe1e8cef13e555d11109b74d5",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-23",
+  "research_date_timezone": "Asia/Tokyo",
+  "version": "v1.0-public-access-check",
+  "author": "/root",
+  "scope": "Dong2019の寸法表と照射波長の記載差を説明する正式訂正・記録の探索。",
+  "new_sources": [],
+  "new_claims": [],
+  "new_searches": [
+    {
+      "id": "L-B18-059",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "query": [
+        "10.1021/acsnano.9b04231 corrigendum 532 535 Dong",
+        "https://pubs.acs.org/doi/abs/10.1021/acsnano.9b04231"
+      ],
+      "search_service": "配布元の公開資料、ウェブ検索、取得できたファイルの照合",
+      "candidate_source_ids": [
+        "S-B18-004",
+        "S-B18-005"
+      ],
+      "result": "書誌・出版社頁の入口・著者が公開する誌面PDFを検索結果で確認。今回の検索範囲では実験装置の光源記録・寸法原票・正式訂正は取得できなかった。既存の公開5動画の確認を継承。",
+      "next_direction": "照射設定の機材ログ、寸法原票、各図で用いた独立製作試料と試行の対応表。",
+      "all_hits_retained": false
+    }
+  ],
+  "new_unresolved": [],
+  "issue_updates": [
+    {
+      "issue_id": "U-B18-024",
+      "question_ids": [
+        "Q30-03"
+      ],
+      "source_ids": [
+        "S-B18-004",
+        "S-B18-005"
+      ],
+      "claim_ids": [],
+      "status_after": "未解決",
+      "closed": false,
+      "progress": "同DOIに結び付く正式訂正を検索。",
+      "remaining": "532/535 nmの記載差を解く照射記録。寸法と独立試料数の全体対応。",
+      "next": "装置仕様・照射記録、関連する原票、正式な訂正。外部照会は事前同意後。"
+    }
+  ],
+  "closed_issue_ids": [],
+  "additional_readings": [],
+  "scientific_acceptance_changes": [],
+  "third_party_originals_republished": false,
+  "depends_on_followups": [
+    "research/batches/B18/followups/2026-11-22-data-recheck/records.json",
+    "research/batches/B18/followups/2026-11-22-main-recovery/records.json",
+    "research/batches/B18/followups/2026-11-23-mechanisms-evolution/records.json",
+    "research/batches/B18/followups/2026-11-23-recovery-videos/records.json"
+  ],
+  "review_record": "docs/research/audits/2026-11-23/post45-primary-sources/search-results.md"
+}

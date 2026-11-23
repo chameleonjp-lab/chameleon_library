@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "chameleonjp-lab/chameleon_library",
-  "updated_at": "2026-11-23T21:49:53+09:00",
-  "observed_main": "597a364dea4fc98d5d1d74b01aa897e7ab12919d",
+  "updated_at": "2026-11-23T22:37:03+09:00",
+  "observed_main": "058b0a13fdf988e1eb883ae25b417b2adbf45293",
   "edition_cutoff": "2026-11-20",
   "classification": {
     "species": 241,
@@ -20,8 +20,8 @@
   "manuscript": {
     "chapters_planned": 30,
     "target_characters": 210000,
-    "body_characters": 205847,
-    "paragraphs": 985,
+    "body_characters": 208492,
+    "paragraphs": 993,
     "chapters_written": 30,
     "partially_written_chapters": [
       "CH01",
@@ -59,12 +59,13 @@
     "chapters_accepted": 0,
     "complete_chapters_written": 0,
     "remaining_to_180000": 0,
-    "remaining_to_210000": 4153,
-    "remaining_to_240000": 34153,
+    "remaining_to_210000": 1508,
+    "remaining_to_240000": 31508,
     "state": "全30章が部分稿。質問の個別受入と章全体の受入を分ける。",
     "original_sources_fully_verified": false,
     "whole_book_rechecked": false,
-    "chapter_register": "docs/research/chapter-register.json"
+    "chapter_register": "docs/research/chapter-register.json",
+    "prior_integrated_manuscript_scope": "PR #44時点の通読版。PR #45以降の最新本文は現行の章一覧を参照。"
   },
   "batches": [
     {
@@ -260,9 +261,9 @@
         "回答あり": 9
       },
       "record_counts": {
-        "sources": 79,
-        "claims": 161,
-        "searches": 5,
+        "sources": 84,
+        "claims": 165,
+        "searches": 7,
         "unresolved": 47,
         "figures": 18
       },
@@ -386,9 +387,9 @@
         "限定的回答": 5
       },
       "record_counts": {
-        "sources": 73,
-        "claims": 140,
-        "searches": 107,
+        "sources": 74,
+        "claims": 142,
+        "searches": 108,
         "unresolved": 52,
         "figures": 19
       },
@@ -968,9 +969,9 @@
         "限定的回答": 5
       },
       "record_counts": {
-        "sources": 19,
-        "claims": 65,
-        "searches": 48,
+        "sources": 20,
+        "claims": 67,
+        "searches": 49,
         "unresolved": 17,
         "figures": 4
       },
@@ -1303,9 +1304,9 @@
         "調査中": 1
       },
       "record_counts": {
-        "sources": 19,
+        "sources": 20,
         "claims": 41,
-        "searches": 43,
+        "searches": 45,
         "unresolved": 18,
         "figures": 4
       },
@@ -1869,10 +1870,10 @@
         "調査中": 2
       },
       "record_counts": {
-        "sources": 45,
-        "claims": 131,
-        "searches": 57,
-        "unresolved": 31,
+        "sources": 47,
+        "claims": 134,
+        "searches": 60,
+        "unresolved": 32,
         "figures": 3
       },
       "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
@@ -2039,9 +2040,9 @@
         "調査中": 1
       },
       "record_counts": {
-        "sources": 27,
-        "claims": 52,
-        "searches": 37,
+        "sources": 28,
+        "claims": 53,
+        "searches": 38,
         "unresolved": 21,
         "figures": 4
       },
@@ -2159,10 +2160,10 @@
         "調査中": 5
       },
       "record_counts": {
-        "sources": 7,
-        "claims": 28,
-        "searches": 16,
-        "unresolved": 14,
+        "sources": 10,
+        "claims": 32,
+        "searches": 18,
+        "unresolved": 15,
         "figures": 3
       },
       "record_counts_meaning": "観測mainの登録実体数。原著全文読了数や独立研究数ではない。",
@@ -3333,20 +3334,20 @@
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
     }
   ],
-  "github_observation": "docs/research/audits/2026-11-23/scientific-continuation/github-observed.json",
+  "github_observation": "docs/research/audits/2026-11-23/post45-primary-sources/github-observed.json",
   "main_assessment_counts": {
     "scientifically_accepted_questions": 2,
     "recorded_questions": 150
   },
   "source_reading_note": "原著本文読了の明記による確認済み最小数、部分確認、要旨のみを分離。全書の読了総数と独立研究総数は不明。",
   "assessment_label_note": "依頼の「根拠を確認できた回答」に対応する13件は、元台帳の限定範囲の根拠確認記録を継承した状態。今回全原著を独立再読した件数ではない。",
-  "previous_management_snapshot": "https://github.com/chameleonjp-lab/chameleon_library/tree/597a364dea4fc98d5d1d74b01aa897e7ab12919d/docs/research",
-  "main_recount": "docs/research/audits/2026-11-23/scientific-continuation/main-recount.json",
+  "previous_management_snapshot": "https://github.com/chameleonjp-lab/chameleon_library/tree/058b0a13fdf988e1eb883ae25b417b2adbf45293/docs/research",
+  "main_recount": "docs/research/audits/2026-11-23/post45-primary-sources/recount-summary.json",
   "main_record_counts_recountable": {
-    "sources": 816,
-    "claims": 1766,
-    "searches": 903,
-    "unresolved": 424
+    "sources": 830,
+    "claims": 1782,
+    "searches": 915,
+    "unresolved": 426
   },
   "reported_but_not_recountable": {
     "B01_searches": {
@@ -3362,11 +3363,11 @@
   "independent_study_count": null,
   "full_original_articles_read_to_completion": null,
   "current_branch_proposal": {
-    "branch": "research/scientific-continuation-20261123",
-    "pr_number": 45,
+    "branch": "research/post46-primary-sources-20261123",
+    "pr_number": 47,
     "base": "main",
     "merged": false,
-    "recount": "docs/research/audits/2026-11-23/scientific-continuation/current-recount.json",
+    "recount": "docs/research/audits/2026-11-23/post45-primary-sources/recount-summary.json",
     "summary": {
       "question_count": 150,
       "question_status_counts": {
@@ -3377,9 +3378,9 @@
       },
       "scientifically_accepted_questions": 2,
       "record_counts_recountable": {
-        "sources": 830,
-        "claims": 1782,
-        "searches": 915,
+        "sources": 831,
+        "claims": 1788,
+        "searches": 925,
         "unresolved": 426
       },
       "reported_but_not_recountable": {
@@ -3395,8 +3396,8 @@
       },
       "independent_study_count": null,
       "full_original_articles_read_to_completion": null,
-      "manuscript_characters": 208492,
-      "manuscript_paragraphs": 993,
+      "manuscript_characters": 208995,
+      "manuscript_paragraphs": 994,
       "partially_written_chapters": 30,
       "whole_chapters_accepted": 0
     }
@@ -3404,8 +3405,8 @@
   "proposed_manuscript": {
     "chapters_planned": 30,
     "target_characters": 210000,
-    "body_characters": 208492,
-    "paragraphs": 993,
+    "body_characters": 208995,
+    "paragraphs": 994,
     "chapters_written": 30,
     "partially_written_chapters": [
       "CH01",
@@ -3443,20 +3444,20 @@
     "chapters_accepted": 0,
     "complete_chapters_written": 0,
     "remaining_to_180000": 0,
-    "remaining_to_210000": 1508,
-    "remaining_to_240000": 31508,
+    "remaining_to_210000": 1005,
+    "remaining_to_240000": 31005,
     "state": "全30章が部分稿。質問の個別受入と章全体の受入を分ける。",
     "original_sources_fully_verified": false,
     "whole_book_rechecked": false,
     "chapter_register": "docs/research/chapter-register.json",
-    "branch": "research/scientific-continuation-20261123",
+    "branch": "research/post46-primary-sources-20261123",
     "base": "main",
-    "pr_number": 45,
+    "pr_number": 47,
     "merged": false,
     "scientifically_accepted_questions": 2,
     "current_reading_index": "docs/research/current-reading.md",
     "prior_integrated_manuscript": "research/batches/B19/followups/2026-11-23-integrated-book/chameleon-library-integrated.md",
-    "prior_integrated_manuscript_scope": "PR #44時点の通読版。今回改訂した章は現行章一覧を参照。"
+    "prior_integrated_manuscript_scope": "PR #44時点の通読版。PR #45以降の最新本文は現行の章一覧を参照。"
   },
   "current_source_reading_summary": {
     "publication_identity_groups_provisional": 689,
@@ -4381,8 +4382,13 @@
     "scope": "PR #44中の回収時点に行った資料814件の取得範囲集計。今回の正式台帳の総数は830件。",
     "current_registered_source_records": 830,
     "source_reading_audit": "docs/research/audits/2026-11-23/scientific-completion/source-reading-inventory.json",
-    "continuation_counts": "docs/research/audits/2026-11-23/scientific-continuation/current-recount.json"
+    "continuation_counts": "docs/research/audits/2026-11-23/scientific-continuation/current-recount.json",
+    "post45_checks": {
+      "current_registered_source_records": 831,
+      "source_checks": "docs/research/audits/2026-11-23/post45-primary-sources/search-results.md",
+      "recount": "docs/research/audits/2026-11-23/post45-primary-sources/recount-summary.json"
+    }
   },
-  "current_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
-  "chapter_acceptance": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json"
+  "current_assessment": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
+  "chapter_acceptance": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json"
 }

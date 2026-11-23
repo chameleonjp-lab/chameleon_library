@@ -44,3 +44,9 @@
 ## Draft PR #45での再判定
 
 30章すべての本文と正式150問の対応を[章別の記録](audits/2026-11-23/scientific-continuation/chapter-status.json)に照合しました。今回の科学的受入はQ20-01とQ28-02の計2問、章全体の受入は0章です。Q28-02は公式資料を再確認した取引記号の2段落へ受入記録を結び直しました。受入範囲は公式取引記録の六項目の意味です。原資料と改訂版を照合した範囲は[採用段落の記録](audits/2026-11-23/scientific-continuation/selected-paragraphs.json)からたどれます。
+
+## Draft PR #47での確認
+
+第6・10・20・22章の改訂では、原資料で読めた箇所と元資料が不足する範囲を記録しました。[質問別の確認](audits/2026-11-23/post45-primary-sources/chapter-status.json) ／ [別担当による確認と再確認](audits/2026-11-23/post45-primary-sources/reviews/review-cycles.json)
+
+Q20-01とQ28-02は、既存の受入記録に結び付く本文段落とハッシュを照合しました。個別受入は2/150問、章全体の受入は0/30章です。
