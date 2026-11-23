@@ -6,7 +6,7 @@
       "paragraph_id": "NAD-CH20-P001",
       "chapter_id": "CH20",
       "section": "Nadzikambiaの古い分布記録と測定値を読む",
-      "text": "2024年の地域調査では、マブ山のNadzikambia baylissiを別の行に置き、チペロネ、ナムリ、イナゴ、リバウエ周辺の記録を、baylissiに近い仲間という仮の名前で一行にまとめていた。2026年の原記載では、これら四つの山に対応する場所から、それぞれnubila、franklinae、evanescens、goodallaeが記載された。場所から新旧の資料を結べる一方、2024年の表には標本番号がなく、古い記録を一個体ずつ現在の種名に置き換えることはできない。",
+      "text": "Baylissらの2024年の地域調査では、マブ山のNadzikambia baylissiを別の行に置き、チペロネ、ナムリ、イナゴ、リバウエとムパルウェを合わせた地域の記録を、Nadzikambia aff. baylissiとして一行にまとめた。aff.はbaylissiに近い仲間だという暫定的な見方を示す。2026年の原記載で、種の名前の基準になる標本が採集された山は、nubilaがチペロネ、franklinaeがナムリ、evanescensがイナゴ、goodallaeがリバウエである。2024年の表には標本番号がなく、リバウエとムパルウェの欄は一つなので、古い記録を個体ごとに現在の種名へ置き換えることはできない。",
       "claim_ids": [
         "C-B10-133"
       ],
@@ -42,22 +42,22 @@
             "補足表S1 Reptiles、C11/P11、C12/L12、C13/E13/G13/H13/O13/Q13/T13/U13と列見出し",
             "2026年の原記載のnubila、franklinae、evanescens、goodallae各節のHolotypeおよびBayliss et al. (2024: table SI1)への参照"
           ],
-          "limitations": "補足表は地域別の記録を示し、個体IDも部位別測定値も載せていない。E13のNAやG13の1020–1385を、2026年の4種それぞれの正式保全評価・標高範囲に読み替えない。"
+          "limitations": "補足表は地域別の記録を示し、個体IDも部位別測定値も載せていない。Ribáuè & Mpaluweは一列なので、二地点の内訳もわからない。E13のNAやG13の1020–1385を、2026年に記載された四種それぞれの正式保全評価・標高範囲に読み替えない。"
         }
       ],
       "source_manuscript": "research/batches/B10/followups/2026-11-23-scientific-continuation/CH20-additions.md",
-      "text_sha256": "16973b4a56de7b0b37e100b446e6c7f5e09055c9eed38b61a7999ea047b95fbd",
-      "body_characters_excluding_whitespace": 239,
+      "text_sha256": "88dff4bf13a887917450dd715605963bad35f227e2449f9188141970b5f2e63f",
+      "body_characters_excluding_whitespace": 311,
       "scientific_acceptance_completed": false,
       "chapter_accepted": false,
-      "review_state": "初稿固定。独立確認待ち。",
+      "review_state": "固定v0.2の別担当再確認の指摘を反映。固定v0.3の独立再確認待ち。",
       "insert_after_paragraph_id": "SEL-CH20-P013"
     },
     {
       "paragraph_id": "NAD-CH20-P002",
       "chapter_id": "CH20",
       "section": "Nadzikambiaの古い分布記録と測定値を読む",
-      "text": "体の長さを比べるときは、合計も原資料へ戻って確かめる。2010年に発表されたNadzikambia baylissiの原記載で、名前の基準となる雄標本の頭胴長は70.5 mm、尾長は84.0 mmである。本文は全長154.5 mmと記すが、表では159.00 mmとある。同じ本文には、近縁のmlanjensisの雄一標本を83 mmと87 mmの合計190 mmとする箇所もある。掲載された二つの長さを足すと170 mmになる。元の測定票や正式な訂正が確認できるまでは、どの全長が正しいかは分からない。",
+      "text": "体の長さを比べるときは、合計も原資料へ戻って確かめる。2010年のNadzikambia baylissiの原記載は、名前の基準となる雄標本の頭胴長を70.5 mm、尾長を84.0 mmと記す。全長は本文で154.5 mm、表で159.00 mmと記す。同じ本文にある近縁のmlanjensisの雄一標本は、頭胴長83 mm、尾長87 mm、全長190 mmと記されている。掲載された二つの長さを足すと170 mmになる。どの全長が標本の実測値に対応するかは、元の測定票や正式な訂正を確認するまでわからない。",
       "claim_ids": [
         "C-B10-134",
         "C-B10-135"
@@ -106,11 +106,11 @@
         }
       ],
       "source_manuscript": "research/batches/B10/followups/2026-11-23-scientific-continuation/CH20-additions.md",
-      "text_sha256": "0cbd964d9027c766bd63c09a79041cdb7d26326a286ae5a1ebd72d584cd2caa8",
-      "body_characters_excluding_whitespace": 243,
+      "text_sha256": "aa998ce0241176bad4f3b27e6713dd2f62eb7dd132a99da2bc24de1f9bacf700",
+      "body_characters_excluding_whitespace": 245,
       "scientific_acceptance_completed": false,
       "chapter_accepted": false,
-      "review_state": "初稿固定。独立確認待ち。",
+      "review_state": "固定v0.2の別担当再確認の指摘を反映。固定v0.3の独立再確認待ち。",
       "insert_after_paragraph_id": "NAD-CH20-P001"
     }
   ]

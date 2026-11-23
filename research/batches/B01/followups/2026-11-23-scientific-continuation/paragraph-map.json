@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "version": "v0.1-initial",
+  "version": "v0.2-revised",
   "edition_cutoff": "2026-11-20",
   "base_commit": "597a364dea4fc98d5d1d74b01aa897e7ab12919d",
-  "selection_note": "初稿のため現行採用前。既存の原稿と段落番号は保持する。",
+  "selection_note": "別担当の初稿レビューを反映。採用判断と修正稿の独立再確認を待つ。既存の原稿と段落番号は保持する。",
   "paragraphs": [
     {
       "paragraph_id": "SCF-CH03-P001",
       "chapter_id": "CH03",
-      "text": "同じ化石を調べ直して、近い仲間の見方が変わる場合もある。ケニアの頭骨KNM-RU18340について、Rieppelらの1992年の予報は、ルシンガ島の地点R107から得た標本として番号を記し、形の説明に原標本の型取りと写真を使ったと明記した。2020年の研究では同じ標本を、X線で内部まで撮影した画像を用いて調べ、Calumma benovskyiの基準標本として記載した。標本番号を見れば、報告が二つあっても、調べた化石は一つだとわかる。",
+      "text": "同じ化石を調べ直して、近い仲間の見方が変わる場合もある。ケニアの頭骨KNM-RU18340について、Rieppelらの1992年の予報は、ルシンガ島の地点R107から得た標本として番号を記し、形の説明に原標本の型から作った複製と、原標本の写真を使ったと明記した。2020年の研究では同じ標本を、X線で内部まで撮影した画像を用いて調べ、Calumma benovskyiの基準標本として記載した。2020年の論文は、1992年にはRhampholeonに近いと考えられたと振り返っている。標本番号を見れば、報告が二つあっても、調べた化石は一つだとわかる。",
       "claim_ids": [
         "C-B01-163"
       ],
@@ -20,12 +20,12 @@
         "Q03-02",
         "Q03-03"
       ],
-      "exact_locations": "Rieppel et al. 1992 p.77左欄。Čerňanský et al. 2020 Abstract、Systematic palaeontology、Fig. 2。",
-      "limitations": "1992年の細かな属比較は、予報の残る3頁と図版の取得後に確かめる。",
+      "exact_locations": "Rieppel et al. 1992 p.77左欄。Čerňanský et al. 2020 Abstract、Systematic palaeontology、Fig. 2。 同論文のTaxonomic allocation of KNM-RU 18340。",
+      "limitations": "Rhampholeonとの比較の説明は2020年論文の振り返りに基づく。1992年原誌の残る3頁と図版は未取得。",
       "scientific_acceptance": false,
       "independent_review_completed": false,
-      "text_sha256": "07e4f81062407eadaf3af7350ad2f2f69ee4e60b65e3dca3df9f586ee63ad520",
-      "body_characters_excluding_whitespace": 219,
+      "text_sha256": "d001dc952558e6d8712756e518b7ed6bebdb1e6161b9c1c8d32a904d5f66cf0f",
+      "body_characters_excluding_whitespace": 275,
       "source_manuscript": "research/batches/B01/followups/2026-11-23-scientific-continuation/CH03-revision.md",
       "replaces_paragraph_id": "R2-CH03-P015",
       "replaced_text_sha256": "91bd95039968db41a97037bfbde41050e310e4c340683de84c48bb5172b5bab1",
@@ -34,7 +34,7 @@
     {
       "paragraph_id": "SCF-CH03-P002",
       "chapter_id": "CH03",
-      "text": "同じ地点番号が付く資料でも、岩石を採った層と化石の元の層が同じかは別に確かめる必要がある。Everndenらが1964年に報告した試料は、R107の火山灰を含む堆積物から手で選んだ黒雲母である。鉱物に含まれるカリウムとアルゴンから年代を見積もる方法（カリウム・アルゴン法）による二つの測定値は1460万±140万年前と1590万±150万年前だった。予報の頭骨は、風化する石灰質の層の上で、骨が集まった堆積物から採れたと記される。測った鉱物と頭骨を同じ層に結びつける採集記録は確認できていない。",
+      "text": "同じ地点番号が付く資料でも、岩石を採った層と化石の元の層が同じかは別に確かめる必要がある。Everndenらが1964年に報告した試料は、R107の火山灰を含む堆積物から一粒ずつ採った粗粒の黒雲母である。鉱物に含まれるカリウムとアルゴンから年代を見積もる方法（カリウム・アルゴン法）による二つの測定値は1460万±140万年前と1590万±150万年前だった。予報の頭骨は、風化した石灰質の硬い層（カリクリート）の上に残った、骨が集まる堆積物から採れたと記される。測った鉱物と頭骨を同じ層に結びつける採集記録は確認できていない。",
       "claim_ids": [
         "C-B01-163",
         "C-B01-164"
@@ -48,12 +48,12 @@
         "Q03-02",
         "Q03-04"
       ],
-      "exact_locations": "Rieppel et al. 1992 p.77左欄。Evernden et al. 1964 pp.174, 176。Evernden & Curtis 1965 Table 4とAppendix。",
-      "limitations": "R107の地点番号の一致から頭骨に黒雲母測年値を適用しない。二つの測定は同じ採集資料に由来。",
+      "exact_locations": "Rieppel et al. 1992 p.77左欄。Evernden et al. 1964 pp.174, 176。Evernden & Curtis 1965 p.351 Table 4とp.360 Appendix。",
+      "limitations": "R107の地点番号の一致から頭骨に黒雲母測年値を適用しない。二つの測定は同じ採集資料に由来。 1964年の著者が述べた16–18 Maは、標準偏差が大きいことを踏まえた説明。",
       "scientific_acceptance": false,
       "independent_review_completed": false,
-      "text_sha256": "032bf8768213f20f5e6a72f97f97bb6280729db54ccc7429ae9b2839e9333235",
-      "body_characters_excluding_whitespace": 247,
+      "text_sha256": "f26bbcffdd1b56255bd741b23d3b642f5d6491d5bc1a2fcb57e1d0c77a84851f",
+      "body_characters_excluding_whitespace": 264,
       "source_manuscript": "research/batches/B01/followups/2026-11-23-scientific-continuation/CH03-revision.md",
       "insert_after_paragraph_id": "ME-CH03-P002"
     },
@@ -73,7 +73,7 @@
         "Q03-02",
         "Q03-03"
       ],
-      "exact_locations": "Pickford 1986 pp.40–41, 44–45。Fox et al. 2025 p.7 Table 2とp.8 Fig. 3説明。Čerňanský et al. 2020 Supplementary Data 1 PDF p.2。",
+      "exact_locations": "Pickford 1986 pp.39–40、42。Fox et al. 2025 p.7 Table 2とp.8 Fig. 3説明。Čerňanský et al. 2020 Supplementary Data 1 PDF p.2。",
       "limitations": "地域の地層の配置と個別標本の付着物からの推定を分けた。対応する露頭・採集層の原記録は未取得。",
       "scientific_acceptance": false,
       "independent_review_completed": false,

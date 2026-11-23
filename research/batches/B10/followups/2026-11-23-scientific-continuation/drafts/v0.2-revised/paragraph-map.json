@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "scope": "CH20の独立確認に付す2段落。",
+  "paragraphs": [
+    {
+      "paragraph_id": "NAD-CH20-P001",
+      "chapter_id": "CH20",
+      "section": "Nadzikambiaの古い分布記録と測定値を読む",
+      "text": "2024年の地域調査では、マブ山のNadzikambia baylissiを別の行に置き、チペロネ、ナムリ、イナゴ、リバウエとムパルウェを合わせた地域の記録を、baylissiに近い仲間という仮の名前で一行にまとめていた。2026年の原記載でタイプ標本が採集された山は、nubilaがチペロネ、franklinaeがナムリ、evanescensがイナゴ、goodallaeがリバウエである。地名から両資料を結べるが、2024年の表には標本番号がなく、同じ地域にまとめられたリバウエとムパルウェの内訳もわからない。",
+      "claim_ids": [
+        "C-B10-133"
+      ],
+      "source_ids": [
+        "S-B10-046",
+        "S-B10-021"
+      ],
+      "question_ids": [
+        "Q20-02",
+        "Q20-05"
+      ],
+      "source_locations": [
+        {
+          "source_id": "S-B10-046",
+          "claim_id": "C-B10-133",
+          "locator": "補足表S1 Reptiles、C11/P11、C12/L12、C13/E13/G13/H13/O13/Q13/T13/U13と列見出し"
+        },
+        {
+          "source_id": "S-B10-021",
+          "claim_id": "C-B10-133",
+          "locator": "2026年の原記載のnubila、franklinae、evanescens、goodallae各節のHolotypeおよびBayliss et al. (2024: table SI1)への参照"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-133",
+          "record_path": "research/batches/B10/followups/2026-11-23-scientific-continuation/records.json",
+          "source_ids": [
+            "S-B10-046",
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "補足表S1 Reptiles、C11/P11、C12/L12、C13/E13/G13/H13/O13/Q13/T13/U13と列見出し",
+            "2026年の原記載のnubila、franklinae、evanescens、goodallae各節のHolotypeおよびBayliss et al. (2024: table SI1)への参照"
+          ],
+          "limitations": "補足表は地域別の記録を示し、個体IDも部位別測定値も載せていない。Ribáuè & Mpaluweは一列なので、二地点の内訳もわからない。E13のNAやG13の1020–1385を、2026年に記載された四種それぞれの正式保全評価・標高範囲に読み替えない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-23-scientific-continuation/CH20-additions.md",
+      "text_sha256": "de2085dba56f19e303dbe5b3d202f53710396fe4457454fc94064d8853996d40",
+      "body_characters_excluding_whitespace": 255,
+      "scientific_acceptance_completed": false,
+      "chapter_accepted": false,
+      "review_state": "初稿の別担当検証を反映。改訂版の独立再確認待ち。",
+      "insert_after_paragraph_id": "SEL-CH20-P013"
+    },
+    {
+      "paragraph_id": "NAD-CH20-P002",
+      "chapter_id": "CH20",
+      "section": "Nadzikambiaの古い分布記録と測定値を読む",
+      "text": "体の長さを比べるときは、合計も原資料へ戻って確かめる。2010年のNadzikambia baylissiの原記載は、名前の基準となる雄標本の頭胴長を70.5 mm、尾長を84.0 mmと記す。全長は本文で154.5 mm、表で159.00 mmと記す。同じ本文にある近縁のmlanjensisの雄一標本は、頭胴長83 mm、尾長87 mm、全長190 mmと記されている。掲載された二つの長さを足すと170 mmになる。どの全長が標本の実測値に対応するかは、元の測定票や正式な訂正を確認するまでわからない。",
+      "claim_ids": [
+        "C-B10-134",
+        "C-B10-135"
+      ],
+      "source_ids": [
+        "S-B10-047"
+      ],
+      "question_ids": [
+        "Q20-03",
+        "Q20-05"
+      ],
+      "source_locations": [
+        {
+          "source_id": "S-B10-047",
+          "claim_id": "C-B10-134",
+          "locator": "印刷p.169 VariationのMaximum sizes段落とp.170 Table 3のPEM R18055列"
+        },
+        {
+          "source_id": "S-B10-047",
+          "claim_id": "C-B10-135",
+          "locator": "印刷p.169 VariationのMaximum sizes段落のPEM R18445記載"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-134",
+          "record_path": "research/batches/B10/followups/2026-11-23-scientific-continuation/records.json",
+          "source_ids": [
+            "S-B10-047"
+          ],
+          "exact_locations": [
+            "印刷p.169 VariationのMaximum sizes段落とp.170 Table 3のPEM R18055列"
+          ],
+          "limitations": "算術和と印刷された値の照合。元の測定値や訂正値は確定できない。"
+        },
+        {
+          "claim_id": "C-B10-135",
+          "record_path": "research/batches/B10/followups/2026-11-23-scientific-continuation/records.json",
+          "source_ids": [
+            "S-B10-047"
+          ],
+          "exact_locations": [
+            "印刷p.169 VariationのMaximum sizes段落のPEM R18445記載"
+          ],
+          "limitations": "掲載値の算術照合。部位別の測定値、転記の原因、全長の正しい値を確定できない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-23-scientific-continuation/CH20-additions.md",
+      "text_sha256": "aa998ce0241176bad4f3b27e6713dd2f62eb7dd132a99da2bc24de1f9bacf700",
+      "body_characters_excluding_whitespace": 245,
+      "scientific_acceptance_completed": false,
+      "chapter_accepted": false,
+      "review_state": "初稿の別担当検証を反映。改訂版の独立再確認待ち。",
+      "insert_after_paragraph_id": "NAD-CH20-P001"
+    }
+  ]
+}

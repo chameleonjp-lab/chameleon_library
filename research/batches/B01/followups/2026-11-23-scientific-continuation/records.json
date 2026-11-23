@@ -3,8 +3,8 @@
   "batch": "B01",
   "edition_cutoff": "2026-11-20",
   "base_commit": "597a364dea4fc98d5d1d74b01aa897e7ab12919d",
-  "version": "v0.1-initial",
-  "scope": "R107頭骨の初出と地質年代。旧番号を維持し、同一標本、同じ鉱物試料、他の地点の地質年代を区別する。別担当レビュー前の初稿。",
+  "version": "v0.2-revised",
+  "scope": "R107頭骨の初出と地質年代。旧番号を維持し、同一標本、同じ鉱物試料、他の地点の地質年代を区別する。v0.1に対する別担当の指摘を反映。v0.2の独立再確認はこれから。",
   "new_sources": [
     {
       "id": "S-B01-080",
@@ -25,12 +25,20 @@
       "source_type": "一次研究",
       "read_scope": "出版社の誌面PDF。p.176のKA 336、336Rを原頁画像と文字、p.174の要約値を文字で確認。p.176はPDF第32頁。",
       "access_scope": "出版社の誌面PDF。p.176のKA 336、336Rを原頁画像と文字、p.174の要約値を文字で確認。p.176はPDF第32頁。",
-      "limitations": "1964年の黒雲母測年。標本の直接測定、頭骨との層準照合、Drake1988の原測定表、実験原票は未確認。",
+      "limitations": "1964年の黒雲母測年。標本の直接測定、頭骨との層準照合、Drake1988の原測定表、実験原票は未確認。 p.174は測定値の標準偏差が大きいことから、1600万〜1800万年前の年代もあり得ると述べる。",
       "date_checked": "2026-11-23",
       "edition_cutoff": "2026-11-20",
       "publication_date": "1964",
       "independent_study": false,
-      "independent_study_note": "資料番号の追加。カメレオン標本を用いた独立追試として数えない。"
+      "independent_study_note": "資料番号の追加。カメレオン標本を用いた独立追試として数えない。",
+      "retrieval_records": [
+        {
+          "url": "https://ajsonline.org/api/v1/articles/59043-potassium-argon-dates-and-the-cenozoic-mammalian-chronology-of-north-america.pdf",
+          "bytes": 2698737,
+          "sha256": "007f2caed4adacbda92fb4096e0f2c82081cf6ad1960bd850fa29f4349ac6c77",
+          "scope": "出版社の原誌全54ページの画像を収録したPDF。読み取りは指定頁に限る。"
+        }
+      ]
     },
     {
       "id": "S-B01-081",
@@ -40,21 +48,31 @@
         "G. H. Curtis"
       ],
       "year": 1965,
-      "publication": "Current Anthropology 6(4):343–385",
-      "doi": null,
+      "publication": "Current Anthropology 6(4):342–385（p.342は特集の案内、EverndenとCurtisの論文本文はp.343に始まる）",
+      "doi": "10.1086/200619",
       "url": "https://in-africa.org/wp-content/uploads/2012/12/Evernden-et-al-1965-CA-K-Ar-dating-E-Africa-ESA-sites.pdf",
       "urls": [
-        "https://in-africa.org/wp-content/uploads/2012/12/Evernden-et-al-1965-CA-K-Ar-dating-E-Africa-ESA-sites.pdf"
+        "https://in-africa.org/wp-content/uploads/2012/12/Evernden-et-al-1965-CA-K-Ar-dating-E-Africa-ESA-sites.pdf",
+        "https://www.journals.uchicago.edu/doi/abs/10.1086/200619",
+        "https://www.jstor.org/stable/2740328"
       ],
       "source_type": "一次研究と同時代の討論",
-      "read_scope": "誌面PDFのTable 4、AppendixのKA 336, 336R、L. S. B. Leakeyによるコメント（pp.374–375）の該当範囲を文字で確認。",
-      "access_scope": "誌面PDFのTable 4、AppendixのKA 336, 336R、L. S. B. Leakeyによるコメント（pp.374–375）の該当範囲を文字で確認。",
+      "read_scope": "出版社とJSTORの登録書誌、誌面PDFのp.351 Table 4、p.360 AppendixのKA 336, 336R、L. S. B. Leakeyによるコメント（pp.374–375）の該当範囲を確認。",
+      "access_scope": "出版社とJSTORの登録書誌、誌面PDFのp.351 Table 4、p.360 AppendixのKA 336, 336R、L. S. B. Leakeyによるコメント（pp.374–375）の該当範囲を確認。",
       "limitations": "KA 336と336Rの掲載値を照合した範囲。1964年と異なる集約表示の経緯、原帳票、頭骨との対応は未確認。",
       "date_checked": "2026-11-23",
       "edition_cutoff": "2026-11-20",
       "publication_date": "1965",
       "independent_study": false,
-      "independent_study_note": "S-B01-080と試料番号および個別測定値を共有する。同じ二つの測定を独立した研究結果として加算しない。"
+      "independent_study_note": "S-B01-080と試料番号および個別測定値を共有する。同じ二つの測定を独立した研究結果として加算しない。",
+      "retrieval_records": [
+        {
+          "url": "https://in-africa.org/wp-content/uploads/2012/12/Evernden-et-al-1965-CA-K-Ar-dating-E-Africa-ESA-sites.pdf",
+          "bytes": 10206044,
+          "sha256": "f150dd65dd5ad80e4fc61f665d377fda3da06a3125b7c754d2322d3924fde393",
+          "scope": "JSTORの表紙1頁を含むPDF。引用範囲以外は未確認。"
+        }
+      ]
     },
     {
       "id": "S-B01-082",
@@ -94,13 +112,13 @@
       "year": 1986,
       "publication": "Münchner Geowissenschaftliche Abhandlungen, Reihe A 8:1–151",
       "doi": null,
-      "url": "https://www.rhinoresourcecenter.com/pdf_files/139/1394331811.pdf",
+      "url": "https://rhinoresourcecenter.com/wp-content/uploads/2014/03/1394331811.pdf",
       "urls": [
-        "https://www.rhinoresourcecenter.com/pdf_files/139/1394331811.pdf"
+        "https://rhinoresourcecenter.com/wp-content/uploads/2014/03/1394331811.pdf"
       ],
       "source_type": "野外観察を含む一次研究",
-      "read_scope": "誌面PDFのpp.40–41のR106・R107地域の複数の層とpp.44–45の化石産地記載を文字で確認。",
-      "access_scope": "誌面PDFのpp.40–41のR106・R107地域の複数の層とpp.44–45の化石産地記載を文字で確認。",
+      "read_scope": "所蔵先が公開する誌面PDFで、野外記載のR106–R107地域の複数の層（pp.39–40）とR107産の化石への帰属（p.42）を確認。",
+      "access_scope": "所蔵先が公開する誌面PDFで、野外記載のR106–R107地域の複数の層（pp.39–40）とR107産の化石への帰属（p.42）を確認。",
       "limitations": "R106・R107地域の野外観察。1992年報告の頭骨KNM-RU18340についての個別判定や年代測定ではない。",
       "date_checked": "2026-11-23",
       "edition_cutoff": "2026-11-20",
@@ -124,11 +142,12 @@
       "url": "https://www.lyellcollection.org/doi/10.1144/gsjgs.145.3.0479",
       "urls": [
         "https://www.lyellcollection.org/doi/10.1144/gsjgs.145.3.0479",
-        "https://www.researchgate.net/publication/249546327_New_chronology_for_the_Early_Miocene_mammalian_faunas_of_Kisingiri_Western_Kenya"
+        "https://www.researchgate.net/publication/249546327_New_chronology_for_the_Early_Miocene_mammalian_faunas_of_Kisingiri_Western_Kenya",
+        "https://api.crossref.org/works/10.1144%2Fgsjgs.145.3.0479"
       ],
       "source_type": "一次研究（入手範囲は要旨と書誌）",
-      "read_scope": "著者に結び付く公開書誌ページの要旨を読んだ。出版社ページは取得時に403。目次と書誌で誌名・巻号・頁・DOIを確認。",
-      "access_scope": "著者に結び付く公開書誌ページの要旨を読んだ。出版社ページは取得時に403。目次と書誌で誌名・巻号・頁・DOIを確認。",
+      "read_scope": "著者に結び付く公開書誌ページで要旨を確認。ResearchGateの2022年表示は書誌に使用せず、Crossrefと巻号目録の1988年刊を採用。出版社ページは取得時に403。",
+      "access_scope": "著者に結び付く公開書誌ページで要旨を確認。ResearchGateの2022年表示は書誌に使用せず、Crossrefと巻号目録の1988年刊を採用。出版社ページは取得時に403。",
       "limitations": "全文・図表・元試料別の測定値と誤差の定義は未取得。要旨の約17.8 Maは複数地域の下部層序を扱う。R107の頭骨の年代を示さない。",
       "date_checked": "2026-11-23",
       "edition_cutoff": "2026-11-20",
@@ -173,14 +192,14 @@
         "S-B01-020",
         "S-B01-003"
       ],
-      "claim": "1992年予報p.77は標本KNM-RU 18340を地点R107のHiwegi Formationとして扱い、風化する石灰質の層の上の骨が集まった堆積物から採取されたと記す。暫定記載は原標本の型取りと写真に基づく。2020年の頭骨の再調査は同じ番号の標本であり、研究はマイクロCTを使い新種の基準標本とした。",
+      "claim": "1992年予報p.77は標本KNM-RU 18340を地点R107のHiwegi Formationとして扱い、風化した石灰質の硬い層（calcrete）の上に残った、骨が集まる堆積物から採取されたと記す。暫定記載は原標本の型から作った複製と原標本の写真に基づく。2020年の頭骨の再調査は同じ番号の標本であり、研究はマイクロCTを使い新種の基準標本とした。 2020年の研究は、1992年の比較についてRhampholeonに最も近いと提案したと振り返る。",
       "exact_locations": [
         "Rieppel et al. 1992 p.77 左欄の標本、採集状況、記載材料の段落",
-        "Čerňanský et al. 2020 Abstract、Systematic palaeontologyのHolotype、Fig. 2"
+        "Čerňanský et al. 2020 Abstract、Systematic palaeontologyのHolotype、Fig. 2、Taxonomic allocation of KNM-RU 18340"
       ],
       "importance": "本文の中心",
       "kind": "一次資料の指定箇所の確認",
-      "limits": "1992年予報pp.78–80・図1/2、原採集台帳、付着物の再分析、同じ地点の岩石と標本の層準対応は未確認。",
+      "limits": "1992年予報pp.78–80・図1/2、原採集台帳、付着物の再分析、同じ地点の岩石と標本の層準対応は未確認。 Rhampholeonの比較は2020年論文による振り返り。1992年原誌p.77の確認だけでは比較の最終結論を決めない。",
       "sample_size_or_trials": "同一の化石標本1件。1992年と2020年の二報を化石2点と数えない。",
       "status": "裏付けあり（限定範囲）",
       "scientific_acceptance": false,
@@ -189,7 +208,7 @@
         "SCF-CH03-P001",
         "SCF-CH03-P002"
       ],
-      "independent_review": "初稿の確認は作成担当のみ。別担当のレビュー待ち。"
+      "independent_review": "別担当によるv0.1の指摘を反映。v0.2は再確認待ち。"
     },
     {
       "id": "C-B01-164",
@@ -205,14 +224,14 @@
         "S-B01-080",
         "S-B01-081"
       ],
-      "claim": "1964年のR107（掲載上はKiahera series）の試料KA 336、336Rは火山灰を含む堆積物から個々に採った大型の自形黒雲母。カリウム・アルゴン法で14.6±1.4 Maと15.9±1.5 Ma。1964年のp.174は15.3±1.5 Ma、1965年のAppendixは15.2±1.5 Ma。1965年のTable 4は同じ個別測定値と試料番号を掲げる。",
+      "claim": "1964年のR107（掲載上はKiahera series）の試料KA 336、336Rは火山灰を含む堆積物から一粒ずつ採った粗粒の自形黒雲母。カリウム・アルゴン法で14.6±1.4 Maと15.9±1.5 Ma。1964年のp.174は15.3±1.5 Ma、1965年のAppendixは15.2±1.5 Ma。1965年のTable 4は同じ個別測定値と試料番号を掲げる。",
       "exact_locations": [
         "Evernden et al. 1964 pp.174, 176（KA 336, 336R）",
-        "Evernden & Curtis 1965 Table 4、Appendix KA 336, 336R"
+        "Evernden & Curtis 1965 p.351 Table 4、p.360 Appendix KA 336, 336R"
       ],
       "importance": "本文の中心",
       "kind": "一次資料の指定箇所の確認",
-      "limits": "集約表示の違いの原因は未確定。小数第1位の違いを別々の岩石年代の証拠にしない。頭骨を測った値でも、頭骨の層と同じだと確かめた値でもない。",
+      "limits": "集約表示の違いの原因は未確定。小数第1位の違いを別々の岩石年代の証拠にしない。頭骨を測った値でも、頭骨の層と同じだと確かめた値でもない。 1964年p.174は大きな標準偏差を踏まえて、16–18 Maも可能と述べた。ここで新たに計算した区間ではない。",
       "sample_size_or_trials": "同じ採集資料の番号KA 336と再測定番号KA 336R。別々の層から採った2試料として扱わない。",
       "status": "裏付けあり（限定範囲）",
       "scientific_acceptance": false,
@@ -220,7 +239,7 @@
       "paragraph_ids": [
         "SCF-CH03-P002"
       ],
-      "independent_review": "初稿の確認は作成担当のみ。別担当のレビュー待ち。"
+      "independent_review": "別担当によるv0.1の指摘を反映。v0.2は再確認待ち。"
     },
     {
       "id": "C-B01-165",
@@ -240,7 +259,7 @@
       ],
       "claim": "PickfordはR106–R107地域で複数の層が対象となったことを示す。FoxらはFig. 3説明でR107をHiwegi層のFossil Bed/Grit MemberのR106とおおむね同じ層準に置く。Čerňanskýらは標本付着物などから、頭骨の層をHiwegi層基底付近と推定する。地点の大まかな表示を一標本の地層の確定に使えない。",
       "exact_locations": [
-        "Pickford 1986 pp.40–41, 44–45",
+        "Pickford 1986 pp.39–40、42",
         "Fox et al. 2025 p.7 Table 2、p.8 Fig. 3説明",
         "Čerňanský et al. 2020 Supplementary Data 1 PDF p.2 Geological setting"
       ],
@@ -254,7 +273,7 @@
       "paragraph_ids": [
         "SCF-CH03-P003"
       ],
-      "independent_review": "初稿の確認は作成担当のみ。別担当のレビュー待ち。"
+      "independent_review": "別担当によるv0.1の指摘を反映。v0.2は再確認待ち。"
     },
     {
       "id": "C-B01-166",
@@ -270,20 +289,20 @@
         "S-B01-084",
         "S-B01-077"
       ],
-      "claim": "Drakeらの1988年論文の公開要旨は、ルシンガ島、ムファンガノ島、カルングにわたる下部Kisingiri層序について、カリウム・アルゴン法で約17.8 Maの50万年未満の期間に堆積したと報告する。Peppeらの2009年論文p.450が紹介する17.9±0.16 Maは引用箇所の集約値として区別する。",
+      "claim": "Drakeらの1988年論文の公開要旨は、ルシンガ島、ムファンガノ島、カルングにわたる下部Kisingiri層序について、試料を加熱して溶かし、アルゴンを取り出すカリウム・アルゴン法の結果に基づき、約17.8 Maの時期に50万年未満で堆積したと報告する。Peppeらの2009年論文p.450が紹介する17.9±0.16 Maは引用箇所の集約値として区別する。",
       "exact_locations": [
         "Drake et al. 1988 Abstract",
         "Peppe et al. 2009 p.450（PDF p.5）"
       ],
       "importance": "原資料の確認範囲",
       "kind": "一次資料の指定箇所の確認",
-      "limits": "1988年の個別試料表を未取得。要旨の範囲と2009年に引用された5値の集まりを同一母集団と確定しない。",
+      "limits": "1988年の個別試料表を未取得。要旨の範囲と2009年に引用された5値の集まりを同一母集団と確定しない。 17.8 Maと50万年未満は要旨が記す地域の推定年代と堆積期間で、17.9±0.16 Maは別資料を介した集約値である。",
       "sample_size_or_trials": "1988要旨の集計対象は複数地域。1988年の原表の反復数はこの要旨から確定しない。",
       "status": "裏付けあり（限定範囲）",
       "scientific_acceptance": false,
       "date_checked": "2026-11-23",
       "paragraph_ids": [],
-      "independent_review": "初稿の確認は作成担当のみ。別担当のレビュー待ち。"
+      "independent_review": "別担当によるv0.1の指摘を反映。v0.2は再確認待ち。"
     }
   ],
   "new_searches": [
@@ -327,11 +346,13 @@
         "https://ajsonline.org/api/v1/articles/59043-potassium-argon-dates-and-the-cenozoic-mammalian-chronology-of-north-america.pdf",
         "https://in-africa.org/wp-content/uploads/2012/12/Evernden-et-al-1965-CA-K-Ar-dating-E-Africa-ESA-sites.pdf",
         "https://rhinoresourcecenter.com/wp-content/uploads/2026/03/2022-Wong-Nile-rhino.pdf",
-        "https://www.rhinoresourcecenter.com/pdf_files/139/1394331811.pdf",
+        "https://rhinoresourcecenter.com/wp-content/uploads/2014/03/1394331811.pdf",
         "https://www.lyellcollection.org/doi/10.1144/gsjgs.145.3.0479",
-        "https://www.researchgate.net/publication/249546327_New_chronology_for_the_Early_Miocene_mammalian_faunas_of_Kisingiri_Western_Kenya"
+        "https://www.researchgate.net/publication/249546327_New_chronology_for_the_Early_Miocene_mammalian_faunas_of_Kisingiri_Western_Kenya",
+        "https://www.journals.uchicago.edu/doi/abs/10.1086/200619",
+        "https://api.crossref.org/works/10.1144%2Fgsjgs.145.3.0479"
       ],
-      "result": "1964年の試料と個別の測定値、1965年の同じ測定2件と別の集約表示、前後する地点の地層の評価を確認。Drake 1988の本文・個別測定表は未取得。"
+      "result": "1964年の試料と個別の測定値、1965年の同じ測定2件と別の集約表示、前後する地点の地層の評価を確認。Drake 1988の本文・個別測定表は未取得。 Pickford資料は初稿のリンクが再取得時に404だったため稼働中のPDF URLへ更新。"
     }
   ],
   "new_unresolved": [],
