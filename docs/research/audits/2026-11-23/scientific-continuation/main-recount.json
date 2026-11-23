@@ -202,5 +202,6 @@
   "errors": [],
   "input_manifest_count": 277,
   "input_manifest_sha256": "46bf9ace78b35bd260b3d485a67d2a643ffbae4a8ccd99e63494c1070e888061",
-  "reproduce": "git worktree add --detach <場所> 597a364dea4fc98d5d1d74b01aa897e7ab12919d; python3 scripts/recount_post37.py --repo <場所> --output <場所の外のJSON>"
+  "reproduce": "git worktree add --detach <場所> 597a364dea4fc98d5d1d74b01aa897e7ab12919d; python3 scripts/recount_post37.py --repo <場所> --output <場所の外のJSON>",
+  "manifest_digest_method": "json.dumps(input_manifest, ensure_ascii=False, separators=(',', ':'), sort_keys=True).encode('utf-8') の SHA-256"
 }

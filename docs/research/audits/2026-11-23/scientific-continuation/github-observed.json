@@ -46,9 +46,116 @@
   "reported_later_manuscript": {
     "characters": 206677,
     "paragraphs": 987,
-    "status": "not_located",
+    "status": "integrated_file_not_located_component_candidates_found",
     "mention": "PR #44本文",
-    "scope": "公開ブランチの到達可能な履歴・先端、PR #41〜#44のhead、現環境の添付。未公開の作業環境は調べられない。"
+    "scope": "公開ブランチの到達可能な履歴・先端、PR #41〜#44のhead、現環境の添付。未公開の作業環境は調べられない。",
+    "search_provenance": {
+      "ref_contents_command": "git grep -I -l -E '206,677|206677|987段落' <全公開ブランチの先端SHA> -- README.md docs/research research/batches/B19",
+      "ref_results": "main、PR #44先端を含む公開ブランチの調査対象に一致なし",
+      "other_checks": [
+        "git log --all -- docs/research/current-manuscript-additions.json",
+        "git log --all -- research/batches/B19/followups/2026-11-23-integrated-book/manuscript-state.json",
+        "git log --branches --remotes --not main --since=2026-11-23T00:00:00Z",
+        "PR #41〜#44の先端・マージ履歴、現環境の添付を確認"
+      ],
+      "public_refs": [
+        "597a364dea4fc98d5d1d74b01aa897e7ab12919d refs/remotes/origin/HEAD",
+        "a5a502a5e4e70c69890b245ecf7fea3471fc852c refs/remotes/origin/docs/chameleon-research-plan-20261120",
+        "597a364dea4fc98d5d1d74b01aa897e7ab12919d refs/remotes/origin/main",
+        "16ab99800a2237309ebb3e69abf4885a7a65fa9d refs/remotes/origin/maintenance/reconcile-20261121",
+        "5411c6de9359879eacc164296ddd85c46e931a6e refs/remotes/origin/maintenance/reconcile-merged-20261121",
+        "da36bb4978338d43afddabac530a8050f37d0354 refs/remotes/origin/maintenance/research-followup-20261121",
+        "4081f65af332ef01fe591998e3659c1249a362ee refs/remotes/origin/maintenance/research-management-20261121",
+        "fb0ec6af92567446323b8dde5a4893dcf2c81058 refs/remotes/origin/research/B00-foundation-20261120",
+        "a8d85c0520c0e473349550dba51d2e6378d395a3 refs/remotes/origin/research/B01-evolution-distribution-20261121",
+        "138e69fb92c10802230197c612b79a2e3fe86760 refs/remotes/origin/research/B02-anatomy-20261121",
+        "827adc53ec926eb1ff61e666333c224fbeb01e97 refs/remotes/origin/research/B02-followup-20261121",
+        "f3d906d40e2201003e8c2134146e9ef35df8b3be refs/remotes/origin/research/B02-growth-followup-20261121",
+        "af06b07e2d6fbc0caf6823ce35188eedb620eae0 refs/remotes/origin/research/B02-growth-thesis-20261122",
+        "8838572a48dfb6d5a38ba7d7083dd0ad9794505d refs/remotes/origin/research/B03-color-evidence-initial-20261121",
+        "10264b16fbe99add1ab97d9ff442f9742bc12ede refs/remotes/origin/research/B03-color-followup-20261121",
+        "5fe957852da5b37bf46098f056e84545423533d8 refs/remotes/origin/research/B03-followup-20261121",
+        "e50041ad47b27bab89c95b37077a3519ba6a3181 refs/remotes/origin/research/B04-followup-20261121",
+        "c601e80d73e3465c35cfd3d6a1a8d78c35ca473b refs/remotes/origin/research/B04-senses-20261121",
+        "07b8036f28cc65603100f49028979fb2c3aea2d4 refs/remotes/origin/research/B04-voucher-recheck-20261122",
+        "d368b67c934572a05dd50e9e7eec81e33ab24f8d refs/remotes/origin/research/B05-feeding-20261121",
+        "68375b92d03c9e39e73e46cd7f8159939e399805 refs/remotes/origin/research/B05-followup-20261121",
+        "55418c961c63ca89474eb501c0cf359fffe4fce2 refs/remotes/origin/research/B06-environment-20261121",
+        "9e54dafcc60c07f8d02236cd2bce69d7633cfb71 refs/remotes/origin/research/B06-thermal-methods-20261122",
+        "de5205192bb9c863543d6d962cac7855142f53f0 refs/remotes/origin/research/B07-behavior-20261121",
+        "afbe3795cdfabc85f4cd4aa79ab06484f9038a62 refs/remotes/origin/research/B08-life-history-20261121",
+        "02a3f54ae2d532186f1b4f5ca3bfe740315c9c59 refs/remotes/origin/research/B08-sex-methods-20261122",
+        "97c7e054c8fdc3ae4bb22d7578d34985f1568669 refs/remotes/origin/research/B09-regions-20261121",
+        "f6ce587f61f9951ac200aedc669716017872c933 refs/remotes/origin/research/B09-seasonal-followup-20261122",
+        "7505468f1eaaf8948d78bf9894e976b82990cc46 refs/remotes/origin/research/B11-history-20261122",
+        "38c8db28260816729062c7b410d88bb325f68712 refs/remotes/origin/research/B12-culture-20261122",
+        "8dc30bc81bed3b78c331610123df056617530205 refs/remotes/origin/research/B13-japan-culture-20261122",
+        "d40b6240d14f13b129a2917262ab84abcac7c440 refs/remotes/origin/research/B14-research-history-20261122",
+        "0ce861a03e2e486c92be4275dc0b6fa8bd181682 refs/remotes/origin/research/B15-observation-welfare-20261122",
+        "b0364d1a6cbe0aea9aa7f6eb2a3ce02a121ea093 refs/remotes/origin/research/B16-trade-20261121",
+        "a7d8671d52a51d2b75a2fcc0f238852466f48d07 refs/remotes/origin/research/B17-conservation-20261122",
+        "3b48cd745b4fb5d4ca62b15f8fb64b4bd6823759 refs/remotes/origin/research/B18-synthesis-applications-20261122",
+        "0d8335a7d2642f306b54f2803dc12dfe013e86de refs/remotes/origin/research/B19-B10-parallel-audit-20261122",
+        "b600720a323388d17b5869a8db9a1e683cc0198f refs/remotes/origin/research/B19-color-chapters-20261122",
+        "240005c9203c845c2feb54f41c824c0d767e088d refs/remotes/origin/research/B19-intake-20261121",
+        "df7eef6b5be8d021abee40ac54e356cb33941767 refs/remotes/origin/research/B19-manuscript-expansion-20261121",
+        "01820b2f5fda4c0430ee8b1826df515980b8783c refs/remotes/origin/research/post37-evidence-book-20261122",
+        "c2854525e6e2e1cccc986dd389d412ecc474bc83 refs/remotes/origin/research/reconcile-and-expand-20261122",
+        "c3388819400f2cb22bf35cb178d74d7930efd376 refs/remotes/origin/research/recovery-audit-20261122",
+        "0b5041b20a93fccd294bf7e675cc474d3334700b refs/remotes/origin/research/recovery-completion-20261122",
+        "a0a82d4a30ec6189f4c3e22886ced03baea9f4b5 refs/remotes/origin/research/recovery-scientific-20261123",
+        "c7540be4b5f1dc206857de7937838d75a91256cd refs/remotes/origin/research/restore-pr42-main-20261122",
+        "1b91d3ebfc904563159bce564c10bdd705fd7035 refs/remotes/origin/research/scientific-completion-20261123"
+      ],
+      "observed_jst": "2026-11-23T21:38:43+09:00"
+    },
+    "candidate_comparison": {
+      "scope": "別担当AIがPR #44の正本と未選択の改訂版を比較。報告値を再現できる。未取得の統合ファイルとの同一性は未判定。採用は原資料とレビューの確認後。",
+      "deltas": [
+        {
+          "path": "research/batches/B01/followups/2026-11-23-recovery-inputs/paragraph-map.json",
+          "paragraph_id": "RCI-CH03-P001",
+          "replaces": "ME-CH03-P003",
+          "delta": 106,
+          "paragraphs_added": 0
+        },
+        {
+          "path": "research/batches/B14/followups/2026-11-23-recovery-browne/paragraph-map.json",
+          "paragraph_id": "RB-CH25-P006",
+          "replaces": "P-CH25-006",
+          "delta": 53,
+          "paragraphs_added": 0
+        },
+        {
+          "path": "research/batches/B16/followups/2026-11-23-recovery-trade/paragraph-map.json",
+          "paragraph_id": "RT-CH28-P021",
+          "replaces": "R2-CH28-P021",
+          "delta": 48,
+          "paragraphs_added": 0
+        },
+        {
+          "path": "research/batches/B16/followups/2026-11-23-recovery-trade/paragraph-map.json",
+          "paragraph_id": "RT-CH28-P022",
+          "replaces": "HH-CH28-P022",
+          "delta": 97,
+          "paragraphs_added": 0
+        },
+        {
+          "path": "research/batches/B18/followups/2026-11-23-recovery-videos/paragraph-map.json",
+          "paragraph_id": "RCV-CH30-P001",
+          "replaces": null,
+          "delta": 265,
+          "paragraphs_added": 1
+        },
+        {
+          "path": "research/batches/B18/followups/2026-11-23-recovery-videos/paragraph-map.json",
+          "paragraph_id": "RCV-CH30-P002",
+          "replaces": null,
+          "delta": 261,
+          "paragraphs_added": 1
+        }
+      ]
+    }
   },
   "baseline_checks": {
     "unittest_passed": 109,

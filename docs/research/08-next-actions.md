@@ -2,7 +2,7 @@
 
 PR #44の成果を含む main `597a364dea4fc98d5d1d74b01aa897e7ab12919d` から調査を再開しました。[開始時の確認記録](audits/2026-11-23/scientific-continuation/github-observed.json) ／ [PR #44までの通読版](../../research/batches/B19/followups/2026-11-23-integrated-book/README.md) ／ [PR #44が保存した原資料の確認](audits/2026-11-23/recovery-continuation/mechanisms/README-recovery-continuation.md)
 
-次の調査は、字数を増やす目的でなく、各質問の受入を妨げる原資料から進めます。30章すべての質問別不足と開始資料は[章の点検](audits/2026-11-23/scientific-completion/chapter-acceptance-assessment.md)、全20単位の引継ぎは[担当別一覧](audits/2026-11-23/scientific-completion/batch-review.md)です。
+各質問の受入を妨げる原資料から順に確認します。30章すべての質問別不足と開始資料は[章の点検](audits/2026-11-23/scientific-completion/chapter-acceptance-assessment.md)、全20単位の引継ぎは[担当別一覧](audits/2026-11-23/scientific-completion/batch-review.md)です。
 
 ## 優先する五つの原資料
 
