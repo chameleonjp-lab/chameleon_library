@@ -1,0 +1,1174 @@
+{
+  "schema_version": "1.0",
+  "scope": "CH20の選定説明9段落、原記載・旧標本4段落、CH02の46/43整合置換1段落。旧稿は変更しない。",
+  "integration_order": "P001をP-CH20-T0040-001前へ置き、P002〜009を直前SEL段落の後へ連続配置。P009直後にeditorial_blocksの表を一度表示。その他は明示したinsert_after/replacesを使う。",
+  "paragraphs": [
+    {
+      "paragraph_id": "SEL-CH20-P001",
+      "chapter_id": "CH20",
+      "section": "どの30種を、何のために比べるか",
+      "text": "この章では、採用する241種のうち30種を、違いを具体的に読むための事例として取り上げる。選び方には記録がある。最初の企画は、全ての属を含め、主な地域、暮らす場所、体の大きさ、繁殖の違い、研究の豊富さを比べ、30種前後を本文配分の目安にすると定めていた。その後に作られた30種表には、一種ずつ取り上げる理由が残っている。今ここで説明する選定の歴史は、この二つの記録に基づく。",
+      "claim_ids": [
+        "C-B10-116",
+        "C-B10-117"
+      ],
+      "source_ids": [
+        "S-B00-008",
+        "S-B10-002",
+        "S-B10-001"
+      ],
+      "question_ids": [
+        "Q20-01"
+      ],
+      "source_locations": [
+        {
+          "source_id": "S-B00-008",
+          "claim_id": "C-B10-116",
+          "locator": "00-research-plan.md 初期コミットe4ae2c4「代表的な種の比較方法」; B09候補JSON 初回コミット97c7e05 selection_status/method/records"
+        },
+        {
+          "source_id": "S-B10-002",
+          "claim_id": "C-B10-116",
+          "locator": "00-research-plan.md 初期コミットe4ae2c4「代表的な種の比較方法」; B09候補JSON 初回コミット97c7e05 selection_status/method/records"
+        },
+        {
+          "source_id": "S-B10-001",
+          "claim_id": "C-B10-117",
+          "locator": "B09候補JSON全30件、初回97c7e05と基準版; B00 species-index.json全241行とgenus_counts"
+        },
+        {
+          "source_id": "S-B10-002",
+          "claim_id": "C-B10-117",
+          "locator": "B09候補JSON全30件、初回97c7e05と基準版; B00 species-index.json全241行とgenus_counts"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-116",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B00-008",
+            "S-B10-002"
+          ],
+          "exact_locations": [
+            "00-research-plan.md 初期コミットe4ae2c4「代表的な種の比較方法」",
+            "B09候補JSON 初回コミット97c7e05 selection_status/method/records"
+          ],
+          "limitations": "六軸を全241種で採点した記録や30種の科学的最適化は、この検索範囲で見つからない。"
+        },
+        {
+          "claim_id": "C-B10-117",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B10-001",
+            "S-B10-002"
+          ],
+          "exact_locations": [
+            "B09候補JSON全30件、初回97c7e05と基準版",
+            "B00 species-index.json全241行とgenus_counts"
+          ],
+          "limitations": "全科の生態や研究頻度の割合をこの30種の割合から推定しない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-23-selection-originals/CH20-additions.md",
+      "text_sha256": "b4609800332ed21c1d0402d2ae65c40acdf02e520fd29e8edd4fbfc904f6ca99",
+      "body_characters_excluding_whitespace": 187,
+      "scientific_accepted": false,
+      "scientific_acceptance_completed": false,
+      "chapter_accepted": false,
+      "review_state": "v0.2改訂。初稿の別担当検証と指摘採否を完了、改訂版の独立再確認待ち。",
+      "insert_before_paragraph_id": "P-CH20-T0040-001",
+      "initial_independent_review": {
+        "reviewer": "/root",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "new_revision_recheck_pending": true
+      }
+    },
+    {
+      "paragraph_id": "SEL-CH20-P002",
+      "chapter_id": "CH20",
+      "section": "どの30種を、何のために比べるか",
+      "text": "ただし、企画に掲げた比較項目と、当時に調べ終えた項目は同じではない。30種表は地域・環境・名前の変化を調べる目的を明示する一方、繁殖や体サイズは追加調査の課題として残していた。全241種に点数を付けて上位30種を選んだ記録も、残る211種を一種ずつ退けた理由も、今回確認した選定記録にはない。30は科学的に導かれた最適数ではなく、読み進められる分量を考えた目安だった。",
+      "claim_ids": [
+        "C-B10-116",
+        "C-B10-123"
+      ],
+      "source_ids": [
+        "S-B00-008",
+        "S-B10-002",
+        "S-B10-001",
+        "S-B10-003",
+        "S-B10-004",
+        "S-B10-021",
+        "S-B10-025",
+        "S-B10-027",
+        "S-B08-006"
+      ],
+      "question_ids": [
+        "Q20-01"
+      ],
+      "source_locations": [
+        {
+          "source_id": "S-B00-008",
+          "claim_id": "C-B10-116",
+          "locator": "00-research-plan.md 初期コミットe4ae2c4「代表的な種の比較方法」; B09候補JSON 初回コミット97c7e05 selection_status/method/records"
+        },
+        {
+          "source_id": "S-B10-002",
+          "claim_id": "C-B10-116",
+          "locator": "00-research-plan.md 初期コミットe4ae2c4「代表的な種の比較方法」; B09候補JSON 初回コミット97c7e05 selection_status/method/records"
+        },
+        {
+          "source_id": "S-B10-001",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B10-002",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B10-003",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B10-004",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B10-021",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B10-025",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B10-027",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B08-006",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-116",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B00-008",
+            "S-B10-002"
+          ],
+          "exact_locations": [
+            "00-research-plan.md 初期コミットe4ae2c4「代表的な種の比較方法」",
+            "B09候補JSON 初回コミット97c7e05 selection_status/method/records"
+          ],
+          "limitations": "六軸を全241種で採点した記録や30種の科学的最適化は、この検索範囲で見つからない。"
+        },
+        {
+          "claim_id": "C-B10-123",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B10-001",
+            "S-B10-002",
+            "S-B10-003",
+            "S-B10-004",
+            "S-B10-021",
+            "S-B10-025",
+            "S-B10-027",
+            "S-B08-006"
+          ],
+          "exact_locations": [
+            "selection-provenance.json",
+            "selection-matrix.json",
+            "SEL-CH20-P001〜P009とtable-block.mdの30種表"
+          ],
+          "limitations": "科学的な最適選抜、全241種の典型、飼育推奨、全30種の解説完成を意味しない。質問Q20-02〜05とU-B10-024などは別に残る。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-23-selection-originals/CH20-additions.md",
+      "text_sha256": "ccbf37aa381b21c24db54fb638bbec5cfd0c36d7248fb1b803798f8bc532cb85",
+      "body_characters_excluding_whitespace": 184,
+      "scientific_accepted": false,
+      "scientific_acceptance_completed": false,
+      "chapter_accepted": false,
+      "review_state": "v0.2改訂。初稿の別担当検証と指摘採否を完了、改訂版の独立再確認待ち。",
+      "insert_after_paragraph_id": "SEL-CH20-P001",
+      "initial_independent_review": {
+        "reviewer": "/root",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "new_revision_recheck_pending": true
+      }
+    },
+    {
+      "paragraph_id": "SEL-CH20-P003",
+      "chapter_id": "CH20",
+      "section": "どの30種を、何のために比べるか",
+      "text": "まず、採用する12属を全て含める。一つの属から選ぶ数は1〜5種で、各属の総種数に比例させてはいない。地域を比べる入口として、セーシェルのArchaius tigris、マダガスカルの複数の仲間、コモロのFurcifer cephalolepisとF. polleni、SocotraのChamaeleo monachusを置く。アフリカ大陸の地域差に加え、中東を調べるC. calyptratus、南アジアを調べるC. zeylanicusも含める。これは選定表に記された比較の目的であり、この短い一覧で各種の自然分布全域が確認されたという意味ではない。",
+      "claim_ids": [
+        "C-B10-117",
+        "C-B10-118"
+      ],
+      "source_ids": [
+        "S-B10-001",
+        "S-B10-002"
+      ],
+      "question_ids": [
+        "Q20-01"
+      ],
+      "source_locations": [
+        {
+          "source_id": "S-B10-001",
+          "claim_id": "C-B10-117",
+          "locator": "B09候補JSON全30件、初回97c7e05と基準版; B00 species-index.json全241行とgenus_counts"
+        },
+        {
+          "source_id": "S-B10-002",
+          "claim_id": "C-B10-117",
+          "locator": "B09候補JSON全30件、初回97c7e05と基準版; B00 species-index.json全241行とgenus_counts"
+        },
+        {
+          "source_id": "S-B10-002",
+          "claim_id": "C-B10-118",
+          "locator": "B09候補JSON records全30件 selection_reason/region_comparison_hint/environment_and_record_scope"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-117",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B10-001",
+            "S-B10-002"
+          ],
+          "exact_locations": [
+            "B09候補JSON全30件、初回97c7e05と基準版",
+            "B00 species-index.json全241行とgenus_counts"
+          ],
+          "limitations": "全科の生態や研究頻度の割合をこの30種の割合から推定しない。"
+        },
+        {
+          "claim_id": "C-B10-118",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B10-002"
+          ],
+          "exact_locations": [
+            "B09候補JSON records全30件 selection_reason/region_comparison_hint/environment_and_record_scope"
+          ],
+          "limitations": "この欄を最新の完全な分布一覧や、各種の生息環境全域の確認済み記録に変換しない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-23-selection-originals/CH20-additions.md",
+      "text_sha256": "649b7c5cefd9b8f2ac5cb2155b844fb3c7e3a3cf59992ee699a5ceda0ff9c567",
+      "body_characters_excluding_whitespace": 271,
+      "scientific_accepted": false,
+      "scientific_acceptance_completed": false,
+      "chapter_accepted": false,
+      "review_state": "v0.2改訂。初稿の別担当検証と指摘採否を完了、改訂版の独立再確認待ち。",
+      "insert_after_paragraph_id": "SEL-CH20-P002",
+      "initial_independent_review": {
+        "reviewer": "/root",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "new_revision_recheck_pending": true
+      }
+    },
+    {
+      "paragraph_id": "SEL-CH20-P004",
+      "chapter_id": "CH20",
+      "section": "どの30種を、何のために比べるか",
+      "text": "暮らす場所は、地面か木の上かという二択だけでは捉えにくい。Brookesia micraの原記載には、日中は地上で活動し、夜には地上5〜10 cmの小枝にとまることが記されている。Nadzikambia franklinaeの記載には、夜間に5〜8 mの高さで見つけた例がある。昼夜を分けると、地表で暮らす種にも枝を使う時間があると分かる。選定表では、さらに乾燥地を調べるChamaeleo namaquensisと森林の仲間を対照に置いた。地域の環境と、ある時刻に体を支えていた場所を分けて読むための組合せである。",
+      "claim_ids": [
+        "C-B10-118",
+        "C-B10-119"
+      ],
+      "source_ids": [
+        "S-B10-002",
+        "S-B10-003",
+        "S-B10-021"
+      ],
+      "question_ids": [
+        "Q20-01"
+      ],
+      "source_locations": [
+        {
+          "source_id": "S-B10-002",
+          "claim_id": "C-B10-118",
+          "locator": "B09候補JSON records全30件 selection_reason/region_comparison_hint/environment_and_record_scope"
+        },
+        {
+          "source_id": "S-B10-003",
+          "claim_id": "C-B10-119",
+          "locator": "Glawほか2012 B. micra Natural history; Tolley & Conradie2026 p.228 Habitat"
+        },
+        {
+          "source_id": "S-B10-021",
+          "claim_id": "C-B10-119",
+          "locator": "Glawほか2012 B. micra Natural history; Tolley & Conradie2026 p.228 Habitat"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-118",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B10-002"
+          ],
+          "exact_locations": [
+            "B09候補JSON records全30件 selection_reason/region_comparison_hint/environment_and_record_scope"
+          ],
+          "limitations": "この欄を最新の完全な分布一覧や、各種の生息環境全域の確認済み記録に変換しない。"
+        },
+        {
+          "claim_id": "C-B10-119",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B10-003",
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "Glawほか2012 B. micra Natural history",
+            "Tolley & Conradie2026 p.228 Habitat"
+          ],
+          "limitations": "夜間のとまり場所から日中の活動や樹冠全域の利用頻度を決めない。高さの平均や全個体の範囲ではない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-23-selection-originals/CH20-additions.md",
+      "text_sha256": "da542db93bdb0166311e8e05b520e7920c7af8ae018806c3413d44a1eb140bdc",
+      "body_characters_excluding_whitespace": 253,
+      "scientific_accepted": false,
+      "scientific_acceptance_completed": false,
+      "chapter_accepted": false,
+      "review_state": "v0.2改訂。初稿の別担当検証と指摘採否を完了、改訂版の独立再確認待ち。",
+      "insert_after_paragraph_id": "SEL-CH20-P003",
+      "initial_independent_review": {
+        "reviewer": "/root",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "new_revision_recheck_pending": true
+      }
+    },
+    {
+      "paragraph_id": "SEL-CH20-P005",
+      "chapter_id": "CH20",
+      "section": "どの30種を、何のために比べるか",
+      "text": "体の大きさの比較には、小さなBrookesia nanaと、より大きいCalumma parsoniiなどを使う。ただし測る場所をそろえる。吻の先から総排泄孔までを測る頭胴長で見ると、B. nanaの原記載の雄は13.5 mm、雌は19.2 mmで、どちらも一標本の値である。舌の運動を調べた別の研究のC. parsoniiは194 mmの一個体だった。この対照は大きさの違いを示すが、保存標本と実験個体では条件が違う。二つの種の最小値・最大値・平均値の順位を決める比較にはしない。",
+      "claim_ids": [
+        "C-B10-120"
+      ],
+      "source_ids": [
+        "S-B10-004",
+        "S-B10-027"
+      ],
+      "question_ids": [
+        "Q20-01"
+      ],
+      "source_locations": [
+        {
+          "source_id": "S-B10-004",
+          "claim_id": "C-B10-120",
+          "locator": "Glawほか2021 p.2 Holotype/Paratype/Diagnosis; Anderson2016 p.3 Table 1と表注"
+        },
+        {
+          "source_id": "S-B10-027",
+          "claim_id": "C-B10-120",
+          "locator": "Glawほか2021 p.2 Holotype/Paratype/Diagnosis; Anderson2016 p.3 Table 1と表注"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-120",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B10-004",
+            "S-B10-027"
+          ],
+          "exact_locations": [
+            "Glawほか2021 p.2 Holotype/Paratype/Diagnosis",
+            "Anderson2016 p.3 Table 1と表注"
+          ],
+          "limitations": "標本と実験個体の比較で、性・保存条件・標本数はそろわない。種の最小/最大/平均の順位を付けない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-23-selection-originals/CH20-additions.md",
+      "text_sha256": "10567b5cfa84e702a6a1a3026a1869cdeb1da314c4fe2ac9e045204cf3b7fb1c",
+      "body_characters_excluding_whitespace": 234,
+      "scientific_accepted": false,
+      "scientific_acceptance_completed": false,
+      "chapter_accepted": false,
+      "review_state": "v0.2改訂。初稿の別担当検証と指摘採否を完了、改訂版の独立再確認待ち。",
+      "insert_after_paragraph_id": "SEL-CH20-P004",
+      "initial_independent_review": {
+        "reviewer": "/root",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "new_revision_recheck_pending": true
+      }
+    },
+    {
+      "paragraph_id": "SEL-CH20-P006",
+      "chapter_id": "CH20",
+      "section": "どの30種を、何のために比べるか",
+      "text": "繁殖にも、実際の記録を確かめてから比較を加える。Bradypodion pumilumを調べた研究は、子を産む種として扱い、母6個体と、それぞれが一回に産んだ子の集団を解析した。一方、Rhampholeon spectrumには、飼育下の雌一個体が二つの卵を産んだ記録がある。卵を外へ産む卵生と、子を産む胎生を比べる入口になる。ただし、これは今確認した二つの資料に基づく説明であり、最初に30種を選んだ時点で全種の繁殖を確認済みだったことにはしない。産む数や季節、成長の速さは、各種の資料ごとに確かめる。",
+      "claim_ids": [
+        "C-B10-121",
+        "C-B10-116"
+      ],
+      "source_ids": [
+        "S-B08-006",
+        "S-B10-025",
+        "S-B00-008",
+        "S-B10-002"
+      ],
+      "question_ids": [
+        "Q20-01"
+      ],
+      "source_locations": [
+        {
+          "source_id": "S-B08-006",
+          "claim_id": "C-B10-121",
+          "locator": "Tolleyほか2014 p.47 Abstract; p.48 Materials and methods / Multiple paternity; p.51 Sperm storage; Wild1994 p.34 Reproduction"
+        },
+        {
+          "source_id": "S-B10-025",
+          "claim_id": "C-B10-121",
+          "locator": "Tolleyほか2014 p.47 Abstract; p.48 Materials and methods / Multiple paternity; p.51 Sperm storage; Wild1994 p.34 Reproduction"
+        },
+        {
+          "source_id": "S-B00-008",
+          "claim_id": "C-B10-116",
+          "locator": "00-research-plan.md 初期コミットe4ae2c4「代表的な種の比較方法」; B09候補JSON 初回コミット97c7e05 selection_status/method/records"
+        },
+        {
+          "source_id": "S-B10-002",
+          "claim_id": "C-B10-116",
+          "locator": "00-research-plan.md 初期コミットe4ae2c4「代表的な種の比較方法」; B09候補JSON 初回コミット97c7e05 selection_status/method/records"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-121",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B08-006",
+            "S-B10-025"
+          ],
+          "exact_locations": [
+            "Tolleyほか2014 p.47 Abstract; p.48 Materials and methods / Multiple paternity; p.51 Sperm storage",
+            "Wild1994 p.34 Reproduction"
+          ],
+          "limitations": "この二例から全30種の繁殖様式・一腹数・季節性を確定しない。1994年の体内卵2雌と産卵雌は重複不明で3雌と合算しない。B.pumilum組織標本46雌を親子解析6母と同じ分母にしない。"
+        },
+        {
+          "claim_id": "C-B10-116",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B00-008",
+            "S-B10-002"
+          ],
+          "exact_locations": [
+            "00-research-plan.md 初期コミットe4ae2c4「代表的な種の比較方法」",
+            "B09候補JSON 初回コミット97c7e05 selection_status/method/records"
+          ],
+          "limitations": "六軸を全241種で採点した記録や30種の科学的最適化は、この検索範囲で見つからない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-23-selection-originals/CH20-additions.md",
+      "text_sha256": "1a5431e0470299a20586b70a118d389279d40bd643e17f4abea0364298007c96",
+      "body_characters_excluding_whitespace": 250,
+      "scientific_accepted": false,
+      "scientific_acceptance_completed": false,
+      "chapter_accepted": false,
+      "review_state": "v0.2改訂。初稿の別担当検証と指摘採否を完了、改訂版の独立再確認待ち。",
+      "insert_after_paragraph_id": "SEL-CH20-P005",
+      "initial_independent_review": {
+        "reviewer": "/root",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "new_revision_recheck_pending": true
+      }
+    },
+    {
+      "paragraph_id": "SEL-CH20-P007",
+      "chapter_id": "CH20",
+      "section": "どの30種を、何のために比べるか",
+      "text": "資料が豊富な種だけを並べると、まだ分からない部分が見えにくくなる。選定表は、資料の少ない属を外さないためにPalleon nasusを、北東アフリカの情報不足を検討するためにTrioceros affinisを含めた。またKinyongia fischeriやCalummaの新しい種、Nadzikambia franklinaeは、古い名前の研究が今のどの種に当たるのかを考える事例になる。ここでいう資料の多寡は、この本で確認できた範囲を示す。世界の全研究を数えた順位ではない。",
+      "claim_ids": [
+        "C-B10-122"
+      ],
+      "source_ids": [
+        "S-B10-002"
+      ],
+      "question_ids": [
+        "Q20-01"
+      ],
+      "source_locations": [
+        {
+          "source_id": "S-B10-002",
+          "claim_id": "C-B10-122",
+          "locator": "B09候補JSON T0167,T0201,T0142,T0074,T0087,T0162"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-122",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B10-002"
+          ],
+          "exact_locations": [
+            "B09候補JSON T0167,T0201,T0142,T0074,T0087,T0162"
+          ],
+          "limitations": "情報量は当プロジェクトで確認した資料の偏りであり、世界全体の論文数を体系検索した順位ではない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-23-selection-originals/CH20-additions.md",
+      "text_sha256": "9ca98563215f2fd98c631312b26e904c37e97808316c37d0e21130bc437dac9f",
+      "body_characters_excluding_whitespace": 236,
+      "scientific_accepted": false,
+      "scientific_acceptance_completed": false,
+      "chapter_accepted": false,
+      "review_state": "v0.2改訂。初稿の別担当検証と指摘採否を完了、改訂版の独立再確認待ち。",
+      "insert_after_paragraph_id": "SEL-CH20-P006",
+      "initial_independent_review": {
+        "reviewer": "/root",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "new_revision_recheck_pending": true
+      }
+    },
+    {
+      "paragraph_id": "SEL-CH20-P008",
+      "chapter_id": "CH20",
+      "section": "どの30種を、何のために比べるか",
+      "text": "本版では、これらの役割を持つ30種を維持する。全属と地域の違いを入り口に、生活場所、体サイズ、繁殖、資料の不足を読み比べるためである。公開資料へ到達しやすい種、新しく記載された種、極端な大きさに目が向く偏りは残る。その偏りを明示し、種の数の割合からカメレオン科全体の典型を推定しない。30種の採用は、それぞれの原記載、自然史、保全、取引の確認が全て終わったという判定でも、飼育する種の推奨でもない。",
+      "claim_ids": [
+        "C-B10-123",
+        "C-B10-117"
+      ],
+      "source_ids": [
+        "S-B10-001",
+        "S-B10-002",
+        "S-B10-003",
+        "S-B10-004",
+        "S-B10-021",
+        "S-B10-025",
+        "S-B10-027",
+        "S-B08-006"
+      ],
+      "question_ids": [
+        "Q20-01"
+      ],
+      "source_locations": [
+        {
+          "source_id": "S-B10-001",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B10-002",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B10-003",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B10-004",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B10-021",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B10-025",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B10-027",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B08-006",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B10-001",
+          "claim_id": "C-B10-117",
+          "locator": "B09候補JSON全30件、初回97c7e05と基準版; B00 species-index.json全241行とgenus_counts"
+        },
+        {
+          "source_id": "S-B10-002",
+          "claim_id": "C-B10-117",
+          "locator": "B09候補JSON全30件、初回97c7e05と基準版; B00 species-index.json全241行とgenus_counts"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-123",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B10-001",
+            "S-B10-002",
+            "S-B10-003",
+            "S-B10-004",
+            "S-B10-021",
+            "S-B10-025",
+            "S-B10-027",
+            "S-B08-006"
+          ],
+          "exact_locations": [
+            "selection-provenance.json",
+            "selection-matrix.json",
+            "SEL-CH20-P001〜P009とtable-block.mdの30種表"
+          ],
+          "limitations": "科学的な最適選抜、全241種の典型、飼育推奨、全30種の解説完成を意味しない。質問Q20-02〜05とU-B10-024などは別に残る。"
+        },
+        {
+          "claim_id": "C-B10-117",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B10-001",
+            "S-B10-002"
+          ],
+          "exact_locations": [
+            "B09候補JSON全30件、初回97c7e05と基準版",
+            "B00 species-index.json全241行とgenus_counts"
+          ],
+          "limitations": "全科の生態や研究頻度の割合をこの30種の割合から推定しない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-23-selection-originals/CH20-additions.md",
+      "text_sha256": "cfb467a4d315ef65e94458b2f8cee27bee139ce8579b5c35c27a36b5fbe4f1e7",
+      "body_characters_excluding_whitespace": 199,
+      "scientific_accepted": false,
+      "scientific_acceptance_completed": false,
+      "chapter_accepted": false,
+      "review_state": "v0.2改訂。初稿の別担当検証と指摘採否を完了、改訂版の独立再確認待ち。",
+      "insert_after_paragraph_id": "SEL-CH20-P007",
+      "initial_independent_review": {
+        "reviewer": "/root",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "new_revision_recheck_pending": true
+      }
+    },
+    {
+      "paragraph_id": "SEL-CH20-P009",
+      "chapter_id": "CH20",
+      "section": "どの30種を、何のために比べるか",
+      "text": "続く一覧には、採用する30種と、最初の選定表に残る理由を示す。比べる項目は、名前と分布、体と暮らし、繁殖と生活史、保全、分からない点である。個々の解説は今後この順序でそろえていくが、いまは種によって確認できた項目も詳しさも異なる。古い研究の名前を現在の名前へ対応できない場合や、原著の数が食い違う場合は、その範囲を明記し、空欄を推測で埋めない。",
+      "claim_ids": [
+        "C-B10-123",
+        "C-B10-122"
+      ],
+      "source_ids": [
+        "S-B10-001",
+        "S-B10-002",
+        "S-B10-003",
+        "S-B10-004",
+        "S-B10-021",
+        "S-B10-025",
+        "S-B10-027",
+        "S-B08-006"
+      ],
+      "question_ids": [
+        "Q20-01"
+      ],
+      "source_locations": [
+        {
+          "source_id": "S-B10-001",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B10-002",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B10-003",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B10-004",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B10-021",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B10-025",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B10-027",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B08-006",
+          "claim_id": "C-B10-123",
+          "locator": "selection-provenance.json; selection-matrix.json; 本追補SEL-CH20-P001〜P009と30種表"
+        },
+        {
+          "source_id": "S-B10-002",
+          "claim_id": "C-B10-122",
+          "locator": "B09候補JSON T0167,T0201,T0142,T0074,T0087,T0162"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-123",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B10-001",
+            "S-B10-002",
+            "S-B10-003",
+            "S-B10-004",
+            "S-B10-021",
+            "S-B10-025",
+            "S-B10-027",
+            "S-B08-006"
+          ],
+          "exact_locations": [
+            "selection-provenance.json",
+            "selection-matrix.json",
+            "SEL-CH20-P001〜P009とtable-block.mdの30種表"
+          ],
+          "limitations": "科学的な最適選抜、全241種の典型、飼育推奨、全30種の解説完成を意味しない。質問Q20-02〜05とU-B10-024などは別に残る。"
+        },
+        {
+          "claim_id": "C-B10-122",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B10-002"
+          ],
+          "exact_locations": [
+            "B09候補JSON T0167,T0201,T0142,T0074,T0087,T0162"
+          ],
+          "limitations": "情報量は当プロジェクトで確認した資料の偏りであり、世界全体の論文数を体系検索した順位ではない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-23-selection-originals/CH20-additions.md",
+      "text_sha256": "30cb750d1061624f8cfb9069d6c4f905ae7b29c2d2db2a863431516101783c78",
+      "body_characters_excluding_whitespace": 172,
+      "scientific_accepted": false,
+      "scientific_acceptance_completed": false,
+      "chapter_accepted": false,
+      "review_state": "v0.2改訂。初稿の別担当検証と指摘採否を完了、改訂版の独立再確認待ち。",
+      "insert_after_paragraph_id": "SEL-CH20-P008",
+      "initial_independent_review": {
+        "reviewer": "/root",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "new_revision_recheck_pending": true
+      }
+    },
+    {
+      "paragraph_id": "SEL-CH20-P010",
+      "chapter_id": "CH20",
+      "section": "Archaius tigris――最初の記載の産地を読み違えない",
+      "text": "最初に名前が記載されたKuhlの1820年の本を開くと、tigrisの原産地には疑問符が置かれ、記述の末尾にはパリの博物館にあることが記されている。そのすぐ後の別項目scychellensisには、セーシェル諸島という産地がある。続いた文章だからといって、その産地をtigrisへ移すことはできない。現在のセーシェルの記録は、後年の標本や野外研究をたどって確認する必要がある。原記載を読めたことと、そこから現在の標本番号・採集地まで一本につながったことは区別する。",
+      "claim_ids": [
+        "C-B10-124"
+      ],
+      "source_ids": [
+        "S-B10-041",
+        "S-B10-014"
+      ],
+      "question_ids": [
+        "Q20-02",
+        "Q20-05"
+      ],
+      "source_locations": [
+        {
+          "source_id": "S-B10-041",
+          "claim_id": "C-B10-124",
+          "locator": "Kuhl1820 pp.104–105 entry6と7"
+        },
+        {
+          "source_id": "S-B10-014",
+          "claim_id": "C-B10-124",
+          "locator": "Kuhl1820 pp.104–105 entry6と7"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-124",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B10-041",
+            "S-B10-014"
+          ],
+          "exact_locations": [
+            "Kuhl1820 pp.104–105 entry6と7"
+          ],
+          "limitations": "当時のtigris欄からセーシェルの採集地や現行タイプ番号を補わない。印刷上のCuvier表記と現在のKuhl,1820の命名著者の対応は未決。S014は後年の分類の参照で、1820年の産地を補完する証拠ではない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-23-selection-originals/CH20-additions.md",
+      "text_sha256": "48d3f0763e81f923d5175632d8334816d393a5f900e119d38d8d2242f4f782cd",
+      "body_characters_excluding_whitespace": 232,
+      "scientific_accepted": false,
+      "scientific_acceptance_completed": false,
+      "chapter_accepted": false,
+      "review_state": "v0.2改訂。初稿の別担当検証と指摘採否を完了、改訂版の独立再確認待ち。",
+      "insert_after_paragraph_id": "P-CH20-T0001-005",
+      "initial_independent_review": {
+        "reviewer": "/root",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "new_revision_recheck_pending": true
+      }
+    },
+    {
+      "paragraph_id": "SEL-CH20-P011",
+      "chapter_id": "CH20",
+      "section": "Chamaeleo monachus――原記載の地名と後年の野外記録",
+      "text": "Grayによる原記載は、巻には1864年とあるが、書誌上の刊年は1865年である。monachusの欄は産地をMadagascarと記し、1855年にZoological Societyから受け取ったと述べる。1855年は受領についての年で、野外採集年とは書かれていない。その後の資料をたどると、2020年のCampbellとDenzerの目録が、種の名前の基準となる雄一標本（ホロタイプ）を、ロンドン自然史博物館のNHMUK 1946.8.21.98と示している。原記載に残るMadagascarという表示に対し、この目録は基準とする産地をSocotra島へ限定した。1887年に旧産地が疑問視され、別の標本がSocotraで採集されていたことを理由としている。本書で直接確認できたのは原記載と2020年の目録までで、当時の採集票や原台帳はまだ読めていない。",
+      "claim_ids": [
+        "C-B10-125",
+        "C-B10-129"
+      ],
+      "source_ids": [
+        "S-B10-042",
+        "S-B10-031",
+        "S-B10-043"
+      ],
+      "question_ids": [
+        "Q20-02",
+        "Q20-05"
+      ],
+      "source_locations": [
+        {
+          "source_id": "S-B10-042",
+          "claim_id": "C-B10-125",
+          "locator": "Gray pp.470–471 entry6; Razzettiほか2011 monachus記録（継承済みの限定範囲）"
+        },
+        {
+          "source_id": "S-B10-031",
+          "claim_id": "C-B10-125",
+          "locator": "Gray pp.470–471 entry6; Razzettiほか2011 monachus記録（継承済みの限定範囲）"
+        },
+        {
+          "source_id": "S-B10-043",
+          "claim_id": "C-B10-129",
+          "locator": "p.482 Grayの巻年と刊年の区別; p.483 Material and Methods冒頭; p.493 Chamaeleon monachus: type, type locality, remarks"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-125",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B10-042",
+            "S-B10-031"
+          ],
+          "exact_locations": [
+            "Gray pp.470–471 entry6",
+            "Razzettiほか2011 monachus記録（継承済みの限定範囲）"
+          ],
+          "limitations": "1855を野外採集年と断定しない。原記載の産地表示だけで現在の自然分布や島間移動を立証しない。Plate XXXIと原台帳は未取得。2020年の産地限定は追加C-B10-129で確認。"
+        },
+        {
+          "claim_id": "C-B10-129",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B10-043"
+          ],
+          "exact_locations": [
+            "p.482 Grayの巻年と刊年の区別",
+            "p.483 Material and Methods冒頭",
+            "p.493 Chamaeleon monachus: type, type locality, remarks"
+          ],
+          "limitations": "タイプ産地を限定したという分類上の処置の確認。原標本の野外採集地を独立に実証したという意味ではない。Boulenger1887原文と原台帳・採集票は今回未確認。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-23-selection-originals/CH20-additions.md",
+      "text_sha256": "62b7ba5490d214e9fa077a808a9246ac9401d9dedd4bbf5b13cebf6ea24d2d9d",
+      "body_characters_excluding_whitespace": 378,
+      "scientific_accepted": false,
+      "scientific_acceptance_completed": false,
+      "chapter_accepted": false,
+      "review_state": "v0.2改訂。初稿の別担当検証と指摘採否を完了、改訂版の独立再確認待ち。",
+      "replaces_paragraph_id": "R2-CH20-P013",
+      "replacement_reason": "今回の原資料確認と章間整合に基づく。旧稿のファイル・記録は保持。",
+      "initial_independent_review": {
+        "reviewer": "/root",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "new_revision_recheck_pending": true
+      }
+    },
+    {
+      "paragraph_id": "SEL-CH20-P012",
+      "chapter_id": "CH20",
+      "section": "Nadzikambia franklinae――同じ標本の前の記録をたどる",
+      "text": "Namuliの標本には、2026年の新種記載より前の記録がある。Conradieらは2016年、当時Nadzikambia baylissiとした七標本の番号と性別を報告した。その七つの番号は2026年のfranklinaeの表にもあり、雄一標本と雌六標本の対応をたどれる。この記録は、古い名前を現在の名前へ結ぶ手掛かりになる。一方、同じ番号の標本を再び扱っているため、別の七個体で確かめられたという数え方はしない。",
+      "claim_ids": [
+        "C-B10-126"
+      ],
+      "source_ids": [
+        "S-B10-040",
+        "S-B10-021"
+      ],
+      "question_ids": [
+        "Q20-02",
+        "Q20-05"
+      ],
+      "source_locations": [
+        {
+          "source_id": "S-B10-040",
+          "claim_id": "C-B10-126",
+          "locator": "Conradieほか2016 p.171 Nadzikambia baylissi Material; Tolley & Conradie2026 p.225 Table 5、p.224 Paratypes"
+        },
+        {
+          "source_id": "S-B10-021",
+          "claim_id": "C-B10-126",
+          "locator": "Conradieほか2016 p.171 Nadzikambia baylissi Material; Tolley & Conradie2026 p.225 Table 5、p.224 Paratypes"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-126",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B10-040",
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "Conradieほか2016 p.171 Nadzikambia baylissi Material",
+            "Tolley & Conradie2026 p.225 Table 5、p.224 Paratypes"
+          ],
+          "limitations": "同一資料の再利用であり、新たな7個体の独立確認ではない。2026年p.224のR21667や列挙5/宣言6のどちらを正しいとするかは博物館台帳未取得で確定しない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-23-selection-originals/CH20-additions.md",
+      "text_sha256": "7f5a410f25b2c338bdeaf9322535262fdd108c11c5cbe9cce468698b1c0deb8e",
+      "body_characters_excluding_whitespace": 207,
+      "scientific_accepted": false,
+      "scientific_acceptance_completed": false,
+      "chapter_accepted": false,
+      "review_state": "v0.2改訂。初稿の別担当検証と指摘採否を完了、改訂版の独立再確認待ち。",
+      "insert_after_paragraph_id": "EA-CH20-P011",
+      "initial_independent_review": {
+        "reviewer": "/root",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "new_revision_recheck_pending": true
+      }
+    },
+    {
+      "paragraph_id": "SEL-CH20-P013",
+      "chapter_id": "CH20",
+      "section": "Nadzikambia franklinae――同じ標本の前の記録をたどる",
+      "text": "番号が対応しても、印刷された頭胴長は七標本とも二つの報告で異なる。たとえば雄のPEM R21165は、2016年には71.4 mm、2026年の表では70.3 mmである。測定の時期や保存の影響、測り方、転記のどれが差を生んだかは、ここからは分からない。以前の報告を見つけても、新記載の本文と表に残る全長や標本数の差が自動的に解決するわけではない。元の測定票と博物館の記録が得られるまでは、二つの値と出典を並べて残す。",
+      "claim_ids": [
+        "C-B10-127",
+        "C-B10-128"
+      ],
+      "source_ids": [
+        "S-B10-040",
+        "S-B10-021"
+      ],
+      "question_ids": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "source_locations": [
+        {
+          "source_id": "S-B10-040",
+          "claim_id": "C-B10-127",
+          "locator": "Conradieほか2016 pp.165–166 Methods,p.171 Material; Tolley & Conradie2026 p.211 Morphology,p.225 Table 5"
+        },
+        {
+          "source_id": "S-B10-021",
+          "claim_id": "C-B10-127",
+          "locator": "Conradieほか2016 pp.165–166 Methods,p.171 Material; Tolley & Conradie2026 p.211 Morphology,p.225 Table 5"
+        },
+        {
+          "source_id": "S-B10-021",
+          "claim_id": "C-B10-128",
+          "locator": "p.211 Morphology; p.215 Table 3; 取得PDFのSHA256比較と限定的な訂正・博物館資料検索"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-127",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B10-040",
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "Conradieほか2016 pp.165–166 Methods,p.171 Material",
+            "Tolley & Conradie2026 p.211 Morphology,p.225 Table 5"
+          ],
+          "limitations": "差を成長、保存による収縮、測定法、転記のいずれかと断定しない。測定票・測定日・再測定条件・標本台帳は未取得。2026年の158.1/158.4の解決にはならない。"
+        },
+        {
+          "claim_id": "C-B10-128",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.211 Morphology",
+            "p.215 Table 3",
+            "取得PDFのSHA256比較と限定的な訂正・博物館資料検索"
+          ],
+          "limitations": "正しい総個体数は未確定。差の存在が四新種の結論全体を自動的に否定するわけでもない。検索に出ないことを正式訂正不存在の証明にしない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-23-selection-originals/CH20-additions.md",
+      "text_sha256": "4eef659a27541c07c7e91919caf65952b047bc192fcf4e4a9aaf50961c9c1c70",
+      "body_characters_excluding_whitespace": 206,
+      "scientific_accepted": false,
+      "scientific_acceptance_completed": false,
+      "chapter_accepted": false,
+      "review_state": "v0.2改訂。初稿の別担当検証と指摘採否を完了、改訂版の独立再確認待ち。",
+      "insert_after_paragraph_id": "SEL-CH20-P012",
+      "initial_independent_review": {
+        "reviewer": "/root",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "new_revision_recheck_pending": true
+      }
+    },
+    {
+      "paragraph_id": "SEL-CH02-P001",
+      "chapter_id": "CH02",
+      "section": "名前を付ける規則と、境界を決める研究",
+      "text": "2026年のNadzikambiaの研究は、山ごとの集団について遺伝情報、形態、分布を比較し、四つの新種を記載した。複数の証拠を合わせる例だが、資料数には未解決の差がある。形態の方法欄は46標本とする一方、比較表の六群の数を足すと43になるため、確定した総個体数として46を使うことは控える。形の定量的な解析は雌に限られ、全ての種を一つずつ完全に分ける形態指標が得られたわけでもない。CH20では標本番号や表の違いを詳しく扱う。名前を分けた結論と、各測定の確かさは、それぞれの根拠に戻って確認する。",
+      "claim_ids": [
+        "C-B10-128"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "question_ids": [
+        "Q02-03"
+      ],
+      "source_locations": [
+        {
+          "source_id": "S-B10-021",
+          "claim_id": "C-B10-128",
+          "locator": "p.211 Morphology; p.215 Table 3; 取得PDFのSHA256比較と限定的な訂正・博物館資料検索"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_id": "C-B10-128",
+          "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+          "source_ids": [
+            "S-B10-021"
+          ],
+          "exact_locations": [
+            "p.211 Morphology",
+            "p.215 Table 3",
+            "取得PDFのSHA256比較と限定的な訂正・博物館資料検索"
+          ],
+          "limitations": "正しい総個体数は未確定。差の存在が四新種の結論全体を自動的に否定するわけでもない。検索に出ないことを正式訂正不存在の証明にしない。"
+        }
+      ],
+      "source_manuscript": "research/batches/B10/followups/2026-11-23-selection-originals/CH02-replacement.md",
+      "text_sha256": "e254acac871bc91ca8f982e765c2bdf109b73ee40741775a83b8c5a8ad48db15",
+      "body_characters_excluding_whitespace": 249,
+      "scientific_accepted": false,
+      "scientific_acceptance_completed": false,
+      "chapter_accepted": false,
+      "review_state": "v0.2改訂。初稿の別担当検証と指摘採否を完了、改訂版の独立再確認待ち。",
+      "replaces_paragraph_id": "R2-CH02-P013",
+      "replacement_reason": "今回の原資料確認と章間整合に基づく。旧稿のファイル・記録は保持。",
+      "initial_independent_review": {
+        "reviewer": "/root",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "new_revision_recheck_pending": true
+      }
+    }
+  ],
+  "editorial_blocks": [
+    {
+      "block_id": "SEL-CH20-TABLE01",
+      "chapter_id": "CH20",
+      "format": "markdown_table",
+      "source_file": "research/batches/B10/followups/2026-11-23-selection-originals/table-block.md",
+      "insert_after_paragraph_id": "SEL-CH20-P009",
+      "count_as_body": false,
+      "table_rows": 30,
+      "fixed_taxon_ids": [
+        "T0001",
+        "T0015",
+        "T0018",
+        "T0040",
+        "T0038",
+        "T0042",
+        "T0084",
+        "T0074",
+        "T0087",
+        "T0103",
+        "T0104",
+        "T0109",
+        "T0112",
+        "T0108",
+        "T0127",
+        "T0126",
+        "T0120",
+        "T0119",
+        "T0129",
+        "T0142",
+        "T0139",
+        "T0164",
+        "T0162",
+        "T0167",
+        "T0191",
+        "T0173",
+        "T0200",
+        "T0218",
+        "T0201",
+        "T0232"
+      ],
+      "claim_ids": [
+        "C-B10-117",
+        "C-B10-118",
+        "C-B10-122"
+      ],
+      "source_ids": [
+        "S-B10-001",
+        "S-B10-002"
+      ],
+      "question_ids": [
+        "Q20-01"
+      ],
+      "sha256": "24d57af95496094e966bc9b9acdbd2a9fe78d3773d98c49b6b156f88ef215573",
+      "integration_rule": "本文9段落の後、最初の種別解説より前へ一度だけ表示。表は段落数・本文字数へ加えない。"
+    }
+  ]
+}

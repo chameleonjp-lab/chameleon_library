@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "author": "/root/q28_history",
+  "review_path": "research/batches/B16/followups/2026-11-23-recovery-trade/reviews/independent-v0.1-review.json",
+  "review_sha256": "55e50cc2ea25546399dd13a5497ab94f43e90b18d442d93d257091e418c4fcd2",
+  "target_v01_manifest_sha256": "7622358bc4a4afebee907f7593b23e4e8d5ce6d965f7b9f7ae3f1ba5b5cd55fd",
+  "decisions": [
+    {
+      "finding_id": "B16-RT-R01",
+      "decision": "採用",
+      "reason": "原画像のAnnex3は無番号の一覧であり、作成者がTable A3.1/A3.2を付けた誤り。参照を実在する節・頁・コード欄へ訂正する。",
+      "changes": [
+        {
+          "file": "paragraph-map.json",
+          "locator_occurrences_corrected": 2
+        },
+        {
+          "file": "source-access.json",
+          "locator_occurrences_corrected": 1
+        },
+        {
+          "file": "records.json",
+          "locator_occurrences_corrected": 4
+        }
+      ],
+      "paragraph_text_changed": false
+    }
+  ],
+  "page_number_convention": "PDF24頁は1始まりの頁番号。プログラムの0始まりindex23と印刷p.19を併記する。",
+  "independent_recheck_completed": false,
+  "scientific_acceptance_completed": false,
+  "whole_chapter_accepted": false
+}

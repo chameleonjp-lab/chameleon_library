@@ -1,0 +1,1184 @@
+{
+  "schema_version": 1,
+  "review_id": "integrated-book-v0.2-history-human-recheck",
+  "reviewer": "/root/history_culture",
+  "reviewed_at_jst": "2026-11-23T03:19:45.054860+09:00",
+  "human_peer_review": false,
+  "scope": "統合初稿からの編集注と正規台帳参照修正を別担当で再確認。旧稿の科学内容と読了範囲は初稿レビューを継承し、全原著の再読とはしない。",
+  "initial_review": {
+    "path": "research/batches/B19/followups/2026-11-23-integrated-book/reviews/independent-editorial-review.json",
+    "sha256": "bfc1193bc6a7338a767c7c7636a5ecdfa7a7b3af5c50d4f4eea2d41f252ad3a5"
+  },
+  "target_manifest": {
+    "path": "research/batches/B19/followups/2026-11-23-integrated-book/drafts/v0.2-revised-manifest.json",
+    "sha256": "3da57394f5ffc8f8f56d416f0af9ae9a84036da6bee5a728b1fed20f3327aeca"
+  },
+  "target_archive": {
+    "path": "research/batches/B19/followups/2026-11-23-integrated-book/drafts/v0.2-revised.zip",
+    "sha256": "78cd3a97fe2d573038e338741e0aeddbb55ca6eccd4a5c13d697385ab285fe0e"
+  },
+  "fixed_files": [
+    {
+      "path": "README.md",
+      "sha256": "45feac0adb80f4e1633296720338d0408688606278a8283374de803282b467a7",
+      "bytes": 595,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "bibliography.json",
+      "sha256": "ecb83256e4f7812ee84b77de3834b2f7f56e4107284d8e56acba9221aaff4740",
+      "bytes": 1549624,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "build_integrated_book.py",
+      "sha256": "d25046b1c0318e04611896f85f536f7f6adaf65b249330f79e83b864df7e7175",
+      "bytes": 67777,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "canonical-reference-adjustments.json",
+      "sha256": "e91fb3c8cb74d0d62c6d4f78bd87dbbc30d9eb42cc0b761929669f98cefee08b",
+      "bytes": 13805,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chameleon-library-integrated.md",
+      "sha256": "8464a30bf94e7409a3ca2160a7d3dfc07b07a2e8bfcb42856a0d3ad16fe7637f",
+      "bytes": 1767702,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapter-list.md",
+      "sha256": "e75949ade7e1fed5cf1653003d5a95b1b168bba425253b1025c86e7be3110164",
+      "bytes": 2785,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH01.md",
+      "sha256": "24de6c0b4af46202fd174e056ea300bbce98342adf1db42b0e1922a447e95978",
+      "bytes": 29810,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH02.md",
+      "sha256": "f41a84fa8a07381e0288214f07179a8bb7094da70ac7d1d6f2c5158fd69d72da",
+      "bytes": 31036,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH03.md",
+      "sha256": "27b075a34b428ee16f26f4cd75c0c3bce2a5fef4167b8d8e5ad76e2b8a129e62",
+      "bytes": 39201,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH04.md",
+      "sha256": "eacfaf65d22867c36745f28946df41d41e11ff949f32a1ff5785fee970383da1",
+      "bytes": 29855,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH05.md",
+      "sha256": "696cf745d889a5946049d2d8e0ece8b2f6e1280eb50e8a0e3f41d6ed66c7adb5",
+      "bytes": 28881,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH06.md",
+      "sha256": "9b9de5f83d1668da054c024acd09f8d51666344cbaeeaa6765bbc2b24df3f9c6",
+      "bytes": 38397,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH07.md",
+      "sha256": "22f29db05a500332086a75450a951961308ce5e596d6d1c9c94d1d888425899d",
+      "bytes": 28913,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH08.md",
+      "sha256": "f15b2512b6bd378f6ed1affffd98a2a6a66b46dffaa8e7ffc6a2e0cc269861b9",
+      "bytes": 27741,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH09.md",
+      "sha256": "872fa696e406ea0baa882818e84573c59be0cf5b78ffb3ba372855b80178f4c0",
+      "bytes": 27280,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH10.md",
+      "sha256": "b7577e02c2096107e6a33e54de5382085467cb81e664fb618d1cde0316241552",
+      "bytes": 32964,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH11.md",
+      "sha256": "aa051e4a7be4eb5f99066ec5bd2b78d1ad22fede03d609813c82c4cd547ad10a",
+      "bytes": 28139,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH12.md",
+      "sha256": "1aa2e0eab78d8aa6814a79053b087b8f1e96cfbe00520eb9728ab6750fad460f",
+      "bytes": 27594,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH13.md",
+      "sha256": "86d3868eb4e6c1c9c58a2960609cbfc94713f623f99a262d611ff8d6149e74c0",
+      "bytes": 27934,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH14.md",
+      "sha256": "2fcd8cc811b552df0df6593fddfa76d24076b5e4efd0f337527caf1e238beda8",
+      "bytes": 27782,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH15.md",
+      "sha256": "63a22794b59a3cd20fa9d68c79c125bf2a56fc391e9df71bfc11a77ce610af2a",
+      "bytes": 30475,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH16.md",
+      "sha256": "7f8a2209c5293374cacf41611a3cc886284b36a9ce32122bc87deeaa8f849784",
+      "bytes": 25951,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH17.md",
+      "sha256": "d4769a927372e039eb31bbd745f24686888a9e02cb23215a6c6e996d20229bde",
+      "bytes": 26671,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH18.md",
+      "sha256": "469006e72659bb2df64023dfe53b2a084951815f8bf69996185638cbf014effa",
+      "bytes": 29097,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH19.md",
+      "sha256": "2b0502c838a1554dbe65d76e4a03da0fc024c23856702f6bb631f9a62fd44726",
+      "bytes": 27491,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH20.md",
+      "sha256": "b23855ae234c92852e344ed572af53a2ffc64c71cf33d79e7bd27cbdfb03a745",
+      "bytes": 113301,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH21.md",
+      "sha256": "00071672f33d0f9c19f154941dea7e356b07660d7c7c842fb71839a63d168cff",
+      "bytes": 22313,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH22.md",
+      "sha256": "3cfa00e637aba5158f1587b20af7945a6f1f2e490172eacbbfb426145cbfd9b8",
+      "bytes": 24495,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH23.md",
+      "sha256": "d6e01fd340388703e958dfad68d53ae8d784a64544d7bc16d8b82f03cb4460c2",
+      "bytes": 24584,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH24.md",
+      "sha256": "dcc2d227f2f352662acd742d22cf32e3def4f4ed950b9558382d41e88bb19ca9",
+      "bytes": 32290,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH25.md",
+      "sha256": "37ae3f07246d73e24c7c4bf55d3f18d556a085a3f1fbae6e3def90300a7606f3",
+      "bytes": 26844,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH26.md",
+      "sha256": "bd4aa51f5b27dbb9e50082aeb99180a058078ce29308aac8c1fc93ed5dfc19d5",
+      "bytes": 33813,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH27.md",
+      "sha256": "2d5bb5f2b172153859fc0d192cd55cb955bb56c444d1455bba2f33bbaaa2502d",
+      "bytes": 25889,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH28.md",
+      "sha256": "31957b1b023e3767e6f134fbd685ec641b0d8ae2124367e16e38225bb4b72f9c",
+      "bytes": 30567,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH29.md",
+      "sha256": "4b8049853ca56fe172961ede04931ee16b23bcd44f1b1d028b467a65647c59ca",
+      "bytes": 38619,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "chapters/CH30.md",
+      "sha256": "07502fd4700fd9d8eca9a37f8870bd9cf55ead3f5db7280681f6a27f6a3cb6a8",
+      "bytes": 35626,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "figure-plan.json",
+      "sha256": "04d014b219db6b4200cc0472b36dc3f61385984fe026b16a69ff14e3180bed74",
+      "bytes": 108605,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "figure-plan.md",
+      "sha256": "bd2b015e9178389eb733b7066c06d3236fb3d48eb0271e2ba3f01c102e02a1df",
+      "bytes": 23890,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "handoff.md",
+      "sha256": "5d38342c447ac8e41063245122be38227f5fa586b97c076f830a65fe7823a834",
+      "bytes": 789,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "index-candidates.json",
+      "sha256": "d70ec48e1b82aa7831a5e7f54c7352d63a9bbfd292bfe0e08dcb842673442095",
+      "bytes": 67524,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "index-candidates.md",
+      "sha256": "dd7bc931d5ea1a04396dc7622803527adaf45d58972e33ac1a4751f5bb29fc37",
+      "bytes": 97635,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "input-manifest.json",
+      "sha256": "32e457238d2e6bd9267afd168e404c075b6e6eecc1d954fb786a5e50283e4fad",
+      "bytes": 64521,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "manuscript-state.json",
+      "sha256": "88815a58e0fd1de7c7209e8b333a4ae44e7a0cad177cf7b0a0815a9c0386d4d8",
+      "bytes": 74316,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "paragraph-map.json",
+      "sha256": "24a473f9e278b2663d3b2c7d4a6bba0308498aaca64d1ba318c63c93b78804a7",
+      "bytes": 3727377,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "records.json",
+      "sha256": "230f64f745eab2eb2bec27096c70780d655c58f421053bc3a1cb46e36a907db0",
+      "bytes": 3368,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "references.md",
+      "sha256": "4aeebe4ec7cee9c5dfb2f29ea6b1fea5697bfc4b84404ca85f33e0adf6bf2e2b",
+      "bytes": 688792,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "report.md",
+      "sha256": "4a72ee0a5258655e99677d18210288a58831b987a402a787f454474ed944719e",
+      "bytes": 2987,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "reviews/author-validation.json",
+      "sha256": "421ec20f16670e67e7d0e0cd4da046b2fc5721097df8dd34b053875a21586240",
+      "bytes": 1247,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "reviews/editorial-decisions.json",
+      "sha256": "946654d59525dbace04fb4f191d28c2d82f372df72c67c7a9354ac563ecea786",
+      "bytes": 1873,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "reviews/independent-editorial-review.json",
+      "sha256": "bfc1193bc6a7338a767c7c7636a5ecdfa7a7b3af5c50d4f4eea2d41f252ad3a5",
+      "bytes": 22040,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "reviews/independent-editorial-review.md",
+      "sha256": "6a8a55b0cfc6c2e4d83240c14a9df91dd2d713a2c289d5b3205bc91a3e964fa2",
+      "bytes": 7600,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "species-index.json",
+      "sha256": "0e740ca27341cfcc97b24bcb65ee264e40fbb56d67c409fe7b8b50d7d7037b41",
+      "bytes": 133158,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "species-index.md",
+      "sha256": "97608c87052c313e9f9429992c606bce6309c046cda2321a714ba26f75a9f098",
+      "bytes": 46532,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "timeline-candidates.json",
+      "sha256": "4e446a6ab1e8a3b1d49021ae148a5238b9e6996f065daf827a9ea71161644542",
+      "bytes": 69207,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "timeline-candidates.md",
+      "sha256": "1e5f7f3671f6273fb149a8489a6cebab264bf74da03714ef3be1dc3e5c36e5d3",
+      "bytes": 12909,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    },
+    {
+      "path": "verification.json",
+      "sha256": "421ec20f16670e67e7d0e0cd4da046b2fc5721097df8dd34b053875a21586240",
+      "bytes": 1247,
+      "archive_hash_verified": true,
+      "current_hash_verified": true
+    }
+  ],
+  "body_checks": {
+    "paragraph_count": 985,
+    "body_characters_excluding_whitespace": 205847,
+    "paragraph_order_identical": true,
+    "all_985_body_texts_identical": true,
+    "all_text_sha256_verified": true,
+    "all_per_paragraph_character_counts_verified": true,
+    "new_body_paragraphs": 0,
+    "new_body_characters": 0
+  },
+  "resolved_findings": [
+    {
+      "id": "INT-HH-R01",
+      "result": "resolved",
+      "basis": "30種表の原ブロックとSHAを保ち、B09=地域と多様性、B08=繁殖と生活史の調査番号と説明する注を表出典の直後、次の種解説の前に1回表示。本文計数から除外。"
+    },
+    {
+      "id": "MO-R02",
+      "result": "resolved_for_v0.2",
+      "basis": "11段落43変更は実差分に一致。変更したclaim_record_pathsの旧一覧とsource_locationsの旧パスをinherited欄に保持。全該当主張を現在の台帳で確認し、41の位置記録にあるS番号が対応する主張のsourcesに含まれることを確認。対象・数値・locator・C/S/Q番号・本文に変更なし。"
+    }
+  ],
+  "table_block": {
+    "path": "research/batches/B10/followups/2026-11-23-selection-originals/table-block.md",
+    "sha256": "24d57af95496094e966bc9b9acdbd2a9fe78d3773d98c49b6b156f88ef215573",
+    "matches_original_sha256": true,
+    "reader_note": "表のB09、B08は、根拠となる本書の調査記録を探すための番号です。B09は地域と多様性、B08は繁殖と生活史の記録を表します。",
+    "checks": [
+      {
+        "file": "chapters/CH20.md",
+        "original_table_exact_count": 1,
+        "note_exact_count": 1,
+        "note_follows_original_table": true,
+        "note_before_next_species_heading": true,
+        "only_reader_note_and_blank_lines_added": true
+      },
+      {
+        "file": "chameleon-library-integrated.md",
+        "original_table_exact_count": 1,
+        "note_exact_count": 1,
+        "note_follows_original_table": true,
+        "note_before_next_species_heading": true,
+        "only_reader_note_and_blank_lines_added": true
+      }
+    ]
+  },
+  "canonical_reference_checks": {
+    "changed_paragraphs": [
+      "HH-CH22-P012",
+      "HH-CH22-P014",
+      "HH-CH23-P015",
+      "HH-CH24-P026",
+      "HH-CH25-P004",
+      "HH-CH26-P024",
+      "HH-CH27-P013",
+      "HH-CH28-P009",
+      "HH-CH28-P011",
+      "HH-CH28-P022",
+      "HH-CH29-P013"
+    ],
+    "actual_field_changes": 43,
+    "claim_path_changes": 11,
+    "source_location_path_changes": 32,
+    "recorded_adjustments_exactly_match_diff": true,
+    "old_paths_preserved": true,
+    "non_path_locator_metadata_unchanged": true,
+    "claim_lookups": [
+      {
+        "paragraph_id": "HH-CH22-P012",
+        "claim_id": "C-B11-051",
+        "actual_record_paths": [
+          "research/batches/B11/followups/2026-11-23-history-human/records.json"
+        ]
+      },
+      {
+        "paragraph_id": "HH-CH22-P014",
+        "claim_id": "C-B11-052",
+        "actual_record_paths": [
+          "research/batches/B11/followups/2026-11-23-history-human/records.json"
+        ]
+      },
+      {
+        "paragraph_id": "HH-CH22-P014",
+        "claim_id": "C-B14-066",
+        "actual_record_paths": [
+          "research/batches/B14/followups/2026-11-23-history-human/records.json"
+        ]
+      },
+      {
+        "paragraph_id": "HH-CH23-P015",
+        "claim_id": "C-B12-027",
+        "actual_record_paths": [
+          "research/batches/B12/followups/2026-11-23-history-human/records.json"
+        ]
+      },
+      {
+        "paragraph_id": "HH-CH24-P026",
+        "claim_id": "C-B13-031",
+        "actual_record_paths": [
+          "research/batches/B13/followups/2026-11-23-history-human/records.json"
+        ]
+      },
+      {
+        "paragraph_id": "HH-CH24-P026",
+        "claim_id": "C-B13-017",
+        "actual_record_paths": [
+          "research/batches/B13/claims.json"
+        ]
+      },
+      {
+        "paragraph_id": "HH-CH24-P026",
+        "claim_id": "C-B13-019",
+        "actual_record_paths": [
+          "research/batches/B13/claims.json"
+        ]
+      },
+      {
+        "paragraph_id": "HH-CH25-P004",
+        "claim_id": "C-B11-051",
+        "actual_record_paths": [
+          "research/batches/B11/followups/2026-11-23-history-human/records.json"
+        ]
+      },
+      {
+        "paragraph_id": "HH-CH25-P004",
+        "claim_id": "C-B11-052",
+        "actual_record_paths": [
+          "research/batches/B11/followups/2026-11-23-history-human/records.json"
+        ]
+      },
+      {
+        "paragraph_id": "HH-CH25-P004",
+        "claim_id": "C-B14-066",
+        "actual_record_paths": [
+          "research/batches/B14/followups/2026-11-23-history-human/records.json"
+        ]
+      },
+      {
+        "paragraph_id": "HH-CH26-P024",
+        "claim_id": "C-B15-096",
+        "actual_record_paths": [
+          "research/batches/B15/followups/2026-11-23-history-human/records.json"
+        ]
+      },
+      {
+        "paragraph_id": "HH-CH26-P024",
+        "claim_id": "C-B15-053",
+        "actual_record_paths": [
+          "research/batches/B15/followups/2026-11-22-observation-book/records.json"
+        ]
+      },
+      {
+        "paragraph_id": "HH-CH26-P024",
+        "claim_id": "C-B15-057",
+        "actual_record_paths": [
+          "research/batches/B15/followups/2026-11-22-observation-book/records.json"
+        ]
+      },
+      {
+        "paragraph_id": "HH-CH26-P024",
+        "claim_id": "C-B15-059",
+        "actual_record_paths": [
+          "research/batches/B15/followups/2026-11-22-observation-book/records.json"
+        ]
+      },
+      {
+        "paragraph_id": "HH-CH26-P024",
+        "claim_id": "C-B15-060",
+        "actual_record_paths": [
+          "research/batches/B15/followups/2026-11-22-observation-book/records.json"
+        ]
+      },
+      {
+        "paragraph_id": "HH-CH27-P013",
+        "claim_id": "C-B15-095",
+        "actual_record_paths": [
+          "research/batches/B15/followups/2026-11-23-history-human/records.json"
+        ]
+      },
+      {
+        "paragraph_id": "HH-CH28-P009",
+        "claim_id": "C-B16-035",
+        "actual_record_paths": [
+          "research/batches/B16/followups/2026-11-23-history-human/records.json"
+        ]
+      },
+      {
+        "paragraph_id": "HH-CH28-P011",
+        "claim_id": "C-B16-036",
+        "actual_record_paths": [
+          "research/batches/B16/followups/2026-11-23-history-human/records.json"
+        ]
+      },
+      {
+        "paragraph_id": "HH-CH28-P022",
+        "claim_id": "C-B16-038",
+        "actual_record_paths": [
+          "research/batches/B16/followups/2026-11-23-history-human/records.json"
+        ]
+      },
+      {
+        "paragraph_id": "HH-CH29-P013",
+        "claim_id": "C-B17-036",
+        "actual_record_paths": [
+          "research/batches/B17/followups/2026-11-23-history-human/records.json"
+        ]
+      }
+    ],
+    "location_lookups": [
+      {
+        "paragraph_id": "HH-CH22-P012",
+        "claim_id": "C-B11-051",
+        "record_path": "research/batches/B11/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B11-023",
+          "S-B11-026"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH22-P012",
+        "claim_id": "C-B11-051",
+        "record_path": "research/batches/B11/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B11-023",
+          "S-B11-026"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH22-P014",
+        "claim_id": "C-B11-052",
+        "record_path": "research/batches/B11/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B11-023",
+          "S-B11-027"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH22-P014",
+        "claim_id": "C-B11-052",
+        "record_path": "research/batches/B11/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B11-023",
+          "S-B11-027"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH22-P014",
+        "claim_id": "C-B14-066",
+        "record_path": "research/batches/B14/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B11-023",
+          "S-B11-027",
+          "S-B14-018",
+          "S-B11-008"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH22-P014",
+        "claim_id": "C-B14-066",
+        "record_path": "research/batches/B14/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B11-023",
+          "S-B11-027",
+          "S-B14-018",
+          "S-B11-008"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH22-P014",
+        "claim_id": "C-B14-066",
+        "record_path": "research/batches/B14/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B11-023",
+          "S-B11-027",
+          "S-B14-018",
+          "S-B11-008"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH23-P015",
+        "claim_id": "C-B12-027",
+        "record_path": "research/batches/B12/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B12-002"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH23-P015",
+        "claim_id": "C-B12-027",
+        "record_path": "research/batches/B12/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B12-002"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH24-P026",
+        "claim_id": "C-B13-031",
+        "record_path": "research/batches/B13/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B13-020"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH25-P004",
+        "claim_id": "C-B11-051",
+        "record_path": "research/batches/B11/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B11-023",
+          "S-B11-026"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH25-P004",
+        "claim_id": "C-B11-051",
+        "record_path": "research/batches/B11/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B11-023",
+          "S-B11-026"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH25-P004",
+        "claim_id": "C-B11-052",
+        "record_path": "research/batches/B11/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B11-023",
+          "S-B11-027"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH25-P004",
+        "claim_id": "C-B11-052",
+        "record_path": "research/batches/B11/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B11-023",
+          "S-B11-027"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH25-P004",
+        "claim_id": "C-B14-066",
+        "record_path": "research/batches/B14/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B11-023",
+          "S-B11-027",
+          "S-B14-018",
+          "S-B11-008"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH25-P004",
+        "claim_id": "C-B14-066",
+        "record_path": "research/batches/B14/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B11-023",
+          "S-B11-027",
+          "S-B14-018",
+          "S-B11-008"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH25-P004",
+        "claim_id": "C-B14-066",
+        "record_path": "research/batches/B14/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B11-023",
+          "S-B11-027",
+          "S-B14-018",
+          "S-B11-008"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH26-P024",
+        "claim_id": "C-B15-096",
+        "record_path": "research/batches/B15/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B15-036"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH26-P024",
+        "claim_id": "C-B15-096",
+        "record_path": "research/batches/B15/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B15-036"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH26-P024",
+        "claim_id": "C-B15-053",
+        "record_path": "research/batches/B15/followups/2026-11-22-observation-book/claims.json",
+        "source_ids": [
+          "S-B15-024"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH26-P024",
+        "claim_id": "C-B15-057",
+        "record_path": "research/batches/B15/followups/2026-11-22-observation-book/claims.json",
+        "source_ids": [
+          "S-B15-021",
+          "S-B15-022",
+          "S-B15-023",
+          "S-B15-024",
+          "S-B15-025"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH26-P024",
+        "claim_id": "C-B15-057",
+        "record_path": "research/batches/B15/followups/2026-11-22-observation-book/claims.json",
+        "source_ids": [
+          "S-B15-021",
+          "S-B15-022",
+          "S-B15-023",
+          "S-B15-024",
+          "S-B15-025"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH26-P024",
+        "claim_id": "C-B15-057",
+        "record_path": "research/batches/B15/followups/2026-11-22-observation-book/claims.json",
+        "source_ids": [
+          "S-B15-021",
+          "S-B15-022",
+          "S-B15-023",
+          "S-B15-024",
+          "S-B15-025"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH26-P024",
+        "claim_id": "C-B15-057",
+        "record_path": "research/batches/B15/followups/2026-11-22-observation-book/claims.json",
+        "source_ids": [
+          "S-B15-021",
+          "S-B15-022",
+          "S-B15-023",
+          "S-B15-024",
+          "S-B15-025"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH26-P024",
+        "claim_id": "C-B15-057",
+        "record_path": "research/batches/B15/followups/2026-11-22-observation-book/claims.json",
+        "source_ids": [
+          "S-B15-021",
+          "S-B15-022",
+          "S-B15-023",
+          "S-B15-024",
+          "S-B15-025"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH26-P024",
+        "claim_id": "C-B15-059",
+        "record_path": "research/batches/B15/followups/2026-11-22-observation-book/claims.json",
+        "source_ids": [
+          "S-B15-026"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH26-P024",
+        "claim_id": "C-B15-060",
+        "record_path": "research/batches/B15/followups/2026-11-22-observation-book/claims.json",
+        "source_ids": [
+          "S-B15-026",
+          "S-B15-036"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH26-P024",
+        "claim_id": "C-B15-060",
+        "record_path": "research/batches/B15/followups/2026-11-22-observation-book/claims.json",
+        "source_ids": [
+          "S-B15-026",
+          "S-B15-036"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH27-P013",
+        "claim_id": "C-B15-095",
+        "record_path": "research/batches/B15/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B15-009",
+          "S-B15-008",
+          "S-B15-027"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH27-P013",
+        "claim_id": "C-B15-095",
+        "record_path": "research/batches/B15/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B15-009",
+          "S-B15-008",
+          "S-B15-027"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH28-P009",
+        "claim_id": "C-B16-035",
+        "record_path": "research/batches/B16/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B16-001"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH28-P009",
+        "claim_id": "C-B16-035",
+        "record_path": "research/batches/B16/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B16-001"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH28-P009",
+        "claim_id": "C-B16-035",
+        "record_path": "research/batches/B16/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B16-001"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH28-P009",
+        "claim_id": "C-B16-035",
+        "record_path": "research/batches/B16/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B16-001"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH28-P011",
+        "claim_id": "C-B16-036",
+        "record_path": "research/batches/B16/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B16-001"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH28-P011",
+        "claim_id": "C-B16-036",
+        "record_path": "research/batches/B16/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B16-001"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH28-P011",
+        "claim_id": "C-B16-036",
+        "record_path": "research/batches/B16/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B16-001"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH28-P022",
+        "claim_id": "C-B16-038",
+        "record_path": "research/batches/B16/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B16-008",
+          "S-B16-001"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH28-P022",
+        "claim_id": "C-B16-038",
+        "record_path": "research/batches/B16/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B16-008",
+          "S-B16-001"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH29-P013",
+        "claim_id": "C-B17-036",
+        "record_path": "research/batches/B17/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B17-016"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      },
+      {
+        "paragraph_id": "HH-CH29-P013",
+        "claim_id": "C-B17-036",
+        "record_path": "research/batches/B17/followups/2026-11-23-history-human/records.json",
+        "source_ids": [
+          "S-B17-016"
+        ],
+        "claim_exists": true,
+        "source_ids_match_claim": true
+      }
+    ],
+    "unchanged_locations_without_path": [
+      {
+        "paragraph_id": "HH-CH24-P026",
+        "location_index": 1,
+        "claim_id": "C-B13-017",
+        "unchanged": true
+      },
+      {
+        "paragraph_id": "HH-CH24-P026",
+        "location_index": 2,
+        "claim_id": "C-B13-019",
+        "unchanged": true
+      }
+    ],
+    "canonical_files": [
+      {
+        "path": "research/batches/B11/followups/2026-11-23-history-human/records.json",
+        "sha256": "441c5d700d1f61753ba908641c2ada5f53c55ed5bea81c045df7eff52d062402"
+      },
+      {
+        "path": "research/batches/B12/followups/2026-11-23-history-human/records.json",
+        "sha256": "a48258cdda1b92d59de9cdc5cf2fd6d94d41bb20b2d925702d0aec79085c85f4"
+      },
+      {
+        "path": "research/batches/B13/claims.json",
+        "sha256": "764a667d9d4b7796b7fdc5e1467fcbc7605b0ddbc9eb314dc3c44f36983dd5ad"
+      },
+      {
+        "path": "research/batches/B13/followups/2026-11-23-history-human/records.json",
+        "sha256": "6336b663b564649ba3ee68d4dc916be8933d40553391ec4f197991be6363e097"
+      },
+      {
+        "path": "research/batches/B14/followups/2026-11-23-history-human/records.json",
+        "sha256": "d848128f9ee0eb3daa2460d02338de13d0be53a2461750e8251193d07f1468a9"
+      },
+      {
+        "path": "research/batches/B15/followups/2026-11-22-observation-book/claims.json",
+        "sha256": "72bf815c36d2721bd938693a4aa40e61c6873d4d079b08a10fa0287d68621315"
+      },
+      {
+        "path": "research/batches/B15/followups/2026-11-22-observation-book/records.json",
+        "sha256": "3147a3e2bcba19a82b1d872e622a5b3f055f9dd2f6c6449128dbef2e7dade941"
+      },
+      {
+        "path": "research/batches/B15/followups/2026-11-23-history-human/records.json",
+        "sha256": "337929ec87635083bddef1698885d092dd6befd5c77dd59104e8f1ee0733f74a"
+      },
+      {
+        "path": "research/batches/B16/followups/2026-11-23-history-human/records.json",
+        "sha256": "b6dbe77e7907d6a8cbef9ac4390cf73280a14910b11e0514d68224f47fa5edd1"
+      },
+      {
+        "path": "research/batches/B17/followups/2026-11-23-history-human/records.json",
+        "sha256": "9539e8a963bda355041358bd2c698dfb040c6b9f0fe2dedef8c30441539f5a55"
+      }
+    ]
+  },
+  "unchanged_appendices": [
+    "bibliography.json",
+    "references.md",
+    "index-candidates.json",
+    "index-candidates.md",
+    "species-index.json",
+    "species-index.md",
+    "timeline-candidates.json",
+    "timeline-candidates.md",
+    "figure-plan.json",
+    "figure-plan.md"
+  ],
+  "input_manifest_check": {
+    "total_files": 236,
+    "current_matches": 235,
+    "mismatches": [
+      {
+        "path": "docs/research/validation-policy.json",
+        "fixed_sha256": "9bdff7d0c43538ff4050d4898e9138b39301ca923be6a00fdd91536f22e84c25",
+        "current_sha256": "2e2f4bcffd83245d1f5bcaa57c12a9428ab3f09226777c15bc61173c94d30971"
+      }
+    ],
+    "interpretation": "rootから共有された、統合v0.2生成後の品質集計修正版ZIP許可に伴うvalidation-policyのみの更新。本文・表・台帳参照の確認を妨げないが、最終版の入力固定としてはv0.3再生成後に差分を確認する。"
+  },
+  "generation_time_verification_state": "verification.jsonのindependent_final_review_completed=falseは生成時点の自己照合であり、後続の版指定レビューとreview-completionへ接続する旨が明記されている。固定生成票を上書きしない方針を確認。",
+  "summary": {
+    "new_required_findings": 0,
+    "remaining_body_or_reference_findings": 0,
+    "editorial_recheck": "passed_for_v0.2_body_table_and_canonical_references",
+    "whole_book_scientific_acceptance": false,
+    "whole_chapters_accepted": 0,
+    "scientifically_accepted_questions": 2,
+    "final_input_manifest_recheck_pending": true
+  },
+  "limitations": [
+    "全985段落の文字列とSHAを照合したが、全985段落の意味と466原著をこの差分確認で新規全面再読していない。",
+    "歴史分野の基礎原稿にはレビュアー自身の執筆を含む。科学原稿の独立確認はmechanisms_evolutionの固定版再確認票を継承し、本票はrootの統合操作を確認する。",
+    "validation-policyの後続更新を含めた最終入力SHAの固定はv0.3で別に確認する。現版を実際のGitHub提出済み・CI成功済みとして扱わない。"
+  ]
+}

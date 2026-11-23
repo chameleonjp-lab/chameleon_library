@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "version": "v0.1-initial",
+  "author": "/root/recover_local",
+  "frozen_at_utc": "2026-11-23T02:32:56.682734+00:00",
+  "base_commit": "6aade5d0987934edfe4344007652cf85cf3bed31",
+  "files": [
+    {
+      "path": "CH03-replacement.md",
+      "sha256": "1d9bc90d3aa76c081dbd2466a4a9dba66904cfd63426029160fc742f6d5f1178",
+      "bytes": 1356
+    },
+    {
+      "path": "README.md",
+      "sha256": "e991b76dfbedbcf71d0eb5cce5916c300f058a9f242a414b0e85d4920ab8010e",
+      "bytes": 1250
+    },
+    {
+      "path": "file-retrieval.json",
+      "sha256": "d57bf7b8e1d0beeb56c618bfcb140146265008d7c35d165382f3d991cd48c8b3",
+      "bytes": 20217
+    },
+    {
+      "path": "paragraph-map.json",
+      "sha256": "ef7120a99ac5c493c31ef47fdfc71be3ff046831dbf9789aaf4f7e965841bf35",
+      "bytes": 2746
+    },
+    {
+      "path": "records.json",
+      "sha256": "2c9e077205441597b15310e3950f69bffaaab0f8745b19db72b50b32da529ee0",
+      "bytes": 3783
+    },
+    {
+      "path": "source-access.json",
+      "sha256": "e07571c1874228fb5856ec013ba81065d8826b4f117675feebb5e2dba597dc9a",
+      "bytes": 8621
+    },
+    {
+      "path": "validation.json",
+      "sha256": "1af4e1b63a434532e4841c43916d28996aae747f2a342387b1647203af6d42bb",
+      "bytes": 500
+    }
+  ],
+  "independent_recheck_completed": false,
+  "scientific_acceptance_completed": false,
+  "scope": "Tolley2013の12配布ファイル取得と1段落置換候補。レビュー前の初稿。"
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "batch": "B05",
+  "edition_cutoff": "2026-11-20",
+  "scope": "別担当再確認を終えた研究記録の担当別正本。科学的主張・値・取得範囲は保存し、担当質問と他章への再利用を分ける。",
+  "new_sources": [],
+  "new_claims": [
+    {
+      "id": "C-B05-073",
+      "q_ids": [
+        "Q10-02",
+        "Q10-05"
+      ],
+      "sources": [
+        "S-B05-001",
+        "S-B05-010"
+      ],
+      "source_ids": [
+        "S-B05-001",
+        "S-B05-010"
+      ],
+      "claim": "Zeng2025出版社のデータ案内はDataS1/S2/S3と、著者への依頼方式のコードを記す。本文・補足・コード未取得。deGroot2004電子付録も未取得で、新旧モデルの数式比較は未完。",
+      "exact_locations": [
+        "出版社検索抽出Data and code availability;PMC Electronic Appendix A"
+      ],
+      "importance": "本文の中心",
+      "kind": "原資料該当範囲の確認",
+      "limits": "検索抜粋は全文ではない。原データ・全個体/試行n未確認。著者への連絡なし。",
+      "sample_size_or_trials": "実験の独立個体数を新たに確定する確認ではない。",
+      "status": "裏付けあり（限定範囲）",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [
+        "ME-CH10-P001"
+      ],
+      "independent_review": "v0.1の別担当確認済み。対象範囲はreview-of-mechanisms-v0.1参照。v0.2固定稿の再確認前。",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B05-057",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q10-02"
+      ],
+      "sources": [
+        "S-B05-001"
+      ],
+      "query": "de Groot van Leeuwen2004 electronic appendix A 15209111s01.pdf",
+      "query_note": "実際に行った一連の検索・一次公開先照合の要約。反復のHTTP試行ごとには増番しない。",
+      "method": "Web検索、公開原資料の取得、指定箇所の読取",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1691657/",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1691657/fullTextXML"
+      ],
+      "result": "補足名を確認したがPDF本体はchallenge HTML等で取得失敗。"
+    },
+    {
+      "id": "L-B05-058",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q10-02",
+        "Q10-05"
+      ],
+      "sources": [
+        "S-B05-010"
+      ],
+      "query": "Zeng Anderson Deban2025 tongue projection sliding latch Data S1 S2 S3 code",
+      "query_note": "実際に行った一連の検索・一次公開先照合の要約。反復のHTTP試行ごとには増番しない。",
+      "method": "Web検索、公開原資料の取得、指定箇所の読取",
+      "urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0960982225010309",
+        "https://yuzeng.org/publications/"
+      ],
+      "result": "出版社検索抽出はDataS1–S3/code on requestを示す。本文・補足・コード未取得。"
+    }
+  ],
+  "new_unresolved": [],
+  "new_figures": [],
+  "new_history_records": [],
+  "issue_updates": [
+    {
+      "id": "U-B05-001",
+      "status": "未解決",
+      "closed": false,
+      "new_evidence": "2025のDataS1–S3とコード依頼方式の案内を特定。",
+      "remaining": "2004補足/2025本文/数式/個体試行データ未取得。",
+      "sources": [
+        "S-B05-001",
+        "S-B05-010"
+      ]
+    }
+  ],
+  "source_reviewed_records": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/scientific-records.json",
+  "source_reviewed_records_sha256": "0911197a72d9f1f36a1238d8b80f6de1a948f9558cc594281d9a291413db20db",
+  "scientific_completion": false
+}

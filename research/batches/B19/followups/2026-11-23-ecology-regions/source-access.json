@@ -1,0 +1,219 @@
+{
+  "edition_cutoff": "2026-11-20",
+  "all_originals_fully_read": false,
+  "source_records": [
+    {
+      "source_id": "S-B06-004",
+      "title": "Rakotoarimalala et al. 2025",
+      "url": "https://link.springer.com/article/10.1186/s12862-025-02479-4",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "read_scope": "原著本文の指定箇所と原表画像を確認。全文読了とはしない。",
+      "access_category_this_round": "原著本文の指定箇所と原表画像を確認。全文読了とはしない。",
+      "article_body_complete_read_this_round": false,
+      "locations_read": [
+        "pp.3–7 Methods/Results",
+        "p.9 Table1/Fig6",
+        "p.15 Data availability"
+      ],
+      "exact_locations_read": [
+        "pp.3–7 Methods/Results",
+        "p.9 Table1/Fig6",
+        "p.15 Data availability"
+      ],
+      "pdf_text_extracted": true,
+      "page_images_visually_checked": [
+        "p.4 Fig2/Methods",
+        "p.9 Table1/Fig6"
+      ],
+      "not_obtained_or_not_read_this_round": [
+        "個体別・距離別の観測データ",
+        "密度モデルの再実行",
+        "全文・全図の目視",
+        "除外前後の調査線一覧と各訪問の個体・距離原表"
+      ],
+      "findings": [
+        "調査月・年が森林間で異なる。湿潤期に15を超える観察がある組合せのみ密度を推定。",
+        "Table1 C.globifer ANTの95%区間欄は5.60E−03一値。画像にも同じ。推測で上下限を補わない。",
+        "C.gastrotaenia ASRはResults約60、Table1は62.05個体/ha。原著の両値を保存。",
+        "データ公開欄はNo datasets were generated or analysedと記すが、本文は野外観測を報告する。原観測表の公開先は確定できない。",
+        "最初の雨季後に皆伐・火災のあった調査線を除外し、残存線はANO12/ANT10/ASR10とp.7に記される。p.4の各14/全42とp.7の総数表現14を原観測表なしに修正しない。"
+      ],
+      "independent_review_record": "reviews/independent-review.json"
+    },
+    {
+      "source_id": "S-B08-003",
+      "title": "Rovatsos et al. 2024",
+      "url": "https://www.nature.com/articles/s41598-024-55431-9",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "read_scope": "原著本文全節の文字、補足表S1/S4全使用セル、S2/S3列定義と保存値を確認。原図の目視は指定頁のみ。",
+      "access_category_this_round": "原著本文全節の文字、補足表S1/S4全使用セル、S2/S3列定義と保存値を確認。原図の目視は指定頁のみ。",
+      "article_body_complete_read_this_round": true,
+      "locations_read": [
+        "原著pp.1–8 Abstract/Introduction/Methods/Results/Discussion/Data availability",
+        "pp.8–10 reference/bibliographic end matter",
+        "Table1 p.3,Fig4 caption p.7",
+        "SI docx=TableS1–S4の目録",
+        "TableS1 A1:B11",
+        "TableS2 M5:M633/J5:J633の機械集計",
+        "TableS3 A5:T17307の保存値の機械集計",
+        "TableS4 A3:U13の文字・数値"
+      ],
+      "exact_locations_read": [
+        "原著pp.1–8 Abstract/Introduction/Methods/Results/Discussion/Data availability",
+        "pp.8–10 reference/bibliographic end matter",
+        "Table1 p.3,Fig4 caption p.7",
+        "SI docx=TableS1–S4の目録",
+        "TableS1 A1:B11",
+        "TableS2 M5:M633/J5:J633の機械集計",
+        "TableS3 A5:T17307の保存値の機械集計",
+        "TableS4 A3:U13の文字・数値"
+      ],
+      "pdf_text_extracted": true,
+      "page_images_visually_checked": [
+        "p.2 Methods",
+        "p.3 Table1/Methods"
+      ],
+      "not_obtained_or_not_read_this_round": [
+        "BioProject PRJNA1027145の配列生データの再解析",
+        "全染色体画像の独立判読",
+        "qPCRの各反復cp値",
+        "S3の丸め前比率と除外対象を定義した解析コード",
+        "S2の95ラベル/位置既知45と本文42の対応を決める除外基準・解析入力"
+      ],
+      "findings": [
+        "全13種27個体、Furcifer7種15個体。技術的3反復は動物数でない。",
+        "S4の例外値は本文と整合するが、欠測欄を0にしない。",
+        "本文mecom=GGA27/tanc=GGA9、S4 C4=GGA9/C5=GGA27。本文tmem185aとS4 B13=tmem185bも不一致。",
+        "S3保存比率0.35〜0.65を両端含むとlateralis371、pardalis351。本文371/353の後者を再現できず。lateralisの数値比率行16948と本文16947も相違。",
+        "補足S2のZ-specificラベルは95行。そのうちJ列にニワトリ染色体を記す保存行は45、染色体4は23。本文・Fig2b説明の42はこのフィルタでは再現できない。"
+      ],
+      "independent_review_record": "reviews/independent-review.json"
+    },
+    {
+      "source_id": "S-B09-012",
+      "title": "Karunarathna, Nawaratne & Amarasinghe 2009",
+      "url": "https://www.thasun.info/~file/22_thasun_amarasinghe_chamaeleo_zeylanica-82338-3546_269.pdf?b827979--=",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "read_scope": "原著8頁の本文・引用経路を文字で確認。p.119の表1/2は画像でも確認。",
+      "access_category_this_round": "原著8頁の本文・引用経路を文字で確認。p.119の表1/2は画像でも確認。",
+      "article_body_complete_read_this_round": true,
+      "locations_read": [
+        "pp.115–122全本文・参考文献",
+        "pp.117–119方法と捕獲後観察",
+        "p.119 Table1/Table2",
+        "pp.119–120分布/保全/聞取の記述"
+      ],
+      "exact_locations_read": [
+        "pp.115–122全本文・参考文献",
+        "pp.117–119方法と捕獲後観察",
+        "p.119 Table1/Table2",
+        "pp.119–120分布/保全/聞取の記述"
+      ],
+      "pdf_text_extracted": true,
+      "page_images_visually_checked": [
+        "p.119 Table1/Table2"
+      ],
+      "not_obtained_or_not_read_this_round": [
+        "個体番号と計測表4列の対応",
+        "聞取り90%の回答人数・質問票・採録言語",
+        "各分布記録の引用先すべての再読"
+      ],
+      "findings": [
+        "2008年8月にスリランカ北西部で観察、雌1個体の捕獲後10日を詳述。表には雌2/雄2列だが標本は保存されていない。",
+        "16地点は引用と観察の合成。Colombo/Minuwangodaの確認を原著が求める。",
+        "90%は迷信を受け入れた回答者のうち未見だった割合と記すが分母は示さない。住民全体の迷信受容率ではない。",
+        "2007年の国内NT記載を2026年の世界評価へ置換しない。",
+        "伝承はSomaweera&Somaweera2009への引用、当地の聞取報告と区別。"
+      ],
+      "independent_review_record": "reviews/independent-review.json"
+    },
+    {
+      "source_id": "S-B06-006",
+      "title": "Tolley 2023",
+      "url": "https://pure.uj.ac.za/en/publications/is-it-like-night-and-day-nocturnal-versus-diurnal-perch-use-by-dw/",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "read_scope": "要旨のみ再確認",
+      "access_category_this_round": "要旨のみ再確認",
+      "article_body_complete_read_this_round": false,
+      "locations_read": [
+        "出版社/著者所属機関Abstract"
+      ],
+      "exact_locations_read": [
+        "出版社/著者所属機関Abstract"
+      ],
+      "pdf_text_extracted": false,
+      "page_images_visually_checked": [],
+      "not_obtained_or_not_read_this_round": [
+        "全文403",
+        "個体数・季節・反復対応・原表"
+      ],
+      "findings": [
+        "枝径の平均・分散の差を検出せず、他の昼夜行動まで同一とはしない。"
+      ],
+      "independent_review_record": "reviews/independent-review.json"
+    },
+    {
+      "source_id": "S-B06-012",
+      "title": "Zari 1993",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0140196383710062",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "read_scope": "要旨のみ再確認",
+      "access_category_this_round": "要旨のみ再確認",
+      "article_body_complete_read_this_round": false,
+      "locations_read": [
+        "Abstract"
+      ],
+      "exact_locations_read": [
+        "Abstract"
+      ],
+      "pdf_text_extracted": false,
+      "page_images_visually_checked": [],
+      "not_obtained_or_not_read_this_round": [
+        "原本文・n・図表・温度別測定原値"
+      ],
+      "findings": [
+        "20–35°Cの条件を示す要旨。全個体・全体サイズへ一般化しない。"
+      ],
+      "independent_review_record": "reviews/independent-review.json"
+    },
+    {
+      "source_id": "S-B08-005",
+      "title": "Ballen et al. 2016",
+      "url": "https://doi.org/10.1670/15-003",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "retrieved_original_url": "https://d47239b3-d0bf-4a74-98e0-2d377d9cb721.filesusr.com/ugd/d0a6b6_7f58378a24ca458c893928904f566877.pdf",
+      "sha256": "f8a1101f292b65cd9d9637db6d3aab80d738ba9fae8bab19ea5e61cf7c86e4da",
+      "reader": "/root/species_selection",
+      "read_scope": "独立レビュー担当が著者公開PDFの指定箇所を読み、作者はその確認記録に基づき4母との断定を撤回。",
+      "article_body_complete_read_this_round": false,
+      "locations_read": [
+        "印刷pp.548–549文字",
+        "p.548 Methods原頁画像"
+      ],
+      "page_images_visually_checked": [
+        "p.548 (独立担当)"
+      ],
+      "findings": [
+        "4腹178卵、各53/42/43/40卵。母の固有個体番号と4腹の対応表は確認できない。"
+      ],
+      "not_obtained_or_not_read_this_round": [
+        "4母との明示的な個体対応",
+        "全頁読了",
+        "生データ再解析"
+      ],
+      "independent_review_record": "reviews/independent-review.json",
+      "related_paragraph_ids": [
+        "R3-CH15-E024"
+      ]
+    }
+  ],
+  "retrieval_logs": [
+    "retrieval-evidence.json"
+  ]
+}

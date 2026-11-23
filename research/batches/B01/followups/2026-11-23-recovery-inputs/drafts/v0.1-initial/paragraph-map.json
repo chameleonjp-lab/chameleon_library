@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "version": "v0.1-initial",
+  "edition_cutoff": "2026-11-20",
+  "base_commit": "6aade5d0987934edfe4344007652cf85cf3bed31",
+  "base_paragraph_map": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/paragraph-map.json",
+  "selection_note": "1段落の置換候補。独立確認・root採用前。旧本文と旧IDは変更しない。",
+  "paragraphs": [
+    {
+      "paragraph_id": "RCI-CH03-P001",
+      "chapter_id": "CH03",
+      "text": "計算の結果だけでは、年代の基準をどのように設定したかまでは確かめられない。Tolleyらの2013年研究については、Dryadと対応するZenodoの公開記録にある12件のファイル本体を取得し、配布元が示す大きさと内容照合用の値がすべて一致することを確認した。中身は、遺伝子の塩基配列と系統関係を計算する設定を含む2件、および計算後の系統樹10件だった。名前にBEASTinputと含まれる1件も、実際には計算後の樹である。この12件には、年代の基準や値の重みづけを年代推定プログラムへ渡す、XML形式の入力設定は見つからなかった。配列側の設定は別の系統樹計算用であり、年代推定の設定を取得したことにはならない。入力が他の場所にあるかどうかは不明で、較正の18節点と8項目の対応、入力どおりに計算されたかの確認は残る。",
+      "claim_ids": [
+        "C-B01-162"
+      ],
+      "source_ids": [
+        "S-B01-002"
+      ],
+      "question_ids": [
+        "Q03-04"
+      ],
+      "exact_locations": "Dryad doi:10.5061/dryad.11350 Usage notes; Zenodo record 5008464 v1 public file downloads, all 12 file headers/structure and both MRBAYES command blocks; per-file evidence in file-retrieval.json",
+      "limitations": "今回取得した12件の範囲。別の公開先の入力XMLの不存在は証明しない。年代再解析・配列検証・18節点と8項目の対応確認は未実施。",
+      "scientific_acceptance": false,
+      "text_sha256": "cafc94aed165591efd67c3c4b37527bf037c3b09901db7ed5a1653ab81b3a8f8",
+      "body_characters_excluding_whitespace": 359,
+      "source_manuscript": "research/batches/B01/followups/2026-11-23-recovery-inputs/CH03-replacement.md",
+      "replaces_paragraph_id": "ME-CH03-P003",
+      "replaced_text_sha256": "ba9fd298d3e40470023347f236bc90e10e299d7edc934aef193e9ca8cb7abc83",
+      "replacement_reason": "旧稿で未取得だった12配布ファイル本体の取得・照合が完了したため、その取得範囲を更新する。計算後の樹と入力XMLを区別する。",
+      "independent_review_completed": false
+    }
+  ]
+}

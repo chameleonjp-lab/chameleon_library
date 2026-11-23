@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "review_id": "RECOVERY-ECKHARDT-2019-INDEPENDENT-20261123",
+  "reviewer": "/root/q20_species",
+  "author": "/root/recover_local",
+  "reviewed_at_utc": "2026-11-23T02:52:23.506119+00:00",
+  "edition_cutoff": "2026-11-20",
+  "target_manifest_path": "docs/research/audits/2026-11-23/recovery-continuation/mechanisms/eckhardt2019/manifest.json",
+  "target_manifest_sha256": "349cb62bac2583ae2aa8a91e2395a966ab18b301d3881e43e2d7b3ade41f456e",
+  "target_note_sha256": "4ac8ec0298e13ea052d72e856998d9dd39d28a8f802de071901a96575c11f5d7",
+  "judgment": "supported_with_unresolved_counts_preserved_no_body_replacement",
+  "blocking_findings": [],
+  "required_revisions": [],
+  "independent_review_completed": true,
+  "scientific_acceptance_completed": false,
+  "whole_chapter_accepted": false,
+  "human_peer_review": false,
+  "source_id": "S-B07-006",
+  "question_id": "Q13-04",
+  "unresolved_id": "U-B07-006",
+  "scope": "固定読書メモのTable1/Results/Figure1/Table4Aおよび方法の解釈と、指定された現行本文5段落の置換不要判断。論文全頁と解析の全面検証ではない。",
+  "fixed_files": [
+    {
+      "path": "retrieval-log.json",
+      "sha256": "a3b30e30d9e79069551f316626a8adf12e353281b2945d3edd2f58d2e0ec8075",
+      "hash_and_byte_count_match": true
+    },
+    {
+      "path": "reading-notes.json",
+      "sha256": "4ac8ec0298e13ea052d72e856998d9dd39d28a8f802de071901a96575c11f5d7",
+      "hash_and_byte_count_match": true
+    },
+    {
+      "path": "reading-notes.md",
+      "sha256": "5e963285e7e000350f4899ab986f2201c2d65aa38f04719358316047548707ec",
+      "hash_and_byte_count_match": true
+    }
+  ],
+  "official_provenance": {
+    "documentation_url": "https://pmc.ncbi.nlm.nih.gov/tools/pmcaws/",
+    "documentation_ref": "turn970536165view1",
+    "publisher_url": "https://www.sciencedirect.com/science/article/pii/S2213224419300975",
+    "publisher_search_ref": "turn837245633search1",
+    "bibliographic_ref": "turn837245633search0",
+    "doi": "10.1016/j.ijppaw.2019.09.010",
+    "pmcid": "PMC6812308",
+    "dataset_version": 1,
+    "version_type": "公式metadataのis_manuscript=false。最終出版物の配布版。",
+    "license": "原XML licenseのCC BY4.0と公式metadata CC BYを確認。",
+    "version_limit": "PMCの番号1自体を改変不能の保証とはしない。公式手順には内容更新でも番号を増やさない旨があり、取得日とバイトのハッシュで今回の入力を特定する。"
+  },
+  "fresh_retrieval": [
+    {
+      "ext": "pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6812308.1/PMC6812308.1.pdf",
+      "http_status": 200,
+      "bytes": 1033598,
+      "sha256": "d06aa5dd737a4dafc6431ca4434642be0296892f19c0c87eb20216a5816c101b",
+      "md5": "c1988f7b7039ee958717f97217228a85",
+      "cache_path": "/workspace/scratch/4d11c6628e18/q20_eckhardt_review_cache/PMC6812308.1.pdf"
+    },
+    {
+      "ext": "xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6812308.1/PMC6812308.1.xml",
+      "http_status": 200,
+      "bytes": 142430,
+      "sha256": "7958227f7b3db15f577a9ee4f9cd6827e0e7c7cffcf50d6c26364f8631fea2a2",
+      "md5": "75c8561eb94eadd9096bb9592f23b111",
+      "cache_path": "/workspace/scratch/4d11c6628e18/q20_eckhardt_review_cache/PMC6812308.1.xml"
+    },
+    {
+      "ext": "json",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6812308.1/PMC6812308.1.json",
+      "http_status": 200,
+      "bytes": 1232,
+      "sha256": "96f7e5c107e0c40349fa51224da9daeb0f4270f766d038fe9635ca2282f4be99",
+      "md5": "d3b67f49d7449f318d54cdc0e1e8697f",
+      "cache_path": "/workspace/scratch/4d11c6628e18/q20_eckhardt_review_cache/PMC6812308.1.json"
+    }
+  ],
+  "retrieval_assessment": "公式配布から別担当がPDF/XML/JSONをHTTP200で新規取得。作成者の原ファイルとSHA256が一致。PDF/XML/既存TXTのMD5を別取得の公式metadataと照合し一致。Web本文のPMCはreCAPTCHA、出版社は403、AWS PDFのWeb用openは取得不可だったため、それらを成功扱いしない。匿名公開HTTPS配布の取得は成功した。",
+  "read_scope": {
+    "image_pages": [
+      {
+        "pdf_page": 3,
+        "journal_page": 233
+      },
+      {
+        "pdf_page": 4,
+        "journal_page": 234
+      },
+      {
+        "pdf_page": 7,
+        "journal_page": 237
+      }
+    ],
+    "xml_text": "Methods2.3/2.4/2.6、Resultsの対象段落、Table1全数値、Table4全行（判断の中心はA）、license/article-title/DOI。",
+    "full_article_read": false,
+    "raw_analysis_reproduced": false
+  },
+  "independent_calculations": {
+    "months": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun"
+    ],
+    "species_row": [
+      204,
+      183,
+      224,
+      164,
+      64,
+      8
+    ],
+    "male_row": [
+      126,
+      92,
+      114,
+      41,
+      8,
+      0
+    ],
+    "female_row": [
+      78,
+      99,
+      128,
+      133,
+      56,
+      8
+    ],
+    "species_sum": 847,
+    "male_sum": 381,
+    "female_sum": 502,
+    "sex_sum": 883,
+    "difference": 36,
+    "monthly_differences": [
+      0,
+      8,
+      18,
+      10,
+      0,
+      0
+    ],
+    "june_count_is": "Table1の採取した糞試料数8。陽性数/独立個体数ではない。",
+    "percentages_possible_for_integer_k_over_8": [
+      0.0,
+      12.5,
+      25.0,
+      37.5,
+      50.0,
+      62.5,
+      75.0,
+      87.5,
+      100.0
+    ],
+    "57_1_attainable_with_simple_denominator_8": false,
+    "figure1_months": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ]
+  },
+  "statistical_row_check": {
+    "results_location": "p233右段。1月12.3%から6月57.1%への増加へz=-8.539,P<0.001を添える。",
+    "table_location": "p237 Table4A",
+    "intercept": {
+      "estimate": -2.7265,
+      "SE": 0.3193,
+      "z": -8.539,
+      "P": "<0.001"
+    },
+    "June": {
+      "estimate": 2.737,
+      "SE": 0.85,
+      "z": 3.22,
+      "P": "<0.01"
+    },
+    "assessment": "本文に添えた値と切片行の値が一致し、June行は別値である。固定メモの対応疑義は正しい。切片の検定を月の差の検定と同じにせず、June行の値へ単純に差し替えて訂正を完了したとも扱わない。",
+    "not_proven": [
+      "正しい陽性率と分母",
+      "本文にどの検定値を添える意図だったか",
+      "季節的関係の不存在",
+      "元解析の再現性"
+    ]
+  },
+  "method_check": {
+    "feces": "布袋または個体の扱い中に機会的に採取。70%エタノール保存。0.1g未満の試料にも直接計数室で調べる方法がある。",
+    "blood": "5g未満および産卵直前雌の除外は血液採取条件であり、糞のJune分母の説明には流用できない。",
+    "model": "月・性・種を固定要因、再捕獲個体IDをランダム要因にしたと報告する。検出率と強度で分布を分けている。",
+    "limits": "これらは著者が報告した方法の確認であり、元データ・コード・個体別除外表を用いた再解析ではない。"
+  },
+  "manuscript_checks": [
+    {
+      "paragraph_id": "R2-CH13-P018",
+      "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-ecology/paragraph-map.json",
+      "text_sha256": "260b53fbef400e205fd2aec1cdcbaf88295d1649f9a3b9fd03177e9d5dcaf8b1",
+      "actual_text_and_hash_verified": true,
+      "replacement_required": false
+    },
+    {
+      "paragraph_id": "R2-CH13-P020",
+      "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-ecology/paragraph-map.json",
+      "text_sha256": "09697f83d098c37fbf53950ed093ab58918ed4001c1a1ef691d244c73c4e4b37",
+      "actual_text_and_hash_verified": true,
+      "replacement_required": false
+    },
+    {
+      "paragraph_id": "R2-CH13-P022",
+      "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-ecology/paragraph-map.json",
+      "text_sha256": "b0ca9faf5abbe8726ac8333968fec07da8ce15616401728674f4f39e64925e2c",
+      "actual_text_and_hash_verified": true,
+      "replacement_required": false
+    },
+    {
+      "paragraph_id": "R2-CH13-P030",
+      "paragraph_map": "research/batches/B19/followups/2026-11-22-recovery-ecology/paragraph-map.json",
+      "text_sha256": "84d990f883ba90a6e6220dd84f2c6cf3d14ed38243e78375859667f48959ddb2",
+      "actual_text_and_hash_verified": true,
+      "replacement_required": false
+    },
+    {
+      "paragraph_id": "ME-CH13-P001",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/paragraph-map.json",
+      "text_sha256": "431ff6d0aae943eefa96d293fcf8dff5c6356610aae199733a35831adac55709",
+      "actual_text_and_hash_verified": true,
+      "replacement_required": false
+    }
+  ],
+  "selection_checked": {
+    "path": "docs/research/current-manuscript-additions.json",
+    "sha256": "30a8573604af298aa1d8d87467f832b0f70e2ec62dd5d4da47759b28005be4e6",
+    "matches_author_snapshot": true
+  },
+  "body_decision": "対象5段落には問題のzや率の再計算を載せず、種別数/雌雄数の不一致と掲載率の未確定を明記し、季節との関係を著者の報告として扱う。新しい行対応の指摘は監査記録へ追加すれば足り、本文追加/置換0を支持する。感染検出を死因割合へ換算していない。",
+  "previous_wrong_cache": {
+    "sha256": "931fe1d08cbe2e59d80d45b995a53d2917bbafeb83ed24806622116a0a32ccc1",
+    "title_independently_checked": "Bone and Joint Infections among Hematopoietic Stem Cell Transplant Recipients",
+    "doi": "10.7150/jbji.38120",
+    "decision": "別論文であることを別担当も確認。今回の科学的根拠から除外。過去の正しいPMC HTMLに基づく主張を汚染したとは推定しない。"
+  },
+  "remaining_limits": [
+    "個体別の採便日・陽性判定・解析対象・除外理由とコードを未取得。",
+    "補足要素は取得XMLに0件だが、別公開先の不存在の証明ではない。",
+    "学位論文原PDF、元解析の再計算、正式訂正文の有無は本レビューで確定していない。",
+    "同一研究の再取得を新しい独立研究に数えず、質問/章の受入や未解決閉鎖を増やさない。"
+  ],
+  "new_body_paragraphs": 0,
+  "replaced_body_paragraphs": 0,
+  "new_canonical_ids": [],
+  "unresolved_items_closed": 0,
+  "original_files_in_repository": false
+}

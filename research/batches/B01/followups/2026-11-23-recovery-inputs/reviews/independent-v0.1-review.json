@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "review_id": "RCI-R1",
+  "reviewer": "/root",
+  "author": "/root/recover_local",
+  "reviewed_at_utc": "2026-11-23T02:38:32.387291+00:00",
+  "target_version": "v0.1-initial",
+  "target_manifest": "research/batches/B01/followups/2026-11-23-recovery-inputs/drafts/v0.1-initial/manifest.json",
+  "target_manifest_sha256": "28ea891d52b6f87c11f1649d94c3e11c0ab5e3fc604afba191d16550b208204b",
+  "frozen_files_verified": [
+    {
+      "path": "CH03-replacement.md",
+      "matches": true
+    },
+    {
+      "path": "README.md",
+      "matches": true
+    },
+    {
+      "path": "file-retrieval.json",
+      "matches": true
+    },
+    {
+      "path": "paragraph-map.json",
+      "matches": true
+    },
+    {
+      "path": "records.json",
+      "matches": true
+    },
+    {
+      "path": "source-access.json",
+      "matches": true
+    },
+    {
+      "path": "validation.json",
+      "matches": true
+    }
+  ],
+  "primary_sources": [
+    {
+      "url": "https://zenodo.org/records/5008464",
+      "scope": "official landing v1, all12listedfiles, Usage notes; independently retrieved all12 byte streams",
+      "retrieval_evidence": "research/batches/B01/followups/2026-11-23-recovery-inputs/reviews/independent-file-retrieval.json"
+    }
+  ],
+  "findings": [
+    {
+      "id": "RCI-R1-01",
+      "severity": "major",
+      "location": "paragraph-map.json RCI-CH03-P001 final sentence / C-B01-162",
+      "finding": "18節点と8較正項目はS-B01-002の12ファイル取得だけから確認した値ではない。段落はこの資料しか結んでおらず、今回の確認範囲と以前の未解決事項の根拠が混在する。",
+      "requested_change": "本段落の数値を一般的な較正設定・計算実装の未確認へ置き換えるか、該当する既存原資料と主張へ接続し、その箇所を再確認する。18/8の未解決票は保持する。"
+    },
+    {
+      "id": "RCI-R1-02",
+      "severity": "minor",
+      "location": "file-retrieval.json record_version / source-access.json version",
+      "finding": "API metadata.versionがnullであることと公式landingがv1と表示することの出所が区別されていない。",
+      "requested_change": "API由来値を残し、landing版表示v1とversion_origin、確認URLを併記する。"
+    },
+    {
+      "id": "RCI-R1-03",
+      "severity": "minor",
+      "location": "records.json scope",
+      "finding": "「既存資料番号を再利用」は禁止された別資料への番号再利用と誤読され得る。実際は既存S-B01-002への追加確認である。",
+      "requested_change": "「既存S-B01-002を参照し、別資料へ番号を振り直さない」等に明確化する。"
+    }
+  ],
+  "positive_checks": [
+    "12/12実バイトのSHA256は初稿取得ログと一致し、公開MD5も全件一致。",
+    "配列2ファイルにDATA/MRBAYESがあり、名称BEASTinputのファイルはtaxa/treesを持つ樹。残りのNewick/NEXUS樹と区別できる。",
+    "未取得XMLが他所に存在しないとは主張していない。年代再解析を完了したとはしていない。",
+    "12ファイル数と独立研究数、NTAXと生物個体数を混同していない。"
+  ],
+  "decision": "changes_requested",
+  "scientific_acceptance": false,
+  "scope_limit": "同一研究の配布形式と採用候補1段落への確認。全塩基・全枝の生物学的検証や年代再計算を実施したものではない。"
+}

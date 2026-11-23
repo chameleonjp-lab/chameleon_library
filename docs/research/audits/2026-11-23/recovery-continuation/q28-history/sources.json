@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "date_checked": "2026-11-23",
+  "publication_cutoff": "2026-11-20",
+  "scope": "Q28-02旧固定稿の独立再確認。v0.2はAnnex3の誤表番号のみを訂正。後続の歴史調査はcontinuation-sources.jsonに分ける。",
+  "sources": [
+    {
+      "id": "Q28-HIST-S01",
+      "existing_source_id": "S-B16-001",
+      "title": "A guide to using the CITES Trade Database",
+      "edition": "Version 9, September 2022",
+      "publisher": "UNEP-WCMC / CITES",
+      "url": "https://trade.cites.org/cites_trade_guidelines/en-CITES_Trade_Database_Guide.pdf",
+      "retrieval_refs": [
+        "turn535136635view0",
+        "turn461342252view1",
+        "turn461342252view3",
+        "turn461342252view4",
+        "turn201407225view0",
+        "turn201407225view1",
+        "turn201407225view2",
+        "turn201543328view1"
+      ],
+      "read_scope": [
+        "§3.1 pp.8–9",
+        "§4.2 pp.13–15",
+        "Annex 1 Table A1.1 p.16",
+        "Annex 2 Table A2.1 LIV p.17; Table A2.2 NAR/blank and note13 p.18",
+        "Annex 3 印刷p.19（PDF24頁・0始まりindex23）目的/由来コード一覧"
+      ],
+      "image_checked_scope": [
+        "printed p.16 (PDF page21)",
+        "printed p.18 (PDF page23)",
+        "printed p.19 (PDF page24)"
+      ],
+      "image_method": "公式PDFをリポジトリ外へ取得し、PyMuPDFで描画したページをview_imageで目視。Web screenshotの画像表示指示だけを目視済みに数えていない。",
+      "file_sha256": "b3127e84a5126bc6314ff9ac36c3b836474cc533d7f368f2a8cb986266244d89",
+      "file_bytes": 1780091,
+      "stored_in_repository": false,
+      "whole_work_read": false,
+      "confirmed": [
+        "年は取引年、数量は報告側ごと。輸出と輸入を加算しない。",
+        "表は同じ条件の報告をまとめるため一行は一個体・一発送ではない。",
+        "目的T/P/Zと由来C/F/W/R/Iは別欄。",
+        "NARと単位空欄は数だが、LIVを確認しない限り生体個体数ではない。数量空欄はゼロと別。",
+        "note13の2021年5月は年次報告様式の改訂時点。",
+        "Rには野外では成熟まで生存する可能性が非常に低い卵・幼体という限定がある。",
+        "Iの記録は許可された没収品等の移動で、押収総数ではない。"
+      ],
+      "unconfirmed": [
+        "指定外の全29頁の全面精読",
+        "締切の全取引データ保存版",
+        "個体・施設の実地監査"
+      ]
+    },
+    {
+      "id": "Q28-HIST-S02",
+      "existing_source_id": "S-B16-008",
+      "title": "Specimens of animal species bred in captivity",
+      "edition": "Resolution Conf. 10.16 (Rev. CoP19)",
+      "publisher": "CITES",
+      "url": "https://cites.org/sites/default/files/documents/COP/19/resolution/E-Res-10-16-R19.pdf",
+      "retrieval_refs": [
+        "turn201407225search5",
+        "turn557000482view0"
+      ],
+      "failed_direct_ref": "turn201543328view0",
+      "read_scope": "公式検索索引をopenして取得した2頁相当58行の全文。¶1–4と脚注。重点は¶1と¶2b(i)–(ii)。",
+      "access_method": "公式PDFの直取得は403。公式URLを持つ検索結果をopenした全文テキストを確認。原画像は未取得。",
+      "whole_work_text_read": true,
+      "original_images_checked": false,
+      "confirmed": [
+        "¶1はF1/F2以降、管理された環境、繁殖群を定義する。",
+        "¶2b(i)は有性生殖で管理下の交配又は配偶子移送を含み、無性生殖には子の発生開始時に親が管理下にある条件を定める。",
+        "¶2b(ii)は繁殖群の適法かつ野生での種の存続を損なわない取得、野生追加の限定、F2生産実績又は確実な生産能力を条件とする。",
+        "繁殖群のF2生産条件は、取引される個体を必ずF2とする条件ではない。"
+      ],
+      "unconfirmed": [
+        "公式PDF原画像の目視",
+        "各施設や個体の履歴",
+        "締切時点を保存した現行決議一覧。指定版の原文だけを採用。"
+      ]
+    }
+  ]
+}

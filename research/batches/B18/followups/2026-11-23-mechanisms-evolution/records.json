@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "batch": "B18",
+  "edition_cutoff": "2026-11-20",
+  "scope": "別担当再確認を終えた研究記録の担当別正本。科学的主張・値・取得範囲は保存し、担当質問と他章への再利用を分ける。",
+  "new_sources": [],
+  "new_claims": [
+    {
+      "id": "C-B18-075",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-005"
+      ],
+      "source_ids": [
+        "S-B18-005"
+      ],
+      "claim": "SupplementFig.S9は40℃水浴後の自由曲げ写真も示す。1×1区画は巻き上がり8×8では曲がりが小さい。平面拘束試験とは区別する。",
+      "exact_locations": [
+        "補足p.16Fig.S9原画像・本文"
+      ],
+      "importance": "本文の中心",
+      "kind": "原資料該当範囲の確認",
+      "limits": "独立試料数・反復数不明。全3D寸法不変の証拠ではない。",
+      "sample_size_or_trials": "図の1×1/8×8は区画数。写真数を独立試料数としない。",
+      "status": "裏付けあり（限定範囲）",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [
+        "ME-CH30-P001"
+      ],
+      "independent_review": "v0.1の別担当確認済み。対象範囲はreview-of-mechanisms-v0.1参照。v0.2固定稿の再確認前。",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    },
+    {
+      "id": "C-B18-076",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-005"
+      ],
+      "source_ids": [
+        "S-B18-005"
+      ],
+      "claim": "熱応力計算はα=−0.01、ΔT=50Kで50%線縮みを与え、実物より小さいモデル、支持層底中央固定・層が破れない仮定を用いる。実物での割れは計算と異なる。",
+      "exact_locations": [
+        "補足pp.4–8Eq.S4–S8/Fig.S4;p.16Fig.S9"
+      ],
+      "importance": "本文の中心",
+      "kind": "原資料該当範囲の確認",
+      "limits": "計算の応力場を実測力としない。COMSOL原入力と全感度分析未取得。",
+      "sample_size_or_trials": "モデル1×1×0.05mmの支持層、区画1×1〜9×9。区画数は試作個体数ではない。",
+      "status": "裏付けあり（限定範囲）",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [
+        "ME-CH30-P002"
+      ],
+      "independent_review": "v0.1の別担当確認済み。対象範囲はreview-of-mechanisms-v0.1参照。v0.2固定稿の再確認前。",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    },
+    {
+      "id": "C-B18-077",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-005"
+      ],
+      "source_ids": [
+        "S-B18-005"
+      ],
+      "claim": "LEDは800lumen/3cm、日光試験は6–7月13–15時の約23℃室内・窓ガラスとPDMS通過、532nm50–80mWレーザーは水中で行う。",
+      "exact_locations": [
+        "補足pp.11–12Characterization"
+      ],
+      "importance": "本文の中心",
+      "kind": "原資料該当範囲の確認",
+      "limits": "800lumenは光源の記載値。試料面放射照度を本追補では計算しない。光源間の応答時間を交換しない。",
+      "sample_size_or_trials": "独立材料数と各照射の反復nはこの方法記述から確定できない。",
+      "status": "裏付けあり（限定範囲）",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [
+        "ME-CH30-P003",
+        "ME-CH30-P004"
+      ],
+      "independent_review": "v0.1の別担当確認済み。対象範囲はreview-of-mechanisms-v0.1参照。v0.2固定稿の再確認前。",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    },
+    {
+      "id": "C-B18-078",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-005"
+      ],
+      "source_ids": [
+        "S-B18-005"
+      ],
+      "claim": "日光10分後のFig.S12写真の表示は従来41.19→33.72mm、SASS54.72→54.72mm。前者の一方向減少は表示初期値を分母に約18.14%。一例の表示一致は誤差ゼロの証明ではない。",
+      "exact_locations": [
+        "補足p.20Fig.S12原画像;calculations.json"
+      ],
+      "importance": "本文の中心",
+      "kind": "原資料該当範囲の確認",
+      "limits": "本文Fig2iの17.22%/text23%と異なる条件の図。旧不一致をこの値で解消しない。",
+      "sample_size_or_trials": "図示例。材料平均・分散・独立反復数は不明。",
+      "status": "裏付けあり（限定範囲）",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [
+        "ME-CH30-P003",
+        "ME-CH30-P004"
+      ],
+      "independent_review": "v0.1の別担当確認済み。対象範囲はreview-of-mechanisms-v0.1参照。v0.2固定稿の再確認前。",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    },
+    {
+      "id": "C-B18-079",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-005"
+      ],
+      "source_ids": [
+        "S-B18-005"
+      ],
+      "claim": "Eq.S1–S3でnと角度θを変化前後で固定するならΔd/d0=Δλ/λ0となる。λ500→400nmでは角度によらず20%だが補足p.3の文はθ60°23.1%、θ30°40%とする。別の正規化があるか未確認。",
+      "exact_locations": [
+        "補足p.3Eq.S1–S3と記述を文字・画像確認;calculations.json"
+      ],
+      "importance": "確認待ちの計算",
+      "kind": "条件を明示した本追補の計算・未解決",
+      "limits": "本追補による条件付き代数点検。論文全体の誤りとは断定せず本文へ採用しない。",
+      "sample_size_or_trials": "実験の独立個体数を新たに確定する確認ではない。",
+      "status": "確認待ち",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [],
+      "independent_review": "v0.1の別担当確認済み。対象範囲はreview-of-mechanisms-v0.1参照。v0.2固定稿の再確認前。",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    },
+    {
+      "id": "C-B18-080",
+      "q_ids": [
+        "Q30-05"
+      ],
+      "sources": [
+        "S-B18-020"
+      ],
+      "source_ids": [
+        "S-B18-020"
+      ],
+      "claim": "新発見では資料・主張・質問・未解決・段落、分類改訂では旧名/採用名/T番号・統合分割・全種/用語索引候補・種解説・地域集計を追う。採用後は章台帳・正本選択・参考文献/索引参照・版/字数を更新し、固定版そのものを上書きしないという本書の編集提案。",
+      "exact_locations": [
+        "docs/research/03-evidence-templates.md §7.1",
+        "docs/research/09-chapter-acceptance.md",
+        "docs/research/chapter-register.json; current-manuscript-additions.json",
+        "research/batches/B00/species-index.json",
+        "research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/species-index.md;index-candidates.md;paragraph-map.json;manuscript-state.json"
+      ],
+      "importance": "正式質問Q30-05への回答",
+      "kind": "プロジェクト原記録に基づく編集提案",
+      "limits": "分類の全件再審査や索引の完成を宣言しない。固定分類241種12属/T番号は維持。生物学の独立研究に数えない。",
+      "sample_size_or_trials": "該当しない。管理原記録と更新方法。",
+      "status": "編集提案（要独立再確認）",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [
+        "ME-CH30-P006",
+        "ME-CH30-P007"
+      ],
+      "independent_review": "初稿の指摘から追加。修正固定稿への独立再確認前。",
+      "study_count_note": "科学的な独立研究には加算しない。"
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B18-056",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-005"
+      ],
+      "query": "Dong2019 smart skin ACS Figshare supplementary 10.1021/acsnano.9b04231.s001",
+      "query_note": "実際に行った一連の検索・一次公開先照合の要約。反復のHTTP試行ごとには増番しない。",
+      "method": "Web検索、公開原資料の取得、指定箇所の読取",
+      "urls": [
+        "https://acs.figshare.com/articles/journal_contribution/Chameleon-Inspired_Strain-Accommodating_Smart_Skin/9804542",
+        "https://api.figshare.com/v2/articles/9804542",
+        "https://ndownloader.figshare.com/files/17590409"
+      ],
+      "result": "公式補足PDF22頁取得。文字通読、図S9/S12と式頁を画像確認。動画未視聴。"
+    },
+    {
+      "id": "L-B18-057",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q30-04"
+      ],
+      "sources": [
+        "S-B18-001",
+        "S-B18-020"
+      ],
+      "query": "Hatakeyama2013 official J-STAGE PDF pp.2–3 Fig.4 / 本書の正式Q30-04と編集規則",
+      "query_note": "初稿の独立レビューME-HH-R03を受け、三者の例の実証側を原資料へ戻って確認。",
+      "method": "公式原著PDFと書誌をWebで開き、PDF実取得、指定本文と図4画像を照合。編集規則は既存repo内の指定版。",
+      "urls": [
+        "https://www.jstage.jst.go.jp/article/jsmermd/2013/0/2013__1A2-A12_1/_article/-char/en",
+        "https://www.jstage.jst.go.jp/article/jsmermd/2013/0/2013__1A2-A12_1/_pdf"
+      ],
+      "result": "0.70m・0.016kgのアルミ対象の試作実演を本文p.2で確認しFig.4/p.3画像を確認。誇張・独自設定は本稿の編集例と明示。全装置性能や独立製作数の全面監査ではない。"
+    }
+  ],
+  "new_unresolved": [
+    {
+      "id": "U-B18-023",
+      "q": "Q30-03",
+      "sources": [
+        "S-B18-005"
+      ],
+      "issue": "補足Eq.S1–S3の角度別ひずみの分母・正規化",
+      "pending": "nとθが各変化前後で固定ならΔd/d0=Δλ/λ0。p3の20/23.1/40%がどの初期長さを分母とするか、著者の別条件・定義を確認。条件付き代数検算のみで断定しない。",
+      "status": "未解決",
+      "closed": false,
+      "importance": "説明用モデルの数値。章の主要な実測の存在を否定する票ではない。",
+      "next_primary_sources": [
+        "https://acs.figshare.com/articles/journal_contribution/Chameleon-Inspired_Strain-Accommodating_Smart_Skin/9804542",
+        "著者による導出・訂正・モデルの原入力（未取得、連絡はしていない）"
+      ]
+    }
+  ],
+  "new_figures": [],
+  "new_history_records": [],
+  "issue_updates": [
+    {
+      "id": "U-B18-006",
+      "status": "一部解消・継続",
+      "closed": false,
+      "new_evidence": "公式補足PDF22頁を取得。実測/計算/照射条件と自由曲げを確認。",
+      "remaining": "補足動画5件未視聴、独立試作n・元寸法台帳・計算入力未取得。",
+      "sources": [
+        "S-B18-005"
+      ]
+    },
+    {
+      "id": "U-B18-007",
+      "status": "未解決",
+      "closed": false,
+      "new_evidence": "S12は別条件の日光試験で18.14%減。mainFig2iの17.22%と本文23%の差を解決する資料ではない。",
+      "remaining": "元寸法値、算出軸、試料対応、訂正。",
+      "sources": [
+        "S-B18-005"
+      ]
+    }
+  ],
+  "source_reviewed_records": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/scientific-records.json",
+  "source_reviewed_records_sha256": "0911197a72d9f1f36a1238d8b80f6de1a948f9558cc594281d9a291413db20db",
+  "scientific_completion": false
+}

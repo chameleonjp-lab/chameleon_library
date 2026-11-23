@@ -1,0 +1,125 @@
+{
+  "question_id": "Q20-01",
+  "proposed_acceptance": false,
+  "candidate": true,
+  "scope": "この版で取り上げる30種の、六つの比較軸を踏まえた編集上の選定理由。",
+  "outside_scope": [
+    "全241種に対する統計的代表性や科学的な最適選抜",
+    "全30種の自然史・原記載・保全・制度の確認完了",
+    "全30種の生殖形態と体サイズを同条件で網羅したデータセット"
+  ],
+  "formal_question_text": "全属、地域、生活場所、繁殖の違い、体サイズ、情報量を踏まえて、どの種を選ぶべきか。",
+  "body_paragraph_ids": [
+    "SEL-CH20-P001",
+    "SEL-CH20-P002",
+    "SEL-CH20-P003",
+    "SEL-CH20-P004",
+    "SEL-CH20-P005",
+    "SEL-CH20-P006",
+    "SEL-CH20-P007",
+    "SEL-CH20-P008",
+    "SEL-CH20-P009"
+  ],
+  "body_table": "table-block.md / paragraph-map.json editorial_blocks SEL-CH20-TABLE01",
+  "claim_ids": [
+    "C-B10-116",
+    "C-B10-117",
+    "C-B10-118",
+    "C-B10-119",
+    "C-B10-120",
+    "C-B10-121",
+    "C-B10-122",
+    "C-B10-123"
+  ],
+  "conditions": [
+    {
+      "condition": "正式質問と本文の対応",
+      "status": "初稿の独立確認範囲はレビューに記載。v0.2の変更と統合結果を再確認待ち",
+      "evidence": "9段落と30種表、question-assessment.json"
+    },
+    {
+      "condition": "当時の選定理由を一次記録で確認",
+      "status": "初稿の独立確認範囲はレビューに記載。v0.2の変更と統合結果を再確認待ち",
+      "evidence": "初期e4ae2c4計画、初回97c7e05候補JSON、全30件のID/理由一致。"
+    },
+    {
+      "condition": "六軸の範囲と現在の採用判断を説明",
+      "status": "初稿の独立確認範囲はレビューに記載。v0.2の変更と統合結果を再確認待ち",
+      "evidence": "selection-matrix.jsonとSEL-CH20-P001〜009。意図/未確認/今回追加を分ける。"
+    },
+    {
+      "condition": "重要な原資料の箇所・対象・数・限定・未取得を明示",
+      "status": "初稿の独立確認範囲はレビューに記載。v0.2の変更と統合結果を再確認待ち",
+      "evidence": "source-access.json。PDF取得≠全頁読了、同研究再利用≠独立確認。"
+    },
+    {
+      "condition": "段落C-S接続とID・採用名の整合",
+      "status": "初稿の独立確認範囲はレビューに記載。v0.2の変更と統合結果を再確認待ち",
+      "evidence": "paragraph-map.json→records.json→既存/新source。固定T番号保持。"
+    },
+    {
+      "condition": "初稿固定",
+      "status": "完了、別担当がハッシュを照合",
+      "evidence": "drafts/v0.1-initial/manifest.json"
+    },
+    {
+      "condition": "独立した初稿の敵対的検証",
+      "status": "実施済み、3件の修正要求",
+      "evidence": "reviews/independent-review.json; SHA256 2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb"
+    },
+    {
+      "condition": "指摘の採否と改訂、修正前後の理由",
+      "status": "3件採用、追加資料と挿入順も改訂。改訂の再確認待ち",
+      "evidence": "reviews/decisions.json"
+    },
+    {
+      "condition": "改訂版固定と別担当による再確認",
+      "status": "v0.2を固定して別担当へ再確認を依頼。再確認は未了",
+      "evidence": "drafts/v0.2-revised/manifest.json"
+    },
+    {
+      "condition": "統合版で9段落の順序と30種表の配置・全30行を確認",
+      "status": "統合待ち",
+      "evidence": "paragraph-map.jsonの挿入順とeditorial_blocks。表を本文字数に加えない。"
+    },
+    {
+      "condition": "rootによる正式質問の限定受入・旧記録を残す更新",
+      "status": "未実施",
+      "evidence": null
+    }
+  ],
+  "unresolved_dispositions": [
+    {
+      "id": "U-B10-001",
+      "proposal": "30種の選定理由と採否判断の不足を解消したとして限定閉鎖を審査。偏りがないという意味にはしない。",
+      "closed_now": false
+    },
+    {
+      "id": "U-B10-024",
+      "proposal": "最大/最小の順位を付けないため、選定理由の受入を妨げる主張からは外す。Q20-03/05の未解決は保持。",
+      "closed_now": false
+    },
+    {
+      "id": "U-B10-002",
+      "proposal": "全30種の原記載等の不完備はQ20-02として保持。候補の選定理由を説明したことと区別。",
+      "closed_now": false
+    },
+    {
+      "id": "U-B10-006",
+      "proposal": "全30種の正式保全評価の未完了はQ20-04で保持。",
+      "closed_now": false
+    },
+    {
+      "id": "U-B10-007",
+      "proposal": "締切時点の取引制度の未完了はQ20-04で保持。",
+      "closed_now": false
+    },
+    {
+      "id": "U-B10-028/U-B10-032",
+      "proposal": "不一致の原因未解決を保持。生活場所の限定例を使う選定理由から、正しい形態総標本数・繁殖分母の確定を要求する主張を除く。",
+      "closed_now": false
+    }
+  ],
+  "whole_chapter_accepted": false,
+  "revision": "v0.2-revised"
+}

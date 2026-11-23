@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "status": "completed_with_scientific_scope_limits",
+  "fixed_version": "v0.3-revised",
+  "fixed_manifest_path": "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/v0.3-manifest.json",
+  "fixed_manifest_sha256": "4017c594813fd56c2ddf48834f61d4308eb5e9e09ac6b74f4b68754f0a750e2b",
+  "fixed_archive_sha256": "f021baac1ace0b1afb0f58425834f3a46128ba0452e534066198092b4a1cbc33",
+  "independent_reviewer": "/root/species_selection",
+  "independent_review_path": "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/independent-recheck-v0.3.json",
+  "independent_review_sha256": "8b0d32822e0b4b3adc4d26ca9f66a634e778e16d953f3cb6e43060723982cd31",
+  "independent_checks_passed": 33,
+  "independent_checks_total": 33,
+  "closed_findings": [
+    {
+      "finding_id": "SC-R01",
+      "decision": "修正確認",
+      "before_original_article_reading": "full_text_explicit",
+      "after_original_article_reading": "abstract_only",
+      "general_document_reading_preserved": "full_text_explicit",
+      "actual_data_records_groups_summary_changed": false
+    }
+  ],
+  "remaining_required_findings": [],
+  "source_coverage_recheck_completed": true,
+  "reviewer_modified_production_code": false,
+  "fixed_pending_state_preserved": true,
+  "explanation": "固定v0.3内の再確認待ちは固定時点の状態として保持し、この後続票で完了を接続する。",
+  "current_script_sha256": "30c04c56bfca16ed09f4969c3cd266ba6db5463308c2e4bfbe6123ad7ece6e33",
+  "current_inventory_sha256": "5f3ba36408d2e29d92738f5478a75a675e884df4b245a437d1590e55575ae47e",
+  "limits": [
+    "確認された全読了4群は明記から数えた最小数で、全書の原著読了総数ではない。",
+    "原著本文の読了は全図画像・補足・生データ解析の完了を意味しない。",
+    "689は同 DOI と明示関係による暫定刊行物群で、独立研究の数ではない。",
+    "同じ自由記述形式の全将来表現を保証するものではない。記録が曖昧なら元記録へ戻る。"
+  ],
+  "scientific_acceptance_added": false
+}

@@ -1,0 +1,18 @@
+{
+  "version": "v0.1-report-initial",
+  "archive": {
+    "path": "docs/research/audits/2026-11-23/scientific-completion/drafts/v0.1-report-initial.zip",
+    "sha256": "6be810df095ec3bcf8b9029f1ef7ea1371e74038b5dc86aaca41cb68933fd334"
+  },
+  "files": [
+    {
+      "path": "report.md",
+      "sha256": "c6ff00b5a2f7fa74e5be92baf8473b635c21a6353eb80d4b306abe3b5de1d1c3"
+    },
+    {
+      "path": "initial-creation-manifest.json",
+      "sha256": "92c144f3e0781b31208cce7cf047dbcd383ed1eae892aeae2555d9b4ead5c07a"
+    }
+  ],
+  "packaging_note": "独立レビュー依頼前に初稿Markdownと作成時manifestを内容不変でZIPへ収録した。深い階層の閲覧用コピーによる相対リンク不整合を新設せず、固定本文と元manifestの全バイトを保存した。レビューはreport.mdの元配置を基準とする。"
+}

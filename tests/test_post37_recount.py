@@ -92,6 +92,42 @@ class SelectedManuscriptTests(unittest.TestCase):
             {"old_paragraph_id": "P-CH01-001", "new_paragraph_id": "P-CH01-999"}]}
         self.assertTrue(any("replacement target missing" in e for e in self.result()["errors"]))
 
+    def add_two_revision_chain(self):
+        additions = []
+        for index, body in [(2, "初回の改訂。"), (3, "別担当確認後の再改訂。")]:
+            path = f"revision{index}.md"
+            map_path = f"maps/revision{index}.json"
+            (self.root / path).write_text(body)
+            self.docs[map_path] = {"paragraphs": [{**self.row,
+                "paragraph_id": f"P-CH01-00{index}", "text": body,
+                "text_sha256": hashlib.sha256(body.encode()).hexdigest(),
+                "body_characters_excluding_whitespace": len(body),
+                "replaces_paragraph_id": f"P-CH01-00{index - 1}"}]}
+            additions.append({**self.spec, "manuscript_path": path,
+                "paragraph_map": map_path, "selected": True, "origin": "chain"})
+        self.docs[BOOK_ADDITIONS] = {"segments": additions, "replacements": [
+            {"old_paragraph_id": "P-CH01-001", "new_paragraph_id": "P-CH01-002"},
+            {"old_paragraph_id": "P-CH01-002", "new_paragraph_id": "P-CH01-003"}]}
+
+    def test_successive_revisions_count_only_the_last_and_keep_both_old_versions(self):
+        self.add_two_revision_chain()
+        result = self.result()
+        self.assertEqual(result["errors"], [])
+        self.assertEqual([p["paragraph_id"] for p in result["paragraphs"]], ["P-CH01-003"])
+        self.assertEqual(len(result["excluded_replaced_paragraphs"]), 2)
+        self.assertEqual(result["body_characters"], len("別担当確認後の再改訂。"))
+
+    def test_intermediate_revision_must_preserve_its_declared_parent(self):
+        self.add_two_revision_chain()
+        self.docs["maps/revision2.json"]["paragraphs"][0]["replaces_paragraph_id"] = "WRONG"
+        self.assertTrue(any("replacement map disagrees" in e for e in self.result()["errors"]))
+
+    def test_replacement_cycle_is_rejected(self):
+        self.add_two_revision_chain()
+        self.docs[BOOK_ADDITIONS]["replacements"].append({
+            "old_paragraph_id": "P-CH01-003", "new_paragraph_id": "P-CH01-001"})
+        self.assertTrue(any("cycle" in e for e in self.result()["errors"]))
+
 
 if __name__ == "__main__":
     unittest.main()

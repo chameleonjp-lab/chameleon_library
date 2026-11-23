@@ -1,0 +1,392 @@
+{
+  "baseline": {
+    "question_count": 150,
+    "question_status_counts": {
+      "確認待ち": 3,
+      "回答あり": 13,
+      "限定的回答": 101,
+      "調査中": 33
+    },
+    "scientifically_accepted_questions": 0,
+    "record_counts_recountable": {
+      "sources": 804,
+      "claims": 1711,
+      "searches": 860,
+      "unresolved": 417
+    },
+    "reported_but_not_recountable": {
+      "B01_searches": {
+        "reported_count": 102,
+        "recountable_rows": 0,
+        "basis": "research/archives/B01-original/manifest.json",
+        "reported_count_basis": "research/archives/B01-original/original/project-state.json#/counts/search_record_groups",
+        "reservation_basis": "research/batches/B01/project-state.json#/next_search_id",
+        "availability_basis": "research/archives/B01-original/manifest.json（検索台帳は非公開）",
+        "note": "非公開の元検索台帳の報告値。実ファイル再集計の合計に加算しない。"
+      }
+    },
+    "independent_study_count": null,
+    "full_original_articles_read_to_completion": null,
+    "manuscript_characters": 200235,
+    "manuscript_paragraphs": 969,
+    "partially_written_chapters": 30,
+    "whole_chapters_accepted": 0
+  },
+  "current": {
+    "question_count": 150,
+    "question_status_counts": {
+      "確認待ち": 3,
+      "回答あり": 15,
+      "限定的回答": 99,
+      "調査中": 33
+    },
+    "scientifically_accepted_questions": 2,
+    "record_counts_recountable": {
+      "sources": 814,
+      "claims": 1756,
+      "searches": 893,
+      "unresolved": 423
+    },
+    "reported_but_not_recountable": {
+      "B01_searches": {
+        "reported_count": 102,
+        "recountable_rows": 0,
+        "basis": "research/archives/B01-original/manifest.json",
+        "reported_count_basis": "research/archives/B01-original/original/project-state.json#/counts/search_record_groups",
+        "reservation_basis": "research/batches/B01/project-state.json#/next_search_id",
+        "availability_basis": "research/archives/B01-original/manifest.json（検索台帳は非公開）",
+        "note": "非公開の元検索台帳の報告値。実ファイル再集計の合計に加算しない。"
+      }
+    },
+    "independent_study_count": null,
+    "full_original_articles_read_to_completion": null,
+    "manuscript_characters": 205847,
+    "manuscript_paragraphs": 985,
+    "partially_written_chapters": 30,
+    "whole_chapters_accepted": 0
+  },
+  "net_added_characters": 5612,
+  "chapters_revised": 24,
+  "changed_paragraphs": 55,
+  "chapters": [
+    {
+      "chapter_id": "CH01",
+      "title": "カメレオンという生き物を知る",
+      "body_characters": 5991,
+      "paragraphs": 31,
+      "net_added_characters": 0,
+      "new_or_revised_paragraph_ids": []
+    },
+    {
+      "chapter_id": "CH02",
+      "title": "名前と分類を整理する",
+      "body_characters": 6150,
+      "paragraphs": 30,
+      "net_added_characters": 35,
+      "new_or_revised_paragraph_ids": [
+        "SEL-CH02-P001"
+      ]
+    },
+    {
+      "chapter_id": "CH03",
+      "title": "起源と進化を、証拠からたどる",
+      "body_characters": 8663,
+      "paragraphs": 40,
+      "net_added_characters": 420,
+      "new_or_revised_paragraph_ids": [
+        "ME-CH03-P001",
+        "ME-CH03-P002",
+        "ME-CH03-P003",
+        "ME-CH03-P004",
+        "ME-CH03-P005"
+      ]
+    },
+    {
+      "chapter_id": "CH04",
+      "title": "大陸と島へ、どのように広がったか",
+      "body_characters": 6103,
+      "paragraphs": 30,
+      "net_added_characters": 0,
+      "new_or_revised_paragraph_ids": []
+    },
+    {
+      "chapter_id": "CH05",
+      "title": "多様な姿はなぜ生まれたのか",
+      "body_characters": 6007,
+      "paragraphs": 30,
+      "net_added_characters": 0,
+      "new_or_revised_paragraph_ids": []
+    },
+    {
+      "chapter_id": "CH06",
+      "title": "骨格、手足、尾が支える体",
+      "body_characters": 7029,
+      "paragraphs": 36,
+      "net_added_characters": 0,
+      "new_or_revised_paragraph_ids": []
+    },
+    {
+      "chapter_id": "CH07",
+      "title": "色はどこから生まれるのか",
+      "body_characters": 6370,
+      "paragraphs": 31,
+      "net_added_characters": 0,
+      "new_or_revised_paragraph_ids": []
+    },
+    {
+      "chapter_id": "CH08",
+      "title": "色を変える場面と、その意味",
+      "body_characters": 6128,
+      "paragraphs": 31,
+      "net_added_characters": 18,
+      "new_or_revised_paragraph_ids": [
+        "ME-CH08-P001"
+      ]
+    },
+    {
+      "chapter_id": "CH09",
+      "title": "眼と感覚がとらえる世界",
+      "body_characters": 6276,
+      "paragraphs": 29,
+      "net_added_characters": 0,
+      "new_or_revised_paragraph_ids": []
+    },
+    {
+      "chapter_id": "CH10",
+      "title": "舌で獲物を捕らえる仕組み",
+      "body_characters": 7667,
+      "paragraphs": 36,
+      "net_added_characters": 47,
+      "new_or_revised_paragraph_ids": [
+        "ME-CH10-P001"
+      ]
+    },
+    {
+      "chapter_id": "CH11",
+      "title": "森、草地、山地で暮らす",
+      "body_characters": 6287,
+      "paragraphs": 30,
+      "net_added_characters": 97,
+      "new_or_revised_paragraph_ids": [
+        "R3-CH11-E026"
+      ]
+    },
+    {
+      "chapter_id": "CH12",
+      "title": "食べる、飲む、体を調節する",
+      "body_characters": 5925,
+      "paragraphs": 29,
+      "net_added_characters": 58,
+      "new_or_revised_paragraph_ids": [
+        "R3-CH12-E002"
+      ]
+    },
+    {
+      "chapter_id": "CH13",
+      "title": "移動し、身を守り、生き延びる",
+      "body_characters": 6123,
+      "paragraphs": 30,
+      "net_added_characters": 69,
+      "new_or_revised_paragraph_ids": [
+        "ME-CH13-P001",
+        "R3-CH13-E024"
+      ]
+    },
+    {
+      "chapter_id": "CH14",
+      "title": "他の個体とどう関わるか",
+      "body_characters": 5891,
+      "paragraphs": 29,
+      "net_added_characters": 83,
+      "new_or_revised_paragraph_ids": [
+        "R3-CH14-E025"
+      ]
+    },
+    {
+      "chapter_id": "CH15",
+      "title": "卵、子ども、繁殖、寿命",
+      "body_characters": 6467,
+      "paragraphs": 32,
+      "net_added_characters": 149,
+      "new_or_revised_paragraph_ids": [
+        "R3-CH15-E004",
+        "R3-CH15-E024"
+      ]
+    },
+    {
+      "chapter_id": "CH16",
+      "title": "マダガスカルのカメレオン",
+      "body_characters": 6065,
+      "paragraphs": 22,
+      "net_added_characters": 20,
+      "new_or_revised_paragraph_ids": [
+        "R3-CH16-E020"
+      ]
+    },
+    {
+      "chapter_id": "CH17",
+      "title": "アフリカ大陸のカメレオン",
+      "body_characters": 6403,
+      "paragraphs": 23,
+      "net_added_characters": 45,
+      "new_or_revised_paragraph_ids": [
+        "R3-CH17-E005"
+      ]
+    },
+    {
+      "chapter_id": "CH18",
+      "title": "インド洋の島々、地中海、中東、アジア、移入先",
+      "body_characters": 6595,
+      "paragraphs": 25,
+      "net_added_characters": 62,
+      "new_or_revised_paragraph_ids": [
+        "R3-CH18-E012"
+      ]
+    },
+    {
+      "chapter_id": "CH19",
+      "title": "大きさと暮らし方から比べる",
+      "body_characters": 6221,
+      "paragraphs": 24,
+      "net_added_characters": 12,
+      "new_or_revised_paragraph_ids": [
+        "R3-CH19-E019"
+      ]
+    },
+    {
+      "chapter_id": "CH20",
+      "title": "代表種を詳しく読む",
+      "body_characters": 24932,
+      "paragraphs": 126,
+      "net_added_characters": 2816,
+      "new_or_revised_paragraph_ids": [
+        "SEL-CH20-P001",
+        "SEL-CH20-P002",
+        "SEL-CH20-P003",
+        "SEL-CH20-P004",
+        "SEL-CH20-P005",
+        "SEL-CH20-P006",
+        "SEL-CH20-P007",
+        "SEL-CH20-P008",
+        "SEL-CH20-P009",
+        "SEL-CH20-P010",
+        "SEL-CH20-P011",
+        "SEL-CH20-P012",
+        "SEL-CH20-P013"
+      ]
+    },
+    {
+      "chapter_id": "CH21",
+      "title": "古代の観察と、名前の由来",
+      "body_characters": 4679,
+      "paragraphs": 23,
+      "net_added_characters": 24,
+      "new_or_revised_paragraph_ids": [
+        "HH-CH21-P022"
+      ]
+    },
+    {
+      "chapter_id": "CH22",
+      "title": "中世・近世の図像、象徴、解剖",
+      "body_characters": 5089,
+      "paragraphs": 24,
+      "net_added_characters": 62,
+      "new_or_revised_paragraph_ids": [
+        "HH-CH22-P012",
+        "HH-CH22-P014"
+      ]
+    },
+    {
+      "chapter_id": "CH23",
+      "title": "地域ごとの物語、信仰、暮らし",
+      "body_characters": 5036,
+      "paragraphs": 27,
+      "net_added_characters": 172,
+      "new_or_revised_paragraph_ids": [
+        "HH-CH23-P009",
+        "HH-CH23-P010",
+        "HH-CH23-P014",
+        "HH-CH23-P015"
+      ]
+    },
+    {
+      "chapter_id": "CH24",
+      "title": "日本への受容と現代の表現",
+      "body_characters": 5342,
+      "paragraphs": 29,
+      "net_added_characters": 109,
+      "new_or_revised_paragraph_ids": [
+        "HH-CH24-P026"
+      ]
+    },
+    {
+      "chapter_id": "CH25",
+      "title": "カメレオン研究と、知識の訂正",
+      "body_characters": 5955,
+      "paragraphs": 28,
+      "net_added_characters": -50,
+      "new_or_revised_paragraph_ids": [
+        "HH-CH25-P004"
+      ]
+    },
+    {
+      "chapter_id": "CH26",
+      "title": "観察する、記録する、研究する",
+      "body_characters": 6358,
+      "paragraphs": 28,
+      "net_added_characters": 40,
+      "new_or_revised_paragraph_ids": [
+        "HH-CH26-P024"
+      ]
+    },
+    {
+      "chapter_id": "CH27",
+      "title": "飼育の歴史と、動物の福祉",
+      "body_characters": 5325,
+      "paragraphs": 28,
+      "net_added_characters": 81,
+      "new_or_revised_paragraph_ids": [
+        "HH-CH27-P013"
+      ]
+    },
+    {
+      "chapter_id": "CH28",
+      "title": "取引と制度を、記録から読む",
+      "body_characters": 6001,
+      "paragraphs": 31,
+      "net_added_characters": 292,
+      "new_or_revised_paragraph_ids": [
+        "HH-CH28-P009",
+        "HH-CH28-P011",
+        "HH-CH28-P022",
+        "HH-CH28-P025"
+      ]
+    },
+    {
+      "chapter_id": "CH29",
+      "title": "生息地とカメレオンを守る",
+      "body_characters": 7120,
+      "paragraphs": 37,
+      "net_added_characters": 84,
+      "new_or_revised_paragraph_ids": [
+        "HH-CH29-P013"
+      ]
+    },
+    {
+      "chapter_id": "CH30",
+      "title": "わかったこと、残った謎、広がる着想",
+      "body_characters": 7649,
+      "paragraphs": 36,
+      "net_added_characters": 867,
+      "new_or_revised_paragraph_ids": [
+        "ME-CH30-P001",
+        "ME-CH30-P002",
+        "ME-CH30-P003",
+        "ME-CH30-P004",
+        "ME-CH30-P005",
+        "ME-CH30-P006",
+        "ME-CH30-P007"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "review_id": "B10-RS-INDEPENDENT-V02-RECHECK",
+  "reviewer": "/root/q28_history",
+  "author": "/root/q20_species",
+  "reviewed_at_utc": "2026-11-23T02:46:56.313646+00:00",
+  "target_manifest_path": "research/batches/B10/followups/2026-11-23-recovery-supplement/drafts/v0.2-revised/manifest.json",
+  "target_manifest_sha256": "242f526758861890a39750b9802f4aec845ebf3c6418f6a4178f1f8f9137a3ae",
+  "prior_review_path": "research/batches/B10/followups/2026-11-23-recovery-supplement/reviews/independent-v0.1-review.json",
+  "prior_review_sha256": "2280163a09d8fa1a81b7412183a145a0b70da067c0b19eecef51e9fa50afc18d",
+  "judgment": "限定した調査記録として採用可。本文0段落を維持。",
+  "independent_review_completed": true,
+  "independent_recheck_completed": true,
+  "remaining_blockers": 0,
+  "scientific_acceptance_completed": false,
+  "whole_chapter_accepted": false,
+  "human_peer_review": false,
+  "findings_resolved": [
+    {
+      "id": "B10-RS-R01",
+      "resolved": true,
+      "evidence": "対照番号2022.612とrecord_id9474027が原応答data以下と一致。要求・原応答SHA・件数は不変。"
+    },
+    {
+      "id": "B10-RS-R02",
+      "resolved": true,
+      "evidence": "new_body_paragraphsを除きbody_paragraphs_added=0にした。検査プログラムのADDITIONSと照合し未定義new_キーは0件。検査規則は変更していない。"
+    }
+  ],
+  "file_checks": [
+    {
+      "path": "CH20-additions.md",
+      "sha256": "2957e56ee5a946eb3d755ae9aa312d4523551266c3d056189ed30766273e660b",
+      "matches_manifest": true
+    },
+    {
+      "path": "README.md",
+      "sha256": "566ea066c24dd2fe1e0c3146a65d9fe9bcb5d47484eb02f92e8f31596cd4e77f",
+      "matches_manifest": true
+    },
+    {
+      "path": "input-manifest.json",
+      "sha256": "b2adee02f1c6bac9fe3dfc6d26af683b9b68361f7d056b90f0eeba36e353b8f6",
+      "matches_manifest": true
+    },
+    {
+      "path": "nhm-query-log.json",
+      "sha256": "cd5ec23c9bab56ce8155a8438ce222bbb3e88850753e66d7d76be00a6c56f8d0",
+      "matches_manifest": true
+    },
+    {
+      "path": "paragraph-map.json",
+      "sha256": "f19b7673a32c632db6dba5f6399b7545ca86d2d065b2dfa502b680c3c6a65260",
+      "matches_manifest": true
+    },
+    {
+      "path": "records.json",
+      "sha256": "eca8c1985c761051860b0cc2db39bdf739c2feada5c43577eeadf41ab0c3e0c2",
+      "matches_manifest": true
+    },
+    {
+      "path": "source-access.json",
+      "sha256": "68b7d3f7edc48c7c3f41ceeb853d1bbb0c9ec5f265489134ca3c9d1cd5334744",
+      "matches_manifest": true
+    },
+    {
+      "path": "review-response.json",
+      "sha256": "c12ce7f345b7eabd8e7c80fabc4a3f9d50a721f57ee62a36116fd38a60a89dbd",
+      "matches_manifest": true
+    },
+    {
+      "path": "review-response.md",
+      "sha256": "aa35e4d0b3afdebe11da45a4a4c6b938c25a3145ce9d0e32c6cfc04f97f77d30",
+      "matches_manifest": true
+    },
+    {
+      "path": "validation.json",
+      "sha256": "08261a9bcc23545dd85d7a2da58bc8dc42c20a7f10a4e98440801d3f791c867e",
+      "matches_manifest": true
+    }
+  ],
+  "stable_arrays": {
+    "new_sources": true,
+    "new_claims": true,
+    "new_searches": true,
+    "new_unresolved": true,
+    "issue_updates": true
+  },
+  "unchanged_files": {
+    "CH20-additions.md": true,
+    "paragraph-map.json": true,
+    "source-access.json": true,
+    "input-manifest.json": true
+  },
+  "initial_manifest_preserved": true,
+  "body_paragraphs_added": 0,
+  "body_paragraphs_replaced": 0,
+  "new_independent_studies": 0,
+  "new_individuals": 0,
+  "accepted_questions_added": 0,
+  "closed_unresolved": [],
+  "scope": "原補足の掲載内容、40頁という管理訂正、保存原応答の到達範囲の確認のみ。初回独立レビューの原資料閲読と限界を継承。今回の差分では新たなネット取得を行っていない。",
+  "limits": [
+    "補足の取得済み原DOCXと原図、PDF、保存されたNHM原応答を別担当として確認した。今回の再取得403をオンライン再現成功とは扱わない。",
+    "FilesS1,S2とFigureS1の対応の全容、測定値/個体数/性等の不一致、元測定票・博物館台帳は未解決のまま。",
+    "全Q20、全CH20、全研究資料を受け入れたものではない。"
+  ]
+}

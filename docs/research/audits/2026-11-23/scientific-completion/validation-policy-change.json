@@ -1,0 +1,63 @@
+{
+  "authorization": "2026-11-23依頼：現行管理資料更新・追加研究と固定版/レビューの保存。既存固定履歴を変更しない。",
+  "navigation_review": {
+    "path": "docs/research/audits/2026-11-23/scientific-completion/navigation-recheck.json",
+    "sha256": "5bf3c477abab4427146013c3821a56454ded5cec75aaa9e5b2e67527b4936080"
+  },
+  "approved_current_navigation_paths": [
+    {
+      "path": "README.md",
+      "before": "dc715a40c972e2a0daa2fa1bdf347bf6d6568873d0ac0cd79c01a108f6159afc",
+      "after": "a5a52863ceaf172cd4f48faf582d6d0b76bce3e684dd1a7a29c75d62b4634bd5"
+    },
+    {
+      "path": "docs/research/README.md",
+      "before": "169957d7968d63f4e106e94a8bfba4673211d353ccd3ad029fe2b6abaa7f625e",
+      "after": "aa074c27f582f16af8d54bda4d228deb56b362c6dc3ece8eb3dd53d7da057510"
+    },
+    {
+      "path": "docs/research/00-research-plan.md",
+      "before": "68acf62b2313917ca96893cd8eaa5d11271f6389ab716e5baeef8c8dcd9ef0b0",
+      "after": "f4b840401d332b1ebf645a3883d53f25891d65243057ef213dd8c4799206bf07"
+    }
+  ],
+  "new_exact_allowed_paths": [
+    "docs/research/audits/2026-11-23/scientific-completion/drafts/v0.1-management-initial.zip",
+    "docs/research/audits/2026-11-23/scientific-completion/drafts/v0.1-navigation-initial.zip",
+    "docs/research/audits/2026-11-23/scientific-completion/drafts/v0.1-report-initial.zip",
+    "docs/research/audits/2026-11-23/scientific-completion/drafts/v0.2-management-revised.zip",
+    "docs/research/audits/2026-11-23/scientific-completion/drafts/v0.2-navigation-revised.zip",
+    "docs/research/audits/2026-11-23/scientific-completion/drafts/v0.2-report-revised.zip",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/code-diff.patch",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/tests-diff.patch",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/v0.1-initial/source_coverage.py",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/v0.1-initial/test_source_coverage.py",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/v0.2-revised/source_coverage.py",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/v0.2-revised/test_source_coverage.py",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/validation/green-project-suite.txt",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/validation/green-source-coverage.txt",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/validation/red-before-fix.txt",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/validation/red-complete-abstract.txt",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/validation/red-data-diff-cases.txt",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/validation/red-language-boundary-cases.txt",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/validation/regenerate-inventory.txt",
+    "docs/research/audits/2026-11-23/scientific-completion/tooling/initial.zip",
+    "docs/research/audits/2026-11-23/scientific-completion/tooling/management-builder-initial.py",
+    "docs/research/audits/2026-11-23/scientific-completion/tooling/management-builder-revised.py",
+    "docs/research/audits/2026-11-23/scientific-completion/tooling/revised-v0.2.zip",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/v0.2-revised/code-diff.patch",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/v0.2-revised/tests-diff.patch",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/v0.3-revised.zip"
+  ],
+  "unchanged_rules": [
+    "baseline_commit",
+    "baseline_manifest",
+    "archive_catalogs",
+    "historical_paths",
+    "require_approved_change_hashes",
+    "allowed_json_changes",
+    "generated_report_paths"
+  ],
+  "policy_sha256": "2e2f4bcffd83245d1f5bcaa57c12a9428ab3f09226777c15bc61173c94d30971",
+  "reason": "現在の案内の独立確認済みSHAと、この依頼で新設する固定ZIP・コード・検査ログのみを列挙。過去固定稿の例外や警告抑制を追加していない。"
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "batch": "B19",
+  "edition_cutoff": "2026-11-20",
+  "scope": "調整用の参照記録。ここでは他担当のS/C/L/Uを新規登録しない。固定された科学記録を担当別正本へ配置し、コピーを二重加算しない。",
+  "new_sources": [],
+  "new_claims": [],
+  "new_searches": [],
+  "new_unresolved": [],
+  "new_figures": [],
+  "new_history_records": [],
+  "canonical_exports": [
+    {
+      "batch": "B11",
+      "path": "research/batches/B11/followups/2026-11-23-history-human/records.json",
+      "sha256": "441c5d700d1f61753ba908641c2ada5f53c55ed5bea81c045df7eff52d062402"
+    },
+    {
+      "batch": "B12",
+      "path": "research/batches/B12/followups/2026-11-23-history-human/records.json",
+      "sha256": "a48258cdda1b92d59de9cdc5cf2fd6d94d41bb20b2d925702d0aec79085c85f4"
+    },
+    {
+      "batch": "B13",
+      "path": "research/batches/B13/followups/2026-11-23-history-human/records.json",
+      "sha256": "6336b663b564649ba3ee68d4dc916be8933d40553391ec4f197991be6363e097"
+    },
+    {
+      "batch": "B14",
+      "path": "research/batches/B14/followups/2026-11-23-history-human/records.json",
+      "sha256": "d848128f9ee0eb3daa2460d02338de13d0be53a2461750e8251193d07f1468a9"
+    },
+    {
+      "batch": "B15",
+      "path": "research/batches/B15/followups/2026-11-23-history-human/records.json",
+      "sha256": "337929ec87635083bddef1698885d092dd6befd5c77dd59104e8f1ee0733f74a"
+    },
+    {
+      "batch": "B16",
+      "path": "research/batches/B16/followups/2026-11-23-history-human/records.json",
+      "sha256": "b6dbe77e7907d6a8cbef9ac4390cf73280a14910b11e0514d68224f47fa5edd1"
+    },
+    {
+      "batch": "B17",
+      "path": "research/batches/B17/followups/2026-11-23-history-human/records.json",
+      "sha256": "9539e8a963bda355041358bd2c698dfb040c6b9f0fe2dedef8c30441539f5a55"
+    }
+  ],
+  "evidence_followup_inputs": [
+    "research/batches/B11/followups/2026-11-23-history-human/records.json",
+    "research/batches/B12/followups/2026-11-23-history-human/records.json",
+    "research/batches/B13/followups/2026-11-23-history-human/records.json",
+    "research/batches/B14/followups/2026-11-23-history-human/records.json",
+    "research/batches/B15/followups/2026-11-23-history-human/records.json",
+    "research/batches/B16/followups/2026-11-23-history-human/records.json",
+    "research/batches/B17/followups/2026-11-23-history-human/records.json"
+  ],
+  "reviewed_record_set": {
+    "path": "research/batches/B19/followups/2026-11-23-history-human/scientific-records.json",
+    "sha256": "3fb692f6de2f9721f7ef6e748ce5e3abc43c0a9d9144c33476f025e0ab8cb8da"
+  },
+  "scientific_completion": false
+}

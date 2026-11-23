@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "initial_manifest": "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/v0.1-initial/manifest.json",
+  "initial_manifest_sha256": "7778998564c1e0d24973f359622f874f2a452419f9f5a97f8e5244fa5f33be80",
+  "decisions": [
+    {
+      "finding_id": "SC-R01",
+      "decision": "採用",
+      "reason": "否定の検査は scope だけ、部分読みの検査は scope と locations に広げている。位置欄の「本文未読」「本文未取得」の本文という語が肯定として扱われる。",
+      "before": "位置欄も含めて要旨のみ・本文未読を優先する。ただし同じ刊行物の別記録に実際の部分読解があれば、その実績を残す。本文断片の実読と全文未取得は両立する。",
+      "after": "位置欄の否定も評価し、実際に読んだ本文断片・日本語での方法抜粋は部分読解として残す。"
+    },
+    {
+      "finding_id": "SC-R02",
+      "decision": "採用",
+      "reason": "source_type 内の「原著」の語だけから true とするため、付属物や既存原著を含む学位論文も確認済み原著になる。",
+      "before": "公開データ・付属データ、訂正通知、学位論文は原著研究論文の区分から明示的に除外する。814資料と暫定刊行物群には保持する。",
+      "after": "公開・付属データ、訂正、学位論文等は原著研究論文の区分から除外する。"
+    },
+    {
+      "finding_id": "SC-R03",
+      "decision": "採用",
+      "reason": "資料台帳のSHAはあるが、直接入力のrecountと実行した集計コードのSHAがinventory内にない。",
+      "before": "generation_inputs に両パスとSHAを保存する。",
+      "after": "generation_inputsへcurrent-recountファイルと生成コードのSHA、recountオブジェクトSHAを追加した。"
+    },
+    {
+      "finding_id": "SC-R04",
+      "decision": "採用",
+      "reason": "scope の説明に「全804件」が残る。",
+      "before": "全登録資料という数に依存しない説明へ修正する。",
+      "after": "全804件を全登録資料へ修正した。"
+    },
+    {
+      "finding_id": "SC-R05",
+      "decision": "採用",
+      "reason": "whole_work_read=true と pages_figures_tables を読了・位置の入力として扱わない。",
+      "before": "一般資料の全本文読了の明記として認識する。決議を原著研究論文の全文読了数へ加えない。",
+      "after": "whole_work_readとpages_figures_tablesを認識し、決議の全本文を一般資料の全文明記へ反映した。"
+    }
+  ],
+  "additional_self_checks": [
+    "同一刊行物の種別未記入の別登録から本文読解を継承する。ただし補足・データ等の非原著は除く。",
+    "Figshareというサイト名をFigの読解に数えない。日本語に接するFig1/Table1は認識する。",
+    "学会要旨の全文読了を原著本文の部分読解へ昇格させない。",
+    "検索結果での書誌確認を論文の結果本文の確認へ昇格させない。"
+  ],
+  "code_before_sha256": "ca33c163e33b7b60feb4988e09d65523dc7c531513fd3aa56ae791e1e44bb4e8",
+  "code_after_sha256": "7a21e6fda6b54f7d6cd8d0a715cea0883c86cf22dee4cafd186791affcf68754",
+  "test_before_sha256": "03561ac226d53b9a06ede75fec752b93c9b34928423c688b699e76f450d63704",
+  "test_after_sha256": "9ee61bf85f1a5ac350d8d5c747738ee8bf7e5d23c7d460acf80830dbbaffbfdc",
+  "regression_tests_added": 11,
+  "new_test_failures_observed_before_fixes": true,
+  "project_tests_passed": 108,
+  "coverage_tests_passed": 26,
+  "initial_audit_independent": true,
+  "revision_implemented_by_initial_auditor": true,
+  "post_revision_self_verification": true,
+  "post_revision_independent_recheck_completed": false,
+  "independent_recheck_expected_reviewers": [
+    "/root",
+    "/root/species_selection"
+  ]
+}

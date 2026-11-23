@@ -1,0 +1,32 @@
+{
+  "author": "/root/species_selection",
+  "version": "v0.5-mapping",
+  "scope": "Q20-04の本文対応漏れの訂正のみ。説明の十分性・受入・本文14段落と30種表・研究台帳は不変。",
+  "write_scope": "research/batches/B10/followups/2026-11-23-selection-originals/**",
+  "inputs": [
+    {
+      "path": "research/batches/B10/followups/2026-11-23-selection-originals/drafts/v0.4-locators/manifest.json",
+      "sha256": "60181608586fb0f0c1bf3655df2454ef27a2da6b302b5c186688a2bf4bc4dce1"
+    },
+    {
+      "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/final-metadata-locator-recheck.json",
+      "sha256": "080d65de18bfb0dfa70f3a4df211d5c50724a1211ab33746225443ebfd1b4878"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-22-main-recovery-integrated-book/paragraph-map.json",
+      "sha256": "e06b0a067915911b1022963a347307884c727ffe0c07bd0f003f0ff7cf6a9604"
+    }
+  ],
+  "observed_current_paragraph_map": {
+    "path": "research/batches/B19/followups/2026-11-23-integrated-book/paragraph-map.json",
+    "sha256": "9a0896fdcc2b9949cc80b1ebb7cb1c994a4f84d72746d749b351314c08b355a1",
+    "purpose": "旧本文5段落と現行選択本文のtext_sha256が同一であることを確認。これは観測時点のハッシュであり、後の統合出力の再生成を禁止しない。"
+  },
+  "taxonomy_unchanged": {
+    "species": 241,
+    "genera": 12,
+    "fixed_T_numbers": true
+  },
+  "edition_cutoff": "2026-11-20",
+  "new_original_reading": false
+}

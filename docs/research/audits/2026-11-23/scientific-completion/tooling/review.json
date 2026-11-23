@@ -1,0 +1,308 @@
+{
+  "reviewer": "/root/species_selection",
+  "author_reviewed": "/root",
+  "reviewed_at_utc": "2026-11-22T17:12:06.455897+00:00",
+  "review_kind": "固定した集計・統合ツール初稿の独立コードレビュー。科学内容を自動受入する審査ではない。",
+  "input_manifest_path": "docs/research/audits/2026-11-23/scientific-completion/tooling/initial-manifest.json",
+  "input_manifest_sha256": "83af0c01198a3dc21b7d0a70cf1d8eed126b68bd430f303551798dbf76435c47",
+  "input_zip_sha256": "703c0f597d21a57ad11e006402038267859fd92e88d460737900861ca6fe216a",
+  "all_ten_frozen_files_match": true,
+  "input_file_hashes": [
+    {
+      "path": "scripts/source_coverage.py",
+      "sha256": "45b0e7d29b30beeec7c6d3bb3ab18f44d255f7def23793e96a4915797df76f78"
+    },
+    {
+      "path": "scripts/manuscript_order.py",
+      "sha256": "058b5a8c6b3254e8d35b4be61295f7cdeb2da8a379906a6017fd2239c67cab68"
+    },
+    {
+      "path": "scripts/acceptance_decisions.py",
+      "sha256": "ce73027f146c3bdd942b88b5e06074a2b01dc0abfa6240a062d20c9280467378"
+    },
+    {
+      "path": "scripts/recount_post37.py",
+      "sha256": "a9f946057bfce4242f5cfecbbb03e86de81a58c4d5ac85fcef7d1adac2f618c2"
+    },
+    {
+      "path": "tests/test_source_coverage.py",
+      "sha256": "35a8099eeb99bc6aba9082a1df105f0373aba16fb80efc72bdcbab3e90c4a1dd"
+    },
+    {
+      "path": "tests/test_manuscript_order.py",
+      "sha256": "8bd3831f5f6214e5d172a61f3f7c022a53f22890d31760298fa4b19e39844294"
+    },
+    {
+      "path": "tests/test_acceptance_decisions.py",
+      "sha256": "d9b1cac41ee197ea85f36ba45dc7a41c83d12f595dc45c0322a2271295f167f9"
+    },
+    {
+      "path": "tests/test_post37_recount.py",
+      "sha256": "b98d64cb2f6032ac6094e3463b373aa75405a8f2844782e79fa4078e868adf2b"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-23-integrated-book/build_integrated_book.py",
+      "sha256": "d5c585f7173f47513015e385216421d4b3b06a661e1b2cafdb86376f921c73e7"
+    },
+    {
+      "path": "docs/research/audits/2026-11-23/scientific-completion/source-coverage-curation.json",
+      "sha256": "dced013ce230a50db37d8bd30f49c66138f2d0e5f2485f8e86a71d2919793094"
+    }
+  ],
+  "scope": "4スクリプト、新builderの差分、4テストファイル、curationを確認。固定版32テストを実行し、現行repoを読取専用でaudit/build_inventoryへ渡し、誤分類と補足伝播・根拠検査・置換循環を最小fixtureで再現した。旧固定builderは変更していない。",
+  "automated_tests": {
+    "command": "PYTHONPATH=<repo>/scripts python -m unittest discover -s tests -v（fixed zipをscratchへ展開したdirectory）",
+    "tests": 32,
+    "passed": 32,
+    "failed": 0,
+    "scope_note": "Validator依存は現行repoの既存実装を参照。新ツール本体とテストは固定ZIPのもの。"
+  },
+  "findings": [
+    {
+      "id": "TOOL-SEL-R1",
+      "severity": "high",
+      "blocking": true,
+      "target": "scripts/source_coverage.py: classify_reading",
+      "problem": "未取得・書誌のみ・要旨のみという明示が、本文/Methods/Tableの語や未読の対象箇所に負けてpartial_textへ昇格する。",
+      "reproduction": [
+        {
+          "source_id": "S-B00-052",
+          "actual_category": "partial_text",
+          "reading": {
+            "access_level": "入手不能",
+            "verified_scope": "URLが検索結果に現れたことと、本文取得がサイズ上限で失敗したことを記録。",
+            "limitations": "取得時に10MB超の内容を扱えないエラー。正式題名・著者・年・該当ページ・本文の文脈を確認していない。和名と学名の確定した使用例には採用しない。",
+            "date_checked": "2026-11-20",
+            "provenance": {
+              "path": "research/archives/B00-original/original/sources.json",
+              "pointer": "/51",
+              "sha256": "e28bd5c6840255fcece5a6612c6e8ffa72da4d60b8978ef08003781d527fed11"
+            }
+          }
+        },
+        {
+          "source_id": "S-B02-052",
+          "actual_category": "partial_text",
+          "reading": {
+            "read_scope": "入手不能",
+            "read_locations": [
+              "書誌およびGlaw2025での引用を確認。原著本文・要旨未確認"
+            ],
+            "limitations": [
+              "旧nasutusは現行nasutumに割り当てない",
+              "雄の雌認識が低下したという引用内容は原著確認待ち"
+            ],
+            "accessed_at": "2026-11-21 Asia/Tokyo",
+            "provenance": {
+              "path": "research/batches/B02/sources.json",
+              "pointer": "/51",
+              "sha256": "e8959781d966a40d015ee9093be86d5a62bc60f3afbd5b54ca2d6475f23e0a49"
+            }
+          }
+        },
+        {
+          "source_id": "S-B02-057",
+          "actual_category": "partial_text",
+          "reading": {
+            "read_scope": "書誌のみ",
+            "read_locations": [
+              "検索結果の要旨は発見したが、原著本文の再取得は失敗"
+            ],
+            "limitations": [
+              "PMC CAPTCHA、PNAS cookie画面、EuropePMC XML 500。初期報告の成長率・寿命値を原著確認済み扱いにしない"
+            ],
+            "accessed_at": "2026-11-21 Asia/Tokyo",
+            "provenance": {
+              "path": "research/batches/B02/sources.json",
+              "pointer": "/56",
+              "sha256": "e8959781d966a40d015ee9093be86d5a62bc60f3afbd5b54ca2d6475f23e0a49"
+            }
+          }
+        },
+        {
+          "source_id": "S-B07-007",
+          "actual_category": "partial_text",
+          "reading": {
+            "access": "要旨と書誌のみ",
+            "range": "出版社の要旨・検索表示と著者所属大学の書誌/要旨。全文Methods・Results・補足未取得。",
+            "unread_scope": "本文・方法・補足・原データは未読。DOIに2025を含むが刊行年は2026。",
+            "limitations": "69%は検出爬虫類に占める割合で、畑にいたカメレオンの死亡率ではない。要旨だけで原数72/73や種、死因診断を補わない。自然死因とも分ける。",
+            "date_checked": "2026-11-21",
+            "provenance": {
+              "path": "research/batches/B07/sources.json",
+              "pointer": "/6",
+              "sha256": "7c9c054bf69a117049941e18694bc8b0ea1236d74ed770aa37ee9f9a83778a22"
+            }
+          }
+        },
+        {
+          "source_id": "S-B13-012",
+          "actual_category": "partial_text",
+          "reading": {
+            "access": "書誌のみ",
+            "range": "著編者・訳者・2008.4・30p・原文rus/本文jpn",
+            "limitations": "書籍本文を未取得。1983年ロシア語底本と日本語訳の直接照合はできない。紹介欄のシリーズ全体と当該巻を混ぜない。",
+            "date_checked": "2026-11-22",
+            "provenance": {
+              "path": "research/batches/B13/sources.json",
+              "pointer": "/11",
+              "sha256": "fcf26fa6f8f763b2efcfb56a62c4195139446b7dc6da5a8fc9bfbd070df3e7e0"
+            }
+          }
+        }
+      ],
+      "additional_cases": [
+        {
+          "input": {
+            "read_scope": "本文PDF取得のみ",
+            "primary_source_relevant_part_read": false
+          },
+          "actual": "partial_text",
+          "expected": "取得のみとして扱い、部分読解へ昇格しない"
+        },
+        {
+          "input": {
+            "read_scope": "全文ファイルを取得し、以下の該当頁を読解。全頁読了ではない。",
+            "locations_read": [
+              "pp.104–105原頁画像目視"
+            ],
+            "primary_source_relevant_part_read": true
+          },
+          "actual": "scope_unspecified",
+          "expected": "partial_text"
+        }
+      ],
+      "impact": "実repoで少なくとも列挙5資料を部分読解へ過大分類する。逆に新規原記載の明示された部分読解を落とす。暫定集計の部分読解件数を確定値として使えない。",
+      "requested_change": "明示された取得失敗・未読・書誌/要旨のみ・構造化された読解フラグを優先し、未読箇所の名称から昇格させない。実資料5件と取得のみ/該当頁読解の回帰テストを追加する。部分本文を実際に読んだ記録と、未取得の別の補足を併記する正常ケースも保つ。"
+    },
+    {
+      "id": "TOOL-SEL-R2",
+      "severity": "medium",
+      "blocking": true,
+      "target": "scripts/source_coverage.py: group_publications / summarize_groups",
+      "problem": "刊行物グループ内の全イベントの最大読解水準を使うため、補足だけの全文読了が親原著の本文読了へ伝播する。",
+      "reproduction": {
+        "rows": [
+          {
+            "source_id": "S-main",
+            "doi": "10.1234/main",
+            "source_type": "原著論文",
+            "readings": [
+              {
+                "read_scope": "要旨のみ"
+              }
+            ]
+          },
+          {
+            "source_id": "S-supp",
+            "doi": "10.1234/main.s1",
+            "source_type": "補足資料",
+            "readings": [
+              {
+                "read_scope": "補足ファイルの本文を全節読了",
+                "article_body_complete_read_this_round": true,
+                "locations_read": [
+                  "補足pp.1–3全節"
+                ]
+              }
+            ]
+          }
+        ],
+        "families": [
+          [
+            "S-main",
+            "S-supp"
+          ]
+        ],
+        "actual": {
+          "best_documented_reading": "full_text_explicit",
+          "confirmed_full_original_publications_minimum": 1
+        },
+        "expected": "親本文は要旨のみのまま。補足の読了は別欄に保持し、親本文読了0件。"
+      },
+      "impact": "現在の全件でこの誤昇格が発生したとの主張ではない。明示同一刊行物/補足統合を行う機能上の再現可能な欠陥。",
+      "requested_change": "読解イベントが親本文・補足・データのどれを対象にするかを保ち、原著本文の読了集計には親本文の証拠だけを使う。補足側のfullフラグが親へ伝わらないテストを追加。"
+    },
+    {
+      "id": "TOOL-SEL-R3",
+      "severity": "medium",
+      "blocking": true,
+      "target": "scripts/source_coverage.py: build_inventory publication_families / input_manifest",
+      "problem": "publication_familiesのevidence path/pointer/sha256を読まずにsource_idsだけで統合する。存在しない証拠でも統合が成功し、集計出力のinput_manifestにはcuration自体の識別・ハッシュも残らない。",
+      "reproduction": {
+        "curation": {
+          "publication_families": [
+            {
+              "source_ids": [
+                "S-main",
+                "S-supp"
+              ],
+              "evidence": {
+                "path": "does-not-exist.json",
+                "pointer": "/no-record",
+                "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+              }
+            }
+          ]
+        },
+        "actual": "例外なく2件を1グループへ統合。出力manifestは元rows.jsonだけ。",
+        "expected": "根拠が存在しない/変わった場合は拒否し、実際に用いたcurationと証拠を追跡できる。"
+      },
+      "current_data_check": "現在の16familyは、私が独立に全証拠ファイルのSHAとpointerを確認し、関係欄の値が一致した。今回の16件が不正という指摘ではない。",
+      "requested_change": "family証拠の存在・ハッシュ・pointerと明示関係を検証し、入力curationのハッシュ/識別子と証拠ファイルを出力に残す。誤SHA、欠落pointer、関係不一致を拒否するテストを追加。文字列/配列の関係値は同じID集合として比較できる。"
+    },
+    {
+      "id": "TOOL-SEL-R4",
+      "severity": "medium",
+      "blocking": true,
+      "target": "research/batches/B19/followups/2026-11-23-integrated-book/build_integrated_book.py: replacement loop",
+      "problem": "連続置換の循環検出は、置換辞書をpopするため循環先が既に辞書から消えていると終了し、assertへ戻らない。",
+      "reproduction": {
+        "method": "固定builderからASTで実際のfor i,p in enumerate(paragraphs)ループを抽出し、scratchの最小fixtureで実行。repoやbuilderは変更していない。",
+        "input": "paragraphs=[A], replacement_paragraphs={A:B,B:A}, choice_pairs={(A,B),(B,A)}",
+        "actual": {
+          "final": [
+            "A"
+          ],
+          "pending": {},
+          "audit": [
+            {
+              "old": "A",
+              "new": "B"
+            },
+            {
+              "old": "B",
+              "new": "A"
+            }
+          ]
+        },
+        "expected": "循環として失敗する。"
+      },
+      "impact": "recount_post37側は循環を拒否し、今回の正常CH25連続置換テストも通る。しかしbuilder単体では自己の循環防止が働かず、二つの判定が食い違う。今回の現行選択が循環しているという指摘ではない。",
+      "requested_change": "pop前の不変の置換グラフで循環/一対一関係を検査するか、次のIDがseen_chainにある時点で拒否する。builderの実際の置換経路を対象にA→B→Cの成功とA→B→Aの失敗をテストする。"
+    }
+  ],
+  "positive_checks": [
+    "DOI正規化と同DOIの統合、題名だけによる統合をしない方針、独立研究数をnullへ保つ実装を確認した。",
+    "本文の存在だけで受入せず、正式質問文・独立した著者/確認者・10条件・5役割の証拠ハッシュ・現行本文SHAを検査する経路を確認した。現在Q20-01の決定は表ファイルも直接ハッシュ証拠に含めている。",
+    "初稿/修正/再確認の不在・本文SHA変更・自己レビューを拒否するテストを確認し、実行した。",
+    "recountのA→B→C連続置換は最後だけ数え、元2版を除外履歴へ残す。中間版の親不一致と循環を拒否するテストが通る。",
+    "明示された30種表は本文段落と別に読み込み、挿入先・章・ファイルSHAを検査し、全書と章別の双方へ表示する。表を本文字数へ加えない。"
+  ],
+  "integration_residual": {
+    "issue": "現行B19配下3追補に他担当番号のrecordsがあるためValidatorがinvalid_idと本文未定義を返す。",
+    "author_response": "rootは検査基準を緩めず、過去と同じく内容完全一致で各担当Bのfollowupへ輸出しB19を調整記録にする予定と回答。",
+    "not_a_final_count": true,
+    "provisional_source_records": 808,
+    "not_used_for_scientific_progress": "errorsがある段階の808件や読解集計を正式成果へ転記しない。"
+  },
+  "curation_checks": {
+    "explicit_publication_families_checked": 16,
+    "all_current_proof_hashes_match": true,
+    "all_current_pointer_relationships_match_normalized_ids": true,
+    "prior_full_read_claims": "S-B03-002 / S-B03-006の既存正本の明示を継承する実装であり、今回の原著再読と区別。"
+  },
+  "result": "変更を要する。4件の再現可能な問題を修正・固定した後、独立再確認を行う。32テスト通過を集計の正しさや科学的受入へ変換しない。",
+  "scientific_acceptance_granted": false,
+  "files_modified_by_reviewer": "このtooling/review.jsonとreview.mdのみ。実装・テスト・初稿固定物は変更していない。"
+}

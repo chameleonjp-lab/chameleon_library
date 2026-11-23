@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "version": "v0.2-revised",
+  "reviewer": "/root/mechanisms_evolution",
+  "scope": "登録原資料、刊行物のまとめ方、読書範囲、実入力SHAの監査。新規研究・本文・科学的受入の変更はしない。",
+  "initial_independent_review": {
+    "path": "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/v0.1-initial/review.json",
+    "manifest_sha256": "7778998564c1e0d24973f359622f874f2a452419f9f5a97f8e5244fa5f33be80",
+    "verdict": "修正が必要。指摘5件はrootが採用。"
+  },
+  "revised_verdict": "指定修正を実装し自己検算を完了。修正コード・実出力はroot/species_selectionによる独立再確認待ち。",
+  "current_recount_refresh_pending": false,
+  "inputs": {
+    "scripts/source_coverage.py": "7a21e6fda6b54f7d6cd8d0a715cea0883c86cf22dee4cafd186791affcf68754",
+    "tests/test_source_coverage.py": "9ee61bf85f1a5ac350d8d5c747738ee8bf7e5d23c7d460acf80830dbbaffbfdc",
+    "docs/research/audits/2026-11-23/scientific-completion/current-recount.json": "815b8cada61535b43bda5605b40a5bbe272a1462c6ae15f02a6601cb17d3d4b6",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-curation.json": "dab1cb0d5524d59ef0e7cd863928add97ffaf4cccec72cac286ab3ed4310dc9d",
+    "docs/research/audits/2026-11-23/scientific-completion/source-reading-inventory.json": "8a9a87791557476ef056921aa1f08572b50ede2fe8d89171d68d9c8e583f2e30"
+  },
+  "initial_counts": {
+    "publication_identity_groups_provisional": 689,
+    "confirmed_original_publication_groups": 215,
+    "confirmed_full_original_publications_minimum": 4,
+    "confirmed_partial_original_publications_minimum": 168,
+    "confirmed_abstract_only_original_publications": 32,
+    "original_article_identity_unknown_groups": 428,
+    "group_reading_category_counts": {
+      "partial_text": 587,
+      "full_text_explicit": 4,
+      "abstract_only": 46,
+      "unavailable": 9,
+      "metadata_only": 14,
+      "scope_unspecified": 29
+    },
+    "original_article_reading_category_counts": {
+      "partial_text": 168,
+      "full_text_explicit": 4,
+      "abstract_only": 32,
+      "metadata_only": 7,
+      "unavailable": 4
+    },
+    "independent_studies_total": null,
+    "all_original_articles_fully_read_total": null,
+    "why_totals_unknown": "原著種別や読了記録が未確定の資料と、論文間の同一個体・データ再利用が残る。登録件数、DOIでまとめた刊行物、独立した研究は別の数。読了記録は内容の再現性や科学的受入を保証しない。",
+    "registered_source_records": 814,
+    "source_record_category_counts": {
+      "partial_text": 698,
+      "metadata_only": 17,
+      "abstract_only": 56,
+      "unavailable": 9,
+      "scope_unspecified": 30,
+      "full_text_explicit": 4
+    }
+  },
+  "revised_counts": {
+    "publication_identity_groups_provisional": 689,
+    "confirmed_original_publication_groups": 212,
+    "confirmed_full_original_publications_minimum": 4,
+    "confirmed_partial_original_publications_minimum": 167,
+    "confirmed_abstract_only_original_publications": 30,
+    "original_article_identity_unknown_groups": 428,
+    "group_reading_category_counts": {
+      "partial_text": 585,
+      "full_text_explicit": 5,
+      "abstract_only": 47,
+      "unavailable": 10,
+      "metadata_only": 14,
+      "scope_unspecified": 28
+    },
+    "original_article_reading_category_counts": {
+      "partial_text": 167,
+      "full_text_explicit": 4,
+      "abstract_only": 30,
+      "metadata_only": 6,
+      "unavailable": 5
+    },
+    "independent_studies_total": null,
+    "all_original_articles_fully_read_total": null,
+    "why_totals_unknown": "原著種別や読了記録が未確定の資料と、論文間の同一個体・データ再利用が残る。登録件数、DOIでまとめた刊行物、独立した研究は別の数。読了記録は内容の再現性や科学的受入を保証しない。",
+    "registered_source_records": 814,
+    "source_record_category_counts": {
+      "partial_text": 692,
+      "metadata_only": 17,
+      "abstract_only": 61,
+      "unavailable": 10,
+      "scope_unspecified": 29,
+      "full_text_explicit": 5
+    }
+  },
+  "initial_independent_checks": {
+    "recount_manifest_files_verified": 272,
+    "inventory_manifest_files_verified": 68,
+    "hash_mismatches": 0,
+    "registered_unique_source_ids": 814,
+    "same_source_id_set": true,
+    "doi_only_groups_independent_recompute": 693,
+    "explicit_families_independently_verified": 16,
+    "publication_groups_independent_recompute": 689,
+    "all_group_memberships_equal": true,
+    "reading_events_verified": 1186,
+    "unique_evidence_pointers_verified": 1166,
+    "provenance_errors": 0,
+    "independence_all_groups_null": true,
+    "all_original_articles_fully_read_total": null
+  },
+  "post_revision_self_verification": {
+    "verification_type": "改訂担当者による自己検算",
+    "deterministic_reproduction_bytes_equal": true,
+    "source_record_original_fields_changed": [],
+    "source_id_sets_equal": true,
+    "publication_memberships_equal": true,
+    "input_manifest_counts": {
+      "current-recount.json": 272,
+      "source-reading-inventory.json": 68
+    },
+    "input_manifest_mismatches": [],
+    "initial_frozen_file_mismatches": [],
+    "generation_input_mismatches": [],
+    "independent_studies_total": null,
+    "all_original_articles_fully_read_total": null
+  },
+  "full_original_minimum_evidence": [
+    {
+      "source_id": "S-B03-002",
+      "origin": "過去正本の本文読了の明記を継承",
+      "pointer": "research/batches/B03/sources.json#/1"
+    },
+    {
+      "source_id": "S-B03-006",
+      "origin": "過去正本の本文読了の明記を継承",
+      "pointer": "research/batches/B03/sources.json#/5"
+    },
+    {
+      "source_id": "S-B08-003",
+      "origin": "今回の本文全節読了の明記",
+      "pointer": "research/batches/B19/followups/2026-11-23-ecology-regions/source-access.json#/source_records/1"
+    },
+    {
+      "source_id": "S-B09-012",
+      "origin": "今回の全8頁本文読了の明記",
+      "pointer": "research/batches/B19/followups/2026-11-23-ecology-regions/source-access.json#/source_records/2"
+    }
+  ],
+  "findings": [
+    {
+      "id": "SC-R01",
+      "severity": "must_fix",
+      "topic": "位置欄の本文未読・未取得を部分読みに誤分類",
+      "evidence_source_ids": [
+        "S-B01-062",
+        "S-B01-063",
+        "S-B15-028",
+        "S-B15-030",
+        "S-B15-037"
+      ],
+      "cause": "否定の検査は scope だけ、部分読みの検査は scope と locations に広げている。位置欄の「本文未読」「本文未取得」の本文という語が肯定として扱われる。",
+      "required_change": "位置欄も含めて要旨のみ・本文未読を優先する。ただし同じ刊行物の別記録に実際の部分読解があれば、その実績を残す。本文断片の実読と全文未取得は両立する。",
+      "impact": "5資料行で確認。B01の2群はB02の別読解記録があるため群の部分読みを維持できる。S-B15-028は単独群で確実に部分読み過大。"
+    },
+    {
+      "id": "SC-R02",
+      "severity": "must_fix",
+      "topic": "付属データ・訂正通知・学位論文を原著研究論文に数える",
+      "evidence_source_ids": [
+        "S-B01-066",
+        "S-B02-063",
+        "S-B15-038"
+      ],
+      "cause": "source_type 内の「原著」の語だけから true とするため、付属物や既存原著を含む学位論文も確認済み原著になる。",
+      "required_change": "公開データ・付属データ、訂正通知、学位論文は原著研究論文の区分から明示的に除外する。814資料と暫定刊行物群には保持する。",
+      "impact": "データ1群、訂正5資料から成る1群、学位論文1群で確認。"
+    },
+    {
+      "id": "SC-R03",
+      "severity": "should_fix",
+      "topic": "生成入力の固定不足",
+      "evidence_paths": [
+        "scripts/source_coverage.py",
+        "docs/research/audits/2026-11-23/scientific-completion/current-recount.json"
+      ],
+      "cause": "資料台帳のSHAはあるが、直接入力のrecountと実行した集計コードのSHAがinventory内にない。",
+      "required_change": "generation_inputs に両パスとSHAを保存する。"
+    },
+    {
+      "id": "SC-R04",
+      "severity": "minor",
+      "topic": "資料総数の古い文章",
+      "evidence_paths": [
+        "docs/research/audits/2026-11-23/scientific-completion/source-coverage-curation.json"
+      ],
+      "cause": "scope の説明に「全804件」が残る。",
+      "required_change": "全登録資料という数に依存しない説明へ修正する。"
+    },
+    {
+      "id": "SC-R05",
+      "severity": "should_fix",
+      "topic": "決議の全本文読了を一般資料区分で認識しない",
+      "reported_by": "/root/species_selection through /root",
+      "independently_checked": true,
+      "evidence_source_ids": [
+        "S-B16-008"
+      ],
+      "evidence_access_id": "SA-HH-009",
+      "cause": "whole_work_read=true と pages_figures_tables を読了・位置の入力として扱わない。",
+      "required_change": "一般資料の全本文読了の明記として認識する。決議を原著研究論文の全文読了数へ加えない。",
+      "qualification": "2頁の決議本文テキストの確認であり、原PDF画像や制度全体の読了ではない。"
+    }
+  ],
+  "review_response_path": "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/review-response.json",
+  "data_diff_path": "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/data-diff.json",
+  "tests": {
+    "command": "python -m unittest discover -s tests",
+    "passed": 108,
+    "failed": 0,
+    "source_coverage_tests_passed": 26,
+    "new_regression_tests": 11,
+    "logs_directory": "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/validation"
+  },
+  "independent_recheck": {
+    "completed": false,
+    "reviewers": [
+      "/root",
+      "/root/species_selection"
+    ],
+    "reason": "監査指摘後の実装を監査者自身が担当したため、修正後の自己検算を独立再確認と呼ばない。"
+  },
+  "limitations": [
+    "登録814件は、原著814本を全文読了したという意味ではない。689も暫定の刊行物群であり、独立研究数ではない。",
+    "212は資料種別の明記と除外条件から原著研究論文として区別できた刊行物群。全原資料の原著種別を今回再調査した数ではない。",
+    "全文読了の最小4群は過去の明記2群と今回の明記2群を合わせたもの。監査者が今回4原著を全文再読した数ではない。",
+    "167群の本文部分には、公開された検索索引の導入・方法等の断片も含む。S-B05-010のSTAR Methods・数式・元データは未確認のまま。",
+    "全本文のテキスト読了、全図の画像確認、全補足の読了、元データ再解析、独立研究性、科学的受入はそれぞれ別に扱う。",
+    "Dong2019の補足テキスト全文を原著本文読了に加えていない。Hoby2010/Haxhiu2014の個体再利用は未解決で、全独立研究数と全原著読了総数はnullのまま。"
+  ]
+}

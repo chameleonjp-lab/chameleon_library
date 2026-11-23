@@ -1,0 +1,36 @@
+{
+  "checked_at_utc": "2026-11-22T17:24:29.744970+00:00",
+  "checks": [
+    "all_generated_json_parse",
+    "initial_manifest_and_all_18_frozen_files_unchanged",
+    "45_formal_question_texts_and_required_axes",
+    "15_unique_replacements_across_9_chapters",
+    "old_and_new_text_sha256_and_manuscript_hashes",
+    "paragraph_claim_source_and_record_paths_resolve",
+    "new_ids_no_other_canonical_registration_collision",
+    "no_missing_CH23_table_reference_in_selected_body",
+    "timeline_two_rows_references_resolve",
+    "v02_all_22_files_unchanged",
+    "only_new_CH23_P014_body_diff_from_v02",
+    "Q28_body_unchanged_from_v02"
+  ],
+  "passed": true,
+  "scientific_validation": false,
+  "independent_recheck_completed": false,
+  "pending_integration_gate": "B11〜B17行の各担当Bへの同一内容輸出はroot担当。B19に異なるB番号を登録してよいとは判定しない。",
+  "selected_changed_body_characters_before": 2978,
+  "selected_changed_body_characters_after": 3784,
+  "body_character_delta": 806,
+  "question_counts": {
+    "questions": 45,
+    "answer_sufficiency": {
+      "限定": 32,
+      "十分": 11,
+      "不足": 2
+    },
+    "scientifically_accepted": 0,
+    "independent_review_completed": 0,
+    "acceptance_candidates": 1
+  },
+  "timeline_candidate_rows": 2
+}

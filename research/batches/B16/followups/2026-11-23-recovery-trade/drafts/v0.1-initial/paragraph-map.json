@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "version": "v0.1-initial",
+  "date_checked": "2026-11-23",
+  "edition_cutoff": "2026-11-20",
+  "taxonomic_frame": {
+    "species": 241,
+    "genera": 12,
+    "changed": false
+  },
+  "paragraphs": [
+    {
+      "paragraph_id": "RT-CH28-P021",
+      "chapter_id": "CH28",
+      "section": "Q28-04 由来や適法性について、どの証拠が何を示すのか",
+      "text": "「どこで生まれたか」と「どの条件で移動を許されたか」は関係するが、同じ問いではない。2022年9月第9版の公式手引きで、由来Wは野生採取を表す。Rは、そのまま野外に残れば成熟まで生き残る可能性が非常に低い卵や幼体を野生から得て、管理された環境で育てた動物を表す。Rを、野外から全く補充せず飼育群だけで増やした繁殖と同じ扱いにしない。",
+      "text_sha256": "d936ee821e62ec13862b4bb45f3c8aaaef6543ad900baaab0742f32ba5b476c7",
+      "body_characters_excluding_whitespace": 166,
+      "replaces": {
+        "paragraph_id": "R2-CH28-P021",
+        "text_sha256": "4cb30873be0a3175b2e0513e6dd35ee15d9ab457a973a2ef962b13d9ea8f3388"
+      },
+      "replaces_paragraph_id": "R2-CH28-P021",
+      "replaces_text_sha256": "4cb30873be0a3175b2e0513e6dd35ee15d9ab457a973a2ef962b13d9ea8f3388",
+      "previous_text": "「どこで生まれたか」と「どの条件で移動を許されたか」は関係するが、同じ問いではない。報告の由来Wは野生採取を、Rは野外から得た卵や幼体を管理条件下で育てたものを表す。Rを、野外から全く補充せず飼育群だけで増やした繁殖と同じ扱いにしない。",
+      "question_ids": [
+        "Q28-02",
+        "Q28-04"
+      ],
+      "claim_ids": [
+        "C-B16-039"
+      ],
+      "source_ids": [
+        "S-B16-001"
+      ],
+      "source_access_ids": [
+        "SA-RT-001"
+      ],
+      "source_locations": [
+        {
+          "claim_id": "C-B16-039",
+          "source_ids": [
+            "S-B16-001"
+          ],
+          "locators": [
+            "Guide version9 Annex3 Table A3.2 p.19 W/R"
+          ],
+          "support_scope": "指定した2022年手引き・決議版の定義。個体・施設の審査や数量推定は対象外。"
+        }
+      ],
+      "claim_record_paths": [
+        "research/batches/B16/followups/2026-11-23-recovery-trade/records.json"
+      ],
+      "manuscript_path": "research/batches/B16/followups/2026-11-23-recovery-trade/chapters/CH28.md",
+      "change_reason": "独立旧稿再確認 Q28-HIST-R01 のR適用条件補足。",
+      "independent_review_completed": false,
+      "scientific_acceptance_completed": false,
+      "whole_chapter_accepted": false,
+      "editorial_scope": "該当段落のみの置換候補。章全体を再執筆したものではない。",
+      "manuscript_sha256": "ed9391ac3b18a040f32610eef21fc2af572fa20e32f4923a5ff0d61853e0661e"
+    },
+    {
+      "paragraph_id": "RT-CH28-P022",
+      "chapter_id": "CH28",
+      "section": "Q28-04 由来や適法性について、どの証拠が何を示すのか",
+      "text": "繁殖由来のCとFは、世代数だけでは分けられない。締切前の決議10.16の第19回締約国会議改訂版は、管理された環境で生産されることを求める。有性生殖では、親の交配、または精子や卵子などの細胞（配偶子）を移す別の方法が、その環境で行われることを条件にする。無性生殖では、子の発生が始まった時に親がその環境にいることを求める。さらに、繁殖群を適法に、種の野生での存続を損なわない形で得ることや、繁殖群を維持する方法なども条件になる。野生からの補充は、適法で野生の種の存続を損なわず、認められた例外に限られる。二代目以降を生産した実績、または安定して生産できることが示された管理も求めるが、これは取引される一匹が必ず二代目だという条件ではない。公式手引きのFには、こうした定義を満たさない飼育下生まれの一代目以降が含まれる。ここで挙げたのは主要条件であり、記号を読むだけで個別の施設や動物が全条件を満たすと確かめられるわけではない。",
+      "text_sha256": "0f8ad99fe298260d2b3d79606b1002123e6fc52a560d7143153f74879405d55f",
+      "body_characters_excluding_whitespace": 413,
+      "replaces": {
+        "paragraph_id": "HH-CH28-P022",
+        "text_sha256": "1999de70fc62b2d3d28c5e4d0a7bfb14f41df441960e3b4541eaaaaa28ea2563"
+      },
+      "replaces_paragraph_id": "HH-CH28-P022",
+      "replaces_text_sha256": "1999de70fc62b2d3d28c5e4d0a7bfb14f41df441960e3b4541eaaaaa28ea2563",
+      "previous_text": "繁殖由来のCとFは、世代数だけでは分けられない。締切前の決議10.16の第19回締約国会議改訂版は、管理された環境で生まれ、親の交配もそこで行われることに加え、繁殖群を適法に、種の野生での存続を損なわない形で得ることや、繁殖群を維持する方法などを条件にする。野生からの補充も、適法で野生の種の存続を損なわず、認められた例外に限られる。二代目以降を生産した実績、または安定して生産できることが示された管理も求めるが、これは取引される一匹が必ず二代目だという条件ではない。公式手引きのFには、こうした定義を満たさない飼育下生まれの一代目以降が含まれる。記号を読むだけで、個別の施設や動物がこれらの条件を満たすと確かめられるわけではない。",
+      "question_ids": [
+        "Q28-01",
+        "Q28-02",
+        "Q28-04"
+      ],
+      "claim_ids": [
+        "C-B16-040"
+      ],
+      "source_ids": [
+        "S-B16-008",
+        "S-B16-001"
+      ],
+      "source_access_ids": [
+        "SA-RT-002",
+        "SA-RT-001"
+      ],
+      "source_locations": [
+        {
+          "claim_id": "C-B16-040",
+          "source_ids": [
+            "S-B16-008",
+            "S-B16-001"
+          ],
+          "locators": [
+            "Conf.10.16 Rev.CoP19 ¶1–2, pp.1–2; especially ¶2b(i)–(ii)",
+            "Guide version9 Annex3 Table A3.2 p.19 C/F"
+          ],
+          "support_scope": "指定した2022年手引き・決議版の定義。個体・施設の審査や数量推定は対象外。"
+        }
+      ],
+      "claim_record_paths": [
+        "research/batches/B16/followups/2026-11-23-recovery-trade/records.json"
+      ],
+      "manuscript_path": "research/batches/B16/followups/2026-11-23-recovery-trade/chapters/CH28.md",
+      "change_reason": "独立旧稿再確認 Q28-HIST-R02 の有性生殖の代替方法・無性生殖条件補足。",
+      "independent_review_completed": false,
+      "scientific_acceptance_completed": false,
+      "whole_chapter_accepted": false,
+      "editorial_scope": "該当段落のみの置換候補。章全体を再執筆したものではない。",
+      "manuscript_sha256": "ed9391ac3b18a040f32610eef21fc2af572fa20e32f4923a5ff0d61853e0661e"
+    }
+  ],
+  "independent_review_completed": false,
+  "scientific_acceptance_completed": false,
+  "whole_chapter_accepted": false
+}

@@ -1,0 +1,334 @@
+{
+  "scope": "読了の明記と資料種別を既存正本から確認した判断。全804件の独立研究性を確定するものではない。",
+  "original_article_decisions": [
+    {
+      "source_id": "S-B03-002",
+      "is_original_research_article": true,
+      "basis": "原著の著者・標題・方法・結果を正本の取得記録と照合。総説や単なる配布ファイルとして数えない。",
+      "prior_explicit_full_read_record": {
+        "path": "research/batches/B03/sources.json",
+        "pointer": "/1",
+        "sha256": "90466ceb6f26d927cec82823efedfa995ecf368b3fb0777d4ad03952f1bdda7e",
+        "locations": "Introduction; Results/Discussion; Materials and Methods; Table 1; Figs 3–5; Table S1",
+        "quoted_scope": "原著HTML本文＋原DOC補足表を読了。補足表はPDF化し画像照合。",
+        "verification": "今回原著を通読し直したのではなく、正本にある本文読了の明記を継承する。"
+      }
+    },
+    {
+      "source_id": "S-B03-006",
+      "is_original_research_article": true,
+      "basis": "原著の著者・標題・方法・結果を正本の取得記録と照合。総説や単なる配布ファイルとして数えない。",
+      "prior_explicit_full_read_record": {
+        "path": "research/batches/B03/sources.json",
+        "pointer": "/5",
+        "sha256": "90466ceb6f26d927cec82823efedfa995ecf368b3fb0777d4ad03952f1bdda7e",
+        "locations": "全文8頁、Tables 1–2、Figs 1–3；補足 husbandry、背景作成、Tables S1–S2；CSVのID/性/背景/時点；Rmd主要モデル式",
+        "quoted_scope": "原著本文、Figshare補足DOCX、公開CSV全ファイル・Rmdを取得。本文・補足読了、CSVは単位と列を監査。",
+        "verification": "今回原著を通読し直したのではなく、正本にある本文読了の明記を継承する。"
+      }
+    },
+    {
+      "source_id": "S-B08-003",
+      "is_original_research_article": true,
+      "basis": "原著の著者・標題・方法・結果を正本の取得記録と照合。総説や単なる配布ファイルとして数えない。"
+    },
+    {
+      "source_id": "S-B09-012",
+      "is_original_research_article": true,
+      "basis": "原著の著者・標題・方法・結果を正本の取得記録と照合。総説や単なる配布ファイルとして数えない。"
+    },
+    {
+      "source_id": "S-B06-004",
+      "is_original_research_article": true,
+      "basis": "原著の著者・標題・方法・結果を正本の取得記録と照合。総説や単なる配布ファイルとして数えない。"
+    },
+    {
+      "source_id": "S-B06-006",
+      "is_original_research_article": true,
+      "basis": "原著の著者・標題・方法・結果を正本の取得記録と照合。総説や単なる配布ファイルとして数えない。"
+    },
+    {
+      "source_id": "S-B06-012",
+      "is_original_research_article": true,
+      "basis": "原著の著者・標題・方法・結果を正本の取得記録と照合。総説や単なる配布ファイルとして数えない。"
+    }
+  ],
+  "publication_families": [
+    {
+      "source_ids": [
+        "S-B05-005",
+        "S-B05-020"
+      ],
+      "evidence": {
+        "path": "research/batches/B05/followups/2026-11-22-main-recovery/records.json",
+        "pointer": "/new_sources/0",
+        "sha256": "c24e598fde660632e3ff4f1d51237f4fc0d18d6594e0377a027d3daac9aeb82a",
+        "relationship_fields": {
+          "same_work_as": [
+            "S-B05-005"
+          ]
+        }
+      },
+      "scope": "同一刊行物/配布形態の明示的な台帳対応だけを継承。study_groupのみでは統合しない。"
+    },
+    {
+      "source_ids": [
+        "S-B05-003",
+        "S-B05-021"
+      ],
+      "evidence": {
+        "path": "research/batches/B05/followups/2026-11-22-main-recovery/records.json",
+        "pointer": "/new_sources/1",
+        "sha256": "c24e598fde660632e3ff4f1d51237f4fc0d18d6594e0377a027d3daac9aeb82a",
+        "relationship_fields": {
+          "same_work_as": [
+            "S-B05-003"
+          ]
+        }
+      },
+      "scope": "同一刊行物/配布形態の明示的な台帳対応だけを継承。study_groupのみでは統合しない。"
+    },
+    {
+      "source_ids": [
+        "S-B14-014",
+        "S-B14-019"
+      ],
+      "evidence": {
+        "path": "research/batches/B14/followups/2026-11-22-history-book/records.json",
+        "pointer": "/new_sources/1",
+        "sha256": "5e14e8eb8c3f20c57d00b843d8f37593dfd98586266d11e7e1f62a62870cc0f9",
+        "relationship_fields": {
+          "same_source_as": [
+            "S-B14-014"
+          ]
+        }
+      },
+      "scope": "同一刊行物/配布形態の明示的な台帳対応だけを継承。study_groupのみでは統合しない。"
+    },
+    {
+      "source_ids": [
+        "S-B14-015",
+        "S-B14-021"
+      ],
+      "evidence": {
+        "path": "research/batches/B14/followups/2026-11-22-history-book/records.json",
+        "pointer": "/new_sources/3",
+        "sha256": "5e14e8eb8c3f20c57d00b843d8f37593dfd98586266d11e7e1f62a62870cc0f9",
+        "relationship_fields": {
+          "same_source_as": [
+            "S-B14-015"
+          ]
+        }
+      },
+      "scope": "同一刊行物/配布形態の明示的な台帳対応だけを継承。study_groupのみでは統合しない。"
+    },
+    {
+      "source_ids": [
+        "S-B06-001",
+        "S-B15-002"
+      ],
+      "evidence": {
+        "path": "research/batches/B15/sources.json",
+        "pointer": "/1",
+        "sha256": "30e70aac6549a4c4a623ef32ed2aa648645c5ca11955f2c048fce30cf0dd294a",
+        "relationship_fields": {
+          "duplicate_of": [
+            "S-B06-001"
+          ]
+        }
+      },
+      "scope": "同一刊行物/配布形態の明示的な台帳対応だけを継承。study_groupのみでは統合しない。"
+    },
+    {
+      "source_ids": [
+        "S-B03-011",
+        "S-B15-004"
+      ],
+      "evidence": {
+        "path": "research/batches/B15/sources.json",
+        "pointer": "/3",
+        "sha256": "30e70aac6549a4c4a623ef32ed2aa648645c5ca11955f2c048fce30cf0dd294a",
+        "relationship_fields": {
+          "duplicate_of": [
+            "S-B03-011"
+          ]
+        }
+      },
+      "scope": "同一刊行物/配布形態の明示的な台帳対応だけを継承。study_groupのみでは統合しない。"
+    },
+    {
+      "source_ids": [
+        "S-B07-008",
+        "S-B15-013"
+      ],
+      "evidence": {
+        "path": "research/batches/B15/sources.json",
+        "pointer": "/12",
+        "sha256": "30e70aac6549a4c4a623ef32ed2aa648645c5ca11955f2c048fce30cf0dd294a",
+        "relationship_fields": {
+          "duplicate_of": [
+            "S-B07-008"
+          ]
+        }
+      },
+      "scope": "同一刊行物/配布形態の明示的な台帳対応だけを継承。study_groupのみでは統合しない。"
+    },
+    {
+      "source_ids": [
+        "S-B02-056",
+        "S-B08-011",
+        "S-B15-014"
+      ],
+      "evidence": {
+        "path": "research/batches/B15/sources.json",
+        "pointer": "/13",
+        "sha256": "30e70aac6549a4c4a623ef32ed2aa648645c5ca11955f2c048fce30cf0dd294a",
+        "relationship_fields": {
+          "duplicate_of": [
+            "S-B02-056",
+            "S-B08-011"
+          ]
+        }
+      },
+      "scope": "同一刊行物/配布形態の明示的な台帳対応だけを継承。study_groupのみでは統合しない。"
+    },
+    {
+      "source_ids": [
+        "S-B08-012",
+        "S-B15-015",
+        "S-B17-013"
+      ],
+      "evidence": {
+        "path": "research/batches/B15/sources.json",
+        "pointer": "/14",
+        "sha256": "30e70aac6549a4c4a623ef32ed2aa648645c5ca11955f2c048fce30cf0dd294a",
+        "relationship_fields": {
+          "duplicate_of": [
+            "S-B08-012",
+            "S-B17-013"
+          ]
+        }
+      },
+      "scope": "同一刊行物/配布形態の明示的な台帳対応だけを継承。study_groupのみでは統合しない。"
+    },
+    {
+      "source_ids": [
+        "S-B06-011",
+        "S-B15-019"
+      ],
+      "evidence": {
+        "path": "research/batches/B15/sources.json",
+        "pointer": "/18",
+        "sha256": "30e70aac6549a4c4a623ef32ed2aa648645c5ca11955f2c048fce30cf0dd294a",
+        "relationship_fields": {
+          "duplicate_of": [
+            "S-B06-011"
+          ]
+        }
+      },
+      "scope": "同一刊行物/配布形態の明示的な台帳対応だけを継承。study_groupのみでは統合しない。"
+    },
+    {
+      "source_ids": [
+        "S-B06-001",
+        "S-B15-024"
+      ],
+      "evidence": {
+        "path": "research/batches/B15/followups/2026-11-22-observation-book/records.json",
+        "pointer": "/new_sources/3",
+        "sha256": "3147a3e2bcba19a82b1d872e622a5b3f055f9dd2f6c6449128dbef2e7dade941",
+        "relationship_fields": {
+          "canonical_source_id": [
+            "S-B06-001"
+          ]
+        }
+      },
+      "scope": "同一刊行物/配布形態の明示的な台帳対応だけを継承。study_groupのみでは統合しない。"
+    },
+    {
+      "source_ids": [
+        "S-B06-013",
+        "S-B15-029"
+      ],
+      "evidence": {
+        "path": "research/batches/B15/followups/2026-11-22-observation-book/records.json",
+        "pointer": "/new_sources/8",
+        "sha256": "3147a3e2bcba19a82b1d872e622a5b3f055f9dd2f6c6449128dbef2e7dade941",
+        "relationship_fields": {
+          "canonical_source_id": [
+            "S-B06-013"
+          ]
+        }
+      },
+      "scope": "同一刊行物/配布形態の明示的な台帳対応だけを継承。study_groupのみでは統合しない。"
+    },
+    {
+      "source_ids": [
+        "S-B07-008",
+        "S-B15-031"
+      ],
+      "evidence": {
+        "path": "research/batches/B15/followups/2026-11-22-observation-book/records.json",
+        "pointer": "/new_sources/10",
+        "sha256": "3147a3e2bcba19a82b1d872e622a5b3f055f9dd2f6c6449128dbef2e7dade941",
+        "relationship_fields": {
+          "canonical_source_id": [
+            "S-B07-008"
+          ]
+        }
+      },
+      "scope": "同一刊行物/配布形態の明示的な台帳対応だけを継承。study_groupのみでは統合しない。"
+    },
+    {
+      "source_ids": [
+        "S-B08-012",
+        "S-B15-033"
+      ],
+      "evidence": {
+        "path": "research/batches/B15/followups/2026-11-22-observation-book/records.json",
+        "pointer": "/new_sources/12",
+        "sha256": "3147a3e2bcba19a82b1d872e622a5b3f055f9dd2f6c6449128dbef2e7dade941",
+        "relationship_fields": {
+          "canonical_source_id": [
+            "S-B08-012"
+          ]
+        }
+      },
+      "scope": "同一刊行物/配布形態の明示的な台帳対応だけを継承。study_groupのみでは統合しない。"
+    },
+    {
+      "source_ids": [
+        "S-B08-011",
+        "S-B15-034"
+      ],
+      "evidence": {
+        "path": "research/batches/B15/followups/2026-11-22-observation-book/records.json",
+        "pointer": "/new_sources/13",
+        "sha256": "3147a3e2bcba19a82b1d872e622a5b3f055f9dd2f6c6449128dbef2e7dade941",
+        "relationship_fields": {
+          "canonical_source_id": [
+            "S-B08-011"
+          ]
+        }
+      },
+      "scope": "同一刊行物/配布形態の明示的な台帳対応だけを継承。study_groupのみでは統合しない。"
+    },
+    {
+      "source_ids": [
+        "S-B08-012",
+        "S-B17-013"
+      ],
+      "evidence": {
+        "path": "research/batches/B17/sources.json",
+        "pointer": "/12",
+        "sha256": "d4622735fd936ca3355999f5c7091e45c6fd8aaf3a3fad3fdc0cdb913b09e2c9",
+        "relationship_fields": {
+          "duplicate_of": [
+            "S-B08-012"
+          ]
+        }
+      },
+      "scope": "同一刊行物/配布形態の明示的な台帳対応だけを継承。study_groupのみでは統合しない。"
+    }
+  ]
+}

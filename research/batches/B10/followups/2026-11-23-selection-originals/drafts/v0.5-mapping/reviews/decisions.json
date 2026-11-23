@@ -1,0 +1,58 @@
+{
+  "author": "/root/species_selection",
+  "date_jst": "2026-11-23",
+  "input_review_path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+  "input_review_sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+  "initial_manifest_sha256": "b37443f10b214d6bab888f723f7764f28724e4189569a4e142ff8b9316ff19c7",
+  "decisions": [
+    {
+      "finding_id": "SEL-R1",
+      "decision": "採用",
+      "before": "30種表はCH20-additions.md内だけにあり、段落統合で落ちる。",
+      "after": "table-block.mdへ同じ30行を独立保存し、paragraph-map.json editorial_blocksでSEL-CH20-P009直後の採用を明示する。",
+      "reason": "Q20-01が必要とする採用種30件を本文に確実に残す。表を段落数や字数へ加えない。",
+      "remaining": "統合版の位置・30行・T番号の確認はrootの統合後に行う。"
+    },
+    {
+      "finding_id": "SEL-R2",
+      "decision": "採用",
+      "before": "続く一覧には、採用する30種と、最初の選定表に残る理由を示す。個々の解説では、名前と分布、体と暮らし、繁殖と生活史、保全、分からない点を同じ順に読む。ある種に詳しい説明があり、別の種には不明が多く残ることも、この比較の一部である。古い研究の名前を現在の名前へ対応できない場合や、原著の数が食い違う場合は、その範囲を明記し、空欄を推測で埋めない。",
+      "after": "続く一覧には、採用する30種と、最初の選定表に残る理由を示す。比べる項目は、名前と分布、体と暮らし、繁殖と生活史、保全、分からない点である。個々の解説は今後この順序でそろえていくが、いまは種によって確認できた項目も詳しさも異なる。古い研究の名前を現在の名前へ対応できない場合や、原著の数が食い違う場合は、その範囲を明記し、空欄を推測で埋めない。",
+      "reason": "全30種の解説が同一構成で完成したという含意を除き、比較する項目と今後そろえる方針を分けた。"
+    },
+    {
+      "finding_id": "SEL-R3",
+      "decision": "採用",
+      "before": "https://github.com/chameleonjp-lab/chameleon_library/blob/9f92f2a04164e15e2e5f9cf560a61f847c736db0/research/batches/B09/data/b10-representative-candidates.json",
+      "after": "https://github.com/chameleonjp-lab/chameleon_library/blob/97c7e054c8fdc3ae4bb22d7578d34985f1568669/research/batches/B09/data/b10-representative-candidates.json",
+      "reason": "本文の歴史的な根拠と、取得記録の最初の入口を一致させる。後続コピーのURLは別欄へ保持。"
+    }
+  ],
+  "additional_author_changes": [
+    {
+      "id": "SEL-A1",
+      "before": "冒頭9段落の連続配置は説明文だけ。P002〜009とP013に機械可読の挿入位置がない。",
+      "after": "P002〜009を直前SEL段落の後へ、P013をP012の後へ明示。",
+      "reason": "根拠や文字数を変えず、意図した読書順序を統合時に保つ。"
+    },
+    {
+      "id": "SEL-A2",
+      "before": "Grayによる原記載は、巻には1864年とあるが、書誌上の刊年は1865年である。そのmonachusの欄は産地をMadagascarと記し、1855年にZoological Societyから受け取ったとも述べる。これを、後年のSocotraにおける野外記録と同じものとして扱うことはできない。1855年は受領についての年で、野外採集年とは書かれていない。原記載の地名がどう見直され、現在の標本にどう対応するかは、博物館の台帳と後年の改訂をさらに照合する必要がある。",
+      "after": "Grayによる原記載は、巻には1864年とあるが、書誌上の刊年は1865年である。monachusの欄は産地をMadagascarと記し、1855年にZoological Societyから受け取ったと述べる。1855年は受領についての年で、野外採集年とは書かれていない。その後の資料をたどると、2020年のCampbellとDenzerの目録が、種の名前の基準となる雄一標本（ホロタイプ）を、ロンドン自然史博物館のNHMUK 1946.8.21.98と示している。原記載に残るMadagascarという表示に対し、この目録は基準とする産地をSocotra島へ限定した。1887年に旧産地が疑問視され、別の標本がSocotraで採集されていたことを理由としている。本書で直接確認できたのは原記載と2020年の目録までで、当時の採集票や原台帳はまだ読めていない。",
+      "reason": "初稿固定後に取得したCampbell & Denzer2020の該当本文で、monachusの現行番号とタイプ産地限定を確認した。初稿の不明を残したままの二重記述にせず、未取得の原台帳・採集票とは分けた。",
+      "new_source_ids": [
+        "S-B10-043"
+      ],
+      "new_claim_ids": [
+        "C-B10-129"
+      ],
+      "new_search_ids": [
+        "L-B10-053"
+      ],
+      "independent_recheck_required": true
+    }
+  ],
+  "accepted": 3,
+  "rejected": 0,
+  "scientific_acceptance": 0
+}

@@ -1,0 +1,40 @@
+{
+  "initial_fixed_copy": "drafts/v0.2-report-revised.zip",
+  "review": {
+    "path": "docs/research/audits/2026-11-23/scientific-completion/source-summary-review.json",
+    "sha256": "abad9d826a44082424f6eb28b3f5d98dd75712c155b906e5301d0c26511205e8"
+  },
+  "decisions": [
+    {
+      "id": "SS-R01",
+      "decision": "adopt",
+      "before": "Hoby2010とHaxhiu2014が同じ56個体を用いると省略。",
+      "after": "2014の方法が既報56個体6群へ結び付くが個体別対応未確認と明記。",
+      "reason": "方法の引用関係を全個体の一致確認へ格上げしない。root reportと管理B15次作業も同じ範囲へ修正。"
+    },
+    {
+      "id": "SS-R02",
+      "decision": "adopt",
+      "before": "167を該当節・頁・表だけの部分確認と説明。",
+      "after": "検索索引に表示された本文断片も含むと明記。",
+      "reason": "連続した本文全体を取得した件数と誤解させない。"
+    },
+    {
+      "id": "SS-R03",
+      "decision": "adopt",
+      "before": "独立した元記録位置1166。",
+      "after": "重複を除いた元記録位置1166。",
+      "reason": "研究や観察の独立性とは別。"
+    },
+    {
+      "id": "SS-R04",
+      "decision": "adopt",
+      "before": "14群で派生区分が変わったとだけ記載。",
+      "after": "主要3区分14群、観測区分一覧のみ9群も加えると記録差分23群と説明。",
+      "reason": "主要な分類差分と全記録差分の件数を区別。"
+    }
+  ],
+  "additional_code_recheck": "補足限定の別名読了を原著本文へ格上げする反例の修正v0.3と、814資料/689群の値不変を説明。",
+  "body_manuscript_changed": false,
+  "scientific_acceptance_changed": false
+}

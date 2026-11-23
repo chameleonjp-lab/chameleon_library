@@ -1,0 +1,668 @@
+{
+  "schema_version": 1,
+  "version": "v0.2-revised",
+  "author": "/root/mechanisms_evolution",
+  "target_initial_manifest": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.1-initial/manifest.json",
+  "target_initial_sha256": "480bd3fcea110a2ba263102953877080d11bbf4262d17ae391b0fbe904f2e8b5",
+  "independent_review": "research/batches/B19/followups/2026-11-23-history-human/review-of-mechanisms-v0.1.json",
+  "independent_review_sha256": "1b3bb6230b22486180dd5c19e7000ca3ae601fe14088fc80e8cbe3e5d22effd5",
+  "decisions": [
+    {
+      "finding_id": "ME-HH-R01",
+      "decision": "採用",
+      "reason": "公開記録の対応だけでは移管の制度/技術関係を断定できない。",
+      "changed_paragraphs": [
+        "ME-CH03-P003"
+      ]
+    },
+    {
+      "finding_id": "ME-HH-R02",
+      "decision": "採用",
+      "reason": "正式問が求める分類改訂の更新先と正本選択を具体化する。",
+      "changed_paragraphs": [
+        "ME-CH30-P006",
+        "ME-CH30-P007"
+      ]
+    },
+    {
+      "finding_id": "ME-HH-R03",
+      "decision": "採用",
+      "reason": "三者を一例で区別し、事実部分を原著へ戻って確認する。",
+      "changed_paragraphs": [
+        "ME-CH30-P005"
+      ]
+    },
+    {
+      "finding_id": "ME-HH-R04",
+      "decision": "採用",
+      "reason": "45問を実本文へ戻って再判定。原著未取得や正式問に不要な全面解析を本文不足へ混ぜない。",
+      "changed_assessments": "question_changes参照"
+    },
+    {
+      "finding_id": "ROOT-MGT-01",
+      "decision": "採用",
+      "reason": "現行評価に継承した旧repo URLをcanonical repoの保存台帳参照へ置換。歴史的な旧source台帳は変更せず、旧URLへアクセスしない。",
+      "targets": [
+        "Q04-04/S-B01-072"
+      ]
+    },
+    {
+      "finding_id": "SELF-MAP-01",
+      "decision": "採用",
+      "reason": "継承の基礎本文を回答として読んでも初稿の段落対応に不足していた。CH07–10で根拠の実段落を追加しC/S対応も合わせる。",
+      "targets": [
+        "Q07-01–Q10-05"
+      ]
+    },
+    {
+      "finding_id": "ROOT-TIMELINE-01",
+      "decision": "採用",
+      "reason": "確認済みの進化・年代条件・人工材料研究を巻末年表へつなぐ。刊行年と地質年代、入力と出力、生物と装置を混同しない。",
+      "target": "timeline-additions.json",
+      "new_scientific_claims": false
+    }
+  ],
+  "paragraph_changes": [
+    {
+      "paragraph_id": "ME-CH03-P003",
+      "replaces_paragraph_id": "R2-CH03-P020",
+      "before_text": "公開資料を確認するときは、計算へ渡した設定と、計算後の出力を分ける。Tolleyらの2013年研究について、Dryadとその移管先に載る十二ファイルの説明は、配列を並べた二ファイルと、計算結果の系統樹十ファイルに分かれる。名前にBEASTinputと入るファイルも、説明では年代推定後の樹として扱われている。名前だけで入力設定を入手できたとはしない。今回、この一式の一覧と説明は確認したが、ファイル本体の取得には成功しておらず、年代の基準を指定した入力設定を再現する段階には達していない。",
+      "before_sha256": "4773425603a50ef15549cc378820977fc5093170973b6338d9f1677d89d1fb2a",
+      "after_text": "公開資料を確認するときは、計算へ渡した設定と、計算後の出力を分ける。Tolleyらの2013年研究について、Dryadと対応するZenodoの公開記録に載る十二ファイルの説明は、配列を並べた二ファイルと、計算結果の系統樹十ファイルに分かれる。名前にBEASTinputと入るファイルも、説明では年代推定後の樹として扱われている。名前だけで入力設定を入手できたとはしない。今回、この一式の一覧と説明は確認したが、ファイル本体の取得には成功しておらず、年代の基準を指定した入力設定を再現する段階には達していない。",
+      "after_sha256": "ba9fd298d3e40470023347f236bc90e10e299d7edc934aef193e9ca8cb7abc83"
+    },
+    {
+      "paragraph_id": "ME-CH30-P005",
+      "replaces_paragraph_id": "CH30-RECOVERY-P023",
+      "before_text": "創作に使う場合は、観察された特徴、条件を広げた誇張、作者が決めた設定を分けて書ける。例えば、遠くへ先端を飛ばして物を運ぶ人工舌には、距離や対象を決めた試作実験がある。その機能を、どんな重さの物も自在に引き寄せるゲームの能力へ広げるなら、そこは独自の設定である。この区別は表現を狭めるためではない。作品を楽しむ説明と、現実の生物や装置を紹介する説明を、それぞれの根拠で読めるようにする本書の編集上の提案である。",
+      "before_sha256": "3114b2662fceabc2d7797dc36121624f608b36e8346283c93a9f89fa542e3267",
+      "after_text": "生き物の特徴を作品に使うときは、観察された事実、誇張、作者が決めた設定を分けて記録できる。例えば、カメレオンから着想した道具を描くなら、2013年の人工舌が0.70メートル先の約16グラムの金属製対象を捕らえたことは、条件のある実験の記録である。その接触して引き戻す動きを、建物の間へ届くほど大きく描く部分は誇張、物へ触れずに光だけで引き寄せる能力を加える部分は独自設定として示せる。誇張した距離や加えた能力を、原著が確かめた性能の欄には入れない。これは本書の整理方法の提案であり、特定の作品や作者の意図を判定した結果ではない。",
+      "after_sha256": "5e630a2b8f2be431fbd0a5df05b17da4ac5d765bda17584df01693d26eea538c"
+    },
+    {
+      "paragraph_id": "ME-CH30-P006",
+      "replaces_paragraph_id": "CH30-RECOVERY-P024",
+      "before_text": "新しい論文や分類改訂が出たときは、まず資料の版と取得した範囲を記録し、それが変える主張を確かめる。次に、質問への答え、対象の同定、未解決の項目、本文の段落へ影響をたどる。同じ論文の補足や公開データを追加して読んだ場合は、確認が深まったことを記し、独立研究の数を増やさない。本版の情報締切は2026年11月20日、分類の基準は241種・12属のまま保ち、変更候補は理由とともに別に残す。",
+      "before_sha256": "4da0fd70eb962a3ebfb33cb2a976d8654953ae598e05623a30f851ec0499276b",
+      "after_text": "新しい発見が出たら、まず資料の版、読んだ箇所、対象を記録し、変わる主張と、その主張を使う質問、未解決票、本文段落をたどる。同じ論文の補足を読んだ場合は、確認が深まったことを記し、独立研究の数は増やさない。分類改訂では、原資料の旧名を消さず、採用名と種番号との対応、異名、統合先や分割先を変更候補として残す。その対応を使って、全種索引、代表種の説明、地域ごとの種数や固有性、他章の種名を見直す。用語索引の候補も、旧名から新しい説明へ進めるよう参照を点検する。本版の締切2026年11月20日と241種・12属、既存の種番号は保ち、変更は理由と影響範囲を付けた次版候補として管理する。",
+      "after_sha256": "81059756b3d86cd8e87416af9bfa93ab90987b1cee335469b8e7727e88496c6f"
+    },
+    {
+      "paragraph_id": "ME-CH30-P007",
+      "replaces_paragraph_id": "CH30-RECOVERY-P025",
+      "before_text": "その際、古い原稿と当時のレビューを残しておくと、どの証拠で説明を変えたかが読める。今回も、原著の取得、式や数値の検算、文章への採用、別担当による確認を分けて記録する。保存先への統合や機械的な参照検査が済んでも、それだけで科学的な妥当性や章全体の完成を認めたことにはならない。未取得の補足、解けていない数値の違い、まだ答えられない正式質問を残すことも、後の読者と次の調査へつながる本文の一部になる。",
+      "before_sha256": "0dc27c9faa161822f3068767b2f2c26726c19357c71b144988df35eca2eab07e",
+      "after_text": "変更を本文へ採るときは、古い原稿と当時のレビューを残し、指摘の採否、変更前後、理由、別担当による再確認を記録する。採用後は、章ごとの状態を記す章台帳と、どの本文段落を正本にするかの指定を合わせ、段落対応表、参考文献、索引の参照先も確かめる。本文の版を識別する値と字数を取り直し、旧稿や閲覧用の複製を二重に数えない。ただし、保存先への統合や参照の機械検査が済むことは、科学的な受入や章全体の完成とは別である。未取得の資料や解けていない数値の違いは、その説明に与える影響とともに残す。",
+      "after_sha256": "65febd8ab548f291967f822a536899d33b819d476bbdbe9d7110020e9be450cb"
+    }
+  ],
+  "question_changes": [
+    {
+      "question_id": "Q03-01",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "限定",
+      "before_reason": "近縁科・複数研究の分岐順を本文で示すが、全12属の節点支持と2026年研究の比較は完了していない。",
+      "after_reason": "近縁科、Brookesia側の早い分岐、解析条件によって弱くなる属間関係を説明する。ただし、現在の属名で分岐の順と支持の弱い節点を対応させる説明はまだ粗く、2026年研究との枝ごとの対照も本文にない。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q03-02",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "限定",
+      "before_reason": "Rusinga標本の番号・由来層の不確かさ・年代の引用経路を具体化した。他地域を含む化石一覧の原記載は揃っていない。",
+      "after_reason": "Rusingaの標本・地層帰属・年代の引用経路を具体化し、他地域の主要例も挙げる。一方、欧州やインド等の断片について、標本と同定形質、地層・測年根拠を対応させた説明が一部薄い。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q03-03",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "限定",
+      "before_reason": "再同定と論文全体の撤回を分け、Rusingaの2020年再検討を説明する。1992年原著と古い報道の全訂正状況は未確認。",
+      "after_reason": "琥珀標本の両生類への再同定、Rusingaの属変更、論文の撤回との違いを述べる。古い報道のどの記事が何を改めたかという具体的な比較は本文で十分に示していない。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q03-04",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "限定",
+      "before_reason": "入力分布と出力の区別、Florio補足図のX1出力と8配布物の実取得を追加した。Tolley18/8と両研究の入力実装は未解決。",
+      "after_reason": "化石の配置、事前分布と出力、分割条件ごとの推定幅を具体例で説明する。ただし、6/13領域の数と実際の遺伝子名の対応、較正8項目と補足18の扱い、表S4の節点を枝に対応させる説明が未完である。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q03-05",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "2002年と2013年の起源説・外群と地域区分の条件差を説明するが、全解析の再計算・航路の直接確認はしていない。",
+      "after_reason": "2002年のマダガスカル起源と2013年のアフリカ起源を比べ、海上分散を含む一致点と方向・根元地域の不一致を示す。標本数、樹形、外群、地域区分、年代条件で答えが変わる理由を本文が説明する。航路の直接観察や全再計算は、この質問の本文回答の必要条件にしない。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q04-01",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "自然分布、移入、定着、単発目撃を事例別に説明する。全地域を2026年締切時点まで原記録で検証した一覧ではない。",
+      "after_reason": "自然/人為/不明の由来と単発/繁殖/定着の状態を分け、州の資料、継続調査、卵・幼体、遺伝・標本記録を島や地域の例へ対応させている。資料から何を区別できるかを答え、世界全地点の確認済み一覧とはしていない。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q04-02",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "限定",
+      "before_reason": "陸地の分離と海上分散を分岐年代から条件付きで比較するが、古海流と気候の原資料まで全面再照合していない。",
+      "after_reason": "陸地分離と海上分散を系統・年代から比べ、複数仮説が残る島も示す。気候変動については一般的な時期の一致の注意が中心で、具体的な古環境の記録と分岐年代を対応させる説明が薄い。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q04-03",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "山地間・森林断片・標高の例と相関の限界を扱う。夜の発見地点を一日の選好へ広げる根拠はない。",
+      "after_reason": "島ごとの到達、東アフリカの山地間分岐、森林断片の遺伝的差、標高と旧Brookesia群の種数の比較を本文に示す。移設・分布記録の偏りや時間区間の重なりも説明し、相関を原因の確定へ変えない。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q04-04",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "固定版の地域索引、分類更新と調査努力、固有率の未確定を説明する。補正済みの全世界比較表は完成していない。",
+      "after_reason": "地域境界、分類版、自然/移入の採否と固有率の分母をそろえ、分類変更・調査拡大・実際の到来を分ける手順がある。調査量が不足する場合は任意の倍率で補正せず、比較範囲を限って未調査条件を示す、と具体的に答えている。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q04-05",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "古い地名、誤同定、座標桁と精度、未記録地域を区別する。全観察と原標本/写真の接続は未完。",
+      "after_reason": "入手地と採集地、古い地名と位置精度、旧名と誤同定の段階、飼育・移設記録、未記録と不在を本文で区別し、元の記録と判断根拠を保持する扱いを例示する。全観察の再同定の未完は別の確認軸に残す。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q05-01",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "手足・尾・突起の比較を実験条件と標本数を伴って説明する。全241種の形質表や全突起の機能の検証ではない。",
+      "after_reason": "体格の影響、枝径と前足・尾の保持力、生息環境と形、頭の隆起と咬む力/争いを別の比較として説明する。測った形・働き・行動と対象条件の対応があり、全241種の機能を確定した説明にはしない。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q05-02",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "争い、交尾試験、成長操作を区別する。試験の勝敗や模型への反応は生涯繁殖成功・野外生存を直接測っていない。",
+      "after_reason": "雌雄の体格と部位の比、成長期の操作、雄間競争と交尾試験、防御行動の研究を具体的に示す。各結果が繁殖成功や野外生存へどこまで届かないかも明記し、どの研究が何を検証したかに答える。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q05-03",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "共通祖先の影響を考えた比較と反復獲得の推定を説明する。核とミトコンドリアの不一致と選択要因は未解決。",
+      "after_reason": "共通祖先由来と別々の獲得を、系統上の形質配置と環境区分で比べる方法を示す。Calummaの頭部形質、Bradypodionの外見/遺伝/環境の一致と不一致を例に、似ているだけでは決められない理由を説明する。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q05-04",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "形態、遺伝、群分け、受理種を区別する。暫定群とタイプ産地試料不足を解消していない。",
+      "after_reason": "形・遺伝・地域の資料、タイプ標本、解析上の群と受理種の違いをnasutum群、Nadzikambia、krystalae等で説明する。解けた名前の対応と暫定の種境界を分け、正式質問の「どこまで」を具体的に回答する。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q05-05",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "機能、行動結果、生存繁殖、進化の歴史を分ける説明は揃う。事例全ての原式・原試行を今回再検証したわけではない。",
+      "after_reason": "構造、性能、行動、生存繁殖、系統の歴史という異なる証拠を区別し、相関/操作と体格調整、同一標本や樹の再利用も例示する。役立ちそうという説明から何を確かめれば進化の説明になるかを本文が示す。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q06-01",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "限定",
+      "before_reason": "骨・歯・内臓・神経・皮膚の基本を複数対象で扱う。全身筋/循環/末梢神経と全属の脱皮比較は不足する。",
+      "after_reason": "頭骨・歯・背骨・内臓・神経・皮膚/脱皮を代表種で説明するが、全身の筋と循環・末梢神経、他のトカゲ類との比較は一部の器官に偏る。正式問の全構造を比較して読める記述には不足がある。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q06-02",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "限定",
+      "before_reason": "前後肢の指配列、把握測定の装置と枝径を説明する。後足単独の力や活動中の神経を確認しきれていない。",
+      "after_reason": "前後肢の指配列、腱・接触・爪と摩擦、枝径と保持力を説明する。一方、前肢と後肢で筋の働きや保持力がどう違うかを直接比較できる本文例は少なく、生活場所との対応も限られる。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q06-03",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "長い尾の把握と短い尾の支持を区別する。神経支配と同種内差、野外利益は未完。",
+      "after_reason": "尾椎・筋/腱の配置、長尾の巻きつきと短尾の接地支持を区別し、保存標本・模型・生体の観察が示す範囲を説明する。全種に一律の支え方や再生の説明を使えない理由まで答えている。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q06-04",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "頭冠・角・骨由来の突起を一括しない説明はある。全突起の組織と古い操作実験は未確認。",
+      "after_reason": "頭冠の骨、骨性/皮膚性の鼻突起、骨芯と角質鞘、背の鱗と骨の突起を区別する。形態の証拠を咬合・争い・信号等の機能と分け、確かめていない用途も明示する。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q06-05",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "測定位置、保存、性と齢、成長条件を区別する。150/151等の群数差や保存補正式は未確定。",
+      "after_reason": "測定の始点終点、尾の曲線/直線、生体/保存状態、標本間比較と同一個体の成長、性/齢、平均/最大/標本値を分ける。全種共通の保存補正式を仮定しないなど、違いをどう扱うかに具体的に答える。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q07-01",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "層・細胞と対象の性齢を限定した説明がある。全属/全体表/脱皮段階の分布を横断した図ではない。",
+      "after_reason": "パンサーの色素と反射細胞の浅/深層、成体雄5/雌4/幼体4での差、赤色部の細胞混在、Brookesiaの真皮二層との違いを説明する。研究対象を限り、全属共通としないことも本文にある。",
+      "added_paragraph_ids": [
+        "CH07-P001",
+        "CH07-P002",
+        "CH07-P003",
+        "CH07-P007"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q07-02",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "結晶配置の観察・外的操作と計算を説明する。生体内入力経路とD層の可変性、赤外反射45%の積分範囲は残る。",
+      "after_reason": "固定組織での結晶配置、摘出皮膚への操作、光学計算を結び、その一致が支える範囲を示す。赤色部や未同定色素、生体内の調節経路など、結晶間隔だけでは答えられない点も説明する。",
+      "added_paragraph_ids": [
+        "CH07-P003",
+        "CH07-P004",
+        "CH07-P005",
+        "CH07-P006",
+        "CH07-P007"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q07-03",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "限定",
+      "before_reason": "色合い/明るさ/模様/変化時間の区別と撮影条件はある。種間で同条件の速度比較は未完。",
+      "after_reason": "色合いと明るさ、部位、到達時間と変化速度、撮影間隔の違いは説明する。一方、鮮やかさと模様をどの量として測り、それぞれの変化範囲をどう比べるかの具体的説明は薄い。",
+      "added_paragraph_ids": [
+        "CH07-P001",
+        "CH07-P003",
+        "CH07-P004",
+        "CH07-P009",
+        "CH07-P010"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q07-04",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "限定",
+      "before_reason": "投与実験と対面後採血の相関を区別する。Okelo本文と急性制御経路は未取得・未検証。",
+      "after_reason": "ホルモン投与・神経切断の要旨、長期操作、対面後の採血相関を区別する。温度や光が色を作る細胞へどう作用するかを示す具体的な測定と仮説の対比は、この章内では十分でない。",
+      "added_paragraph_ids": [
+        "CH07-P006",
+        "CH07-P008",
+        "CH07-P009"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q07-05",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "照明と加工、蛍光機構と受け手の知覚を分ける。自然光での利用とBowmaker全種・標本は未確認。",
+      "after_reason": "照明/加工/色補正と測定値、受け手の視覚モデル、可視写真に含まれない紫外線、励起光と蛍光を分ける。自然光での見え方と相手の利用が別の問いであることまで説明する。",
+      "added_paragraph_ids": [
+        "CH07-P010",
+        "CH07-P011",
+        "CH07-P012",
+        "CH07-P013",
+        "CH07-P014"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q08-01",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "人の発見実験、捕食者模型、視覚モデルの対象差を説明する。実捕食者による攻撃/生存効果は未確認。",
+      "after_reason": "人の発見試験、捕食者模型への反応と視覚モデル、背景条件の違いを種・個体/試行・観察者とともに示す。見つけにくさと色だけの効果、野外捕食/生存効果の未測定も区別し、検証された条件に答える。",
+      "added_paragraph_ids": [
+        "CH08-P001",
+        "CH08-P002",
+        "CH08-P003",
+        "CH08-P004",
+        "CH08-P005"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q08-02",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "雌の塗り分け、雄の争い、地域比較の個体/試行を区別する。実交尾件数と共有個体の全対応は未完。",
+      "after_reason": "雌の塗色と雄の求愛、雄の色/接近行動の操作、争いの観察、集団比較で異なる問いを示す。接近・求愛進行・攻撃・勝敗を分け、色が相手へ与える効果と送り手の状態との相関を区別する。",
+      "added_paragraph_ids": [
+        "CH08-P006",
+        "CH08-P007",
+        "CH08-P008",
+        "CH08-P009"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q08-03",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "温度、時間、繁殖状態、対面後ホルモンを同じ意味にしない。体温操作と長期適応度をつなぐ根拠は未確認。",
+      "after_reason": "温度による広波長域の反射、夜昼の色、繁殖期の塗色、対面後のホルモン値を別の状態・測定として説明する。体温の予測を実測にせず、気分や体内時計へ一括しない理由がある。",
+      "added_paragraph_ids": [
+        "CH08-P009",
+        "CH08-P010",
+        "CH08-P011"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q08-04",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "辞典が永久に不可能という断定を、この資料では種や場面を超える辞典を支えられないという範囲へ修正した。臨床的な診断性能は未評価。",
+      "after_reason": "暗色化が敗者だけでなく勝者にもあること、背景や性/繁殖場面の違いを例に、今回の資料が種・場面を越す感情/病名辞典を支えないと回答する。永久に作れないという断定や診断能力の推測を避ける。",
+      "added_paragraph_ids": [
+        "CH08-P009",
+        "CH08-P010"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q08-05",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "現在の使い道、系統比較、同種地域差を区別する。21系統の旧名/地点対応と独立した後続比較は未完。",
+      "after_reason": "21比較単位の系統研究と同種のケニア/ハワイ比較を示し、現在の使い道、色変化幅と信号の関係、集団差と進化過程を分ける。環境効果や創始集団等の代替説明も本文にある。",
+      "added_paragraph_ids": [
+        "CH08-P012",
+        "CH08-P013",
+        "CH08-P014",
+        "CH08-P015"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q09-01",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "限定",
+      "before_reason": "焦点、眼球の向き、眼の寸法を区別する。眼球回転角を全視野角へ置き換えていないが、全種の視野は不明。",
+      "after_reason": "焦点調節、眼球方向、視神経の構造、縞への反応を別の測定として説明する。ただし、眼の光学構造の測定法と、眼を固定した視野の具体的な測定条件の説明が十分にそろわない。",
+      "added_paragraph_ids": [
+        "CH09-P001",
+        "CH09-P002",
+        "CH09-P003",
+        "CH09-P007",
+        "CH09-P012"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q09-02",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "餌の追跡と逃避、二標的から一つを選ぶ条件を説明する。7/23対11/28の試行範囲差は未解決。",
+      "after_reason": "探索中と獲物追跡時の協調、二標的から一標的への切替、脅威と枝の太さによる片眼/両眼の使い方を示す。最大105度は場面と画面制約のある値とし、固定した左右分業や意識内容へ広げない。",
+      "added_paragraph_ids": [
+        "CH09-P004",
+        "CH09-P005"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q09-03",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "限定",
+      "before_reason": "受容細胞のUV感度と行動での色弁別を分ける。Bowmaker全文と全4種の標本数は未取得。",
+      "after_reason": "距離調節、動く縞、UV受容細胞と皮膚反射の証拠を分けるが、光受容研究の全対象種名と条件を本文で具体化できていない。色やUVを使う選択行動の具体例も不足する。",
+      "added_paragraph_ids": [
+        "CH09-P002",
+        "CH09-P006",
+        "CH09-P007",
+        "CH09-P010",
+        "CH09-P011"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q09-04",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "限定",
+      "before_reason": "枝の振動、耳の応答、舌の組織を区別する。におい/味/触覚の種横断的な行動証拠は足りない。",
+      "after_reason": "枝の振動、耳の電気応答、味蕾の部位を具体的に示す。一方、においと触覚は資料を得られていないという説明が中心で、どこまで研究されたかを原著例から整理した本文が足りない。",
+      "added_paragraph_ids": [
+        "CH09-P008",
+        "CH09-P009",
+        "CH09-P013"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q09-05",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "無反応の代替説明と映像/反応/個体の単位を説明する。原除外や盲検化の全確認は未完。",
+      "after_reason": "無反応には見えない以外に慣れ・動機・運動制約があると示し、明るさや熱などの刺激差、眼の向きによる推定、映像コマ/反応/独立個体の違いを説明する。代替説明と測定限界をどう確認するかに答える。",
+      "added_paragraph_ids": [
+        "CH09-P001",
+        "CH09-P005",
+        "CH09-P006",
+        "CH09-P007",
+        "CH09-P009",
+        "CH09-P011",
+        "CH09-P012",
+        "CH09-P013"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q10-01",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "限定",
+      "before_reason": "発射、保持、引戻し、口内処理を器官と対応させる。嚥下・食道の内部計測は説明しきれない。",
+      "after_reason": "発射、保持、引戻し、口内処理は器官と対応させるが、咽頭から食道を通る嚥下の内部運動と器官の連続した働きは説明が薄い。口へ戻ったことを飲み込み全過程の確認にはしない。",
+      "added_paragraph_ids": [
+        "CH10-P001",
+        "CH10-P002"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q10-02",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "2004弾性仮説と計算の仮定を説明し、2025との比較を保留している。今回も両モデルの全式・全入力は取得できなかった。",
+      "after_reason": "2004年の解剖・高速/透視撮影・出力計算と、2010年の温度操作を用いて、準備中に蓄える時間と放つ時間、筋肉/骨格/軟組織の寄与を説明する。直接測れない鞘の伸びや2025年モデルの比較未了も残し、確かめた範囲を示す。",
+      "added_paragraph_ids": [
+        "CH10-P002",
+        "CH10-P003",
+        "CH10-P004"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q10-03",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "距離を揃えた平均、個体内極値、筋質量換算と温度条件を説明する。15℃引戻し34.4/69の差は未解決。",
+      "after_reason": "距離をそろえた5個体の予測平均、20–25℃の種間最大値、頭胴長比、速度/加速度/出力/引戻し力、別個体からの筋量換算を区別する。比較時に保つ条件と使えない組合せを具体的に示す。",
+      "added_paragraph_ids": [
+        "CH10-P005",
+        "CH10-P006",
+        "CH10-P007",
+        "CH10-P008"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q10-04",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "粘液、吸引、形、接触と引戻しの異なる実験を並べる。自然獲物で各寄与率を分離した結果はない。",
+      "after_reason": "粘液の粘度測定と付着モデル、面積/膜厚/角度の仮定、ガラス管の吸引・筋刺激、生体の引戻し力を別の根拠として並べる。自然獲物での寄与率が未確定であることも含め、それぞれの関与の証拠を説明する。",
+      "added_paragraph_ids": [
+        "CH10-P009",
+        "CH10-P010",
+        "CH10-P011",
+        "CH10-P012"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q10-05",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "限定",
+      "before_reason": "成功映像の選択、同一個体の最大、幼体と小型種の違いを示す。失敗を含む野外全試行の分母は未取得。",
+      "after_reason": "成功記録の選択、試行数の違い、距離と接触条件による制約、小型種と幼体の違いを説明する。一方、幼体と成体で失敗を含む率や届く範囲を直接比べた本文例はなく、齢による制約の説明は未完成である。",
+      "added_paragraph_ids": [
+        "CH10-P006",
+        "CH10-P007",
+        "CH10-P008",
+        "CH10-P013"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q30-01",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "限定",
+      "before_reason": "舌と応用の具体例で誤解を訂正するが、全書の各分野を通した確定した訂正一覧には足りない。",
+      "after_reason": "舌の比率・粘度と力・人工色変化の例で訂正する対象と条件を説明するが、進化・生態・繁殖・文化史を含む全書の誤解をつなぐまとめが薄い。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q30-02",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "限定",
+      "before_reason": "本章で扱う機構/装置と全書の不足を分ける。生態・文化史を含む全未解決の本文統合は未完成。",
+      "after_reason": "装置と感覚の未解決を具体的に示す一方、起源地、繁殖、生態、文化史の個別の未解決をつないで説明していない。分野名を挙げるだけでは正式質問の全範囲に答え切れない。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q30-03",
+      "before_sufficiency": "限定",
+      "after_sufficiency": "十分",
+      "before_reason": "Dong2019補足から自由曲げ、光源、水中、模型条件を実読して具体化した。実装の存在は示せても、独立試作数や全条件の性能は未確定。",
+      "after_reason": "人工舌、電子皮膚、ゲル、ロボットの4研究を、実測部品・試作・数値計算・将来用途に分け、対象/反復/環境/仮定を具体化する。独立試作数や実用性能の未確定は、どの段階まで実証されたかという回答の限界として説明している。",
+      "added_paragraph_ids": [],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q30-04",
+      "before_sufficiency": "十分",
+      "after_sufficiency": "十分",
+      "before_reason": "観察・誇張・作者の設定を分ける編集上の提案は文章として揃っている。各創作例への実適用と独立レビューはまだない。",
+      "after_reason": "改訂ME-CH30-P005で、条件のある実験記録、同じ接触運動を拡大した誇張、非接触の能力を加えた独自設定を一つの例で分ける。原資料と作者の変更をどこへ記録するかを示し、正式質問の三者全てに答える。",
+      "added_paragraph_ids": [
+        "ME-CH30-P005"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    },
+    {
+      "question_id": "Q30-05",
+      "before_sufficiency": "十分",
+      "after_sufficiency": "十分",
+      "before_reason": "版、対象、根拠、未解決、段落を残す更新手順を説明する。今回の最終統合版・独立再確認は未固定。",
+      "after_reason": "改訂ME-CH30-P006/007で、新発見による資料/主張/質問/未解決/段落の更新と、分類改訂による旧名/T番号・統合分割・全種/用語索引候補・代表種/地域集計の見直しを具体化し、章台帳/正本/版と字数へ接続する。",
+      "added_paragraph_ids": [
+        "ME-CH30-P006",
+        "ME-CH30-P007"
+      ],
+      "scientific_acceptance_changed": false,
+      "reason_for_reassessment": "本文の説明範囲と原資料/独立確認を別軸にする。新たな基礎段落も実読した本文根拠へ接続。"
+    }
+  ],
+  "counts": {
+    "questions": 45,
+    "answer_sufficiency": {
+      "限定": 16,
+      "十分": 29
+    },
+    "scientifically_accepted_questions": 0,
+    "newly_independently_reviewed_questions": 0,
+    "initial_assessment_rows_reviewed_by_other_agent": 45
+  },
+  "independent_recheck_completed": false,
+  "frozen_initial_unchanged": true
+}

@@ -1,0 +1,76 @@
+.FFFF.............FFF.
+======================================================================
+FAIL: test_attached_data_correction_and_thesis_are_not_original_articles (test_source_coverage.SourceCoverageTests.test_attached_data_correction_and_thesis_are_not_original_articles)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/ff30c1aff7b2/chameleon_library/tests/test_source_coverage.py", line 112, in test_attached_data_correction_and_thesis_are_not_original_articles
+    self.assertEqual(summarize_groups(groups)['confirmed_original_publication_groups'],0)
+AssertionError: 3 != 0
+
+======================================================================
+FAIL: test_cli_records_actual_recount_and_script_hashes (test_source_coverage.SourceCoverageTests.test_cli_records_actual_recount_and_script_hashes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/ff30c1aff7b2/chameleon_library/tests/test_source_coverage.py", line 142, in test_cli_records_actual_recount_and_script_hashes
+    self.assertIn('generation_inputs',report)
+AssertionError: 'generation_inputs' not found in {'schema_version': 1, 'edition_cutoff': '2026-11-20', 'summary': {'publication_identity_groups_provisional': 0, 'confirmed_original_publication_groups': 0, 'confirmed_full_original_publications_minimum': 0, 'confirmed_partial_original_publications_minimum': 0, 'confirmed_abstract_only_original_publications': 0, 'original_article_identity_unknown_groups': 0, 'group_reading_category_counts': {}, 'original_article_reading_category_counts': {}, 'independent_studies_total': None, 'all_original_articles_fully_read_total': None, 'why_totals_unknown': '原著種別や読了記録が未確定の資料と、論文間の同一個体・データ再利用が残る。登録件数、DOIでまとめた刊行物、独立した研究は別の数。読了記録は内容の再現性や科学的受入を保証しない。', 'registered_source_records': 0, 'source_record_category_counts': {}, 'not_grouped_title_candidates': []}, 'source_records': [], 'publication_groups': [], 'curation_evidence': {'object_sha256': '44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a', 'path': '/tmp/tmp3y_56giq/curation.json', 'file_sha256': 'ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356'}, 'input_manifest': [{'path': 'curation.json', 'sha256': 'ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356'}], 'limitations': ['原著本文の読了と全図画像・補足・生データ再解析を分ける。', 'カテゴリは取得記録の明記に基づく。あいまいな「全文」の語だけでは読了に昇格させない。', '同じDOIの照合以外は、独立性を自動判定しない。']}
+
+======================================================================
+FAIL: test_complete_resolution_text_is_full_document_but_not_original_article (test_source_coverage.SourceCoverageTests.test_complete_resolution_text_is_full_document_but_not_original_article)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/ff30c1aff7b2/chameleon_library/tests/test_source_coverage.py", line 129, in test_complete_resolution_text_is_full_document_but_not_original_article
+    self.assertEqual(groups[0]['best_documented_reading'],'full_text_explicit')
+AssertionError: 'partial_text' != 'full_text_explicit'
+- partial_text
++ full_text_explicit
+
+
+======================================================================
+FAIL: test_confirmed_article_uses_reading_from_same_doi_alias (test_source_coverage.SourceCoverageTests.test_confirmed_article_uses_reading_from_same_doi_alias)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/ff30c1aff7b2/chameleon_library/tests/test_source_coverage.py", line 122, in test_confirmed_article_uses_reading_from_same_doi_alias
+    self.assertEqual(groups[0]['original_article_reading'],'partial_text')
+AssertionError: 'abstract_only' != 'partial_text'
+- abstract_only
++ partial_text
+
+
+======================================================================
+FAIL: test_unread_body_in_location_does_not_promote_abstract (test_source_coverage.SourceCoverageTests.test_unread_body_in_location_does_not_promote_abstract) (location='書誌・要旨のみ。方法・結果の本文未読。')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/ff30c1aff7b2/chameleon_library/tests/test_source_coverage.py", line 99, in test_unread_body_in_location_does_not_promote_abstract
+    self.assertEqual(classify_reading({'access':'要旨','range':location}), 'abstract_only')
+AssertionError: 'partial_text' != 'abstract_only'
+- partial_text
++ abstract_only
+
+
+======================================================================
+FAIL: test_unread_body_in_location_does_not_promote_abstract (test_source_coverage.SourceCoverageTests.test_unread_body_in_location_does_not_promote_abstract) (location='PubMed要旨・書誌。本文未取得。初回オンライン2011-06-03。')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/ff30c1aff7b2/chameleon_library/tests/test_source_coverage.py", line 99, in test_unread_body_in_location_does_not_promote_abstract
+    self.assertEqual(classify_reading({'access':'要旨','range':location}), 'abstract_only')
+AssertionError: 'partial_text' != 'abstract_only'
+- partial_text
++ abstract_only
+
+
+======================================================================
+FAIL: test_unread_body_in_location_does_not_promote_abstract (test_source_coverage.SourceCoverageTests.test_unread_body_in_location_does_not_promote_abstract) (location='出版社の書誌と要旨。本文・群別標本数・卵と母親の対応は未取得。')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/ff30c1aff7b2/chameleon_library/tests/test_source_coverage.py", line 99, in test_unread_body_in_location_does_not_promote_abstract
+    self.assertEqual(classify_reading({'access':'要旨','range':location}), 'abstract_only')
+AssertionError: 'partial_text' != 'abstract_only'
+- partial_text
++ abstract_only
+
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.068s
+
+FAILED (failures=7)

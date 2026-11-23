@@ -9,18 +9,18 @@
   "allowed_existing_changes": [
     {
       "path": "README.md",
-      "reason": "依頼者が指定したPR41/42のマージ先と反映漏れ、mainと提案本文の区別を現行案内へ反映。研究台帳・固定稿・過去監査は変更しない。初稿の独立確認は research/batches/B19/followups/2026-11-22-main-recovery-editorial/reviews/management-initial-review.json、正確な改訂候補SHAの確認は research/batches/B19/followups/2026-11-22-main-recovery-editorial/reviews/management-protected-hashes-candidate.json。",
-      "approved_sha256": "dc715a40c972e2a0daa2fa1bdf347bf6d6568873d0ac0cd79c01a108f6159afc"
+      "reason": "依頼者が指定したPR43のmain反映と継続研究の現在値を現行案内へ反映。初稿固定、別担当指摘、2件採用、改訂固定、再確認を docs/research/audits/2026-11-23/scientific-completion/navigation-recheck.json に保存。科学的範囲・150問・固定分類・過去稿は変更しない。",
+      "approved_sha256": "a5a52863ceaf172cd4f48faf582d6d0b76bce3e684dd1a7a29c75d62b4634bd5"
     },
     {
       "path": "docs/research/README.md",
-      "reason": "依頼者が指定したPR41/42のマージ先と反映漏れ、mainと提案本文の区別を現行案内へ反映。研究台帳・固定稿・過去監査は変更しない。初稿の独立確認は research/batches/B19/followups/2026-11-22-main-recovery-editorial/reviews/management-initial-review.json、正確な改訂候補SHAの確認は research/batches/B19/followups/2026-11-22-main-recovery-editorial/reviews/management-protected-hashes-candidate.json。",
-      "approved_sha256": "169957d7968d63f4e106e94a8bfba4673211d353ccd3ad029fe2b6abaa7f625e"
+      "reason": "依頼者が指定したPR43のmain反映と継続研究の現在値を現行案内へ反映。初稿固定、別担当指摘、2件採用、改訂固定、再確認を docs/research/audits/2026-11-23/scientific-completion/navigation-recheck.json に保存。科学的範囲・150問・固定分類・過去稿は変更しない。",
+      "approved_sha256": "aa074c27f582f16af8d54bda4d228deb56b362c6dc3ece8eb3dd53d7da057510"
     },
     {
       "path": "docs/research/00-research-plan.md",
-      "reason": "依頼者が指定したPR41/42のマージ先と反映漏れ、mainと提案本文の区別を現行案内へ反映。研究台帳・固定稿・過去監査は変更しない。初稿の独立確認は research/batches/B19/followups/2026-11-22-main-recovery-editorial/reviews/management-initial-review.json、正確な改訂候補SHAの確認は research/batches/B19/followups/2026-11-22-main-recovery-editorial/reviews/management-protected-hashes-candidate.json。",
-      "approved_sha256": "68acf62b2313917ca96893cd8eaa5d11271f6389ab716e5baeef8c8dcd9ef0b0"
+      "reason": "依頼者が指定したPR43のmain反映と継続研究の現在値を現行案内へ反映。初稿固定、別担当指摘、2件採用、改訂固定、再確認を docs/research/audits/2026-11-23/scientific-completion/navigation-recheck.json に保存。科学的範囲・150問・固定分類・過去稿は変更しない。",
+      "approved_sha256": "f4b840401d332b1ebf645a3883d53f25891d65243057ef213dd8c4799206bf07"
     },
     {
       "path": "docs/research/04-deep-research-prompts.md",
@@ -83,7 +83,33 @@
     "research/batches/B02/followups/**",
     "research/batches/B03/followups/**",
     "docs/research/audits/2026-11-22/post37-reconciliation/drafts/v0.1-management-initial.zip",
-    "docs/research/audits/2026-11-22/post37-reconciliation/drafts/v0.2-management-revised.zip"
+    "docs/research/audits/2026-11-22/post37-reconciliation/drafts/v0.2-management-revised.zip",
+    "docs/research/audits/2026-11-23/scientific-completion/drafts/v0.1-management-initial.zip",
+    "docs/research/audits/2026-11-23/scientific-completion/drafts/v0.1-navigation-initial.zip",
+    "docs/research/audits/2026-11-23/scientific-completion/drafts/v0.1-report-initial.zip",
+    "docs/research/audits/2026-11-23/scientific-completion/drafts/v0.2-management-revised.zip",
+    "docs/research/audits/2026-11-23/scientific-completion/drafts/v0.2-navigation-revised.zip",
+    "docs/research/audits/2026-11-23/scientific-completion/drafts/v0.2-report-revised.zip",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/code-diff.patch",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/tests-diff.patch",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/v0.1-initial/source_coverage.py",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/v0.1-initial/test_source_coverage.py",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/v0.2-revised/source_coverage.py",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/v0.2-revised/test_source_coverage.py",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/validation/green-project-suite.txt",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/validation/green-source-coverage.txt",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/validation/red-before-fix.txt",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/validation/red-complete-abstract.txt",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/validation/red-data-diff-cases.txt",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/validation/red-language-boundary-cases.txt",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/validation/regenerate-inventory.txt",
+    "docs/research/audits/2026-11-23/scientific-completion/tooling/initial.zip",
+    "docs/research/audits/2026-11-23/scientific-completion/tooling/management-builder-initial.py",
+    "docs/research/audits/2026-11-23/scientific-completion/tooling/management-builder-revised.py",
+    "docs/research/audits/2026-11-23/scientific-completion/tooling/revised-v0.2.zip",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/v0.2-revised/code-diff.patch",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/v0.2-revised/tests-diff.patch",
+    "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/v0.3-revised.zip"
   ],
   "historical_paths": [
     {
@@ -379,10 +405,11 @@
     }
   ],
   "require_approved_change_hashes": true,
-  "approved_change_review": "research/batches/B19/followups/2026-11-22-main-recovery-editorial/reviews/management-initial-review.md",
+  "approved_change_review": "docs/research/audits/2026-11-23/scientific-completion/navigation-recheck.md",
   "previous_approved_change_reviews": [
     "docs/research/audits/2026-11-21/merged-reconciliation/reviews/management-review.md",
     "docs/research/audits/2026-11-22/reconciliation/reviews/final-proposal-review.md",
-    "docs/research/audits/2026-11-22/post37-reconciliation/reviews/management-initial-review.md"
+    "docs/research/audits/2026-11-22/post37-reconciliation/reviews/management-initial-review.md",
+    "research/batches/B19/followups/2026-11-22-main-recovery-editorial/reviews/management-initial-review.md"
   ]
 }

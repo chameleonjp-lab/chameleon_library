@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root",
+  "author": "/root/q28_history",
+  "review_id": "B14-RB-R2",
+  "checked_at_utc": "2026-11-23T02:54:46.627186+00:00",
+  "target_manifest": "research/batches/B14/followups/2026-11-23-recovery-browne/drafts/v0.2-revised/manifest.json",
+  "target_manifest_sha256": "22dc4d501ac52448981ca223ef8533368407c2a95286d80d9d88232f71de52f7",
+  "previous_review": "research/batches/B14/followups/2026-11-23-recovery-browne/reviews/independent-v0.1-review.json",
+  "previous_review_sha256": "dc098950d314658f446646c699032a2d5bcd83d9622c353dbdf947b731b9f5c0",
+  "revision_decisions": "research/batches/B14/followups/2026-11-23-recovery-browne/review-response.json",
+  "revision_decisions_sha256": "4f160e2cb8ba19c176c66ce5726acac408e6bc251239d85e974591359f7731e2",
+  "file_checks": [
+    {
+      "path": "README.md",
+      "sha256_match": true,
+      "live_matches_frozen": true
+    },
+    {
+      "path": "records.json",
+      "sha256_match": true,
+      "live_matches_frozen": true
+    },
+    {
+      "path": "source-access.json",
+      "sha256_match": true,
+      "live_matches_frozen": true
+    },
+    {
+      "path": "paragraph-map.json",
+      "sha256_match": true,
+      "live_matches_frozen": true
+    },
+    {
+      "path": "chapters/CH25.md",
+      "sha256_match": true,
+      "live_matches_frozen": true
+    },
+    {
+      "path": "input-manifest.json",
+      "sha256_match": true,
+      "live_matches_frozen": true
+    },
+    {
+      "path": "validation.json",
+      "sha256_match": true,
+      "live_matches_frozen": true
+    },
+    {
+      "path": "review-response.json",
+      "sha256_match": true,
+      "live_matches_frozen": true
+    }
+  ],
+  "closed_findings": [
+    {
+      "id": "B14-RB-R01",
+      "status": "resolved",
+      "basis": "本文と主張C-B14-067を確認した刊本の157頁へ限定し、一文を記述へ修正。新たな原資料を追加せず、初稿の原画像確認範囲を維持。"
+    }
+  ],
+  "paragraph_checks": [
+    {
+      "paragraph_id": "RB-CH25-P006",
+      "text_sha256": "4949633b700dee954623c7cf9efa275c29aad4ef1b65c9f039461a8dae1ba58a",
+      "replaced_id": "P-CH25-006",
+      "replaced_text_sha256": "1328d5336fc11e0f0f866f057b3935092e3aa4ba8d31459fc8cdacce4fcf903f",
+      "characters": 264
+    }
+  ],
+  "findings": [],
+  "decision": "approved_for_limited_paragraph_replacement",
+  "independent_recheck_completed": true,
+  "scientific_acceptance_completed": false,
+  "whole_chapter_accepted": false,
+  "limitations": [
+    "初回確認で1646刊の標題紙と印刷157頁の取得済み原画像を読んだ。今回の再確認で新しい原画像は取得していない。",
+    "1646全章・同年別刷・1672原刊画像・中間版・追記の初出年を確認した判断ではない。"
+  ]
+}

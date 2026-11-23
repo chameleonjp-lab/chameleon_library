@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "batch": "B07",
+  "edition_cutoff": "2026-11-20",
+  "scope": "別担当再確認を終えた研究記録の担当別正本。科学的主張・値・取得範囲は保存し、担当質問と他章への再利用を分ける。",
+  "new_sources": [],
+  "new_claims": [
+    {
+      "id": "C-B07-041",
+      "q_ids": [
+        "Q13-04"
+      ],
+      "sources": [
+        "S-B07-006"
+      ],
+      "source_ids": [
+        "S-B07-006"
+      ],
+      "claim": "Table1のF.labordi合計847と雌雄合計883は異なる。June8は採便試料総数で陽性数ではない。分母8の単純な二値比率では57.1%を再現できず、8を陽性数と仮定して分母14を作らない。",
+      "exact_locations": [
+        "PMC Methods2.3–2.6 / Results3 / Table1"
+      ],
+      "importance": "本文の中心",
+      "kind": "原表再読と本追補の算術確認",
+      "limits": "実データの集計単位・陽性数・個体数・推定率か否かは未確定。表を無断訂正しない。",
+      "sample_size_or_trials": "Table1はfecal samples collected。847と883は延べ採便数の掲載値の合計で独立個体数ではない。",
+      "status": "裏付けあり（限定範囲）",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [
+        "ME-CH13-P001"
+      ],
+      "independent_review": "v0.1の別担当確認済み。対象範囲はreview-of-mechanisms-v0.1参照。v0.2固定稿の再確認前。",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B07-043",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q13-04"
+      ],
+      "sources": [
+        "S-B07-006"
+      ],
+      "query": "Eckhardt2019 parasite Table1 fecal samples 8 57.1",
+      "query_note": "実際に行った一連の検索・一次公開先照合の要約。反復のHTTP試行ごとには増番しない。",
+      "method": "Web検索、公開原資料の取得、指定箇所の読取",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812308/"
+      ],
+      "result": "Table1と方法結果をHTMLで再読。847/883と6月8/57.1不対応を分ける。原データ未取得。"
+    }
+  ],
+  "new_unresolved": [],
+  "new_figures": [],
+  "new_history_records": [],
+  "issue_updates": [
+    {
+      "id": "U-B07-006",
+      "status": "未解決",
+      "closed": false,
+      "new_evidence": "8は採便総数で陽性数ではない点を再確認。847/883掲載合計と57.1%の不対応を原データ解明と混同しない。",
+      "remaining": "個体別採便・陽性・集計対象・解析方法の対応。",
+      "sources": [
+        "S-B07-006"
+      ]
+    }
+  ],
+  "source_reviewed_records": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/scientific-records.json",
+  "source_reviewed_records_sha256": "0911197a72d9f1f36a1238d8b80f6de1a948f9558cc594281d9a291413db20db",
+  "scientific_completion": false
+}

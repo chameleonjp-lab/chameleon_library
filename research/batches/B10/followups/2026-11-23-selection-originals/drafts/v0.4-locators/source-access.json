@@ -1,0 +1,942 @@
+{
+  "scope": "この担当の今回の取得・読解範囲。全文ファイル取得と全文読了を分ける。既存資料の再利用は独立研究の追加ではない。",
+  "research_date_jst": "2026-11-23",
+  "edition_cutoff": "2026-11-20",
+  "sources": [
+    {
+      "access_id": "A-B10-SEL-01",
+      "source_id": "S-B10-002",
+      "source_ids": [
+        "S-B10-002"
+      ],
+      "title": "B09 representative candidates for B10",
+      "authors": [
+        "カメレオンライブラリー調査プロジェクト"
+      ],
+      "year": 2026,
+      "doi": null,
+      "url": "https://github.com/chameleonjp-lab/chameleon_library/blob/97c7e054c8fdc3ae4bb22d7578d34985f1568669/research/batches/B09/data/b10-representative-candidates.json",
+      "publication_date": "2026-11-22T00:41:04+09:00",
+      "checked_at_jst": "2026-11-23",
+      "checked_at_utc_date": "2026-11-22",
+      "edition_cutoff": "2026-11-20",
+      "locations_read": [
+        "B09候補JSON初回と現行全30行、method、selection_status、counts_by_genus"
+      ],
+      "read_scope": "ローカル編集一次記録をgit showで確認。全30件のIDと理由は一致。",
+      "not_obtained_or_not_read": [
+        "当時の全241種の採点表はこの範囲で見つからない。"
+      ],
+      "question_ids": [
+        "Q20-01"
+      ],
+      "claim_ids": [
+        "C-B10-116",
+        "C-B10-117",
+        "C-B10-118",
+        "C-B10-122",
+        "C-B10-123"
+      ],
+      "unresolved_ids": [
+        "U-B10-001"
+      ],
+      "full_text_acquired": true,
+      "full_work_read_to_end": true,
+      "primary_source_relevant_part_read": true,
+      "independent_review": {
+        "completed": true,
+        "reviewer": "/root",
+        "input_version": "v0.1-initial",
+        "scope": "git show 97c7e054c8fdc3ae4bb22d7578d34985f1568669:research/batches/B09/data/b10-representative-candidates.json。記録SHA一致。全30 recordsが現在の正本と一致。",
+        "review_path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "review_sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "whole_source_independently_read": false,
+        "revision_recheck_pending": true
+      },
+      "independent_replication_added": false,
+      "third_party_originals_in_repository": false,
+      "retrieval": null,
+      "target_taxa": [],
+      "individuals": "生物個体ではなく候補種30件",
+      "units_and_denominator": "固定241種中30種、全12属",
+      "source_category": "project_editorial_record",
+      "git_commit": "97c7e054c8fdc3ae4bb22d7578d34985f1568669",
+      "sha256": "a943ff08eaa7fd1a87b7db793828c00344bf02e0b0c8f704877b349188ade418",
+      "cutoff_treatment": "締切後の編集記録として利用。締切後の科学的発見を追加したものではない。",
+      "primary_locator": "https://github.com/chameleonjp-lab/chameleon_library/blob/97c7e054c8fdc3ae4bb22d7578d34985f1568669/research/batches/B09/data/b10-representative-candidates.json",
+      "later_copy_url": "https://github.com/chameleonjp-lab/chameleon_library/blob/9f92f2a04164e15e2e5f9cf560a61f847c736db0/research/batches/B09/data/b10-representative-candidates.json"
+    },
+    {
+      "access_id": "A-B10-SEL-02",
+      "source_id": "S-B00-008",
+      "source_ids": [
+        "S-B00-008"
+      ],
+      "title": "本プロジェクトの調査計画",
+      "authors": [
+        "カメレオンライブラリー調査プロジェクト"
+      ],
+      "year": 2026,
+      "doi": null,
+      "url": "https://github.com/chameleonjp-lab/chameleon_library/blob/e4ae2c43b1e4b68432f7c77390b70dbb8fe8ccee/docs/research/00-research-plan.md",
+      "publication_date": "2026-11-20T19:29:59+09:00",
+      "checked_at_jst": "2026-11-23",
+      "checked_at_utc_date": "2026-11-22",
+      "edition_cutoff": "2026-11-20",
+      "locations_read": [
+        "初期企画の代表種選定節、現行節、git log"
+      ],
+      "read_scope": "初期コミットからの企画原文を対象とした確認。既存S番号を再利用。",
+      "not_obtained_or_not_read": [
+        "全企画史・記録外の会話や意思決定は確認できない。"
+      ],
+      "question_ids": [
+        "Q20-01"
+      ],
+      "claim_ids": [
+        "C-B10-116"
+      ],
+      "unresolved_ids": [
+        "U-B10-001"
+      ],
+      "full_text_acquired": true,
+      "full_work_read_to_end": false,
+      "primary_source_relevant_part_read": true,
+      "independent_review": {
+        "completed": true,
+        "reviewer": "/root",
+        "input_version": "v0.1-initial",
+        "scope": "git show e4ae2c43b1e4b68432f7c77390b70dbb8fe8ccee:docs/research/00-research-plan.md、6.2。記録されたSHAを独立再計算して一致。六軸と30種前後の分量目安を直接確認。",
+        "review_path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "review_sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "whole_source_independently_read": false,
+        "revision_recheck_pending": true
+      },
+      "independent_replication_added": false,
+      "third_party_originals_in_repository": false,
+      "retrieval": null,
+      "target_taxa": [],
+      "individuals": "該当なし",
+      "units_and_denominator": "編集方針、六つの比較軸、30種前後",
+      "source_category": "project_editorial_record",
+      "git_commit": "e4ae2c43b1e4b68432f7c77390b70dbb8fe8ccee",
+      "sha256": "5eb144b2c3ca147b2631b1f67a171949671dc288db6be2164db64bebf88d4832",
+      "source_id_reuse_note": "S-B00-008の既存IDは保護し、新たなB00番号を発行しない。対象リポジトリ内の計画原文だけを確認。"
+    },
+    {
+      "access_id": "A-B10-SEL-03",
+      "source_id": "S-B10-001",
+      "source_ids": [
+        "S-B10-001"
+      ],
+      "title": "B00 fixed species index, information cutoff 2026-11-20",
+      "authors": [
+        "カメレオンライブラリー調査プロジェクト"
+      ],
+      "year": 2026,
+      "doi": null,
+      "url": "https://github.com/chameleonjp-lab/chameleon_library/blob/9f92f2a04164e15e2e5f9cf560a61f847c736db0/research/batches/B00/species-index.json",
+      "publication_date": "刊行年以外は未照合",
+      "checked_at_jst": "2026-11-23",
+      "checked_at_utc_date": "2026-11-22",
+      "edition_cutoff": "2026-11-20",
+      "locations_read": [
+        "species_count, genus_counts, records T0001–T0241"
+      ],
+      "read_scope": "固定台帳と候補種名・ID・属を照合。",
+      "not_obtained_or_not_read": [
+        "各241種の原記載や全分布をこの台帳照合だけで確認したとはしない。"
+      ],
+      "question_ids": [
+        "Q20-01",
+        "Q20-02"
+      ],
+      "claim_ids": [
+        "C-B10-117"
+      ],
+      "unresolved_ids": [],
+      "full_text_acquired": true,
+      "full_work_read_to_end": true,
+      "primary_source_relevant_part_read": true,
+      "independent_review": {
+        "completed": false,
+        "reviewer": null
+      },
+      "independent_replication_added": false,
+      "third_party_originals_in_repository": false,
+      "retrieval": null,
+      "target_taxa": [],
+      "individuals": "受理種241行",
+      "units_and_denominator": "241種、12属、固定T番号",
+      "source_category": "project_fixed_taxonomy"
+    },
+    {
+      "access_id": "A-B10-SEL-04",
+      "source_id": "S-B10-003",
+      "source_ids": [
+        "S-B10-003"
+      ],
+      "title": "Rivaling the World's Smallest Reptiles: Discovery of Miniaturized and Microendemic New Species of Leaf Chameleons (Brookesia) from Northern Madagascar",
+      "authors": [
+        "Frank Glaw",
+        "Jörn Köhler",
+        "Ted M. Townsend",
+        "Miguel Vences"
+      ],
+      "year": 2012,
+      "doi": "10.1371/journal.pone.0031314",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0031314",
+      "publication_date": "2012-02-14",
+      "checked_at_jst": "2026-11-23",
+      "checked_at_utc_date": "2026-11-22",
+      "edition_cutoff": "2026-11-20",
+      "locations_read": [
+        "B. micra Natural history、Distribution"
+      ],
+      "read_scope": "PLOSの原著HTMLの当該種段落を直接再確認。",
+      "not_obtained_or_not_read": [
+        "全標本表・補足を今回再集計していない。夜の高さごとの個体数は記述から確定しない。"
+      ],
+      "question_ids": [
+        "Q20-01",
+        "Q20-03"
+      ],
+      "claim_ids": [
+        "C-B10-119"
+      ],
+      "unresolved_ids": [],
+      "full_text_acquired": true,
+      "full_work_read_to_end": false,
+      "primary_source_relevant_part_read": true,
+      "independent_review": {
+        "completed": true,
+        "reviewer": "/root",
+        "input_version": "v0.1-initial",
+        "scope": "PLOS原著HTML Natural HistoryのB.micra段落。日中地上、夜5–10cmを直接確認。全文読了ではない。",
+        "review_path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "review_sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "whole_source_independently_read": false,
+        "revision_recheck_pending": true
+      },
+      "independent_replication_added": false,
+      "third_party_originals_in_repository": false,
+      "retrieval": null,
+      "target_taxa": [
+        "T0038"
+      ],
+      "individuals": "記述の独立観察数は未確定",
+      "units_and_denominator": "夜間の小枝の高さ5–10 cm、地上の日中活動。種平均ではない。",
+      "full_text_acquired_format": "publisher HTML"
+    },
+    {
+      "access_id": "A-B10-SEL-05",
+      "source_id": "S-B10-004",
+      "source_ids": [
+        "S-B10-004"
+      ],
+      "title": "Extreme miniaturization of a new amniote vertebrate and insights into the evolution of genital size in chameleons",
+      "authors": [
+        "Frank Glaw",
+        "Jörn Köhler",
+        "Oliver Hawlitschek",
+        "Fanomezana M. Ratsoavina",
+        "Andolalao Rakotoarison",
+        "Mark D. Scherz",
+        "Miguel Vences"
+      ],
+      "year": 2021,
+      "doi": "10.1038/s41598-020-80955-1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7844282/",
+      "publication_date": "2021-01-28",
+      "checked_at_jst": "2026-11-23",
+      "checked_at_utc_date": "2026-11-22",
+      "edition_cutoff": "2026-11-20",
+      "locations_read": [
+        "p.2 Holotype/Paratype/Diagnosis（原頁画像）"
+      ],
+      "read_scope": "出版者PDFを取得しタイプ2標本と値を確認。",
+      "not_obtained_or_not_read": [
+        "全14頁と図表・補足の今回読了ではない。旧稿のTable1確認範囲は別記録として継承。"
+      ],
+      "question_ids": [
+        "Q20-01",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "claim_ids": [
+        "C-B10-120"
+      ],
+      "unresolved_ids": [
+        "U-B10-024"
+      ],
+      "full_text_acquired": true,
+      "full_work_read_to_end": false,
+      "primary_source_relevant_part_read": true,
+      "independent_review": {
+        "completed": true,
+        "reviewer": "/root",
+        "input_version": "v0.1-initial",
+        "scope": "p.2二タイプ標本、雄13.5/雌19.2mm。",
+        "review_path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "review_sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "whole_source_independently_read": false,
+        "revision_recheck_pending": true
+      },
+      "independent_replication_added": false,
+      "third_party_originals_in_repository": false,
+      "retrieval": {
+        "url": "https://www.nature.com/articles/s41598-020-80955-1.pdf",
+        "scratch_filename": "glaw2021.pdf",
+        "bytes": 4176980,
+        "sha256": "9c62b1deadf9c876d04d49a322db2fd0b553efb17db97055e62a4237e61cb46d",
+        "third_party_file_in_repository": false
+      },
+      "target_taxa": [
+        "T0040"
+      ],
+      "individuals": "雄holotype ZSM 1660/2012 1、雌paratype UADBA-R/FGZC 3752 1",
+      "units_and_denominator": "頭胴長雄13.5 mm、雌19.2 mm。各n=1。種の平均/最大ではない。"
+    },
+    {
+      "access_id": "A-B10-SEL-06",
+      "source_id": "S-B10-027",
+      "source_ids": [
+        "S-B10-027"
+      ],
+      "title": "Off like a shot: scaling of ballistic tongue projection reveals extremely high performance in small chameleons",
+      "authors": [
+        "Christopher V. Anderson"
+      ],
+      "year": 2016,
+      "doi": "10.1038/srep18625",
+      "url": "https://www.nature.com/articles/srep18625",
+      "publication_date": "2016-01-04",
+      "checked_at_jst": "2026-11-23",
+      "checked_at_utc_date": "2026-11-22",
+      "edition_cutoff": "2026-11-20",
+      "locations_read": [
+        "p.3 Table 1と表注（原頁画像）"
+      ],
+      "read_scope": "出版者PDFを取得しC. p. parsoniiの1(8)、SVL194の行と表注を確認。",
+      "not_obtained_or_not_read": [
+        "全9頁と補足・生データの今回読了ではない。実験個体の性・保存条件をこの表だけで補わない。"
+      ],
+      "question_ids": [
+        "Q20-01",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "claim_ids": [
+        "C-B10-120"
+      ],
+      "unresolved_ids": [
+        "U-B10-024"
+      ],
+      "full_text_acquired": true,
+      "full_work_read_to_end": false,
+      "primary_source_relevant_part_read": true,
+      "independent_review": {
+        "completed": true,
+        "reviewer": "/root",
+        "input_version": "v0.1-initial",
+        "scope": "p.3 Table1、C.parsonii 194mm、1個体8回。",
+        "review_path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "review_sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "whole_source_independently_read": false,
+        "revision_recheck_pending": true
+      },
+      "independent_replication_added": false,
+      "third_party_originals_in_repository": false,
+      "retrieval": {
+        "url": "https://www.nature.com/articles/srep18625.pdf",
+        "scratch_filename": "anderson2016.pdf",
+        "bytes": 9823083,
+        "sha256": "d31be953194153f645e2ac2ea60cd4fbe0b24b0bca3dc0c31a1bd8761adeed3f",
+        "third_party_file_in_repository": false
+      },
+      "target_taxa": [
+        "T0084"
+      ],
+      "individuals": "C. p. parsonii 1個体",
+      "units_and_denominator": "SVL194 mm。括弧の8は採食試行、個体数ではない。"
+    },
+    {
+      "access_id": "A-B10-SEL-07",
+      "source_id": "S-B08-006",
+      "source_ids": [
+        "S-B08-006"
+      ],
+      "title": "Multiple paternity and sperm storage in the Cape Dwarf Chameleon (Bradypodion pumilum)",
+      "authors": [
+        "Krystal A. Tolley",
+        "Lucas F. Chauke",
+        "Jennifer C. Jackson",
+        "Kevin A. Feldheim"
+      ],
+      "year": 2014,
+      "doi": "10.1080/21564574.2013.872701",
+      "url": "https://www.researchgate.net/publication/263609550_Multiple_paternity_and_sperm_storage_in_the_Cape_Dwarf_Chameleon_Bradypodion_pumilum",
+      "publication_date": "2014-03-26 online; 2014-04 issue",
+      "checked_at_jst": "2026-11-23",
+      "checked_at_utc_date": "2026-11-22",
+      "edition_cutoff": "2026-11-20",
+      "locations_read": [
+        "p.47 Abstract",
+        "p.48 Materials and methods / Multiple paternity",
+        "p.51 Sperm storage"
+      ],
+      "read_scope": "著者が公開した原著本文のHTML抽出文を読み、6母と子、別枠46雌の違いを確認。",
+      "not_obtained_or_not_read": [
+        "PDFの直接取得はSANBI/ResearchGateとも403。Table1の全セルと補足TableS1、全組織画像は今回確認していない。"
+      ],
+      "question_ids": [
+        "Q20-01",
+        "Q20-03"
+      ],
+      "claim_ids": [
+        "C-B10-121"
+      ],
+      "unresolved_ids": [],
+      "full_text_acquired": true,
+      "full_work_read_to_end": false,
+      "primary_source_relevant_part_read": true,
+      "independent_review": {
+        "completed": true,
+        "reviewer": "/root",
+        "input_version": "v0.1-initial",
+        "scope": "著者公開原著テキストp.48 Materials and methods、p.51 Sperm storage。母6個体それぞれ1腹、追加46雌は別群。PDFと補足表の全セルは未確認。",
+        "review_path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "review_sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "whole_source_independently_read": false,
+        "revision_recheck_pending": true
+      },
+      "independent_replication_added": false,
+      "third_party_originals_in_repository": false,
+      "retrieval": null,
+      "target_taxa": [
+        "T0015"
+      ],
+      "individuals": "親子解析は母6個体と各1回の子。Stellenbosch5、Somerset West1。組織標本46雌は別の群。",
+      "units_and_denominator": "子4–15/母の1回分。卵数ではない。",
+      "full_text_acquired_format": "author-uploaded article text rendered by ResearchGate; full PDF not obtained",
+      "primary_publisher_url": "https://doi.org/10.1080/21564574.2013.872701",
+      "author_metadata_note": "サイト上部の著者プロフィール連携には別のChauke名が出るため、論文本体のLucas F. Chaukeを採用。",
+      "prior_access_scope": "S-B08-006は要旨範囲。今回、必要なMethods本文を追加確認。"
+    },
+    {
+      "access_id": "A-B10-SEL-08",
+      "source_id": "S-B10-025",
+      "source_ids": [
+        "S-B10-025"
+      ],
+      "title": "Ecology of the Western Pygmy Chameleon Rhampholeon spectrum Buchholz 1874 (Sauria: Chamaeleonidae)",
+      "authors": [
+        "Chris Wild"
+      ],
+      "year": 1994,
+      "doi": null,
+      "url": "https://www.thebhs.org/publications/the-herpetological-bulletin/issue-number-49-autumn-1994/2572-hb049-08/file",
+      "publication_date": "1994 Autumn（号表示）",
+      "checked_at_jst": "2026-11-23",
+      "checked_at_utc_date": "2026-11-22",
+      "edition_cutoff": "2026-11-20",
+      "locations_read": [
+        "p.34 REPRODUCTION",
+        "pp.32–33の日中/夜間の記述（本文）"
+      ],
+      "read_scope": "学会公開PDFの本文の繁殖節を直接確認。",
+      "not_obtained_or_not_read": [
+        "全観察の個体再同定や全図を今回確認していない。2妊娠雌と1産卵雌の重複は不明。"
+      ],
+      "question_ids": [
+        "Q20-01",
+        "Q20-03"
+      ],
+      "claim_ids": [
+        "C-B10-121"
+      ],
+      "unresolved_ids": [],
+      "full_text_acquired": true,
+      "full_work_read_to_end": false,
+      "primary_source_relevant_part_read": true,
+      "independent_review": {
+        "completed": true,
+        "reviewer": "/root",
+        "input_version": "v0.1-initial",
+        "scope": "p.34 Reproduction、一飼育雌2卵。",
+        "review_path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "review_sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "whole_source_independently_read": false,
+        "revision_recheck_pending": true
+      },
+      "independent_replication_added": false,
+      "third_party_originals_in_repository": false,
+      "retrieval": {
+        "url": "https://www.thebhs.org/publications/the-herpetological-bulletin/issue-number-49-autumn-1994/2572-hb049-08/file",
+        "scratch_filename": "wild1994.pdf",
+        "bytes": 618480,
+        "sha256": "32bf9430e3fa9e3bdcb2b5d08af2d752d19c064c7abb4c0d437652951177915e",
+        "third_party_file_in_repository": false
+      },
+      "target_taxa": [
+        "T0191"
+      ],
+      "individuals": "産卵観察の飼育雌1個体。体内卵がある雌2個体との重複不明。",
+      "units_and_denominator": "産卵2卵、各14×7 mm。本文には今回2卵だけを採用。"
+    },
+    {
+      "access_id": "A-B10-SEL-09",
+      "source_id": "S-B10-021",
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "title": "Sky Islands of Mozambique harbour cryptic species of chameleons: Description of four new species of sylvan chameleons (Squamata: Chamaeleonidae: Nadzikambia Tilbury, Tolley & Branch, 2006)",
+      "authors": [
+        "Krystal A. Tolley",
+        "Werner Conradie"
+      ],
+      "year": 2026,
+      "doi": "10.3897/vz.76.e178403",
+      "url": "https://vertebrate-zoology.arphahub.com/article/178403/",
+      "publication_date": "2026-04-21（刊行XML）",
+      "checked_at_jst": "2026-11-23",
+      "checked_at_utc_date": "2026-11-22",
+      "edition_cutoff": "2026-11-20",
+      "locations_read": [
+        "p.211 Morphology",
+        "p.215 Table3",
+        "p.224 Paratypes/holotype prose",
+        "p.225 Table5",
+        "p.228 Habitat/Type series",
+        "p.231 Natural history continuation",
+        "p.232 Table6",
+        "XMLのsupplementary-material説明"
+      ],
+      "read_scope": "出版社PDFとXMLを再取得。列挙した頁の原画像と本文を照合し、過去の同PDFハッシュと比較。",
+      "not_obtained_or_not_read": [
+        "個体別測定票、博物館の登録簿、公式訂正文を未取得。補足docx本体は403。pp.230本文の全読解・全42頁読了ではない。"
+      ],
+      "question_ids": [
+        "Q02-03",
+        "Q20-01",
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "claim_ids": [
+        "C-B10-119",
+        "C-B10-126",
+        "C-B10-127",
+        "C-B10-128"
+      ],
+      "unresolved_ids": [
+        "U-B10-028",
+        "U-B10-032"
+      ],
+      "full_text_acquired": true,
+      "full_work_read_to_end": false,
+      "primary_source_relevant_part_read": true,
+      "independent_review": {
+        "completed": true,
+        "reviewer": "/root",
+        "input_version": "v0.1-initial",
+        "scope": "2016 p.171と2026 Table5、7番号/性/頭胴長を照合。全7値の相違を確認。",
+        "review_path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "review_sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "whole_source_independently_read": false,
+        "revision_recheck_pending": true
+      },
+      "independent_replication_added": false,
+      "third_party_originals_in_repository": false,
+      "retrieval": {
+        "url": "https://vertebrate-zoology.arphahub.com/article/178403/download/pdf/",
+        "scratch_filename": "nadz2026.pdf",
+        "bytes": 17115252,
+        "sha256": "c2b6ab79f4e531c6e288cee39af20593621b08d15200f75fa1829bee68edb4d9",
+        "third_party_file_in_repository": false
+      },
+      "target_taxa": [
+        "T0162",
+        "T0164"
+      ],
+      "individuals": "Methods46 vs Table3合計43。franklinae Table5は7列、goodallae Table3は5、Table6は6列。正しい対象数未確定。",
+      "units_and_denominator": "SVL/TL/ToL mm。定量形態の多変量解析は雌のみ。性・番号・月の対応を保留。",
+      "xml_retrieval": {
+        "url": "https://vertebrate-zoology.arphahub.com/article/178403/download/xml/",
+        "scratch_filename": "nadz2026.xml",
+        "bytes": 447056,
+        "sha256": "12900c406b6cb900621191d0f9a6086ce2bd4c209e8d8179b9f335d3bdf6a5cb",
+        "third_party_file_in_repository": false
+      },
+      "supplement_metadata": {
+        "doi": "10.3897/vz.76.e178403.suppl1",
+        "files": "Files S1, S2",
+        "description": "mPTP species delimitation results",
+        "download_url": "https://binary.pensoft.net/file/1601491",
+        "obtained": false,
+        "error": "HTTP403",
+        "inference": "公開メタデータは種境界解析の結果を説明する。46標本全ての生の形態測定表と断定できない。"
+      },
+      "unchanged_pdf_sha256_from_prior_audit": true
+    },
+    {
+      "access_id": "A-B10-SEL-10",
+      "source_id": "S-B10-040",
+      "source_ids": [
+        "S-B10-040"
+      ],
+      "title": "Exploration into the hidden world of Mozambique’s sky island forests: new discoveries of reptiles and amphibians",
+      "authors": [
+        "Werner Conradie",
+        "Gabriela B. Bittencourt-Silva",
+        "Hanlie M. Engelbrecht",
+        "Simon P. Loader",
+        "Michele Menegon",
+        "Cristóvão Nanvonamuquitxo",
+        "Michael Scott",
+        "Krystal A. Tolley"
+      ],
+      "year": 2016,
+      "doi": "10.3897/zse.92.9948",
+      "url": "https://zse.pensoft.net/article/9948/",
+      "publication_date": "2016-09-26",
+      "checked_at_jst": "2026-11-23",
+      "checked_at_utc_date": "2026-11-22",
+      "edition_cutoff": "2026-11-20",
+      "locations_read": [
+        "pp.163–166 書誌・調査と測定方法",
+        "p.171 Nadzikambia baylissi: Material及び7標本の性・SVL（原頁画像目視）",
+        "p.173 Namuli初記録の説明"
+      ],
+      "read_scope": "全文ファイルを取得し、以下の該当頁を読解。全頁読了ではない。",
+      "not_obtained_or_not_read": [
+        "2016年にはN. baylissiとして扱うNamuli標本。2026年の同番号群との対応確認であり、別の7個体による独立追試ではない。2016/2026の測定値差の原因・正しい値は未確定。"
+      ],
+      "question_ids": [
+        "Q02-04",
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "claim_ids": [
+        "C-B10-126",
+        "C-B10-127"
+      ],
+      "unresolved_ids": [
+        "U-B10-028"
+      ],
+      "full_text_acquired": true,
+      "full_work_read_to_end": false,
+      "primary_source_relevant_part_read": true,
+      "independent_review": {
+        "completed": true,
+        "reviewer": "/root",
+        "input_version": "v0.1-initial",
+        "scope": "2016 p.171と2026 Table5、7番号/性/頭胴長を照合。全7値の相違を確認。",
+        "review_path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "review_sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "whole_source_independently_read": false,
+        "revision_recheck_pending": true
+      },
+      "independent_replication_added": false,
+      "third_party_originals_in_repository": false,
+      "retrieval": {
+        "url": "https://zenodo.org/api/records/155320/files/ZSE_article_9948.pdf/content",
+        "scratch_filename": "conradie2016.pdf",
+        "bytes": 6266053,
+        "sha256": "859d153aa08935392164a8cbd56c863de5aec0f946d9e2b364319b9a6d0c93cf",
+        "third_party_file_in_repository": false
+      },
+      "target_taxa": [
+        "T0162"
+      ],
+      "individuals": "同じ番号の7標本、雄1・雌6。2016年の研究全体の野外調査期は2014-11-15〜12-04。",
+      "units_and_denominator": "同じ番号の7標本、雄1・雌6。2016年の研究全体の野外調査期は2014-11-15〜12-04。"
+    },
+    {
+      "access_id": "A-B10-SEL-11",
+      "source_id": "S-B10-041",
+      "source_ids": [
+        "S-B10-041"
+      ],
+      "title": "Beiträge zur Zoologie und vergleichenden Anatomie: Cham. tigris の記載",
+      "authors": [
+        "Heinrich Kuhl"
+      ],
+      "year": 1820,
+      "doi": "10.5962/bhl.title.40284",
+      "url": "https://www.biodiversitylibrary.org/bibliography/40284",
+      "publication_date": "1820（表題頁の年。日付未確定）",
+      "checked_at_jst": "2026-11-23",
+      "checked_at_utc_date": "2026-11-22",
+      "edition_cutoff": "2026-11-20",
+      "locations_read": [
+        "表題頁",
+        "pp.104–105, entry 6 Cham. tigris Cuvier. と次の独立項目7 Cham. scychellensis Péron（原頁画像目視）"
+      ],
+      "read_scope": "全文ファイルを取得し、以下の該当頁を読解。全頁読了ではない。",
+      "not_obtained_or_not_read": [
+        "書誌DOIはデジタル資料の識別子。本文はCuvierと記すが固定台帳のKuhl,1820を変更しない。現行タイプ番号への博物館照合・全訂正票・命名著者を決めた後年の検討は未取得。隣のscychellensisの産地をtigrisへ移さない。"
+      ],
+      "question_ids": [
+        "Q20-02",
+        "Q20-05"
+      ],
+      "claim_ids": [
+        "C-B10-124"
+      ],
+      "unresolved_ids": [
+        "U-B10-002"
+      ],
+      "full_text_acquired": true,
+      "full_work_read_to_end": false,
+      "primary_source_relevant_part_read": true,
+      "independent_review": {
+        "completed": true,
+        "reviewer": "/root",
+        "input_version": "v0.1-initial",
+        "scope": "1820年原刊pp.104–105、tigris項目と次項scychellensis。原産地疑問符、Paris所蔵を区別。",
+        "review_path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "review_sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "whole_source_independently_read": false,
+        "revision_recheck_pending": true
+      },
+      "independent_replication_added": false,
+      "third_party_originals_in_repository": false,
+      "retrieval": {
+        "url": "https://archive.org/download/beitrgezurzool00kuhl/beitrgezurzool00kuhl.pdf",
+        "scratch_filename": "kuhl1820.pdf",
+        "bytes": 16764371,
+        "sha256": "5752ae4386fd66942eb800c5bad18b18be42b7453fb99ae078e75c95cc9eaf61",
+        "third_party_file_in_repository": false
+      },
+      "target_taxa": [
+        "T0001"
+      ],
+      "individuals": "記載文に個体数・性・現行標本番号の明示を確認できない。",
+      "units_and_denominator": "記載文に個体数・性・現行標本番号の明示を確認できない。"
+    },
+    {
+      "access_id": "A-B10-SEL-12",
+      "source_id": "S-B10-042",
+      "source_ids": [
+        "S-B10-042"
+      ],
+      "title": "Revision of the genera and species of Chamaeleonidae, with the description of some new species",
+      "authors": [
+        "John Edward Gray"
+      ],
+      "year": 1865,
+      "doi": null,
+      "url": "https://biostor.org/reference/69316",
+      "publication_date": "1865（書誌の刊年。巻は1864。実際の発行日は未確認）",
+      "checked_at_jst": "2026-11-23",
+      "checked_at_utc_date": "2026-11-22",
+      "edition_cutoff": "2026-11-20",
+      "locations_read": [
+        "pp.465,470–471; entry 6 Chamaeleon monachus と続き（pp.470–471原頁画像目視）"
+      ],
+      "read_scope": "全文ファイルを取得し、以下の該当頁を読解。全頁読了ではない。",
+      "not_obtained_or_not_read": [
+        "Plate XXXI、原台帳、当時の採集票は未取得。2020年のタイプ産地限定は別source S-B10-043で追加確認。"
+      ],
+      "question_ids": [
+        "Q20-02",
+        "Q20-05"
+      ],
+      "claim_ids": [
+        "C-B10-125"
+      ],
+      "unresolved_ids": [
+        "U-B10-002"
+      ],
+      "full_text_acquired": true,
+      "full_work_read_to_end": false,
+      "primary_source_relevant_part_read": true,
+      "independent_review": {
+        "completed": true,
+        "reviewer": "/root",
+        "input_version": "v0.1-initial",
+        "scope": "巻1864、pp.470–471。Hab.Madagascarと受領1855を直接原図で確認。",
+        "review_path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "review_sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+        "whole_source_independently_read": false,
+        "revision_recheck_pending": true
+      },
+      "independent_replication_added": false,
+      "third_party_originals_in_repository": false,
+      "retrieval": {
+        "url": "https://archive.org/download/biostor-69316/biostor-69316.pdf",
+        "scratch_filename": "gray1865.pdf",
+        "bytes": 3570999,
+        "sha256": "b55cb1f5795fa1e05d601cb04bf8a7cd5ae9b951026c3f276521bf00fb6a0426",
+        "third_party_file_in_repository": false
+      },
+      "target_taxa": [
+        "T0108"
+      ],
+      "individuals": "Gray原文と現行番号の対応はS-B10-043の刊行目録を介して確認。原台帳・標本を本担当が直接検査したわけではない。",
+      "units_and_denominator": "Gray原文と現行番号の対応はS-B10-043の刊行目録を介して確認。原台帳・標本を本担当が直接検査したわけではない。"
+    },
+    {
+      "access_id": "A-B10-SEL-13",
+      "source_id": "S-B10-043",
+      "source_ids": [
+        "S-B10-043"
+      ],
+      "title": "Annotated catalogue of chameleon types in the collection of the Natural History Museum, UK (NHMUK) (Reptilia: Squamata: Chamaeleonidae)",
+      "authors": [
+        "Patrick D. Campbell",
+        "Wolfgang Denzer"
+      ],
+      "year": 2020,
+      "doi": "10.11646/zootaxa.4742.3.4",
+      "url": "https://www.researchgate.net/publication/339413665_Annotated_catalogue_of_chameleon_types_in_the_collection_of_the_Natural_History_Museum_UK_NHMUK_Reptilia_Squamata_Chamaeleonidae",
+      "primary_publisher_url": "https://mapress.com/zt/article/view/zootaxa.4742.3.4",
+      "publication_date": "2020-02-21",
+      "author_upload_date": "2020-02-24",
+      "checked_at_jst": "2026-11-23",
+      "checked_at_utc_date": "2026-11-22",
+      "edition_cutoff": "2026-11-20",
+      "locations_read": [
+        "p.482 Grayの巻年と刊年の区別（原頁画像確認）",
+        "p.483 Material and Methods冒頭（原頁画像確認）",
+        "p.492 Chamaeleon monachus: type, type locality, remarks（PDFの12頁目、原頁画像確認）"
+      ],
+      "read_scope": "著者公開原著のPDF全文ファイルを取得し、印刷482・483・492頁の指定箇所を本文と原頁画像で確認。全20頁の読了ではない。",
+      "not_obtained_or_not_read": [
+        "全20頁の読了と、指定以外の図・表の全面確認",
+        "Boulenger1887の原頁、GrayのPlate XXXI、当時の採集票・原台帳・標本容器",
+        "Dickinson2005の刊行日調査原文"
+      ],
+      "question_ids": [
+        "Q20-02",
+        "Q20-05"
+      ],
+      "claim_ids": [
+        "C-B10-129"
+      ],
+      "unresolved_ids": [
+        "U-B10-002"
+      ],
+      "full_text_acquired": true,
+      "full_text_acquired_format": "著者公開PDF全文ファイル。指定3頁のみ読解・原画像確認。",
+      "full_pdf_obtained": true,
+      "full_work_read_to_end": false,
+      "original_page_image_checked": true,
+      "primary_source_relevant_part_read": true,
+      "independent_review": {
+        "completed": false,
+        "reviewer": "/root",
+        "prior_html_content_check_completed": true,
+        "prior_review_path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-recheck.json",
+        "note": "科学主張のHTML確認は済んでいる。今回のPDF原画像・訂正頁・取得範囲はv0.4で再確認待ち。"
+      },
+      "independent_replication_added": false,
+      "third_party_originals_in_repository": false,
+      "retrieval": {
+        "url": "https://www.researchgate.net/profile/Patrick-Campbell-9/publication/339413665_Annotated_catalogue_of_chameleon_types_in_the_collection_of_the_Natural_History_Museum_UK_NHMUK_Reptilia_Squamata_Chamaeleonidae/links/5e53c453a6fdcc9ae843a53e/Annotated-catalogue-of-chameleon-types-in-the-collection-of-the-Natural-History-Museum-UK-NHMUK-Reptilia-Squamata-Chamaeleonidae.pdf",
+        "scratch_filename": "campbell2020.pdf",
+        "sha256": "08e2271edd5532a772f21853687045e9e76d9074a3b04c5c16450fb0e4497789",
+        "bytes": 412240,
+        "pdf_pages": 20,
+        "full_pdf_obtained": true,
+        "original_page_images_checked": [
+          {
+            "scratch_filename": "campbell2020-pdf2.png",
+            "printed_page": 482,
+            "pdf_page_number_1_based": 2,
+            "sha256": "54f0a02592264b51f07ce27fcbcad008d3efeb3ef8e37f7158953758f7208f47",
+            "visually_checked": true
+          },
+          {
+            "scratch_filename": "campbell2020-pdf3.png",
+            "printed_page": 483,
+            "pdf_page_number_1_based": 3,
+            "sha256": "d73c60d2d92d25db0e6c4e1230a791dd4252f8cb0e3ae01ae2467c6d4a69664e",
+            "visually_checked": true
+          },
+          {
+            "scratch_filename": "campbell2020-pdf12.png",
+            "printed_page": 492,
+            "pdf_page_number_1_based": 12,
+            "sha256": "e025c2312c417f3cbcd5a2479cbf5a5ac0363a6edb44bc1604b73dbc9ed91ac8",
+            "visually_checked": true
+          }
+        ],
+        "full_work_read_to_end": false,
+        "third_party_file_in_repository": false,
+        "checked_at_utc": "2026-11-22T17:17:36.701835+00:00"
+      },
+      "target_taxa": [
+        "T0108"
+      ],
+      "individuals": "雄ホロタイプ一標本 NHMUK1946.8.21.98、旧番号は掲載なし。",
+      "units_and_denominator": "一標本の目録上の対応。タイプ産地限定は採集票の新発見や独立した新個体の観察とは区別。",
+      "method_scope": "著者は原登録簿・刊行目録・標本容器と歴史ラベルを検査。本担当はこの論文の方法とmonachus項目を読む。",
+      "read_history": [
+        {
+          "version": "v0.2/v0.3",
+          "format": "著者公開原著のHTML抽出。PDFファイルの取得ではない。",
+          "locations_as_originally_recorded": [
+            "p.482 Grayの巻年と刊年の区別",
+            "p.483 Material and Methods冒頭",
+            "p.493 Chamaeleon monachus: type, type locality, remarks"
+          ],
+          "pdf_obtained": false,
+          "locator_error": "monachusをp.493と記したが、原画像で印刷492頁と確認。",
+          "independent_review_then": "rootも同じHTML抽出本文の頁区切りを継承し、画像未確認の限界があった。"
+        },
+        {
+          "version": "v0.4-locators",
+          "checked_at_utc": "2026-11-22T17:17:36.701835+00:00",
+          "format": "PDF/原頁画像",
+          "locations": [
+            "p.482 Grayの巻年と刊年の区別（原頁画像確認）",
+            "p.483 Material and Methods冒頭（原頁画像確認）",
+            "p.492 Chamaeleon monachus: type, type locality, remarks（PDFの12頁目、原頁画像確認）"
+          ],
+          "source_sha256": "08e2271edd5532a772f21853687045e9e76d9074a3b04c5c16450fb0e4497789",
+          "full_work_read_to_end": false
+        }
+      ]
+    }
+  ],
+  "auxiliary_accesses": [
+    {
+      "kind": "official museum web type list",
+      "url": "https://www.bayworld.co.za/pemherptypes",
+      "date_checked": "2026-11-23",
+      "scope": "ページ内のNadzikambiaと出典年の確認",
+      "finding": "2019年のConradie/Branch/Watsonタイプカタログを基礎とする。旧N. baylissiのタイプ番号を掲載する。",
+      "limit": "2026年追加標本を網羅する現在の登録簿ではない。2026年種が検索で見つからないことを標本不存在の証拠にしない。科学本文へ新しい分布・型指定事実は採用しない。",
+      "publication_date": "ページ更新日未確認。基礎資料2019。",
+      "cutoff_status": "締切時点のページ内容は未確定。今回の探索先としてのみ記録。"
+    },
+    {
+      "kind": "official NHMUK catalogue search",
+      "url": "https://data.nhm.ac.uk/",
+      "date_checked": "2026-11-23",
+      "scope": "公開Web検索で2025.3273/2025.3274とNadzikambiaを検索",
+      "finding": "個体別登録簿に到達していない。",
+      "limit": "検索不発は台帳・標本が存在しない証拠ではない。"
+    },
+    {
+      "kind": "repository version metadata",
+      "url": "https://zenodo.org/records/19704774",
+      "date_checked": "2026-11-23",
+      "scope": "公開日、version1、PDF/XMLと補足へのリンク",
+      "finding": "公開日2026-04-21。今回取得したPDFは以前の検証版と同じハッシュ。",
+      "limit": "全版・全訂正の網羅を保証しない。"
+    },
+    {
+      "kind": "derived taxonomic treatments",
+      "urls": [
+        "https://zenodo.org/records/19685923",
+        "https://zenodo.org/records/19685926"
+      ],
+      "scope": "2026年原論文から生成された分類項目",
+      "finding": "原論文と同じ記載に基づくため、原論文から独立した確認資料に数えない。"
+    }
+  ]
+}

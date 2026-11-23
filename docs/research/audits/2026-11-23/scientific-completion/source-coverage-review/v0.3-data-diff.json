@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "from_version": "v0.2-revised",
+  "to_version": "v0.3-revised",
+  "old_inventory_sha256": "8a9a87791557476ef056921aa1f08572b50ede2fe8d89171d68d9c8e583f2e30",
+  "new_inventory_sha256": "5f3ba36408d2e29d92738f5478a75a675e884df4b245a437d1590e55575ae47e",
+  "source_records_equal": true,
+  "publication_groups_equal": true,
+  "summary_equal": true,
+  "changed_top_level_sections": [
+    "generation_inputs"
+  ],
+  "generation_input_changes": [
+    "current-recount file/object hash reflects the separately recorded policy update",
+    "source_coverage.py SHA reflects the supplement-only inheritance filter"
+  ],
+  "historical_v01_to_v02_diff": {
+    "primary_classification_groups": 14,
+    "additional_observed_reading_level_list_groups": 9,
+    "all_changed_group_json_rows": 23,
+    "source_rows": 17,
+    "evidence_path": "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/independent-recheck.json"
+  }
+}

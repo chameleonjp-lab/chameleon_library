@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "version": "v0.2-locator-corrected-review",
+  "frozen_at_utc": "2026-11-23T02:40:31.092231+00:00",
+  "files": [
+    {
+      "path": "review.json",
+      "sha256": "46d99e8370c11946a92619087fca84bc51669b399a9d9c0e41a09334c239a59f",
+      "bytes": 10034
+    },
+    {
+      "path": "review.md",
+      "sha256": "b9f2a1450f197f4ea900b676666ed6c4566fc6634b49dc2c1814ed415c2d6f4a",
+      "bytes": 4313
+    },
+    {
+      "path": "sources.json",
+      "sha256": "8156f86dd5d089c7f99969040dd74da20993925dea6a56d05bc8049e3731749a",
+      "bytes": 4208
+    },
+    {
+      "path": "locator-correction.json",
+      "sha256": "a7a372a3673425c66c237aaffe6fb17b0105049a8b6d49008699d1be8248267f",
+      "bytes": 569
+    }
+  ],
+  "freeze_policy": "固定後は上書きしない。追補は別版。",
+  "scope": "Q28旧固定稿の独立確認。v0.1からはAnnex3の参照表番号を訂正。受入範囲・結論は不変。",
+  "human_peer_review": false
+}

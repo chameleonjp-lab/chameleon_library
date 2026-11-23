@@ -1,0 +1,469 @@
+{
+  "schema_version": 1,
+  "version": "v0.2-revised",
+  "recorded_at_utc": "2026-11-22T17:18:02.839961+00:00",
+  "initial_manifest": "research/batches/B19/followups/2026-11-23-history-human/drafts/v0.1-initial/manifest.json",
+  "initial_manifest_sha256": "e192852bd3b31ebe314d771c9b17dab27965050b70cc8eaec58e4b5d2192f37a",
+  "independent_review": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/reviews/history-human-v0.1-review.json",
+  "independent_review_sha256": "8915fb48eca1f40d18adfcd59c163db5a766b4e94e0a6ed897d98c3d4c6790b1",
+  "reviewer": "/root/mechanisms_evolution",
+  "author": "/root/history_culture",
+  "human_peer_review": false,
+  "findings_count": 5,
+  "adopted_count": 5,
+  "rejected_count": 0,
+  "findings": [
+    {
+      "finding_id": "HH-ME-R01",
+      "reviewer_severity": "high",
+      "summary": "正式台帳の名称・参照を統一し、各Bへの輸出は別途一致確認する。",
+      "adoption": "採用",
+      "implementation_status": "採用・改訂名統一済み／各Bへの輸出はroot担当の後続工程",
+      "reason": "集計が読む名称へ合わせる。既存検査を変えず、科学内容の固定・再確認後にrootが各担当Bへ同一行を輸出する。",
+      "before_after": [
+        {
+          "before": "current research-records.json",
+          "after": "current records.json",
+          "fixed_initial_unchanged": true,
+          "pending": "rootによる各Bのfollowups/2026-11-23-history-human/records.jsonへの輸出と、別担当の内容一致確認。"
+        }
+      ],
+      "independent_recheck": "固定改訂稿への別担当再確認待ち"
+    },
+    {
+      "finding_id": "HH-ME-R02",
+      "reviewer_severity": "medium",
+      "summary": "2021年5月を取引年でなく報告様式改訂の境界と明記する。",
+      "adoption": "採用",
+      "implementation_status": "採用・改訂済み",
+      "reason": "手引きnote13の境界は報告様式改訂であり、取引年による区切りと読ませない。",
+      "before_after": [
+        {
+          "paragraph_id": "HH-CH28-P011",
+          "before": "対象物と単位は組にして読む。2022年の公式手引きでは、生体をLIV、標本の数をNARとし、単位の空欄も数として扱う。2021年5月より前の記録では、数を表す表記がデータ上の空欄になった経緯も説明されている。ただし、標本数には生体以外もあるため、空欄やNARだけを選んですべてを生きたカメレオンの個体数にはできない。生体を数えるなら対象物も生体にそろえ、重量の単位を混ぜない。また、単位欄の空欄の意味がわかることと、数量欄の空欄をゼロで埋めてよいことは別である。元の欄を保ち、どの条件を合わせたかを記録する。",
+          "after": "対象物と単位は組にして読む。2022年の公式手引きでは、生体をLIV、標本の数をNARとし、単位の空欄も数として扱う。2021年5月の報告様式改訂より前には、数を表す表記や単位の無記入がデータ上の空欄になったという経緯も説明されている。これは取引年を2021年で分ける指示ではない。ただし、標本数には生体以外もあるため、空欄やNARだけを選んですべてを生きたカメレオンの個体数にはできない。生体を数えるなら対象物も生体にそろえ、重量の単位を混ぜない。また、単位欄の空欄の意味がわかることと、数量欄の空欄をゼロで埋めてよいことは別である。元の欄を保ち、どの条件を合わせたかを記録する。",
+          "before_origin": "v0.1-initial",
+          "before_sha256": "b776ba4dcb5c3c67418c5dd20923a10792ac16b42c2e335b019095cdf49f487d",
+          "after_sha256": "44026deabb79db10d8cc1b21739622390ee5aa94e60cc16db6d92a953b4f487d"
+        },
+        {
+          "claim_id": "C-B16-036",
+          "before": "2022年第9版Annex2はNARを標本数とし、単位空欄も数と扱う。note13は2021年5月より前のno.／空欄がデータ上空欄となったため、分析で空欄とNARを両方考慮するよう説明する。",
+          "after": "2022年第9版Annex2はNARを標本数とし、単位空欄も数と扱う。note13は2021年5月の報告様式改訂より前のno.／空欄がデータ上空欄となったため、分析で空欄とNARを両方考慮するよう説明する。"
+        }
+      ],
+      "independent_recheck": "固定改訂稿への別担当再確認待ち"
+    },
+    {
+      "finding_id": "HH-ME-R03",
+      "reviewer_severity": "high",
+      "summary": "親の交配が管理環境内で行われることと、繁殖群取得・補充の野生での種の存続への非有害性を原文の範囲で記す。",
+      "adoption": "採用",
+      "implementation_status": "採用・改訂済み",
+      "reason": "決議¶2(b)(i)の管理環境内の交配と、¶2(b)(ii)(A)–(B)の取得・補充の条件を残す。取引個体の世代だけで判断しない。",
+      "before_after": [
+        {
+          "paragraph_id": "HH-CH28-P022",
+          "before": "繁殖由来のCとFは、世代数だけでは分けられない。締切前の決議10.16の第19回締約国会議改訂版は、管理された環境で生まれたことに加え、親の交配、繁殖群の適法な取得、野生個体群へ害を与えないこと、繁殖群を維持する方法などを条件にする。二代目以降を生産した実績、または安定して生産できることが示された管理も求めるが、これは取引される一匹が必ず二代目だという条件ではない。公式手引きのFには、こうした定義を満たさない飼育下生まれの一代目以降が含まれる。今回は決議の2頁の本文を確認したが、個別の施設や動物の履歴を監査したわけではない。",
+          "after": "繁殖由来のCとFは、世代数だけでは分けられない。締切前の決議10.16の第19回締約国会議改訂版は、管理された環境で生まれ、親の交配もそこで行われることに加え、繁殖群を適法に、種の野生での存続を損なわない形で得ることや、繁殖群を維持する方法などを条件にする。野生からの補充も、適法で野生の種の存続を損なわず、認められた例外に限られる。二代目以降を生産した実績、または安定して生産できることが示された管理も求めるが、これは取引される一匹が必ず二代目だという条件ではない。公式手引きのFには、こうした定義を満たさない飼育下生まれの一代目以降が含まれる。記号を読むだけで、個別の施設や動物がこれらの条件を満たすと確かめられるわけではない。",
+          "before_origin": "v0.1-initial",
+          "before_sha256": "b94189f42b80fd1326ef9ba8909f3a72eaf318b6ffada1bedf293dea9240d41e",
+          "after_sha256": "1999de70fc62b2d3d28c5e4d0a7bfb14f41df441960e3b4541eaaaaa28ea2563"
+        },
+        {
+          "claim_id": "C-B16-038",
+          "before": "決議10.16 Rev.CoP19 ¶2は管理された環境での生産、親の交配等、繁殖群の適法取得・野生への非有害性・維持方法・F2生産実績又は実証された能力を条件とする。Cを個体のF2、Fを個体のF1だけに置き換えられない。",
+          "after": "決議10.16 Rev.CoP19 ¶2は管理された環境での生産と親の交配等、繁殖群の適法取得・種の野生での存続を損なわない取得・維持方法・F2生産実績又は実証された能力を条件とする。野生からの追加には適法性、野生での種の存続への非有害性と認められた例外目的の条件がある。Cを個体のF2、Fを個体のF1だけに置き換えられない。"
+        }
+      ],
+      "independent_recheck": "固定改訂稿への別担当再確認待ち"
+    },
+    {
+      "finding_id": "HH-ME-R04",
+      "reviewer_severity": "low",
+      "summary": "実在する見出しExperimental design／Immunohistochemistry／Immunohistochemical methodsへ修正する。",
+      "adoption": "採用",
+      "implementation_status": "採用・改訂済み",
+      "reason": "原著XMLで存在する見出しへ合わせた。本文の測定内容や結論は変えない。",
+      "before_after": [
+        {
+          "access_id": "SA-HH-006",
+          "before": "Materials and methods: Animals and husbandry、Histology and immunohistochemistry、Results、DiscussionのHoby2010参照。",
+          "after": "Materials and methods: Experimental design、Immunohistochemistry、Immunohistochemical methods。Results、DiscussionのHoby2010参照。"
+        }
+      ],
+      "independent_recheck": "固定改訂稿への別担当再確認待ち"
+    },
+    {
+      "finding_id": "HH-ME-R05",
+      "reviewer_severity": "medium",
+      "summary": "正式質問に求められない網羅的調査未完だけで本文十分性を限定としない。実際の本文不足と原資料確認の不足を分け再判定。",
+      "adoption": "採用",
+      "implementation_status": "採用・本文を再点検して再判定",
+      "reason": "本文の説明不足と原資料再読・独立受入の不足を分離した。Q23-02では実在しない表への参照と採録地・集団名の欠落を発見したため、二段落を修正してから十分と判定した。",
+      "before_after": [
+        {
+          "paragraph_id": "HH-CH23-P009",
+          "before": "Renelの1910年第2部には、同じ仏語題「Le Sanglier et le Caméléon」の129話と148話がある。148話の見出しは、129話の異話であると明記する。次の表は、確認した刊本の違いをまとめたものだ。",
+          "after": "ルネルの1910年第2部には、同じフランス語題「Le Sanglier et le Caméléon」の129話と148話がある。見出しによると、129話はMerinaの寓話で、Tananarive地方のTananariveで採録された。148話はBetsimisarakaの寓話で、Tamatave地方のSoanieranaで採録されたとされ、129話の異話であるとも明記される。同じ題でも、採録地と資料上の集団名が異なる二つの話として読み進める必要がある。",
+          "before_origin": "R2-CH23-P009",
+          "before_sha256": "43573419cccea043206bdde364695dc75222b77d879866bc2f5fccb07663b854",
+          "after_sha256": "ea0a4fb8849c9b53d8caec82d5c15627950c6b68252340900c8b4cf178ba8302"
+        },
+        {
+          "paragraph_id": "HH-CH23-P010",
+          "before": "表の地域・集団名は、1910年の刊本が付けた記載である。各地域の全住民がこの筋を共有した、現在も同じように信じている、という意味ではない。sanglierを現代の特定種へ結び付ける同定もしていない。129話の殺害までの展開を148話へ足したり、尾につかまる場面を129話へ移したりすると、実際にはない合成した話になる。",
+          "after": "ここに挙げた地域・集団名は、1910年の刊本が付けた記載である。各地域の全住民がこの筋を共有した、現在も同じように信じている、という意味ではない。sanglierを現代の特定種へ結び付ける同定もしていない。129話の殺害までの展開を148話へ足したり、尾につかまる場面を129話へ移したりすると、実際にはない合成した話になる。",
+          "before_origin": "R2-CH23-P010",
+          "before_sha256": "a34d2deac474a02fe6b73ccf06416f33eb18e69a8a3cbcbe72f600fa59a44529",
+          "after_sha256": "df6b6a434ce66a7eb4768575b3fcae463d5326e27a90e756d284d2d6a271a008"
+        }
+      ],
+      "independent_recheck": "固定改訂稿への別担当再確認待ち"
+    }
+  ],
+  "question_reassessment": [
+    {
+      "question_id": "Q22-05",
+      "formal_question": "実物に基づく図、先行図の写し、象徴的な図を、どの証拠から区別できるか。",
+      "before": {
+        "status": "限定",
+        "reason": "形が写実的でも生体を写した証明にはならず、同じ構図も同じ版木の証明ではないと、図と文の関係を説明する。実物由来・写し・象徴を分ける方法は示すが、判定できた作品数は少ない。",
+        "evaluated_actual_manuscript": true,
+        "mapping_alone_treated_as_answer": false
+      },
+      "after": {
+        "status": "十分",
+        "reason": "詩と見出し、周囲の観察文、図の配置を説明する文、制作目録を具体的な証拠として挙げ、写実的な姿や構図の一致だけで実物由来・同じ版木・写しを確定しない方法を説明する。役割が重なる例と判定できない範囲も示し、どの証拠から区別するかという正式質問に答えている。",
+        "evaluated_actual_manuscript": true,
+        "mapping_alone_treated_as_answer": false
+      },
+      "blockers_before": [
+        "画家・彫師の仕事を示す原記録、先行図との全図像照合が不足。"
+      ],
+      "blockers_after": [
+        "画家・彫師の仕事を示す原記録、先行図との全図像照合が不足。"
+      ],
+      "paragraph_ids": [
+        "CH22-P006",
+        "CH22-P011",
+        "CH22-P020",
+        "CH22-P021",
+        "CH22-P022",
+        "CH22-P023",
+        "CH22-P024"
+      ],
+      "scientific_acceptance_changed": false
+    },
+    {
+      "question_id": "Q23-02",
+      "formal_question": "マダガスカルの同題・類似の物語では、採録地、資料上の集団名、動物の役割、結末がどう違うか。",
+      "before": {
+        "status": "限定",
+        "reason": "Renel129・148話は刊本の地域・集団名、背と尾、先着の言い方と同着、殺害と承認の結末を比較できる。本文と比較表が答えるが、マダガスカル全体の同題・類話を調べ切ってはいない。",
+        "evaluated_actual_manuscript": true,
+        "mapping_alone_treated_as_answer": false
+      },
+      "after": {
+        "status": "十分",
+        "reason": "Renel129・148話について、採録地Tananarive／Soanierana、刊本上のMerina／Betsimisaraka、背に乗る筋と尾につかまる筋、殺害と相手の承認という結末を本文で比較する。初稿点検で見落とした存在しない表への参照を除き、採録地・集団名を二つの改訂段落へ明記した。地域全体の思想や他の全類話を代表するとはしない。",
+        "evaluated_actual_manuscript": true,
+        "mapping_alone_treated_as_answer": false
+      },
+      "blockers_before": [
+        "2話以外の類話、個別の話者・採録者・年月・原語が不足。"
+      ],
+      "blockers_after": [
+        "二話比較を満たす改訂本文の独立再確認は未完。話者・個別の採録者・年月・原語が未取得のため、実際の語り手や地域全体の思想への解釈は保留する。"
+      ],
+      "paragraph_ids": [
+        "HH-CH23-P009",
+        "HH-CH23-P010",
+        "R2-CH23-P011",
+        "R2-CH23-P012",
+        "R2-CH23-P013",
+        "R2-CH23-P014",
+        "HH-CH23-P015",
+        "R2-CH23-P016"
+      ],
+      "scientific_acceptance_changed": false
+    },
+    {
+      "question_id": "Q25-03",
+      "formal_question": "解剖、顕微鏡、高速撮影、遺伝解析などで、どの問いが新しく検証できるようになったか。",
+      "before": {
+        "status": "限定",
+        "reason": "解剖から高速撮影・顕微鏡・遺伝解析へ、検証できる問いの違いを原著の対象と数値を伴って説明する。技法の全史や全分野の代表性までは満たさない。",
+        "evaluated_actual_manuscript": true,
+        "mapping_alone_treated_as_answer": false
+      },
+      "after": {
+        "status": "十分",
+        "reason": "解剖と高速・X線撮影は構造と発射運動、電子顕微鏡と操作は結晶配置と反射、内部画像と比較は化石の再同定、歴史的標本の遺伝情報は名前と集団の対応を検証する、と具体例で説明する。どの問いが新たに検証できたかを覆い、技法の全史や全事例の再解析を本文十分性の追加条件にしない。",
+        "evaluated_actual_manuscript": true,
+        "mapping_alone_treated_as_answer": false
+      },
+      "blockers_before": [
+        "各方法の初期史、全原著・補足の今回再読、遺伝解析のデータ・再同定の対応が残る。"
+      ],
+      "blockers_after": [
+        "各方法の初期史、全原著・補足の今回再読、遺伝解析のデータ・再同定の対応が残る。"
+      ],
+      "paragraph_ids": [
+        "P-CH25-012",
+        "P-CH25-013",
+        "P-CH25-014",
+        "P-CH25-015",
+        "P-CH25-016",
+        "P-CH25-017",
+        "P-CH25-018",
+        "P-CH25-024",
+        "P-CH25-025"
+      ],
+      "scientific_acceptance_changed": false
+    },
+    {
+      "question_id": "Q26-02",
+      "formal_question": "時間帯、季節、場所、調査者、機器による発見・測定の偏りをどう記録するか。",
+      "before": {
+        "status": "限定",
+        "reason": "昼夜・速度・時間・場所・観察者・機器・分母の違いを具体的数値と仮定で説明する。一般的な記録法は十分に近いが、原著の努力量不一致が残る。",
+        "evaluated_actual_manuscript": true,
+        "mapping_alone_treated_as_answer": false
+      },
+      "after": {
+        "status": "限定",
+        "reason": "昼夜・季節・速度・時間・場所・観察者・分母を残す方法は具体例で説明する。ただし機器については測定対象を分ける説明が中心で、型式・校正・設置位置など測定の偏りを再検討するための記録欄は薄い。",
+        "evaluated_actual_manuscript": true,
+        "mapping_alone_treated_as_answer": false
+      },
+      "blockers_before": [
+        "Metcalfの調査本数と日数、時間当たり効率の標準化、観察者・機器誤差の直接定量が残る。"
+      ],
+      "blockers_after": [
+        "本文では機器の型式・校正・設置位置等の記録説明が不足。原資料では別にMetcalfの調査本数と日数、努力量が未整合。"
+      ],
+      "paragraph_ids": [
+        "P26-03",
+        "P26-04",
+        "P26-05",
+        "P26-06",
+        "P26-07",
+        "P26-08",
+        "P26-09",
+        "P26-10",
+        "P26-11",
+        "P26-12",
+        "P26-13",
+        "P26-14",
+        "P26-15",
+        "P26-16",
+        "HH-CH26-P024"
+      ],
+      "scientific_acceptance_changed": false
+    },
+    {
+      "question_id": "Q26-05",
+      "formal_question": "市民の観察記録、博物館資料、公開データを使うとき、同定、権利、希少種の地点をどう扱うか。",
+      "before": {
+        "status": "限定",
+        "reason": "同定の未確定、記録の権利と出典、地点の精度と公開加工を具体的に区別する。各投稿サイトや館の権利・利用条件を個別に確認した範囲は限られる。",
+        "evaluated_actual_manuscript": true,
+        "mapping_alone_treated_as_answer": false
+      },
+      "after": {
+        "status": "十分",
+        "reason": "未確定同定と元の名称を保持し、判断者・日付・根拠を残す方法、資料ごとに権利者・使用条件・出典を確認する方法、元の位置を保持して公開位置を粗くし理由と精度を記す方法を説明する。個別サイトの全規約調査ではなく、利用時に三つの論点をどう扱うかという質問への回答がある。",
+        "evaluated_actual_manuscript": true,
+        "mapping_alone_treated_as_answer": false
+      },
+      "blockers_before": [
+        "各館・投稿先の締切以前の規約と適用記録、希少種ごとの公開条件が不足。"
+      ],
+      "blockers_after": [
+        "各館・投稿先の締切以前の規約と適用記録、希少種ごとの公開条件が不足。"
+      ],
+      "paragraph_ids": [
+        "P26-15",
+        "P26-16",
+        "P26-21",
+        "P26-22",
+        "P26-23",
+        "HH-CH26-P024"
+      ],
+      "scientific_acceptance_changed": false
+    },
+    {
+      "question_id": "Q27-03",
+      "formal_question": "健康や負担の評価は何を観察・測定し、体色だけでは判断できない点は何か。",
+      "before": {
+        "status": "限定",
+        "reason": "骨・血液・組織・行動・病理を分け、色だけでは判断できない理由を示す。2014年の染色を吸収量としない修正を追加したが、指標の臨床閾値や種間適用は未確認。",
+        "evaluated_actual_manuscript": true,
+        "mapping_alone_treated_as_answer": false
+      },
+      "after": {
+        "status": "十分",
+        "reason": "骨・血液・組織・行動・病理という測定対象、日常の食事・移動・体重等の記録を区別し、観察者への反応で変わる色を病名や臓器の健康に直結しない理由を説明する。染色は吸収量ではないという限定もある。診断の閾値を作る問いではなく、何を測り色で何が判断できないかへの回答がある。",
+        "evaluated_actual_manuscript": true,
+        "mapping_alone_treated_as_answer": false
+      },
+      "blockers_before": [
+        "色と生理負担を結ぶ妥当性確認、爪等の指標の閾値、個別症状への外挿が不足。"
+      ],
+      "blockers_after": [
+        "色と生理負担を結ぶ妥当性確認、爪等の指標の閾値、個別症状への外挿が不足。"
+      ],
+      "paragraph_ids": [
+        "HH-CH27-P013",
+        "CH27-P018",
+        "CH27-P019",
+        "CH27-P020",
+        "CH27-P021",
+        "CH27-P022"
+      ],
+      "scientific_acceptance_changed": false
+    },
+    {
+      "question_id": "Q27-04",
+      "formal_question": "繁殖・寿命・行動の飼育記録を野生の暮らしへ広げると、どのような誤りが起こるか。",
+      "before": {
+        "status": "限定",
+        "reason": "寿命の平均・上位値・打ち切り、繁殖記録と野生の暮らしの違いを具体例で説明する。長期生存・繁殖の種別比較と飼育・野生の同じ尺度による照合は未完。",
+        "evaluated_actual_manuscript": true,
+        "mapping_alone_treated_as_answer": false
+      },
+      "after": {
+        "status": "限定",
+        "reason": "寿命の平均・上位値・打ち切り、繁殖成功と長期健康の違い、餌・捕食等を同時に変えた飼育の比較を説明する。ただし飼育下で見た行動を野生へ広げる際の誤りは、この質問の対応段落では具体例が薄い。",
+        "evaluated_actual_manuscript": true,
+        "mapping_alone_treated_as_answer": false
+      },
+      "blockers_before": [
+        "F.labordiの打ち切り理由と全死因解析、2026寿命論文の除外と上位値、同個体重複が残る。"
+      ],
+      "blockers_after": [
+        "本文では飼育と野生の行動記録を対比する説明が薄い。原資料では別にF.labordiの全死因解析、2026寿命論文の除外と上位値、同個体重複が残る。"
+      ],
+      "paragraph_ids": [
+        "CH27-P023",
+        "CH27-P024",
+        "CH27-P025",
+        "CH27-P026",
+        "CH27-P027"
+      ],
+      "scientific_acceptance_changed": false
+    },
+    {
+      "question_id": "Q27-05",
+      "formal_question": "よくある飼育説明の根拠、適用種、研究不足、専門的な判断が必要な範囲をどう伝えるか。",
+      "before": {
+        "status": "限定",
+        "reason": "研究の対象種・期間・測定量、一般説明間の違い、健康判断の限界を説明する。引用している全ての飼育説明の原引用と適用条件を点検し切っていない。",
+        "evaluated_actual_manuscript": true,
+        "mapping_alone_treated_as_answer": false
+      },
+      "after": {
+        "status": "十分",
+        "reason": "飼育説明に対象種・成長段階・期間・測定した結果を添え、成功の意味を分け、未確認の条件を不明とし、診断や治療は専門的判断を要する範囲として伝える方法を具体例で説明する。同じ研究の組織論文を独立追試へ数えない注意もある。全飼育説の原引用点検は別の原資料確認軸で保留する。",
+        "evaluated_actual_manuscript": true,
+        "mapping_alone_treated_as_answer": false
+      },
+      "blockers_before": [
+        "水・光・空間等の一般説の原引用、全成長段階・種への適用、研究間の矛盾が残る。"
+      ],
+      "blockers_after": [
+        "水・光・空間等の一般説の原引用、全成長段階・種への適用、研究間の矛盾が残る。"
+      ],
+      "paragraph_ids": [
+        "CH27-P006",
+        "CH27-P009",
+        "HH-CH27-P013",
+        "CH27-P017",
+        "CH27-P027",
+        "CH27-P028"
+      ],
+      "scientific_acceptance_changed": false
+    },
+    {
+      "question_id": "Q28-04",
+      "formal_question": "野生由来と飼育繁殖由来、合法な取引と違法取引について、どの証拠が何を示せるか。",
+      "before": {
+        "status": "限定",
+        "reason": "C/Fを単純な世代数にしないこと、報告記号と現物履歴・合法性の違い、取引データと摘発資料の違いを説明する。個票・違法取引の捕捉範囲を検証する事例は限られる。",
+        "evaluated_actual_manuscript": true,
+        "mapping_alone_treated_as_answer": false
+      },
+      "after": {
+        "status": "十分",
+        "reason": "W/R/C/F/D/Iの報告区分と、繁殖群・個体の履歴や許可を確認する資料、別の違法取引年次報告を分け、各資料から言えることと総量・健康・保全効果へ広げられないことを説明する。個票監査の完了を主張せず、どの証拠が何を示すかという正式質問へ回答している。",
+        "evaluated_actual_manuscript": true,
+        "mapping_alone_treated_as_answer": false
+      },
+      "blockers_before": [
+        "個別の繁殖履歴・許可・摘発資料、誤申告や違法取引の総量を測る原資料が不足。"
+      ],
+      "blockers_after": [
+        "個別の繁殖履歴・許可・摘発資料、誤申告や違法取引の総量を測る原資料が不足。"
+      ],
+      "paragraph_ids": [
+        "R2-CH28-P021",
+        "HH-CH28-P022",
+        "R2-CH28-P023",
+        "R2-CH28-P024",
+        "R2-CH28-P025",
+        "R2-CH28-P026"
+      ],
+      "scientific_acceptance_changed": false
+    }
+  ],
+  "additional_author_checks": [
+    {
+      "id": "HH-SELF-01",
+      "scope": "SA-HH-011／L-B15-065",
+      "change": "初稿固定後にHoby2010原著公開テキストのMethods・ResultsとTable4の見出し・群別数を部分再読。No群10/10、UV群6/10の予定前終了を確認。2014標本との個体対応は未解決。",
+      "independent_review": false
+    },
+    {
+      "id": "HH-SELF-02",
+      "scope": "SA-HH-004／HH-CH23-P009・010",
+      "change": "Renel pp.229・296の見出し画像を新たに確認。既存C-B12-008・011を再使用し、新しい独立資料や新主張を加算しない。",
+      "independent_review": false
+    },
+    {
+      "id": "HH-SELF-03",
+      "scope": "C-B12-027 updates_existing_claims",
+      "before": [
+        "C-B12-011",
+        "C-B12-013"
+      ],
+      "after": [
+        "C-B12-010",
+        "C-B12-013"
+      ],
+      "change": "結末比較の更新先を、採録地のC-B12-011から結末のC-B12-010へ訂正。主張本文は変更しない。",
+      "independent_review": false
+    },
+    {
+      "id": "HH-SELF-04",
+      "scope": "timeline-updates.json",
+      "change": "rootの依頼に基づき、1553年Paris刊本の既存候補1行を更新し、1555年Anvers刊本の候補1行を追加。刊年と実観察年不明を分け、1555年を追記初出としない。独立再確認の対象に加える。",
+      "independent_review": false
+    }
+  ],
+  "result": {
+    "replacement_paragraphs": 14,
+    "questions": 45,
+    "answer_sufficiency": {
+      "限定": 32,
+      "十分": 11,
+      "不足": 2
+    },
+    "scientifically_accepted": 0,
+    "candidate_question_ids": [
+      "Q28-02"
+    ],
+    "all_primary_sources_reread": false,
+    "independent_recheck_completed": false
+  }
+}
