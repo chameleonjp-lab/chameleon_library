@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "chameleonjp-lab/chameleon_library",
-  "updated_at": "2026-11-23T22:37:03+09:00",
-  "observed_main": "058b0a13fdf988e1eb883ae25b417b2adbf45293",
+  "updated_at": "2026-11-24T03:01:03+09:00",
+  "observed_main": "c6c42b4927e0f209596eed12940701341a772387",
   "edition_cutoff": "2026-11-20",
   "classification": {
     "species": 241,
@@ -20,8 +20,8 @@
   "manuscript": {
     "chapters_planned": 30,
     "target_characters": 210000,
-    "body_characters": 208492,
-    "paragraphs": 993,
+    "body_characters": 208995,
+    "paragraphs": 994,
     "chapters_written": 30,
     "partially_written_chapters": [
       "CH01",
@@ -59,13 +59,14 @@
     "chapters_accepted": 0,
     "complete_chapters_written": 0,
     "remaining_to_180000": 0,
-    "remaining_to_210000": 1508,
-    "remaining_to_240000": 31508,
+    "remaining_to_210000": 1005,
+    "remaining_to_240000": 31005,
     "state": "全30章が部分稿。質問の個別受入と章全体の受入を分ける。",
     "original_sources_fully_verified": false,
     "whole_book_rechecked": false,
     "chapter_register": "docs/research/chapter-register.json",
-    "prior_integrated_manuscript_scope": "PR #44時点の通読版。PR #45以降の最新本文は現行の章一覧を参照。"
+    "scientifically_accepted_questions": 2,
+    "whole_chapters_accepted": 0
   },
   "batches": [
     {
@@ -161,9 +162,9 @@
       ],
       "next_action": "nasutum群とdilepis群の旧名・標本・採集地・配列を固定T番号へ対応し、各質問の分類上の例外を原図で再確認する。",
       "proposal": {
-        "branch": "research/scientific-continuation-20261123",
-        "pr_number": 45,
+        "branch": "research/post47-primary-sources-20261124",
         "base": "main",
+        "pr_number": 48,
         "merged": false,
         "record_additions": {
           "sources": 0,
@@ -178,7 +179,7 @@
           "U": "U-B00-020"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "question_assessment": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json",
         "research_complete": false
       },
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
@@ -263,7 +264,7 @@
       "record_counts": {
         "sources": 84,
         "claims": 165,
-        "searches": 7,
+        "searches": 9,
         "unresolved": 47,
         "figures": 18
       },
@@ -317,31 +318,31 @@
       ],
       "next_action": "Tolley2013とFlorio2016の実際のBEAST入力XMLを著者配布先・データ保管庫で探す。Florio S4の16.4 Maと本文18 Maの関係、18と8の設定対応、原化石の標本番号と原記載を確定する。",
       "proposal": {
-        "branch": "research/scientific-continuation-20261123",
-        "pr_number": 45,
+        "branch": "research/post47-primary-sources-20261124",
         "base": "main",
+        "pr_number": 48,
         "merged": false,
         "record_additions": {
-          "sources": 5,
-          "claims": 4,
-          "unresolved": 0,
-          "searches": 2
+          "sources": 0,
+          "claims": 1,
+          "searches": 1,
+          "unresolved": 0
         },
         "next_ids_after_proposal": {
           "S": "S-B01-085",
-          "C": "C-B01-167",
-          "L": "L-B01-110",
+          "C": "C-B01-168",
+          "L": "L-B01-113",
           "U": "U-B01-048"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "question_assessment": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json",
         "research_complete": false
       },
       "counts_note": "資料76/主張152/未解決47は復旧原物で照合。検索102は元申告値で、公開保管外台帳の個別再集計は未実施。",
       "next_ids": {
-        "S": "S-B01-080",
-        "C": "C-B01-163",
-        "L": "L-B01-108",
+        "S": "S-B01-085",
+        "C": "C-B01-167",
+        "L": "L-B01-112",
         "U": "U-B01-048",
         "M": "M-B01-001",
         "H": "H-B01-001"
@@ -366,10 +367,10 @@
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "record_counts_recountable": {
-        "sources": 79,
-        "claims": 161,
+        "sources": 84,
+        "claims": 165,
         "unresolved": 47,
-        "searches": 5
+        "searches": 9
       },
       "search_count_status": "102件は公開保管外の申告値。実ファイル再計数不可。",
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
@@ -388,8 +389,8 @@
       },
       "record_counts": {
         "sources": 74,
-        "claims": 142,
-        "searches": 108,
+        "claims": 144,
+        "searches": 109,
         "unresolved": 52,
         "figures": 19
       },
@@ -484,24 +485,24 @@
       ],
       "next_action": "歯の補足Table S1、2016年Methodsの対象種、体幹の19/9対20/8の解析入力を取得し、第6章の限定範囲から書く。",
       "proposal": {
-        "branch": "research/scientific-continuation-20261123",
-        "pr_number": 45,
+        "branch": "research/post47-primary-sources-20261124",
         "base": "main",
+        "pr_number": 48,
         "merged": false,
         "record_additions": {
-          "sources": 1,
+          "sources": 0,
           "claims": 2,
           "searches": 1,
           "unresolved": 0
         },
         "next_ids_after_proposal": {
           "S": "S-B02-075",
-          "C": "C-B02-143",
-          "L": "L-B02-109",
+          "C": "C-B02-147",
+          "L": "L-B02-111",
           "U": "U-B02-053"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "question_assessment": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json",
         "research_complete": false
       },
       "counts_note": "観測mainの有効な基礎台帳と追補を再計数。固定初稿・レビュー複製は数えない。資料件数は独立研究数でない。",
@@ -542,9 +543,9 @@
         "scope": "元のPR提出時の成果内容。現在のmain集計は同じbatch行のrecord_counts/main_question_status_countsで確認。"
       },
       "next_ids": {
-        "S": "S-B02-074",
-        "C": "C-B02-141",
-        "L": "L-B02-108",
+        "S": "S-B02-075",
+        "C": "C-B02-145",
+        "L": "L-B02-110",
         "U": "U-B02-053",
         "M": "M-B02-027",
         "H": "H-B02-001"
@@ -562,9 +563,9 @@
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "record_counts_recountable": {
-        "sources": 73,
-        "claims": 140,
-        "searches": 107,
+        "sources": 74,
+        "claims": 144,
+        "searches": 109,
         "unresolved": 52
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
@@ -676,9 +677,9 @@
       ],
       "next_action": "全属・雌雄齢の色細胞、色変化の神経分子過程、自然光での蛍光受信を分け、Barends本文・補足と撮影条件を照合する。",
       "proposal": {
-        "branch": "research/scientific-continuation-20261123",
-        "pr_number": 45,
+        "branch": "research/post47-primary-sources-20261124",
         "base": "main",
+        "pr_number": 48,
         "merged": false,
         "record_additions": {
           "sources": 0,
@@ -693,7 +694,7 @@
           "U": "U-B03-020"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "question_assessment": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json",
         "research_complete": false
       },
       "last_merged_submission": {
@@ -866,9 +867,9 @@
       ],
       "next_action": "Bowmakerの4種表・標本数、Harkness/Ottの直接測定、Ketter Katzの選別と反復単位を原著全文と補足で確かめる。",
       "proposal": {
-        "branch": "research/scientific-continuation-20261123",
-        "pr_number": 45,
+        "branch": "research/post47-primary-sources-20261124",
         "base": "main",
+        "pr_number": 48,
         "merged": false,
         "record_additions": {
           "sources": 0,
@@ -883,7 +884,7 @@
           "U": "U-B04-015"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "question_assessment": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json",
         "research_complete": false
       },
       "source_access_counts": {
@@ -971,7 +972,7 @@
       "record_counts": {
         "sources": 20,
         "claims": 67,
-        "searches": 49,
+        "searches": 50,
         "unresolved": 17,
         "figures": 4
       },
@@ -1046,24 +1047,24 @@
       ],
       "next_action": "2010年15°Cの本文と表、2000年の56反復、2025年と2004年モデルの入力・蓄積部位を照合し、再利用データを追試に数えない。",
       "proposal": {
-        "branch": "research/scientific-continuation-20261123",
-        "pr_number": 45,
+        "branch": "research/post47-primary-sources-20261124",
         "base": "main",
+        "pr_number": 48,
         "merged": false,
         "record_additions": {
-          "sources": 1,
+          "sources": 0,
           "claims": 2,
           "searches": 1,
           "unresolved": 0
         },
         "next_ids_after_proposal": {
           "S": "S-B05-023",
-          "C": "C-B05-076",
-          "L": "L-B05-060",
+          "C": "C-B05-078",
+          "L": "L-B05-062",
           "U": "U-B05-023"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "question_assessment": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json",
         "research_complete": false
       },
       "source_access_counts": {
@@ -1105,9 +1106,9 @@
         "scope": "元のPR提出時の成果内容。現在のmain集計は同じbatch行のrecord_counts/main_question_status_countsで確認。"
       },
       "next_ids": {
-        "S": "S-B05-022",
-        "C": "C-B05-074",
-        "L": "L-B05-059",
+        "S": "S-B05-023",
+        "C": "C-B05-076",
+        "L": "L-B05-061",
         "U": "U-B05-023",
         "M": "M-B05-001",
         "H": "H-B05-001"
@@ -1126,9 +1127,9 @@
       "independent_study_count": null,
       "independent_study_count_note": "同一DOI・補足・同じデータの再解析を横断する照合が未完のため、資料件数から推計しない。",
       "record_counts_recountable": {
-        "sources": 19,
-        "claims": 65,
-        "searches": 48,
+        "sources": 20,
+        "claims": 67,
+        "searches": 50,
         "unresolved": 17
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
@@ -1212,9 +1213,9 @@
       ],
       "next_action": "高地調査2025の行別原データ・除外した調査線・季節別努力量・密度の信頼区間を取得する。昼夜の枝利用は利用可能な枝を含む対照と比較する。",
       "proposal": {
-        "branch": "research/scientific-continuation-20261123",
-        "pr_number": 45,
+        "branch": "research/post47-primary-sources-20261124",
         "base": "main",
+        "pr_number": 48,
         "merged": false,
         "record_additions": {
           "sources": 0,
@@ -1229,7 +1230,7 @@
           "U": "U-B06-014"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "question_assessment": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json",
         "research_complete": false
       },
       "last_merged_submission": {
@@ -1306,7 +1307,7 @@
       "record_counts": {
         "sources": 20,
         "claims": 41,
-        "searches": 45,
+        "searches": 46,
         "unresolved": 18,
         "figures": 4
       },
@@ -1410,30 +1411,30 @@
       ],
       "next_action": "Eckhardt2019の原集計・訂正情報から847と883、6月8試料と57.1％の分母を確認する。反復回数・個体数・記録数を混同しない。",
       "proposal": {
-        "branch": "research/scientific-continuation-20261123",
-        "pr_number": 45,
+        "branch": "research/post47-primary-sources-20261124",
         "base": "main",
+        "pr_number": 48,
         "merged": false,
         "record_additions": {
-          "sources": 1,
-          "claims": 0,
-          "searches": 2,
+          "sources": 0,
+          "claims": 2,
+          "searches": 1,
           "unresolved": 0
         },
         "next_ids_after_proposal": {
           "S": "S-B07-021",
-          "C": "C-B07-042",
-          "L": "L-B07-046",
+          "C": "C-B07-044",
+          "L": "L-B07-048",
           "U": "U-B07-019"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "question_assessment": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
-        "S": "S-B07-020",
+        "S": "S-B07-021",
         "C": "C-B07-042",
-        "L": "L-B07-044",
+        "L": "L-B07-047",
         "U": "U-B07-019",
         "M": "M-B07-009",
         "H": "H-B07-001"
@@ -1455,9 +1456,9 @@
         "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "record_counts_recountable": {
-        "sources": 19,
+        "sources": 20,
         "claims": 41,
-        "searches": 43,
+        "searches": 46,
         "unresolved": 18
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
@@ -1589,9 +1590,9 @@
       ],
       "next_action": "染色体2024研究のS2行選択・S3丸め前データと解析コード、S4対応を確認する。2016年4卵塊の母親IDと2005年試験の個体対応も未確定。",
       "proposal": {
-        "branch": "research/scientific-continuation-20261123",
-        "pr_number": 45,
+        "branch": "research/post47-primary-sources-20261124",
         "base": "main",
+        "pr_number": 48,
         "merged": false,
         "record_additions": {
           "sources": 0,
@@ -1606,7 +1607,7 @@
           "U": "U-B08-017"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "question_assessment": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json",
         "research_complete": false
       },
       "last_merged_submission": {
@@ -1802,9 +1803,9 @@
       ],
       "next_action": "自然分布・移入を241種の固定番号へ照合し、地域別の観察努力と自然史の対象数を補う。スリランカの聞取り割合の回答者数と対象集団は原記録が必要。",
       "proposal": {
-        "branch": "research/scientific-continuation-20261123",
-        "pr_number": 45,
+        "branch": "research/post47-primary-sources-20261124",
         "base": "main",
+        "pr_number": 48,
         "merged": false,
         "record_additions": {
           "sources": 0,
@@ -1819,7 +1820,7 @@
           "U": "U-B09-023"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "question_assessment": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
@@ -1870,9 +1871,9 @@
         "調査中": 2
       },
       "record_counts": {
-        "sources": 47,
-        "claims": 134,
-        "searches": 60,
+        "sources": 48,
+        "claims": 137,
+        "searches": 61,
         "unresolved": 32,
         "figures": 3
       },
@@ -1976,31 +1977,31 @@
       ],
       "next_action": "30種の原記載確認行列で未取得の原刊とタイプ台帳を優先する。Nadzikambiaは博物館の実台帳・計測票・正式訂正で46/43、5/6、性別・月・全長を照合する。選定理由の受入を全30種の完成と扱わない。",
       "proposal": {
-        "branch": "research/scientific-continuation-20261123",
-        "pr_number": 45,
+        "branch": "research/post47-primary-sources-20261124",
         "base": "main",
+        "pr_number": 48,
         "merged": false,
         "record_additions": {
-          "sources": 2,
+          "sources": 3,
           "claims": 3,
-          "searches": 3,
-          "unresolved": 1
+          "searches": 1,
+          "unresolved": 0
         },
         "next_ids_after_proposal": {
-          "S": "S-B10-048",
-          "C": "C-B10-136",
-          "L": "L-B10-061",
+          "S": "S-B10-052",
+          "C": "C-B10-142",
+          "L": "L-B10-063",
           "U": "U-B10-034"
         },
         "scientific_acceptance": 1,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "question_assessment": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
-        "S": "S-B10-046",
-        "C": "C-B10-133",
-        "L": "L-B10-058",
-        "U": "U-B10-033",
+        "S": "S-B10-049",
+        "C": "C-B10-139",
+        "L": "L-B10-062",
+        "U": "U-B10-034",
         "M": "M-B10-001",
         "H": "H-B10-001"
       },
@@ -2018,10 +2019,10 @@
         "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "record_counts_recountable": {
-        "sources": 45,
-        "claims": 131,
-        "searches": 57,
-        "unresolved": 31
+        "sources": 48,
+        "claims": 137,
+        "searches": 61,
+        "unresolved": 32
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
     },
@@ -2041,8 +2042,8 @@
       },
       "record_counts": {
         "sources": 28,
-        "claims": 53,
-        "searches": 38,
+        "claims": 54,
+        "searches": 39,
         "unresolved": 21,
         "figures": 4
       },
@@ -2095,9 +2096,9 @@
       ],
       "next_action": "Belon1554年II.34と別の1555年刊本、電子抜粋の底本を照合し、追記の初出と引用経路を調べる。観察年月・現代種の同定は不明を維持する。",
       "proposal": {
-        "branch": "research/scientific-continuation-20261123",
-        "pr_number": 45,
+        "branch": "research/post47-primary-sources-20261124",
         "base": "main",
+        "pr_number": 48,
         "merged": false,
         "record_additions": {
           "sources": 1,
@@ -2106,19 +2107,19 @@
           "unresolved": 0
         },
         "next_ids_after_proposal": {
-          "S": "S-B11-029",
-          "C": "C-B11-054",
-          "L": "L-B11-039",
+          "S": "S-B11-030",
+          "C": "C-B11-056",
+          "L": "L-B11-041",
           "U": "U-B11-022"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "question_assessment": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
-        "S": "S-B11-028",
-        "C": "C-B11-053",
-        "L": "L-B11-038",
+        "S": "S-B11-029",
+        "C": "C-B11-055",
+        "L": "L-B11-040",
         "U": "U-B11-022",
         "M": "M-B11-009",
         "H": "H-B11-012"
@@ -2140,9 +2141,9 @@
         "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "record_counts_recountable": {
-        "sources": 27,
-        "claims": 52,
-        "searches": 37,
+        "sources": 28,
+        "claims": 54,
+        "searches": 39,
         "unresolved": 21
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
@@ -2162,7 +2163,7 @@
       "record_counts": {
         "sources": 10,
         "claims": 32,
-        "searches": 18,
+        "searches": 19,
         "unresolved": 15,
         "figures": 3
       },
@@ -2218,31 +2219,31 @@
       ],
       "next_action": "Renel129/148の原ノート・話者・採録言語、Callawayの採録日、Dahle原語刊本を照合する。刊年を採録年や伝承の発生年へ置換しない。",
       "proposal": {
-        "branch": "research/scientific-continuation-20261123",
-        "pr_number": 45,
+        "branch": "research/post47-primary-sources-20261124",
         "base": "main",
+        "pr_number": 48,
         "merged": false,
         "record_additions": {
-          "sources": 3,
-          "claims": 4,
-          "searches": 2,
-          "unresolved": 1
+          "sources": 0,
+          "claims": 0,
+          "searches": 1,
+          "unresolved": 0
         },
         "next_ids_after_proposal": {
           "S": "S-B12-011",
           "C": "C-B12-033",
-          "L": "L-B12-019",
+          "L": "L-B12-021",
           "U": "U-B12-016"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "question_assessment": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
-        "S": "S-B12-008",
-        "C": "C-B12-029",
-        "L": "L-B12-017",
-        "U": "U-B12-015",
+        "S": "S-B12-011",
+        "C": "C-B12-033",
+        "L": "L-B12-020",
+        "U": "U-B12-016",
         "M": "M-B12-004",
         "H": "H-B12-009"
       },
@@ -2262,10 +2263,10 @@
         "scope": "以前のファイル集計。今回の現在値はmain-recountとcurrent-recountを参照。"
       },
       "record_counts_recountable": {
-        "sources": 7,
-        "claims": 28,
-        "searches": 16,
-        "unresolved": 14
+        "sources": 10,
+        "claims": 32,
+        "searches": 19,
+        "unresolved": 15
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
     },
@@ -2341,9 +2342,9 @@
       ],
       "next_action": "楢林雑話の別写本、和蘭字彙・言海・動物小学の実項目、動物園年報と映像現物を調べ、輸入・到着・展示の初出を分離する。",
       "proposal": {
-        "branch": "research/scientific-continuation-20261123",
-        "pr_number": 45,
+        "branch": "research/post47-primary-sources-20261124",
         "base": "main",
+        "pr_number": 48,
         "merged": false,
         "record_additions": {
           "sources": 0,
@@ -2358,7 +2359,7 @@
           "U": "U-B13-013"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "question_assessment": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
@@ -2408,7 +2409,7 @@
       "record_counts": {
         "sources": 26,
         "claims": 67,
-        "searches": 43,
+        "searches": 44,
         "unresolved": 24,
         "figures": 6
       },
@@ -2474,30 +2475,30 @@
       ],
       "next_action": "Browne初版と第6版、引用観察者の原著、学会記録と書簡の公開版を照合する。締切後ウェブ観測の主張は本版に入れない。",
       "proposal": {
-        "branch": "research/scientific-continuation-20261123",
-        "pr_number": 45,
+        "branch": "research/post47-primary-sources-20261124",
         "base": "main",
+        "pr_number": 48,
         "merged": false,
         "record_additions": {
-          "sources": 0,
-          "claims": 0,
-          "searches": 0,
+          "sources": 3,
+          "claims": 3,
+          "searches": 1,
           "unresolved": 0
         },
         "next_ids_after_proposal": {
-          "S": "S-B14-027",
-          "C": "C-B14-068",
-          "L": "L-B14-044",
+          "S": "S-B14-030",
+          "C": "C-B14-071",
+          "L": "L-B14-046",
           "U": "U-B14-025"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "question_assessment": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
         "S": "S-B14-027",
         "C": "C-B14-068",
-        "L": "L-B14-044",
+        "L": "L-B14-045",
         "U": "U-B14-025",
         "M": "M-B14-008",
         "H": "H-B14-016"
@@ -2528,7 +2529,7 @@
       "record_counts_recountable": {
         "sources": 26,
         "claims": 67,
-        "searches": 43,
+        "searches": 44,
         "unresolved": 24
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
@@ -2617,9 +2618,9 @@
       ],
       "next_action": "Hoby2010既報の56個体・6群の実験とHaxhiu2014との個体ごとの対応・介入条件、Fergusonの卵・母親・反復、Adurizの学位論文原章を照合する。一般家庭の全飼育条件へ広げない。",
       "proposal": {
-        "branch": "research/scientific-continuation-20261123",
-        "pr_number": 45,
+        "branch": "research/post47-primary-sources-20261124",
         "base": "main",
+        "pr_number": 48,
         "merged": false,
         "record_additions": {
           "sources": 0,
@@ -2634,7 +2635,7 @@
           "U": "U-B15-033"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "question_assessment": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
@@ -2744,9 +2745,9 @@
       ],
       "next_action": "欄定義のQ28-02と数量系列を分け、2026-11-20以前の保存版、CITES名と241種、国別報告・実量/許可量・再輸出を確認する。",
       "proposal": {
-        "branch": "research/scientific-continuation-20261123",
-        "pr_number": 45,
+        "branch": "research/post47-primary-sources-20261124",
         "base": "main",
+        "pr_number": 48,
         "merged": false,
         "record_additions": {
           "sources": 0,
@@ -2761,7 +2762,7 @@
           "U": "U-B16-012"
         },
         "scientific_acceptance": 1,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "question_assessment": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
@@ -2864,9 +2865,9 @@
       ],
       "next_action": "公式保全評価の版・日付・分類概念を241種へ対応する。tarzan原票、森林表と本文の不一致、保全措置後の長期効果を優先する。",
       "proposal": {
-        "branch": "research/scientific-continuation-20261123",
-        "pr_number": 45,
+        "branch": "research/post47-primary-sources-20261124",
         "base": "main",
+        "pr_number": 48,
         "merged": false,
         "record_additions": {
           "sources": 0,
@@ -2881,7 +2882,7 @@
           "U": "U-B17-016"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "question_assessment": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
@@ -2931,7 +2932,7 @@
       "record_counts": {
         "sources": 10,
         "claims": 69,
-        "searches": 39,
+        "searches": 40,
         "unresolved": 19,
         "figures": 4
       },
@@ -2996,30 +2997,30 @@
       ],
       "next_action": "Dong2019の動画計測・装置の温度分布と独立装置数、2021年Fig.2aの固有設定、時系列とばらつきを取得する。動物の測定値と装置条件を別に保つ。",
       "proposal": {
-        "branch": "research/scientific-continuation-20261123",
-        "pr_number": 45,
+        "branch": "research/post47-primary-sources-20261124",
         "base": "main",
+        "pr_number": 48,
         "merged": false,
         "record_additions": {
           "sources": 0,
           "claims": 0,
-          "searches": 0,
+          "searches": 1,
           "unresolved": 0
         },
         "next_ids_after_proposal": {
           "S": "S-B18-021",
           "C": "C-B18-084",
-          "L": "L-B18-059",
+          "L": "L-B18-061",
           "U": "U-B18-025"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "question_assessment": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json",
         "research_complete": false
       },
       "next_ids": {
         "S": "S-B18-021",
         "C": "C-B18-084",
-        "L": "L-B18-059",
+        "L": "L-B18-060",
         "U": "U-B18-025",
         "M": "M-B18-005",
         "H": "H-B18-001"
@@ -3042,7 +3043,7 @@
       "record_counts_recountable": {
         "sources": 10,
         "claims": 69,
-        "searches": 39,
+        "searches": 40,
         "unresolved": 19
       },
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
@@ -3232,11 +3233,13 @@
       ],
       "next_action": "150問の個別不足一覧から原資料を追跡し、改訂ごとに固定・別担当AI検証・再確認を続ける。残る刊行物の同定・全文読了記録・同一標本再利用、用語索引と図表権利を確認する。",
       "proposal": {
-        "branch": "research/scientific-continuation-20261123",
-        "pr_number": 45,
+        "branch": "research/post47-primary-sources-20261124",
         "base": "main",
+        "pr_number": 48,
         "merged": false,
         "record_additions": {
+          "sources": 0,
+          "claims": 0,
           "searches": 0,
           "unresolved": 0
         },
@@ -3247,7 +3250,7 @@
           "U": "U-B19-009"
         },
         "scientific_acceptance": 0,
-        "question_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "question_assessment": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json",
         "research_complete": false
       },
       "integration_scope": "他バッチ所有の150問を照合する。初期質問総数へ二重加算しない。",
@@ -3334,19 +3337,23 @@
       "review_round_note": "全担当単位の既存票と質問不足を照合。今回の原資料再取得範囲は取得台帳へ明示。全件再読ではない。"
     }
   ],
-  "github_observation": "docs/research/audits/2026-11-23/post45-primary-sources/github-observed.json",
+  "github_observation": "docs/research/audits/2026-11-24/post47-primary-sources/github-observed.json",
   "main_assessment_counts": {
     "scientifically_accepted_questions": 2,
     "recorded_questions": 150
   },
   "source_reading_note": "原著本文読了の明記による確認済み最小数、部分確認、要旨のみを分離。全書の読了総数と独立研究総数は不明。",
   "assessment_label_note": "依頼の「根拠を確認できた回答」に対応する13件は、元台帳の限定範囲の根拠確認記録を継承した状態。今回全原著を独立再読した件数ではない。",
-  "previous_management_snapshot": "https://github.com/chameleonjp-lab/chameleon_library/tree/058b0a13fdf988e1eb883ae25b417b2adbf45293/docs/research",
+  "previous_management_snapshot": {
+    "main": "c6c42b4927e0f209596eed12940701341a772387",
+    "pr": 47,
+    "recount": "docs/research/audits/2026-11-23/post45-primary-sources/recount-summary.json"
+  },
   "main_recount": "docs/research/audits/2026-11-23/post45-primary-sources/recount-summary.json",
   "main_record_counts_recountable": {
-    "sources": 830,
-    "claims": 1782,
-    "searches": 915,
+    "sources": 831,
+    "claims": 1788,
+    "searches": 925,
     "unresolved": 426
   },
   "reported_but_not_recountable": {
@@ -3363,11 +3370,11 @@
   "independent_study_count": null,
   "full_original_articles_read_to_completion": null,
   "current_branch_proposal": {
-    "branch": "research/post46-primary-sources-20261123",
-    "pr_number": 47,
+    "branch": "research/post47-primary-sources-20261124",
     "base": "main",
+    "pr_number": 48,
     "merged": false,
-    "recount": "docs/research/audits/2026-11-23/post45-primary-sources/recount-summary.json",
+    "recount": "docs/research/audits/2026-11-24/post47-primary-sources/recount-summary.json",
     "summary": {
       "question_count": 150,
       "question_status_counts": {
@@ -3378,9 +3385,9 @@
       },
       "scientifically_accepted_questions": 2,
       "record_counts_recountable": {
-        "sources": 831,
-        "claims": 1788,
-        "searches": 925,
+        "sources": 838,
+        "claims": 1802,
+        "searches": 934,
         "unresolved": 426
       },
       "reported_but_not_recountable": {
@@ -3396,7 +3403,7 @@
       },
       "independent_study_count": null,
       "full_original_articles_read_to_completion": null,
-      "manuscript_characters": 208995,
+      "manuscript_characters": 209492,
       "manuscript_paragraphs": 994,
       "partially_written_chapters": 30,
       "whole_chapters_accepted": 0
@@ -3405,7 +3412,7 @@
   "proposed_manuscript": {
     "chapters_planned": 30,
     "target_characters": 210000,
-    "body_characters": 208995,
+    "body_characters": 209492,
     "paragraphs": 994,
     "chapters_written": 30,
     "partially_written_chapters": [
@@ -3444,951 +3451,23 @@
     "chapters_accepted": 0,
     "complete_chapters_written": 0,
     "remaining_to_180000": 0,
-    "remaining_to_210000": 1005,
-    "remaining_to_240000": 31005,
+    "remaining_to_210000": 508,
+    "remaining_to_240000": 30508,
     "state": "全30章が部分稿。質問の個別受入と章全体の受入を分ける。",
     "original_sources_fully_verified": false,
     "whole_book_rechecked": false,
     "chapter_register": "docs/research/chapter-register.json",
-    "branch": "research/post46-primary-sources-20261123",
+    "branch": "research/post47-primary-sources-20261124",
     "base": "main",
-    "pr_number": 47,
+    "pr_number": 48,
     "merged": false,
     "scientifically_accepted_questions": 2,
     "current_reading_index": "docs/research/current-reading.md",
     "prior_integrated_manuscript": "research/batches/B19/followups/2026-11-23-integrated-book/chameleon-library-integrated.md",
-    "prior_integrated_manuscript_scope": "PR #44時点の通読版。PR #45以降の最新本文は現行の章一覧を参照。"
+    "prior_integrated_manuscript_scope": "PR #44時点の通読版。今回改訂した章は現行章一覧を参照。",
+    "whole_chapters_accepted": 0
   },
-  "current_source_reading_summary": {
-    "publication_identity_groups_provisional": 689,
-    "confirmed_original_publication_groups": 212,
-    "confirmed_full_original_publications_minimum": 4,
-    "confirmed_partial_original_publications_minimum": 167,
-    "confirmed_abstract_only_original_publications": 30,
-    "original_article_identity_unknown_groups": 428,
-    "group_reading_category_counts": {
-      "partial_text": 585,
-      "full_text_explicit": 5,
-      "abstract_only": 47,
-      "unavailable": 10,
-      "metadata_only": 14,
-      "scope_unspecified": 28
-    },
-    "original_article_reading_category_counts": {
-      "partial_text": 167,
-      "full_text_explicit": 4,
-      "abstract_only": 30,
-      "metadata_only": 6,
-      "unavailable": 5
-    },
-    "independent_studies_total": null,
-    "all_original_articles_fully_read_total": null,
-    "why_totals_unknown": "原著種別や読了記録が未確定の資料と、論文間の同一個体・データ再利用が残る。登録件数、DOIでまとめた刊行物、独立した研究は別の数。読了記録は内容の再現性や科学的受入を保証しない。",
-    "registered_source_records": 814,
-    "source_record_category_counts": {
-      "partial_text": 692,
-      "metadata_only": 17,
-      "abstract_only": 61,
-      "unavailable": 10,
-      "scope_unspecified": 29,
-      "full_text_explicit": 5
-    },
-    "not_grouped_title_candidates": [
-      {
-        "normalized_title": "abriefoverviewofthenaturalhistoryoftherecentlydescribedminiaturisedleafchameleonbrookesiananaglawetal2021fromsorataforestnortheasternmadagascar",
-        "year": "2026",
-        "source_ids": [
-          "S-B09-004",
-          "S-B10-005"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "achameleonaspredatorofbutterfliesanditsavoidanceofknownaposematicspecies",
-        "year": "1992",
-        "source_ids": [
-          "S-B04-018",
-          "S-B07-019"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "amultiindexapproachtoassessingforagingmodeacasestudyusingchameleons",
-        "year": "2025",
-        "source_ids": [
-          "S-B06-005",
-          "S-B07-014"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "anewgenusnameforanancientmalagasychameleoncladeandapdfembedded3dmodelofitsskeleton",
-        "year": "2013",
-        "source_ids": [
-          "S-B00-029",
-          "S-B01-017",
-          "S-B10-022"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "anewtwistintheevolutionofchameleonsuncoversanextremelyspecializedopticnervemorphology",
-        "year": "2025",
-        "source_ids": [
-          "S-B00-022",
-          "S-B02-062",
-          "S-B04-011",
-          "S-B14-012"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "areptiliansmokinggunfirstrecordofinvasivejacksonschameleonchamaeleojacksoniipredationonnativehawaiianspecies",
-        "year": "2010",
-        "source_ids": [
-          "S-B09-010",
-          "S-B17-016"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "assistedwalkinginmalagasydwarfchamaeleons",
-        "year": "2010",
-        "source_ids": [
-          "S-B00-013",
-          "S-B02-034"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "auniquelifehistoryamongtetrapodsanannualchameleonlivingmostlyasanegg",
-        "year": "2008",
-        "source_ids": [
-          "S-B02-057",
-          "S-B08-010"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "bodysizenothabitatorsexbestexplainstheextentofultravioletfluorescenceinafricandwarfchameleonsbradypodion",
-        "year": "2025",
-        "source_ids": [
-          "S-B03-024",
-          "S-B04-022"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "branchingoutperchdiameterandorientationaffectpullstrengthinchameleonsgenusbradypodion",
-        "year": "2024",
-        "source_ids": [
-          "S-B01-063",
-          "S-B02-027"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "chameleonscommunicatewithcomplexcolourchangesduringcontestsdifferentbodyregionsconveydifferentinformation",
-        "year": "2013",
-        "source_ids": [
-          "S-B03-005",
-          "S-B07-009"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "clingingtosurvivalcriticallyendangeredchapmanspygmychameleonrhampholeonchapmanorumpersistsinshrinkingforestpatches",
-        "year": "2022",
-        "source_ids": [
-          "S-B01-042",
-          "S-B10-024",
-          "S-B17-007"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "communicationviabiotremorsintheveiledchameleonchamaeleocalyptratuspartiisocialcontexts",
-        "year": "2023",
-        "source_ids": [
-          "S-B04-016",
-          "S-B07-011"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "comparativeecologyandbehaviorofchamaeleopumiluspumilusgmelinandcnamaquensisasmithsauriachamaeleonidae",
-        "year": "1973",
-        "source_ids": [
-          "S-B06-010",
-          "S-B09-013",
-          "S-B10-017"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "comparingperchavailabilityandperchusebetweenafricandwarfchameleonbradypodionecomorphs",
-        "year": "2025",
-        "source_ids": [
-          "S-B06-002",
-          "S-B10-015"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "convergentlyevolvedlinearactuatorsinballistictongues",
-        "year": "2025",
-        "source_ids": [
-          "S-B05-010",
-          "S-B14-017"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "correctionanewtwistintheevolutionofchameleonsuncoversanextremelyspecializedopticnervemorphology",
-        "year": "2026",
-        "source_ids": [
-          "S-B00-023",
-          "S-B02-063",
-          "S-B02-071",
-          "S-B04-012",
-          "S-B14-013"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "cosleepingintheindianchameleonchamaeleozeylanicuslaurenti1768",
-        "year": "2024",
-        "source_ids": [
-          "S-B07-016",
-          "S-B10-033"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "crypticwalkingofchameleons",
-        "year": "2017",
-        "source_ids": [
-          "S-B04-025",
-          "S-B07-018"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "currentbestpracticesforgeneralizingsensitivespeciesoccurrencedata",
-        "year": "2020",
-        "source_ids": [
-          "S-B15-006",
-          "S-B15-026"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "datafromlargescalephylogenyofchameleonssuggestsafricanoriginsandeocenediversification",
-        "year": "2013",
-        "source_ids": [
-          "S-B00-012",
-          "S-B01-002"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "definitionofamethodologicalsearchtechniqueforthecommonchameleonforuseinthepreventivemeasuresofinfrastructureprojects",
-        "year": "2011",
-        "source_ids": [
-          "S-B15-003",
-          "S-B15-021"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "descriptionanatomiqueduncameleonduncastordundromadairedunoursetdunegazelle",
-        "year": "1669",
-        "source_ids": [
-          "S-B11-012",
-          "S-B14-004"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "dietoftheinvasivelizardchamaeleojacksoniisquamatachamaeleonidaeatawetforestsiteinhawaii",
-        "year": "2012",
-        "source_ids": [
-          "S-B06-008",
-          "S-B10-028"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "diversificationdynamicsofchameleonschamaeleonidae",
-        "year": "2022",
-        "source_ids": [
-          "S-B00-019",
-          "S-B01-076"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "diversitydistributionandmicroclimaticconditionsexperiencedbythechameleonsofthevohimanareservemadagascar",
-        "year": "2026",
-        "source_ids": [
-          "S-B01-069",
-          "S-B06-001",
-          "S-B09-016",
-          "S-B10-008",
-          "S-B15-002",
-          "S-B15-024"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "dosubstrateroughnessandgapdistanceimpactgapbridgingstrategiesinarborealchameleons",
-        "year": "2021",
-        "source_ids": [
-          "S-B02-030",
-          "S-B07-002"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "earliestexampleofarapidfiretonguefoundinweirdandwonderfulextinctamphibians",
-        "year": "2020",
-        "source_ids": [
-          "S-B01-016",
-          "S-B14-015",
-          "S-B14-021"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "eastwardfromafricapalaeocurrentmediatedchameleondispersaltotheseychellesislands",
-        "year": "2011",
-        "source_ids": [
-          "S-B09-007",
-          "S-B10-014"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "effectsofearlysocialisolationonthebehaviourandperformanceofjuvenilelizardschamaeleocalyptratus",
-        "year": "2014",
-        "source_ids": [
-          "S-B07-008",
-          "S-B15-013",
-          "S-B15-031"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "elevatedtestosteroneisrequiredformalesexualbehaviouranddynamiccolourchangeinveiledchameleons",
-        "year": "2025",
-        "source_ids": [
-          "S-B02-059",
-          "S-B03-012"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "enigmaticamphibiansinmidcretaceousamberwerechameleonlikeballisticfeeders",
-        "year": "2020",
-        "source_ids": [
-          "S-B01-005",
-          "S-B14-010"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "evaluationofthesexandspeciesdistributionbreedingandlifeexpectancyofzoohousedchameleons",
-        "year": "2026",
-        "source_ids": [
-          "S-B08-012",
-          "S-B15-015",
-          "S-B15-033",
-          "S-B17-013"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "evidenceforanelasticprojectionmechanisminthechameleontongue",
-        "year": "2004",
-        "source_ids": [
-          "S-B05-001",
-          "S-B14-006"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "extensivechameleonmortalityinmechanizedharvestofgrapessuggeststhatwildlifebiodiversityintheagriculturalmatrixmaybeadoubleedgedsword",
-        "year": "2026",
-        "source_ids": [
-          "S-B07-007",
-          "S-B17-017"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "extrememiniaturizationofanewamniotevertebrateandinsightsintotheevolutionofgenitalsizeinchameleons",
-        "year": "2021",
-        "source_ids": [
-          "S-B00-018",
-          "S-B01-056",
-          "S-B02-047",
-          "S-B09-003",
-          "S-B10-004",
-          "S-B14-011"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "eyemovementsinchameleonsarenottrulyindependentevidencefromsimultaneousmonoculartrackingoftwotargets",
-        "year": "2015",
-        "source_ids": [
-          "S-B00-016",
-          "S-B04-006",
-          "S-B11-017"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "feedinghabitsofthecommonchameleonchamaeleochamaeleonlinnaeus1758inthesoutheasterniberianpeninsula",
-        "year": "1999",
-        "source_ids": [
-          "S-B06-007",
-          "S-B10-018"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "firstevidenceofyearlyallochronyinaterrestrialvertebrateacasestudyofanannualchameleon",
-        "year": "2025",
-        "source_ids": [
-          "S-B02-055",
-          "S-B09-020"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "floridasnonnativeherpetofaunaveiledchameleonchamaeleocalyptratusoustaletschameleonfurciferoustaletiandpantherchameleonfurciferpardalis",
-        "year": "2022",
-        "source_ids": [
-          "S-B01-029",
-          "S-B09-011"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "foragingmodeofthechameleonbradypodionpumilumachallengetothesitandwaitversusactiveforagerparadigm",
-        "year": "2005",
-        "source_ids": [
-          "S-B05-015",
-          "S-B06-017"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "genomescalemolecularsystematicsofmadagascarsoccipitallobedchameleonsrevealspolyphylyandmitonucleardiscordances",
-        "year": "2026",
-        "source_ids": [
-          "S-B00-026",
-          "S-B01-046",
-          "S-B03-028"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "grossandhistomorphologyoftheskinoftheindianchameleonchamaeleozeylanicus",
-        "year": "2016",
-        "source_ids": [
-          "S-B02-014",
-          "S-B03-015"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "guidelinesforuseofliveamphibiansandreptilesinfieldandlaboratoryresearchsecondedition",
-        "year": "2004",
-        "source_ids": [
-          "S-B15-001",
-          "S-B15-025"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "habitatuseselectionandpopulationdensityofchameleoncommunitiescalummasppinthefragmentedcentralhighlandsforestsofmadagascar",
-        "year": "2025",
-        "source_ids": [
-          "S-B01-068",
-          "S-B06-004"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "handfootsplittingandthereevolutionofmesopodialskeletalelementsduringtheevolutionandradiationofchameleons",
-        "year": "2015",
-        "source_ids": [
-          "S-B00-010",
-          "S-B01-059",
-          "S-B02-021",
-          "S-B11-015"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "highlyvariablelifespaninanannualreptilelabordschameleonfurciferlabordi",
-        "year": "2017",
-        "source_ids": [
-          "S-B02-056",
-          "S-B08-011",
-          "S-B10-009",
-          "S-B15-014",
-          "S-B15-034"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "historiaanimaliumii11ギリシア語校訂本文",
-        "year": "1837",
-        "source_ids": [
-          "S-B11-001",
-          "S-B14-002"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "identifyingimportantareasfortheconservationofdwarfchameleonsbrookesiasppintsingydebemarahanationalparkwesternmadagascar",
-        "year": "2008",
-        "source_ids": [
-          "S-B10-006",
-          "S-B15-023"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "imagecalibrationandanalysistoolboxafreesoftwaresuiteforobjectivelymeasuringreflectancecolourandpattern",
-        "year": "2015",
-        "source_ids": [
-          "S-B03-011",
-          "S-B15-004"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "indoorhusbandryofthepantherchameleonchamaeleofurciferpardaliseffectsofdietaryvitaminsaanddandultravioletirradiationonpathologyandlifehistorytraits",
-        "year": "1996",
-        "source_ids": [
-          "S-B15-016",
-          "S-B15-037"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "integratingfieldsurveysandremotesensingdatatostudydistributionhabitatuseandconservationstatusoftheherpetofaunaofthecomoroislands",
-        "year": "2011",
-        "source_ids": [
-          "S-B01-036",
-          "S-B09-006",
-          "S-B10-011"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "invasivechameleonsreleasedfrompredationdisplaymoreconspicuouscolors",
-        "year": "2022",
-        "source_ids": [
-          "S-B03-020",
-          "S-B07-017"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "isthenaturaluvzoneimportantforsuccessfulcaptivepropagationofthepantherchameleonfurciferpardalisaredifferentuvbirradianceexposuresthatgenerateasimilardoseequallysuccessful",
-        "year": "2021",
-        "source_ids": [
-          "S-B15-017",
-          "S-B15-030"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "isvariationintailvertebralmorphologylinkedtohabitatuseinchameleons",
-        "year": "2020",
-        "source_ids": [
-          "S-B01-058",
-          "S-B02-028",
-          "S-B09-014"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "jacksonschameleon",
-        "year": "None",
-        "source_ids": [
-          "S-B01-028",
-          "S-B09-009"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "largescalephylogenyofchameleonssuggestsafricanoriginsandeocenediversification",
-        "year": "2013",
-        "source_ids": [
-          "S-B00-011",
-          "S-B01-001",
-          "S-B14-008"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "linkingmicrohabitatstructuremorphologyandlocomotorperformancetraitsinarecentradiationofdwarfchameleonsbradypodion",
-        "year": "2014",
-        "source_ids": [
-          "S-B01-050",
-          "S-B02-026"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "littleifanyroleofmalegonadalandrogensinontogenyofsexualdimorphisminbodysizeandcranialcasqueinchameleons",
-        "year": "2020",
-        "source_ids": [
-          "S-B01-054",
-          "S-B02-044",
-          "S-B03-018"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "macroevolutionofsexuallyselectedweaponsweaponevolutioninchameleons",
-        "year": "2023",
-        "source_ids": [
-          "S-B01-060",
-          "S-B02-046"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "midcretaceousamberfossilsilluminatethepastdiversityoftropicallizards",
-        "year": "2016",
-        "source_ids": [
-          "S-B01-004",
-          "S-B14-009"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "modellingrevealstheeffectofclimateandlandusechangeonmadagascarschameleonsfauna",
-        "year": "2024",
-        "source_ids": [
-          "S-B01-065",
-          "S-B17-009"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "morphologyornamentsandperformanceintwochameleonecomorphsisthecasquebiggerthanthebite",
-        "year": "2009",
-        "source_ids": [
-          "S-B01-051",
-          "S-B02-040"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "multipleoriginsofthecommonchameleoninsouthernitaly",
-        "year": "2019",
-        "source_ids": [
-          "S-B01-027",
-          "S-B09-008"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "multiplesignalsinchameleoncontestsdesigningandanalysinganimalcontestsasatournament",
-        "year": "2006",
-        "source_ids": [
-          "S-B01-052",
-          "S-B02-042"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "naturalishistoriaviii51120122",
-        "year": "1909",
-        "source_ids": [
-          "S-B11-003",
-          "S-B14-001"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "naturalselectiononsocialsignalssignalefficacyandtheevolutionofchameleondisplaycoloration",
-        "year": "2007",
-        "source_ids": [
-          "S-B03-023",
-          "S-B04-020"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "neuroendocrinecontrolofphysiologicalcolorchangeinchameleogracilis",
-        "year": "1986",
-        "source_ids": [
-          "S-B03-007",
-          "S-B06-015"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "nutritionalmetabolicbonediseaseinjuvenileveiledchameleonschamaeleocalyptratusanditsprevention",
-        "year": "2010",
-        "source_ids": [
-          "S-B15-008",
-          "S-B15-027"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "offlikeashotscalingofballistictongueprojectionrevealsextremelyhighperformanceinsmallchameleons",
-        "year": "2016",
-        "source_ids": [
-          "S-B00-017",
-          "S-B05-003",
-          "S-B09-015",
-          "S-B10-027"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "pantherchameleonsfurciferpardalisbehaviorallyregulateoptimalexposuretouvdependingondietaryvitamind3status",
-        "year": "2009",
-        "source_ids": [
-          "S-B06-013",
-          "S-B15-029"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "patternsofmorphologicalvariationandcorrelatesofhabitatuseinchameleons",
-        "year": "2002",
-        "source_ids": [
-          "S-B01-064",
-          "S-B02-031"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "photoniccrystalscauseactivecolourchangeinchameleons",
-        "year": "2015",
-        "source_ids": [
-          "S-B00-014",
-          "S-B02-070",
-          "S-B03-001",
-          "S-B11-016",
-          "S-B14-007"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "predatorspecificcamouflageinchameleons",
-        "year": "2008",
-        "source_ids": [
-          "S-B03-003",
-          "S-B07-004"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "scanningelectronmicroscopyofchangesinepidermalstructureoccurringduringthesheddingcycleinsquamatereptiles",
-        "year": "1988",
-        "source_ids": [
-          "S-B02-067",
-          "S-B03-016"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "selectionforsocialsignallingdrivestheevolutionofchameleoncolourchange",
-        "year": "2008",
-        "source_ids": [
-          "S-B00-015",
-          "S-B01-061",
-          "S-B03-002"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "sequentialfragmentationofpleistoceneforestsinaneastafricabiodiversityhotspotchameleonsasamodeltotrackforesthistory",
-        "year": "2011",
-        "source_ids": [
-          "S-B01-038",
-          "S-B10-019"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "sexualdimorphisminbiteperformancedrivesmorphologicalvariationinchameleons",
-        "year": "2014",
-        "source_ids": [
-          "S-B01-049",
-          "S-B02-041"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "sexualselectiononbodysizeandsecondarysexualcharactersin2closelyrelatedsympatricchameleonsinmadagascar",
-        "year": "2009",
-        "source_ids": [
-          "S-B01-053",
-          "S-B02-043"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "skyislandsofmozambiqueharbourcrypticspeciesofchameleonsdescriptionoffournewspeciesofsylvanchameleonssquamatachamaeleonidaenadzikambiatilburytolleybranch2006",
-        "year": "2026",
-        "source_ids": [
-          "S-B00-027",
-          "S-B01-041",
-          "S-B09-005",
-          "S-B10-021"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "slowbuttenaciousananalysisofrunningandgrippingperformanceinchameleons",
-        "year": "2013",
-        "source_ids": [
-          "S-B01-062",
-          "S-B02-025"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "socialcostsenforcehonestyofadynamicsignalofmotivation",
-        "year": "2016",
-        "source_ids": [
-          "S-B03-019",
-          "S-B07-010"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "taxonomicchecklistofchameleonssquamatachamaeleonidae",
-        "year": "2015",
-        "source_ids": [
-          "S-B01-048",
-          "S-B09-001"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "temperaturedependentcolorchangeinkenyanchameleons",
-        "year": "1993",
-        "source_ids": [
-          "S-B03-009",
-          "S-B06-014"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "theconephotoreceptorsandvisualpigmentsofchameleons",
-        "year": "2005",
-        "source_ids": [
-          "S-B03-022",
-          "S-B04-001"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "thefunctionalbasisforvariableantipredatorybehavioralstrategiesinthechameleonchamaeleocalyptratus",
-        "year": "2022",
-        "source_ids": [
-          "S-B01-055",
-          "S-B02-045",
-          "S-B07-001",
-          "S-B10-032"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "themechanicsofpreyprehensioninchameleons",
-        "year": "2000",
-        "source_ids": [
-          "S-B05-004",
-          "S-B11-018"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "thermoregulationinafricanchameleons",
-        "year": "2004",
-        "source_ids": [
-          "S-B06-011",
-          "S-B15-019"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "thetwohornedchamaeleonsofeastafrica",
-        "year": "2008",
-        "source_ids": [
-          "S-B05-017",
-          "S-B10-020"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "towardsarevisionofthemalagasychameleonsofthecalummagalluscomplexredefinitionofcalummanasutumbasedonamuseomicsapproachanddescriptionsoftwonewspecies",
-        "year": "2025",
-        "source_ids": [
-          "S-B00-025",
-          "S-B01-045",
-          "S-B02-049",
-          "S-B03-029",
-          "S-B09-002",
-          "S-B10-007"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "widespreadbonebasedfluorescenceinchameleons",
-        "year": "2018",
-        "source_ids": [
-          "S-B02-058",
-          "S-B03-008",
-          "S-B04-021"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "worldsoldestchameleon",
-        "year": "2016",
-        "source_ids": [
-          "S-B01-015",
-          "S-B14-014",
-          "S-B14-019"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      },
-      {
-        "normalized_title": "体サイズに替わるシグナル短命カメレオンのオス間闘争におけるオーナメントの機能",
-        "year": "2015",
-        "source_ids": [
-          "S-B01-074",
-          "S-B02-060"
-        ],
-        "decision": "書誌候補。異版・異訳・版年を個別に確かめるまで自動統合しない。"
-      }
-    ],
-    "scope": "PR #44中の回収時点に行った資料814件の取得範囲集計。今回の正式台帳の総数は830件。",
-    "current_registered_source_records": 830,
-    "source_reading_audit": "docs/research/audits/2026-11-23/scientific-completion/source-reading-inventory.json",
-    "continuation_counts": "docs/research/audits/2026-11-23/scientific-continuation/current-recount.json",
-    "post45_checks": {
-      "current_registered_source_records": 831,
-      "source_checks": "docs/research/audits/2026-11-23/post45-primary-sources/search-results.md",
-      "recount": "docs/research/audits/2026-11-23/post45-primary-sources/recount-summary.json"
-    }
-  },
-  "current_assessment": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json",
-  "chapter_acceptance": "docs/research/audits/2026-11-23/post45-primary-sources/chapter-status.json"
+  "current_source_reading_summary": "docs/research/audits/2026-11-24/post47-primary-sources/search-results.md",
+  "current_assessment": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json",
+  "chapter_acceptance": "docs/research/audits/2026-11-24/post47-primary-sources/chapter-status.json"
 }

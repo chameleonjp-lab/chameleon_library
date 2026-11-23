@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "review_evidence": "docs/research/audits/2026-11-24/post47-primary-sources/review-cycles.json",
+  "paragraphs": [
+    {
+      "batch": "B05",
+      "chapter_id": "CH10",
+      "paragraph_id": "P47-CH10-P001",
+      "replaces_paragraph_id": "CH10-RECOVERY-P004",
+      "section": "動きを測り、仕組みを推定する",
+      "question_ids": [
+        "Q10-02"
+      ],
+      "claim_ids": [
+        "C-B05-076",
+        "C-B05-053",
+        "C-B05-077"
+      ],
+      "source_ids": [
+        "S-B05-001"
+      ],
+      "text": "出力は、仕事をする速さを表す。2004年の研究では、エックス線で撮影したC. melleriの1個体について、舌の軟らかい部分をまとめて一つの質量として扱い、映像で追った位置の変化から出力を計算した。骨格を通る出力の山は、全体の山より約8ミリ秒早かった。全体の出力が最大になる時点では、軟らかい部分の寄与が90％を超えるという推定である。発射中の出力を時間に沿って足し合わせた仕事では、骨格を通る部分は約15％だった。電子付録Aの表1を読むと、骨格と舌の速度、組織が骨格の上を滑る速さ、全体の最大出力を基準とした比の意味を確認できる。付録に個体ごとの測定値や試行の一覧は載っていない。",
+      "text_sha256": "7b7c87881127af55b6116db864a0c198e6c5481d7c66435b72f7b21ff953e48b",
+      "body_characters_excluding_whitespace": 291,
+      "replaces_text_sha256": "3a35fafdfc7e66e17a271ce2f2cc6f89e8a9a041348352b6a34ffe6af7ccf8a2",
+      "source_locations": [
+        {
+          "claim_id": "C-B05-076",
+          "source_ids": [
+            "S-B05-001"
+          ],
+          "exact_locations": [
+            "de Grootとvan Leeuwen 2004年p.764 §3、p.766 §4d（撮影個体と質量の扱い）",
+            "de Grootとvan Leeuwen 2004年p.767 図6、§4d",
+            "p.770の電子付録案内"
+          ],
+          "record_path": "research/batches/B05/followups/2026-11-24-post47-primary-sources/records.json"
+        },
+        {
+          "claim_id": "C-B05-053",
+          "source_ids": [
+            "S-B05-001"
+          ],
+          "exact_locations": [
+            "原論文§4d、図6"
+          ],
+          "record_path": "research/batches/B05/followups/2026-11-22-main-recovery/records.json"
+        },
+        {
+          "claim_id": "C-B05-077",
+          "source_ids": [
+            "S-B05-001"
+          ],
+          "exact_locations": [
+            "15209111s01.pdf p.1 所属論文の書誌、p.2 表1（記号と定義）",
+            "de Grootとvan Leeuwen 2004年p.767 図6、§4d",
+            "p.770の電子付録案内"
+          ],
+          "record_path": "research/batches/B05/followups/2026-11-24-post47-primary-sources/records.json"
+        }
+      ]
+    },
+    {
+      "batch": "B05",
+      "chapter_id": "CH10",
+      "paragraph_id": "P47-CH10-P002",
+      "replaces_paragraph_id": "P45-CH10-P001",
+      "section": "舌の発射を説明する計算",
+      "question_ids": [
+        "Q10-02",
+        "Q10-05"
+      ],
+      "claim_ids": [
+        "C-B05-074",
+        "C-B05-075",
+        "C-B05-073",
+        "C-B05-077"
+      ],
+      "source_ids": [
+        "S-B05-010",
+        "S-B05-022",
+        "S-B05-001"
+      ],
+      "text": "舌が前へ出るとき、周りから押す力がどう前向きの力に変わるのか。Zengらは2025年に、骨の形を写した棒のモデルで計算した。棒は先が丸く、先端に向かってわずかに細くなる。単位面積あたりにかかる力を応力という。研究では、側面を中心に向けて締める応力と、丸い先端の表面を垂直に押す応力の大きさが等しいと仮定した。この計算では、先端部でより大きな前向きの力が生まれる。細くなる側面でも、弱い前向きの力が長い距離にわたって働く。付属の表にはカメレオン9属の集計がある。種ごとの最高速度を平均した列と、最大値と名の付いた列が別にある。表だけでは、それぞれの集計に入った個体や試行の数、失敗の数までは分からない。原論文の公開抜粋によると、データの配布先は三つの補足表で、コードは責任著者に請求できると案内している。2025年研究の詳しい方法の全節、実行に使ったコード、映像の全試行は未確認である。2004年研究の電子付録では、計算の記号と単位を確認できた。両研究の条件をそろえた比較と、生きた個体での力の内訳の確認は残る。",
+      "text_sha256": "10e8ae3eeab88691bdc80aac40489a5b882ff42d1d2f9c71e66452c47fe43154",
+      "body_characters_excluding_whitespace": 455,
+      "replaces_text_sha256": "cca688f4c1c99bc7c206ab1f06169b4161f693af33d3774ad1ee7d65c55e05ea",
+      "source_locations": [
+        {
+          "claim_id": "C-B05-074",
+          "record_path": "research/batches/B05/followups/2026-11-23-scientific-continuation/records.json",
+          "exact_locations": [
+            "既存の主張の該当箇所を引き継ぐ。"
+          ]
+        },
+        {
+          "claim_id": "C-B05-075",
+          "record_path": "research/batches/B05/followups/2026-11-23-scientific-continuation/records.json",
+          "exact_locations": [
+            "既存の主張の該当箇所を引き継ぐ。"
+          ]
+        },
+        {
+          "claim_id": "C-B05-073",
+          "record_path": "research/batches/B05/followups/2026-11-23-mechanisms-evolution/records.json",
+          "exact_locations": [
+            "既存の主張の該当箇所を引き継ぐ。"
+          ]
+        },
+        {
+          "claim_id": "C-B05-077",
+          "source_ids": [
+            "S-B05-001"
+          ],
+          "exact_locations": [
+            "15209111s01.pdf p.1 所属論文の書誌、p.2 表1（記号と定義）",
+            "de Grootとvan Leeuwen 2004年p.767 図6、§4d",
+            "p.770の電子付録案内"
+          ],
+          "record_path": "research/batches/B05/followups/2026-11-24-post47-primary-sources/records.json"
+        }
+      ]
+    }
+  ]
+}

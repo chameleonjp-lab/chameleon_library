@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "batch": "B18",
+  "base_commit": "c6c42b4927e0f209596eed12940701341a772387",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-24",
+  "research_date_timezone": "Asia/Tokyo",
+  "version": "v0.1-initial",
+  "author": "/root",
+  "scope": "Dongら2019年の補足・訂正の配布先と、取得できていない試料原票を点検する。",
+  "new_sources": [],
+  "new_claims": [],
+  "new_searches": [
+    {
+      "id": "L-B18-060",
+      "date": "2026-11-24",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "query": [
+        "https://pubs.acs.org/doi/10.1021/acsnano.9b04231",
+        "https://acs.figshare.com/articles/journal_contribution/Chameleon-Inspired_Strain-Accommodating_Smart_Skin/9804542",
+        "https://api.figshare.com/v2/articles/9804542",
+        "https://crossmark.crossref.org/dialog/?doi=10.1021%2Facsnano.9b04231&domain=pubs.acs.org"
+      ],
+      "search_service": "公開資料の取得・ウェブ検索・該当箇所の照合",
+      "candidate_source_ids": [
+        "S-B18-004",
+        "S-B18-005"
+      ],
+      "result": "出版社と補足の配布先を再確認した。CrossMarkはこの論文の情報を表示できないため、訂正の有無はそこから判断できない。実際に使用した光源ログ、試料ごとの寸法表、独立製作試料と各試行の対応は取得できなかった。",
+      "next_direction": "Dongらの照射源・フィルター等の装置記録（方法・図5・動画S5）、試作品ごとの寸法測定票・繰り返し対応を著者に照会する場合は依頼者同意後。",
+      "all_hits_retained": false
+    }
+  ],
+  "new_unresolved": [],
+  "issue_updates": [
+    {
+      "issue_id": "U-B18-024",
+      "question_ids": [
+        "Q30-03"
+      ],
+      "source_ids": [
+        "S-B18-004",
+        "S-B18-005"
+      ],
+      "claim_ids": [],
+      "status_after": "未解決",
+      "closed": false,
+      "progress": "公開補足・訂正を確認する配布先を再照合した。",
+      "remaining": "532/535 nmの差、寸法原票、独立製作試料・繰り返し試行の対応は保留。",
+      "next": "Dongらの照射源・フィルター等の装置記録（方法・図5・動画S5）、試作品ごとの寸法測定票・繰り返し対応を著者に照会する場合は依頼者同意後。"
+    }
+  ],
+  "closed_issue_ids": [],
+  "additional_readings": [],
+  "scientific_acceptance_changes": [],
+  "third_party_originals_republished": false,
+  "review_record": "docs/research/audits/2026-11-24/post47-primary-sources/review-cycles.json"
+}

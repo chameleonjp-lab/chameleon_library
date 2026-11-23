@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "batch": "B11",
+  "base_commit": "c6c42b4927e0f209596eed12940701341a772387",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-24",
+  "research_date_timezone": "Asia/Tokyo",
+  "version": "v0.1-initial",
+  "author": "/root",
+  "scope": "1555年パリ刊の同一所蔵本で扉・第34章末・刊記を確認し、アントウェルペン刊と区別する。",
+  "new_sources": [
+    {
+      "id": "S-B11-029",
+      "title": "Les observations de plusieurs singularitez et choses memorables",
+      "publication_date": "1555（扉と刊記）",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb10160256",
+      "read_scope": "バイエルン州立図書館所蔵の同じ一冊で扉、第2巻第34章末、第35章見出し、刊記と特許葉を画像で照合。",
+      "date_checked": "2026-11-24",
+      "edition_cutoff": "2026-11-20",
+      "authors": [
+        "Pierre Belon"
+      ],
+      "year": 1555,
+      "source_type": "歴史資料の刊本画像",
+      "edition": "Paris, Guillaume Cavellatの扉。刊記はBenoist Preuost印刷、Gilles CorrozetとGuillaume Cavellat宛。Bayerische Staatsbibliothek 4 H.nat. 18 c、bsb10160256。",
+      "urls": [
+        "https://www.digitale-sammlungen.de/en/view/bsb10160256",
+        "https://www.digitale-sammlungen.de/en/view/bsb10160256?page=5",
+        "https://www.digitale-sammlungen.de/en/view/bsb10160256?page=237",
+        "https://www.digitale-sammlungen.de/en/view/bsb10160256?page=238",
+        "https://www.digitale-sammlungen.de/en/view/bsb10160256?page=454",
+        "https://www.digitale-sammlungen.de/en/view/bsb10160256?page=455"
+      ],
+      "locations_read": [
+        "扉（画像5）",
+        "f.104r下部 第2巻第34章見出し（画像237）",
+        "f.104v上部 第34章末と第35章見出し（画像238）",
+        "f.211v刊記（画像454）",
+        "次の無番号葉、王室特許と旧い印刷完了記載（画像455）"
+      ],
+      "retrieval_records": [
+        {
+          "scan": 5,
+          "location": "扉",
+          "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10160256_00005/full/1600,/0/default.jpg",
+          "http_status": 200,
+          "bytes": 751535,
+          "sha256": "b17daa5fbc25f4fc64d96ee7a2bcfb5ef80c2e320ae066f9556f7eac3d2d1092"
+        },
+        {
+          "scan": 237,
+          "location": "f.104r下部 第2巻第34章見出し",
+          "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10160256_00237/full/1600,/0/default.jpg",
+          "http_status": 200,
+          "bytes": 560861,
+          "sha256": "8bfd6c98d94b72fc265f401add66a3875125abaaaf90e9d758e0bee636ef20ed"
+        },
+        {
+          "scan": 238,
+          "location": "f.104v上部 第34章末と第35章見出し",
+          "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10160256_00238/full/1600,/0/default.jpg",
+          "http_status": 200,
+          "bytes": 616166,
+          "sha256": "39261dfeb08b48684c9140ffdf0545e1e75b4b80348cce89db3f2674a2bb71c2"
+        },
+        {
+          "scan": 454,
+          "location": "f.211v刊記",
+          "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10160256_00454/full/1600,/0/default.jpg",
+          "http_status": 200,
+          "bytes": 541735,
+          "sha256": "76ca01e70f13cceb46243649c592dbf19aad134ac17a0ae788f94a1e4ba0137e"
+        },
+        {
+          "scan": 455,
+          "location": "次の無番号葉、王室特許と旧い印刷完了記載",
+          "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10160256_00455/full/1600,/0/default.jpg",
+          "http_status": 200,
+          "bytes": 583509,
+          "sha256": "4cc6a086264926acb693440d2341b32e2206e2612fc45faed287acf6c854f1b2"
+        }
+      ],
+      "limitations": "同じ版の別個体本の全葉や電子抜粋の底本は照合していない。扉や刊記の1555年と、後続葉に印刷された1553年の記載を区別。"
+    }
+  ],
+  "new_claims": [
+    {
+      "id": "C-B11-055",
+      "q_ids": [
+        "Q22-03",
+        "Q22-04"
+      ],
+      "sources": [
+        "S-B11-023",
+        "S-B11-026",
+        "S-B11-027",
+        "S-B11-028",
+        "S-B11-029"
+      ],
+      "claim": "同じバイエルン所蔵本で、扉と刊記が1555年パリ刊を示す。第2巻第34章末には舌・胃・腸が備わることを根拠に食物が不要だとする説に反論する一文があり、すぐ次章が始まる。後続の特許葉には別途1553年3月12日の印刷完了記載が残る。",
+      "exact_locations": [
+        "扉（画像5）",
+        "f.104r下部 第2巻第34章見出し（画像237）",
+        "f.104v上部 第34章末と第35章見出し（画像238）",
+        "f.211v刊記（画像454）",
+        "次の無番号葉、王室特許と旧い印刷完了記載（画像455）"
+      ],
+      "limitations": "1555年アントウェルペンのステールシウス刊とは刊行地と刊行者が異なる。刊行順の直接の系譜、句の初出、Browneの参照版、電子抜粋の底本は確定しない。",
+      "status": "条件付き",
+      "date_checked": "2026-11-24"
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B11-040",
+      "date": "2026-11-24",
+      "q_ids": [
+        "Q22-03",
+        "Q22-04"
+      ],
+      "query": [
+        "https://www.ustc.ac.uk/editions/1124",
+        "https://www.digitale-sammlungen.de/en/view/bsb10160256?page=5",
+        "https://www.digitale-sammlungen.de/en/view/bsb10160256?page=237",
+        "https://www.digitale-sammlungen.de/en/view/bsb10160256?page=238",
+        "https://www.digitale-sammlungen.de/en/view/bsb10160256?page=454",
+        "https://www.digitale-sammlungen.de/en/view/bsb10160256?page=455",
+        "https://catalogue.bnf.fr/ark:/12148/cb30081630v",
+        "https://gallica.bnf.fr/ark:/12148/bpt6k8702379b",
+        "https://brill.com/fileasset/downloads_products/31765_Guide.pdf",
+        "https://brill.com/fileasset/downloads_products/31933_Titlelist.pdf"
+      ],
+      "search_service": "公開資料の取得・ウェブ検索・該当箇所の照合",
+      "candidate_source_ids": [
+        "S-B11-023",
+        "S-B11-026",
+        "S-B11-027",
+        "S-B11-028",
+        "S-B11-029"
+      ],
+      "result": "バイエルン所蔵本で目的の頁を確認。LyonとSOASの書誌・代理版一覧は画像と区別。別のBnF個体本は書誌からGallicaへたどれるが閲覧できない。",
+      "next_direction": "別個体本の葉や電子抜粋の底本、Browneの引用経路を検証。必要な所蔵館照会は依頼者の同意後。",
+      "all_hits_retained": false
+    }
+  ],
+  "new_unresolved": [],
+  "issue_updates": [
+    {
+      "issue_id": "U-B11-018",
+      "question_ids": [
+        "Q22-03",
+        "Q22-04"
+      ],
+      "source_ids": [
+        "S-B11-023",
+        "S-B11-026",
+        "S-B11-027",
+        "S-B11-028",
+        "S-B11-029"
+      ],
+      "claim_ids": [
+        "C-B11-055"
+      ],
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "progress": "1555年パリ刊の一個体本の第34章末・次章・扉・刊記を確認。",
+      "remaining": "Lyon・SOASの個体本画像、電子抜粋の底本、章末文の初出と版の系譜、Browneの参照版は保留。",
+      "next": "Lyon Rés 147413・317.783とSOAS EB 55.1(60220)の扉、f.104前後、刊記を照合。依頼者の同意後に所蔵館へ照会。"
+    },
+    {
+      "issue_id": "U-B11-021",
+      "question_ids": [
+        "Q22-03",
+        "Q22-04"
+      ],
+      "source_ids": [
+        "S-B11-023",
+        "S-B11-026",
+        "S-B11-027",
+        "S-B11-028",
+        "S-B11-029"
+      ],
+      "claim_ids": [
+        "C-B11-055"
+      ],
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "progress": "1555年パリ刊の一個体本の第34章末・次章・扉・刊記を確認。",
+      "remaining": "Lyon・SOASの個体本画像、電子抜粋の底本、章末文の初出と版の系譜、Browneの参照版は保留。",
+      "next": "Lyon Rés 147413・317.783とSOAS EB 55.1(60220)の扉、f.104前後、刊記を照合。依頼者の同意後に所蔵館へ照会。"
+    }
+  ],
+  "closed_issue_ids": [],
+  "additional_readings": [],
+  "scientific_acceptance_changes": [],
+  "third_party_originals_republished": false,
+  "review_record": "docs/research/audits/2026-11-24/post47-primary-sources/review-cycles.json"
+}

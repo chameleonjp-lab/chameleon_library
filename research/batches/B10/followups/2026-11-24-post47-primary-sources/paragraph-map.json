@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "review_evidence": "docs/research/audits/2026-11-24/post47-primary-sources/review-cycles.json",
+  "paragraphs": [
+    {
+      "batch": "B10",
+      "chapter_id": "CH20",
+      "paragraph_id": "P47-CH20-P001",
+      "replaces_paragraph_id": "P45-CH20-P003",
+      "section": "Nadzikambiaの古い分布記録と測定値を読む",
+      "question_ids": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "claim_ids": [
+        "C-B10-139"
+      ],
+      "source_ids": [
+        "S-B10-047",
+        "S-B10-048",
+        "S-B10-049",
+        "S-B10-050",
+        "S-B10-021",
+        "S-B10-051"
+      ],
+      "text": "マブ山のNadzikambia baylissiでは、2010年の原記載が雄R18055を名前の基準とする。2009年6月2日採集の雌R18056は、別のタイプ標本として記された。2019年の目録の転記本文と、現在のポート・エリザベス博物館の公開一覧も、R18056を追加標本としている。一方、目録を転記したPlaziの配布用の欄では、基準標本と同じ情報だと述べる文の中の「基準標本」が、R18056自身の役割として取り込まれた。博物館が別に公開したデータにも、R18056を基準標本とする記載が二つの欄にある。博物館側の記載が生じた経緯は確認できていない。",
+      "text_sha256": "19d052c97bf8c81851aaec56ebcef6b5e53e70fe9c33fe2af6f73e24c1d9f2a3",
+      "body_characters_excluding_whitespace": 278,
+      "replaces_text_sha256": "31ca31905009838dde7859cc7c8c4be8f462dff3bbbfbec26eec6d817c5f20b6",
+      "source_locations": [
+        {
+          "claim_id": "C-B10-139",
+          "source_ids": [
+            "S-B10-047",
+            "S-B10-048",
+            "S-B10-049",
+            "S-B10-050",
+            "S-B10-021",
+            "S-B10-051"
+          ],
+          "exact_locations": [
+            "2010年原記載pp.167–168、Holotype・Paratypes、p.170 Table 3",
+            "Bayworld公開一覧 Nadzikambia baylissi 節の Holotype・Paratypes",
+            "2019年目録p.5相当のPlazi転記。Paratypes (3) と2234227398を指す構造化項目",
+            "PEM提供元のR18056（6392056645）typeStatus、identificationRemarks、sex、eventDate",
+            "PEM直接配布 occurrence.csv 18044・18045。"
+          ],
+          "record_path": "research/batches/B10/followups/2026-11-24-post47-primary-sources/records.json"
+        }
+      ]
+    },
+    {
+      "batch": "B10",
+      "chapter_id": "CH20",
+      "paragraph_id": "P47-CH20-P002",
+      "replaces_paragraph_id": "P45-CH20-P001",
+      "section": "他の表との関係を保つ",
+      "question_ids": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "claim_ids": [
+        "C-B10-140"
+      ],
+      "source_ids": [
+        "S-B10-021",
+        "S-B10-048",
+        "S-B10-051"
+      ],
+      "text": "Nadzikambia franklinaeの基準となる雄では、全長が原記載本文で158.1ミリメートル、表5で158.4ミリメートルである。表の頭胴長70.3と尾長88.1を足すと158.4になる。追加のタイプ標本は、本文が6と記す一方、列挙は5番号である。所蔵館が直接配布する表では、原記載の表5に載る雌6標本すべてに、この種の追加タイプ標本という記録がある。本文にあるR21667は別の分類群を指す。表5のR21167については、著者が提出した遺伝子配列にも、同じ標本番号と2014年11月27日の採集日が付く。本文の正式な訂正と全長の測定票は見つかっていない。",
+      "text_sha256": "f2ef46fc65a8ce78e40d20823b6e7da5163f074f6d40a711b9d44b7bd3dda3d7",
+      "body_characters_excluding_whitespace": 283,
+      "replaces_text_sha256": "f5e8a3ee5121f33968d36dabe428038fd8550f3e65a15eaf2794d8b506c75d26",
+      "source_locations": [
+        {
+          "claim_id": "C-B10-140",
+          "source_ids": [
+            "S-B10-021",
+            "S-B10-048",
+            "S-B10-051"
+          ],
+          "exact_locations": [
+            "2026年原記載表1・p.224タイプ一覧・p.225表5",
+            "PEM occurrence.csv 21150–21153、21174–21176、21653",
+            "PX857951.1 source feature"
+          ],
+          "record_path": "research/batches/B10/followups/2026-11-24-post47-primary-sources/records.json"
+        }
+      ]
+    },
+    {
+      "batch": "B10",
+      "chapter_id": "CH20",
+      "paragraph_id": "P47-CH20-P003",
+      "replaces_paragraph_id": "P45-CH20-P002",
+      "section": "性別と採集月の対応も残る",
+      "question_ids": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "claim_ids": [
+        "C-B10-141"
+      ],
+      "source_ids": [
+        "S-B10-021",
+        "S-B10-048",
+        "S-B10-051"
+      ],
+      "text": "Nadzikambia goodallaeの自然史欄は、R24395とNHMUK 2025.3274を11月に採った抱卵雌とし、それぞれに卵8個があったと記す。原記載のタイプ一覧ではこの2標本の採集月は12月で、3274の性別も自然史欄と食い違う。ポート・エリザベス博物館が直接配布する表では、R24395は2018年12月3日、R24396は12月4日である。自然史欄のR24296は、同じ表で別の分類群を指す。著者が提出した遺伝子配列の記録では、NHMUKの3273・3274はともに同年12月3日で、採集時の野外番号もたどれる。配列の記録には性別がなく、ロンドン自然史博物館の登録原票は未取得である。卵の数を該当標本や繁殖月へ結び付ける判断は保留する。",
+      "text_sha256": "8c2514ee634d31a3070fb4e6973ccddebf4dda8b9664f08ae5ac572248bdcdaf",
+      "body_characters_excluding_whitespace": 327,
+      "replaces_text_sha256": "652e811161487c34eebd0d8d9ee4b8427c06ee9f18356dd842dc4efe691fc5e8",
+      "source_locations": [
+        {
+          "claim_id": "C-B10-141",
+          "source_ids": [
+            "S-B10-021",
+            "S-B10-048",
+            "S-B10-051"
+          ],
+          "exact_locations": [
+            "2026年原記載表1とpp.228, 230–232（タイプ一覧・自然史・表6）",
+            "PEM occurrence.csv 23568、24393、24395",
+            "PX857960.1、PX857961.1、PX857962.1 source feature"
+          ],
+          "record_path": "research/batches/B10/followups/2026-11-24-post47-primary-sources/records.json"
+        }
+      ]
+    }
+  ]
+}

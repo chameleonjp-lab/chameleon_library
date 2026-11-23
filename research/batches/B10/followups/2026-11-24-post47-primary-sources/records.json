@@ -1,0 +1,456 @@
+{
+  "schema_version": 1,
+  "batch": "B10",
+  "base_commit": "c6c42b4927e0f209596eed12940701341a772387",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-24",
+  "research_date_timezone": "Asia/Tokyo",
+  "version": "v0.2-revised",
+  "author": "/root",
+  "scope": "原記載、所蔵館のタイプ標本公開一覧、配布元の欄、2019年目録の転記を照合する。",
+  "new_sources": [
+    {
+      "id": "S-B10-049",
+      "title": "Bayworld公開タイプ標本一覧（Herpetology）",
+      "publication_date": null,
+      "url": "https://www.bayworld.co.za/pemherptypes",
+      "read_scope": "公開ウェブページの Nadzikambia baylissi 節。ページ上部に2019年目録からの編集と明記。",
+      "date_checked": "2026-11-24",
+      "edition_cutoff": "2026-11-20",
+      "authors": [
+        "Port Elizabeth Museum (Bayworld)"
+      ],
+      "source_type": "所蔵館の公開一覧",
+      "limitations": "公開日の記載なし。2019年の目録からの編集で、標本ラベル・原登録票・正式訂正ではない。",
+      "retrieval": {
+        "http_status": 200,
+        "bytes": 124197,
+        "sha256": "b214054d25de0c058e2af273296d7f8f162d9f090b4b9e87fc8e6c8f0e356f8f"
+      }
+    },
+    {
+      "id": "S-B10-050",
+      "title": "Type specimens in the Port Elizabeth Museum, South Africa, including the historically important Albany Museum collection. Part 2: Reptiles (Squamata)",
+      "publication_date": "2019-04-01",
+      "url": "https://treatment.plazi.org/GgServer/xml/1D7C4D01FFD5FFBCBE8DFAB2FD61A0CE",
+      "read_scope": "Plaziが公開する刊行目録のp.5相当の転記。Nadzikambia baylissi 節と R18056 の構造化項目。",
+      "date_checked": "2026-11-24",
+      "edition_cutoff": "2026-11-20",
+      "authors": [
+        "Werner Conradie",
+        "William R. Branch",
+        "Gillian Watson"
+      ],
+      "year": 2019,
+      "doi": "10.11646/zootaxa.4576.1.1",
+      "urls": [
+        "https://doi.org/10.11646/zootaxa.4576.1.1",
+        "https://www.mapress.com/zt/article/view/zootaxa.4576.1.1",
+        "https://treatment.plazi.org/GgServer/xml/1D7C4D01FFD5FFBCBE8DFAB2FD61A0CE",
+        "https://treatment.plazi.org/GgServer/xhtml/1D7C4D01FFD5FFBCBE8DFAB2FD61A0CE"
+      ],
+      "source_type": "所蔵館担当者による刊行目録。該当節の転記を取得。",
+      "retrieval": {
+        "http_status": 200,
+        "bytes": 16521,
+        "sha256": "cd3bff6e808a3ea9613284eee5434768f0494938c108982d8f55551b39497cde"
+      },
+      "limitations": "出版社の誌面画像は未取得。転記の文章と構造化項目は同じ配布ファイルに入るが、相互に値が異なる。",
+      "publication": "Zootaxa 4576(1): 1–45"
+    },
+    {
+      "id": "S-B10-051",
+      "title": "GenBank 16S配列の提出者項目（PX857951.1、PX857960.1、PX857961.1、PX857962.1）",
+      "publication_date": "2026-08-01（4件のEntrez create/update dateとLOCUS日付。提出日は2026-01-13）",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=PX857951%2CPX857960%2CPX857961%2CPX857962&rettype=gb&retmode=text",
+      "read_scope": "4配列のLOCUS、SOURCE、source feature（isolate、specimen_voucher、collection_date）、Direct Submission。",
+      "date_checked": "2026-11-24",
+      "edition_cutoff": "2026-11-20",
+      "authors": [
+        "K.A. Tolley（提出記録）"
+      ],
+      "year": 2026,
+      "source_type": "著者提出の配列記録",
+      "urls": [
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=PX857951%2CPX857960%2CPX857961%2CPX857962&rettype=gb&retmode=text",
+        "https://www.ncbi.nlm.nih.gov/nuccore/PX857951.1",
+        "https://www.ncbi.nlm.nih.gov/nuccore/PX857960.1",
+        "https://www.ncbi.nlm.nih.gov/nuccore/PX857961.1",
+        "https://www.ncbi.nlm.nih.gov/nuccore/PX857962.1",
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=nuccore&id=PX857951%2CPX857960%2CPX857961%2CPX857962&retmode=json"
+      ],
+      "retrieval": {
+        "http_status": 200,
+        "bytes": 9908,
+        "sha256": "f6210b0ed2ecbc27b0c53c0bd87765f9632093e7fe3b8ca4f2b6567c906d8c09"
+      },
+      "limitations": "4配列の提出欄に性とタイプ指定はない。提出者の標本対応で、所蔵館の現物ラベルや登録票の独立確認ではない。表示学名は提出時の仮称。"
+    }
+  ],
+  "new_claims": [
+    {
+      "id": "C-B10-139",
+      "q_ids": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "sources": [
+        "S-B10-047",
+        "S-B10-048",
+        "S-B10-049",
+        "S-B10-050",
+        "S-B10-021",
+        "S-B10-051"
+      ],
+      "claim": "Bayworld公開一覧と2019年目録p.5の転記本文は、R18055を基準標本、2009-06-02採集のR18056を追加のタイプ標本とする。Plazi転記のR18056に付いた機械処理用typeStatusはholotypeで、同じ転記の本文と一致しない。別経路のPEM提供項目でもtypeStatusとidentificationRemarksがholotypeを示す。 同じPEMの直接配布元CSVの18045行に二欄とも存在する。Plaziが関連づけた旧GBIF番号2234227398は現行URLで404。",
+      "exact_locations": [
+        "2010年原記載pp.167–168、Holotype・Paratypes、p.170 Table 3",
+        "Bayworld公開一覧 Nadzikambia baylissi 節の Holotype・Paratypes",
+        "2019年目録p.5相当のPlazi転記。Paratypes (3) と2234227398を指す構造化項目",
+        "PEM提供元のR18056（6392056645）typeStatus、identificationRemarks、sex、eventDate",
+        "PEM直接配布 occurrence.csv 18044・18045。"
+      ],
+      "limitations": "所蔵館一覧と2019年の刊行目録は独立した測定ではない。二経路の誤記が同じ原因かは不明。登録原票、ラベル、測定票、正式訂正は未取得。",
+      "status": "条件付き",
+      "date_checked": "2026-11-24"
+    },
+    {
+      "id": "C-B10-140",
+      "q_ids": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "sources": [
+        "S-B10-021",
+        "S-B10-048",
+        "S-B10-051"
+      ],
+      "claim": "公開元CSVでは2026年原記載表5の雌6標本（R21164、R21166、R21167、R21188〜R21190）がすべてfranklinaeの雌のparatypeと記される。R21667は別分類群。GenBank PX857951.1の標本欄もR21167、野外番号MOZ14-257、2014-11-27。原記載本文の番号・列挙の違いと、全長の正値は保留。",
+      "exact_locations": [
+        "2026年原記載表1・p.224タイプ一覧・p.225表5",
+        "PEM occurrence.csv 21150–21153、21174–21176、21653",
+        "PX857951.1 source feature"
+      ],
+      "limitations": "公開元の行と著者提出データの照合。登録原票と正式訂正、長さの測定原票は未取得。博物館側の記録番号WC-3417と著者の野外番号MOZ14-257を同じ欄と扱わない。",
+      "status": "条件付き",
+      "date_checked": "2026-11-24"
+    },
+    {
+      "id": "C-B10-141",
+      "q_ids": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "sources": [
+        "S-B10-021",
+        "S-B10-048",
+        "S-B10-051"
+      ],
+      "claim": "私たちが取得した公開元CSVではR24296は別分類群。R24395（MOZ17-296、2018-12-03）とR24396（MOZ17-298、2018-12-04）の性欄は空欄。著者提出の16SではPX857960.1／PX857961.1／PX857962.1が3273／R24395／3274をそれぞれMOZ17-295／296／297とし、3件とも2018-12-03。採集日の対応は追えるが、GenBankに性欄はない。",
+      "exact_locations": [
+        "2026年原記載表1とpp.228, 230–232（タイプ一覧・自然史・表6）",
+        "PEM occurrence.csv 23568、24393、24395",
+        "PX857960.1、PX857961.1、PX857962.1 source feature"
+      ],
+      "limitations": "配列の提出欄はNHMUKの所蔵台帳の独立照合ではない。46/43の測定対象、3273・3274の性、抱卵の8個という報告が指す標本と繁殖月は未確定。",
+      "status": "条件付き",
+      "date_checked": "2026-11-24"
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B10-062",
+      "date": "2026-11-24",
+      "q_ids": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "query": [
+        "https://www.bayworld.co.za/pemherptypes",
+        "https://doi.org/10.11646/zootaxa.4576.1.1",
+        "https://treatment.plazi.org/GgServer/xml/1D7C4D01FFD5FFBCBE8DFAB2FD61A0CE",
+        "https://api.gbif.org/v1/occurrence/6392056645/verbatim?locale=en",
+        "https://specify.bayworld.saiab.ac.za/static/depository/export_feed/pem_dwcr.zip",
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=PX857951%2CPX857960%2CPX857961%2CPX857962&rettype=gb&retmode=text",
+        "https://api.gbif.org/v1/occurrence/2234227398/verbatim",
+        "https://data.nhm.ac.uk/api/3/action/vds_multi_query"
+      ],
+      "search_service": "公開資料の取得・ウェブ検索・該当箇所の照合",
+      "candidate_source_ids": [
+        "S-B10-047",
+        "S-B10-048",
+        "S-B10-049",
+        "S-B10-050",
+        "S-B10-021",
+        "S-B10-051"
+      ],
+      "result": "所蔵館ページを直接取得。2019年目録の転記本文と同ファイルの構造化項目、および別経路のPEM提供項目を照合した。 PEMの直接配布元CSVと著者提出4配列を取得。旧GBIF番号2234227398の通常表示と提供項目はともに404。 NHMUKの公開検索は2025.3273/3274とMOZ17-295/297で0件。比較用番号2022.612で1行が返ることを確認した。公開検索の0件は内部台帳にないという意味ではない。",
+      "next_direction": "PEMのR18056原登録票・標本ラベル、R18055・R18445の全長測定票を照会。連絡は依頼者の同意後。",
+      "all_hits_retained": false
+    }
+  ],
+  "new_unresolved": [],
+  "issue_updates": [
+    {
+      "issue_id": "U-B10-033",
+      "question_ids": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "source_ids": [
+        "S-B10-047",
+        "S-B10-048",
+        "S-B10-049",
+        "S-B10-050",
+        "S-B10-021",
+        "S-B10-051"
+      ],
+      "claim_ids": [
+        "C-B10-139"
+      ],
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "progress": "所蔵館の公開一覧を直接読み、2019年目録の転記本文と構造化項目の違い、PEM提供項目の違いを確認した。",
+      "remaining": "所蔵館一覧と2019年の刊行目録は独立した測定ではない。二経路の誤記が同じ原因かは不明。登録原票、ラベル、測定票、正式訂正は未取得。 R18055・R18445の全長の正値は決められない。",
+      "next": "Port Elizabeth Museum (Bayworld)の爬虫類標本担当。R18056の原登録票とラベル、R18055・R18445の測定票を指定。依頼者の同意後に連絡。"
+    },
+    {
+      "issue_id": "U-B10-028",
+      "question_ids": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "source_ids": [
+        "S-B10-021",
+        "S-B10-048",
+        "S-B10-051"
+      ],
+      "claim_ids": [
+        "C-B10-140"
+      ],
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "progress": "直接配布の雌6行と、R21167の著者提出配列の標本番号・採集日を照合。",
+      "remaining": "原記載本文の列挙5と表の雌6、R21667/R21167、158.1/158.4 mmの正式な整理に必要な原票を未取得。",
+      "next": "PEMの登録票・測定票と、記載著者の元集計または正式訂正。照会は依頼者同意後。"
+    },
+    {
+      "issue_id": "U-B10-032",
+      "question_ids": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "source_ids": [
+        "S-B10-021",
+        "S-B10-048",
+        "S-B10-051"
+      ],
+      "claim_ids": [
+        "C-B10-141"
+      ],
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "progress": "PEMの採集日に加え、著者提出配列からNHMUKの2番号と野外番号の対応、12月3日の欄を確認。",
+      "remaining": "NHMUK所蔵票、PEMのラベルと測定票、46/43の採否一覧は未取得。番号・性・抱卵の対応と繁殖月の結論は保留。",
+      "next": "NHMUKの爬虫類担当とPEMの標本担当、および記載著者。対象は3273/3274、R24395/R24396、測定46/43。依頼者同意後。"
+    }
+  ],
+  "closed_issue_ids": [],
+  "additional_readings": [
+    {
+      "source_id": "S-B10-048",
+      "date_checked": "2026-11-24",
+      "url": "https://api.gbif.org/v1/occurrence/6392056645/verbatim?locale=en",
+      "read_scope": "提供項目のtypeStatus・identificationRemarks・sex・eventDate。性と日付の一致は原記載と比較。"
+    },
+    {
+      "source_id": "S-B10-048",
+      "date_checked": "2026-11-24",
+      "url": "https://specify.bayworld.saiab.ac.za/static/depository/export_feed/pem_dwcr.zip",
+      "read_scope": "所蔵館が直接配布する標本データの圧縮ファイル。eml.xmlのpubDate 2026-10-03、meta.xmlの欄定義、ヘッダーなしoccurrence.csvの全28,728論理行を検索した。行番号はカンマ区切り・UTF-8のCSVとして読んだ1始まり。",
+      "retrieval": {
+        "http_status": 200,
+        "bytes": 4133749,
+        "sha256": "8c3695cdcc776a635421efa39732ac5c408986779fc0552ebce26c0d485c77c8"
+      },
+      "provider_rows": [
+        {
+          "csv_record": 18042,
+          "catalogNumber": "PEM R18053",
+          "scientificName": "Nadzikambia baylissi",
+          "sex": "",
+          "lifeStage": "Hatchling",
+          "eventDate": "2009-05-27",
+          "typeStatus": "paratype",
+          "identificationRemarks": "",
+          "recordNumber": ""
+        },
+        {
+          "csv_record": 18043,
+          "catalogNumber": "PEM R18054",
+          "scientificName": "Nadzikambia baylissi",
+          "sex": "Female",
+          "lifeStage": "",
+          "eventDate": "2009-05-29",
+          "typeStatus": "allotype",
+          "identificationRemarks": "",
+          "recordNumber": ""
+        },
+        {
+          "csv_record": 18044,
+          "catalogNumber": "PEM R18055",
+          "scientificName": "Nadzikambia baylissi",
+          "sex": "Male",
+          "lifeStage": "",
+          "eventDate": "2009-05-30",
+          "typeStatus": "holotype",
+          "identificationRemarks": "",
+          "recordNumber": ""
+        },
+        {
+          "csv_record": 18045,
+          "catalogNumber": "PEM R18056",
+          "scientificName": "Nadzikambia baylissi",
+          "sex": "Female",
+          "lifeStage": "",
+          "eventDate": "2009-06-02",
+          "typeStatus": "holotype",
+          "identificationRemarks": "Holotype. Nadzikambia baylissi",
+          "recordNumber": ""
+        },
+        {
+          "csv_record": 21150,
+          "catalogNumber": "PEM R21164",
+          "scientificName": "Nadzikambia franklinae",
+          "sex": "Female",
+          "lifeStage": "",
+          "eventDate": "2014-11-27",
+          "typeStatus": "paratype",
+          "identificationRemarks": "",
+          "recordNumber": "WC-3414"
+        },
+        {
+          "csv_record": 21151,
+          "catalogNumber": "PEM R21165",
+          "scientificName": "Nadzikambia franklinae",
+          "sex": "Male",
+          "lifeStage": "",
+          "eventDate": "2014-11-27",
+          "typeStatus": "Holotype",
+          "identificationRemarks": "",
+          "recordNumber": "WC-3415"
+        },
+        {
+          "csv_record": 21152,
+          "catalogNumber": "PEM R21166",
+          "scientificName": "Nadzikambia franklinae",
+          "sex": "Female",
+          "lifeStage": "",
+          "eventDate": "2014-11-27",
+          "typeStatus": "paratype",
+          "identificationRemarks": "",
+          "recordNumber": "WC-3416"
+        },
+        {
+          "csv_record": 21153,
+          "catalogNumber": "PEM R21167",
+          "scientificName": "Nadzikambia franklinae",
+          "sex": "Female",
+          "lifeStage": "",
+          "eventDate": "2014-11-27",
+          "typeStatus": "paratype",
+          "identificationRemarks": "",
+          "recordNumber": "WC-3417"
+        },
+        {
+          "csv_record": 21174,
+          "catalogNumber": "PEM R21188",
+          "scientificName": "Nadzikambia franklinae",
+          "sex": "Female",
+          "lifeStage": "",
+          "eventDate": "2014-11-29",
+          "typeStatus": "paratype",
+          "identificationRemarks": "",
+          "recordNumber": "WC-3420"
+        },
+        {
+          "csv_record": 21175,
+          "catalogNumber": "PEM R21189",
+          "scientificName": "Nadzikambia franklinae",
+          "sex": "Female",
+          "lifeStage": "",
+          "eventDate": "2014-11-29",
+          "typeStatus": "paratype",
+          "identificationRemarks": "",
+          "recordNumber": "WC-3421"
+        },
+        {
+          "csv_record": 21176,
+          "catalogNumber": "PEM R21190",
+          "scientificName": "Nadzikambia franklinae",
+          "sex": "Female",
+          "lifeStage": "",
+          "eventDate": "2014-11-29",
+          "typeStatus": "paratype",
+          "identificationRemarks": "",
+          "recordNumber": "WC-3333"
+        },
+        {
+          "csv_record": 21653,
+          "catalogNumber": "PEM R21667",
+          "scientificName": "Pelomedusa subrufa",
+          "sex": "",
+          "lifeStage": "",
+          "eventDate": "2012-12-01",
+          "typeStatus": "",
+          "identificationRemarks": "Pelomedusa subrufa",
+          "recordNumber": ""
+        },
+        {
+          "csv_record": 23568,
+          "catalogNumber": "PEM R24296",
+          "scientificName": "Cryptactites peringueyi",
+          "sex": "",
+          "lifeStage": "",
+          "eventDate": "2018-08-15",
+          "typeStatus": "",
+          "identificationRemarks": "",
+          "recordNumber": "WC-6531"
+        },
+        {
+          "csv_record": 24393,
+          "catalogNumber": "PEM R24395",
+          "scientificName": "Nadzikambia goodallae",
+          "sex": "",
+          "lifeStage": "",
+          "eventDate": "2018-12-03",
+          "typeStatus": "paratype",
+          "identificationRemarks": "",
+          "recordNumber": "MOZ17-296"
+        },
+        {
+          "csv_record": 24395,
+          "catalogNumber": "PEM R24396",
+          "scientificName": "Nadzikambia goodallae",
+          "sex": "",
+          "lifeStage": "",
+          "eventDate": "2018-12-04",
+          "typeStatus": "paratype",
+          "identificationRemarks": "",
+          "recordNumber": "MOZ17-298"
+        }
+      ],
+      "limitations": "公開用の書き出し。所蔵館の登録原票、ラベル画像、寸法原票ではない。NHMUK 2025.3273／3274とMOZ17-295／297の行はこの配布範囲で確認できない。"
+    }
+  ],
+  "scientific_acceptance_changes": [],
+  "third_party_originals_republished": false,
+  "review_record": "docs/research/audits/2026-11-24/post47-primary-sources/review-cycles.json"
+}

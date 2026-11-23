@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "review_evidence": "docs/research/audits/2026-11-24/post47-primary-sources/review-cycles.json",
+  "paragraphs": [
+    {
+      "batch": "B02",
+      "chapter_id": "CH06",
+      "paragraph_id": "P47-CH06-P001",
+      "replaces_paragraph_id": "P45-CH06-P001",
+      "section": "長さ、成長、年齢を測り分ける",
+      "question_ids": [
+        "Q06-05"
+      ],
+      "claim_ids": [
+        "C-B02-141",
+        "C-B02-142",
+        "C-B02-143",
+        "C-B02-144",
+        "C-B02-145",
+        "C-B02-146"
+      ],
+      "source_ids": [
+        "S-B02-056",
+        "S-B02-074",
+        "S-B07-020",
+        "S-B07-020"
+      ],
+      "text": "2017年のキリンディの研究で、成体ラボードカメレオンの捕獲表には雄398行、雌526行がある。雄の1行は頭胴長が数値で記されず、測定値のある行は雄397、雌526だった。同じ番号で日付や捕獲回が違う記録があり、LM111は2014年と2015年の両方に捕獲回1と記される。番号の種類を数えると雄327、雌373、年欄と番号を組にすると雄363、雌461になる。雌2行は年欄と日付欄の年が食い違い、日付を使うと雌は459になる。捕獲回が1の行は雄361、雌460だった。どの集計でも、論文の成体の平均値に添えられた雄344、雌500は再現できない。学位論文にも成体は雄344、雌500と載る。別に使われた全齢の成長曲線にも、公開表を季節別に数え直した値と合わない箇所がある。平均に使った行や再捕獲の扱いを決めるには、元の採否一覧と個体番号の対応が必要である。",
+      "text_sha256": "6e7ab2901f7cf6f28a947c4294c00f929f116b8da4fa653995b50c3cdc588f5e",
+      "body_characters_excluding_whitespace": 379,
+      "replaces_text_sha256": "a41cd1e76e222142cd251931dd17abb636e63382ef5ca6bccab7c678019f35cf",
+      "source_locations": [
+        {
+          "claim_id": "C-B02-141",
+          "record_path": "research/batches/B02/followups/2026-11-23-kirindy-dataset/records.json",
+          "exact_locations": [
+            "既存の主張の該当箇所を引き継ぐ。"
+          ]
+        },
+        {
+          "claim_id": "C-B02-142",
+          "record_path": "research/batches/B02/followups/2026-11-23-kirindy-dataset/records.json",
+          "exact_locations": [
+            "既存の主張の該当箇所を引き継ぐ。"
+          ]
+        },
+        {
+          "claim_id": "C-B02-143",
+          "source_ids": [
+            "S-B02-056",
+            "S-B02-074"
+          ],
+          "exact_locations": [
+            "Dataset 1「Capure-mark-recapture study」A2:J1466。列A年、D種、E性、F ID、G捕獲回、H齢、I頭胴長",
+            "原論文印刷p.2 Results / Capture-mark-recapture study",
+            "列Aの年と列Cの日付の年が異なる成体雌は1104、1105行。対応する2014年の同ID成体行は218、219行。"
+          ],
+          "record_path": "research/batches/B02/followups/2026-11-23-post45-primary-sources/records.json"
+        },
+        {
+          "claim_id": "C-B02-144",
+          "source_ids": [
+            "S-B02-056",
+            "S-B02-074"
+          ],
+          "exact_locations": [
+            "Dataset 1 行580、1238、列A・C・F・G",
+            "原論文印刷p.4 Methods / Capture-mark-recapture",
+            "Dataset 1 行447、452。列A・C・F・G。"
+          ],
+          "record_path": "research/batches/B02/followups/2026-11-23-post45-primary-sources/records.json"
+        },
+        {
+          "claim_id": "C-B02-145",
+          "source_ids": [
+            "S-B02-056",
+            "S-B02-074",
+            "S-B07-020"
+          ],
+          "exact_locations": [
+            "2017年原論文p.2 Fig.1とResults、p.4 Methods",
+            "Dataset 1の野外捕獲表、行893–894、1104–1105、1408–1409、列A・C・F・G・I"
+          ],
+          "record_path": "research/batches/B02/followups/2026-11-24-post47-primary-sources/records.json"
+        },
+        {
+          "claim_id": "C-B02-146",
+          "source_ids": [
+            "S-B02-056",
+            "S-B02-074",
+            "S-B07-020"
+          ],
+          "exact_locations": [
+            "2017年論文p.2 Resultsとp.4 Methods",
+            "学位論文p.25と章末p.29",
+            "学位論文第3章p.32／PDF36、序論"
+          ],
+          "record_path": "research/batches/B02/followups/2026-11-24-post47-primary-sources/records.json"
+        }
+      ]
+    }
+  ]
+}
