@@ -1,0 +1,30 @@
+{
+  "initial_manifest": "docs/research/audits/2026-11-23/scientific-completion/drafts/v0.1-management-initial-manifest.json",
+  "review_path": "docs/research/audits/2026-11-23/scientific-completion/tooling/management-output-review-v0.1.json",
+  "review_sha256": "fea684202608085f9bf13bfed3b3fc62dc1288e9cd03cb6636e6aa968cec6779",
+  "decisions": [
+    {
+      "id": "MO-R01",
+      "decision": "adopt",
+      "before": "全2頁読了と記録したCITES決議を一般資料のpartialにしていた。",
+      "after": "一般資料のfullへ反映。原著研究論文のfull4には加算しない。",
+      "reason": "元の取得範囲の明記へ一致させる。"
+    },
+    {
+      "id": "MO-R02",
+      "decision": "adopt",
+      "before": "統合稿11段落の43箇所が移管前B19 wrapperを指していた。",
+      "after": "正規主張台帳へ解決し、以前の参照をinherited欄へ保存。",
+      "reason": "著者固定稿を保ち、現在の正本へ直接たどる。",
+      "evidence": "research/batches/B19/followups/2026-11-23-integrated-book/canonical-reference-adjustments.json"
+    }
+  ],
+  "source_coverage_changes": "原著区分212、読了明記最小4、部分167、要旨30。独立確認の分類修正を反映、本文・受入・原台帳を変更しない。",
+  "additional_precision": "B15次作業の同一56個体という略記を、既報56個体6群と個体ごとの対応が必要という表現に限定。科学本文HH-CH27-P013の既存留保と一致させる。",
+  "management_generator": {
+    "path": "scripts/build_scientific_management.py",
+    "sha256": "c02afe785507c0f9dcc2a20584037d35c2aaa726b96bbbb28c2eeb008fa73a19"
+  },
+  "recount_revision": "current-recount-revision-v3.json",
+  "body_and_acceptance_counts_unchanged": true
+}

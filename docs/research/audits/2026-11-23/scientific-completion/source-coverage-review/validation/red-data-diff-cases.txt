@@ -1,0 +1,27 @@
+............F...F.....
+======================================================================
+FAIL: test_figshare_metadata_does_not_promote_abstract_only_parent (test_source_coverage.SourceCoverageTests.test_figshare_metadata_does_not_promote_abstract_only_parent)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/ff30c1aff7b2/chameleon_library/tests/test_source_coverage.py", line 137, in test_figshare_metadata_does_not_promote_abstract_only_parent
+    self.assertEqual(groups[0]['original_article_reading'],'abstract_only')
+AssertionError: 'partial_text' != 'abstract_only'
+- partial_text
++ abstract_only
+
+
+======================================================================
+FAIL: test_indexed_methods_read_in_japanese_survive_unavailable_whole_text (test_source_coverage.SourceCoverageTests.test_indexed_methods_read_in_japanese_survive_unavailable_whole_text)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/ff30c1aff7b2/chameleon_library/tests/test_source_coverage.py", line 127, in test_indexed_methods_read_in_japanese_survive_unavailable_whole_text
+    self.assertEqual(classify_reading(event),'partial_text')
+AssertionError: 'abstract_only' != 'partial_text'
+- abstract_only
++ partial_text
+
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.056s
+
+FAILED (failures=2)

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/mechanisms_evolution",
+  "operation": "v0.3独立再確認後の小差分を、別担当として最終確認",
+  "human_peer_review": false,
+  "checked_at_utc": "2026-11-22T17:41:58.322036+00:00",
+  "target_manifest": "research/batches/B19/followups/2026-11-23-history-human/drafts/v0.4-reviewed/manifest.json",
+  "target_manifest_sha256": "8de3b900a2fa1b93fecb05ca4f7c6d3ed384a986d2ef95deb808d1ec824c7840",
+  "target_files_verified": 22,
+  "prior_review_path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/reviews/history-human-v0.3-recheck.json",
+  "prior_review_sha256": "623f94c89b3238efc50a186b377041d54dc9e90d2eb9dd6ada76b882a2a812ce",
+  "old_15_paragraph_texts_unchanged": true,
+  "new_paragraph": {
+    "paragraph_id": "HH-CH28-P025",
+    "text_sha256": "48006cae014e786105b0bf71c8e9a41c5bcbdc482f03de92942535b8f8952f57",
+    "only_change": "「この表は」→「ここで説明した由来区分は」",
+    "claim_and_source_ids_unchanged": true,
+    "scientific_claim_change": false
+  },
+  "resolved_findings": [
+    {
+      "id": "HH-ME-R06",
+      "status": "解消",
+      "detail": "SA-HH-011、C-B15-095の位置、段落位置をMethods/Results pp1924–1926とTable4 p1927へ分け、Web抽出による位置・原PDF画像未確認を記した。前回の原著本文の独立確認と一致。"
+    },
+    {
+      "id": "HH-ME-R07",
+      "status": "解消",
+      "detail": "存在しない表への参照を実在する説明へ置換。追加原著再読とはしていない。"
+    }
+  ],
+  "additional_crosswalk_check": {
+    "paragraph_id": "HH-CH26-P024",
+    "claim_records": [
+      {
+        "claim_id": "C-B15-053",
+        "exact_locations_match": true,
+        "source_record_path": "research/batches/B15/followups/2026-11-22-observation-book/claims.json",
+        "source_record_sha256": "72bf815c36d2721bd938693a4aa40e61c6873d4d079b08a10fa0287d68621315"
+      },
+      {
+        "claim_id": "C-B15-057",
+        "exact_locations_match": true,
+        "source_record_path": "research/batches/B15/followups/2026-11-22-observation-book/claims.json",
+        "source_record_sha256": "72bf815c36d2721bd938693a4aa40e61c6873d4d079b08a10fa0287d68621315"
+      },
+      {
+        "claim_id": "C-B15-059",
+        "exact_locations_match": true,
+        "source_record_path": "research/batches/B15/followups/2026-11-22-observation-book/claims.json",
+        "source_record_sha256": "72bf815c36d2721bd938693a4aa40e61c6873d4d079b08a10fa0287d68621315"
+      },
+      {
+        "claim_id": "C-B15-060",
+        "exact_locations_match": true,
+        "source_record_path": "research/batches/B15/followups/2026-11-22-observation-book/claims.json",
+        "source_record_sha256": "72bf815c36d2721bd938693a4aa40e61c6873d4d079b08a10fa0287d68621315"
+      }
+    ],
+    "result": "既存4主張のexact_locationsと参照先に一致。本文・C/S番号不変。元資料の新たな全面再読ではない。"
+  },
+  "timeline_two_records_unchanged": true,
+  "question_Q28_02_eight_paragraph_evidence_objects_unchanged": true,
+  "Q28_02_acceptance_recommendation": "v0.3で確認した正式質問全体の受入推薦を、本文・原資料の範囲が同じv0.4へ継続する。正式採用はrootの判断。",
+  "recommendation_count": 1,
+  "new_scientific_acceptance_by_reviewer": 0,
+  "whole_chapter_acceptance": false,
+  "independent_final_recheck_completed": true,
+  "new_findings": [],
+  "remaining_operation": "rootによる各B正本への同一行輸出と、その変換一致の独立点検。固定稿を変更しない。"
+}

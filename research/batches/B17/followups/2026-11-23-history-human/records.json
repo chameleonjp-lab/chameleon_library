@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "batch": "B17",
+  "edition_cutoff": "2026-11-20",
+  "scope": "別担当再確認を終えた研究記録の担当別正本。科学的主張・値・取得範囲は保存し、担当質問と他章への再利用を分ける。",
+  "new_sources": [],
+  "new_claims": [
+    {
+      "id": "C-B17-036",
+      "q_ids": [
+        "Q29-02",
+        "Q29-05"
+      ],
+      "sources": [
+        "S-B17-016"
+      ],
+      "claim": "2009年Oahuの採集計12個体を扱う胃内容物研究は、導入個体群が在来の陸貝・昆虫を食べた直接証拠を示す。希少陸貝調査中の偶発発見に、後のカメレオン探索が続く標本であり、島全体の無作為標本ではない。",
+      "evidence_type": "原資料確認",
+      "exact_locations": [
+        "MethodsとResults PDF2",
+        "Discussion PDF3–5"
+      ],
+      "conditions": "指定した版・対象・閲覧範囲に限定。",
+      "limitations": "食べたことと在来獲物の減少率・絶滅寄与は別。A.mustelina4対1+2の不一致を保留。原産地個体群の保全評価を導入先へ移さない。",
+      "importance": "重要",
+      "status": "条件付き",
+      "adoption": "制限を明記して採用",
+      "date_checked": "2026-11-23",
+      "source_recheck": "作成者の原資料確認と、v0.3本文への別担当再確認。原資料の独立再読範囲はレビュー票に限定する。",
+      "independent_review": {
+        "status": "本主張を用いたv0.3段落への別担当再確認済み。v0.4差分は確認待ち。",
+        "reviewer": "/root/mechanisms_evolution",
+        "review_path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/reviews/history-human-v0.3-recheck.json",
+        "review_sha256": "623f94c89b3238efc50a186b377041d54dc9e90d2eb9dd6ada76b882a2a812ce",
+        "human_peer_review": false,
+        "v03_recheck_completed": true,
+        "v04_delta_recheck_completed": false
+      },
+      "updates_existing_claims": [
+        "C-B17-016"
+      ]
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B17-023",
+      "date": "2026-11-23",
+      "utc_date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "method": "Web検索・公開原資料の取得／該当箇所閲読",
+      "query": "A reptilian smoking gun Holland2009 2010 fulltext",
+      "q_ids": [
+        "Q29-02",
+        "Q29-05"
+      ],
+      "sources": [
+        "S-B17-016"
+      ],
+      "urls": [
+        "https://manoa.hawaii.edu/hpicesu/DPW/2010_YER/024.pdf"
+      ],
+      "result": "出版社要旨、著者公開本文、Hawaii大学公開PDFを取得。12個体のMethods/Resultsと数値不一致を再確認。",
+      "limitations": "記載した取得・閲読範囲のみ。未取得資料を読了としない。",
+      "next": "被食個数の訂正、獲物個体群影響の後続研究。"
+    },
+    {
+      "id": "L-B17-024",
+      "date": "2026-11-23",
+      "utc_date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "method": "Web検索・公開原資料の取得／該当箇所閲読",
+      "query": "Calumma tarzan IUCN2025 assessment Green Status supplementary",
+      "q_ids": [
+        "Q29-01",
+        "Q29-03"
+      ],
+      "sources": [
+        "S-B17-018"
+      ],
+      "urls": [
+        "https://nc.iucnredlist.org/redlist/content/attachment_files/Green_Status_Supplementary_Information_193482_Calumma_tarzan.pdf"
+      ],
+      "result": "公式補足URLは403。2025-1変更表の確認を原評価全文へ格上げしない。",
+      "limitations": "記載した取得・閲読範囲のみ。未取得資料を読了としない。",
+      "next": "正式評価・補足の適法な公開版を取得し、評価年月と判定根拠を確認。"
+    }
+  ],
+  "new_unresolved": [],
+  "new_figures": [],
+  "new_history_records": [],
+  "issue_updates": [
+    {
+      "existing_id": "U-B17-012",
+      "candidate_status": "再確認・継続",
+      "resolved_scope": "Hawaii大学原著PDFを再取得し12個体の方法・捕食証拠を確認。A.mustelina4対1+2は残る。",
+      "closed": false
+    }
+  ],
+  "source_reviewed_records": "research/batches/B19/followups/2026-11-23-history-human/scientific-records.json",
+  "source_reviewed_records_sha256": "3fb692f6de2f9721f7ef6e748ce5e3abc43c0a9d9144c33476f025e0ab8cb8da",
+  "scientific_completion": false
+}

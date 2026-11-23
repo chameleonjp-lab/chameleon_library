@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "edition_cutoff": "2026-11-20",
-  "base_main": "e982b94cdf6e7c57e885ea0ac2a986b13b633cd1",
-  "note": "PR42の全193ファイル・175,002字を復旧コミット0e1af3103efe7e27b2075cd9b76ea99187b8bebaにバイト一致で保全。main向けDraft PR43で追加原資料確認と本文改訂を提案する。旧稿・固定稿は保持し、統合複製は加算しない。180,699字の未送信稿を回収した証拠はない。",
+  "base_main": "1b91d3ebfc904563159bce564c10bdd705fd7035",
+  "note": "PR43は2026-11-23 01:17:24JSTにmainへマージ済み。main実ファイルはc7540be4と同一で、200235字969段落を再集計した。今回の追加・置換を最新mainから新しいmain向けDraft PRとして提案する。旧稿・固定稿と元IDは保持し、閲覧複製は計数しない。",
   "segments": [
     {
       "chapter_id": "CH20",
@@ -234,6 +234,181 @@
       "manuscript_path": "research/batches/B19/followups/2026-11-22-main-recovery-editorial/CH25-replacement.md",
       "paragraph_map": "research/batches/B19/followups/2026-11-22-main-recovery-editorial/paragraph-map.json",
       "selected": true
+    },
+    {
+      "chapter_id": "CH02",
+      "origin": "2026-11-23-selection-originals",
+      "manuscript_path": "research/batches/B10/followups/2026-11-23-selection-originals/CH02-replacement.md",
+      "paragraph_map": "research/batches/B10/followups/2026-11-23-selection-originals/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH20",
+      "origin": "2026-11-23-selection-originals",
+      "manuscript_path": "research/batches/B10/followups/2026-11-23-selection-originals/CH20-additions.md",
+      "paragraph_map": "research/batches/B10/followups/2026-11-23-selection-originals/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH11",
+      "origin": "2026-11-23-ecology-regions",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-ecology-regions/CH11.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-ecology-regions/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH12",
+      "origin": "2026-11-23-ecology-regions",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-ecology-regions/CH12.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-ecology-regions/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH13",
+      "origin": "2026-11-23-ecology-regions",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-ecology-regions/CH13.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-ecology-regions/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH14",
+      "origin": "2026-11-23-ecology-regions",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-ecology-regions/CH14.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-ecology-regions/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH15",
+      "origin": "2026-11-23-ecology-regions",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-ecology-regions/CH15.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-ecology-regions/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH16",
+      "origin": "2026-11-23-ecology-regions",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-ecology-regions/CH16.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-ecology-regions/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH17",
+      "origin": "2026-11-23-ecology-regions",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-ecology-regions/CH17.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-ecology-regions/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH18",
+      "origin": "2026-11-23-ecology-regions",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-ecology-regions/CH18.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-ecology-regions/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH19",
+      "origin": "2026-11-23-ecology-regions",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-ecology-regions/CH19.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-ecology-regions/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH21",
+      "origin": "2026-11-23-history-human",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-history-human/chapters/CH21.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-history-human/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH22",
+      "origin": "2026-11-23-history-human",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-history-human/chapters/CH22.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-history-human/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH23",
+      "origin": "2026-11-23-history-human",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-history-human/chapters/CH23.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-history-human/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH24",
+      "origin": "2026-11-23-history-human",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-history-human/chapters/CH24.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-history-human/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH25",
+      "origin": "2026-11-23-history-human",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-history-human/chapters/CH25.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-history-human/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH26",
+      "origin": "2026-11-23-history-human",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-history-human/chapters/CH26.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-history-human/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH27",
+      "origin": "2026-11-23-history-human",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-history-human/chapters/CH27.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-history-human/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH28",
+      "origin": "2026-11-23-history-human",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-history-human/chapters/CH28.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-history-human/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH29",
+      "origin": "2026-11-23-history-human",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-history-human/chapters/CH29.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-history-human/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH03",
+      "origin": "2026-11-23-mechanisms-evolution",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH03-revision.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH08",
+      "origin": "2026-11-23-mechanisms-evolution",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH08-revision.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH10",
+      "origin": "2026-11-23-mechanisms-evolution",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH10-revision.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH13",
+      "origin": "2026-11-23-mechanisms-evolution",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH13-revision.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH30",
+      "origin": "2026-11-23-mechanisms-evolution",
+      "manuscript_path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH30-revision.md",
+      "paragraph_map": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/paragraph-map.json",
+      "selected": true
     }
   ],
   "replacements": [
@@ -251,6 +426,227 @@
       "old_paragraph_id": "P-CH25-004",
       "new_paragraph_id": "R3-CH25-P004",
       "reason": "第22章で保全した1553年ベロン原刊の確認範囲と整合。1555年原刊・胃の内容物の引用元は未確認のまま。旧稿は保持。"
+    },
+    {
+      "old_paragraph_id": "R2-CH20-P013",
+      "new_paragraph_id": "SEL-CH20-P011",
+      "reason": "今回の原資料確認と章間整合に基づく。旧稿のファイル・記録は保持。"
+    },
+    {
+      "old_paragraph_id": "R2-CH02-P013",
+      "new_paragraph_id": "SEL-CH02-P001",
+      "reason": "今回の原資料確認と章間整合に基づく。旧稿のファイル・記録は保持。"
+    },
+    {
+      "old_paragraph_id": "R2-CH11-P026",
+      "new_paragraph_id": "R3-CH11-E026",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "R2-CH12-P002",
+      "new_paragraph_id": "R3-CH12-E002",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "R2-CH13-P024",
+      "new_paragraph_id": "R3-CH13-E024",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "R2-CH14-P025",
+      "new_paragraph_id": "R3-CH14-E025",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "R2-CH15-P004",
+      "new_paragraph_id": "R3-CH15-E004",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "R2-CH15-P024",
+      "new_paragraph_id": "R3-CH15-E024",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "R2-CH16-P020",
+      "new_paragraph_id": "R3-CH16-E020",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "R2-CH17-P005",
+      "new_paragraph_id": "R3-CH17-E005",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "R2-CH18-P012",
+      "new_paragraph_id": "R3-CH18-E012",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "R2-CH19-P019",
+      "new_paragraph_id": "R3-CH19-E019",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "CH21-P022",
+      "new_paragraph_id": "HH-CH21-P022",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "CH22-P012",
+      "new_paragraph_id": "HH-CH22-P012",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "CH22-P014",
+      "new_paragraph_id": "HH-CH22-P014",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "R2-CH23-P015",
+      "new_paragraph_id": "HH-CH23-P015",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "R2-CH24-P026",
+      "new_paragraph_id": "HH-CH24-P026",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "R3-CH25-P004",
+      "new_paragraph_id": "HH-CH25-P004",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "P26-24",
+      "new_paragraph_id": "HH-CH26-P024",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "CH27-P013",
+      "new_paragraph_id": "HH-CH27-P013",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "R2-CH28-P009",
+      "new_paragraph_id": "HH-CH28-P009",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "R2-CH28-P011",
+      "new_paragraph_id": "HH-CH28-P011",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "R2-CH28-P022",
+      "new_paragraph_id": "HH-CH28-P022",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "R2-CH29-P013",
+      "new_paragraph_id": "HH-CH29-P013",
+      "reason": "今回の原資料確認と独立検証を本文へ反映。旧段落は保持し、今回の選択からのみ除く。"
+    },
+    {
+      "old_paragraph_id": "R2-CH03-P006",
+      "new_paragraph_id": "ME-CH03-P001",
+      "reason": "R107が地層境界であり、Hiwegi底部への帰属はprobableという限定を明示。"
+    },
+    {
+      "old_paragraph_id": "R2-CH03-P020",
+      "new_paragraph_id": "ME-CH03-P003",
+      "reason": "公開先で実際に確認したファイル種別と取得失敗を特定。"
+    },
+    {
+      "old_paragraph_id": "EA-CH03-P008",
+      "new_paragraph_id": "ME-CH03-P004",
+      "reason": "補足原画像で確認した別条件の出力を追加し、入力とは区別。"
+    },
+    {
+      "old_paragraph_id": "EA-CH03-P009",
+      "new_paragraph_id": "ME-CH03-P005",
+      "reason": "一覧確認だけだった旧稿を、8件の実取得と画像の確認範囲へ更新。"
+    },
+    {
+      "old_paragraph_id": "CH08-RCV-P011",
+      "new_paragraph_id": "ME-CH08-P001",
+      "reason": "普遍的に不可能と読む余地を減らし、この資料からは根拠を得られないという範囲へ限定。"
+    },
+    {
+      "old_paragraph_id": "CH10-RECOVERY-P023",
+      "new_paragraph_id": "ME-CH10-P001",
+      "reason": "新旧モデルの比較に必要な配布先・コード方式と、未取得範囲を明確にする。"
+    },
+    {
+      "old_paragraph_id": "CH30-RECOVERY-P012",
+      "new_paragraph_id": "ME-CH30-P003",
+      "reason": "新取得補足で照射源・距離・室内条件を具体化。"
+    },
+    {
+      "old_paragraph_id": "R2-CH13-P019",
+      "new_paragraph_id": "ME-CH13-P001",
+      "reason": "rootへの候補。採便数を陽性数と仮定した分母の逆算を説明へ混入させない。"
+    },
+    {
+      "old_paragraph_id": "R2-CH23-P009",
+      "new_paragraph_id": "HH-CH23-P009",
+      "reason": "存在しない比較表への参照を除き、原刊見出し画像で再確認した採録地と資料上の集団名を本文へ戻す。既存の主張番号を再使用。"
+    },
+    {
+      "old_paragraph_id": "R2-CH23-P010",
+      "new_paragraph_id": "HH-CH23-P010",
+      "reason": "前段落の修正に合わせ、存在しない表への参照を除く。二話を合成しないという既存の限定は保つ。"
+    },
+    {
+      "old_paragraph_id": "R2-CH23-P014",
+      "new_paragraph_id": "HH-CH23-P014",
+      "reason": "v0.2固定後の自己点検。話番号と動作の対応を明記し、競走場面の終わりを物語全体の結末と呼ばない。"
+    },
+    {
+      "old_paragraph_id": "R2-CH28-P025",
+      "new_paragraph_id": "HH-CH28-P025",
+      "reason": "別担当再確認HH-ME-R07を採用。存在しない表への参照を実在する由来区分の説明へ直す。科学的主張・出典は継承する。"
+    },
+    {
+      "old_paragraph_id": "CH30-RECOVERY-P023",
+      "new_paragraph_id": "ME-CH30-P005",
+      "reason": "今回の原資料と独立確認に基づき該当本文を置換。"
+    },
+    {
+      "old_paragraph_id": "CH30-RECOVERY-P024",
+      "new_paragraph_id": "ME-CH30-P006",
+      "reason": "今回の原資料と独立確認に基づき該当本文を置換。"
+    },
+    {
+      "old_paragraph_id": "CH30-RECOVERY-P025",
+      "new_paragraph_id": "ME-CH30-P007",
+      "reason": "今回の原資料と独立確認に基づき該当本文を置換。"
+    }
+  ],
+  "editorial_inserts": [
+    {
+      "block_id": "SEL-CH20-TABLE01",
+      "chapter_id": "CH20",
+      "path": "research/batches/B10/followups/2026-11-23-selection-originals/table-block.md",
+      "sha256": "24d57af95496094e966bc9b9acdbd2a9fe78d3773d98c49b6b156f88ef215573",
+      "insert_after_paragraph_id": "SEL-CH20-P009",
+      "count_as_body": false,
+      "selected": true,
+      "reader_note": "表のB09、B08は、根拠となる本書の調査記録を探すための番号です。B09は地域と多様性、B08は繁殖と生活史の記録を表します。"
+    }
+  ],
+  "timeline_inputs": [
+    {
+      "path": "research/batches/B19/followups/2026-11-23-history-human/timeline-updates.json",
+      "sha256": "619b2e96be611eec749805dc318585625a6fc3ad9f8649c3a04685c3e28c74e5",
+      "format": "history_updates",
+      "selected": true
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/timeline-additions.json",
+      "sha256": "b121d2d1856f48e48aa7ed4db52cc427554087cf1992a2d16dde1e492851bb3e",
+      "format": "mechanisms_additions",
+      "selected": true
     }
   ]
 }

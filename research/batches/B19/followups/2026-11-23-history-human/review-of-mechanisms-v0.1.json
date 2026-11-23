@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/history_culture",
+  "reviewed_at_utc": "2026-11-22T17:03:32.815043+00:00",
+  "target_manifest": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/drafts/v0.1-initial/manifest.json",
+  "target_manifest_sha256": "480bd3fcea110a2ba263102953877080d11bbf4262d17ae391b0fbe904f2e8b5",
+  "report_path": "research/batches/B19/followups/2026-11-23-history-human/review-of-mechanisms-v0.1.md",
+  "report_sha256": "29263097b4485f25941ad06d264ee7a97db3393422734c89734e4a1ec9a5c813",
+  "is_independent_ai_review": true,
+  "human_peer_review": false,
+  "scope": {
+    "new_paragraphs_read": 12,
+    "formal_question_assessments_read": 45,
+    "full_originals_for_all_questions_reread": false,
+    "candidate_base_paragraphs_read": [
+      "CH30-RECOVERY-P023",
+      "CH30-RECOVERY-P024",
+      "CH30-RECOVERY-P025"
+    ]
+  },
+  "findings": [
+    {
+      "id": "ME-HH-R01",
+      "severity": "medium",
+      "target": [
+        "ME-CH03-P003"
+      ],
+      "summary": "移管の技術的・制度的関係を断定せず、対応する公開記録と記す。",
+      "required": true
+    },
+    {
+      "id": "ME-HH-R02",
+      "severity": "high",
+      "target": [
+        "Q30-05",
+        "CH30-RECOVERY-P024",
+        "CH30-RECOVERY-P025"
+      ],
+      "summary": "新発見と分類改訂によって変わる索引・種番号/旧名対応・地域集計・正本の記録を本文で具体化する。",
+      "required": true
+    },
+    {
+      "id": "ME-HH-R03",
+      "severity": "medium",
+      "target": [
+        "Q30-04",
+        "CH30-RECOVERY-P023"
+      ],
+      "summary": "観察/誇張/独自設定の三者を区別できる一つの例を補う。",
+      "required": true
+    },
+    {
+      "id": "ME-HH-R04",
+      "severity": "high",
+      "target": [
+        "Q05-05",
+        "Q04-04",
+        "Q03-05",
+        "Q09-05"
+      ],
+      "summary": "本文十分性を原資料再読や正式問にない全件再解析の未完だけで限定にしない。本文自体へ戻って再判定。",
+      "required": true
+    }
+  ],
+  "acceptance": {
+    "Q30-04": "要修正・再確認まで未受入",
+    "Q30-05": "要修正・再確認まで未受入"
+  },
+  "hash_and_anchor_checks_passed": true
+}

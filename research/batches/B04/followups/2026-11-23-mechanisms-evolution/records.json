@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "batch": "B04",
+  "edition_cutoff": "2026-11-20",
+  "scope": "別担当再確認を終えた研究記録の担当別正本。科学的主張・値・取得範囲は保存し、担当質問と他章への再利用を分ける。",
+  "new_sources": [],
+  "new_claims": [],
+  "new_searches": [
+    {
+      "id": "L-B04-068",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q09-03"
+      ],
+      "sources": [
+        "S-B04-001"
+      ],
+      "query": "Bowmaker Loew Ott2005 visual pigments chameleon full text four species",
+      "query_note": "実際に行った一連の検索・一次公開先照合の要約。反復のHTTP試行ごとには増番しない。",
+      "method": "Web検索、公開原資料の取得、指定箇所の読取",
+      "urls": [
+        "https://doi.org/10.1007/s00359-005-0014-4"
+      ],
+      "result": "要旨以上の本文を取得できず。全4種/標本数を補わない。"
+    }
+  ],
+  "new_unresolved": [],
+  "new_figures": [],
+  "new_history_records": [],
+  "issue_updates": [],
+  "source_reviewed_records": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/scientific-records.json",
+  "source_reviewed_records_sha256": "0911197a72d9f1f36a1238d8b80f6de1a948f9558cc594281d9a291413db20db",
+  "scientific_completion": false
+}

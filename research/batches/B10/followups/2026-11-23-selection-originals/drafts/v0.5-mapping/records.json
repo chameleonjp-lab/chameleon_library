@@ -1,0 +1,1246 @@
+{
+  "schema_version": "1.0",
+  "batch": "B10",
+  "base_commit": "1b91d3ebfc904563159bce564c10bdd705fd7035",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-23",
+  "research_date_timezone": "Asia/Tokyo",
+  "version": "v0.4-locators",
+  "scope": "Q20-01選定史と本文、原記載2件、Namuli旧標本記録、CH01/CH02/CH20の15正式問点検。既存固定資料を変更しない。 初稿後に博物館タイプ目録1件とmonachusの対応を追加。",
+  "new_sources": [
+    {
+      "id": "S-B10-040",
+      "title": "Exploration into the hidden world of Mozambique’s sky island forests: new discoveries of reptiles and amphibians",
+      "authors": [
+        "Werner Conradie",
+        "Gabriela B. Bittencourt-Silva",
+        "Hanlie M. Engelbrecht",
+        "Simon P. Loader",
+        "Michele Menegon",
+        "Cristóvão Nanvonamuquitxo",
+        "Michael Scott",
+        "Krystal A. Tolley"
+      ],
+      "year": 2016,
+      "publication": "Zoosystematics and Evolution 92(2):163–180",
+      "doi": "10.3897/zse.92.9948",
+      "url": "https://zse.pensoft.net/article/9948/",
+      "accessed_at": "2026-11-23",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "published_at": "2016-09-26",
+      "read_scope": "全文ファイルを取得し、以下の該当頁を読解。全頁読了ではない。",
+      "locations_read": [
+        "pp.163–166 書誌・調査と測定方法",
+        "p.171 Nadzikambia baylissi: Material及び7標本の性・SVL（原頁画像目視）",
+        "p.173 Namuli初記録の説明"
+      ],
+      "limitations": "2016年にはN. baylissiとして扱うNamuli標本。2026年の同番号群との対応確認であり、別の7個体による独立追試ではない。2016/2026の測定値差の原因・正しい値は未確定。",
+      "source_type": "原著論文",
+      "cross_batch_source_ids": [],
+      "study_id": "10.3897/zse.92.9948",
+      "decision": "記載範囲を限定して本文へ採用候補",
+      "correction_search": {
+        "status": "限定的確認",
+        "note": "本文の不一致と原資料未取得を残す。訂正が存在しないという結論は出さない。"
+      },
+      "public_copy_policy": "自作要約・抽出値・書誌・URL・ハッシュのみを保存。第三者PDF・原図・全文はリポジトリへ含めない。",
+      "target_scope": [
+        "T0162"
+      ],
+      "retrieval_record": {
+        "url": "https://zenodo.org/api/records/155320/files/ZSE_article_9948.pdf/content",
+        "scratch_filename": "conradie2016.pdf",
+        "bytes": 6266053,
+        "sha256": "859d153aa08935392164a8cbd56c863de5aec0f946d9e2b364319b9a6d0c93cf",
+        "third_party_file_in_repository": false
+      },
+      "reused_study_not_new_replication": true
+    },
+    {
+      "id": "S-B10-041",
+      "title": "Beiträge zur Zoologie und vergleichenden Anatomie: Cham. tigris の記載",
+      "authors": [
+        "Heinrich Kuhl"
+      ],
+      "year": 1820,
+      "publication": "Frankfurt am Main, Hermannsche Buchhandlung; pp.104–105",
+      "doi": "10.5962/bhl.title.40284",
+      "url": "https://www.biodiversitylibrary.org/bibliography/40284",
+      "accessed_at": "2026-11-23",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "published_at": "1820（表題頁の年。日付未確定）",
+      "read_scope": "全文ファイルを取得し、以下の該当頁を読解。全頁読了ではない。",
+      "locations_read": [
+        "表題頁",
+        "pp.104–105, entry 6 Cham. tigris Cuvier. と次の独立項目7 Cham. scychellensis Péron（原頁画像目視）"
+      ],
+      "limitations": "書誌DOIはデジタル資料の識別子。本文はCuvierと記すが固定台帳のKuhl,1820を変更しない。現行タイプ番号への博物館照合・全訂正票・命名著者を決めた後年の検討は未取得。隣のscychellensisの産地をtigrisへ移さない。",
+      "source_type": "原記載・歴史的原資料",
+      "cross_batch_source_ids": [],
+      "study_id": "10.5962/bhl.title.40284",
+      "decision": "記載範囲を限定して本文へ採用候補",
+      "correction_search": {
+        "status": "限定的確認",
+        "note": "本文の不一致と原資料未取得を残す。訂正が存在しないという結論は出さない。"
+      },
+      "public_copy_policy": "自作要約・抽出値・書誌・URL・ハッシュのみを保存。第三者PDF・原図・全文はリポジトリへ含めない。",
+      "target_scope": [
+        "T0001"
+      ],
+      "retrieval_record": {
+        "url": "https://archive.org/download/beitrgezurzool00kuhl/beitrgezurzool00kuhl.pdf",
+        "scratch_filename": "kuhl1820.pdf",
+        "bytes": 16764371,
+        "sha256": "5752ae4386fd66942eb800c5bad18b18be42b7453fb99ae078e75c95cc9eaf61",
+        "third_party_file_in_repository": false
+      },
+      "reused_study_not_new_replication": true
+    },
+    {
+      "id": "S-B10-042",
+      "title": "Revision of the genera and species of Chamaeleonidae, with the description of some new species",
+      "authors": [
+        "John Edward Gray"
+      ],
+      "year": 1865,
+      "publication": "Proceedings of the Zoological Society of London, volume 1864:465–479; Chamaeleon monachus pp.470–471",
+      "doi": null,
+      "url": "https://biostor.org/reference/69316",
+      "accessed_at": "2026-11-23",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "published_at": "1865（書誌の刊年。巻は1864。実際の発行日は未確認）",
+      "read_scope": "全文ファイルを取得し、以下の該当頁を読解。全頁読了ではない。",
+      "locations_read": [
+        "pp.465,470–471; entry 6 Chamaeleon monachus と続き（pp.470–471原頁画像目視）"
+      ],
+      "limitations": "原記載のHab. Madagascarを記載事実として扱い、現在の自然分布と同一視しない。Plate XXXIと現行の原台帳は未取得。2020年のタイプ産地限定をS-B10-043で追加確認。",
+      "source_type": "原記載・歴史的原資料",
+      "cross_batch_source_ids": [],
+      "study_id": "Revision of the genera and species of Chamaeleonidae, with the description of some new species",
+      "decision": "記載範囲を限定して本文へ採用候補",
+      "correction_search": {
+        "status": "限定的確認",
+        "note": "本文の不一致と原資料未取得を残す。訂正が存在しないという結論は出さない。"
+      },
+      "public_copy_policy": "自作要約・抽出値・書誌・URL・ハッシュのみを保存。第三者PDF・原図・全文はリポジトリへ含めない。",
+      "target_scope": [
+        "T0108"
+      ],
+      "retrieval_record": {
+        "url": "https://archive.org/download/biostor-69316/biostor-69316.pdf",
+        "scratch_filename": "gray1865.pdf",
+        "bytes": 3570999,
+        "sha256": "b55cb1f5795fa1e05d601cb04bf8a7cd5ae9b951026c3f276521bf00fb6a0426",
+        "third_party_file_in_repository": false
+      },
+      "reused_study_not_new_replication": true
+    },
+    {
+      "id": "S-B10-043",
+      "title": "Annotated catalogue of chameleon types in the collection of the Natural History Museum, UK (NHMUK) (Reptilia: Squamata: Chamaeleonidae)",
+      "authors": [
+        "Patrick D. Campbell",
+        "Wolfgang Denzer"
+      ],
+      "year": 2020,
+      "publication": "Zootaxa 4742(3):481–500",
+      "doi": "10.11646/zootaxa.4742.3.4",
+      "url": "https://mapress.com/zt/article/view/zootaxa.4742.3.4",
+      "author_fulltext_url": "https://www.researchgate.net/publication/339413665_Annotated_catalogue_of_chameleon_types_in_the_collection_of_the_Natural_History_Museum_UK_NHMUK_Reptilia_Squamata_Chamaeleonidae",
+      "accessed_at": "2026-11-23",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "published_at": "2020-02-21",
+      "author_upload_date": "2020-02-24",
+      "read_scope": "著者公開原著のPDF全文ファイルを取得し、印刷482・483・492頁の指定箇所を本文と原頁画像で確認。全20頁の読了ではない。",
+      "locations_read": [
+        "p.482 Grayの巻年と刊年の区別（原頁画像確認）",
+        "p.483 Material and Methods冒頭（原頁画像確認）",
+        "p.492 Chamaeleon monachus: type, type locality, remarks（PDFの12頁目、原頁画像確認）"
+      ],
+      "limitations": "原刊本文・博物館目録の照合であり、私自身が原標本・容器・原台帳を検査したわけではない。Boulenger1887原頁、当時の採集票、Gray Plate XXXI、Dickinson2005原文は未読。",
+      "source_type": "博物館タイプ標本の原著目録",
+      "study_id": "10.11646/zootaxa.4742.3.4",
+      "cross_batch_source_ids": [],
+      "decision": "原資料の確認範囲を限定して改訂本文へ採用候補",
+      "target_scope": [
+        "T0108"
+      ],
+      "public_copy_policy": "第三者全文はリポジトリへ保存せず、自作要約・書誌・URL・抽出値だけを保存。",
+      "retrieval_record": {
+        "url": "https://www.researchgate.net/profile/Patrick-Campbell-9/publication/339413665_Annotated_catalogue_of_chameleon_types_in_the_collection_of_the_Natural_History_Museum_UK_NHMUK_Reptilia_Squamata_Chamaeleonidae/links/5e53c453a6fdcc9ae843a53e/Annotated-catalogue-of-chameleon-types-in-the-collection-of-the-Natural-History-Museum-UK-NHMUK-Reptilia-Squamata-Chamaeleonidae.pdf",
+        "scratch_filename": "campbell2020.pdf",
+        "sha256": "08e2271edd5532a772f21853687045e9e76d9074a3b04c5c16450fb0e4497789",
+        "bytes": 412240,
+        "pdf_pages": 20,
+        "full_pdf_obtained": true,
+        "original_page_images_checked": [
+          {
+            "scratch_filename": "campbell2020-pdf2.png",
+            "printed_page": 482,
+            "pdf_page_number_1_based": 2,
+            "sha256": "54f0a02592264b51f07ce27fcbcad008d3efeb3ef8e37f7158953758f7208f47",
+            "visually_checked": true
+          },
+          {
+            "scratch_filename": "campbell2020-pdf3.png",
+            "printed_page": 483,
+            "pdf_page_number_1_based": 3,
+            "sha256": "d73c60d2d92d25db0e6c4e1230a791dd4252f8cb0e3ae01ae2467c6d4a69664e",
+            "visually_checked": true
+          },
+          {
+            "scratch_filename": "campbell2020-pdf12.png",
+            "printed_page": 492,
+            "pdf_page_number_1_based": 12,
+            "sha256": "e025c2312c417f3cbcd5a2479cbf5a5ac0363a6edb44bc1604b73dbc9ed91ac8",
+            "visually_checked": true
+          }
+        ],
+        "full_work_read_to_end": false,
+        "third_party_file_in_repository": false,
+        "checked_at_utc": "2026-11-22T17:17:36.701835+00:00"
+      },
+      "reused_study_not_new_replication": true,
+      "prior_access_scope": {
+        "version": "v0.2/v0.3",
+        "format": "著者公開原著のHTML抽出本文のみ",
+        "pdf_obtained_then": false,
+        "original_monachus_locator": "p.493",
+        "correction": "PDF原画像で印刷492頁と確認。HTML抽出の直後の頁柱493を当該項目の頁と誤読した。"
+      }
+    }
+  ],
+  "additional_readings": [
+    {
+      "source_id": "S-B10-002",
+      "access_id": "A-B10-SEL-01",
+      "source_access_path": "research/batches/B10/followups/2026-11-23-selection-originals/source-access.json",
+      "scope": "ローカル編集一次記録をgit showで確認。全30件のIDと理由は一致。"
+    },
+    {
+      "source_id": "S-B00-008",
+      "access_id": "A-B10-SEL-02",
+      "source_access_path": "research/batches/B10/followups/2026-11-23-selection-originals/source-access.json",
+      "scope": "初期コミットからの企画原文を対象とした確認。既存S番号を再利用。"
+    },
+    {
+      "source_id": "S-B10-001",
+      "access_id": "A-B10-SEL-03",
+      "source_access_path": "research/batches/B10/followups/2026-11-23-selection-originals/source-access.json",
+      "scope": "固定台帳と候補種名・ID・属を照合。"
+    },
+    {
+      "source_id": "S-B10-003",
+      "access_id": "A-B10-SEL-04",
+      "source_access_path": "research/batches/B10/followups/2026-11-23-selection-originals/source-access.json",
+      "scope": "PLOSの原著HTMLの当該種段落を直接再確認。"
+    },
+    {
+      "source_id": "S-B10-004",
+      "access_id": "A-B10-SEL-05",
+      "source_access_path": "research/batches/B10/followups/2026-11-23-selection-originals/source-access.json",
+      "scope": "出版者PDFを取得しタイプ2標本と値を確認。"
+    },
+    {
+      "source_id": "S-B10-027",
+      "access_id": "A-B10-SEL-06",
+      "source_access_path": "research/batches/B10/followups/2026-11-23-selection-originals/source-access.json",
+      "scope": "出版者PDFを取得しC. p. parsoniiの1(8)、SVL194の行と表注を確認。"
+    },
+    {
+      "source_id": "S-B08-006",
+      "access_id": "A-B10-SEL-07",
+      "source_access_path": "research/batches/B10/followups/2026-11-23-selection-originals/source-access.json",
+      "scope": "著者が公開した原著本文のHTML抽出文を読み、6母と子、別枠46雌の違いを確認。"
+    },
+    {
+      "source_id": "S-B10-025",
+      "access_id": "A-B10-SEL-08",
+      "source_access_path": "research/batches/B10/followups/2026-11-23-selection-originals/source-access.json",
+      "scope": "学会公開PDFの本文の繁殖節を直接確認。"
+    },
+    {
+      "source_id": "S-B10-021",
+      "access_id": "A-B10-SEL-09",
+      "source_access_path": "research/batches/B10/followups/2026-11-23-selection-originals/source-access.json",
+      "scope": "出版社PDFとXMLを再取得。列挙した頁の原画像と本文を照合し、過去の同PDFハッシュと比較。"
+    }
+  ],
+  "new_claims": [
+    {
+      "id": "C-B10-116",
+      "q_ids": [
+        "Q20-01"
+      ],
+      "source_ids": [
+        "S-B00-008",
+        "S-B10-002"
+      ],
+      "claim": "初期企画は全属・主な地域・生活場所・体の大きさ・繁殖・研究の豊富さを比較し、30種前後を本文配分の目安とする方針を記した。最初に保存されたB09表は30種の具体的な選定理由を記し、目的に沿った選択であることを明示した。",
+      "exact_locations": [
+        "00-research-plan.md 初期コミットe4ae2c4「代表的な種の比較方法」",
+        "B09候補JSON 初回コミット97c7e05 selection_status/method/records"
+      ],
+      "importance": "本文の中心",
+      "importance_reason": "選定理由または原資料の対象を正確に説明するため",
+      "importance_assessor": "/root/species_selection",
+      "date_checked": "2026-11-23",
+      "nature": "編集史の一次記録",
+      "target_taxa": [],
+      "original_taxonomic_scope": "本文と各source-accessレコードに記載",
+      "sex_stage_region_season": "編集記録の比較。生物の標本数ではない。",
+      "setting": "各原資料に限定",
+      "sample_size_or_trials": "該当しない",
+      "method_comparison": "現行企画から過去へ推測せず、git showで当時のファイルを直接照合。",
+      "numbers_units": "該当しない",
+      "evidence_status": "該当箇所を確認。取得と読了、独立研究と再利用を区別。",
+      "limitations": "六軸を全241種で採点した記録や30種の科学的最適化は、この検索範囲で見つからない。",
+      "counter_or_narrowing_evidence": "六軸を全241種で採点した記録や30種の科学的最適化は、この検索範囲で見つからない。",
+      "adoption": "初稿への別担当検証を受領。指摘採否を反映したv0.2の再確認待ち。",
+      "recheck": "初稿レビューの範囲はreviews/independent-review.json。全資料の全面確認とはしない。",
+      "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json"
+    },
+    {
+      "id": "C-B10-117",
+      "q_ids": [
+        "Q20-01"
+      ],
+      "source_ids": [
+        "S-B10-001",
+        "S-B10-002"
+      ],
+      "claim": "B09初回と現行B09表は30種のID・選定理由が一致する。30種は固定241種の全12属を含み、属内配分は1〜5種で、属ごとの総種数に比例させた抽出ではない。",
+      "exact_locations": [
+        "B09候補JSON全30件、初回97c7e05と基準版",
+        "B00 species-index.json全241行とgenus_counts"
+      ],
+      "importance": "本文の中心",
+      "importance_reason": "選定理由または原資料の対象を正確に説明するため",
+      "importance_assessor": "/root/species_selection",
+      "date_checked": "2026-11-23",
+      "nature": "編集記録の照合",
+      "target_taxa": [],
+      "original_taxonomic_scope": "本文と各source-accessレコードに記載",
+      "sex_stage_region_season": "30種、12属。属別の選定数は1,2,3,3,5,5,2,2,1,2,1,3。",
+      "setting": "各原資料に限定",
+      "sample_size_or_trials": "30種、12属。属別の選定数は1,2,3,3,5,5,2,2,1,2,1,3。",
+      "method_comparison": "ID・採用名・選定理由と属別件数を機械照合。",
+      "numbers_units": "30種、12属。属別の選定数は1,2,3,3,5,5,2,2,1,2,1,3。",
+      "evidence_status": "該当箇所を確認。取得と読了、独立研究と再利用を区別。",
+      "limitations": "全科の生態や研究頻度の割合をこの30種の割合から推定しない。",
+      "counter_or_narrowing_evidence": "全科の生態や研究頻度の割合をこの30種の割合から推定しない。",
+      "adoption": "初稿への別担当検証を受領。指摘採否を反映したv0.2の再確認待ち。",
+      "recheck": "初稿レビューの範囲はreviews/independent-review.json。全資料の全面確認とはしない。",
+      "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json"
+    },
+    {
+      "id": "C-B10-118",
+      "q_ids": [
+        "Q20-01"
+      ],
+      "source_ids": [
+        "S-B10-002"
+      ],
+      "claim": "選定時の地域と環境の比較目的には、セーシェル、マダガスカル、コモロ、Socotra、アフリカの複数地域、中東、南アジア、原産地と移入地、乾燥地と森林、山地と島が含まれる。",
+      "exact_locations": [
+        "B09候補JSON records全30件 selection_reason/region_comparison_hint/environment_and_record_scope"
+      ],
+      "importance": "本文の中心",
+      "importance_reason": "選定理由または原資料の対象を正確に説明するため",
+      "importance_assessor": "/root/species_selection",
+      "date_checked": "2026-11-23",
+      "nature": "編集史の一次記録",
+      "target_taxa": [],
+      "original_taxonomic_scope": "本文と各source-accessレコードに記載",
+      "sex_stage_region_season": "編集記録の比較。生物の標本数ではない。",
+      "setting": "各原資料に限定",
+      "sample_size_or_trials": "該当しない",
+      "method_comparison": "当時の比較目的を抽出。",
+      "numbers_units": "該当しない",
+      "evidence_status": "該当箇所を確認。取得と読了、独立研究と再利用を区別。",
+      "limitations": "この欄を最新の完全な分布一覧や、各種の生息環境全域の確認済み記録に変換しない。",
+      "counter_or_narrowing_evidence": "この欄を最新の完全な分布一覧や、各種の生息環境全域の確認済み記録に変換しない。",
+      "adoption": "初稿への別担当検証を受領。指摘採否を反映したv0.2の再確認待ち。",
+      "recheck": "初稿レビューの範囲はreviews/independent-review.json。全資料の全面確認とはしない。",
+      "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json"
+    },
+    {
+      "id": "C-B10-119",
+      "q_ids": [
+        "Q20-01",
+        "Q20-03"
+      ],
+      "source_ids": [
+        "S-B10-003",
+        "S-B10-021"
+      ],
+      "claim": "Brookesia micraの原記載は日中の地上活動と夜間の5〜10 cmの小枝を記す。Nadzikambia franklinaeの原記載は採集時の夜間の高さ5〜8 mを記す。これらは生活場所を昼夜と観察条件に分けて比較する事例になる。",
+      "exact_locations": [
+        "Glawほか2012 B. micra Natural history",
+        "Tolley & Conradie2026 p.228 Habitat"
+      ],
+      "importance": "本文の中心",
+      "importance_reason": "選定理由または原資料の対象を正確に説明するため",
+      "importance_assessor": "/root/species_selection",
+      "date_checked": "2026-11-23",
+      "nature": "原資料に記された観察・方法",
+      "target_taxa": [
+        {
+          "taxon_id": "T0038",
+          "adopted_name": "Brookesia micra"
+        },
+        {
+          "taxon_id": "T0162",
+          "adopted_name": "Nadzikambia franklinae"
+        }
+      ],
+      "original_taxonomic_scope": "本文と各source-accessレコードに記載",
+      "sex_stage_region_season": "B. micra 5–10 cm、N. franklinae 5–8 m。各記述の高さ別独立個体数は未確定。",
+      "setting": "各原資料に限定",
+      "sample_size_or_trials": "B. micra 5–10 cm、N. franklinae 5–8 m。各記述の高さ別独立個体数は未確定。",
+      "method_comparison": "観察時刻・単位・対象種を分けて原記載を読む。",
+      "numbers_units": "B. micra 5–10 cm、N. franklinae 5–8 m。各記述の高さ別独立個体数は未確定。",
+      "evidence_status": "該当箇所を確認。取得と読了、独立研究と再利用を区別。",
+      "limitations": "夜間のとまり場所から日中の活動や樹冠全域の利用頻度を決めない。高さの平均や全個体の範囲ではない。",
+      "counter_or_narrowing_evidence": "夜間のとまり場所から日中の活動や樹冠全域の利用頻度を決めない。高さの平均や全個体の範囲ではない。",
+      "adoption": "初稿への別担当検証を受領。指摘採否を反映したv0.2の再確認待ち。",
+      "recheck": "初稿レビューの範囲はreviews/independent-review.json。全資料の全面確認とはしない。",
+      "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json"
+    },
+    {
+      "id": "C-B10-120",
+      "q_ids": [
+        "Q20-01",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "source_ids": [
+        "S-B10-004",
+        "S-B10-027"
+      ],
+      "claim": "Brookesia nanaの2021年原記載の雄は頭胴長13.5 mm、雌は19.2 mmで各1標本。Anderson2016 Table 1のCalumma p. parsoniiは頭胴長194 mmの1個体、括弧の8は採食試行数である。",
+      "exact_locations": [
+        "Glawほか2021 p.2 Holotype/Paratype/Diagnosis",
+        "Anderson2016 p.3 Table 1と表注"
+      ],
+      "importance": "本文の中心",
+      "importance_reason": "選定理由または原資料の対象を正確に説明するため",
+      "importance_assessor": "/root/species_selection",
+      "date_checked": "2026-11-23",
+      "nature": "原資料に記された観察・方法",
+      "target_taxa": [
+        {
+          "taxon_id": "T0040",
+          "adopted_name": "Brookesia nana"
+        },
+        {
+          "taxon_id": "T0084",
+          "adopted_name": "Calumma parsonii"
+        }
+      ],
+      "original_taxonomic_scope": "本文と各source-accessレコードに記載",
+      "sex_stage_region_season": "Bnana雄n=1雌n=1、13.5/19.2 mm。Cparsonii個体n=1、頭胴長194 mm、8試行。",
+      "setting": "各原資料に限定",
+      "sample_size_or_trials": "Bnana雄n=1雌n=1、13.5/19.2 mm。Cparsonii個体n=1、頭胴長194 mm、8試行。",
+      "method_comparison": "原表画像と表注を照合し、頭胴長という部位をそろえる。",
+      "numbers_units": "Bnana雄n=1雌n=1、13.5/19.2 mm。Cparsonii個体n=1、頭胴長194 mm、8試行。",
+      "evidence_status": "該当箇所を確認。取得と読了、独立研究と再利用を区別。",
+      "limitations": "標本と実験個体の比較で、性・保存条件・標本数はそろわない。種の最小/最大/平均の順位を付けない。",
+      "counter_or_narrowing_evidence": "標本と実験個体の比較で、性・保存条件・標本数はそろわない。種の最小/最大/平均の順位を付けない。",
+      "adoption": "初稿への別担当検証を受領。指摘採否を反映したv0.2の再確認待ち。",
+      "recheck": "初稿レビューの範囲はreviews/independent-review.json。全資料の全面確認とはしない。",
+      "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json"
+    },
+    {
+      "id": "C-B10-121",
+      "q_ids": [
+        "Q20-01",
+        "Q20-03"
+      ],
+      "source_ids": [
+        "S-B08-006",
+        "S-B10-025"
+      ],
+      "claim": "Tolleyほか2014はBradypodion pumilumを胎生種として扱い、母6個体と各1回の子の集団を親子解析した。Wild1994はRhampholeon spectrumの飼育下の雌1個体が2卵を産んだ記録を報告する。",
+      "exact_locations": [
+        "Tolleyほか2014 p.47 Abstract; p.48 Materials and methods / Multiple paternity; p.51 Sperm storage",
+        "Wild1994 p.34 Reproduction"
+      ],
+      "importance": "本文の中心",
+      "importance_reason": "選定理由または原資料の対象を正確に説明するため",
+      "importance_assessor": "/root/species_selection",
+      "date_checked": "2026-11-23",
+      "nature": "原資料に記された観察・方法",
+      "target_taxa": [
+        {
+          "taxon_id": "T0015",
+          "adopted_name": "Bradypodion pumilum"
+        },
+        {
+          "taxon_id": "T0191",
+          "adopted_name": "Rhampholeon spectrum"
+        }
+      ],
+      "original_taxonomic_scope": "本文と各source-accessレコードに記載",
+      "sex_stage_region_season": "B.pumilum母6個体、各1回、子4–15。R.spectrum飼育雌1個体2卵。",
+      "setting": "各原資料に限定",
+      "sample_size_or_trials": "B.pumilum母6個体、各1回、子4–15。R.spectrum飼育雌1個体2卵。",
+      "method_comparison": "著者公開本文の方法と学会公開原著の繁殖節を読み、卵を産む例と子を産む例を分ける。",
+      "numbers_units": "B.pumilum母6個体、各1回、子4–15。R.spectrum飼育雌1個体2卵。",
+      "evidence_status": "該当箇所を確認。取得と読了、独立研究と再利用を区別。",
+      "limitations": "この二例から全30種の繁殖様式・一腹数・季節性を確定しない。1994年の体内卵2雌と産卵雌は重複不明で3雌と合算しない。B.pumilum組織標本46雌を親子解析6母と同じ分母にしない。",
+      "counter_or_narrowing_evidence": "この二例から全30種の繁殖様式・一腹数・季節性を確定しない。1994年の体内卵2雌と産卵雌は重複不明で3雌と合算しない。B.pumilum組織標本46雌を親子解析6母と同じ分母にしない。",
+      "adoption": "初稿への別担当検証を受領。指摘採否を反映したv0.2の再確認待ち。",
+      "recheck": "初稿レビューの範囲はreviews/independent-review.json。全資料の全面確認とはしない。",
+      "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json"
+    },
+    {
+      "id": "C-B10-122",
+      "q_ids": [
+        "Q20-01",
+        "Q20-05"
+      ],
+      "source_ids": [
+        "S-B10-002"
+      ],
+      "claim": "選定表は情報の少ないPalleon nasusとTrioceros affinisを意識して含め、Kinyongia fischeri、Calumma hofreiteri、C. pinocchio、Nadzikambia franklinaeには古い名前・標本と新しい分類の対応を調べる役割を与えた。",
+      "exact_locations": [
+        "B09候補JSON T0167,T0201,T0142,T0074,T0087,T0162"
+      ],
+      "importance": "本文の中心",
+      "importance_reason": "選定理由または原資料の対象を正確に説明するため",
+      "importance_assessor": "/root/species_selection",
+      "date_checked": "2026-11-23",
+      "nature": "編集史の一次記録",
+      "target_taxa": [
+        {
+          "taxon_id": "T0167",
+          "adopted_name": "Palleon nasus"
+        },
+        {
+          "taxon_id": "T0201",
+          "adopted_name": "Trioceros affinis"
+        },
+        {
+          "taxon_id": "T0142",
+          "adopted_name": "Kinyongia fischeri"
+        },
+        {
+          "taxon_id": "T0074",
+          "adopted_name": "Calumma hofreiteri"
+        },
+        {
+          "taxon_id": "T0087",
+          "adopted_name": "Calumma pinocchio"
+        },
+        {
+          "taxon_id": "T0162",
+          "adopted_name": "Nadzikambia franklinae"
+        }
+      ],
+      "original_taxonomic_scope": "本文と各source-accessレコードに記載",
+      "sex_stage_region_season": "編集記録の比較。生物の標本数ではない。",
+      "setting": "各原資料に限定",
+      "sample_size_or_trials": "該当しない",
+      "method_comparison": "当時の選定理由をそのまま対象とする。",
+      "numbers_units": "該当しない",
+      "evidence_status": "該当箇所を確認。取得と読了、独立研究と再利用を区別。",
+      "limitations": "情報量は当プロジェクトで確認した資料の偏りであり、世界全体の論文数を体系検索した順位ではない。",
+      "counter_or_narrowing_evidence": "情報量は当プロジェクトで確認した資料の偏りであり、世界全体の論文数を体系検索した順位ではない。",
+      "adoption": "初稿への別担当検証を受領。指摘採否を反映したv0.2の再確認待ち。",
+      "recheck": "初稿レビューの範囲はreviews/independent-review.json。全資料の全面確認とはしない。",
+      "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json"
+    },
+    {
+      "id": "C-B10-123",
+      "q_ids": [
+        "Q20-01"
+      ],
+      "source_ids": [
+        "S-B10-001",
+        "S-B10-002",
+        "S-B10-003",
+        "S-B10-004",
+        "S-B10-021",
+        "S-B10-025",
+        "S-B10-027",
+        "S-B08-006"
+      ],
+      "claim": "本版の編集案は既存30種を比較事例として維持する。全12属を含むこと、当時の地域・環境・命名の比較理由、現在確認した繁殖・サイズの対照、資料が薄い種を含める目的を併記する。",
+      "exact_locations": [
+        "selection-provenance.json",
+        "selection-matrix.json",
+        "SEL-CH20-P001〜P009とtable-block.mdの30種表"
+      ],
+      "importance": "本文の中心",
+      "importance_reason": "選定理由または原資料の対象を正確に説明するため",
+      "importance_assessor": "/root/species_selection",
+      "date_checked": "2026-11-23",
+      "nature": "現在の編集判断・提案",
+      "target_taxa": [],
+      "original_taxonomic_scope": "本文と各source-accessレコードに記載",
+      "sex_stage_region_season": "固定241種中30種。未選定211種を個別に格付けしない。",
+      "setting": "各原資料に限定",
+      "sample_size_or_trials": "固定241種中30種。未選定211種を個別に格付けしない。",
+      "method_comparison": "記録された選定史と現在の編集判断を分離して提案する。",
+      "numbers_units": "固定241種中30種。未選定211種を個別に格付けしない。",
+      "evidence_status": "該当箇所を確認。取得と読了、独立研究と再利用を区別。",
+      "limitations": "科学的な最適選抜、全241種の典型、飼育推奨、全30種の解説完成を意味しない。質問Q20-02〜05とU-B10-024などは別に残る。",
+      "counter_or_narrowing_evidence": "科学的な最適選抜、全241種の典型、飼育推奨、全30種の解説完成を意味しない。質問Q20-02〜05とU-B10-024などは別に残る。",
+      "adoption": "初稿への別担当検証を受領。指摘採否を反映したv0.2の再確認待ち。",
+      "recheck": "初稿レビューの範囲はreviews/independent-review.json。全資料の全面確認とはしない。",
+      "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json"
+    },
+    {
+      "id": "C-B10-124",
+      "q_ids": [
+        "Q20-02",
+        "Q20-05"
+      ],
+      "source_ids": [
+        "S-B10-041",
+        "S-B10-014"
+      ],
+      "claim": "Kuhl1820の項目6 Cham. tigrisは原産地を疑問符で示し、末尾にパリの博物館所蔵を記す。次の項目7 Cham. scychellensisにあるセーシェルの産地表示は、別項目の記述である。",
+      "exact_locations": [
+        "Kuhl1820 pp.104–105 entry6と7"
+      ],
+      "importance": "本文の中心",
+      "importance_reason": "選定理由または原資料の対象を正確に説明するため",
+      "importance_assessor": "/root/species_selection",
+      "date_checked": "2026-11-23",
+      "nature": "原資料に記された観察・方法",
+      "target_taxa": [
+        {
+          "taxon_id": "T0001",
+          "adopted_name": "Archaius tigris"
+        }
+      ],
+      "original_taxonomic_scope": "本文と各source-accessレコードに記載",
+      "sex_stage_region_season": "記載文に個体数・性・現行標本番号の明示を確認できない。",
+      "setting": "各原資料に限定",
+      "sample_size_or_trials": "記載文に個体数・性・現行標本番号の明示を確認できない。",
+      "method_comparison": "二つの連続頁の原画像を読み、項目境界を確認。",
+      "numbers_units": "記載文に個体数・性・現行標本番号の明示を確認できない。",
+      "evidence_status": "該当箇所を確認。取得と読了、独立研究と再利用を区別。",
+      "limitations": "当時のtigris欄からセーシェルの採集地や現行タイプ番号を補わない。印刷上のCuvier表記と現在のKuhl,1820の命名著者の対応は未決。S014は後年の分類の参照で、1820年の産地を補完する証拠ではない。",
+      "counter_or_narrowing_evidence": "当時のtigris欄からセーシェルの採集地や現行タイプ番号を補わない。印刷上のCuvier表記と現在のKuhl,1820の命名著者の対応は未決。S014は後年の分類の参照で、1820年の産地を補完する証拠ではない。",
+      "adoption": "初稿への別担当検証を受領。指摘採否を反映したv0.2の再確認待ち。",
+      "recheck": "初稿レビューの範囲はreviews/independent-review.json。全資料の全面確認とはしない。",
+      "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json"
+    },
+    {
+      "id": "C-B10-125",
+      "q_ids": [
+        "Q20-02",
+        "Q20-05"
+      ],
+      "source_ids": [
+        "S-B10-042",
+        "S-B10-031"
+      ],
+      "claim": "Grayの原記載はChamaeleon monachusの産地をMadagascarと記し、1855年にZoological Societyから受け取ったことを続く頁で述べる。これは後年のSocotraの野外記録と区別して扱う必要がある。",
+      "exact_locations": [
+        "Gray pp.470–471 entry6",
+        "Razzettiほか2011 monachus記録（継承済みの限定範囲）"
+      ],
+      "importance": "本文の中心",
+      "importance_reason": "選定理由または原資料の対象を正確に説明するため",
+      "importance_assessor": "/root/species_selection",
+      "date_checked": "2026-11-23",
+      "nature": "原資料に記された観察・方法",
+      "target_taxa": [
+        {
+          "taxon_id": "T0108",
+          "adopted_name": "Chamaeleo monachus"
+        }
+      ],
+      "original_taxonomic_scope": "本文と各source-accessレコードに記載",
+      "sex_stage_region_season": "Gray原文だけでは現行番号との照合を完了しない。2020目録による対応は追加C-B10-129に分けて記録。",
+      "setting": "各原資料に限定",
+      "sample_size_or_trials": "Gray原文だけでは現行番号との照合を完了しない。2020目録による対応は追加C-B10-129に分けて記録。",
+      "method_comparison": "原記載2頁の画像を照合。巻年1864と書誌上の刊年1865を区別。",
+      "numbers_units": "Gray原文だけでは現行番号との照合を完了しない。2020目録による対応は追加C-B10-129に分けて記録。",
+      "evidence_status": "該当箇所を確認。取得と読了、独立研究と再利用を区別。",
+      "limitations": "1855を野外採集年と断定しない。原記載の産地表示だけで現在の自然分布や島間移動を立証しない。Plate XXXIと原台帳は未取得。2020年の産地限定は追加C-B10-129で確認。",
+      "counter_or_narrowing_evidence": "1855を野外採集年と断定しない。原記載の産地表示だけで現在の自然分布や島間移動を立証しない。Plate XXXIと原台帳は未取得。2020年の産地限定は追加C-B10-129で確認。",
+      "adoption": "初稿への別担当検証を受領。指摘採否を反映したv0.2の再確認待ち。",
+      "recheck": "初稿レビューの範囲はreviews/independent-review.json。全資料の全面確認とはしない。",
+      "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json"
+    },
+    {
+      "id": "C-B10-126",
+      "q_ids": [
+        "Q20-02",
+        "Q20-05"
+      ],
+      "source_ids": [
+        "S-B10-040",
+        "S-B10-021"
+      ],
+      "claim": "Conradieほか2016はNamuliの旧名Nadzikambia baylissiについてPEM R21164, R21165, R21166, R21167, R21188, R21189, R21190の7標本を列挙し、雄R21165と他の雌6標本の性が2026年Table 5の同番号群と対応する。",
+      "exact_locations": [
+        "Conradieほか2016 p.171 Nadzikambia baylissi Material",
+        "Tolley & Conradie2026 p.225 Table 5、p.224 Paratypes"
+      ],
+      "importance": "本文の中心",
+      "importance_reason": "選定理由または原資料の対象を正確に説明するため",
+      "importance_assessor": "/root/species_selection",
+      "date_checked": "2026-11-23",
+      "nature": "原資料に記された観察・方法",
+      "target_taxa": [
+        {
+          "taxon_id": "T0162",
+          "adopted_name": "Nadzikambia franklinae"
+        }
+      ],
+      "original_taxonomic_scope": "本文と各source-accessレコードに記載",
+      "sex_stage_region_season": "同じ番号の7標本、雄1・雌6。2016年の研究全体の野外調査期は2014-11-15〜12-04。",
+      "setting": "各原資料に限定",
+      "sample_size_or_trials": "同じ番号の7標本、雄1・雌6。2016年の研究全体の野外調査期は2014-11-15〜12-04。",
+      "method_comparison": "過去の一次報告と新記載の番号・性を1行ずつ対応。",
+      "numbers_units": "同じ番号の7標本、雄1・雌6。2016年の研究全体の野外調査期は2014-11-15〜12-04。",
+      "evidence_status": "該当箇所を確認。取得と読了、独立研究と再利用を区別。",
+      "limitations": "同一資料の再利用であり、新たな7個体の独立確認ではない。2026年p.224のR21667や列挙5/宣言6のどちらを正しいとするかは博物館台帳未取得で確定しない。",
+      "counter_or_narrowing_evidence": "同一資料の再利用であり、新たな7個体の独立確認ではない。2026年p.224のR21667や列挙5/宣言6のどちらを正しいとするかは博物館台帳未取得で確定しない。",
+      "adoption": "初稿への別担当検証を受領。指摘採否を反映したv0.2の再確認待ち。",
+      "recheck": "初稿レビューの範囲はreviews/independent-review.json。全資料の全面確認とはしない。",
+      "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+      "related_questions_in_other_chapters": [
+        "Q02-04"
+      ]
+    },
+    {
+      "id": "C-B10-127",
+      "q_ids": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "source_ids": [
+        "S-B10-040",
+        "S-B10-021"
+      ],
+      "claim": "同じNamuliの7標本のSVLは2016年と2026年Table 5で全て異なる。雄R21165は2016年71.4 mm、2026年70.3 mmと印刷されている。",
+      "exact_locations": [
+        "Conradieほか2016 pp.165–166 Methods,p.171 Material",
+        "Tolley & Conradie2026 p.211 Morphology,p.225 Table 5"
+      ],
+      "importance": "本文の中心",
+      "importance_reason": "選定理由または原資料の対象を正確に説明するため",
+      "importance_assessor": "/root/species_selection",
+      "date_checked": "2026-11-23",
+      "nature": "原資料に記された観察・方法",
+      "target_taxa": [
+        {
+          "taxon_id": "T0162",
+          "adopted_name": "Nadzikambia franklinae"
+        }
+      ],
+      "original_taxonomic_scope": "本文と各source-accessレコードに記載",
+      "sex_stage_region_season": "7対応。SVL差（2016−2026）は0.8–3.9 mm。雄の差1.1 mm。",
+      "setting": "各原資料に限定",
+      "sample_size_or_trials": "7対応。SVL差（2016−2026）は0.8–3.9 mm。雄の差1.1 mm。",
+      "method_comparison": "nadzikambia-prior-specimens.jsonに7行の原値を保持。",
+      "numbers_units": "7対応。SVL差（2016−2026）は0.8–3.9 mm。雄の差1.1 mm。",
+      "evidence_status": "該当箇所を確認。取得と読了、独立研究と再利用を区別。",
+      "limitations": "差を成長、保存による収縮、測定法、転記のいずれかと断定しない。測定票・測定日・再測定条件・標本台帳は未取得。2026年の158.1/158.4の解決にはならない。",
+      "counter_or_narrowing_evidence": "差を成長、保存による収縮、測定法、転記のいずれかと断定しない。測定票・測定日・再測定条件・標本台帳は未取得。2026年の158.1/158.4の解決にはならない。",
+      "adoption": "初稿への別担当検証を受領。指摘採否を反映したv0.2の再確認待ち。",
+      "recheck": "初稿レビューの範囲はreviews/independent-review.json。全資料の全面確認とはしない。",
+      "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json"
+    },
+    {
+      "id": "C-B10-128",
+      "q_ids": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "claim": "2026年Nadzikambia論文はMethodsに形態46標本と記すが、Table 3の六群のNは合計43である。今回取得した出版社PDFは前回確認版と同じSHA256を持ち、差を解決する改訂版は今回の取得範囲で確認できなかった。",
+      "exact_locations": [
+        "p.211 Morphology",
+        "p.215 Table 3",
+        "取得PDFのSHA256比較と限定的な訂正・博物館資料検索"
+      ],
+      "importance": "本文の中心",
+      "importance_reason": "選定理由または原資料の対象を正確に説明するため",
+      "importance_assessor": "/root/species_selection",
+      "date_checked": "2026-11-23",
+      "nature": "原資料に記された観察・方法",
+      "target_taxa": [
+        {
+          "taxon_id": "T0162",
+          "adopted_name": "Nadzikambia franklinae"
+        },
+        {
+          "taxon_id": "T0164",
+          "adopted_name": "Nadzikambia mlanjensis"
+        }
+      ],
+      "original_taxonomic_scope": "本文と各source-accessレコードに記載",
+      "sex_stage_region_season": "46と43。Table3:11+8+7+5+7+5=43。定量形態解析は雌のみ。",
+      "setting": "各原資料に限定",
+      "sample_size_or_trials": "46と43。Table3:11+8+7+5+7+5=43。定量形態解析は雌のみ。",
+      "method_comparison": "原表画像を確認し、PDFハッシュと訂正検索範囲を記録。",
+      "numbers_units": "46と43。Table3:11+8+7+5+7+5=43。定量形態解析は雌のみ。",
+      "evidence_status": "該当箇所を確認。取得と読了、独立研究と再利用を区別。",
+      "limitations": "正しい総個体数は未確定。差の存在が四新種の結論全体を自動的に否定するわけでもない。検索に出ないことを正式訂正不存在の証明にしない。",
+      "counter_or_narrowing_evidence": "正しい総個体数は未確定。差の存在が四新種の結論全体を自動的に否定するわけでもない。検索に出ないことを正式訂正不存在の証明にしない。",
+      "adoption": "初稿への別担当検証を受領。指摘採否を反映したv0.2の再確認待ち。",
+      "recheck": "初稿レビューの範囲はreviews/independent-review.json。全資料の全面確認とはしない。",
+      "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+      "related_questions_in_other_chapters": [
+        "Q02-03"
+      ]
+    },
+    {
+      "id": "C-B10-129",
+      "q_ids": [
+        "Q20-02",
+        "Q20-05"
+      ],
+      "source_ids": [
+        "S-B10-043"
+      ],
+      "claim": "Campbell & Denzer2020はmonachusのホロタイプをNHMUK1946.8.21.98の雄一標本として示し、原記載のMadagascarに対してタイプ産地をSocotra島へ限定する処置を記す。",
+      "exact_locations": [
+        "p.482 Grayの巻年と刊年の区別（原頁画像確認）",
+        "p.483 Material and Methods冒頭（原頁画像確認）",
+        "p.492 Chamaeleon monachus: type, type locality, remarks（PDFの12頁目、原頁画像確認）"
+      ],
+      "importance": "本文の中心",
+      "importance_reason": "選定理由または原資料の対象を正確に説明するため",
+      "importance_assessor": "/root/species_selection",
+      "date_checked": "2026-11-23",
+      "nature": "原資料に記された観察・方法",
+      "target_taxa": [
+        {
+          "taxon_id": "T0108",
+          "adopted_name": "Chamaeleo monachus"
+        }
+      ],
+      "original_taxonomic_scope": "Chamaeleon monachus Gray,1865 = Chamaeleo monachus Gray,1865",
+      "sex_stage_region_season": "目録上の雄一標本。野外の採集日・性判定の今回の再検査はない。",
+      "setting": "各原資料に限定",
+      "sample_size_or_trials": "ホロタイプ一標本 NHMUK1946.8.21.98。新たな野外個体を追加した資料とは数えない。",
+      "method_comparison": "著者が原台帳・刊行目録・標本容器・歴史ラベルを照合した方法を読み、monachusの項目へ戻る。今回PDF原画像で印刷482・483・492頁を直接確認し、項目の頁を493から492へ訂正。",
+      "numbers_units": "標本番号は年や測定値の代わりに扱わない。旧NHMUK番号は目録に見つからないと記す。",
+      "evidence_status": "該当箇所を確認。取得と読了、独立研究と再利用を区別。",
+      "limitations": "タイプ産地を限定したという分類上の処置の確認。原標本の野外採集地を独立に実証したという意味ではない。Boulenger1887原文と原台帳・採集票は今回未確認。",
+      "counter_or_narrowing_evidence": "1855はGray原記載の受領年。2020目録のタイプ産地限定を、その標本の新発見された採集記録と解釈しない。",
+      "adoption": "v0.2改訂候補。初稿固定後の追加資料で、別担当による改訂確認待ち。",
+      "recheck": "HTML本文を別担当が確認済み。追加した原頁画像と頁番号訂正はv0.4固定後の独立再確認待ち。",
+      "record_path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json"
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B10-047",
+      "date": "2026-11-23",
+      "owner_batch": "B10",
+      "q_ids": [
+        "Q20-01"
+      ],
+      "search_terms": [
+        "rg 代表 30種 選定 候補",
+        "git log -- docs/research/00-research-plan.md",
+        "git show e4ae2c4:docs/research/00-research-plan.md",
+        "git log / git show 97c7e05:research/batches/B09/data/b10-representative-candidates.json"
+      ],
+      "query_record_type": "実行したクエリの記録",
+      "language": "英語/日本語",
+      "search_service": "対象repo内rg/git読み取り",
+      "period_filter": "科学資料の公表締切2026-11-20。検索実行日は日本時間2026-11-23。動的ページは当日確認で締切の状態とは分ける。",
+      "candidate_source_ids": [
+        "S-B00-008",
+        "S-B10-001",
+        "S-B10-002"
+      ],
+      "result": "初期方針と最初の30種表を確認。現在までIDと理由が同じ。全241種採点表はこの範囲で見つからない。",
+      "next_direction": "別担当が同じコミット・全文30行と本文を照合する。",
+      "all_hits_retained": false
+    },
+    {
+      "id": "L-B10-048",
+      "date": "2026-11-23",
+      "owner_batch": "B10",
+      "q_ids": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "search_terms": [
+        "\"Nadzikambia\" \"R21166\"",
+        "\"Nadzikambia\" \"PEM R21167\" \"museum\"",
+        "\"PEM R21667\" Nadzikambia",
+        "\"Nadzikambia franklinae\" specimen PEM R21165 R21164"
+      ],
+      "query_record_type": "実行したクエリの記録",
+      "language": "英語/日本語",
+      "search_service": "web search system1/system2",
+      "period_filter": "科学資料の公表締切2026-11-20。検索実行日は日本時間2026-11-23。動的ページは当日確認で締切の状態とは分ける。",
+      "candidate_source_ids": [
+        "S-B10-040",
+        "S-B10-021"
+      ],
+      "result": "Conradie2016のNamuli旧記録に到達。7番号・性は2026Table5と対応するがSVLは7行とも異なる。",
+      "next_direction": "原測定票、再測定日、保存条件、博物館登録簿の取得。",
+      "all_hits_retained": false
+    },
+    {
+      "id": "L-B10-049",
+      "date": "2026-11-23",
+      "owner_batch": "B10",
+      "q_ids": [
+        "Q02-03",
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "search_terms": [
+        "\"Sky Islands of Mozambique harbour cryptic species\" correction erratum Nadzikambia",
+        "\"Nadzikambia\" \"46\" \"43\" specimens",
+        "\"Nadzikambia\" \"178403\" \"corrigendum\"",
+        "\"Nadzikambia\" \"correction\" Tolley Conradie 2026",
+        "\"Nadzikambia\" \"R24395\"",
+        "\"Nadzikambia\" \"2025.3273\"",
+        "\"NHMUK 2025.3273\" site:data.nhm.ac.uk",
+        "\"Nadzikambia goodallae\" site:data.nhm.ac.uk",
+        "\"Nadzikambia franklinae\" site:bayworld.co.za"
+      ],
+      "query_record_type": "実行したクエリの記録",
+      "language": "英語/日本語",
+      "search_service": "web search system1/system2 + official article/Zenodo/Bayworld metadata",
+      "period_filter": "科学資料の公表締切2026-11-20。検索実行日は日本時間2026-11-23。動的ページは当日確認で締切の状態とは分ける。",
+      "candidate_source_ids": [
+        "S-B10-021"
+      ],
+      "result": "2026年論文の差を解消する公式訂正・個体台帳には到達せず。2007年属名の性に関する訂正は別件。Bayworldタイプ一覧は2019資料ベースで2026年台帳の代替にならない。出版社PDFは旧検証と同ハッシュ。",
+      "next_direction": "取得できない原資料を残し、差を推測で修正しない。外部への連絡はしていない。",
+      "all_hits_retained": false
+    },
+    {
+      "id": "L-B10-050",
+      "date": "2026-11-23",
+      "owner_batch": "B10",
+      "q_ids": [
+        "Q20-02",
+        "Q20-05"
+      ],
+      "search_terms": [
+        "Kuhl 1820 Beiträge Zoologie Chamaeleo tigris 104",
+        "\"tigris\" \"Kuhl\" \"Patria\"",
+        "archive beitrgezurzool00kuhl"
+      ],
+      "query_record_type": "実行したクエリの記録",
+      "language": "英語/日本語",
+      "search_service": "web search system2 + BHL/Archive primary scan",
+      "period_filter": "科学資料の公表締切2026-11-20。検索実行日は日本時間2026-11-23。動的ページは当日確認で締切の状態とは分ける。",
+      "candidate_source_ids": [
+        "S-B10-041"
+      ],
+      "result": "Kuhl1820 pp.104–105を取得・目視。原産地不明、Paris所蔵。隣のscychellensisのSeychellesは別項目。",
+      "next_direction": "命名著者の検討原文、現行タイプの博物館台帳、errata。",
+      "all_hits_retained": false
+    },
+    {
+      "id": "L-B10-051",
+      "date": "2026-11-23",
+      "owner_batch": "B10",
+      "q_ids": [
+        "Q20-02",
+        "Q20-05"
+      ],
+      "search_terms": [
+        "Gray 1865 Revision genera species Chamaeleonidae monachus 470",
+        "\"Chamaeleon monachus\" \"Madagascar\" Gray",
+        "biostor 69316"
+      ],
+      "query_record_type": "実行したクエリの記録",
+      "language": "英語/日本語",
+      "search_service": "web search system2 + BioStor/Archive primary scan",
+      "period_filter": "科学資料の公表締切2026-11-20。検索実行日は日本時間2026-11-23。動的ページは当日確認で締切の状態とは分ける。",
+      "candidate_source_ids": [
+        "S-B10-042"
+      ],
+      "result": "Gray原記載pp.470–471を取得・目視。巻年1864/刊年1865、Madagascarと1855受領を確認。",
+      "next_direction": "Plate XXXI、NHMUKタイプ台帳、タイプ産地の訂正を行った原文。",
+      "all_hits_retained": false
+    },
+    {
+      "id": "L-B10-052",
+      "date": "2026-11-23",
+      "owner_batch": "B10",
+      "q_ids": [
+        "Q20-01",
+        "Q20-03"
+      ],
+      "search_terms": [
+        "\"Multiple paternity and sperm storage\" \"six\" \"females\" \"pumilum\"",
+        "\"Chameleons\" \"194\" \"parsonii\" \"18625\"",
+        "\"Brookesia nana\" \"13.5\" \"19.2\" \"80955\"",
+        "Wild 1994 spectrum REPRODUCTION"
+      ],
+      "query_record_type": "実行したクエリの記録",
+      "language": "英語/日本語",
+      "search_service": "web search system2、著者公開原著、学会原著、Nature原著PDF",
+      "period_filter": "科学資料の公表締切2026-11-20。検索実行日は日本時間2026-11-23。動的ページは当日確認で締切の状態とは分ける。",
+      "candidate_source_ids": [
+        "S-B08-006",
+        "S-B10-025",
+        "S-B10-027",
+        "S-B10-004"
+      ],
+      "result": "繁殖の対照と頭胴長の対照を原資料の該当部分で確認。PDF未取得のTolley2014は著者本文のMethodsまで、原表画像未確認を区別。",
+      "next_direction": "別担当が選定本文で使う範囲と原文の一致を確認する。",
+      "all_hits_retained": false
+    },
+    {
+      "id": "L-B10-053",
+      "date": "2026-11-23",
+      "owner_batch": "B10",
+      "q_ids": [
+        "Q20-02",
+        "Q20-05"
+      ],
+      "search_terms": [
+        "Campbell Denzer 2020 Annotated catalogue chameleon types monachus",
+        "https://mapress.com/zt/article/view/zootaxa.4742.3.4",
+        "ResearchGate article339413665 full text: Chamaeleon monachus / Socotra Island / Material and Methods"
+      ],
+      "query_record_type": "実行した検索・取得先・本文内検索の記録",
+      "language": "英語",
+      "search_service": "web search、出版社書誌、著者公開原著HTML",
+      "period_filter": "論文公表2020-02-21、締切2026-11-20以前。確認日は日本時間2026-11-23。",
+      "candidate_source_ids": [
+        "S-B10-043"
+      ],
+      "result": "p.492でNHMUK番号と雄ホロタイプ、Socotraへのタイプ産地限定を確認。p.483の原台帳/標本照合方法、p.482の巻年と刊年の区別も確認。 後続取得でPDF原画像を確認し、HTML由来の当初のp.493指定を印刷492へ訂正。",
+      "next_direction": "別担当の直接確認。残る原台帳・採集票・Boulenger1887原頁・Gray Plate XXXIは未取得。",
+      "all_hits_retained": false,
+      "prior_result_before_pdf_check": "p.493でNHMUK番号と雄ホロタイプ、Socotraへのタイプ産地限定を確認。p.483の原台帳/標本照合方法、p.482の巻年と刊年の区別も確認。",
+      "additional_attempts": [
+        {
+          "date_jst": "2026-11-23",
+          "queries": [
+            "\"Annotated catalogue\" \"chameleon\" \"monachus\" \"492\"",
+            "ResearchGate著者公開ページのDownload full-text PDFリンクを再度クリック"
+          ],
+          "actual_pdf_url": "https://www.researchgate.net/profile/Patrick-Campbell-9/publication/339413665_Annotated_catalogue_of_chameleon_types_in_the_collection_of_the_Natural_History_Museum_UK_NHMUK_Reptilia_Squamata_Chamaeleonidae/links/5e53c453a6fdcc9ae843a53e/Annotated-catalogue-of-chameleon-types-in-the-collection-of-the-Natural-History-Museum-UK-NHMUK-Reptilia-Squamata-Chamaeleonidae.pdf",
+          "result": "web PDFが今回取得でき、scratchへの直接取得にも成功。印刷482・483・492頁の原画像を目視。",
+          "same_search_group": true,
+          "new_source_or_independent_study_added": false
+        }
+      ]
+    }
+  ],
+  "new_unresolved": [],
+  "issue_updates": [
+    {
+      "issue_id": "U-B10-001",
+      "status_before": "調査中",
+      "status_after": "調査中",
+      "progress": "初期企画・初回30種表を確認し、全属、地域、生活場所、サイズ、繁殖、情報量を説明する9段落と30種表を作成。現在の30種維持案を明示。 初稿の独立レビュー3件を採用し、表ブロックと挿入順、未完成範囲の表現、初回URLを修正。",
+      "remaining": "改訂固定物の独立再確認と統合表30行の確認、その後のrootによる限定受入・旧記録保持の更新。",
+      "source_ids": [
+        "S-B00-008",
+        "S-B10-001",
+        "S-B10-002",
+        "S-B08-006",
+        "S-B10-003",
+        "S-B10-004",
+        "S-B10-021",
+        "S-B10-025",
+        "S-B10-027"
+      ],
+      "new_claim_ids": [
+        "C-B10-116",
+        "C-B10-117",
+        "C-B10-118",
+        "C-B10-119",
+        "C-B10-120",
+        "C-B10-121",
+        "C-B10-122",
+        "C-B10-123"
+      ],
+      "date": "2026-11-23",
+      "closed": false,
+      "proposed_disposition": "編集上の採否判断の不足を閉じる候補。科学的代表性の保証は質問の範囲から明示的に除外する。"
+    },
+    {
+      "issue_id": "U-B10-002",
+      "status_before": "調査中",
+      "status_after": "調査中",
+      "progress": "tigrisとmonachusの原記載該当頁を新規取得。既存の原記載5種と合わせ、部分到達7/30を種別マトリクスへ明示。 初稿後、2020年目録でmonachusのNHMUK番号・性・タイプ産地限定まで追加確認。",
+      "remaining": "未取得23種と全30種のタイプ・改訂・和名・自然分布の照合。部分原記載到達を質問全域の解決にしない。 monachusの原台帳・採集票・Plate XXXIは引き続き未取得。",
+      "source_ids": [
+        "S-B10-041",
+        "S-B10-042",
+        "S-B10-043"
+      ],
+      "new_claim_ids": [
+        "C-B10-124",
+        "C-B10-125",
+        "C-B10-129"
+      ],
+      "date": "2026-11-23",
+      "closed": false
+    },
+    {
+      "issue_id": "U-B10-024",
+      "status_before": "調査中",
+      "status_after": "調査中",
+      "progress": "小さいタイプ2標本と大きい実験1個体の頭胴長を同じ単位で示し、最大/最小の順位を付けない本文にした。",
+      "remaining": "同条件での種最大/最小の比較は未解決。Q20-01の選定理由には不要な範囲として除外できるが、Q20-03/05の問題は残る。",
+      "source_ids": [
+        "S-B10-004",
+        "S-B10-027"
+      ],
+      "new_claim_ids": [
+        "C-B10-120"
+      ],
+      "date": "2026-11-23",
+      "closed": false
+    },
+    {
+      "issue_id": "U-B10-028",
+      "status_before": "調査中",
+      "status_after": "調査中",
+      "progress": "Conradie2016の同7番号と性を確認。2026Table5の系列をたどる別の一次記録を得たが、SVLは一致しない。今回PDFは旧検証と同ハッシュ。CH02の46断定も置換。",
+      "remaining": "46/43、paratypes6/列挙5、R21667/実番号、158.1/158.4の正解と原因。原測定票・登録簿・公式訂正未取得。",
+      "source_ids": [
+        "S-B10-040",
+        "S-B10-021"
+      ],
+      "new_claim_ids": [
+        "C-B10-126",
+        "C-B10-127",
+        "C-B10-128"
+      ],
+      "date": "2026-11-23",
+      "closed": false
+    },
+    {
+      "issue_id": "U-B10-032",
+      "status_before": "調査中",
+      "status_after": "調査中",
+      "progress": "goodallaeのTable3の5とTable6の6列、NHMUKの性、タイプ系列12月と自然史11月、R24296とR24396を原頁で再確認し、博物館資料/訂正を追加検索。",
+      "remaining": "公式訂正と個体台帳・採集票・測定票に到達していない。性・個体・月は推測で修正しない。",
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "new_claim_ids": [
+        "C-B10-128"
+      ],
+      "date": "2026-11-23",
+      "closed": false
+    }
+  ],
+  "closed_issue_ids": [],
+  "independent_studies_added": 0,
+  "independent_studies_added_note": "登録する4資料を独立した4つの新規野外研究と数えない。Namuli2016は2026年と同標本、1820/1865原記載と2020タイプ目録は標本・命名をたどる資料。",
+  "question_updates": [
+    {
+      "question_id": "Q20-01",
+      "proposed_status": "回答あり（編集上の比較事例の選定理由に限定）",
+      "official_status_changed": false,
+      "scientific_acceptance": false,
+      "acceptance_candidate": true,
+      "paragraph_ids": [
+        "SEL-CH20-P001",
+        "SEL-CH20-P002",
+        "SEL-CH20-P003",
+        "SEL-CH20-P004",
+        "SEL-CH20-P005",
+        "SEL-CH20-P006",
+        "SEL-CH20-P007",
+        "SEL-CH20-P008",
+        "SEL-CH20-P009"
+      ],
+      "condition": "初稿の独立検証と指摘採否は実施済み。改訂版の固定・別担当再確認、統合表30行確認、rootの正式処理までは受入に数えない。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q20-01",
+      "status": "限定的回答",
+      "scientific_acceptance": false,
+      "formal_change": false
+    },
+    {
+      "id": "Q20-02",
+      "status": "調査中",
+      "scientific_acceptance": false,
+      "formal_change": false
+    },
+    {
+      "id": "Q20-03",
+      "status": "限定的回答",
+      "scientific_acceptance": false,
+      "formal_change": false
+    },
+    {
+      "id": "Q20-04",
+      "status": "調査中",
+      "scientific_acceptance": false,
+      "formal_change": false
+    },
+    {
+      "id": "Q20-05",
+      "status": "限定的回答",
+      "scientific_acceptance": false,
+      "formal_change": false
+    }
+  ],
+  "next_ids": {
+    "source": "S-B10-044",
+    "claim": "C-B10-130",
+    "search": "L-B10-054",
+    "unresolved": "U-B10-033"
+  },
+  "scientific_completion": false,
+  "counts": {
+    "new_sources": 4,
+    "new_claims": 14,
+    "new_searches": 7,
+    "new_unresolved": 0,
+    "new_paragraphs": 14,
+    "scientifically_accepted_questions": 0,
+    "editorial_tables": 1
+  },
+  "source_id_reuse": [
+    "S-B08-006",
+    "S-B00-008",
+    "S-B10-001",
+    "S-B10-002",
+    "S-B10-003",
+    "S-B10-004",
+    "S-B10-021",
+    "S-B10-025",
+    "S-B10-027"
+  ],
+  "id_allocation_note": "先行records.jsonのnext_ids S040/L047は未発行の次番号表示だったため、実体の最大S039/C115/L046/U032から発行。新B00番号は発行しない。",
+  "review_workflow": {
+    "initial_fixed": true,
+    "initial_review_completed": true,
+    "review_path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+    "review_sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb",
+    "decisions_path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/decisions.json",
+    "revised_version": "v0.2-revised",
+    "revised_independent_recheck_completed": false,
+    "scientific_acceptance": false,
+    "post_review_locator_correction": {
+      "version": "v0.4-locators",
+      "decision_path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/locator-correction.json",
+      "recheck_pending": true
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "version": "v0.3-revised",
+  "archive_path": "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/v0.3-revised.zip",
+  "archive_sha256": "f021baac1ace0b1afb0f58425834f3a46128ba0452e534066198092b4a1cbc33",
+  "archive_manifest_sha256": "5f8bcc9b59520e4b6481936cc519cc3e02ffa15741148914c03e57e25d48e859",
+  "files": [
+    {
+      "member": "code-diff.patch",
+      "sha256": "562e104696051c1275e78b0b0c747e5a4a96ddc6924622c59373fb832c56e353"
+    },
+    {
+      "member": "data-diff.json",
+      "sha256": "5ea1852f4609bfa8dd337782e251354dc8e76c8e83efa80ca7a623d98f365805"
+    },
+    {
+      "member": "generation-input-recount.json",
+      "sha256": "dac0735aaf0ff0252b36b6f8ed8c61f6bdadf1a8927647278b10bbf019abb511"
+    },
+    {
+      "member": "review-of-v0.2.json",
+      "sha256": "f6ecd2940cb37605882b2c5a26718ea0092d37fd9d4ad50df93e6ea9bc8fa8dc"
+    },
+    {
+      "member": "review-response.json",
+      "sha256": "d71d6c0fc6f0faba4fce3f323c0875f45aebcf41551e2e1ca5d89e24eed366e7"
+    },
+    {
+      "member": "review.json",
+      "sha256": "c14824c25d1281012f06a63cddb851bbb6092b68ce37fd267361e2e7d5eadbaf"
+    },
+    {
+      "member": "review.md",
+      "sha256": "0d90ab5156700ce293cf260499edf88c2fef261160314ebca293888fa88b719d"
+    },
+    {
+      "member": "self-verification.json",
+      "sha256": "eeedeb2a81a81b2cb7faf735faa909998e5ceb08e8f4074792e2e36031023f0b"
+    },
+    {
+      "member": "source-coverage-curation.json",
+      "sha256": "dab1cb0d5524d59ef0e7cd863928add97ffaf4cccec72cac286ab3ed4310dc9d"
+    },
+    {
+      "member": "source-reading-inventory.json",
+      "sha256": "5f3ba36408d2e29d92738f5478a75a675e884df4b245a437d1590e55575ae47e"
+    },
+    {
+      "member": "source_coverage.py",
+      "sha256": "30c04c56bfca16ed09f4969c3cd266ba6db5463308c2e4bfbe6123ad7ece6e33"
+    },
+    {
+      "member": "test_source_coverage.py",
+      "sha256": "8168c80e05e8b085b4c627edaacc24e48114c8adcb3aab32d06d53dbabc3f195"
+    },
+    {
+      "member": "tests-diff.patch",
+      "sha256": "e2e12fff165678e4185feeea8b5d36289160a6d3a51e477c45dbe01422d5970c"
+    },
+    {
+      "member": "validation/green-project-suite.txt",
+      "sha256": "94bc88ea306201435cb0e83b2cacaf36d2d1ea7a490960e3522634eeb1dec82e"
+    },
+    {
+      "member": "validation/green-source-coverage.txt",
+      "sha256": "032e36e280b9369e0a32b912a3a2aa0ad357b4a806f623ef53d11e2217f80a78"
+    },
+    {
+      "member": "validation/red-supplement-alias.txt",
+      "sha256": "08104674c27561cf1d4757d9f9054011289cba1d73c3417d2177e7fd26a5f01b"
+    },
+    {
+      "member": "validation/regenerate-inventory.txt",
+      "sha256": "537cdb6a0f8d48f473057fadbea51d84e2b8052152e77779fc4fe13aa2a41d17"
+    }
+  ],
+  "fixed_member_count": 18,
+  "independent_recheck_completed_at_fixing": false,
+  "previous_fixed_manifest_path": "docs/research/audits/2026-11-23/scientific-completion/source-coverage-review/v0.2-revised/manifest.json",
+  "previous_fixed_manifest_sha256": "03a27b621848f035d86146ed1d490dc1aa1488cae2e0d10ba6f4d4600fefde5e"
+}

@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "review_id": "report-v0.1-history-human",
+  "reviewer": "/root/history_culture",
+  "reviewed_at_jst": "2026-11-23T03:12:50.960773+09:00",
+  "human_peer_review": false,
+  "review_type": "independent_editorial_scope_review",
+  "independence": "root執筆の報告要約を固定版で審査。報告中の歴史分野の基礎原稿には自分の執筆を含むため、科学原稿の独立確認は別担当mechanisms_evolutionの票を継承する。",
+  "target_manifest": {
+    "path": "docs/research/audits/2026-11-23/scientific-completion/drafts/v0.1-report-initial-manifest.json",
+    "sha256": "83766cdf7f61ca53ecf57b89b2b7faea33de8b1a9e0064633b4271a00d0d11af"
+  },
+  "target_archive": {
+    "path": "docs/research/audits/2026-11-23/scientific-completion/drafts/v0.1-report-initial.zip",
+    "sha256": "6be810df095ec3bcf8b9029f1ef7ea1371e74038b5dc86aaca41cb68933fd334"
+  },
+  "target_files": [
+    {
+      "path": "report.md",
+      "sha256": "c6ff00b5a2f7fa74e5be92baf8473b635c21a6353eb80d4b306abe3b5de1d1c3",
+      "sha256_verified": true
+    },
+    {
+      "path": "initial-creation-manifest.json",
+      "sha256": "92c144f3e0781b31208cce7cf047dbcd383ed1eae892aeae2555d9b4ead5c07a",
+      "sha256_verified": true
+    }
+  ],
+  "working_report_matches_fixed": true,
+  "read_scope": {
+    "report_lines_read": 116,
+    "report_unicode_characters": 9162,
+    "full_report_read": true,
+    "newly_reread_all_originals": false,
+    "all_985_paragraphs_newly_semantically_reread": false
+  },
+  "summary": {
+    "required_findings": 2,
+    "advisory_findings": 1,
+    "recommendation": "R01/R02を修正し固定稿で再確認。R03は本体未取得の明確化として推奨。案内対象の科学的受入2問/0章と取得範囲の主な限定に異論なし。"
+  },
+  "checks": [
+    {
+      "topic": "主計数とmain/提案の区別",
+      "result": "pass",
+      "basis": "開始mainの200235字969段落/804・1711・860・417、今回205847字985段落/814・1756・893・423、増分5612字と24章55段落は再集計・統合初稿レビューに一致。930段落不変・39除外/55採用と、受入2問/0章も一致。"
+    },
+    {
+      "topic": "質問の十分性と科学的受入",
+      "result": "pass",
+      "basis": "十分44/限定102/不足4と正式状態15/99/33/3を別尺度とし、Q20-01/Q28-02に限る受入、Q30-04/05保留を維持。未改訂6章の番号とCH20の24932字も現行章別値に一致。"
+    },
+    {
+      "topic": "歴史刊本・引用経路",
+      "result": "pass_except_R02",
+      "basis": "Belon1553 II.25と1554の対応箇所、1555Antwerp刊II.34 pp185–186の記載はSA-HH-001〜003と整合。全1555刊本・全文・観察年・論点初出を確認済みにしない。チェーホフ1884原誌未取得と1975校訂注の区別も一致。Renelの言語だけR02。"
+    },
+    {
+      "topic": "Hoby/Haxhiuと制度の範囲",
+      "result": "pass",
+      "basis": "56個体の再利用を独立2集団とせず、染色結果を吸収量・生涯効果へ拡張しない。Q28-02は2022年第9版手引きと指定決議の年/報告側/由来/目的/単位/対象物の定義に限り、取引頭数・締切全データ・個別許可・違法総量を明示除外。"
+    },
+    {
+      "topic": "機構・進化資料の取得範囲",
+      "result": "pass_with_R01_R03",
+      "basis": "Florio補足8件の取得とS3/S4画像確認、他Excel全セル未再解析を区別。Dongは補足22頁の文字を通読、画像は指定pp3/4/16/20、動画は未視聴である。「文章と指定原図」の現稿表現はその範囲。入力/結果のFlorio表現はR01、Tolleyの本体未取得はR03。"
+    },
+    {
+      "topic": "標本・地域生態・繁殖の要約",
+      "result": "consistent_with_scoped_records",
+      "basis": "Nadzikambiaの同じ7標本と不一致保留、Kuhl/Grayの刊年・受領年・産地の区別、生態の地域・個体数・反復・卵塊の限定は担当記録/初稿統合レビューに整合。ここで全原著を改めて再読したものではない。"
+    },
+    {
+      "topic": "付録と第三者資料",
+      "result": "pass",
+      "basis": "466直接資料番号/117用語候補/241種12属/34年表候補/113設計は統合初稿レビューに一致。30→更新1・追加5・現行から除外1=34と旧記録保持を明記。索引の網羅と図版権利完了を誇張しない。"
+    },
+    {
+      "topic": "実読・刊行物・独立研究",
+      "result": "pass",
+      "basis": "814登録・刊行物・独立研究・全文読了を分離し、全書の総数不明と確認最小数を区別。source-reading-summary最終集計への接続は明示待機中で、未完成の表を完成扱いにしない。"
+    },
+    {
+      "topic": "独立確認の範囲",
+      "result": "pass_with_pending_integration_recheck",
+      "basis": "55候補の確認と985文字列照合を、985段落/466原典すべての新規全面精読と分ける。4研究群の実票と人間査読でない旨がある。統合稿の追加注/正規参照修正は改訂固定後の再確認を待ち、その結果を最終報告に接続する。"
+    },
+    {
+      "topic": "提出・品質検査",
+      "result": "declared_pending",
+      "basis": "新Draft PR/main向け/マージ依頼者判断を明示し、提出コミットとActions結果は実値待ち。今回の最終品質検査を既完了としていない。開始mainの59テスト/0エラー/117警告は従来記録と一致するが、今回開始時の再現ログ自体はこの報告レビューで新たに照合していない。品質検査担当の実証票へ接続する。"
+    }
+  ],
+  "findings": [
+    {
+      "id": "REP-HH-R01",
+      "priority": "required",
+      "severity": "moderate",
+      "location": "§4 進化年代・化石・舌・人工装置、Florioの段落",
+      "observed": "16.4 Maと本文18 Maを一つの確定設定値へ統合しないと述べた直後、「本文と補足のどちらをどう実装したかは不明」と書く。",
+      "why": "16.4 Maは補足S4に図示された解析結果で、18 Maと競合する入力指定ではない。入力と出力を分けた採用本文ME-CH03-P004の説明が、報告要約では二つの入力候補のように読める。",
+      "requested_change": "16.4 Maは計算後の推定結果で入力固定値ではないことを明記する。未確認なのは本文に示された18 Ma等の較正指定を実際の解析入力へどう実装したかであり、XML未取得のため確認できない、とする。",
+      "evidence": [
+        "research/batches/B19/followups/2026-11-23-mechanisms-evolution/paragraph-map.json#ME-CH03-P004",
+        "research/batches/B19/followups/2026-11-23-mechanisms-evolution/source-access.json#S-B01-011",
+        "research/batches/B19/followups/2026-11-23-history-human/review-of-mechanisms-v0.2-recheck.json"
+      ],
+      "author_supplemental_check": "/root/mechanisms_evolutionも固定report初稿と担当原記録の照合により同意。担当原記録の確認であり、本票を新たな原著全読とはしない。"
+    },
+    {
+      "id": "REP-HH-R02",
+      "priority": "required",
+      "severity": "minor",
+      "location": "§4 歴史・文化・飼育・取引、Renelの文",
+      "observed": "「地域・言語の見出しと結末の違いを確認」とする。",
+      "why": "今回確認した1910年フランス語刊本の見出しは採録地と資料上の集団名である。原語採録帳、語り手名、個別採録年月日、個別記録者・訳者は未取得。集団名から個々の採録言語が確認できたとするのは取得範囲を広げる。",
+      "requested_change": "「採録地と資料上の集団名の見出し、および結末の違いを確認」等へ訂正する。刊年と採録年・起源を分ける現在の留保は維持する。",
+      "evidence": [
+        "research/batches/B19/followups/2026-11-23-history-human/chapters/CH23.md#HH-CH23-P009",
+        "research/batches/B19/followups/2026-11-23-history-human/source-access.json#SA-HH-004",
+        "research/batches/B19/followups/2026-11-23-mechanisms-evolution/reviews/history-human-v0.3-recheck.json"
+      ]
+    },
+    {
+      "id": "REP-HH-R03",
+      "priority": "advisory",
+      "severity": "minor",
+      "location": "§4 進化年代・化石・舌・人工装置、Tolleyの文",
+      "observed": "公開12ファイルの一覧を確認し、配列2件と解析後の樹10件を実入力と区別したとする。",
+      "why": "現行文は一覧確認と書いており、取得を断定していない。ただし12本体はすべて未取得であり、種類の説明をメタデータから得たという限定を明示すると、実ファイルを開いたという読み違いを防げる。",
+      "requested_change": "「一覧の説明では配列2件・解析後の樹10件に分かれる。ファイル本体は今回取得できていない」等を補う。",
+      "evidence": [
+        "research/batches/B19/followups/2026-11-23-mechanisms-evolution/paragraph-map.json#ME-CH03-P003",
+        "research/batches/B19/followups/2026-11-23-mechanisms-evolution/source-access.json#S-B01-002"
+      ]
+    }
+  ],
+  "completion_gates": [
+    "統合v0.2の注と正規台帳参照の固定・別担当再確認を接続する。",
+    "source-reading-summary/backmatter/qualityの最終出力と実際の提出記録は別工程。既知の作成待ちを新規不具合とせず、成功/完成とは数えない。"
+  ],
+  "evidence_files": [
+    {
+      "path": "docs/research/audits/2026-11-23/scientific-completion/current-recount.json",
+      "sha256": "815b8cada61535b43bda5605b40a5bbe272a1462c6ae15f02a6601cb17d3d4b6"
+    },
+    {
+      "path": "docs/research/audits/2026-11-23/scientific-completion/main-recount.json",
+      "sha256": "cf76c9cf4e76acc2f53ed94418c8c9e3a3b6f5a0addc4702c9a669fa8d10a682"
+    },
+    {
+      "path": "docs/research/audits/2026-11-23/scientific-completion/github-observed.json",
+      "sha256": "e8b667d42dff5bdc47f9f8d8d928ae96e4c0dd1d24386a57f01cae568a546bda"
+    },
+    {
+      "path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+      "sha256": "67852d8bc4ee27042a84b2164399eb93c9671f04dd6c47868fc39f1560a6b1be"
+    },
+    {
+      "path": "docs/research/audits/2026-11-23/scientific-completion/chapter-delta.json",
+      "sha256": "d9c5291e18ad8c7bdec0ce7e0d32f7777c908e90b05ca06eea1fe30a42a55e78"
+    },
+    {
+      "path": "docs/research/audits/2026-11-23/scientific-completion/review-cycles.json",
+      "sha256": "1fc5ae8bc59076deb22fedac7b3f3650263bc66839cdaec7a42dca377f588f78"
+    },
+    {
+      "path": "docs/research/question-decisions.json",
+      "sha256": "ceb7b7a5cc1492761758a51b145e66dfb282cf5c51443e0b85039bf14450c47a"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-23-integrated-book/reviews/independent-editorial-review.json",
+      "sha256": "bfc1193bc6a7338a767c7c7636a5ecdfa7a7b3af5c50d4f4eea2d41f252ad3a5"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-23-history-human/source-access.json",
+      "sha256": "b3af99c4529ed45c3a01b14f12c5681d5befbff93456559526b29ace71aced9f"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-23-history-human/paragraph-map.json",
+      "sha256": "756531b86387c4b7a3c3267c180346365da53fadd66be36eef22fca3a8c48d11"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/source-access.json",
+      "sha256": "19202aebdb5966f1d02ef5a3ec01462a1757b4b2b08b49410b28c0d212e610e7"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/paragraph-map.json",
+      "sha256": "2597931fae227b624e46f96db065927e057e368881369df73a12fcd2d6bceba5"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-23-history-human/review-of-mechanisms-v0.2-recheck.json",
+      "sha256": "74326a67ffccb6874fc62fed737887953626a7ace3544c2f93145fd1f22749ed"
+    }
+  ],
+  "link_check": {
+    "base_directory": "docs/research/audits/2026-11-23/scientific-completion",
+    "local_markdown_link_occurrences": 31,
+    "missing_when_checked": [
+      "source-reading-summary.md"
+    ],
+    "known_pending_excluded_from_new_findings": true
+  },
+  "limitations": [
+    "本票は報告文と指定台帳/固定原稿/先行レビューの対応を確認する。全814資料の科学的正しさと全985段落の意味をこの工程で全面再検証したことにしない。",
+    "図表設計113件の権利完了、原誌1884全文、Belon全異版、Renel原語採録、Tolley全12データ、年代解析入力、原測定台帳は取得/完了済みにしていない。",
+    "取得範囲の最終集計と品質検査・提出後の実コミット結果は各担当の次の記録が対象であり、本票をその成功証明へ流用しない。"
+  ]
+}

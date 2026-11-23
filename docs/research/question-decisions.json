@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "criteria_document": "docs/research/09-chapter-acceptance.md",
+  "note": "本文の存在から自動受入しない。対象版と独立確認を指定した個別審査だけを現行状態へ適用。過去の正式質問台帳は保持。",
+  "decisions": [
+    {
+      "question_id": "Q20-01",
+      "question_text": "全属、地域、生活場所、繁殖の違い、体サイズ、情報量を踏まえて、どの種を選ぶべきか。",
+      "answer_status": "回答あり",
+      "scientific_acceptance_completed": true,
+      "accepted_at_jst": "2026-11-23",
+      "acceptance_scope": "本版の30種を、全12属・地域・生活場所・繁殖・体サイズ・情報量の六軸から選ぶ編集上の理由。初期企画と最初の30種表の来歴、当時未確認の点、現在の比較例を明示した範囲で受け入れる。",
+      "not_accepted": [
+        "全241種に対する統計的代表性や科学的な最適選抜",
+        "全30種の原記載・自然史・保全・取引確認の完成",
+        "CH20の他4問と章全体"
+      ],
+      "author": "/root/species_selection",
+      "independent_reviewer": "/root",
+      "criteria": {
+        "formal_question": true,
+        "primary_evidence": true,
+        "paragraph_claim_sources": true,
+        "observation_interpretation_separated": true,
+        "edition_cutoff": true,
+        "readable_answer": true,
+        "cross_chapter_consistency": true,
+        "independent_review_cycle": true,
+        "unresolved_impact": true,
+        "canonical_version_fixed": true
+      },
+      "criteria_reasons": {
+        "formal_question": "正式質問の六軸をP001〜009で扱い、採用30種を表で明示。",
+        "primary_evidence": "企画e4ae2c4、初回選定97c7e05をgitから直接確認。生活場所、体サイズ、繁殖の限定例を原著の指定箇所へ戻した。",
+        "paragraph_claim_sources": "P001〜009→C116〜123→Sをmap/台帳で照合。T固定番号と初回表30行が一致。",
+        "observation_interpretation_separated": "当時の意図・当時未確認・今回の比較例・現在の採用判断を分け、統計的代表性とはしない。",
+        "edition_cutoff": "科学資料は2026-11-20以前。選定・改訂の2026-11-23は編集日として区別。",
+        "readable_answer": "選定目的、六軸、偏り、採用判断と表への導入が連続して読める。",
+        "cross_chapter_consistency": "CH01/02の固定分類、CH15の繁殖・標本数の区別、CH20の旧名と数値不一致の留保に矛盾する断定を採用しない。",
+        "independent_review_cycle": "初稿固定→root指摘3→全採用→改訂v0.2固定→root再確認、さらにv0.3担当メタデータ・v0.4印刷頁訂正→root最終再確認を保存。さらにv0.5のQ20-04対応訂正をrootが再確認した。",
+        "unresolved_impact": "全種の自然史等の不足はQ20-02〜05で保持。順位や最適抽出を主張せず、その未解決が選定理由の記述を無根拠にしない範囲に限定。",
+        "canonical_version_fixed": "v0.5 manifest、本文9段落と30種表のSHA、統合位置を固定して照合。v0.5はQ20-04の既存段落対応の訂正のみで、Q20-01本文は不変。"
+      },
+      "body_evidence": [
+        {
+          "paragraph_id": "SEL-CH20-P001",
+          "text_sha256": "b4609800332ed21c1d0402d2ae65c40acdf02e520fd29e8edd4fbfc904f6ca99"
+        },
+        {
+          "paragraph_id": "SEL-CH20-P002",
+          "text_sha256": "ccbf37aa381b21c24db54fb638bbec5cfd0c36d7248fb1b803798f8bc532cb85"
+        },
+        {
+          "paragraph_id": "SEL-CH20-P003",
+          "text_sha256": "649b7c5cefd9b8f2ac5cb2155b844fb3c7e3a3cf59992ee699a5ceda0ff9c567"
+        },
+        {
+          "paragraph_id": "SEL-CH20-P004",
+          "text_sha256": "da542db93bdb0166311e8e05b520e7920c7af8ae018806c3413d44a1eb140bdc"
+        },
+        {
+          "paragraph_id": "SEL-CH20-P005",
+          "text_sha256": "10567b5cfa84e702a6a1a3026a1869cdeb1da314c4fe2ac9e045204cf3b7fb1c"
+        },
+        {
+          "paragraph_id": "SEL-CH20-P006",
+          "text_sha256": "1a5431e0470299a20586b70a118d389279d40bd643e17f4abea0364298007c96"
+        },
+        {
+          "paragraph_id": "SEL-CH20-P007",
+          "text_sha256": "9ca98563215f2fd98c631312b26e904c37e97808316c37d0e21130bc437dac9f"
+        },
+        {
+          "paragraph_id": "SEL-CH20-P008",
+          "text_sha256": "cfb467a4d315ef65e94458b2f8cee27bee139ce8579b5c35c27a36b5fbe4f1e7"
+        },
+        {
+          "paragraph_id": "SEL-CH20-P009",
+          "text_sha256": "30cb750d1061624f8cfb9069d6c4f905ae7b29c2d2db2a863431516101783c78"
+        }
+      ],
+      "evidence": [
+        {
+          "role": "initial",
+          "path": "research/batches/B10/followups/2026-11-23-selection-originals/drafts/v0.1-initial/manifest.json",
+          "sha256": "b37443f10b214d6bab888f723f7764f28724e4189569a4e142ff8b9316ff19c7"
+        },
+        {
+          "role": "review",
+          "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+          "sha256": "2b75980b4d0afa2213733c775b86247b66aea77a0b534ef8977ef69d5f3fdaeb"
+        },
+        {
+          "role": "decisions",
+          "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/decisions.json",
+          "sha256": "305303860d2bc84568a45fc34d3feaf630ad030f3f673d856418fb8e5aebd918"
+        },
+        {
+          "role": "revised",
+          "path": "research/batches/B10/followups/2026-11-23-selection-originals/drafts/v0.5-mapping/manifest.json",
+          "sha256": "874973ef67d44d71ef862156aef79ecc49ecb65cb5f5929868e35275eec7d451"
+        },
+        {
+          "role": "recheck",
+          "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/final-mapping-recheck.json",
+          "sha256": "54a40dd49a66ed2d91eda55ff515be5578b8e7c2d9717b6e6582b9bb169c13c4"
+        },
+        {
+          "role": "table",
+          "path": "research/batches/B10/followups/2026-11-23-selection-originals/table-block.md",
+          "sha256": "24d57af95496094e966bc9b9acdbd2a9fe78d3773d98c49b6b156f88ef215573"
+        },
+        {
+          "role": "earlier_recheck",
+          "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-recheck.json",
+          "sha256": "da0777997203c301ea0546003d1e954eab5595153cc64a66576f85caadb9b712"
+        },
+        {
+          "role": "locator_recheck",
+          "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/final-metadata-locator-recheck.json",
+          "sha256": "080d65de18bfb0dfa70f3a4df211d5c50724a1211ab33746225443ebfd1b4878"
+        }
+      ],
+      "whole_chapter_accepted": false,
+      "unresolved_ticket_note": "旧票は削除しない。本審査はQ20-01の本文への回答を限定受入するが、原記載・分母・保全等の票は閉じない。"
+    },
+    {
+      "question_id": "Q28-02",
+      "question_text": "公式の取引記録は、年、輸出入の報告側、由来、目的、単位、対象物で何を数えているか。",
+      "answer_status": "回答あり",
+      "scientific_acceptance_completed": true,
+      "accepted_at_jst": "2026-11-23",
+      "acceptance_scope": "公式取引記録の六項目が何を数えるかへの回答を受け入れる。根拠は2022年第9版手引きと明示した決議版の欄定義・集約方法。未知の数量や個別取引の合法性まで受け入れるものではない。",
+      "not_accepted": [
+        "国別・年別の正しい取引頭数と締切時点の全データ保存版",
+        "個別施設・個体の繁殖履歴や許可の適法性、日本国内制度の全履歴",
+        "違法取引の総量、CH28の他4問と章全体"
+      ],
+      "author": "/root/history_culture",
+      "independent_reviewer": "/root/mechanisms_evolution",
+      "adjudicator": "/root",
+      "criteria": {
+        "formal_question": true,
+        "primary_evidence": true,
+        "paragraph_claim_sources": true,
+        "observation_interpretation_separated": true,
+        "edition_cutoff": true,
+        "readable_answer": true,
+        "cross_chapter_consistency": true,
+        "independent_review_cycle": true,
+        "unresolved_impact": true,
+        "canonical_version_fixed": true
+      },
+      "criteria_reasons": {
+        "formal_question": "年・報告側・由来・目的・単位・対象物の正式六項目を8段落で扱う。",
+        "primary_evidence": "公式手引き2022年9月第9版の§3.1/§4.2/Annex1–3と、決議10.16 Rev.CoP19の指定箇所を著者・別担当・審査担当が照合。全文読了の範囲は2頁の決議テキストであり、手引きの全付録読了ではない。",
+        "paragraph_claim_sources": "8段落の本文SHA、主張番号、手引きの年・報告側・由来/目的・単位/対象物の説明と原資料の箇所を照合。",
+        "observation_interpretation_separated": "公式の欄定義と、数量の正しさや個別施設の実態の監査を分けた。集約行を1個体/1発送にせず、両報告数量を合算しない。",
+        "edition_cutoff": "2022年の手引きとCoP19改訂本文を版名付きで説明。2026-11-23に取得した動的数量を2026-11-20の値として採用しない。",
+        "readable_answer": "数量の前に欄の意味を見る順序で、年、比較表の集約、単位、由来C/F/R/D/Iを説明する。",
+        "cross_chapter_consistency": "CH20の種別評価とCH29の保全評価を取引件数と同一視しない。本文に不存在の表への案内が残った別段落も最終改訂で修正した。",
+        "independent_review_cycle": "初稿固定→別担当MEの指摘→全採用・v0.2/v0.3→別担当再確認→小差分v0.4→最終再確認を保存。rootも対象本文と公式原文を再照合。",
+        "unresolved_impact": "締切版数量系列、個別許可、全日本法制、違法取引総量は本質問の欄定義の回答から切り離し未解決として維持。これらの欠測をゼロで埋めない。",
+        "canonical_version_fixed": "v0.4固定manifest、独立再確認のSHA、対象8段落のSHAを保存。正式研究台帳への配置換えでは科学本文を変更していない。"
+      },
+      "body_evidence": [
+        {
+          "paragraph_id": "HH-CH28-P009",
+          "text_sha256": "996b7eec11319dd08275e0f94e0062db1411cf3734b9bc5a0e6079799b21f355"
+        },
+        {
+          "paragraph_id": "R2-CH28-P010",
+          "text_sha256": "2defdc4b122a67baf44a23994a05ce1b482c2e1f5ec2097dac43c516289ee5aa"
+        },
+        {
+          "paragraph_id": "HH-CH28-P011",
+          "text_sha256": "44026deabb79db10d8cc1b21739622390ee5aa94e60cc16db6d92a953b4f487d"
+        },
+        {
+          "paragraph_id": "R2-CH28-P014",
+          "text_sha256": "267755757d2e532fa8aad66bf3fd163f5b649d5a8bce1b3625a644b395a5301d"
+        },
+        {
+          "paragraph_id": "R2-CH28-P021",
+          "text_sha256": "4cb30873be0a3175b2e0513e6dd35ee15d9ab457a973a2ef962b13d9ea8f3388"
+        },
+        {
+          "paragraph_id": "HH-CH28-P022",
+          "text_sha256": "1999de70fc62b2d3d28c5e4d0a7bfb14f41df441960e3b4541eaaaaa28ea2563"
+        },
+        {
+          "paragraph_id": "R2-CH28-P023",
+          "text_sha256": "8f5ef7f2443e0c1923c39a16d0d7dfde963d89968f98153ebe9b7967c3bcff15"
+        },
+        {
+          "paragraph_id": "R2-CH28-P024",
+          "text_sha256": "63dd03ddb7860206399c9f226be10706fa66cd8b061616aa0c4ba32e71f28af4"
+        }
+      ],
+      "evidence": [
+        {
+          "role": "initial",
+          "path": "research/batches/B19/followups/2026-11-23-history-human/drafts/v0.1-initial/manifest.json",
+          "sha256": "e192852bd3b31ebe314d771c9b17dab27965050b70cc8eaec58e4b5d2192f37a"
+        },
+        {
+          "role": "review",
+          "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/reviews/history-human-v0.1-review.json",
+          "sha256": "8915fb48eca1f40d18adfcd59c163db5a766b4e94e0a6ed897d98c3d4c6790b1"
+        },
+        {
+          "role": "decisions",
+          "path": "research/batches/B19/followups/2026-11-23-history-human/review-response.json",
+          "sha256": "17718bd03b4d2d17c7c1c02eb6d4cebe729dc92a0d3f68d590d4bcf13b187259"
+        },
+        {
+          "role": "revised",
+          "path": "research/batches/B19/followups/2026-11-23-history-human/drafts/v0.4-reviewed/manifest.json",
+          "sha256": "8de3b900a2fa1b93fecb05ca4f7c6d3ed384a986d2ef95deb808d1ec824c7840"
+        },
+        {
+          "role": "recheck",
+          "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/reviews/history-human-v0.4-final-recheck.json",
+          "sha256": "abad25d5809f2d3e39106541ff76bd6f90ae83e6ddf4573e444a26ff7f71b54c"
+        },
+        {
+          "role": "substantive_recheck",
+          "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/reviews/history-human-v0.3-recheck.json",
+          "sha256": "623f94c89b3238efc50a186b377041d54dc9e90d2eb9dd6ada76b882a2a812ce"
+        },
+        {
+          "role": "adjudicator_primary_check",
+          "path": "docs/research/audits/2026-11-23/scientific-completion/q28-adjudication-primary-check.json",
+          "sha256": "72d3ebd6b64af6083391b5973fb0e203eed03a1d784cba646a91273b6a9c6f2c"
+        }
+      ],
+      "whole_chapter_accepted": false,
+      "unresolved_ticket_note": "旧票を削除・閉鎖しない。定義原文の取得と数量・個別許可の未確定を分けて進捗を記録する。"
+    }
+  ]
+}

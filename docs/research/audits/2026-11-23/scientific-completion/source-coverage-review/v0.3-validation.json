@@ -1,0 +1,20 @@
+{
+  "verification_type": "改訂担当者による自己検算",
+  "recount_sha256": "dac0735aaf0ff0252b36b6f8ed8c61f6bdadf1a8927647278b10bbf019abb511",
+  "script_sha256": "30c04c56bfca16ed09f4969c3cd266ba6db5463308c2e4bfbe6123ad7ece6e33",
+  "inventory_sha256": "5f3ba36408d2e29d92738f5478a75a675e884df4b245a437d1590e55575ae47e",
+  "deterministic_reproduction_bytes_equal": true,
+  "summary_equal_to_v02": true,
+  "source_records_equal_to_v02": true,
+  "publication_groups_equal_to_v02": true,
+  "input_manifest_mismatches": [],
+  "frozen_v02_mismatches": [],
+  "generation_input_mismatches": [],
+  "tests": {
+    "regression_failed_before_fix": true,
+    "source_coverage_passed": 27,
+    "project_passed": 109,
+    "source_coverage_command": "python -m unittest discover -s tests -p test_source_coverage.py",
+    "project_command": "python -m unittest discover -s tests"
+  }
+}

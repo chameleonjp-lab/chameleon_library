@@ -1,0 +1,141 @@
+{
+  "reviewer": "/root",
+  "author": "/root/species_selection",
+  "review_kind": "別担当AIによる敵対的検証。人間の学術査読ではない。",
+  "date_jst": "2026-11-23",
+  "initial_manifest": "research/batches/B10/followups/2026-11-23-selection-originals/drafts/v0.1-initial/manifest.json",
+  "initial_manifest_sha256": "b37443f10b214d6bab888f723f7764f28724e4189569a4e142ff8b9316ff19c7",
+  "frozen_file_hashes_match": true,
+  "scope": "14段落全文、30種表、15問点検、選定来歴と原記載到達表・取得記録。Q20-01採用判断の重要な比較例と新規原著箇所を重点検証。全241種・全30種自然史の全面検証ではない。",
+  "findings": [
+    {
+      "id": "SEL-R1",
+      "severity": "major",
+      "location": "CH20-additions.md / SEL-CH20-P009 / 30種表 / 統合器",
+      "problem": "段落対応表だけを用いる既存統合器では、30種と当時の理由を示す表が落ちる。本文の「続く一覧」と正式Q20-01の採用種提示が欠ける。",
+      "requested_change": "30種表を独立した編集ブロックとして保存し、SEL-CH20-P009直後へ採用する指定を付ける。表の文字数は本文段落へ加えない。統合版の表30行と固定T番号を確認する。"
+    },
+    {
+      "id": "SEL-R2",
+      "severity": "moderate",
+      "location": "SEL-CH20-P009",
+      "problem": "「個々の解説では…同じ順に読む」は全30解説が同一構成で完成していると読める。原記載点検の完了0/30、章受入未了という評価と整合するよう範囲を明確にする必要がある。",
+      "requested_change": "現在の全解説の完成を断定せず、比較する項目と今後そろえる構成を示す文へ改める。"
+    },
+    {
+      "id": "SEL-R3",
+      "severity": "minor",
+      "location": "source-access.json / S-B10-002",
+      "problem": "最初の30種表を根拠とする取得記録の主URLが別の後続コミットを指す。初回コミットはprovenanceに正しく記録されているが入口を一致させた方が追跡しやすい。",
+      "requested_change": "初回97c7e054c8fdc3ae4bb22d7578d34985f1568669へのURLをprimary locatorとして明示する。"
+    }
+  ],
+  "source_checks": [
+    {
+      "source": "S-B00-008",
+      "checked": "git show e4ae2c43b1e4b68432f7c77390b70dbb8fe8ccee:docs/research/00-research-plan.md、6.2。記録されたSHAを独立再計算して一致。六軸と30種前後の分量目安を直接確認。"
+    },
+    {
+      "source": "S-B10-002",
+      "checked": "git show 97c7e054c8fdc3ae4bb22d7578d34985f1568669:research/batches/B09/data/b10-representative-candidates.json。記録SHA一致。全30 recordsが現在の正本と一致。"
+    },
+    {
+      "source": "S-B10-003",
+      "checked": "PLOS原著HTML Natural HistoryのB.micra段落。日中地上、夜5–10cmを直接確認。全文読了ではない。",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0031314"
+    },
+    {
+      "source": "S-B08-006",
+      "checked": "著者公開原著テキストp.48 Materials and methods、p.51 Sperm storage。母6個体それぞれ1腹、追加46雌は別群。PDFと補足表の全セルは未確認。",
+      "url": "https://www.researchgate.net/publication/263609550_Multiple_paternity_and_sperm_storage_in_the_Cape_Dwarf_Chameleon_Bradypodion_pumilum"
+    },
+    {
+      "source": "S-B10-041",
+      "checked": "1820年原刊pp.104–105、tigris項目と次項scychellensis。原産地疑問符、Paris所蔵を区別。",
+      "format": "原PDFから抽出したページ画像を直接視認。未列挙ページの全面読了ではない。",
+      "images": [
+        {
+          "file": "kuhl1820-pdf118.png",
+          "sha256": "f780816209e124b9aee8603584c72bc21a7bef7349f6d695f2ed3fc4785bbcc4"
+        },
+        {
+          "file": "kuhl1820-pdf119.png",
+          "sha256": "658197fb47113b1fa36189d45f5385ac18c1f7cdb3b0f9626839d654565ac6ae"
+        }
+      ]
+    },
+    {
+      "source": "S-B10-042",
+      "checked": "巻1864、pp.470–471。Hab.Madagascarと受領1855を直接原図で確認。",
+      "format": "原PDFから抽出したページ画像を直接視認。未列挙ページの全面読了ではない。",
+      "images": [
+        {
+          "file": "gray1865-index5.png",
+          "sha256": "f04e1b66619743f5ea8bd20c903a7a4c095dbe93a5bbb65869f727e5001afeff"
+        },
+        {
+          "file": "gray1865-index6.png",
+          "sha256": "f195cb7675034a408f9360711127d1ab932efd8f82743aea697f738ccbbbf57f"
+        }
+      ]
+    },
+    {
+      "source": "S-B10-040/S-B10-021",
+      "checked": "2016 p.171と2026 Table5、7番号/性/頭胴長を照合。全7値の相違を確認。",
+      "format": "原PDFから抽出したページ画像を直接視認。未列挙ページの全面読了ではない。",
+      "images": [
+        {
+          "file": "conradie2016-index8.png",
+          "sha256": "1dc9af23a40ae08ba5c206f48e593fd53632e091b2854279331a8603edfa83f1"
+        },
+        {
+          "file": "nadz2026-p225.png",
+          "sha256": "c649bb4ec12d5aa434133dfc700ce2a35cd1aac0bb4ca8ed0fe78a0190532cd4"
+        }
+      ]
+    },
+    {
+      "source": "S-B10-004",
+      "checked": "p.2二タイプ標本、雄13.5/雌19.2mm。",
+      "format": "原PDFから抽出したページ画像を直接視認。未列挙ページの全面読了ではない。",
+      "images": [
+        {
+          "file": "glaw2021-p2.png",
+          "sha256": "457bc7d491ea6ec028c73c4fd6a41086c711fbd21b29248d36d519a42419deeb"
+        }
+      ]
+    },
+    {
+      "source": "S-B10-027",
+      "checked": "p.3 Table1、C.parsonii 194mm、1個体8回。",
+      "format": "原PDFから抽出したページ画像を直接視認。未列挙ページの全面読了ではない。",
+      "images": [
+        {
+          "file": "anderson2016-p3.png",
+          "sha256": "a4e3a218a0c6e0e2f74d34f468c486226866f5d984d82c90bfddcff35f867a64"
+        }
+      ]
+    },
+    {
+      "source": "S-B10-025",
+      "checked": "p.34 Reproduction、一飼育雌2卵。",
+      "format": "原PDFから抽出したページ画像を直接視認。未列挙ページの全面読了ではない。",
+      "images": [
+        {
+          "file": "wild1994-p7.png",
+          "sha256": "0da6aa013ae54132932ed83d40c58fee29d4a854b5b4c083d09763ab88785e8e"
+        }
+      ]
+    }
+  ],
+  "supported_findings": [
+    "最初の計画と初回30種表が存在し、当時の六軸の意図と当時未完の調査を区別する説明を支持。",
+    "Kuhlの次項の産地をtigrisへ移さない説明、Grayの受領年を採集年としない説明を支持。",
+    "2016/2026の同じ7標本の測定差を再現。追加7個体として数えず、原著内の46/43等を解決済みにしない説明を支持。"
+  ],
+  "acceptance": {
+    "Q20-01": "改訂と表の統合・固定・独立再確認後に限定受入を審査できる。現時点では未受入。",
+    "CH20": false
+  },
+  "new_sources_after_freeze": "初稿固定後のCampbell & Denzer 2020追加は本レビューの対象外。改訂版で別途直接確認する。"
+}

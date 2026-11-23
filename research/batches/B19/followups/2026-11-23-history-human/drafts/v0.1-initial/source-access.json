@@ -1,0 +1,565 @@
+{
+  "schema_version": 1,
+  "version": "v0.1-initial",
+  "date_checked": "2026-11-23",
+  "checked_utc_date": "2026-11-22",
+  "edition_cutoff": "2026-11-20",
+  "all_chapter_primary_sources_reread": false,
+  "scope_note": "担当9章の本文は全段落を点検した。原資料の今回の確認は下記10件の明示範囲のみ。全原著の全面再読ではない。",
+  "sources": [
+    {
+      "access_id": "SA-HH-001",
+      "source_id": "S-B11-023",
+      "title": "Les observations de plusieurs singularitez et choses memorables",
+      "authors": [
+        "Pierre Belon"
+      ],
+      "publication_date": "1553",
+      "date_checked": "2026-11-23",
+      "checked_utc_date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "edition_cutoff": "2026-11-20",
+      "edition": "Paris: Gilles Corrozet, Getty所蔵個体本",
+      "region": "記述の地域はエジプト、ロゼッタ付近とカイロ／ナイル川沿い",
+      "url": "https://archive.org/details/gri_observations00belo",
+      "pages_figures_tables": "標題紙 PDF5。II.25 f.99v–100v（PDF226–228）、II.34末尾 f.106v（PDF240）。",
+      "read_scope": "標題紙、II.25の章見出しとロゼッタ・カメレオン・胃内容物・絶食の段落、およびII.34末尾と次章境界を画像で確認。II.25は今回新たに読んだ箇所。",
+      "unread_scope": "全冊、全異版、著者の観察帳。II.34冒頭の今回は文字抽出を参照し、画像の前回確認を継承。",
+      "access_method": "原刊PDFの該当ページ画像と文字抽出",
+      "original_source_reopened": true,
+      "whole_work_read": false,
+      "question_ids": [
+        "Q22-03",
+        "Q22-04",
+        "Q25-01",
+        "Q25-02"
+      ],
+      "claim_ids": [
+        "C-B11-051",
+        "C-B11-052",
+        "C-B14-066"
+      ],
+      "unresolved_ids": [
+        "U-B11-018",
+        "U-B11-020",
+        "U-B11-021"
+      ],
+      "retrieval_refs": [],
+      "limitations": "解剖したと書いた本人の一人称記述を確認。現存標本で実験を再検証した意味ではない。個体数・解剖年月・現代種同定は未確定。",
+      "raw_file": {
+        "filename": "gri_observations00belo.pdf",
+        "sha256": "eca3208e000c223f9a0ce218c63419d4443d5a05b81a31e6f7e47f0988f1ce9b",
+        "bytes": 44260864,
+        "stored_in_repository": false
+      },
+      "independent_review": {
+        "status": "未実施",
+        "human_peer_review": false
+      }
+    },
+    {
+      "access_id": "SA-HH-002",
+      "source_id": "S-B11-026",
+      "title": "Les observations de plusieurs singularitez et choses memorables",
+      "authors": [
+        "Pierre Belon"
+      ],
+      "publication_date": "1555",
+      "date_checked": "2026-11-23",
+      "checked_utc_date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "edition_cutoff": "2026-11-20",
+      "edition": "Anvers: Jean Steelsius, Rome国立中央図書館所蔵、Google/Internet Archive複製",
+      "region": "エジプト、カイロ／ナイル川沿い",
+      "url": "https://archive.org/details/bub_gb_V8RN-i5LdmIC",
+      "pages_figures_tables": "標題紙 PDF7。II.34 pp.185–186（PDF393–394）、II.35開始 PDF395。",
+      "read_scope": "標題紙のAnvers・Jean Steelsius・1555を画像確認。II.34の2頁を画像で読み、消化器官の存在を食物不要説への反論とする章末文を確認。次章開始は文字抽出で確認。",
+      "unread_scope": "全冊。1555年パリ版の原刊。電子抜粋が掲げる104r–105vとの同一底本・刊行順。1554年のII.34。",
+      "access_method": "原刊PDFの該当ページ画像と文字抽出",
+      "original_source_reopened": true,
+      "whole_work_read": false,
+      "question_ids": [
+        "Q22-03",
+        "Q22-04",
+        "Q25-01",
+        "Q25-02"
+      ],
+      "claim_ids": [
+        "C-B11-051",
+        "C-B14-066"
+      ],
+      "unresolved_ids": [
+        "U-B11-018",
+        "U-B11-021"
+      ],
+      "retrieval_refs": [],
+      "limitations": "1553年Getty本と1555年Anvers本の本文差を確認した。文の初出が1555年だとは判定しない。胃・腸への言及それ自体を胃内容物の観察と読まない。",
+      "raw_file": {
+        "filename": "belon1555.pdf",
+        "sha256": "cea5722d9093eb73e029aabf7d396c0fc24104807577c558f422a1e4fd25f8d2",
+        "bytes": 45431616,
+        "stored_in_repository": false
+      },
+      "independent_review": {
+        "status": "未実施",
+        "human_peer_review": false
+      }
+    },
+    {
+      "access_id": "SA-HH-003",
+      "source_id": "S-B11-027",
+      "title": "Les obseruations de plusieurs singularitez et choses memorables",
+      "authors": [
+        "Pierre Belon"
+      ],
+      "publication_date": "1554",
+      "date_checked": "2026-11-23",
+      "checked_utc_date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "edition_cutoff": "2026-11-20",
+      "edition": "Paris: Guillaume Cavellat／Benoist Prevost、Smithsonian Libraries本（標題葉ほか欠葉あり）",
+      "region": "エジプト、ロゼッタ付近",
+      "url": "https://archive.org/details/obseruationsdep00belo",
+      "pages_figures_tables": "II.25 f.98r（PDF223）、続きf.98v（PDF224）。刊記PDF446、III標題PDF363は文字抽出。",
+      "read_scope": "II.25カメレオン段落を画像で確認。続きの絶食・ヘビ観察文、刊記1554、III標題は文字抽出。所蔵館メタデータの欠葉情報を確認。",
+      "unread_scope": "欠けている標題葉、f.106–107。II.34はこの個体本で照合できない。全冊・全異版。",
+      "access_method": "原刊該当ページ画像、文字抽出、所蔵館書誌",
+      "original_source_reopened": true,
+      "whole_work_read": false,
+      "question_ids": [
+        "Q22-03",
+        "Q22-04",
+        "Q25-01",
+        "Q25-02"
+      ],
+      "claim_ids": [
+        "C-B11-052",
+        "C-B14-066"
+      ],
+      "unresolved_ids": [
+        "U-B11-020",
+        "U-B11-021"
+      ],
+      "retrieval_refs": [
+        "turn402799601view0"
+      ],
+      "limitations": "1553年本f.100r–vと1554年本f.98r–vは同じ章の異なる組版。丁番号の差を年代差・独立観察としない。",
+      "raw_file": {
+        "filename": "obseruationsdep00belo.pdf",
+        "sha256": "24108f1fa13577aef80f781c250dee748b74d985e5a34f0716a200cf2f9ae5c6",
+        "bytes": 58214122,
+        "stored_in_repository": false
+      },
+      "independent_review": {
+        "status": "未実施",
+        "human_peer_review": false
+      }
+    },
+    {
+      "access_id": "SA-HH-004",
+      "source_id": "S-B12-002",
+      "title": "Contes de Madagascar, deuxième partie",
+      "authors": [
+        "Charles Renel（編）"
+      ],
+      "publication_date": "1910",
+      "date_checked": "2026-11-23",
+      "checked_utc_date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "edition_cutoff": "2026-11-20",
+      "edition": "Paris: Ernest Leroux, 第2部の刊本",
+      "region": "資料表記：Tananarive／Merina、Soanierana（Tamatave）／Betsimisaraka",
+      "url": "https://archive.org/details/contesdemadagasc02rene",
+      "pages_figures_tables": "129話 pp.229–232（PDF241–244）、148話 pp.296–297（PDF308–309）。",
+      "read_scope": "2話の全文を刊本の文字抽出で読み直し、結末pp.232、297を画像で確認。見出し・採録地・異話指定は文字抽出で再確認。",
+      "unread_scope": "原語の採録帳、話者名、個別採録年月日、個別の記録者・訳者。第2部全体の全文読了ではない。",
+      "access_method": "刊本PDFの対象2話本文・結末画像",
+      "original_source_reopened": true,
+      "whole_work_read": false,
+      "question_ids": [
+        "Q23-02",
+        "Q23-04",
+        "Q23-05"
+      ],
+      "claim_ids": [
+        "C-B12-027"
+      ],
+      "unresolved_ids": [
+        "U-B12-004",
+        "U-B12-014"
+      ],
+      "retrieval_refs": [],
+      "limitations": "編者の1910年刊本の文言を確認。語り手本人がこの教訓を意図したという直接証拠ではない。",
+      "raw_file": {
+        "filename": "renel1910-II.pdf",
+        "sha256": "c233fce3993a9bdf071b72bb3d661e9d89c11696eb409d37bb841d35cfc990ce",
+        "bytes": 13404453,
+        "stored_in_repository": false
+      },
+      "independent_review": {
+        "status": "未実施",
+        "human_peer_review": false
+      }
+    },
+    {
+      "access_id": "SA-HH-005",
+      "source_id": "S-B13-020",
+      "title": "Примечания: Чехов. Полное собрание сочинений и писем, Сочинения, т.3",
+      "authors": [
+        "М. П. Громов",
+        "Л. М. Долотова",
+        "М. А. Соколова",
+        "А. П. Чудаков"
+      ],
+      "publication_date": "1975",
+      "date_checked": "2026-11-23",
+      "checked_utc_date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "edition_cutoff": "2026-11-20",
+      "edition": "Moscow: Nauka, АН СССР・Gorky文学研究所の全集第3巻 pp.525–605、FEB電子化",
+      "region": "ロシア語作品。初出はロシア帝国の雑誌Осколки。",
+      "url": "https://feb-web.ru/feb/chekhov/texts/sp0/sp3/sp3-525-.htm?cmd=p",
+      "pages_figures_tables": "p.550「ХАМЕЛЕОН」注、pp.527–528略号・底本書誌。",
+      "read_scope": "初出誌・号・誌面日付・頁・筆名・副題、1886年収録時の変更、底本と1箇所の校訂を記す注を読んだ。",
+      "unread_scope": "1884年Oskolki原誌p.4、1886年原刊、1900年Marx版、注が引く書簡原本、日本語訳本文。全集全巻ではない。",
+      "access_method": "学術校訂版の編集者による注釈の電子全文該当節",
+      "original_source_reopened": true,
+      "whole_work_read": false,
+      "question_ids": [
+        "Q24-04",
+        "Q24-05"
+      ],
+      "claim_ids": [
+        "C-B13-031"
+      ],
+      "unresolved_ids": [
+        "U-B13-008"
+      ],
+      "retrieval_refs": [
+        "turn549671888view0",
+        "turn330091709view1"
+      ],
+      "limitations": "初出に関しては校訂者の調査結果であり、今回の原誌画像確認ではない。日付は注にある1884年9月8日の表記を保ち、暦の換算をしない。",
+      "raw_file": null,
+      "independent_review": {
+        "status": "未実施",
+        "human_peer_review": false
+      }
+    },
+    {
+      "access_id": "SA-HH-006",
+      "source_id": "S-B15-009",
+      "title": "Influence of feeding and UVB exposition on the absorption mechanisms of calcium in the gastrointestinal tract of veiled chameleons (Chamaeleo calyptratus)",
+      "authors": [
+        "D. Haxhiuほか"
+      ],
+      "publication_date": "2014-05-22",
+      "date_checked": "2026-11-23",
+      "checked_utc_date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "edition_cutoff": "2026-11-20",
+      "edition": "Journal of Animal Physiology and Animal Nutrition 98(6):1021–1030, DOI 10.1111/jpn.12206",
+      "region": "スイスの管理下飼育実験",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4280901/fullTextXML",
+      "pages_figures_tables": "Materials and methods: Animals and husbandry、Histology and immunohistochemistry、Results、DiscussionのHoby2010参照。",
+      "read_scope": "56個体（雌27雄29）、6群、群別数、Hoby2010に記載済みとする方法、日々の健康点検・終了条件、6か月の表現、染色結果と解釈をXML本文で再確認。",
+      "unread_scope": "個体ID対応、全標本の採取日、2010原誌の今回の図版再読、図画像の染色強度の独立評価。",
+      "access_method": "Europe PMC公開原著XMLの該当節",
+      "original_source_reopened": true,
+      "whole_work_read": false,
+      "question_ids": [
+        "Q27-02",
+        "Q27-03",
+        "Q27-05"
+      ],
+      "claim_ids": [
+        "C-B15-095"
+      ],
+      "unresolved_ids": [
+        "U-B15-022",
+        "U-B15-032"
+      ],
+      "retrieval_refs": [],
+      "limitations": "論文数を独立個体数にしない。染色された受容体・たんぱく質の分布を、生体でのカルシウム吸収量や長期的な健康の測定と同一視しない。",
+      "raw_file": {
+        "filename": "haxhiu2014.xml",
+        "sha256": "09aa69e77a767d69097ddb9fc7c334c2bfcaf5fcae7c6d406da1719c270744ac",
+        "bytes": 88400,
+        "stored_in_repository": false
+      },
+      "independent_review": {
+        "status": "未実施",
+        "human_peer_review": false
+      }
+    },
+    {
+      "access_id": "SA-HH-007",
+      "source_id": "S-B15-036",
+      "title": "Darwin Core: An Evolving Community-Developed Biodiversity Data Standard",
+      "authors": [
+        "John Wieczorekほか"
+      ],
+      "publication_date": "2012-01-06",
+      "date_checked": "2026-11-23",
+      "checked_utc_date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "edition_cutoff": "2026-11-20",
+      "edition": "PLOS ONE 7(1): e29715, DOI 10.1371/journal.pone.0029715",
+      "region": "生物多様性データの共有様式",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0029715",
+      "pages_figures_tables": "Defining Darwin Core節、Figure 2説明、文書・版履歴の説明。",
+      "read_scope": "出来事・場所・出現記録・分類・同定・測定・権利情報を区別する説明を読んだ。",
+      "unread_scope": "現在の動的用語一覧全件、各観察サイトの規約、提案した記録票の効果検証。",
+      "access_method": "原資料の該当本文",
+      "original_source_reopened": true,
+      "whole_work_read": false,
+      "question_ids": [
+        "Q26-03",
+        "Q26-05"
+      ],
+      "claim_ids": [
+        "C-B15-096"
+      ],
+      "unresolved_ids": [],
+      "retrieval_refs": [
+        "turn549671888view4"
+      ],
+      "limitations": "2012年論文の概念説明に限る。具体的な観察票は本稿の編集案であり、原著が検証した実験手順とはしない。",
+      "raw_file": null,
+      "independent_review": {
+        "status": "未実施",
+        "human_peer_review": false
+      }
+    },
+    {
+      "access_id": "SA-HH-008",
+      "source_id": "S-B16-001",
+      "title": "A guide to using the CITES Trade Database",
+      "authors": [
+        "CITES Secretariat",
+        "UNEP-WCMC"
+      ],
+      "publication_date": "2022-09",
+      "date_checked": "2026-11-23",
+      "checked_utc_date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "edition_cutoff": "2026-11-20",
+      "edition": "Version 9",
+      "region": "締約国・地域の国際取引年次報告",
+      "url": "https://trade.cites.org/cites_trade_guidelines/en-CITES_Trade_Database_Guide.pdf",
+      "pages_figures_tables": "印刷pp.1–3,6–11,12–19。特に§3.1、§4.2、Annex 1 Table A1.1 p.16、Annex 2 Table A2.2・note13 p.18、Annex3 p.19。",
+      "read_scope": "刊年・版、年次報告、比較表の集約、両報告側、年・由来・目的・対象物・単位、原産国空欄の2理由、遅延・不一致・再輸出・許可量の説明を本文で再確認。Table A1.1とA2.2は画像照合。",
+      "unread_scope": "Annex4–6国一覧・連絡先の全件精査、国別年別の報告提出履歴、締切時点のデータ全行。",
+      "access_method": "CITES公式PDF本文・表画像",
+      "original_source_reopened": true,
+      "whole_work_read": false,
+      "question_ids": [
+        "Q28-02",
+        "Q28-03",
+        "Q28-04"
+      ],
+      "claim_ids": [
+        "C-B16-035",
+        "C-B16-036",
+        "C-B16-037",
+        "C-B16-038"
+      ],
+      "unresolved_ids": [
+        "U-B16-003",
+        "U-B16-004",
+        "U-B16-009"
+      ],
+      "retrieval_refs": [
+        "turn130057812view1",
+        "turn161732663view0"
+      ],
+      "limitations": "手引きの制度版は締切前。現在取得した動的データの数量を締切時点の数量としない。本文・比較表欄の定義と個別許可の適法性確認を分ける。",
+      "raw_file": {
+        "filename": "cites-guide.pdf",
+        "sha256": "b3127e84a5126bc6314ff9ac36c3b836474cc533d7f368f2a8cb986266244d89",
+        "bytes": 1780091,
+        "stored_in_repository": false
+      },
+      "independent_review": {
+        "status": "未実施",
+        "human_peer_review": false
+      }
+    },
+    {
+      "access_id": "SA-HH-009",
+      "source_id": "S-B16-008",
+      "title": "Resolution Conf. 10.16 (Rev. CoP19): Specimens of animal species bred in captivity",
+      "authors": [
+        "CITES Conference of the Parties"
+      ],
+      "publication_date": "2022（CoP19改訂）",
+      "date_checked": "2026-11-23",
+      "checked_utc_date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "edition_cutoff": "2026-11-20",
+      "edition": "Conf.10.16 (Rev.CoP19)、英語本文2頁、InforMEA掲載原文",
+      "region": "CITES上の定義。個別国の許可判断を代行しない。",
+      "url": "https://www.informea.org/sites/default/files/decisions/cites/b0f1f983-29c7-40da-b1c0-1c7c31119684/E-Res-10-16-R19.pdf",
+      "pages_figures_tables": "pp.1–2、¶1(a)–(d)、¶2(a)–(b)(ii)(A)–(C)、¶3–4・脚注。",
+      "read_scope": "文書2頁の全本文と脚注を検索サービスのPDFテキストで取得・閲読。飼育環境、親の交配、適法取得、野生への非有害性、繁殖群維持、F2生産実績又は能力の条件を確認。",
+      "unread_scope": "原PDF画像の今回のローカル取得（403）、特定個体・施設の繁殖履歴、国内法による個別判断。",
+      "access_method": "国連条約情報ポータルの原文PDFを全文テキスト閲読",
+      "original_source_reopened": true,
+      "whole_work_read": true,
+      "question_ids": [
+        "Q28-01",
+        "Q28-02",
+        "Q28-04"
+      ],
+      "claim_ids": [
+        "C-B16-038"
+      ],
+      "unresolved_ids": [
+        "U-B16-006",
+        "U-B16-011"
+      ],
+      "retrieval_refs": [
+        "turn510787403view0",
+        "turn510787403view1"
+      ],
+      "limitations": "ECOLEXの1997-06-20は元決議の採択日で、CoP19改訂日とは区別する。直URL再取得が失敗しても、成功した取得refの全72行を読んだ事実のみ記録。",
+      "raw_file": null,
+      "independent_review": {
+        "status": "未実施",
+        "human_peer_review": false
+      },
+      "whole_work_read_qualification": "2頁の決議本文テキストのみ。画像確認・関連制度一式の読了ではない。"
+    },
+    {
+      "access_id": "SA-HH-010",
+      "source_id": "S-B17-016",
+      "title": "A reptilian smoking gun: first record of invasive Jackson’s chameleon predation on native Hawaiian species",
+      "authors": [
+        "Brenden S. Holland",
+        "Steven L. Montgomery",
+        "Vincent Costello"
+      ],
+      "publication_date": "2009-12-25オンライン／2010年5月号",
+      "date_checked": "2026-11-23",
+      "checked_utc_date": "2026-11-22",
+      "timezone": "Asia/Tokyo",
+      "edition_cutoff": "2026-11-20",
+      "edition": "Biodiversity and Conservation 19:1437–1441, DOI 10.1007/s10531-009-9773-5、Hawaii大学公開5頁PDF",
+      "region": "ハワイOahuの移入個体群。原産地の危険度評価とは別。",
+      "url": "https://manoa.hawaii.edu/hpicesu/DPW/2010_YER/024.pdf",
+      "pages_figures_tables": "PDF pp.1–5、Abstract、Methods、Results、Discussion、Figs1–2説明。",
+      "read_scope": "5頁の本文・図説明をテキストで再読。採集計12、希少陸貝調査中の偶発発見と後続探索、解剖・実体顕微鏡、野生在来獲物の摂食を確認。",
+      "unread_scope": "個体ごとの全食餌表、獲物個体群の前後比較、誤差・減少率。図画像はローカルに描画したが本文判断の根拠は記載本文。",
+      "access_method": "大学掲載原著PDFの本文・図説明",
+      "original_source_reopened": true,
+      "whole_work_read": false,
+      "question_ids": [
+        "Q29-02",
+        "Q29-05"
+      ],
+      "claim_ids": [
+        "C-B17-036"
+      ],
+      "unresolved_ids": [
+        "U-B17-012",
+        "U-B17-015"
+      ],
+      "retrieval_refs": [
+        "turn139351411view0",
+        "turn130057812view2"
+      ],
+      "limitations": "A. mustelinaは要旨4、Resultsは1+2で一致しないため正確な被食個数を本文へ採用しない。食べた証拠から減少率や絶滅寄与率を求めない。",
+      "raw_file": {
+        "filename": "holland2010.pdf",
+        "sha256": "3281e6d96a361f078af58523a57e0c4eb1ec654c47b96f4606791b116b8bfe7d",
+        "bytes": 225858,
+        "stored_in_repository": false
+      },
+      "independent_review": {
+        "status": "未実施",
+        "human_peer_review": false
+      }
+    }
+  ],
+  "access_attempts": [
+    {
+      "attempt_id": "AT-HH-01",
+      "source_id": null,
+      "question_ids": [
+        "Q24-05"
+      ],
+      "url": "https://rusneb.ru/catalog/000199_000009_011287942/",
+      "result": "原誌Oskolki1884年第36号の所蔵・複製を探索。原誌p.4未閲読。",
+      "related_urls": [
+        "https://commons.wikimedia.org/wiki/File:Осколки_1884_36.pdf"
+      ],
+      "failure": "Russian National Electronic Libraryの取得失敗。Commons原PDFはwebサイズ制限、ローカル取得403。表紙の検索表示を本文読了にしない。",
+      "next": "適法な図書館複製でp.4を取得し、1975年校訂注・1886年版と照合。",
+      "date_checked": "2026-11-23",
+      "checked_utc_date": "2026-11-22",
+      "whole_work_read": false,
+      "counts_as_new_primary_read": false
+    },
+    {
+      "attempt_id": "AT-HH-02",
+      "source_id": "S-B17-018",
+      "question_ids": [
+        "Q29-01",
+        "Q29-03"
+      ],
+      "url": "https://nc.iucnredlist.org/redlist/content/attachment_files/Green_Status_Supplementary_Information_193482_Calumma_tarzan.pdf",
+      "result": "403。原評価・補足を今回取得できず。2025-1変更表のNを回復の実証に変更しない。",
+      "next": "正式評価本文と補足の適法な公開版。Red ListとGreen Statusを区別。",
+      "date_checked": "2026-11-23",
+      "checked_utc_date": "2026-11-22",
+      "whole_work_read": false,
+      "counts_as_new_primary_read": false
+    },
+    {
+      "attempt_id": "AT-HH-03",
+      "source_id": "S-B12-006",
+      "question_ids": [
+        "Q23-03",
+        "Q23-05"
+      ],
+      "url": "https://chikyu.repo.nii.ac.jp/record/974/files/r08_zentai.pdf",
+      "result": "429。既存の2016年Jinghpaw採録確認を継承し、今回は再読済みにしない。",
+      "next": "原誌の別の適法な提供先。語名と現代のカメレオン科を同一視しない。",
+      "date_checked": "2026-11-23",
+      "checked_utc_date": "2026-11-22",
+      "whole_work_read": false,
+      "counts_as_new_primary_read": false
+    },
+    {
+      "attempt_id": "AT-HH-04",
+      "source_id": "S-B12-005",
+      "question_ids": [
+        "Q23-03",
+        "Q23-05"
+      ],
+      "url": "https://publication.aa-ken.jp/contes_madagascar_1.pdf",
+      "result": "2018年第2版の序文で採録者・対象地域・22話・正書法方針を確認。今回、追加採用できるカメレオン話の原語対照箇所には至らず。",
+      "next": "原語の話単位で動物語・採録地・日付を確かめる。全冊に該当話がないとは結論しない。",
+      "date_checked": "2026-11-23",
+      "checked_utc_date": "2026-11-22",
+      "whole_work_read": false,
+      "counts_as_new_primary_read": false
+    },
+    {
+      "attempt_id": "AT-HH-05",
+      "source_id": null,
+      "question_ids": [
+        "Q25-01",
+        "Q25-02"
+      ],
+      "url": "https://archive.org/details/McGillLibrary-rbsc_nature-diuersite-poissons_QL615B456-21596",
+      "result": "1555年La nature & diversité des poissonsの書誌とChameleon pp.49–51のOCRを探索。胃内容の追加原記述としては不採用。解剖の記述は別著Observations II.25で確認できた。",
+      "next": "魚類書の必要箇所は原画像で再確認する。未閲覧画像を読了としない。",
+      "date_checked": "2026-11-23",
+      "checked_utc_date": "2026-11-22",
+      "whole_work_read": false,
+      "counts_as_new_primary_read": false
+    }
+  ],
+  "third_party_fulltexts_in_repository": false
+}

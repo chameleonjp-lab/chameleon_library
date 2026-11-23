@@ -1,0 +1,1101 @@
+{
+  "schema_version": "1.0",
+  "batch": "B19",
+  "contributing_batches": [
+    "B01",
+    "B04",
+    "B05",
+    "B07",
+    "B18"
+  ],
+  "base_commit": "1b91d3ebfc904563159bce564c10bdd705fd7035",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-23",
+  "research_date_timezone": "Asia/Tokyo",
+  "checked_at_utc": "2026-11-22T16:49:49.235844+00:00",
+  "version": "v0.1-initial",
+  "scope": "CH03–CH10/CH30の45正式質問点検と選択した一次資料の実読。B07はroot担当CH13へ限定候補。",
+  "new_sources": [
+    {
+      "id": "S-B01-077",
+      "title": "Stratigraphic interpretation of the Kulu Formation (Early Miocene, Rusinga Island, Kenya) and its implications for primate evolution",
+      "authors": [
+        "Daniel J. Peppe",
+        "Kieran P. McNulty",
+        "Susanne M. Cote",
+        "William E. H. Harcourt-Smith",
+        "Holly M. Dunsworth",
+        "John A. Van Couvering"
+      ],
+      "year": 2009,
+      "publication": "Journal of Human Evolution 56:447–461",
+      "doi": "10.1016/j.jhevol.2009.02.006",
+      "url": "https://www.mcnultylab.org/uploads/3/7/7/0/37706361/2009_peppe_et_al_jhe.pdf",
+      "urls": [
+        "https://www.mcnultylab.org/uploads/3/7/7/0/37706361/2009_peppe_et_al_jhe.pdf"
+      ],
+      "source_type": "一次研究",
+      "read_scope": "著者研究室配布の組版PDFを取得。pp.447、448、450の地層配置と旧測年値の来歴、引用文献を文字で確認。",
+      "access_scope": "著者研究室配布の組版PDFを取得。pp.447、448、450の地層配置と旧測年値の来歴、引用文献を文字で確認。",
+      "limitations": "全16 PDF頁の通読ではない。17.9±0.16MaはDrake1988からの引用で、2009年の新規測定ではない。",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "publication_date": "2009",
+      "independent_study": false,
+      "independent_study_note": "原資料の追加登録。既読研究とのデータ依存まで確定していないため、新しい独立追試として加算しない。"
+    },
+    {
+      "id": "S-B01-078",
+      "title": "Magnetostratigraphy of the Early Miocene Hiwegi Formation (Rusinga Island, Lake Victoria, Kenya)",
+      "authors": [
+        "Mark Samson McCollum",
+        "Daniel J. Peppe",
+        "Kieran P. McNulty",
+        "Holly M. Dunsworth",
+        "William E. H. Harcourt-Smith",
+        "Alexandra L. Andrews"
+      ],
+      "year": 2012,
+      "publication": "Geological Society of America Abstracts with Programs 44(7):241",
+      "doi": null,
+      "url": "https://studio.m-anage.com/gsa/2012AM/webprogram/Paper212036.html",
+      "urls": [
+        "https://studio.m-anage.com/gsa/2012AM/webprogram/Paper212036.html"
+      ],
+      "source_type": "一次学会要旨",
+      "read_scope": "公式学会ページの要旨全文（文字）を取得・読了。",
+      "access_scope": "公式学会ページの要旨全文（文字）を取得・読了。",
+      "limitations": "学会要旨であり完全な測定報告ではない。R1/R2/R3/R5を列挙。R107も18Maという数値もこの要旨では示さない。",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "publication_date": "2012-11-05",
+      "independent_study": false,
+      "independent_study_note": "原資料の追加登録。既読研究とのデータ依存まで確定していないため、新しい独立追試として加算しない。"
+    },
+    {
+      "id": "S-B01-079",
+      "title": "Early Miocene paleoenvironments of the Hiwegi Formation on Rusinga Island (equatorial Africa, Lake Victoria, Kenya) and their implications for hominoid evolution",
+      "authors": [
+        "Daniel J. Peppe",
+        "Kieran P. McNulty",
+        "Alan L. Deino",
+        "Lauren A. Michel",
+        "Mark S. McCollum",
+        "Steven G. Driese",
+        "Holly M. Dunsworth",
+        "William E. H. Harcourt-Smith",
+        "Kirsten E. Jenkins",
+        "Thomas Lehmann"
+      ],
+      "year": 2016,
+      "publication": "Geological Society of America Abstracts with Programs 48(7)",
+      "doi": "10.1130/abs/2016AM-280981",
+      "url": "https://studio.m-anage.com/gsa/2016AM/webprogram/Paper280981.html",
+      "urls": [
+        "https://studio.m-anage.com/gsa/2016AM/webprogram/Paper280981.html"
+      ],
+      "source_type": "一次学会要旨",
+      "read_scope": "公式学会ページの要旨全文（文字）を取得・読了。",
+      "access_scope": "公式学会ページの要旨全文（文字）を取得・読了。",
+      "limitations": "学会要旨。Hiwegi全体18.0–18.3Ma、古い化石層18.1–18.2Maという報告で、R107の直接測年や試料別誤差ではない。",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "publication_date": "2016-09-26",
+      "independent_study": false,
+      "independent_study_note": "原資料の追加登録。既読研究とのデータ依存まで確定していないため、新しい独立追試として加算しない。"
+    }
+  ],
+  "additional_readings": [
+    {
+      "source_ids": [
+        "S-B01-003"
+      ],
+      "locations": "main Holotype; SI PDFp.2 Geological setting、pp.44–45 references7–12",
+      "access_record": "source-access.json",
+      "new_independent_study": false
+    },
+    {
+      "source_ids": [
+        "S-B01-077"
+      ],
+      "locations": "journal pp.447、448、450 / PDFpp.2、3、5;references",
+      "access_record": "source-access.json",
+      "new_independent_study": false
+    },
+    {
+      "source_ids": [
+        "S-B01-078"
+      ],
+      "locations": "要旨全文、発表日・著者・書誌",
+      "access_record": "source-access.json",
+      "new_independent_study": false
+    },
+    {
+      "source_ids": [
+        "S-B01-079"
+      ],
+      "locations": "要旨全文、発表日・著者・書誌",
+      "access_record": "source-access.json",
+      "new_independent_study": false
+    },
+    {
+      "source_ids": [
+        "S-B01-011"
+      ],
+      "locations": "Methods divergence dating;Results;Supporting Information;S3/S4原図",
+      "access_record": "source-access.json",
+      "new_independent_study": false
+    },
+    {
+      "source_ids": [
+        "S-B01-001",
+        "S-B01-002",
+        "S-B01-073"
+      ],
+      "locations": "補足Calibrations/TableS3/TableS4を対象再確認;DryadUsage notes;Zenodo12件一覧",
+      "access_record": "source-access.json",
+      "new_independent_study": false
+    },
+    {
+      "source_ids": [
+        "S-B18-005"
+      ],
+      "locations": "pp.1–22文字;特にp.3Eq.S1–S3、pp.4–8計算、pp.11–12方法、p.16Fig.S9、p.20Fig.S12",
+      "access_record": "source-access.json",
+      "new_independent_study": false
+    },
+    {
+      "source_ids": [
+        "S-B07-006"
+      ],
+      "locations": "Methods2.2–2.6;Results3/Table1",
+      "access_record": "source-access.json",
+      "new_independent_study": false
+    },
+    {
+      "source_ids": [
+        "S-B05-001",
+        "S-B05-010"
+      ],
+      "locations": "PMC Electronic Appendix A (15209111s01.pdf);Zeng publisher abstract/Data and code availability",
+      "access_record": "source-access.json",
+      "new_independent_study": false
+    },
+    {
+      "source_ids": [
+        "S-B04-001"
+      ],
+      "locations": "PubMed/出版社要旨の公開範囲",
+      "access_record": "source-access.json",
+      "new_independent_study": false
+    }
+  ],
+  "new_claims": [
+    {
+      "id": "C-B01-158",
+      "q_ids": [
+        "Q03-02",
+        "Q03-03"
+      ],
+      "sources": [
+        "S-B01-003"
+      ],
+      "source_ids": [
+        "S-B01-003"
+      ],
+      "claim": "KNM-RU18340のR107はRusinga AgglomerateとHiwegiの境界を露出する。付着灰緑色matrix等からHiwegi基底付近がprobableとされる。骨の直接測年ではない。",
+      "exact_locations": [
+        "Supplementary Data1 PDFp.2;main Holotype"
+      ],
+      "importance": "本文の中心",
+      "kind": "原資料該当範囲の確認",
+      "limits": "Rieppel1992・原採集台帳・Drake1988は未取得。",
+      "sample_size_or_trials": "化石1標本 KNM-RU18340。地層推定の不確かさを個体数で解消しない。",
+      "status": "裏付けあり（限定範囲）",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [
+        "ME-CH03-P001"
+      ],
+      "independent_review": "本初稿は未実施",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    },
+    {
+      "id": "C-B01-159",
+      "q_ids": [
+        "Q03-02",
+        "Q03-04"
+      ],
+      "sources": [
+        "S-B01-003",
+        "S-B01-077",
+        "S-B01-078",
+        "S-B01-079"
+      ],
+      "source_ids": [
+        "S-B01-003",
+        "S-B01-077",
+        "S-B01-078",
+        "S-B01-079"
+      ],
+      "claim": "Peppe2009の17.9±0.16MaはDrake1988の5測年値の紹介。McCollum2012はR1/2/3/5の非同時性を要旨で報告。Peppe2016要旨はHiwegi18.0–18.3Ma。R107への直接測年の代用としない。",
+      "exact_locations": [
+        "Peppe2009 p.450 / PDFp.5",
+        "McCollum2012 abstract",
+        "Peppe2016 abstract",
+        "Čerňanský2020 SIpp.44–45 references7–12"
+      ],
+      "importance": "本文の中心",
+      "kind": "原資料該当範囲の確認",
+      "limits": "2012/2016は学会要旨。原測定値・誤差・R107対応未取得。",
+      "sample_size_or_trials": "1988年引用5測年値。2012年4地点。化石5個体/4個体ではない。",
+      "status": "裏付けあり（限定範囲）",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [
+        "ME-CH03-P002"
+      ],
+      "independent_review": "本初稿は未実施",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    },
+    {
+      "id": "C-B01-160",
+      "q_ids": [
+        "Q03-04"
+      ],
+      "sources": [
+        "S-B01-011"
+      ],
+      "source_ids": [
+        "S-B01-011"
+      ],
+      "claim": "Florio2016補足8ファイルを取得。S4のX1に16.4Maが表示される。原図の事後値からminimum18/mean18/SD0.13の入力実装は確定できない。",
+      "exact_locations": [
+        "出版社Supporting Information全8配布項目",
+        "S3/S4 TIF原画像",
+        "Methods/Results divergence dating"
+      ],
+      "importance": "本文の中心",
+      "kind": "原資料該当範囲の確認",
+      "limits": "Excel全セル・データ再解析は未実施。BEAST XML未取得。他所にもないとは結論しない。",
+      "sample_size_or_trials": "図4ファイル・表4ファイルは配布物数で、独立研究数・動物数ではない。",
+      "status": "裏付けあり（限定範囲）",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [
+        "ME-CH03-P004",
+        "ME-CH03-P005"
+      ],
+      "independent_review": "本初稿は未実施",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    },
+    {
+      "id": "C-B01-161",
+      "q_ids": [
+        "Q03-04"
+      ],
+      "sources": [
+        "S-B01-002"
+      ],
+      "source_ids": [
+        "S-B01-002"
+      ],
+      "claim": "Dryad/Zenodoの12ファイル説明は2配列行列と10系統樹出力。BEASTinputと名付けたtreesも出力樹の説明。今回本体は未取得で入力条件再現未達。",
+      "exact_locations": [
+        "DryadUsage notes;Zenodo API record5008464 files/description"
+      ],
+      "importance": "本文の中心",
+      "kind": "原資料該当範囲の確認",
+      "limits": "Zenodo12ファイル403、Dryaddataset download401。PDF画像の18/8問題は未解決。",
+      "sample_size_or_trials": "12配布ファイル。解析対象174/25分類単位や独立研究数とは別。",
+      "status": "裏付けあり（限定範囲）",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [
+        "ME-CH03-P003"
+      ],
+      "independent_review": "本初稿は未実施",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    },
+    {
+      "id": "C-B05-073",
+      "q_ids": [
+        "Q10-02",
+        "Q10-05"
+      ],
+      "sources": [
+        "S-B05-001",
+        "S-B05-010"
+      ],
+      "source_ids": [
+        "S-B05-001",
+        "S-B05-010"
+      ],
+      "claim": "Zeng2025出版社のデータ案内はDataS1/S2/S3と、著者への依頼方式のコードを記す。本文・補足・コード未取得。deGroot2004電子付録も未取得で、新旧モデルの数式比較は未完。",
+      "exact_locations": [
+        "出版社検索抽出Data and code availability;PMC Electronic Appendix A"
+      ],
+      "importance": "本文の中心",
+      "kind": "原資料該当範囲の確認",
+      "limits": "検索抜粋は全文ではない。原データ・全個体/試行n未確認。著者への連絡なし。",
+      "sample_size_or_trials": "実験の独立個体数を新たに確定する確認ではない。",
+      "status": "裏付けあり（限定範囲）",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [
+        "ME-CH10-P001"
+      ],
+      "independent_review": "本初稿は未実施",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    },
+    {
+      "id": "C-B07-041",
+      "q_ids": [
+        "Q13-04"
+      ],
+      "sources": [
+        "S-B07-006"
+      ],
+      "source_ids": [
+        "S-B07-006"
+      ],
+      "claim": "Table1のF.labordi合計847と雌雄合計883は異なる。June8は採便試料総数で陽性数ではない。分母8の単純な二値比率では57.1%を再現できず、8を陽性数と仮定して分母14を作らない。",
+      "exact_locations": [
+        "PMC Methods2.3–2.6 / Results3 / Table1"
+      ],
+      "importance": "本文の中心",
+      "kind": "原表再読と本追補の算術確認",
+      "limits": "実データの集計単位・陽性数・個体数・推定率か否かは未確定。表を無断訂正しない。",
+      "sample_size_or_trials": "Table1はfecal samples collected。847と883は延べ採便数の掲載値の合計で独立個体数ではない。",
+      "status": "裏付けあり（限定範囲）",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [
+        "ME-CH13-P001"
+      ],
+      "independent_review": "本初稿は未実施",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    },
+    {
+      "id": "C-B18-075",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-005"
+      ],
+      "source_ids": [
+        "S-B18-005"
+      ],
+      "claim": "SupplementFig.S9は40℃水浴後の自由曲げ写真も示す。1×1区画は巻き上がり8×8では曲がりが小さい。平面拘束試験とは区別する。",
+      "exact_locations": [
+        "補足p.16Fig.S9原画像・本文"
+      ],
+      "importance": "本文の中心",
+      "kind": "原資料該当範囲の確認",
+      "limits": "独立試料数・反復数不明。全3D寸法不変の証拠ではない。",
+      "sample_size_or_trials": "図の1×1/8×8は区画数。写真数を独立試料数としない。",
+      "status": "裏付けあり（限定範囲）",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [
+        "ME-CH30-P001"
+      ],
+      "independent_review": "本初稿は未実施",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    },
+    {
+      "id": "C-B18-076",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-005"
+      ],
+      "source_ids": [
+        "S-B18-005"
+      ],
+      "claim": "熱応力計算はα=−0.01、ΔT=50Kで50%線縮みを与え、実物より小さいモデル、支持層底中央固定・層が破れない仮定を用いる。実物での割れは計算と異なる。",
+      "exact_locations": [
+        "補足pp.4–8Eq.S4–S8/Fig.S4;p.16Fig.S9"
+      ],
+      "importance": "本文の中心",
+      "kind": "原資料該当範囲の確認",
+      "limits": "計算の応力場を実測力としない。COMSOL原入力と全感度分析未取得。",
+      "sample_size_or_trials": "モデル1×1×0.05mmの支持層、区画1×1〜9×9。区画数は試作個体数ではない。",
+      "status": "裏付けあり（限定範囲）",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [
+        "ME-CH30-P002"
+      ],
+      "independent_review": "本初稿は未実施",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    },
+    {
+      "id": "C-B18-077",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-005"
+      ],
+      "source_ids": [
+        "S-B18-005"
+      ],
+      "claim": "LEDは800lumen/3cm、日光試験は6–7月13–15時の約23℃室内・窓ガラスとPDMS通過、532nm50–80mWレーザーは水中で行う。",
+      "exact_locations": [
+        "補足pp.11–12Characterization"
+      ],
+      "importance": "本文の中心",
+      "kind": "原資料該当範囲の確認",
+      "limits": "800lumenは光源の記載値。試料面放射照度を本追補では計算しない。光源間の応答時間を交換しない。",
+      "sample_size_or_trials": "独立材料数と各照射の反復nはこの方法記述から確定できない。",
+      "status": "裏付けあり（限定範囲）",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [
+        "ME-CH30-P003",
+        "ME-CH30-P004"
+      ],
+      "independent_review": "本初稿は未実施",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    },
+    {
+      "id": "C-B18-078",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-005"
+      ],
+      "source_ids": [
+        "S-B18-005"
+      ],
+      "claim": "日光10分後のFig.S12写真の表示は従来41.19→33.72mm、SASS54.72→54.72mm。前者の一方向減少は表示初期値を分母に約18.14%。一例の表示一致は誤差ゼロの証明ではない。",
+      "exact_locations": [
+        "補足p.20Fig.S12原画像;calculations.json"
+      ],
+      "importance": "本文の中心",
+      "kind": "原資料該当範囲の確認",
+      "limits": "本文Fig2iの17.22%/text23%と異なる条件の図。旧不一致をこの値で解消しない。",
+      "sample_size_or_trials": "図示例。材料平均・分散・独立反復数は不明。",
+      "status": "裏付けあり（限定範囲）",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [
+        "ME-CH30-P003",
+        "ME-CH30-P004"
+      ],
+      "independent_review": "本初稿は未実施",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    },
+    {
+      "id": "C-B18-079",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-005"
+      ],
+      "source_ids": [
+        "S-B18-005"
+      ],
+      "claim": "Eq.S1–S3でnと角度θを変化前後で固定するならΔd/d0=Δλ/λ0となる。λ500→400nmでは角度によらず20%だが補足p.3の文はθ60°23.1%、θ30°40%とする。別の正規化があるか未確認。",
+      "exact_locations": [
+        "補足p.3Eq.S1–S3と記述を文字・画像確認;calculations.json"
+      ],
+      "importance": "確認待ちの計算",
+      "kind": "条件を明示した本追補の計算・未解決",
+      "limits": "本追補による条件付き代数点検。論文全体の誤りとは断定せず本文へ採用しない。",
+      "sample_size_or_trials": "実験の独立個体数を新たに確定する確認ではない。",
+      "status": "確認待ち",
+      "scientific_acceptance": false,
+      "date_checked": "2026-11-23",
+      "paragraph_ids": [],
+      "independent_review": "本初稿は未実施",
+      "study_count_note": "同一研究の補足・既報の再確認を独立研究として加算しない。"
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B01-103",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q03-04"
+      ],
+      "sources": [
+        "S-B01-001",
+        "S-B01-002",
+        "S-B01-073"
+      ],
+      "query": "Tolley2013 supplement S3/S4 18 nodes 8; Dryad11350 BEASTinput XML",
+      "query_note": "実際に行った一連の検索・一次公開先照合の要約。反復のHTTP試行ごとには増番しない。",
+      "method": "Web検索、公開原資料の取得、指定箇所の読取",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3619509/",
+        "https://datadryad.org/dataset/doi:10.5061/dryad.11350",
+        "https://zenodo.org/records/5008464"
+      ],
+      "result": "表抽出と12ファイル一覧を確認。原PDF画像と12本体は未取得。18/8未解決。"
+    },
+    {
+      "id": "L-B01-104",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q03-04"
+      ],
+      "sources": [
+        "S-B01-011"
+      ],
+      "query": "Florio2016 18Ma BEAST calibration XML supplementary files",
+      "query_note": "実際に行った一連の検索・一次公開先照合の要約。反復のHTTP試行ごとには増番しない。",
+      "method": "Web検索、公開原資料の取得、指定箇所の読取",
+      "urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0154144",
+        "https://api.figshare.com/v2/articles/3415675"
+      ],
+      "result": "8実ファイル取得。S3/S4画像確認。X1=16.4出力確認。入力XML未取得。"
+    },
+    {
+      "id": "L-B01-105",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q03-02",
+        "Q03-04"
+      ],
+      "sources": [
+        "S-B01-003",
+        "S-B01-077",
+        "S-B01-078",
+        "S-B01-079"
+      ],
+      "query": "Rusinga KNM-RU18340 R107 Hiwegi formation age original references",
+      "query_note": "実際に行った一連の検索・一次公開先照合の要約。反復のHTTP試行ごとには増番しない。",
+      "method": "Web検索、公開原資料の取得、指定箇所の読取",
+      "urls": [
+        "https://www.nature.com/articles/s41598-019-57014-5",
+        "https://static-content.springer.com/esm/art:10.1038%2Fs41598-019-57014-5/MediaObjects/41598_2019_57014_MOESM2_ESM.pdf",
+        "https://www.mcnultylab.org/uploads/3/7/7/0/37706361/2009_peppe_et_al_jhe.pdf",
+        "https://studio.m-anage.com/gsa/2012AM/webprogram/Paper212036.html",
+        "https://studio.m-anage.com/gsa/2016AM/webprogram/Paper280981.html"
+      ],
+      "result": "R107のprobableと地質の引用経路、2009PDF指定頁、2012/2016学会要旨全文を確認。"
+    },
+    {
+      "id": "L-B01-106",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q03-02",
+        "Q03-03"
+      ],
+      "sources": [
+        "S-B01-020"
+      ],
+      "query": "Rieppel Walker Odhiambo1992 fossil chamaeleonine skull; Drake1988 Rusinga geochronology",
+      "query_note": "実際に行った一連の検索・一次公開先照合の要約。反復のHTTP試行ごとには増番しない。",
+      "method": "Web検索、公開原資料の取得、指定箇所の読取",
+      "urls": [
+        "https://www.jstor.org/stable/i270478",
+        "https://www.lyellcollection.org/doi/10.1144/gsjgs.145.3.0479"
+      ],
+      "result": "1992原記載全文未取得。Drake1988出版社403。原記載/測定を読了扱いにしない。"
+    },
+    {
+      "id": "L-B05-057",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q10-02"
+      ],
+      "sources": [
+        "S-B05-001"
+      ],
+      "query": "de Groot van Leeuwen2004 electronic appendix A 15209111s01.pdf",
+      "query_note": "実際に行った一連の検索・一次公開先照合の要約。反復のHTTP試行ごとには増番しない。",
+      "method": "Web検索、公開原資料の取得、指定箇所の読取",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1691657/",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1691657/fullTextXML"
+      ],
+      "result": "補足名を確認したがPDF本体はchallenge HTML等で取得失敗。"
+    },
+    {
+      "id": "L-B05-058",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q10-02",
+        "Q10-05"
+      ],
+      "sources": [
+        "S-B05-010"
+      ],
+      "query": "Zeng Anderson Deban2025 tongue projection sliding latch Data S1 S2 S3 code",
+      "query_note": "実際に行った一連の検索・一次公開先照合の要約。反復のHTTP試行ごとには増番しない。",
+      "method": "Web検索、公開原資料の取得、指定箇所の読取",
+      "urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0960982225010309",
+        "https://yuzeng.org/publications/"
+      ],
+      "result": "出版社検索抽出はDataS1–S3/code on requestを示す。本文・補足・コード未取得。"
+    },
+    {
+      "id": "L-B04-068",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q09-03"
+      ],
+      "sources": [
+        "S-B04-001"
+      ],
+      "query": "Bowmaker Loew Ott2005 visual pigments chameleon full text four species",
+      "query_note": "実際に行った一連の検索・一次公開先照合の要約。反復のHTTP試行ごとには増番しない。",
+      "method": "Web検索、公開原資料の取得、指定箇所の読取",
+      "urls": [
+        "https://doi.org/10.1007/s00359-005-0014-4"
+      ],
+      "result": "要旨以上の本文を取得できず。全4種/標本数を補わない。"
+    },
+    {
+      "id": "L-B07-043",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q13-04"
+      ],
+      "sources": [
+        "S-B07-006"
+      ],
+      "query": "Eckhardt2019 parasite Table1 fecal samples 8 57.1",
+      "query_note": "実際に行った一連の検索・一次公開先照合の要約。反復のHTTP試行ごとには増番しない。",
+      "method": "Web検索、公開原資料の取得、指定箇所の読取",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812308/"
+      ],
+      "result": "Table1と方法結果をHTMLで再読。847/883と6月8/57.1不対応を分ける。原データ未取得。"
+    },
+    {
+      "id": "L-B18-056",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q30-03"
+      ],
+      "sources": [
+        "S-B18-005"
+      ],
+      "query": "Dong2019 smart skin ACS Figshare supplementary 10.1021/acsnano.9b04231.s001",
+      "query_note": "実際に行った一連の検索・一次公開先照合の要約。反復のHTTP試行ごとには増番しない。",
+      "method": "Web検索、公開原資料の取得、指定箇所の読取",
+      "urls": [
+        "https://acs.figshare.com/articles/journal_contribution/Chameleon-Inspired_Strain-Accommodating_Smart_Skin/9804542",
+        "https://api.figshare.com/v2/articles/9804542",
+        "https://ndownloader.figshare.com/files/17590409"
+      ],
+      "result": "公式補足PDF22頁取得。文字通読、図S9/S12と式頁を画像確認。動画未視聴。"
+    }
+  ],
+  "new_unresolved": [
+    {
+      "id": "U-B18-023",
+      "q": "Q30-03",
+      "sources": [
+        "S-B18-005"
+      ],
+      "issue": "補足Eq.S1–S3の角度別ひずみの分母・正規化",
+      "pending": "nとθが各変化前後で固定ならΔd/d0=Δλ/λ0。p3の20/23.1/40%がどの初期長さを分母とするか、著者の別条件・定義を確認。条件付き代数検算のみで断定しない。",
+      "status": "未解決",
+      "closed": false,
+      "importance": "説明用モデルの数値。章の主要な実測の存在を否定する票ではない。",
+      "next_primary_sources": [
+        "https://acs.figshare.com/articles/journal_contribution/Chameleon-Inspired_Strain-Accommodating_Smart_Skin/9804542",
+        "著者による導出・訂正・モデルの原入力（未取得、連絡はしていない）"
+      ]
+    }
+  ],
+  "issue_updates": [
+    {
+      "id": "U-B18-006",
+      "status": "一部解消・継続",
+      "closed": false,
+      "new_evidence": "公式補足PDF22頁を取得。実測/計算/照射条件と自由曲げを確認。",
+      "remaining": "補足動画5件未視聴、独立試作n・元寸法台帳・計算入力未取得。",
+      "sources": [
+        "S-B18-005"
+      ]
+    },
+    {
+      "id": "U-B18-007",
+      "status": "未解決",
+      "closed": false,
+      "new_evidence": "S12は別条件の日光試験で18.14%減。mainFig2iの17.22%と本文23%の差を解決する資料ではない。",
+      "remaining": "元寸法値、算出軸、試料対応、訂正。",
+      "sources": [
+        "S-B18-005"
+      ]
+    },
+    {
+      "id": "U-B01-004",
+      "status": "未解決",
+      "closed": false,
+      "new_evidence": "Florioの8配布ファイルを取得、S4のX1=16.4Maを画像照合。",
+      "remaining": "minimum18/mean18の実装XMLと実行記録。",
+      "sources": [
+        "S-B01-011"
+      ]
+    },
+    {
+      "id": "U-B01-006",
+      "status": "一部具体化・未解決",
+      "closed": false,
+      "new_evidence": "2020SIp2のR107帰属、2009PDFが引用するDrakeの5値、2012/2016一次学会要旨を確認。",
+      "remaining": "1988原測定表、1992原記載、2011/2017要旨とR107の試料接続。",
+      "sources": [
+        "S-B01-003",
+        "S-B01-077",
+        "S-B01-078",
+        "S-B01-079"
+      ]
+    },
+    {
+      "id": "U-B05-001",
+      "status": "未解決",
+      "closed": false,
+      "new_evidence": "2025のDataS1–S3とコード依頼方式の案内を特定。",
+      "remaining": "2004補足/2025本文/数式/個体試行データ未取得。",
+      "sources": [
+        "S-B05-001",
+        "S-B05-010"
+      ]
+    },
+    {
+      "id": "U-B07-006",
+      "status": "未解決",
+      "closed": false,
+      "new_evidence": "8は採便総数で陽性数ではない点を再確認。847/883掲載合計と57.1%の不対応を原データ解明と混同しない。",
+      "remaining": "個体別採便・陽性・集計対象・解析方法の対応。",
+      "sources": [
+        "S-B07-006"
+      ]
+    }
+  ],
+  "question_updates": [
+    {
+      "question_id": "Q03-01",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q03-02",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q03-03",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q03-04",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q03-05",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q04-01",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q04-02",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q04-03",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q04-04",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q04-05",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q05-01",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q05-02",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q05-03",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q05-04",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q05-05",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q06-01",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q06-02",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q06-03",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q06-04",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q06-05",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q07-01",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q07-02",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q07-03",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q07-04",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q07-05",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q08-01",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q08-02",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q08-03",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q08-04",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q08-05",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q09-01",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q09-02",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q09-03",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q09-04",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q09-05",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q10-01",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q10-02",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q10-03",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q10-04",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q10-05",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q30-01",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q30-02",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q30-03",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q30-04",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    },
+    {
+      "question_id": "Q30-05",
+      "requested_status": null,
+      "scientific_acceptance_completed": false,
+      "assessment_record": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/question-assessment.json",
+      "note": "正式状態を自動変更しない。本文との対応、原資料の追加範囲、保留を記録。"
+    }
+  ],
+  "closed_issue_ids": [],
+  "independent_studies_added": 0,
+  "scientific_completion": false,
+  "numbering_note": "B01 L001–L102は公開外予約を保持。rootと予約確認後L103–106を新公開検索として発行。番号は既存最大値と管理表を照合、既存S-B18-005等を再利用。",
+  "independent_review_history": []
+}

@@ -1,0 +1,666 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/history_culture",
+  "author": "/root",
+  "review_type": "固定統合初稿の別担当AI編集レビュー",
+  "human_peer_review": false,
+  "reviewed_at_utc": "2026-11-22T18:00:19.442195+00:00",
+  "target_manifest": "research/batches/B19/followups/2026-11-23-integrated-book/drafts/v0.1-initial-manifest.json",
+  "target_manifest_sha256": "31e910f231a3095286984bf77415c8a4f5b35264c06e38b6acc4bdbf8468047c",
+  "target_archive": {
+    "path": "drafts/v0.1-initial.zip",
+    "sha256": "9c6afdbf8be3bfdffb524712d1c4d9f94654cec721eeb300720547aa63925ddb",
+    "bytes": 1787017
+  },
+  "reviewed_directly_from_frozen_zip": true,
+  "independence_scope": "rootが行った統合・配置・計数・出典/付録接続への別担当確認。レビュー担当自身が書いたHH16段落の科学的独立検証はMEの固定票に依拠し、この票で自己査読を独立査読へ替えない。",
+  "scientific_review_dependencies": [
+    {
+      "path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/reviews/history-human-v0.4-final-recheck.json",
+      "sha256": "abad25d5809f2d3e39106541ff76bd6f90ae83e6ddf4573e444a26ff7f71b54c",
+      "scope": "HH科学本文の最終独立確認とQ28-02推薦"
+    },
+    {
+      "path": "research/batches/B19/followups/2026-11-23-history-human/review-of-mechanisms-v0.2-recheck.json",
+      "sha256": "74326a67ffccb6874fc62fed737887953626a7ace3544c2f93145fd1f22749ed",
+      "scope": "ME科学本文の指定原資料・修正範囲の独立確認。全原著の全面再読ではない。"
+    }
+  ],
+  "reading_scope": {
+    "all_55_new_or_revised_paragraph_texts_read": true,
+    "changed_chapters": 24,
+    "changed_paragraph_ids": [
+      "SEL-CH02-P001",
+      "ME-CH03-P001",
+      "ME-CH03-P002",
+      "ME-CH03-P003",
+      "ME-CH03-P004",
+      "ME-CH03-P005",
+      "ME-CH08-P001",
+      "ME-CH10-P001",
+      "R3-CH11-E026",
+      "R3-CH12-E002",
+      "ME-CH13-P001",
+      "R3-CH13-E024",
+      "R3-CH14-E025",
+      "R3-CH15-E004",
+      "R3-CH15-E024",
+      "R3-CH16-E020",
+      "R3-CH17-E005",
+      "R3-CH18-E012",
+      "R3-CH19-E019",
+      "SEL-CH20-P001",
+      "SEL-CH20-P002",
+      "SEL-CH20-P003",
+      "SEL-CH20-P004",
+      "SEL-CH20-P005",
+      "SEL-CH20-P006",
+      "SEL-CH20-P007",
+      "SEL-CH20-P008",
+      "SEL-CH20-P009",
+      "SEL-CH20-P010",
+      "SEL-CH20-P011",
+      "SEL-CH20-P012",
+      "SEL-CH20-P013",
+      "HH-CH21-P022",
+      "HH-CH22-P012",
+      "HH-CH22-P014",
+      "HH-CH23-P009",
+      "HH-CH23-P010",
+      "HH-CH23-P014",
+      "HH-CH23-P015",
+      "HH-CH24-P026",
+      "HH-CH25-P004",
+      "HH-CH26-P024",
+      "HH-CH27-P013",
+      "HH-CH28-P009",
+      "HH-CH28-P011",
+      "HH-CH28-P022",
+      "HH-CH28-P025",
+      "HH-CH29-P013",
+      "ME-CH30-P001",
+      "ME-CH30-P002",
+      "ME-CH30-P003",
+      "ME-CH30-P004",
+      "ME-CH30-P005",
+      "ME-CH30-P006",
+      "ME-CH30-P007"
+    ],
+    "all_985_paragraphs_semantically_reread_in_this_review": false,
+    "all_985_structurally_compared_to_each_chapter_and_combined_book": true,
+    "chapter_opening_and_ending_ids": [
+      "R2-CH01-P001",
+      "R2-CH01-P031",
+      "R2-CH02-P001",
+      "R2-CH02-P030",
+      "R2-CH03-P001",
+      "EA-CH03-P010",
+      "R2-CH04-P001",
+      "R2-CH04-P030",
+      "R2-CH05-P001",
+      "R2-CH05-P030",
+      "R2-CH06-P001",
+      "R2-CH06-P036",
+      "CH07-P001",
+      "CH07-RCV-P016",
+      "CH08-P001",
+      "CH08-RCV-P016",
+      "CH09-P001",
+      "CH09-RCV-P016",
+      "CH10-P001",
+      "ME-CH10-P001",
+      "R2-CH11-P001",
+      "R2-CH11-P030",
+      "R2-CH12-P001",
+      "R2-CH12-P029",
+      "R2-CH13-P001",
+      "R2-CH13-P030",
+      "R2-CH14-P001",
+      "R2-CH14-P029",
+      "R2-CH15-P001",
+      "R2-CH15-P032",
+      "R2-CH16-P001",
+      "R2-CH16-P022",
+      "R2-CH17-P001",
+      "R2-CH17-P023",
+      "R2-CH18-P001",
+      "R2-CH18-P025",
+      "R2-CH19-P001",
+      "R2-CH19-P024",
+      "SEL-CH20-P001",
+      "SEL-CH20-P013",
+      "CH21-P001",
+      "CH21-P023",
+      "CH22-P001",
+      "CH22-P024",
+      "R2-CH23-P001",
+      "R2-CH23-P028",
+      "R2-CH24-P001",
+      "R2-CH24-P030",
+      "P-CH25-001",
+      "P-CH25-029",
+      "P26-01",
+      "P26-28",
+      "CH27-P001",
+      "CH27-P028",
+      "R2-CH28-P001",
+      "R2-CH28-P031",
+      "R2-CH29-P001",
+      "R2-CH29-P037",
+      "P-CH30-data-001",
+      "ME-CH30-P007"
+    ],
+    "chapter_opening_ending_note": "CH01–20とCH30は本レビューで実読。CH21–29は担当工程で章全体を通読済みで、今回の文字列同一性と新段落を照合。",
+    "additional_cross_chapter_context_ids": [
+      "R2-CH15-P001",
+      "R2-CH15-P002",
+      "R2-CH15-P003",
+      "R3-CH15-E004",
+      "R2-CH15-P018",
+      "R2-CH15-P019",
+      "R2-CH15-P021",
+      "R2-CH15-P022",
+      "R2-CH15-P023",
+      "R3-CH15-E024",
+      "R2-CH15-P025",
+      "R2-CH15-P026",
+      "R2-CH15-P027",
+      "R2-CH15-P028",
+      "R2-CH15-P029",
+      "R2-CH15-P032",
+      "R2-CH16-P009",
+      "R2-CH16-P010",
+      "R3-CH18-E012",
+      "R2-CH18-P025",
+      "R2-CH19-P017",
+      "R2-CH19-P018",
+      "R3-CH19-E019",
+      "R2-CH19-P020",
+      "R2-CH19-P024",
+      "CH22-P001",
+      "CH22-P007",
+      "CH22-P008",
+      "CH22-P009",
+      "CH22-P011",
+      "HH-CH22-P012",
+      "HH-CH22-P014",
+      "CH22-P024",
+      "P-CH25-001",
+      "HH-CH25-P004",
+      "P-CH25-005",
+      "P-CH25-006",
+      "P-CH25-011",
+      "P-CH25-029",
+      "CH27-P010",
+      "CH27-P011",
+      "CH27-P012",
+      "HH-CH27-P013",
+      "CH27-P019",
+      "CH27-P020",
+      "CH27-P027"
+    ],
+    "additional_context_note": "表にした個体数・時間・試験条件と、歴史記述の観察者/版の区別が章間で逆転していないかを読む。ME4差込の前後も実読。",
+    "timeline_34_rows_read": true,
+    "selection_table_30_rows_read": true,
+    "all_primary_sources_reread": false,
+    "new_original_source_readings_for_this_integration_review": 0,
+    "all_external_urls_live_tested": false,
+    "management_json_independent_review_owner": "/root/species_selection"
+  },
+  "fixed_file_checks": [
+    {
+      "path": "README.md",
+      "sha256": "45feac0adb80f4e1633296720338d0408688606278a8283374de803282b467a7",
+      "verified": true
+    },
+    {
+      "path": "bibliography.json",
+      "sha256": "ecb83256e4f7812ee84b77de3834b2f7f56e4107284d8e56acba9221aaff4740",
+      "verified": true
+    },
+    {
+      "path": "build_integrated_book.py",
+      "sha256": "de6b6be9946a75210d128514efd21e4949119fc7305662c44e71395b0a148e12",
+      "verified": true
+    },
+    {
+      "path": "chameleon-library-integrated.md",
+      "sha256": "395a2e4594bc303019c3e19d494585ab427d8506a75817e0556adf005d523a21",
+      "verified": true
+    },
+    {
+      "path": "chapter-list.md",
+      "sha256": "e75949ade7e1fed5cf1653003d5a95b1b168bba425253b1025c86e7be3110164",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH01.md",
+      "sha256": "24de6c0b4af46202fd174e056ea300bbce98342adf1db42b0e1922a447e95978",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH02.md",
+      "sha256": "f41a84fa8a07381e0288214f07179a8bb7094da70ac7d1d6f2c5158fd69d72da",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH03.md",
+      "sha256": "27b075a34b428ee16f26f4cd75c0c3bce2a5fef4167b8d8e5ad76e2b8a129e62",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH04.md",
+      "sha256": "eacfaf65d22867c36745f28946df41d41e11ff949f32a1ff5785fee970383da1",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH05.md",
+      "sha256": "696cf745d889a5946049d2d8e0ece8b2f6e1280eb50e8a0e3f41d6ed66c7adb5",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH06.md",
+      "sha256": "9b9de5f83d1668da054c024acd09f8d51666344cbaeeaa6765bbc2b24df3f9c6",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH07.md",
+      "sha256": "22f29db05a500332086a75450a951961308ce5e596d6d1c9c94d1d888425899d",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH08.md",
+      "sha256": "f15b2512b6bd378f6ed1affffd98a2a6a66b46dffaa8e7ffc6a2e0cc269861b9",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH09.md",
+      "sha256": "872fa696e406ea0baa882818e84573c59be0cf5b78ffb3ba372855b80178f4c0",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH10.md",
+      "sha256": "b7577e02c2096107e6a33e54de5382085467cb81e664fb618d1cde0316241552",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH11.md",
+      "sha256": "aa051e4a7be4eb5f99066ec5bd2b78d1ad22fede03d609813c82c4cd547ad10a",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH12.md",
+      "sha256": "1aa2e0eab78d8aa6814a79053b087b8f1e96cfbe00520eb9728ab6750fad460f",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH13.md",
+      "sha256": "86d3868eb4e6c1c9c58a2960609cbfc94713f623f99a262d611ff8d6149e74c0",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH14.md",
+      "sha256": "2fcd8cc811b552df0df6593fddfa76d24076b5e4efd0f337527caf1e238beda8",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH15.md",
+      "sha256": "63a22794b59a3cd20fa9d68c79c125bf2a56fc391e9df71bfc11a77ce610af2a",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH16.md",
+      "sha256": "7f8a2209c5293374cacf41611a3cc886284b36a9ce32122bc87deeaa8f849784",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH17.md",
+      "sha256": "d4769a927372e039eb31bbd745f24686888a9e02cb23215a6c6e996d20229bde",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH18.md",
+      "sha256": "469006e72659bb2df64023dfe53b2a084951815f8bf69996185638cbf014effa",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH19.md",
+      "sha256": "2b0502c838a1554dbe65d76e4a03da0fc024c23856702f6bb631f9a62fd44726",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH20.md",
+      "sha256": "3290e6e4691400a59f3f22ecc913f6c5c87066ff1145337db672510497804c7b",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH21.md",
+      "sha256": "00071672f33d0f9c19f154941dea7e356b07660d7c7c842fb71839a63d168cff",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH22.md",
+      "sha256": "3cfa00e637aba5158f1587b20af7945a6f1f2e490172eacbbfb426145cbfd9b8",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH23.md",
+      "sha256": "d6e01fd340388703e958dfad68d53ae8d784a64544d7bc16d8b82f03cb4460c2",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH24.md",
+      "sha256": "dcc2d227f2f352662acd742d22cf32e3def4f4ed950b9558382d41e88bb19ca9",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH25.md",
+      "sha256": "37ae3f07246d73e24c7c4bf55d3f18d556a085a3f1fbae6e3def90300a7606f3",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH26.md",
+      "sha256": "bd4aa51f5b27dbb9e50082aeb99180a058078ce29308aac8c1fc93ed5dfc19d5",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH27.md",
+      "sha256": "2d5bb5f2b172153859fc0d192cd55cb955bb56c444d1455bba2f33bbaaa2502d",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH28.md",
+      "sha256": "31957b1b023e3767e6f134fbd685ec641b0d8ae2124367e16e38225bb4b72f9c",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH29.md",
+      "sha256": "4b8049853ca56fe172961ede04931ee16b23bcd44f1b1d028b467a65647c59ca",
+      "verified": true
+    },
+    {
+      "path": "chapters/CH30.md",
+      "sha256": "07502fd4700fd9d8eca9a37f8870bd9cf55ead3f5db7280681f6a27f6a3cb6a8",
+      "verified": true
+    },
+    {
+      "path": "figure-plan.json",
+      "sha256": "04d014b219db6b4200cc0472b36dc3f61385984fe026b16a69ff14e3180bed74",
+      "verified": true
+    },
+    {
+      "path": "figure-plan.md",
+      "sha256": "bd2b015e9178389eb733b7066c06d3236fb3d48eb0271e2ba3f01c102e02a1df",
+      "verified": true
+    },
+    {
+      "path": "handoff.md",
+      "sha256": "5d38342c447ac8e41063245122be38227f5fa586b97c076f830a65fe7823a834",
+      "verified": true
+    },
+    {
+      "path": "index-candidates.json",
+      "sha256": "d70ec48e1b82aa7831a5e7f54c7352d63a9bbfd292bfe0e08dcb842673442095",
+      "verified": true
+    },
+    {
+      "path": "index-candidates.md",
+      "sha256": "dd7bc931d5ea1a04396dc7622803527adaf45d58972e33ac1a4751f5bb29fc37",
+      "verified": true
+    },
+    {
+      "path": "input-manifest.json",
+      "sha256": "0caddaf66f5f53146859fe2ccf7316fc655de636f5bfc6690a882b3a8b182dae",
+      "verified": true
+    },
+    {
+      "path": "manuscript-state.json",
+      "sha256": "ff1933a13fcecdb385744b0368cf72fa84ac86175414168d81a697a9563b9c2b",
+      "verified": true
+    },
+    {
+      "path": "paragraph-map.json",
+      "sha256": "42c498cdba129f2570d00b14e3d1fd98ca451e2f1d6e03e1d70f41e6f8a9a0c7",
+      "verified": true
+    },
+    {
+      "path": "records.json",
+      "sha256": "230f64f745eab2eb2bec27096c70780d655c58f421053bc3a1cb46e36a907db0",
+      "verified": true
+    },
+    {
+      "path": "references.md",
+      "sha256": "4aeebe4ec7cee9c5dfb2f29ea6b1fea5697bfc4b84404ca85f33e0adf6bf2e2b",
+      "verified": true
+    },
+    {
+      "path": "report.md",
+      "sha256": "da6e3a8d1276c2d44a1fb7fc2e8f12cc63dc4263301075f2d039b600d0caab35",
+      "verified": true
+    },
+    {
+      "path": "reviews/author-validation.json",
+      "sha256": "960ec25144fffcf9133773ecf133ed02b46f86c360c0f5a55c230d96fbcb64e7",
+      "verified": true
+    },
+    {
+      "path": "species-index.json",
+      "sha256": "0e740ca27341cfcc97b24bcb65ee264e40fbb56d67c409fe7b8b50d7d7037b41",
+      "verified": true
+    },
+    {
+      "path": "species-index.md",
+      "sha256": "97608c87052c313e9f9429992c606bce6309c046cda2321a714ba26f75a9f098",
+      "verified": true
+    },
+    {
+      "path": "timeline-candidates.json",
+      "sha256": "4e446a6ab1e8a3b1d49021ae148a5238b9e6996f065daf827a9ea71161644542",
+      "verified": true
+    },
+    {
+      "path": "timeline-candidates.md",
+      "sha256": "1e5f7f3671f6273fb149a8489a6cebab264bf74da03714ef3be1dc3e5c36e5d3",
+      "verified": true
+    },
+    {
+      "path": "verification.json",
+      "sha256": "960ec25144fffcf9133773ecf133ed02b46f86c360c0f5a55c230d96fbcb64e7",
+      "verified": true
+    }
+  ],
+  "body_checks": {
+    "paragraphs": 985,
+    "unique_paragraph_ids": 985,
+    "body_characters_excluding_whitespace": 205847,
+    "main_body_characters": 200235,
+    "net_body_character_change": 5612,
+    "main_paragraphs": 969,
+    "new_paragraph_ids": 55,
+    "removed_old_paragraph_ids": 39,
+    "retained_unchanged_paragraphs": 930,
+    "same_id_body_changes": 0,
+    "changed_chapters": [
+      "CH02",
+      "CH03",
+      "CH08",
+      "CH10",
+      "CH11",
+      "CH12",
+      "CH13",
+      "CH14",
+      "CH15",
+      "CH16",
+      "CH17",
+      "CH18",
+      "CH19",
+      "CH20",
+      "CH21",
+      "CH22",
+      "CH23",
+      "CH24",
+      "CH25",
+      "CH26",
+      "CH27",
+      "CH28",
+      "CH29",
+      "CH30"
+    ],
+    "new_paragraphs_per_chapter": {
+      "CH02": 1,
+      "CH03": 5,
+      "CH08": 1,
+      "CH10": 1,
+      "CH11": 1,
+      "CH12": 1,
+      "CH13": 2,
+      "CH14": 1,
+      "CH15": 2,
+      "CH16": 1,
+      "CH17": 1,
+      "CH18": 1,
+      "CH19": 1,
+      "CH20": 13,
+      "CH21": 1,
+      "CH22": 2,
+      "CH23": 4,
+      "CH24": 1,
+      "CH25": 1,
+      "CH26": 1,
+      "CH27": 1,
+      "CH28": 4,
+      "CH29": 1,
+      "CH30": 7
+    },
+    "selected_replacement_count_including_prior_three": 42,
+    "new_replacements_vs_main": 39,
+    "new_insertions_vs_main": 16,
+    "exact_duplicate_body_texts": 0,
+    "all_985_body_strings_match_once_in_chapter_and_combined_book": true,
+    "HH_16_and_ME_15_texts_equal_independently_reviewed_fixed_versions": true,
+    "HH_and_ME_90_question_paragraph_ids_resolve": true,
+    "HH_question_paragraph_text_hashes_match": true,
+    "ME_four_insertions_follow_declared_anchors": true,
+    "chapter_order_and_titles_preserved": true
+  },
+  "appendix_and_link_checks": {
+    "direct_bibliography_entries": 466,
+    "bibliography_equals_union_of_paragraph_source_ids": true,
+    "bibliography_backreferences_exact": true,
+    "same_doi_groups": 57,
+    "independent_study_count": null,
+    "index_candidates": 117,
+    "index_terms_unique": true,
+    "every_index_target_has_literal_text_or_section_match": true,
+    "complete_index": false,
+    "fixed_species": 241,
+    "fixed_genera": 12,
+    "species_id_name_authorship_japanese_fields_equal_B00": true,
+    "genus_counts_independently_equal": true,
+    "all_species_index_paragraph_targets_resolve": true,
+    "timeline_candidates": 34,
+    "timeline_baseline": 30,
+    "timeline_removed_from_current": [
+      "B11-TIMELINE-007"
+    ],
+    "timeline_added": [
+      "HH-TIMELINE-002",
+      "ME-TL-2013",
+      "ME-TL-2016",
+      "ME-TL-2019",
+      "ME-TL-2020"
+    ],
+    "timeline_updated": [
+      "B11-TIMELINE-005"
+    ],
+    "timeline_old_records_retained_in_prior_files_and_revision_history": true,
+    "timeline_all_source_targets_in_bibliography": true,
+    "new_history_ids": 0,
+    "figure_plans": 113,
+    "figure_ids_unique": true,
+    "figure_record_paths_exist": true,
+    "new_figures": 0,
+    "figures_marked_publication_ready": 0,
+    "all_figure_rights_cleared": false,
+    "local_markdown_links_checked": 16547,
+    "broken_local_file_or_explicit_anchor_links": 0,
+    "external_url_occurrences_not_live_tested": 1602,
+    "body_footnote_definitions": 985,
+    "body_footnote_reference_ids": 985,
+    "undefined_or_duplicate_footnotes": 0
+  },
+  "selection_table_checks": {
+    "rows": 30,
+    "unique_species": 30,
+    "covered_genera": 12,
+    "all_T_ids_and_names_match_fixed_B00": true,
+    "block_matches_source_table_block_md": true,
+    "inserted_after": "SEL-CH20-P009",
+    "present_in_chapter_and_combined_book": true,
+    "original_selection_reasons_preserved": true,
+    "does_not_claim_all_30_species_scientifically_accepted": true
+  },
+  "acceptance_boundary_checks": {
+    "decision_path": "docs/research/question-decisions.json",
+    "decision_sha256": "ceb7b7a5cc1492761758a51b145e66dfb282cf5c51443e0b85039bf14450c47a",
+    "matches_frozen_input_manifest": true,
+    "accepted_question_ids": [
+      "Q20-01",
+      "Q28-02"
+    ],
+    "accepted_questions": 2,
+    "all_17_selected_body_hashes_match": true,
+    "all_referenced_review_evidence_hashes_match": true,
+    "whole_chapters_accepted": 0,
+    "whole_book_scientifically_accepted": false,
+    "Q30_04_05_not_promoted": true,
+    "new_acceptance_by_this_editorial_reviewer": 0,
+    "scope": "既存の個別審査の対象本文・独立票との接続確認。管理の変更や本文の存在を理由に新たな受入を行わない。"
+  },
+  "cross_chapter_findings": [
+    {
+      "topic": "ベロンとブラウン（CH22/CH25/年表）",
+      "finding": "1553/1554 II.25の胃内容物、1553と1555 II.34の版差、ブラウンの観察なし/引用経路未確定を区別。出版年を実観察年や追記初出年へ置換していない。"
+    },
+    {
+      "topic": "飼育・繁殖・寿命（CH15/CH16/CH19/CH20/CH27）",
+      "finding": "F.labordiの野外季節、40個体の囲い、再発見後飼育の雌を区別。Hoby2010とHaxhiu2014を独立112個体としない。前倒し終了を寿命へ置換しない。"
+    },
+    {
+      "topic": "スリランカ（CH12/CH13/CH18）",
+      "finding": "捕獲後の雌1個体の10日観察、生体計測4列、文献を含む16地点を同じ母数にしない。行動例を地域全体へ拡大しない。"
+    },
+    {
+      "topic": "種の名前と標本（CH02/CH20）",
+      "finding": "Nadzikambiaの46/43、七標本の再利用と長さの違いは留保を保つ。原記載の産地表示と後年の範囲、巻年と刊年、受領年と採集年を分ける。"
+    },
+    {
+      "topic": "化石と人工物（CH03/CH10/CH30/年表）",
+      "finding": "層の年代と骨の直接測年、モデル入力と出力、拘束と自由曲げ、室内日光と水中レーザー、人工実証と誇張/独自設定を分ける。確認していない2025本文等を既読にしていない。"
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "INT-HH-R01",
+      "severity": "low",
+      "required": false,
+      "target": "CH20の30種表の導入とT0120行",
+      "finding": "一般読者に対して、表のB09選定表/B08という内部の記録記号の意味がこの場所では説明されていない。原選定理由が引用として保存されている点は妥当。",
+      "requested_change": "原記録の理由を改変せず、短い注でB09が当初の選定記録、B08が繁殖・寿命の調査記録を指すと補うか、導入側の記号だけ平易に説明する。",
+      "scientific_content_change_requested": false,
+      "acceptance_blocker": false
+    }
+  ],
+  "required_corrections": 0,
+  "advisory_findings": 1,
+  "new_major_findings": 0,
+  "recommendation": "統合の取り込み・計数・参照は確認範囲で採用可。軽微な読者向け記号説明は任意の採否を記録する。全章・全書の科学的受入は引き上げない。最終改訂では本文不変と変更箇所だけを再確認する。",
+  "limitations": [
+    "全985段落をこのレビューで新たに一語ずつ再読した確認ではない。全文の文字列と参照は全件照合し、意味の再読は明示した範囲。",
+    "466資料の全文・117語の同義語・241種の全分類史・113図表の権利を再検証した確認ではない。",
+    "参考文献の外部URL1602出現箇所を全て開き直したわけではない。",
+    "固定稿に残る当時のレビュー待ち表示は、元の担当の後続review-completionと独立票で経過を確認する。"
+  ],
+  "report_path": "research/batches/B19/followups/2026-11-23-integrated-book/reviews/independent-editorial-review.md",
+  "report_sha256": "6a8a55b0cfc6c2e4d83240c14a9df91dd2d713a2c289d5b3205bc91a3e964fa2"
+}
