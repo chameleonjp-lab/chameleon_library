@@ -1,7 +1,152 @@
 {
   "schema_version": 1,
   "date_jst": "2026-11-24",
-  "status": "初稿の固定後に別担当が確認する。",
+  "author": "/root",
+  "scope": "本書に採用した7章の10改訂段落、資料と主張の接続、残る判定、閲覧用の参照。",
+  "initial": {
+    "local_commit": "baeaacd930dcd150a483bd4356556a0c076769f2",
+    "remote_commit": "f3acb66de8d6bb17c9cff562d9dc1cbabe261b75",
+    "reviewer": "/root/review",
+    "findings": [
+      {
+        "id": "R47-B10-01",
+        "evidence": "Zootaxa 4576(1)の出版社書誌と2019年目録p.5の転記。",
+        "finding": "題名と著者Watsonの名の表記が一致しない。",
+        "decision": "採用。S-B10-050を出版社書誌と照合し、正式題とGillian Watsonに修正。",
+        "paragraphs": [
+          "P47-CH20-P001"
+        ]
+      },
+      {
+        "id": "R47-B10-02",
+        "evidence": "Plaziの該当段落の配置、公開元CSVの18045行と別配布の提供者項目。",
+        "finding": "転記中の基準標本への参照に付いた欄と、博物館が公開したCSVの役割欄を混同しうる。",
+        "decision": "採用。転記の役割タグと博物館側の二欄を説明し、差の原因は保留。旧配布番号の404も記録。",
+        "paragraphs": [
+          "P47-CH20-P001"
+        ]
+      },
+      {
+        "id": "R47-B10-03",
+        "evidence": "Bayworldの一覧冒頭と種別記載。",
+        "finding": "現在の博物館ページには公開日がなく、2019年目録を編集したもの。",
+        "decision": "採用。目録と現行ページの取得範囲を別々に記録し、年月は2019年目録の書誌に付ける。",
+        "paragraphs": [
+          "P47-CH20-P001"
+        ]
+      },
+      {
+        "id": "R47-B10-04",
+        "evidence": "閲覧用第20章の脚注。",
+        "finding": "新しい章ファイルに未参照の旧段落の脚注が残る。",
+        "decision": "採用。旧脚注を今回の閲覧用章から除き、PR #47の固定ファイルに保持。",
+        "paragraphs": [
+          "P47-CH20-P001"
+        ]
+      }
+    ]
+  },
+  "expanded_initial": {
+    "local_commit": "b28feaf381068b6c4e0dce814db36e14b5c74fe0",
+    "remote_commit": "bc21c593d37ee4a79a0b7b1afb570045d355fa3c",
+    "reviewers": [
+      "/root/review",
+      "/root/fossils"
+    ],
+    "findings": [
+      {
+        "id": "R47-B02-01",
+        "evidence": "2017年図1・方法、捕獲表全1,465行、学位論文第2章p.25と第3章p.32。",
+        "finding": "成体と全齢の比較、図と方法にある日付範囲、学位論文の数値差の照合箇所を具体化する。",
+        "decision": "採用。集計境界と行番号、学位論文の頁を追記。成体平均の採否は保留。",
+        "paragraphs": [
+          "P47-CH06-P001"
+        ]
+      },
+      {
+        "id": "R47-B05-01",
+        "evidence": "2004年原論文pp.764、766–767、電子付録Aの2頁と表1。",
+        "finding": "力の推定対象を高速エックス線の1個体に限定する。付録の記号表と試行測定を区別し、別の問いである体格・温度の比較へ接続しない。",
+        "decision": "採用。第10章の二つの段落を書き直し、付録の取得状態と参照頁を更新。",
+        "paragraphs": [
+          "P47-CH10-P001",
+          "P47-CH10-P002"
+        ]
+      },
+      {
+        "id": "R47-B07-01",
+        "evidence": "2019年論文p.234図1・表1、p.237表4A、学位論文p.60表3・p.72表6A。",
+        "finding": "図には6月がなく、847と883は明示された合計値ではなく月別欄の加算。6月の係数と切片を区別。",
+        "decision": "採用。実測の割合という断定を避け、表の加算と分母の保留を明示。",
+        "paragraphs": [
+          "P47-CH13-P001"
+        ]
+      },
+      {
+        "id": "R47-B10-05",
+        "evidence": "博物館直接配布CSV、2026年原記載の表1・5・6、GenBankの4レコード。",
+        "finding": "博物館の記録番号と著者提出の野外番号は異なる欄。3273・3274とも性の相互確認が必要。",
+        "decision": "採用。番号体系と記録の限界を分け、元台帳と測定票の保留を継続。",
+        "paragraphs": [
+          "P47-CH20-P002",
+          "P47-CH20-P003"
+        ]
+      },
+      {
+        "id": "R47-B11-01",
+        "evidence": "同じ1555年パリ本の扉・章末・刊記・次葉。",
+        "finding": "同じ一冊に印刷された1555年の刊記と1553年の印刷完了日の表記を区別。",
+        "decision": "採用。1553年3月12日の記載位置と、アントウェルペン刊との刊行地・刊行者の差を明記。",
+        "paragraphs": [
+          "P47-CH22-P001"
+        ]
+      },
+      {
+        "id": "R47-STRUCT-01",
+        "evidence": "新しい閲覧用第13章の章一覧への相対リンク。",
+        "finding": "同じ位置には章一覧ファイルがない。",
+        "decision": "採用。現行の章一覧を指すよう更新。",
+        "paragraphs": [
+          "P47-CH13-P001"
+        ]
+      }
+    ]
+  },
+  "revised": {
+    "local_commit": "29ade1b907ee40d4e9b66f3e234ba2f43234343b",
+    "tree": "69f3d506a67605c779525eff1af526e1e828bbb1",
+    "reviewers": [
+      "/root/review",
+      "/root/fossils"
+    ],
+    "result": "原資料を再確認し、採用段落10件と字数、本文・段落対応表・置換理由、閲覧用7章の脚注326件と参照先を照合した。Q20-01とQ28-02の既存判断、章全体未受入を確認。限定した本文を採用可。",
+    "independent_fetch_limit": "学位論文と2004年電子付録は研究担当が取得したPDFの同一ファイルを別担当が読んで照合。一部のアーカイブ再取得は503だった。",
+    "additional_finding": {
+      "id": "R47-B14-01",
+      "evidence": "1658年第4版p.193、1669年第5版の画像n191、1672年第6版のp.173。",
+      "finding": "後の第6版には飲水頻度を示す語があり、先の版と一字一句は同じではない。",
+      "decision": "採用。第25章の表現を『同趣旨の記述』へ修正。",
+      "paragraphs": [
+        "P47-CH25-P001"
+      ]
+    },
+    "remote_commit": "e6d655689f975e87b672d18778ad3b97339d9cbe"
+  },
   "individual_acceptance_added": 0,
-  "cycles": []
+  "accepted_question_ids": [
+    "Q20-01",
+    "Q28-02"
+  ],
+  "whole_chapters_accepted": 0,
+  "final_recheck": {
+    "reviewer": "/root/review",
+    "local_commit": "565347bad7bce5771786c3b0507f8634262a045c",
+    "tree": "5a55de552cc74655f6bebc9782129f768e7abc7c",
+    "scope": "第25章の表現修正以外に本文の差分はない。全10段落と閲覧用7章の脚注・参照も再確認。",
+    "judgment": "原資料を示した範囲で採用。段落単位の本文・主張・根拠が対応する。",
+    "scientifically_accepted_questions": 2,
+    "whole_chapters_accepted": 0,
+    "manuscript_characters": 209492,
+    "manuscript_paragraphs": 994
+  }
 }

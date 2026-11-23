@@ -1,6 +1,6 @@
 # 現行本文を章ごとに読む
 
-全30章、209,490字・994段落です。情報の締切は2026年11月20日です。章全体の受入は0章です。
+全30章、209,492字・994段落です。情報の締切は2026年11月20日です。章全体の受入は0章です。
 
 最新の本文を章ごとに読めます。閲覧用の複製は本文字数に加えません。
 
@@ -30,7 +30,7 @@
 | CH22 | [中世・近世の図像、象徴、解剖](../../research/batches/B19/followups/2026-11-24-post47-primary-sources-book/chapters/CH22.md) | 5,144 | 24 |
 | CH23 | [地域ごとの物語、信仰、暮らし](../../research/batches/B19/followups/2026-11-23-scientific-continuation-book/chapters/CH23.md) | 5,351 | 28 |
 | CH24 | [日本への受容と現代の表現](../../research/batches/B19/followups/2026-11-23-integrated-book/chapters/CH24.md) | 5,342 | 29 |
-| CH25 | [カメレオン研究と、知識の訂正](../../research/batches/B19/followups/2026-11-24-post47-primary-sources-book/chapters/CH25.md) | 6,082 | 28 |
+| CH25 | [カメレオン研究と、知識の訂正](../../research/batches/B19/followups/2026-11-24-post47-primary-sources-book/chapters/CH25.md) | 6,084 | 28 |
 | CH26 | [観察する、記録する、研究する](../../research/batches/B19/followups/2026-11-23-integrated-book/chapters/CH26.md) | 6,358 | 28 |
 | CH27 | [飼育の歴史と、動物の福祉](../../research/batches/B19/followups/2026-11-23-integrated-book/chapters/CH27.md) | 5,325 | 28 |
 | CH28 | [取引と制度を、記録から読む](../../research/batches/B19/followups/2026-11-23-scientific-continuation-book/chapters/CH28.md) | 6,146 | 31 |
