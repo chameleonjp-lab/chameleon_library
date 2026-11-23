@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "edition_cutoff": "2026-11-20",
+  "sources": [
+    {
+      "source_id": "S-B18-004",
+      "date_checked": "2026-11-23",
+      "urls": [
+        "https://pubs.acs.org/doi/10.1021/acsnano.9b04231",
+        "https://static1.squarespace.com/static/58c74c093e00be837cd7f69c/t/5daa2adda6cdd33e2a8de085/1571433189984/acsnano.9b04231.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6941885/"
+      ],
+      "version": "2019 publisher-typeset9-pagePDF distributed by author laboratory; PMC author manuscript consulted separately",
+      "sha256": "0b50bf865a65026b55621558495fe5de38eb6a4994edb2de72aa0888c02a1806",
+      "bytes": 7226439,
+      "actual_access": "Full PDF acquired, specified text and figures read; not a new full-article-read declaration.",
+      "locations_read": [
+        "pp.9920–9921 Fig.2/3 captions",
+        "p.9923 Fig.5 caption and heating/cooling timing",
+        "p.9925 Characterization and Associated Content Movie S1–S5"
+      ],
+      "image_checked_pages": [
+        {
+          "pdf_page": 3,
+          "printed_page": 9920
+        },
+        {
+          "pdf_page": 4,
+          "printed_page": 9921
+        },
+        {
+          "pdf_page": 6,
+          "printed_page": 9923
+        },
+        {
+          "pdf_page": 8,
+          "printed_page": 9925
+        }
+      ],
+      "version_difference": "Publisher-typeset Fig.5e caption includes three independent tests. The consulted PMC author manuscript Fig.5 caption omits that sentence; use the typeset version for this point.",
+      "full_article_read": false,
+      "raw_bytes_redistributed": false,
+      "unread_or_unverified": "raw measurements, independent manufacturing identifiers, exact relation of three tests to two shown samples, formal correction and true laser wavelength."
+    },
+    {
+      "source_id": "S-B18-005",
+      "date_checked": "2026-11-23",
+      "urls": [
+        "https://ndownloader.figshare.com/files/17590412",
+        "https://ndownloader.figshare.com/files/17590415",
+        "https://ndownloader.figshare.com/files/17590418",
+        "https://ndownloader.figshare.com/files/17590421",
+        "https://ndownloader.figshare.com/files/17590424"
+      ],
+      "version": "ACS Figshare MovieS1–S5 published2019-09-11, individual DOIs s002–s006",
+      "actual_access": "Five full files acquired and decoded; S1–S4 all70frames visually inspected as thumbnails; S5 19selectedframes visually inspected. Detailed checks in file-retrieval.json.",
+      "full_article_read": false,
+      "full_media_viewed": false,
+      "raw_bytes_redistributed": false,
+      "unread_or_unverified": "S5 continuous/full-frame visual review; raw timestamps and acquisition settings; no quantitative color/temperature/response-speed reanalysis."
+    }
+  ]
+}

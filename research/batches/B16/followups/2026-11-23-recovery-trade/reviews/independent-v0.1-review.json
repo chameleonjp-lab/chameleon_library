@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "review_id": "B16-RT-INDEPENDENT-V01",
+  "reviewer": "/root/q20_species",
+  "author": "/root/q28_history",
+  "reviewed_at_utc": "2026-11-23T02:39:03.400668+00:00",
+  "edition_cutoff": "2026-11-20",
+  "base_commit": "6aade5d0987934edfe4344007652cf85cf3bed31",
+  "target": {
+    "manifest_path": "research/batches/B16/followups/2026-11-23-recovery-trade/drafts/v0.1-initial/manifest.json",
+    "manifest_sha256": "7622358bc4a4afebee907f7593b23e4e8d5ce6d965f7b9f7ae3f1ba5b5cd55fd",
+    "version": "v0.1-initial",
+    "files_verified": 6
+  },
+  "judgment": "revise_locator_metadata_then_recheck",
+  "scientific_content_supported_within_stated_scope": true,
+  "independent_review_completed": true,
+  "independent_recheck_completed": false,
+  "scientific_acceptance_completed": false,
+  "whole_chapter_accepted": false,
+  "human_peer_review": false,
+  "scope": "固定された2段落、対応する2主張、原資料の指定版と所在、旧本文の置換対応を確認。Q28-02全8段落やCH28全体の再審査ではない。",
+  "file_checks": [
+    {
+      "path": "README.md",
+      "sha256": "916255fc13fc913ffe7dfa33e6b438ba4fb5089f3f5d62d581058b6d621dc0c1",
+      "matches_manifest": true
+    },
+    {
+      "path": "records.json",
+      "sha256": "4d213f07c066a48f7e344b0165d4169919f3e3d9f928826d27ddd46c77422167",
+      "matches_manifest": true
+    },
+    {
+      "path": "source-access.json",
+      "sha256": "638c5cc7a840bb205d09569e34f7ed19d7cebf0d33dd3ef09d59c3d95cd1b614",
+      "matches_manifest": true
+    },
+    {
+      "path": "paragraph-map.json",
+      "sha256": "144e5ab6792b7c8cd4081c0f29bbf12d8d72566dd8d79ab175d3c4c445675566",
+      "matches_manifest": true
+    },
+    {
+      "path": "chapters/CH28.md",
+      "sha256": "ed9391ac3b18a040f32610eef21fc2af572fa20e32f4923a5ff0d61853e0661e",
+      "matches_manifest": true
+    },
+    {
+      "path": "validation.json",
+      "sha256": "a385db7ca8b9256146e764f5e6e412b5374b38848ed63445905bcb14e1b0897b",
+      "matches_manifest": true
+    }
+  ],
+  "paragraph_checks": [
+    {
+      "paragraph_id": "RT-CH28-P021",
+      "text_sha256": "d936ee821e62ec13862b4bb45f3c8aaaef6543ad900baaab0742f32ba5b476c7",
+      "text_hash_verified": true,
+      "manuscript_text_match": true,
+      "body_characters_excluding_whitespace": 166,
+      "old_paragraph_id": "R2-CH28-P021",
+      "old_text_sha256": "4cb30873be0a3175b2e0513e6dd35ee15d9ab457a973a2ef962b13d9ea8f3388",
+      "old_text_and_hash_verified": true,
+      "substantive_finding": "原資料と一致。本文修正は不要。"
+    },
+    {
+      "paragraph_id": "RT-CH28-P022",
+      "text_sha256": "0f8ad99fe298260d2b3d79606b1002123e6fc52a560d7143153f74879405d55f",
+      "text_hash_verified": true,
+      "manuscript_text_match": true,
+      "body_characters_excluding_whitespace": 413,
+      "old_paragraph_id": "HH-CH28-P022",
+      "old_text_sha256": "1999de70fc62b2d3d28c5e4d0a7bfb14f41df441960e3b4541eaaaaa28ea2563",
+      "old_text_and_hash_verified": true,
+      "substantive_finding": "原資料と一致。本文修正は不要。"
+    }
+  ],
+  "old_paragraph_sources": [
+    {
+      "paragraph_id": "R2-CH28-P021",
+      "map_path": "research/batches/B19/followups/2026-11-22-recovery-culture-policy/paragraph-map.json",
+      "read_root": "/workspace/scratch/ff30c1aff7b2/chameleon_library"
+    },
+    {
+      "paragraph_id": "HH-CH28-P022",
+      "map_path": "research/batches/B19/followups/2026-11-23-history-human/paragraph-map.json",
+      "read_root": "/workspace/scratch/ff30c1aff7b2/chameleon_library"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S-B16-001",
+      "url": "https://trade.cites.org/cites_trade_guidelines/en-CITES_Trade_Database_Guide.pdf",
+      "edition": "Version 9, September 2022",
+      "read_scope": "Annex3 印刷p.19（PDF24頁・0始まりindex23）の由来コード欄 W/R/C/F。",
+      "access": "公式URLをWebで再取得し、取得済み原PDFのSHAを別担当として照合、当該原画像を目視した。",
+      "web_refs": [
+        "turn937665451search0",
+        "turn514643887view1",
+        "turn894815258view1"
+      ],
+      "local_cache": "/workspace/scratch/4d11c6628e18/q28_source_cache/cites_guide_v9.pdf",
+      "sha256": "b3127e84a5126bc6314ff9ac36c3b836474cc533d7f368f2a8cb986266244d89",
+      "raw_bytes": 1780091,
+      "image_checked": "/workspace/scratch/4d11c6628e18/q28_source_cache/guide_page_24.png",
+      "whole_work_read": false,
+      "primary_image_checked": true,
+      "limitations": "手引き全29頁の全面精読ではない。全取引数量・個別許可の監査はしていない。"
+    },
+    {
+      "source_id": "S-B16-008",
+      "url": "https://cites.org/sites/default/files/documents/COP/19/resolution/E-Res-10-16-R19.pdf",
+      "edition": "Resolution Conf.10.16 (Rev.CoP19)",
+      "read_scope": "2頁相当の公式URL索引全文58行、重点は¶1、¶2b(i)–(ii)。",
+      "access": "直openは403。公式URLの検索結果を開くことで全文を取得し、別担当として読んだ。",
+      "web_refs": [
+        "turn514643887view0",
+        "turn492397412search7",
+        "turn894815258view0"
+      ],
+      "whole_work_text_read": true,
+      "primary_image_checked": false,
+      "raw_sha256": null,
+      "limitations": "原PDF画像とバイナリは未取得。法令の現行版一般や個別取引の適法性を証明する資料とはしていない。"
+    }
+  ],
+  "content_assessment": {
+    "C-B16-039": "WとRを区別し、Rの対象を卵/幼体と、野外に残った場合の成熟までの非常に低い生存可能性に限定している。対象・反実仮想の条件は原文と一致。",
+    "C-B16-040": "有性生殖の交配/配偶子移送、無性生殖の発生開始時、管理環境での生産、繁殖群と取引個体の世代の区別が原文と一致。FをF1のみへ縮めていない。主要条件の要約で全条件ではないとの留保もある。",
+    "omitted_conditions_assessment": "輸出国当局の判断、科学当局の助言、例外補充の詳細などはすべて列挙していないが、主要条件の説明と明記され、個別施設の全条件充足へ一般化していない。今回の欄定義の範囲では本文の阻害事項としない。",
+    "edition_scope": "2022年手引き・明示したCoP19改訂本文の説明。新しい動的数量や版の現行性を追加していない。",
+    "acceptance_scope": "2段落の根拠確認が支持するのは既存Q28-02の欄定義の精度改善。Q28-01/04、数量系列、合法性、CH28全体の受入は増やさない。"
+  },
+  "findings": [
+    {
+      "id": "B16-RT-R01",
+      "severity": "medium",
+      "category": "source_locator",
+      "blocks_scientific_content": false,
+      "blocks_package_acceptance_until_corrected": true,
+      "target_files": [
+        "paragraph-map.json",
+        "source-access.json",
+        "records.json"
+      ],
+      "problem": "Annex3のリストへTable A3.1/A3.2という原資料にない表番号を付けている。原画像は無番号の目的・由来コード一覧で、PDF全文テキストにもTable A3.という文字列は0件。印刷p.19は正しい。",
+      "affected_occurrences": 7,
+      "requested_change": "7箇所をAnnex3 印刷p.19（PDF24頁）由来コード欄 W/R・C/F、または目的/由来コード一覧など原資料に実在する所在へ直す。本文は変更せず、v0.1を保持し採否理由とv0.2を固定する。",
+      "evidence": [
+        "turn894815258view1",
+        "guide_page_24.png"
+      ],
+      "author_notified": true,
+      "author_response": "採用する旨を確認。修正版は本レビュー作成時点では未固定。"
+    }
+  ],
+  "id_checks": {
+    "new_claim_ids": [
+      "C-B16-039",
+      "C-B16-040"
+    ],
+    "new_search_ids": [
+      "L-B16-027",
+      "L-B16-028"
+    ],
+    "existing_id_collisions_in_base_b16": [],
+    "new_source_ids": [],
+    "new_unresolved_ids": []
+  },
+  "remaining_limits": [
+    "本確認は人間の学術査読ではない。",
+    "決議原PDF画像は未取得。指定公式URLの全文テキストを確認した範囲で判断した。",
+    "全8段落、全取引データ、日本国内制度、個別施設・個体は今回再審査していない。"
+  ],
+  "recheck_request": "v0.2では7箇所の実在する所在への修正、本文2段落がv0.1と不変であること、旧段落との置換対応、全manifestの一致を別担当が再確認する。"
+}

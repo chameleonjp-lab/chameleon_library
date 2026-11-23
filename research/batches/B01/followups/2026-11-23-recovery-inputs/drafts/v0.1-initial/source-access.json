@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0",
+  "version": "v0.1-initial",
+  "base_commit": "6aade5d0987934edfe4344007652cf85cf3bed31",
+  "edition_cutoff": "2026-11-20",
+  "checked_at_utc": "2026-11-23T02:32:56.682734+00:00",
+  "scope": "今回新規に取得したデータ本体の範囲。2013論文本体や補足PDFの全面読了とは別。",
+  "sources": [
+    {
+      "source_ids": [
+        "S-B01-002"
+      ],
+      "title": "Data from: Large-scale phylogeny of chameleons suggests African origins and Eocene diversification",
+      "authors": [
+        "Krystal A. Tolley",
+        "Ted M. Townsend",
+        "Miguel Vences"
+      ],
+      "primary_urls": [
+        "https://datadryad.org/dataset/doi:10.5061/dryad.11350",
+        "https://zenodo.org/records/5008464"
+      ],
+      "doi": "10.5061/dryad.11350",
+      "publication_date": "2013-04-11",
+      "version": "v1 (Zenodo5008464)",
+      "checked_at_utc": "2026-11-23T02:32:56.682734+00:00",
+      "checked_date_jst": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "actual_access": "全12公開ファイル本体と当日の公式APIメタデータを取得。12件すべて公開MD5・bytes一致。全ファイルを文字列として復号し、各形式、全MrBayes設定ブロックと入力XMLの標識を調べた。",
+      "locations_read": [
+        "12 file headers and block structure",
+        "both NEXUS alignments: DIMENSIONS and complete MRBAYES command blocks",
+        "named BEASTinput tree: taxa and trees block structure",
+        "official Usage notes for classifications"
+      ],
+      "image_checked_pages": [],
+      "target_taxa_or_material": "公開配列と計算後の樹。カメレオンと外群を含む。",
+      "individuals_trials_denominators_units": "12配布ファイル。配列は203分類単位×5054文字、54分類単位×14567文字と宣言。生物個体数や独立研究数への換算なし。",
+      "conditions_and_method": "公式公開Downloadリンクから取得。API /content取得失敗を正規Downloadリンクで回避したというだけで、認証・有料・保護機構を迂回していない。",
+      "unread_or_unverified": "年代入力XML・log、較正の18節点/8項目の対応、全塩基と枝の生物学的妥当性、年代計算の再実行、補足PDF原画像。",
+      "full_article_read": false,
+      "full_dataset_retrieved": true,
+      "data_reanalysis_completed": false,
+      "files": [
+        {
+          "file": "allcham_expOut20120319NoInt3sum.trees",
+          "url": "https://zenodo.org/records/5008464/files/allcham_expOut20120319NoInt3sum.trees?download=1",
+          "bytes": 224334,
+          "sha256": "be5222c0fbdcd872d22d4de139d50258e952271b12a48c87a8fb7f67065ee090",
+          "md5": "c137cee3e0a0585d6306d9bb6193277a",
+          "published_md5_match": true,
+          "published_bytes_match": true,
+          "redistributed": false
+        },
+        {
+          "file": "allchamExpOut20120319NoIntMadMono123SUM.trees",
+          "url": "https://zenodo.org/records/5008464/files/allchamExpOut20120319NoIntMadMono123SUM.trees?download=1",
+          "bytes": 224816,
+          "sha256": "7f34e16f1c61ceddbf0a4406a4c89d3b1dc148f6c5d2eb7209e36adec0079acb",
+          "md5": "1d061c8b73ae24495273730e51ea55a2",
+          "published_md5_match": true,
+          "published_bytes_match": true,
+          "redistributed": false
+        },
+        {
+          "file": "allcham_expOut2NoInt_MadMonoConstraint_bygene_a_boot.trees",
+          "url": "https://zenodo.org/records/5008464/files/allcham_expOut2NoInt_MadMonoConstraint_bygene_a_boot.trees?download=1",
+          "bytes": 16752,
+          "sha256": "534e435bb8e8e2e487a5a6596a72d7839c81bfe6a601ece7d20c16d00c226c12",
+          "md5": "c539b157d0b7eb6a1066a488f5f03436",
+          "published_md5_match": true,
+          "published_bytes_match": true,
+          "redistributed": false
+        },
+        {
+          "file": "ChamsRed_13genesIncD_20110229MLboot.trees",
+          "url": "https://zenodo.org/records/5008464/files/ChamsRed_13genesIncD_20110229MLboot.trees?download=1",
+          "bytes": 4099,
+          "sha256": "beaa4b70a3180bb92e4381c59f5c9dd70fe6548db7ec34af9d49d96f797c8eeb",
+          "md5": "2dbf81b8fbd4f986ccfd43f7b6cc9b41",
+          "published_md5_match": true,
+          "published_bytes_match": true,
+          "redistributed": false
+        },
+        {
+          "file": "allcham_expOut20120319.nex",
+          "url": "https://zenodo.org/records/5008464/files/allcham_expOut20120319.nex?download=1",
+          "bytes": 1112814,
+          "sha256": "cb1a800882ae8976f7afb107f14f184baf274769b362e8c48bead5b7edad853d",
+          "md5": "6d74929b0df0f7e3b8f02884f2ceaf6a",
+          "published_md5_match": true,
+          "published_bytes_match": true,
+          "redistributed": false
+        },
+        {
+          "file": "0allcham_expOut20120319NoIntSum.trees",
+          "url": "https://zenodo.org/records/5008464/files/0allcham_expOut20120319NoIntSum.trees?download=1",
+          "bytes": 228284,
+          "sha256": "dd1ea58978094ca25bafe3582687ad97a01518276941225bab6117a123e0ecfa",
+          "md5": "6f3f102c52d30db3ff3f02bb50f48de7",
+          "published_md5_match": true,
+          "published_bytes_match": true,
+          "redistributed": false
+        },
+        {
+          "file": "allcham_expOut20120319NoIntMadMonoB.con",
+          "url": "https://zenodo.org/records/5008464/files/allcham_expOut20120319NoIntMadMonoB.con?download=1",
+          "bytes": 22146,
+          "sha256": "2b43a6ad973054ec7ce6a8ca66350f2513c475cb1042eedd96942f0d8ac7c6e4",
+          "md5": "833bbd8a0a837cbef7f59f2ce3f55518",
+          "published_md5_match": true,
+          "published_bytes_match": true,
+          "redistributed": false
+        },
+        {
+          "file": "ChamsReduced_13geneBEASTinputNoInt5sum.trees",
+          "url": "https://zenodo.org/records/5008464/files/ChamsReduced_13geneBEASTinputNoInt5sum.trees?download=1",
+          "bytes": 59361,
+          "sha256": "efc5945b233261533ae70f67ad20a4093741f0432a4a8c8c0ecbdcf2fa2a8c88",
+          "md5": "7c691f3a86e4e0125019a3d55eae718d",
+          "published_md5_match": true,
+          "published_bytes_match": true,
+          "redistributed": false
+        },
+        {
+          "file": "ChamsReduced_13genesMB_20110229MBcon.trees",
+          "url": "https://zenodo.org/records/5008464/files/ChamsReduced_13genesMB_20110229MBcon.trees?download=1",
+          "bytes": 5474,
+          "sha256": "d4aeb42f3a87ac55d9b16cbadebc7bc1848575111330638ebf7f495d42a0ff54",
+          "md5": "2aa97f776eec82747f03698e3b0121ec",
+          "published_md5_match": true,
+          "published_bytes_match": true,
+          "redistributed": false
+        },
+        {
+          "file": "allcham_expOut20120319con.trees",
+          "url": "https://zenodo.org/records/5008464/files/allcham_expOut20120319con.trees?download=1",
+          "bytes": 22116,
+          "sha256": "b1621d520d5d89e61795c54b4411c567cbb231b05bc8dbee4924955a3cb629ca",
+          "md5": "d21d7851b4c33f0494310ff0b8707331",
+          "published_md5_match": true,
+          "published_bytes_match": true,
+          "redistributed": false
+        },
+        {
+          "file": "ChamsReduced_13genesMBbygene_20110229.nex",
+          "url": "https://zenodo.org/records/5008464/files/ChamsReduced_13genesMBbygene_20110229.nex?download=1",
+          "bytes": 825626,
+          "sha256": "fdfa1c0d4bb35a0937c9efeac81a86682dd341306ff7f5af53b5565bc23d42fe",
+          "md5": "00eb39e9240711535414b67a6c1721e2",
+          "published_md5_match": true,
+          "published_bytes_match": true,
+          "redistributed": false
+        },
+        {
+          "file": "allcham_expOut2NoInt_MLbygene_a_boot.trees",
+          "url": "https://zenodo.org/records/5008464/files/allcham_expOut2NoInt_MLbygene_a_boot.trees?download=1",
+          "bytes": 16756,
+          "sha256": "585d44f1f4623c3dbc3a6e45df5fad6ba3b60a352fa07427bb109d64d6bcf64e",
+          "md5": "b0e02e67fa969cbfaba64f144d941409",
+          "published_md5_match": true,
+          "published_bytes_match": true,
+          "redistributed": false
+        }
+      ],
+      "failure_note": "Dryad downloads/file_stream/84138は403。Zenodo公式配布ページのDownloadリンクは全12件HTTP200。",
+      "qcu": {
+        "question_ids": [
+          "Q03-04"
+        ],
+        "claim_ids": [
+          "C-B01-162"
+        ],
+        "unresolved_ids": [
+          "U-B01-001"
+        ]
+      },
+      "independent_confirmation": "未実施。v0.1-initialを別担当へ提出する。"
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "schema_version": "1.0",
+  "review_id": "Q20-RECOVERY-20261123",
+  "reviewer": "/root/q20_species",
+  "original_author": "/root/species_selection",
+  "kind": "別担当AIによる独立再確認。人間の学術査読ではない。",
+  "reviewed_at_utc": "2026-11-23T02:33:02.047037+00:00",
+  "input_revision": "6aade5d0987934edfe4344007652cf85cf3bed31",
+  "immutable_read_root": "/workspace/scratch/ff30c1aff7b2/chameleon_library",
+  "edition_cutoff": "2026-11-20",
+  "fixed_taxonomy": {
+    "species": 241,
+    "genera": 12,
+    "changed": false
+  },
+  "verdict": "maintain_limited_acceptance",
+  "question_id": "Q20-01",
+  "acceptance_scope": "本版の30種を、全12属・地域・生活場所・繁殖・体サイズ・情報量の六軸から選ぶ編集上の理由。初期企画と最初の30種表の来歴、当時未確認の点、現在の比較例を明示した範囲で受け入れる。",
+  "not_accepted": [
+    "全241種に対する統計的代表性や科学的な最適選抜",
+    "全30種の原記載・自然史・保全・取引確認の完成",
+    "CH20の他4問と章全体"
+  ],
+  "whole_chapter_accepted": false,
+  "answer_status_change_requested": false,
+  "scientific_acceptance_delta": 0,
+  "blocking_findings": [],
+  "findings": [
+    {
+      "id": "Q20-AUD-F01",
+      "severity": "minor",
+      "location": "research/batches/B10/followups/2026-11-23-selection-originals/source-access.json / S-B10-021 / not_obtained_or_not_read",
+      "problem": "全42頁と記すが同一SHAの原PDFは40頁、印刷207–246。",
+      "requested_action": "旧固定稿は不変とし、新規追補で40頁へ訂正する。",
+      "blocks_Q20_01": false,
+      "body_change_required": false
+    },
+    {
+      "id": "Q20-AUD-F02",
+      "severity": "information",
+      "location": "source-access.json / S-B10-021 / supplement_metadata",
+      "problem": "前回未取得の補足DOCXを今回は取得。",
+      "requested_action": "前回の403履歴を保ち、新規取得記録を追加。測定不一致を閉じない。",
+      "blocks_Q20_01": false,
+      "body_change_required": false
+    },
+    {
+      "id": "Q20-AUD-F03",
+      "severity": "information",
+      "location": "paragraph-map.json / source-access.json / fixed v0.5 manifest",
+      "problem": "固定稿に再確認待ち表示が残る。最終審査・受入は後付けのquestion-decisionsとrecheckに存在する。",
+      "requested_action": "固定物を変更せず、現在判定の入口を最終決定にそろえる。今回の限定受入は両方の記録を読んで評価した。",
+      "blocks_Q20_01": false,
+      "body_change_required": false
+    }
+  ],
+  "integrity": {
+    "decision_evidence_files": [
+      {
+        "role": "initial",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/drafts/v0.1-initial/manifest.json",
+        "matches": true
+      },
+      {
+        "role": "review",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-review.json",
+        "matches": true
+      },
+      {
+        "role": "decisions",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/decisions.json",
+        "matches": true
+      },
+      {
+        "role": "revised",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/drafts/v0.5-mapping/manifest.json",
+        "matches": true
+      },
+      {
+        "role": "recheck",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/final-mapping-recheck.json",
+        "matches": true
+      },
+      {
+        "role": "table",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/table-block.md",
+        "matches": true
+      },
+      {
+        "role": "earlier_recheck",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/independent-recheck.json",
+        "matches": true
+      },
+      {
+        "role": "locator_recheck",
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/reviews/final-metadata-locator-recheck.json",
+        "matches": true
+      }
+    ],
+    "frozen_manifests": [
+      {
+        "version": "v0.1-initial",
+        "files": 15,
+        "manifest_sha256": "b37443f10b214d6bab888f723f7764f28724e4189569a4e142ff8b9316ff19c7",
+        "mismatches": []
+      },
+      {
+        "version": "v0.2-revised",
+        "files": 21,
+        "manifest_sha256": "d236e1766a246fe4143733dbc30858605fde1d8447939198cfa8aef4ea19c762",
+        "mismatches": []
+      },
+      {
+        "version": "v0.3-metadata",
+        "files": 28,
+        "manifest_sha256": "0542d939eda0c10945a6598660c135af8e6b79903a0e84e66da616d69252ad86",
+        "mismatches": []
+      },
+      {
+        "version": "v0.4-locators",
+        "files": 33,
+        "manifest_sha256": "60181608586fb0f0c1bf3655df2454ef27a2da6b302b5c186688a2bf4bc4dce1",
+        "mismatches": []
+      },
+      {
+        "version": "v0.5-mapping",
+        "files": 40,
+        "manifest_sha256": "874973ef67d44d71ef862156aef79ecc49ecb65cb5f5929868e35275eec7d451",
+        "mismatches": []
+      }
+    ],
+    "accepted_paragraphs": [
+      {
+        "paragraph_id": "SEL-CH20-P001",
+        "sha256_matches": true,
+        "decision_matches": true
+      },
+      {
+        "paragraph_id": "SEL-CH20-P002",
+        "sha256_matches": true,
+        "decision_matches": true
+      },
+      {
+        "paragraph_id": "SEL-CH20-P003",
+        "sha256_matches": true,
+        "decision_matches": true
+      },
+      {
+        "paragraph_id": "SEL-CH20-P004",
+        "sha256_matches": true,
+        "decision_matches": true
+      },
+      {
+        "paragraph_id": "SEL-CH20-P005",
+        "sha256_matches": true,
+        "decision_matches": true
+      },
+      {
+        "paragraph_id": "SEL-CH20-P006",
+        "sha256_matches": true,
+        "decision_matches": true
+      },
+      {
+        "paragraph_id": "SEL-CH20-P007",
+        "sha256_matches": true,
+        "decision_matches": true
+      },
+      {
+        "paragraph_id": "SEL-CH20-P008",
+        "sha256_matches": true,
+        "decision_matches": true
+      },
+      {
+        "paragraph_id": "SEL-CH20-P009",
+        "sha256_matches": true,
+        "decision_matches": true
+      }
+    ],
+    "initial_plan_hash_verified": true,
+    "initial_selection_hash_verified": true,
+    "table_all_30_rows_match_initial_id_name_reason": true,
+    "all_ids_names_match_fixed_index": true,
+    "genus_counts": {
+      "Archaius": 1,
+      "Bradypodion": 2,
+      "Brookesia": 3,
+      "Calumma": 3,
+      "Chamaeleo": 5,
+      "Furcifer": 5,
+      "Kinyongia": 2,
+      "Nadzikambia": 2,
+      "Palleon": 1,
+      "Rhampholeon": 2,
+      "Rieppeleon": 1,
+      "Trioceros": 3
+    },
+    "table_placement": "mapのSEL-CH20-P009直後、count_as_body=falseを確認。新規統合出力の再生成は本担当の範囲外。"
+  },
+  "claims_independently_rechecked": [
+    "C-B10-116",
+    "C-B10-117",
+    "C-B10-118",
+    "C-B10-119",
+    "C-B10-120",
+    "C-B10-121",
+    "C-B10-122",
+    "C-B10-123",
+    "C-B10-126",
+    "C-B10-127",
+    "C-B10-128"
+  ],
+  "primary_claim_checks": {
+    "P004": "B.micra昼夜とN.franklinae夜5–8mを原資料へ戻して確認。",
+    "P005": "両種の頭胴長、各個体数、実験回数を原PDF頁/表注で確認。種の最大値順位へ拡大しない。",
+    "P006": "胎生の母6/各1腹と、卵生の飼育雌1/2卵を該当原著本文へ戻して確認。"
+  },
+  "register_consistency": {
+    "question_register": "main限定的回答とproposal回答ありを区別する既存表示を確認。",
+    "chapter_register": "CH20のproposal部分稿・全章受入falseとQ20-01のみ限定受入は矛盾しない。",
+    "original_description_matrix": "部分読解7/30、原記載と関連改訂の全面完了0/30という既存区分を再集計。今回全7原記載を独立再読した意味ではない。"
+  },
+  "limitations": [
+    "全241種の分類と全30種の自然史・分布を再検証していない。",
+    "原記載表で7/30とするうち、本担当が原資料に戻った原記載はB.micra、B.nana、N.franklinae。Kuhl/Gray/Calummaの今回の再読は行っていない。",
+    "全論文の読了ではなく、資料ごとにsources.jsonの読解箇所に限定する。",
+    "正式訂正・個体別測定票・NHMUK2標本/PEM7標本の現物台帳は未取得。検索不発を不存在としない。",
+    "今回作成する追補候補は本レビューの独立確認対象ではなく、別担当再確認を必要とする。"
+  ],
+  "new_supplement_acquired": true,
+  "new_independent_studies_added": 0,
+  "new_individuals_added": 0,
+  "closed_unresolved_ids": [],
+  "source_details": "sources.json",
+  "nadzikambia_checks": "nadzikambia-checks.json"
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "author": "/root/recover_local",
+  "review_id": "RCI-R1",
+  "review_path": "reviews/independent-v0.1-review.json",
+  "review_sha256": "68f4eb8f68fe66c1f67d4f720e09121ab35391979155561970aeb8841e3df56d",
+  "source_version": "v0.1-initial",
+  "target_version": "v0.2-revised",
+  "decided_at_utc": "2026-11-23T02:39:46.094507+00:00",
+  "decisions": [
+    {
+      "finding_id": "RCI-R1-01",
+      "decision": "accepted",
+      "reason": "S-B01-002の12件取得は較正の18節点/8項目を新たに立証しない。",
+      "change": "本文と本文側のlimitsから具体値を外し、年代の基準と値の重みづけの設定が未確認と表現。既存U-B01-001の残課題は出所を明記して保持。"
+    },
+    {
+      "finding_id": "RCI-R1-02",
+      "decision": "accepted",
+      "reason": "APIの空欄とlanding表示v1は両立するが、取得元を区別する必要がある。",
+      "change": "record_version:nullを保持し、landing_version:v1とversion_originを追記。source-accessにも両方の出所を明記。"
+    },
+    {
+      "finding_id": "RCI-R1-03",
+      "decision": "accepted",
+      "reason": "既存資料への追加確認であり、別資料に同じ番号を割り当てる行為ではない。",
+      "change": "scopeを「既存S-B01-002を参照し、別資料へ番号を振り直さない」に修正。"
+    }
+  ],
+  "independent_recheck_completed": false,
+  "scientific_acceptance_completed": false
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "review_id": "B16-RT-INDEPENDENT-V02",
+  "reviewer": "/root/q20_species",
+  "author": "/root/q28_history",
+  "reviewed_at_utc": "2026-11-23T02:41:04.619923+00:00",
+  "target_version": "v0.2-revised",
+  "target_manifest_path": "research/batches/B16/followups/2026-11-23-recovery-trade/drafts/v0.2-revised/manifest.json",
+  "target_manifest_sha256": "81070716c9ee99280173f40054c5b18b892eb78e526230ee5888a92fa72a17cb",
+  "judgment": "one_locator_remaining_revise_and_recheck",
+  "finding_id": "B16-RT-R01",
+  "finding_status": "partially_resolved",
+  "scientific_content_supported": true,
+  "remaining_occurrence": {
+    "file": "records.json",
+    "field": "new_claims[0].claim",
+    "old_invalid_locator": "Annex3 Table A3.2"
+  },
+  "resolved_occurrences": 6,
+  "claimed_correction_count": 7,
+  "files_verified": 7,
+  "all_manifest_hashes_and_byte_counts_match": true,
+  "body_manuscript_unchanged": true,
+  "body_texts_and_hashes_unchanged": true,
+  "requested_change": "v0.2を保持し、残るC-B16-039.claim内の表番号を実在する節/頁/コード欄へ訂正してv0.3を固定する。7箇所訂正済みとの計数を実態と一致させる。",
+  "independent_recheck_completed": false,
+  "scientific_acceptance_completed": false,
+  "whole_chapter_accepted": false,
+  "human_peer_review": false,
+  "source_access_scope": "v0.1レビューで原資料を独立確認済み。今回は該当修正と本文不変を照合した。"
+}
