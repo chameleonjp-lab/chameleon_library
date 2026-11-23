@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "review_evidence": "docs/research/audits/2026-11-24/post47-primary-sources/review-cycles.json",
+  "paragraphs": [
+    {
+      "batch": "B05",
+      "chapter_id": "CH10",
+      "paragraph_id": "P47-CH10-P001",
+      "replaces_paragraph_id": "CH10-RECOVERY-P004",
+      "section": "動きを測り、仕組みを推定する",
+      "question_ids": [
+        "Q10-02",
+        "Q10-03"
+      ],
+      "claim_ids": [
+        "C-B05-076",
+        "C-B05-053"
+      ],
+      "source_ids": [
+        "S-B05-001"
+      ],
+      "text": "出力は、仕事をする速さを表す。この研究では、エックス線映像で追った位置の変化をならし、舌の軟らかい部分を一つの点として計算した。舌の速度を骨格が進む速度と、その上を組織が滑る速度に分けると、骨格を通る出力の山は、全体の山より約8ミリ秒早かった。全体の出力が最大になる付近では、軟らかい部分の寄与が90％を超えるという推定である。発射中の出力を時間に沿って足し合わせた仕事では、骨格を通る部分は約15％だった。図6と本文から、この二つの割合の違いをたどれる。比の計算について原論文が指す電子付録Aの表1は、ファイル本体をまだ確認できていない。",
+      "text_sha256": "d8677d088c3b1afa19e35d942c233f4613d556c6734069955be34fde08bb0abc",
+      "body_characters_excluding_whitespace": 270,
+      "replaces_text_sha256": "3a35fafdfc7e66e17a271ce2f2cc6f89e8a9a041348352b6a34ffe6af7ccf8a2",
+      "source_locations": [
+        {
+          "claim_id": "C-B05-076",
+          "source_ids": [
+            "S-B05-001"
+          ],
+          "exact_locations": [
+            "de Grootとvan Leeuwen 2004年p.767 図6、§4d",
+            "p.770の電子付録案内"
+          ],
+          "record_path": "research/batches/B05/followups/2026-11-24-post47-primary-sources/records.json"
+        },
+        {
+          "claim_id": "C-B05-053",
+          "source_ids": [
+            "S-B05-001"
+          ],
+          "exact_locations": [
+            "原論文§4d、図6"
+          ],
+          "record_path": "research/batches/B05/followups/2026-11-22-main-recovery/records.json"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "batch": "B02",
+  "base_commit": "c6c42b4927e0f209596eed12940701341a772387",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-24",
+  "research_date_timezone": "Asia/Tokyo",
+  "version": "v0.1-initial",
+  "author": "/root",
+  "scope": "2017年捕獲表を全齢へ広げて年と日付の差、捕獲の重複、成長図の母数を照合する。",
+  "new_sources": [],
+  "new_claims": [
+    {
+      "id": "C-B02-145",
+      "q_ids": [
+        "Q06-05"
+      ],
+      "sources": [
+        "S-B02-056",
+        "S-B02-074"
+      ],
+      "claim": "補足の野外捕獲表は全齢で年欄と日付年が異なる4行がある。日付欄だけで原論文の三季に分けると886・435・144行、年欄と日付欄の月日を組み合わせると882・439・144行。同条件で頭胴長を数値行に絞ると881・439・144行。論文図1にある成長曲線の母数881・439・142を再現しない。1408・1409行では年・日付・識別番号・捕獲回・齢・性が一致して頭胴長が4.4と6.1 cmである。",
+      "exact_locations": [
+        "2017年原論文p.2 Fig.1とResults、p.4 Methods",
+        "Dataset 1の野外捕獲表、行893–894、1104–1105、1408–1409、列A・C・F・G・I"
+      ],
+      "limitations": "行数の比較。識別番号の同じ行を同一個体と確定せず、成長曲線と成体の平均の採用条件を分けて扱う。計算に使った行の一覧は未取得。",
+      "status": "条件付き",
+      "date_checked": "2026-11-24"
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B02-110",
+      "date": "2026-11-24",
+      "q_ids": [
+        "Q06-05"
+      ],
+      "query": [
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC5595997.1/41598_2017_11701_MOESM1_ESM.xlsx",
+        "https://doi.org/10.1038/s41598-017-11701-3",
+        "https://ediss.uni-goettingen.de/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:ediss.uni-goettingen.de:21.11130/00-1735-0000-0005-151A-7"
+      ],
+      "search_service": "公開資料の取得・ウェブ検索・該当箇所の照合",
+      "candidate_source_ids": [
+        "S-B02-056",
+        "S-B02-074"
+      ],
+      "result": "野外表の全齢の行を二つの年の読み方で再集計し、成人に限定した前回の照合と区別した。",
+      "next_direction": "論文の図1と成体の平均に採用した行、標識・再捕獲・除外の対応を著者の原票で確認。",
+      "all_hits_retained": false
+    }
+  ],
+  "new_unresolved": [],
+  "issue_updates": [
+    {
+      "issue_id": "U-B02-040",
+      "question_ids": [
+        "Q06-05"
+      ],
+      "source_ids": [
+        "S-B02-056",
+        "S-B02-074"
+      ],
+      "claim_ids": [
+        "C-B02-145"
+      ],
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "progress": "全齢の行では年欄と日付年に4件の差。同日・同じ番号でも異なる長さがあり、同じ鍵だけで上書きできないと確認。",
+      "remaining": "雄344・雌500の解析対象と再捕獲処理、野外の個体キーを特定できない。",
+      "next": "責任著者の捕獲原票、採用・除外と再捕獲の処理、図1と平均の入力表。同意後に照会。"
+    }
+  ],
+  "closed_issue_ids": [],
+  "additional_readings": [],
+  "scientific_acceptance_changes": [],
+  "third_party_originals_republished": false,
+  "review_record": "docs/research/audits/2026-11-24/post47-primary-sources/review-cycles.json"
+}

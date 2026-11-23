@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "review_evidence": "docs/research/audits/2026-11-24/post47-primary-sources/review-cycles.json",
+  "paragraphs": [
+    {
+      "batch": "B07",
+      "chapter_id": "CH13",
+      "paragraph_id": "P47-CH13-P001",
+      "replaces_paragraph_id": "ME-CH13-P001",
+      "section": "寄生生物から読み取れる範囲",
+      "question_ids": [
+        "Q13-04"
+      ],
+      "claim_ids": [
+        "C-B07-042",
+        "C-B07-038",
+        "C-B07-039"
+      ],
+      "source_ids": [
+        "S-B07-006"
+      ],
+      "text": "この研究の糞は、捕獲や個体を扱う際に得た試料で、同じ個体からの反復も含む。論文は、キリンディのラボードカメレオンで寄生虫の陽性率が1月の12.3％から6月の57.1％へ上がったと記す。ところが、本文がその直後に添えた検定値は、表4Aでは計算の基準となる欄の値で、6月の欄には別の値がある。6月の推定差は表でも正である。6月に採れた糞は表1で8試料だが、本文が示す率の分母は特定できない。種別試料数と雌雄の合計のずれもある。集計に使った試料、陽性判定、同じ個体の試料の扱いがわかるまで、月別の観測割合や死因をこの数字から決めることはできない。",
+      "text_sha256": "7ebdd3f3d521f3e739764bf45d8dc13b44760d6db250db85ac8249d15e4b8e28",
+      "body_characters_excluding_whitespace": 270,
+      "replaces_text_sha256": "431ff6d0aae943eefa96d293fcf8dff5c6356610aae199733a35831adac55709",
+      "source_locations": [
+        {
+          "claim_id": "C-B07-042",
+          "source_ids": [
+            "S-B07-006"
+          ],
+          "exact_locations": [
+            "Eckhardtら2019年p.233 §2.6、§3.1",
+            "p.234 Table 1",
+            "p.237 Table 4A"
+          ],
+          "record_path": "research/batches/B07/followups/2026-11-24-post47-primary-sources/records.json"
+        },
+        {
+          "claim_id": "C-B07-038",
+          "source_ids": [
+            "S-B07-006"
+          ],
+          "exact_locations": [
+            "p.234 Table 1の試料数・性別内訳"
+          ],
+          "record_path": "research/batches/B07/followups/2026-11-22-table-image-check/records.json"
+        },
+        {
+          "claim_id": "C-B07-039",
+          "source_ids": [
+            "S-B07-006"
+          ],
+          "exact_locations": [
+            "p.233 §3.1、p.234 Table 1の6月欄"
+          ],
+          "record_path": "research/batches/B07/followups/2026-11-22-table-image-check/records.json"
+        }
+      ]
+    }
+  ]
+}

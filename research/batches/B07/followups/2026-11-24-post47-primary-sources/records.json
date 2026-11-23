@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "batch": "B07",
+  "base_commit": "c6c42b4927e0f209596eed12940701341a772387",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-24",
+  "research_date_timezone": "Asia/Tokyo",
+  "version": "v0.1-initial",
+  "author": "/root",
+  "scope": "採便調査の結果欄と検定表を照合し、6月の推定と観測試料の違いを示す。",
+  "new_sources": [],
+  "new_claims": [
+    {
+      "id": "C-B07-042",
+      "q_ids": [
+        "Q13-04"
+      ],
+      "sources": [
+        "S-B07-006"
+      ],
+      "claim": "2019年原論文p.233の結果は1月12.3％から6月57.1％への変化の直後にz=−8.539と記す。表4Aではz=−8.539は切片、6月の係数は2.7370、標準誤差0.8500、z=+3.220、p<0.01。表1の6月F. labordiは8試料。方法は同じ個体の再捕獲を個体番号で扱い、陽性かどうかには二項モデルを使う。線虫の2群がそれぞれ5試料と2試料で検出され解析から除かれたという記述から、7個の異なる採便試料を捨てたとは数えられない。",
+      "exact_locations": [
+        "Eckhardtら2019年p.233 §2.6、§3.1",
+        "p.234 Table 1",
+        "p.237 Table 4A"
+      ],
+      "limitations": "表1の採便回数と本文の陽性率の分母・除外は不明。Table 4Aの切片を6月の効果と解さず、寄生と死亡原因を結び付けない。",
+      "status": "条件付き",
+      "date_checked": "2026-11-24"
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B07-047",
+      "date": "2026-11-24",
+      "q_ids": [
+        "Q13-04"
+      ],
+      "query": [
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC6812308.1/PMC6812308.1.pdf",
+        "https://ediss.uni-goettingen.de/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:ediss.uni-goettingen.de:21.11130/00-1735-0000-0005-151A-7",
+        "https://ediss.uni-goettingen.de/bitstream/handle/21.11130/00-1735-0000-0005-151A-7/Dissertation_Falk_Eckhardt.pdf?sequence=1&isAllowed=y",
+        "https://d-nb.info/1223171655/34"
+      ],
+      "search_service": "公開資料の取得・ウェブ検索・該当箇所の照合",
+      "candidate_source_ids": [
+        "S-B07-006",
+        "S-B07-020"
+      ],
+      "result": "刊行PDFでp.233の統計値と表4Aの項目を照合。大学公開XMLの学位論文要旨は取得。大学の本文PDFは403、国立図書館配布先は503。",
+      "next_direction": "採便原票・陽性判定・除外一覧・個体番号・月別計算に使った式と表、学位論文の当該章・付録を入手。照会は依頼者同意後。",
+      "all_hits_retained": false
+    }
+  ],
+  "new_unresolved": [],
+  "issue_updates": [
+    {
+      "issue_id": "U-B07-006",
+      "question_ids": [
+        "Q13-04"
+      ],
+      "source_ids": [
+        "S-B07-006",
+        "S-B07-020"
+      ],
+      "claim_ids": [
+        "C-B07-042"
+      ],
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "progress": "6月係数の検定値と切片の検定値の対応を区別。除外された寄生虫の記述も確認。",
+      "remaining": "847と883の集計範囲、6月8試料と57.1％の分母、陽性判定と除外の単位、学位論文本文は未確認。",
+      "next": "Göttingen大学図書館の学位論文保存版、責任著者の試料別表と解析仕様。依頼者の同意後。"
+    }
+  ],
+  "closed_issue_ids": [],
+  "additional_readings": [
+    {
+      "source_id": "S-B07-006",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6812308.1/PMC6812308.1.pdf",
+      "date_checked": "2026-11-24",
+      "publication_date": "2019-09-30（オンライン）／2019-12（巻号）",
+      "read_scope": "刊行版PDF。方法・結果p.233、表1 p.234、表4A p.237。",
+      "locations_read": [
+        "Eckhardtら2019年p.233 §2.6、§3.1",
+        "p.234 Table 1",
+        "p.237 Table 4A"
+      ],
+      "retrieval": {
+        "http_status": 200,
+        "bytes": 1033598,
+        "sha256": "d06aa5dd737a4dafc6431ca4434642be0296892f19c0c87eb20216a5816c101b"
+      }
+    },
+    {
+      "source_id": "S-B07-020",
+      "url": "https://ediss.uni-goettingen.de/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:ediss.uni-goettingen.de:21.11130/00-1735-0000-0005-151A-7",
+      "date_checked": "2026-11-24",
+      "publication_date": "2020-12-10（公開）、2019-12-11（受理）",
+      "read_scope": "大学図書館書誌の著者要旨第3段落。寿命の研究と消化管・血液・体表の寄生の研究を区別。学位論文本文と付録は取得できず、要旨に試料・解析件数や率の分母はない。"
+    }
+  ],
+  "scientific_acceptance_changes": [],
+  "third_party_originals_republished": false,
+  "review_record": "docs/research/audits/2026-11-24/post47-primary-sources/review-cycles.json"
+}

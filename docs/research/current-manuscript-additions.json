@@ -550,6 +550,34 @@
       "manuscript_path": "research/batches/B10/followups/2026-11-24-post47-primary-sources/CH20-revision.md",
       "paragraph_map": "research/batches/B10/followups/2026-11-24-post47-primary-sources/paragraph-map.json",
       "selected": true
+    },
+    {
+      "chapter_id": "CH03",
+      "origin": "2026-11-24-post47-primary-sources-B01",
+      "manuscript_path": "research/batches/B01/followups/2026-11-24-post47-primary-sources/CH03-revision.md",
+      "paragraph_map": "research/batches/B01/followups/2026-11-24-post47-primary-sources/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH13",
+      "origin": "2026-11-24-post47-primary-sources-B07",
+      "manuscript_path": "research/batches/B07/followups/2026-11-24-post47-primary-sources/CH13-revision.md",
+      "paragraph_map": "research/batches/B07/followups/2026-11-24-post47-primary-sources/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH10",
+      "origin": "2026-11-24-post47-primary-sources-B05",
+      "manuscript_path": "research/batches/B05/followups/2026-11-24-post47-primary-sources/CH10-revision.md",
+      "paragraph_map": "research/batches/B05/followups/2026-11-24-post47-primary-sources/paragraph-map.json",
+      "selected": true
+    },
+    {
+      "chapter_id": "CH22",
+      "origin": "2026-11-24-post47-primary-sources-B11",
+      "manuscript_path": "research/batches/B11/followups/2026-11-24-post47-primary-sources/CH22-revision.md",
+      "paragraph_map": "research/batches/B11/followups/2026-11-24-post47-primary-sources/paragraph-map.json",
+      "selected": true
     }
   ],
   "replacements": [
@@ -831,6 +859,36 @@
     {
       "old_paragraph_id": "P45-CH20-P003",
       "new_paragraph_id": "P47-CH20-P001",
+      "reason": "確認した公開原資料の範囲を反映。"
+    },
+    {
+      "old_paragraph_id": "P45-CH20-P001",
+      "new_paragraph_id": "P47-CH20-P002",
+      "reason": "確認した公開原資料の範囲を反映。"
+    },
+    {
+      "old_paragraph_id": "P45-CH20-P002",
+      "new_paragraph_id": "P47-CH20-P003",
+      "reason": "確認した公開原資料の範囲を反映。"
+    },
+    {
+      "old_paragraph_id": "SCF-CH03-P001",
+      "new_paragraph_id": "P47-CH03-P001",
+      "reason": "確認した公開原資料の範囲を反映。"
+    },
+    {
+      "old_paragraph_id": "ME-CH13-P001",
+      "new_paragraph_id": "P47-CH13-P001",
+      "reason": "確認した公開原資料の範囲を反映。"
+    },
+    {
+      "old_paragraph_id": "CH10-RECOVERY-P004",
+      "new_paragraph_id": "P47-CH10-P001",
+      "reason": "確認した公開原資料の範囲を反映。"
+    },
+    {
+      "old_paragraph_id": "P45-CH22-P001",
+      "new_paragraph_id": "P47-CH22-P001",
       "reason": "確認した公開原資料の範囲を反映。"
     }
   ],

@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "batch": "B05",
+  "base_commit": "c6c42b4927e0f209596eed12940701341a772387",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-24",
+  "research_date_timezone": "Asia/Tokyo",
+  "version": "v0.1-initial",
+  "author": "/root",
+  "scope": "2004年原論文の図6と付録A参照を照合し、出力の計算範囲を具体化する。",
+  "new_sources": [],
+  "new_claims": [
+    {
+      "id": "C-B05-076",
+      "q_ids": [
+        "Q10-02"
+      ],
+      "sources": [
+        "S-B05-001"
+      ],
+      "claim": "図6と§4dでは高速エックス線映像の位置を65 Hzでならして計算。骨格を通る出力のピークは全体のピークの約8 ms前、骨格を通る仕事は投射全体の約15％。§4dは出力を比に直した計算の参照先として電子付録Aの表1を指す。",
+      "exact_locations": [
+        "de Grootとvan Leeuwen 2004年p.767 図6、§4d",
+        "p.770の電子付録案内"
+      ],
+      "limitations": "出力比は画像と運動モデルからの推定で、付録本文・全試行・直接測定の代わりにならない。",
+      "status": "条件付き",
+      "date_checked": "2026-11-24"
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B05-061",
+      "date": "2026-11-24",
+      "q_ids": [
+        "Q10-02",
+        "Q10-05"
+      ],
+      "query": [
+        "https://europepmc.org/articles/PMC1691657?pdf=render",
+        "https://pmc.ncbi.nlm.nih.gov/articles/instance/1691657/bin/15209111s01.pdf",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1691657/supplementaryFiles",
+        "https://www.cell.com/current-biology/pdf/S0960-9822(25)01030-9.pdf"
+      ],
+      "search_service": "公開資料の取得・ウェブ検索・該当箇所の照合",
+      "candidate_source_ids": [
+        "S-B05-001",
+        "S-B05-010",
+        "S-B05-022"
+      ],
+      "result": "2004年刊行PDFを取得。付録の実体はPMCの経路でブラウザー確認画面、Europe PMC補足取得経路は時間切れ。Zengの出版社PDFは403。",
+      "next_direction": "出版社・保存機関が保管する2004年電子付録A、Zengの詳細方法・実行条件・全試行を確認する。",
+      "all_hits_retained": false
+    }
+  ],
+  "new_unresolved": [],
+  "issue_updates": [
+    {
+      "issue_id": "U-B05-001",
+      "question_ids": [
+        "Q10-02",
+        "Q10-05"
+      ],
+      "source_ids": [
+        "S-B05-001",
+        "S-B05-010",
+        "S-B05-022"
+      ],
+      "claim_ids": [
+        "C-B05-076"
+      ],
+      "status_after": "部分前進・継続",
+      "closed": false,
+      "progress": "2004年p.767から求めた出力の推定と、付録Aに示される表の位置を記録。",
+      "remaining": "付録Aの実体、直接の組織計測、Zengの詳しい方法と実行コード、全試行・除外は未取得。",
+      "next": "Royal Societyの保存付録A表1とZengの責任著者。照会は依頼者同意後。"
+    }
+  ],
+  "closed_issue_ids": [],
+  "additional_readings": [
+    {
+      "source_id": "S-B05-001",
+      "date_checked": "2026-11-24",
+      "publication_date": "2004-04-07",
+      "url": "https://europepmc.org/articles/PMC1691657?pdf=render",
+      "read_scope": "刊行PDF全10頁の実体を取得し、p.767 図6と§4d、p.770 電子付録案内を読んだ。PDFに電子付録Aは含まれない。",
+      "locations_read": [
+        "de Grootとvan Leeuwen 2004年p.767 図6、§4d",
+        "p.770の電子付録案内"
+      ],
+      "retrieval": {
+        "bytes": 628223,
+        "sha256": "46071ab4fbfa2ca9be7df878a921e34304b004d5695067881da6ec87d730263a"
+      }
+    }
+  ],
+  "scientific_acceptance_changes": [],
+  "third_party_originals_republished": false,
+  "review_record": "docs/research/audits/2026-11-24/post47-primary-sources/review-cycles.json"
+}
