@@ -1,0 +1,289 @@
+{
+  "schema_version": "1.0",
+  "batch": "B10",
+  "base_commit": "597a364dea4fc98d5d1d74b01aa897e7ab12919d",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-23",
+  "research_date_timezone": "Asia/Tokyo",
+  "version": "v0.1-initial",
+  "author": "/root/specimens",
+  "scope": "2024年地域目録と2026年分類記載の地名対応、2010年原記載の計測値の照合。",
+  "new_sources": [
+    {
+      "id": "S-B10-046",
+      "title": "A biogeographical appraisal of the threatened South East Africa Montane Archipelago ecoregion",
+      "authors": [
+        "Julian Bayliss",
+        "Gabriela B. Bittencourt-Silva",
+        "William R. Branch",
+        "Werner Conradie",
+        "ほか"
+      ],
+      "year": 2024,
+      "publication": "Scientific Reports 14, 5971; Supplementary Table S1",
+      "doi": "10.1038/s41598-024-54671-z",
+      "url": "https://doi.org/10.1038/s41598-024-54671-z",
+      "published_at": "2024-03-12",
+      "source_type": "原著と公開補足表",
+      "read_scope": "PMC配布版の原補足XLSXを取得して、Reptilesの表頭とNadzikambia 3行のセルを確認。プレトリア大学配布PDFの印刷pp.8、10–11の爬虫類と地域の説明をテキストで参照。",
+      "locations_read": [
+        "補足表S1 Reptiles、C11/P11、C12/L12、C13/E13/G13/H13/O13/Q13/T13/U13と列見出し",
+        "本文印刷pp.8、10–11の関係箇所"
+      ],
+      "limitations": [
+        "補足表は地域別の記録を示し、個体IDも部位別測定値も載せていない。E13のNAやG13の1020–1385を、2026年の4種それぞれの正式保全評価・標高範囲に読み替えない。",
+        "原著全文、他の分類群の行、他の補足、山ごとの元採集票は今回の採用主張に用いていない。"
+      ],
+      "data_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10933300.1/41598_2024_54671_MOESM1_ESM.xlsx",
+      "retrieval_record": {
+        "status": 200,
+        "bytes": 56751,
+        "sha256": "00d6be80ac7a6d747440af4d8358afdf07c98a61e62a8b1d1e0ab15e7cd0a380",
+        "md5": "078038a43ad38d0ec2f961e9dbd891b0",
+        "comparison": "PMCの公式版1配布目録のMD5と一致。プレトリア大学配布版とSHA256が一致。",
+        "same_file_url": "https://repository.up.ac.za/server/api/core/bitstreams/1a278c70-07dd-4a2b-aa57-81b7c43e714d/content"
+      },
+      "public_copy_policy": "原PDF・XLSXはリポジトリに転載しない。",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "accessed_at": "2026-11-23T12:34:06.199726+00:00",
+      "full_work_read_to_end": false
+    },
+    {
+      "id": "S-B10-047",
+      "title": "A new species of chameleon (Sauria: Chamaeleonidae: Nadzikambia) from Mount Mabu, central Mozambique",
+      "authors": [
+        "William R. Branch",
+        "Krystal A. Tolley"
+      ],
+      "year": 2010,
+      "publication": "African Journal of Herpetology 59(2), 157–172",
+      "doi": "10.1080/21564574.2010.516275",
+      "published_at": "2010-09-29",
+      "url": "https://www.sanbi.org/wp-content/uploads/2018/03/branch-and-tolley-2010-ajh-nadzikambia.pdf",
+      "source_type": "原記載の公的研究機関配布PDF",
+      "read_scope": "南アフリカ国立生物多様性研究所が公開する原誌PDFを取得し、書誌・印刷p.169のVariationとp.170のTable 3を確認。",
+      "locations_read": [
+        "印刷p.169 VariationのMaximum sizes段落とp.170 Table 3のPEM R18055列",
+        "印刷p.169 VariationのMaximum sizes段落のPEM R18445記載"
+      ],
+      "limitations": [
+        "算術和と印刷された値の照合。元の測定値や訂正値は確定できない。",
+        "掲載値の算術照合。部位別の測定値、転記の原因、全長の正しい値を確定できない。",
+        "原測定票、再計測、正式な訂正文は取得していない。"
+      ],
+      "retrieval_record": {
+        "status": 200,
+        "bytes": 703343,
+        "sha256": "cc5c06ebe077ef5dce99e44ed131f605f53879e50332fb65583317de64b660f7",
+        "pdf_pages": 17,
+        "article_printed_pages": "157–172",
+        "checked_pdf_page_numbers": [
+          14,
+          15
+        ]
+      },
+      "public_copy_policy": "原PDFと紙面画像はリポジトリに転載しない。",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "accessed_at": "2026-11-23T12:34:06.199726+00:00",
+      "full_work_read_to_end": false
+    }
+  ],
+  "additional_readings": [
+    {
+      "source_id": "S-B10-021",
+      "claim_references": [
+        "C-B10-133"
+      ],
+      "record": "2026年原記載の4種のタイプ産地。Plaziで切り出された当該原著各分類記載も照合。",
+      "new_independent_study": false
+    }
+  ],
+  "new_claims": [
+    {
+      "id": "C-B10-133",
+      "q_ids": [
+        "Q20-02",
+        "Q20-05"
+      ],
+      "source_ids": [
+        "S-B10-046",
+        "S-B10-021"
+      ],
+      "claim": "Baylissら2024の補足S1は、MabuのN. baylissiとMulanje + McheseのN. mlanjensisを別に置き、Chiperone・Namuli・Inago・Ribáuè & MpaluweをN. aff. baylissiの同一行に記す。2026年の記載の4種のタイプ産地はそれぞれChiperone・Namuli・Inago・Ribáuèに対応する。",
+      "exact_locations": [
+        "補足表S1 Reptiles、C11/P11、C12/L12、C13/E13/G13/H13/O13/Q13/T13/U13と列見出し",
+        "2026年の原記載のnubila、franklinae、evanescens、goodallae各節のHolotypeおよびBayliss et al. (2024: table SI1)への参照"
+      ],
+      "nature": "公刊原資料に記載された内容と対象範囲の照合",
+      "target_taxa": [
+        "Nadzikambia"
+      ],
+      "sample_size_or_trials": "旧補足S1に個体番号・個体数なし",
+      "numbers_units": "旧補足S1で四つの地名欄に各1",
+      "evidence_status": "作成担当が公刊原資料の該当箇所を確認。独立確認待ち。",
+      "limitations": "補足表は地域別の記録を示し、個体IDも部位別測定値も載せていない。E13のNAやG13の1020–1385を、2026年の4種それぞれの正式保全評価・標高範囲に読み替えない。",
+      "adoption": "第20章の追補候補",
+      "scientific_acceptance_completed": false,
+      "date_checked": "2026-11-23",
+      "record_path": "research/batches/B10/followups/2026-11-23-scientific-continuation/records.json"
+    },
+    {
+      "id": "C-B10-134",
+      "q_ids": [
+        "Q20-03",
+        "Q20-05"
+      ],
+      "source_ids": [
+        "S-B10-047"
+      ],
+      "claim": "2010年原記載のN. baylissiホロタイプPEM R18055は頭胴長70.5 mm・尾長84.0 mm。全長の掲載値は本文154.5 mm、Table 3で159.00 mm。部位の掲載値の算術和は154.5 mm。",
+      "exact_locations": [
+        "印刷p.169 VariationのMaximum sizes段落とp.170 Table 3のPEM R18055列"
+      ],
+      "nature": "公刊原資料に記載された内容と対象範囲の照合",
+      "target_taxa": [
+        "Nadzikambia baylissi"
+      ],
+      "sample_size_or_trials": "PEM R18055 雄1標本",
+      "numbers_units": "70.5, 84.0, 154.5, 159.00 mm",
+      "evidence_status": "作成担当が公刊原資料の該当箇所を確認。独立確認待ち。",
+      "limitations": "算術和と印刷された値の照合。元の測定値や訂正値は確定できない。",
+      "adoption": "第20章の追補候補",
+      "scientific_acceptance_completed": false,
+      "date_checked": "2026-11-23",
+      "record_path": "research/batches/B10/followups/2026-11-23-scientific-continuation/records.json"
+    },
+    {
+      "id": "C-B10-135",
+      "q_ids": [
+        "Q20-03",
+        "Q20-05"
+      ],
+      "source_ids": [
+        "S-B10-047"
+      ],
+      "claim": "同じ2010年原記載の本文はN. mlanjensisの雄PEM R18445について、頭胴長83 mm・尾長87 mmに対し全長190 mmと記す。掲載部位値の算術和は170 mm。",
+      "exact_locations": [
+        "印刷p.169 VariationのMaximum sizes段落のPEM R18445記載"
+      ],
+      "nature": "公刊原資料に記載された内容と対象範囲の照合",
+      "target_taxa": [
+        "Nadzikambia mlanjensis"
+      ],
+      "sample_size_or_trials": "PEM R18445 雄1標本",
+      "numbers_units": "83, 87, 190, 170 mm",
+      "evidence_status": "作成担当が公刊原資料の該当箇所を確認。独立確認待ち。",
+      "limitations": "掲載値の算術照合。部位別の測定値、転記の原因、全長の正しい値を確定できない。",
+      "adoption": "第20章の追補候補",
+      "scientific_acceptance_completed": false,
+      "date_checked": "2026-11-23",
+      "record_path": "research/batches/B10/followups/2026-11-23-scientific-continuation/records.json"
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B10-058",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q20-02",
+        "Q20-05"
+      ],
+      "search_terms": [
+        "Bayliss 2024 South East Africa Montane Archipelago supplementary Table S1 Nadzikambia",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC10933300.1/41598_2024_54671_MOESM1_ESM.xlsx",
+        "https://repository.up.ac.za/server/api/core/bitstreams/1a278c70-07dd-4a2b-aa57-81b7c43e714d/content"
+      ],
+      "search_service": "Web検索・公的機関の配布先の直接取得・原ファイル照合",
+      "candidate_source_ids": [
+        "S-B10-046",
+        "S-B10-021"
+      ],
+      "result": "公的配布元2か所の同一XLSXを取得。Reptilesの3行を確認。",
+      "next_direction": "古い報告の個体別の分類を調べるときは、標本番号と採集地を個別に結ぶ。",
+      "all_hits_retained": false
+    },
+    {
+      "id": "L-B10-059",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q20-03",
+        "Q20-05"
+      ],
+      "search_terms": [
+        "Branch Tolley 2010 Nadzikambia baylissi R18055",
+        "https://www.sanbi.org/wp-content/uploads/2018/03/branch-and-tolley-2010-ajh-nadzikambia.pdf"
+      ],
+      "search_service": "Web検索・公的機関の配布先の直接取得・原ファイル照合",
+      "candidate_source_ids": [
+        "S-B10-047"
+      ],
+      "result": "印刷pp.169–170を確認。二つの雄標本に関する掲載全長の差を記録。",
+      "next_direction": "元の測定票・正式訂正に当たる。",
+      "all_hits_retained": false
+    },
+    {
+      "id": "L-B10-060",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q20-03",
+        "Q20-05"
+      ],
+      "search_terms": [
+        "\"R18055\" \"159.00\" \"154.5\" Nadzikambia Baylissi Branch Tolley corrigendum",
+        "\"A new chameleon from Mount Mabu, Mozambique\" Branch Tolley DOI corrigendum 2010"
+      ],
+      "search_service": "Web検索・公的機関の配布先の直接取得・原ファイル照合",
+      "candidate_source_ids": [
+        "S-B10-047"
+      ],
+      "result": "検索した範囲でこの全長の正式訂正を取得できなかった。",
+      "next_direction": "博物館の測定原票と正式訂正で個別に確認する。",
+      "all_hits_retained": false
+    }
+  ],
+  "new_unresolved": [
+    {
+      "id": "U-B10-033",
+      "q_ids": [
+        "Q20-03",
+        "Q20-05"
+      ],
+      "claim_ids": [
+        "C-B10-134",
+        "C-B10-135"
+      ],
+      "source_ids": [
+        "S-B10-047"
+      ],
+      "topic": "2010年原記載のPEM R18055とPEM R18445の全長",
+      "type": "原記載の掲載値と算術の不一致",
+      "remaining": "R18055の本文154.5 mmとTable 3の159.00 mm、R18445の本文全長190 mmと部位値の算術和170 mmのどちらが実測に対応するか不明。",
+      "next": "各標本の元測定票、再計測記録、公開された正式訂正を探索する。",
+      "status": "調査中",
+      "importance": "体サイズ比較の根拠の範囲",
+      "owner": "B10",
+      "date_updated": "2026-11-23",
+      "provisional_treatment": "元の掲載値と計算上の差を併記する。種の最大値の確定には使わない。",
+      "related_existing_unresolved": [
+        "U-B10-028"
+      ]
+    }
+  ],
+  "issue_updates": [],
+  "closed_issue_ids": [],
+  "question_updates": [],
+  "question_acceptance_changes": [],
+  "scientific_completion": false,
+  "next_ids": {
+    "source": "S-B10-048",
+    "claim": "C-B10-136",
+    "search": "L-B10-061",
+    "unresolved": "U-B10-034"
+  },
+  "depends_on_followups": [
+    "research/batches/B10/followups/2026-11-23-selection-originals",
+    "research/batches/B10/followups/2026-11-23-recovery-supplement"
+  ]
+}
