@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "repository": "chameleonjp-lab/chameleon_library",
-  "observed_main": "1b91d3ebfc904563159bce564c10bdd705fd7035",
+  "observed_main": "597a364dea4fc98d5d1d74b01aa897e7ab12919d",
   "question_definition": "docs/research/01-book-outline.md",
   "initial_question_count": 150,
-  "note": "PR43はmainへ反映済み。mainの実ファイルと履歴を照合。今回の作業ブランチの回答と受入はmainとは別に記録。",
+  "note": "mainの元質問台帳の状態と、個別受入決定を重ねた状態を別に記録する。提案本文の確認範囲は今回の章別記録を参照。",
   "questions": [
     {
       "question_id": "Q01-01",
@@ -14,19 +14,21 @@
       "main_status": "確認待ち",
       "evidence_path": "research/archives/B00-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "確認待ち",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "確認待ち",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -43,19 +45,21 @@
       "main_status": "確認待ち",
       "evidence_path": "research/archives/B00-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "確認待ち",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "確認待ち",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -72,19 +76,21 @@
       "main_status": "確認待ち",
       "evidence_path": "research/archives/B00-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "確認待ち",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "確認待ち",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -101,19 +107,21 @@
       "main_status": "回答あり",
       "evidence_path": "research/archives/B00-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "回答あり",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -130,19 +138,21 @@
       "main_status": "回答あり",
       "evidence_path": "research/archives/B00-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "回答あり",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -159,19 +169,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/archives/B00-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -188,19 +200,21 @@
       "main_status": "回答あり",
       "evidence_path": "research/archives/B00-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "回答あり",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -217,19 +231,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/archives/B00-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -246,19 +262,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/archives/B00-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -275,19 +293,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/archives/B00-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -304,19 +324,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/archives/B01-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -333,19 +355,25 @@
       "main_status": "限定的回答",
       "evidence_path": "research/archives/B01-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [
+          "SCF-CH03-P001",
+          "SCF-CH03-P002",
+          "SCF-CH03-P003"
+        ],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -362,19 +390,24 @@
       "main_status": "回答あり",
       "evidence_path": "research/archives/B01-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "回答あり",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [
+          "SCF-CH03-P001",
+          "SCF-CH03-P003"
+        ],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -391,19 +424,24 @@
       "main_status": "限定的回答",
       "evidence_path": "research/archives/B01-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [
+          "SCF-CH03-P002",
+          "RCI-CH03-P001"
+        ],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -420,19 +458,21 @@
       "main_status": "回答あり",
       "evidence_path": "research/archives/B01-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "回答あり",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -449,19 +489,21 @@
       "main_status": "回答あり",
       "evidence_path": "research/archives/B01-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "回答あり",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -478,19 +520,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/archives/B01-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -507,19 +551,21 @@
       "main_status": "回答あり",
       "evidence_path": "research/archives/B01-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "回答あり",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -536,19 +582,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/archives/B01-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -565,19 +613,21 @@
       "main_status": "回答あり",
       "evidence_path": "research/archives/B01-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "回答あり",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -594,19 +644,21 @@
       "main_status": "回答あり",
       "evidence_path": "research/archives/B01-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "回答あり",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -623,19 +675,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/archives/B01-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -652,19 +706,21 @@
       "main_status": "回答あり",
       "evidence_path": "research/archives/B01-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "回答あり",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -681,19 +737,21 @@
       "main_status": "回答あり",
       "evidence_path": "research/archives/B01-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "回答あり",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -710,19 +768,21 @@
       "main_status": "回答あり",
       "evidence_path": "research/archives/B01-original/original/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "回答あり",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -739,19 +799,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B02/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -768,19 +830,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B02/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -797,19 +861,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B02/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -826,19 +892,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B02/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -855,19 +923,23 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B02/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [
+          "KIR-CH06-P001"
+        ],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -884,19 +956,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B03/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -913,19 +987,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B03/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -942,19 +1018,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B03/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -971,19 +1049,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B03/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1000,19 +1080,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B03/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1029,19 +1111,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B03/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1058,19 +1142,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B03/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1087,19 +1173,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B03/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1116,19 +1204,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B03/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1145,19 +1235,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B03/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1174,19 +1266,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B04/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1203,19 +1297,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B04/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1232,19 +1328,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B04/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1261,19 +1359,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B04/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1290,19 +1390,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B04/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1319,19 +1421,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B05/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1348,19 +1452,23 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B05/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [
+          "ACT-CH10-P001"
+        ],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1377,19 +1485,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B05/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1406,19 +1516,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B05/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1435,19 +1547,23 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B05/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [
+          "ACT-CH10-P001"
+        ],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1464,19 +1580,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B06/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1493,19 +1611,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B06/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1522,19 +1642,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B06/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1551,19 +1673,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B06/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1580,19 +1704,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B06/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1609,19 +1735,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B06/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1638,19 +1766,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B06/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1667,19 +1797,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B06/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1696,19 +1828,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B06/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1725,19 +1859,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B06/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1754,19 +1890,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B07/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1783,19 +1921,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B07/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1812,19 +1952,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B07/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1841,19 +1983,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B07/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1870,19 +2014,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B07/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1899,19 +2045,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B07/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1928,19 +2076,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B07/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1957,19 +2107,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B07/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -1986,19 +2138,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B07/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2015,19 +2169,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B07/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2044,19 +2200,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B08/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2073,19 +2231,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B08/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2102,19 +2262,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B08/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2131,19 +2293,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B08/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2160,19 +2324,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B08/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2189,19 +2355,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B09/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2218,19 +2386,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B09/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2247,19 +2417,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B09/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2276,19 +2448,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B09/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2305,19 +2479,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B09/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2334,19 +2510,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B09/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2363,19 +2541,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B09/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2392,19 +2572,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B09/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2421,19 +2603,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B09/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2450,19 +2634,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B09/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2479,19 +2665,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B09/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2508,19 +2696,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B09/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2537,19 +2727,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B09/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2566,19 +2758,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B09/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2595,19 +2789,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B09/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2624,19 +2820,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B09/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2653,19 +2851,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B09/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2682,19 +2882,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B09/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2711,19 +2913,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B09/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2740,19 +2944,21 @@
       "main_status": "回答あり",
       "evidence_path": "research/batches/B09/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "回答あり",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "回答あり",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2769,22 +2975,24 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B10/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "回答あり",
         "scientific_acceptance_completed": true,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
-        "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "requested_status": "回答あり",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
-        "scientific_acceptance_completed": false,
+        "scientific_acceptance_completed": true,
         "whole_chapter_accepted": false,
         "source_reading_inventory": "docs/research/audits/2026-11-23/scientific-completion/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false
@@ -2798,19 +3006,23 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B10/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "不足",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [
+          "NAD-CH20-P001"
+        ],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2827,19 +3039,23 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B10/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [
+          "NAD-CH20-P002"
+        ],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2856,19 +3072,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B10/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "不足",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2885,19 +3103,24 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B10/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [
+          "NAD-CH20-P001",
+          "NAD-CH20-P002"
+        ],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2914,19 +3137,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B11/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2943,19 +3168,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B11/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -2972,19 +3199,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B11/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3001,19 +3230,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B11/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3030,19 +3261,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B11/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3059,19 +3292,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B11/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "不足",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3088,19 +3323,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B11/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3117,19 +3354,23 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B11/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [
+          "SC-CH22-P001"
+        ],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3146,19 +3387,23 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B11/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [
+          "SC-CH22-P001"
+        ],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3175,19 +3420,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B11/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3204,19 +3451,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B12/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3233,19 +3482,24 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B12/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [
+          "SC-CH23-P001",
+          "SC-CH23-P002"
+        ],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3262,19 +3516,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B12/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3291,19 +3547,24 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B12/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [
+          "SC-CH23-P001",
+          "SC-CH23-P002"
+        ],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3320,19 +3581,24 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B12/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [
+          "SC-CH23-P001",
+          "SC-CH23-P002"
+        ],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3349,19 +3615,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B13/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3378,19 +3646,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B13/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3407,19 +3677,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B13/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "不足",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3436,19 +3708,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B13/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3465,19 +3739,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B13/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3494,19 +3770,23 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B14/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [
+          "RB-CH25-P006"
+        ],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3535,19 +3815,23 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B14/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [
+          "RB-CH25-P006"
+        ],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3576,19 +3860,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B14/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3617,19 +3903,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B14/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3658,19 +3946,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B14/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3699,19 +3989,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B15/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3740,19 +4032,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B15/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3781,19 +4075,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B15/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3822,19 +4118,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B15/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3863,19 +4161,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B15/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3904,19 +4204,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B15/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3945,19 +4247,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B15/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -3986,19 +4290,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B15/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -4027,19 +4333,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B15/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -4068,19 +4376,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B15/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -4109,19 +4419,23 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B16/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [
+          "RT-CH28-P022"
+        ],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -4138,22 +4452,27 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B16/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "回答あり",
         "scientific_acceptance_completed": true,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [
+          "RT-CH28-P021",
+          "RT-CH28-P022"
+        ],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
-        "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "requested_status": "回答あり",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
-        "scientific_acceptance_completed": false,
+        "scientific_acceptance_completed": true,
         "whole_chapter_accepted": false,
         "source_reading_inventory": "docs/research/audits/2026-11-23/scientific-completion/source-reading-inventory.json",
         "originals_reopened_in_management_audit": false
@@ -4167,19 +4486,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B16/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -4196,19 +4517,24 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B16/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [
+          "RT-CH28-P021",
+          "RT-CH28-P022"
+        ],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -4225,19 +4551,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B16/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -4254,19 +4582,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B17/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -4283,19 +4613,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B17/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -4312,19 +4644,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B17/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -4341,19 +4675,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B17/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -4370,19 +4706,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B17/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -4399,19 +4737,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B18/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -4428,19 +4768,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B18/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "限定",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -4457,19 +4799,24 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B18/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [
+          "RCV-CH30-P001",
+          "RCV-CH30-P002"
+        ],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -4486,19 +4833,21 @@
       "main_status": "調査中",
       "evidence_path": "research/batches/B18/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "調査中",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "調査中",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -4515,19 +4864,21 @@
       "main_status": "限定的回答",
       "evidence_path": "research/batches/B18/questions.json",
       "proposal": {
-        "branch": "research/scientific-completion-20261123",
+        "branch": "research/scientific-continuation-20261123",
         "base": "main",
-        "pr_number": null,
+        "pr_number": 45,
         "merged": false,
         "status": "限定的回答",
         "scientific_acceptance_completed": false,
         "answer_sufficiency": "十分",
         "body_exists": true,
-        "assessment_path": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json"
+        "assessment_path": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
+        "new_or_revised_paragraph_ids": [],
+        "assessment_scope": "改訂段落と原資料の限定照合。関連する正式質問全体の再受入は行わない。"
       },
       "main_assessment": {
         "requested_status": "限定的回答",
-        "basis": "main 1b91d3ebfc904563159bce564c10bdd705fd7035 の実台帳を再集計。",
+        "basis": "main 597a364dea4fc98d5d1d74b01aa897e7ab12919d の元質問台帳と個別受入決定を照合。",
         "answer_record_exists": true,
         "chapter_written": true,
         "scientific_acceptance_completed": false,
@@ -4537,52 +4888,19 @@
       }
     }
   ],
-  "updated_at": "2026-11-23T03:22:12+09:00",
+  "updated_at": "2026-11-23T21:49:53+09:00",
   "status_label_note": "依頼の「根拠を確認できた回答」に対応する13件は、元台帳の限定範囲の根拠確認記録を継承した状態。今回全原著を独立再読した件数ではない。",
-  "observed_at_jst": "2026-11-23T01:27:16.422551+09:00",
-  "updated_at_jst": "2026-11-23T03:22:12+09:00",
-  "recount_evidence": "docs/research/audits/2026-11-23/scientific-completion/main-recount.json",
+  "observed_at_jst": "2026-11-23T21:27:07.944193+09:00",
+  "updated_at_jst": "2026-11-23T21:49:53+09:00",
+  "recount_evidence": "docs/research/audits/2026-11-23/scientific-continuation/main-recount.json",
   "current_branch_additions": {
-    "branch": "research/scientific-completion-20261123",
-    "pr_number": null,
+    "branch": "research/scientific-continuation-20261123",
+    "pr_number": 45,
     "base": "main",
     "merged": false,
-    "recount": "docs/research/audits/2026-11-23/scientific-completion/current-recount.json",
-    "summary": {
-      "question_count": 150,
-      "question_status_counts": {
-        "確認待ち": 3,
-        "回答あり": 15,
-        "限定的回答": 99,
-        "調査中": 33
-      },
-      "scientifically_accepted_questions": 2,
-      "record_counts_recountable": {
-        "sources": 814,
-        "claims": 1756,
-        "searches": 893,
-        "unresolved": 423
-      },
-      "reported_but_not_recountable": {
-        "B01_searches": {
-          "reported_count": 102,
-          "recountable_rows": 0,
-          "basis": "research/archives/B01-original/manifest.json",
-          "reported_count_basis": "research/archives/B01-original/original/project-state.json#/counts/search_record_groups",
-          "reservation_basis": "research/batches/B01/project-state.json#/next_search_id",
-          "availability_basis": "research/archives/B01-original/manifest.json（検索台帳は非公開）",
-          "note": "非公開の元検索台帳の報告値。実ファイル再集計の合計に加算しない。"
-        }
-      },
-      "independent_study_count": null,
-      "full_original_articles_read_to_completion": null,
-      "manuscript_characters": 205847,
-      "manuscript_paragraphs": 985,
-      "partially_written_chapters": 30,
-      "whole_chapters_accepted": 0
-    }
+    "recount": "docs/research/audits/2026-11-23/scientific-continuation/current-recount.json"
   },
-  "current_assessment": "docs/research/audits/2026-11-23/scientific-completion/question-assessment.json",
+  "current_assessment": "docs/research/audits/2026-11-23/scientific-continuation/chapter-status.json",
   "current_status_counts": {
     "確認待ち": 3,
     "回答あり": 15,

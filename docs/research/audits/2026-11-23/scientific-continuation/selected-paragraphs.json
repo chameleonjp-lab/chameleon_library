@@ -1,0 +1,367 @@
+{
+  "base_main": "597a364dea4fc98d5d1d74b01aa897e7ab12919d",
+  "draft_pull_request": 45,
+  "changes": [
+    {
+      "chapter_id": "CH03",
+      "question_ids": [
+        "Q03-02",
+        "Q03-03"
+      ],
+      "paragraph_id": "SCF-CH03-P001",
+      "text_sha256": "d001dc952558e6d8712756e518b7ed6bebdb1e6161b9c1c8d32a904d5f66cf0f",
+      "manuscript": "research/batches/B01/followups/2026-11-23-scientific-continuation/CH03-revision.md",
+      "paragraph_map": "research/batches/B01/followups/2026-11-23-scientific-continuation/paragraph-map.json",
+      "replaces": "R2-CH03-P015",
+      "insert_after": null,
+      "old_text_sha256": "91bd95039968db41a97037bfbde41050e310e4c340683de84c48bb5172b5bab1",
+      "source_ids": [
+        "S-B01-020",
+        "S-B01-003"
+      ],
+      "claim_ids": [
+        "C-B01-163"
+      ],
+      "reason": "原報告p.77と後続の同一標本・測年資料を照合。"
+    },
+    {
+      "chapter_id": "CH03",
+      "question_ids": [
+        "Q03-02",
+        "Q03-04"
+      ],
+      "paragraph_id": "SCF-CH03-P002",
+      "text_sha256": "f26bbcffdd1b56255bd741b23d3b642f5d6491d5bc1a2fcb57e1d0c77a84851f",
+      "manuscript": "research/batches/B01/followups/2026-11-23-scientific-continuation/CH03-revision.md",
+      "paragraph_map": "research/batches/B01/followups/2026-11-23-scientific-continuation/paragraph-map.json",
+      "replaces": null,
+      "insert_after": "ME-CH03-P002",
+      "old_text_sha256": null,
+      "source_ids": [
+        "S-B01-020",
+        "S-B01-080",
+        "S-B01-081"
+      ],
+      "claim_ids": [
+        "C-B01-163",
+        "C-B01-164"
+      ],
+      "reason": "原報告p.77と後続の同一標本・測年資料を照合。"
+    },
+    {
+      "chapter_id": "CH03",
+      "question_ids": [
+        "Q03-02",
+        "Q03-03"
+      ],
+      "paragraph_id": "SCF-CH03-P003",
+      "text_sha256": "2e82dee85e596e00d7a4ac2ef591f8fe09795deb335d22b3e87c5195fa1d019f",
+      "manuscript": "research/batches/B01/followups/2026-11-23-scientific-continuation/CH03-revision.md",
+      "paragraph_map": "research/batches/B01/followups/2026-11-23-scientific-continuation/paragraph-map.json",
+      "replaces": null,
+      "insert_after": "SCF-CH03-P002",
+      "old_text_sha256": null,
+      "source_ids": [
+        "S-B01-083",
+        "S-B01-082",
+        "S-B01-003"
+      ],
+      "claim_ids": [
+        "C-B01-165"
+      ],
+      "reason": "原報告p.77と後続の同一標本・測年資料を照合。"
+    },
+    {
+      "chapter_id": "CH06",
+      "question_ids": [
+        "Q06-05"
+      ],
+      "paragraph_id": "KIR-CH06-P001",
+      "text_sha256": "0e7609cd121c0ec5e41cb97d9ce65aaa550e50e8397089b2b19032ec8bbb1ff0",
+      "manuscript": "research/batches/B02/followups/2026-11-23-kirindy-dataset/CH06-additions.md",
+      "paragraph_map": "research/batches/B02/followups/2026-11-23-kirindy-dataset/paragraph-map.json",
+      "replaces": null,
+      "insert_after": "R2-CH06-P034",
+      "old_text_sha256": null,
+      "source_ids": [
+        "S-B02-056",
+        "S-B02-074"
+      ],
+      "claim_ids": [
+        "C-B02-141",
+        "C-B02-142"
+      ],
+      "reason": "キリンディの付属原表から記録の単位を確かめた。"
+    },
+    {
+      "chapter_id": "CH10",
+      "question_ids": [
+        "Q10-02",
+        "Q10-05"
+      ],
+      "paragraph_id": "ACT-CH10-P001",
+      "text_sha256": "716fa910697b43863fea49968225d2b452fb52a2f7e45f507b4c710c541b1523",
+      "manuscript": "research/batches/B05/followups/2026-11-23-scientific-continuation/CH10-revision.md",
+      "paragraph_map": "research/batches/B05/followups/2026-11-23-scientific-continuation/paragraph-map.json",
+      "replaces": "ME-CH10-P001",
+      "insert_after": null,
+      "old_text_sha256": "acbf1207436d697905d2718f28ddd95844676f17babedbbfd712be4fbb1b5401",
+      "source_ids": [
+        "S-B05-022",
+        "S-B05-010"
+      ],
+      "claim_ids": [
+        "C-B05-074",
+        "C-B05-075"
+      ],
+      "reason": "出版社補足の模型条件・集計範囲の確認を本文へ反映。"
+    },
+    {
+      "chapter_id": "CH20",
+      "question_ids": [
+        "Q20-02",
+        "Q20-05"
+      ],
+      "paragraph_id": "NAD-CH20-P001",
+      "text_sha256": "88dff4bf13a887917450dd715605963bad35f227e2449f9188141970b5f2e63f",
+      "manuscript": "research/batches/B10/followups/2026-11-23-scientific-continuation/CH20-additions.md",
+      "paragraph_map": "research/batches/B10/followups/2026-11-23-scientific-continuation/paragraph-map.json",
+      "replaces": null,
+      "insert_after": "SEL-CH20-P013",
+      "old_text_sha256": null,
+      "source_ids": [
+        "S-B10-046",
+        "S-B10-021"
+      ],
+      "claim_ids": [
+        "C-B10-133"
+      ],
+      "reason": "公開表の地域欄と原記載の計測値の対応を確認。"
+    },
+    {
+      "chapter_id": "CH20",
+      "question_ids": [
+        "Q20-03",
+        "Q20-05"
+      ],
+      "paragraph_id": "NAD-CH20-P002",
+      "text_sha256": "aa998ce0241176bad4f3b27e6713dd2f62eb7dd132a99da2bc24de1f9bacf700",
+      "manuscript": "research/batches/B10/followups/2026-11-23-scientific-continuation/CH20-additions.md",
+      "paragraph_map": "research/batches/B10/followups/2026-11-23-scientific-continuation/paragraph-map.json",
+      "replaces": null,
+      "insert_after": "NAD-CH20-P001",
+      "old_text_sha256": null,
+      "source_ids": [
+        "S-B10-047"
+      ],
+      "claim_ids": [
+        "C-B10-134",
+        "C-B10-135"
+      ],
+      "reason": "公開表の地域欄と原記載の計測値の対応を確認。"
+    },
+    {
+      "chapter_id": "CH22",
+      "question_ids": [
+        "Q22-03",
+        "Q22-04"
+      ],
+      "paragraph_id": "SC-CH22-P001",
+      "text_sha256": "e18c02048d2db80d5094b961db478bd9d6dd6e42470d8b166cf17a505a0b2704",
+      "manuscript": "research/batches/B11/followups/2026-11-23-scientific-continuation/CH22.md",
+      "paragraph_map": "research/batches/B11/followups/2026-11-23-scientific-continuation/paragraph-map.json",
+      "replaces": "HH-CH22-P012",
+      "insert_after": null,
+      "old_text_sha256": "52f8a962f709ff5a25626d176a7f3a091648244641ac47337a835898f2618b8b",
+      "source_ids": [
+        "S-B11-023",
+        "S-B11-026",
+        "S-B11-028"
+      ],
+      "claim_ids": [
+        "C-B11-051",
+        "C-B11-053"
+      ],
+      "reason": "Belonの1588年パリ刊本の原頁を版ごとに比較。"
+    },
+    {
+      "chapter_id": "CH23",
+      "question_ids": [
+        "Q23-02",
+        "Q23-04",
+        "Q23-05"
+      ],
+      "paragraph_id": "SC-CH23-P001",
+      "text_sha256": "2c9a25ca1ce753830cd4574206904e1ad083394b7eb26387ddae45d384b0f64b",
+      "manuscript": "research/batches/B12/followups/2026-11-23-scientific-continuation/CH23.md",
+      "paragraph_map": "research/batches/B12/followups/2026-11-23-scientific-continuation/paragraph-map.json",
+      "replaces": "HH-CH23-P015",
+      "insert_after": null,
+      "old_text_sha256": "4eaa615bbe1e169f8adef362dbc7b960e88ff5a899f61373d424ec91927891ba",
+      "source_ids": [
+        "S-B12-002",
+        "S-B12-008"
+      ],
+      "claim_ids": [
+        "C-B12-027",
+        "C-B12-029",
+        "C-B12-030"
+      ],
+      "reason": "マダガスカル語記事と英訳刊本の該当頁を確認。"
+    },
+    {
+      "chapter_id": "CH23",
+      "question_ids": [
+        "Q23-02",
+        "Q23-04",
+        "Q23-05"
+      ],
+      "paragraph_id": "SC-CH23-P002",
+      "text_sha256": "39048c6ecf9056ec5e09fafffb70901a3139f7e9fafefa31d73fbce1e853c9e9",
+      "manuscript": "research/batches/B12/followups/2026-11-23-scientific-continuation/CH23.md",
+      "paragraph_map": "research/batches/B12/followups/2026-11-23-scientific-continuation/paragraph-map.json",
+      "replaces": null,
+      "insert_after": "R2-CH23-P023",
+      "old_text_sha256": null,
+      "source_ids": [
+        "S-B12-009",
+        "S-B12-010"
+      ],
+      "claim_ids": [
+        "C-B12-031",
+        "C-B12-032"
+      ],
+      "reason": "マダガスカル語記事と英訳刊本の該当頁を確認。"
+    },
+    {
+      "chapter_id": "CH03",
+      "question_ids": [
+        "Q03-04"
+      ],
+      "paragraph_id": "RCI-CH03-P001",
+      "text_sha256": "427682e2b48222bd492319b7f6173a3b903ec724bf109288f8f0334ca86323f8",
+      "manuscript": "research/batches/B01/followups/2026-11-23-recovery-inputs/CH03-replacement.md",
+      "paragraph_map": "research/batches/B01/followups/2026-11-23-recovery-inputs/paragraph-map.json",
+      "replaces": "ME-CH03-P003",
+      "insert_after": null,
+      "old_text_sha256": "ba9fd298d3e40470023347f236bc90e10e299d7edc934aef193e9ca8cb7abc83",
+      "source_ids": [
+        "S-B01-002"
+      ],
+      "claim_ids": [
+        "C-B01-162"
+      ],
+      "reason": "再確認したTolleyの配布12ファイルの範囲を明示。"
+    },
+    {
+      "chapter_id": "CH25",
+      "question_ids": [
+        "Q25-01",
+        "Q25-02"
+      ],
+      "paragraph_id": "RB-CH25-P006",
+      "text_sha256": "4949633b700dee954623c7cf9efa275c29aad4ef1b65c9f039461a8dae1ba58a",
+      "manuscript": "research/batches/B14/followups/2026-11-23-recovery-browne/chapters/CH25.md",
+      "paragraph_map": "research/batches/B14/followups/2026-11-23-recovery-browne/paragraph-map.json",
+      "replaces": "P-CH25-006",
+      "insert_after": null,
+      "old_text_sha256": "1328d5336fc11e0f0f866f057b3935092e3aa4ba8d31459fc8cdacce4fcf903f",
+      "source_ids": [
+        "S-B14-018",
+        "S-B11-008"
+      ],
+      "claim_ids": [
+        "C-B14-067"
+      ],
+      "reason": "Browneの1646年刊と1672年刊該当箇所を照合。"
+    },
+    {
+      "chapter_id": "CH28",
+      "question_ids": [
+        "Q28-02",
+        "Q28-04"
+      ],
+      "paragraph_id": "RT-CH28-P021",
+      "text_sha256": "d936ee821e62ec13862b4bb45f3c8aaaef6543ad900baaab0742f32ba5b476c7",
+      "manuscript": "research/batches/B16/followups/2026-11-23-recovery-trade/chapters/CH28.md",
+      "paragraph_map": "research/batches/B16/followups/2026-11-23-recovery-trade/paragraph-map.json",
+      "replaces": "R2-CH28-P021",
+      "insert_after": null,
+      "old_text_sha256": "4cb30873be0a3175b2e0513e6dd35ee15d9ab457a973a2ef962b13d9ea8f3388",
+      "source_ids": [
+        "S-B16-001"
+      ],
+      "claim_ids": [
+        "C-B16-039"
+      ],
+      "reason": "公式手引きと対象版決議の条件を精密化。"
+    },
+    {
+      "chapter_id": "CH28",
+      "question_ids": [
+        "Q28-01",
+        "Q28-02",
+        "Q28-04"
+      ],
+      "paragraph_id": "RT-CH28-P022",
+      "text_sha256": "0f8ad99fe298260d2b3d79606b1002123e6fc52a560d7143153f74879405d55f",
+      "manuscript": "research/batches/B16/followups/2026-11-23-recovery-trade/chapters/CH28.md",
+      "paragraph_map": "research/batches/B16/followups/2026-11-23-recovery-trade/paragraph-map.json",
+      "replaces": "HH-CH28-P022",
+      "insert_after": null,
+      "old_text_sha256": "1999de70fc62b2d3d28c5e4d0a7bfb14f41df441960e3b4541eaaaaa28ea2563",
+      "source_ids": [
+        "S-B16-008",
+        "S-B16-001"
+      ],
+      "claim_ids": [
+        "C-B16-040"
+      ],
+      "reason": "公式手引きと対象版決議の条件を精密化。"
+    },
+    {
+      "chapter_id": "CH30",
+      "question_ids": [
+        "Q30-03"
+      ],
+      "paragraph_id": "RCV-CH30-P001",
+      "text_sha256": "af587e5944d311f088324d6a2bdb65a6361bdf34e2e9bfc915b1bf35f71bb08b",
+      "manuscript": "research/batches/B18/followups/2026-11-23-recovery-videos/CH30-additions.md",
+      "paragraph_map": "research/batches/B18/followups/2026-11-23-recovery-videos/paragraph-map.json",
+      "replaces": null,
+      "insert_after": "ME-CH30-P004",
+      "old_text_sha256": null,
+      "source_ids": [
+        "S-B18-004"
+      ],
+      "claim_ids": [
+        "C-B18-081"
+      ],
+      "reason": "原図表・動画と試料、測定、再生時間の対応を再確認。"
+    },
+    {
+      "chapter_id": "CH30",
+      "question_ids": [
+        "Q30-03"
+      ],
+      "paragraph_id": "RCV-CH30-P002",
+      "text_sha256": "95295567f90c1768ca18b7852f1b6137f990fdc1cbb2b3efaa2bad9d81c0db99",
+      "manuscript": "research/batches/B18/followups/2026-11-23-recovery-videos/CH30-additions.md",
+      "paragraph_map": "research/batches/B18/followups/2026-11-23-recovery-videos/paragraph-map.json",
+      "replaces": null,
+      "insert_after": "RCV-CH30-P001",
+      "old_text_sha256": null,
+      "source_ids": [
+        "S-B18-004",
+        "S-B18-005"
+      ],
+      "claim_ids": [
+        "C-B18-082",
+        "C-B18-083"
+      ],
+      "reason": "原図表・動画と試料、測定、再生時間の対応を再確認。"
+    }
+  ],
+  "newly_accepted_questions": [],
+  "newly_accepted_chapters": []
+}

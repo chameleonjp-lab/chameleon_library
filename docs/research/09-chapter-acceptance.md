@@ -38,4 +38,9 @@
 
 ## 2026年11月23日の個別審査
 
-基準は変更せず、[30章・150問の点検](audits/2026-11-23/scientific-completion/chapter-acceptance-assessment.md)と[個別の受入決定](question-decisions.json)を追加した。現行提案ではQ20-01・Q28-02を明示範囲で受け入れ、章全体の受入は0章である。本文との対応があること、説明として十分であること、科学的受入を分けて記録する。
+基準は変更せず、[30章・150問の点検](audits/2026-11-23/scientific-completion/chapter-acceptance-assessment.md)と[個別の受入決定](question-decisions.json)を追加した。PR #44でQ20-01・Q28-02を明示範囲で受け入れた。本文との対応があること、説明として十分であること、科学的受入を分けて記録する。
+
+
+## Draft PR #45での再判定
+
+30章すべての本文と正式150問の対応を[章別の記録](audits/2026-11-23/scientific-continuation/chapter-status.json)に照合しました。今回の科学的受入はQ20-01とQ28-02の計2問、章全体の受入は0章です。Q28-02は公式資料を再確認した取引記号の2段落へ受入記録を結び直しました。受入範囲は公式取引記録の六項目の意味です。原資料と改訂版を照合した範囲は[採用段落の記録](audits/2026-11-23/scientific-continuation/selected-paragraphs.json)からたどれます。

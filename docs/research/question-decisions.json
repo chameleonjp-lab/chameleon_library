@@ -181,12 +181,12 @@
           "text_sha256": "267755757d2e532fa8aad66bf3fd163f5b649d5a8bce1b3625a644b395a5301d"
         },
         {
-          "paragraph_id": "R2-CH28-P021",
-          "text_sha256": "4cb30873be0a3175b2e0513e6dd35ee15d9ab457a973a2ef962b13d9ea8f3388"
+          "paragraph_id": "RT-CH28-P021",
+          "text_sha256": "d936ee821e62ec13862b4bb45f3c8aaaef6543ad900baaab0742f32ba5b476c7"
         },
         {
-          "paragraph_id": "HH-CH28-P022",
-          "text_sha256": "1999de70fc62b2d3d28c5e4d0a7bfb14f41df441960e3b4541eaaaaa28ea2563"
+          "paragraph_id": "RT-CH28-P022",
+          "text_sha256": "0f8ad99fe298260d2b3d79606b1002123e6fc52a560d7143153f74879405d55f"
         },
         {
           "paragraph_id": "R2-CH28-P023",
@@ -232,10 +232,65 @@
           "role": "adjudicator_primary_check",
           "path": "docs/research/audits/2026-11-23/scientific-completion/q28-adjudication-primary-check.json",
           "sha256": "72d3ebd6b64af6083391b5973fb0e203eed03a1d784cba646a91273b6a9c6f2c"
+        },
+        {
+          "role": "continuation_independent_recheck",
+          "path": "docs/research/audits/2026-11-23/scientific-continuation/navigation-independent.json",
+          "sha256": "1accb04d89e6a9e95468e841cd34eaa5f0dbe7f33c8dc7487a3fe433e9ed8f34"
+        },
+        {
+          "role": "continuation_revised_manifest",
+          "path": "research/batches/B16/followups/2026-11-23-recovery-trade/drafts/v0.3-revised/manifest.json",
+          "sha256": "a88d37fab22b6b99e3d0213aa04f479ccc6b24c207adaf54f15868cced0050cb"
+        },
+        {
+          "role": "continuation_substantive_recheck",
+          "path": "research/batches/B16/followups/2026-11-23-recovery-trade/reviews/independent-v0.3-recheck.json",
+          "sha256": "a562375bca3a381a4dce47685a5b1ff54dba11eddd9548a12fd06be30dc863c1"
         }
       ],
       "whole_chapter_accepted": false,
-      "unresolved_ticket_note": "旧票を削除・閉鎖しない。定義原文の取得と数量・個別許可の未確定を分けて進捗を記録する。"
+      "unresolved_ticket_note": "旧票を削除・閉鎖しない。定義原文の取得と数量・個別許可の未確定を分けて進捗を記録する。",
+      "continuation_binding": {
+        "date_jst": "2026-11-23",
+        "adjudicator": "/root",
+        "independent_reviewer": "/root/review_navigation",
+        "previous_body_evidence": [
+          {
+            "paragraph_id": "HH-CH28-P009",
+            "text_sha256": "996b7eec11319dd08275e0f94e0062db1411cf3734b9bc5a0e6079799b21f355"
+          },
+          {
+            "paragraph_id": "R2-CH28-P010",
+            "text_sha256": "2defdc4b122a67baf44a23994a05ce1b482c2e1f5ec2097dac43c516289ee5aa"
+          },
+          {
+            "paragraph_id": "HH-CH28-P011",
+            "text_sha256": "44026deabb79db10d8cc1b21739622390ee5aa94e60cc16db6d92a953b4f487d"
+          },
+          {
+            "paragraph_id": "R2-CH28-P014",
+            "text_sha256": "267755757d2e532fa8aad66bf3fd163f5b649d5a8bce1b3625a644b395a5301d"
+          },
+          {
+            "paragraph_id": "R2-CH28-P021",
+            "text_sha256": "4cb30873be0a3175b2e0513e6dd35ee15d9ab457a973a2ef962b13d9ea8f3388"
+          },
+          {
+            "paragraph_id": "HH-CH28-P022",
+            "text_sha256": "1999de70fc62b2d3d28c5e4d0a7bfb14f41df441960e3b4541eaaaaa28ea2563"
+          },
+          {
+            "paragraph_id": "R2-CH28-P023",
+            "text_sha256": "8f5ef7f2443e0c1923c39a16d0d7dfde963d89968f98153ebe9b7967c3bcff15"
+          },
+          {
+            "paragraph_id": "R2-CH28-P024",
+            "text_sha256": "63dd03ddb7860206399c9f226be10706fa66cd8b061616aa0c4ba32e71f28af4"
+          }
+        ],
+        "reason": "独立に再確認した2段落に置換した。R・C・F欄の定義と対象版の明示が進む。ほか6段落、受入範囲、未解決の扱いは維持。過去の証拠はそのまま参照する。"
+      }
     }
   ]
 }

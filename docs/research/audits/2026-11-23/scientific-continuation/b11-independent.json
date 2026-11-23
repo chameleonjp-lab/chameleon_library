@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/review_specimens",
+  "author": "/root/history",
+  "review_type": "別担当AIによる原資料の再取得・固定稿と台帳の照合",
+  "recorded_at_utc": "2026-11-23T12:50:27+00:00",
+  "scope": "第22章の第2巻第34章の章末と引用文を刊本画像で確認。版を越える伝達経路や自然史上の再観察は未判定。",
+  "initial": {
+    "target": {
+      "version": "v0.1-initial",
+      "manifest_path": "research/batches/B11/followups/2026-11-23-scientific-continuation/drafts/v0.1-initial/manifest.json",
+      "manifest_sha256": "e44273d723ea20fc4d3f0aac50dc421821dbf7d2ffb86b5a5b3220af720138e6",
+      "files": [
+        {
+          "path": "CH22.md",
+          "bytes": 847,
+          "sha256": "d9e38b45703dadd465b335d56c9f67963a7aecbabc7425fda022773154754a7e"
+        },
+        {
+          "path": "paragraph-map.json",
+          "bytes": 3654,
+          "sha256": "6496eba48ad38549c0397c703d566f7c3465d6389e821adb87240737be1005e4"
+        },
+        {
+          "path": "records.json",
+          "bytes": 6421,
+          "sha256": "e08bd00ccc9c7594618bd5486be1a4f62699cce2f2999efaffce123296007d43"
+        }
+      ]
+    },
+    "decision": "changes_requested",
+    "checks": "固定3ファイルのバイト数とSHA256、段落本文・SHA・文字数、旧段落の本文SHAを確認。"
+  },
+  "independent_source_checks": [
+    {
+      "source_id": "S-B11-023",
+      "check": "この個体本の第34章末尾は舌の射出の速さの弓弩による比喩で終わり、直後が第35章の見出し。舌・胃・腸を列挙する一文はこの章末にはない。",
+      "files": [
+        {
+          "url": "https://archive.org/download/gri_observations00belo/page/n239",
+          "locator": "1553年Paris刊 f.106v、仏文の第34章末尾から第35章見出し",
+          "bytes": 969665,
+          "sha256": "32082d17df099d02a8641ae397e8a352d9018600708d1d860915d4a588f01ea7"
+        }
+      ]
+    },
+    {
+      "source_id": "S-B11-026",
+      "check": "標題紙のAnvers・Jean Steelsius・1555、印刷p.185の第34章見出しを確認。p.186下部に舌・胃・腸を挙げて当時の見方に反論する一文があり、p.187に次章。",
+      "files": [
+        {
+          "url": "https://archive.org/download/bub_gb_V8RN-i5LdmIC/page/n6",
+          "locator": "1555年Anvers刊の標題紙",
+          "bytes": 388996,
+          "sha256": "993ffc3d2f5e4dc9f8ba2b0b8daa582b05eaef934d13bd0b6459cc83fe6a0978"
+        },
+        {
+          "url": "https://archive.org/download/bub_gb_V8RN-i5LdmIC/page/n392",
+          "locator": "印刷p.185、第34章の見出しと起点",
+          "bytes": 495292,
+          "sha256": "f0341af1b28523c05e2a6ac65b99f3de5960afb818c1994e7b9e8e46547d5ec6"
+        },
+        {
+          "url": "https://archive.org/download/bub_gb_V8RN-i5LdmIC/page/n393",
+          "locator": "印刷p.186下部、第34章末尾",
+          "bytes": 507131,
+          "sha256": "c6f525389c95e9cbd1ed3405506540aca8f271c6456040d351a7e8187f0aafe0"
+        },
+        {
+          "url": "https://archive.org/download/bub_gb_V8RN-i5LdmIC/page/n394",
+          "locator": "印刷p.187、第35章の始まり",
+          "bytes": 499844,
+          "sha256": "c5edd37f1747c1f2eaa1658e4a11dde6c15e9db1ec5845ea6f38c799fc4441bc"
+        }
+      ]
+    },
+    {
+      "source_id": "S-B11-028",
+      "check": "独立に取得した3枚のSHA256が作成者の台帳と一致。標題紙にParis・Hierosme de Marnef・Guillaume Cauellatの未亡人・MDLXXXVIII。p.232末からp.233冒頭の第34章末尾に舌・胃・腸に言及する同趣旨の一文があり、第35章の見出しより前。",
+      "files": [
+        {
+          "url": "https://archive.org/download/lesobseruations00belogoog/page/n3",
+          "locator": "1588年Paris刊の標題紙",
+          "bytes": 1335700,
+          "sha256": "ca310850fef8ec114ed659babafe13d4953185e839c0ae75d06fdd4f801b8855"
+        },
+        {
+          "url": "https://archive.org/download/lesobseruations00belogoog/page/n256",
+          "locator": "印刷p.232の第34章見出しと本文",
+          "bytes": 1663928,
+          "sha256": "8d89f970d19b2a1b82f689a06266984728266ed79ddf4de140d9f040ec97835b"
+        },
+        {
+          "url": "https://archive.org/download/lesobseruations00belogoog/page/n257",
+          "locator": "印刷p.233の第34章末尾と第35章見出し",
+          "bytes": 1598214,
+          "sha256": "46a890816a35d450a17c75058e4409130190fa39e26062834f66dcf6101ca318"
+        }
+      ]
+    }
+  ],
+  "catalogue_check": {
+    "title_url": "https://archive.org/metadata/lesobseruations00belogoog",
+    "original_copy_provenance": "Internet Archiveの目録のcontributor/sponsorを標題紙の刊行者と区別。",
+    "unavailable_or_partial": [
+      {
+        "date": 1554,
+        "url": "https://batyr.univ-tours.fr/fr/ouvrage/728/",
+        "access": "BnF Arsenal 4-H-302の書誌あり。Gallicaの原頁とIIIFは403。"
+      },
+      {
+        "date": 1555,
+        "url": "https://bibale.irht.cnrs.fr/numelyo.php/93856",
+        "access": "Lyon Rés 147413の書誌。Paris刊の該当原頁は未取得。"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "RB-01",
+      "finding": "1555年と表示された電子抜粋の底本を特定できていないという既刊本文の範囲が削られている。",
+      "fixed_check": "本文の最終文に底本未確定を戻した。"
+    },
+    {
+      "id": "RB-02",
+      "finding": "版の共通記述と独立した観察の区別が台帳の文言から読み取りにくい。",
+      "fixed_check": "同趣旨の文をそれぞれの刊本の独立観察または解剖に数えないと限定。第25章の別個の胃内容物記述と区別している。1555年の該当箇所はp.186下部まで指定。"
+    },
+    {
+      "id": "RB-03",
+      "finding": "画像取得先に閲覧モード指定が混在し、別環境で画像を再現しにくい。",
+      "fixed_check": "再取得でHTTP200とSHA256一致を確認した /download/ のURLを3枚に設定。閲覧用と分けた。"
+    }
+  ],
+  "recheck": {
+    "target": {
+      "version": "v0.3-revised",
+      "manifest_path": "research/batches/B11/followups/2026-11-23-scientific-continuation/drafts/v0.3-revised/manifest.json",
+      "manifest_sha256": "ec7514e4e328d3809ce606ba4151934b3bd235beeeaeab7fd683dbd173c92ac3",
+      "files": [
+        {
+          "path": "CH22.md",
+          "bytes": 935,
+          "sha256": "62c28e054d8189d51593fb51ba63affc1d076cca28af0e709638bef7adc65c49"
+        },
+        {
+          "path": "paragraph-map.json",
+          "bytes": 3821,
+          "sha256": "98589211ba39686fd6a03a63768e6cfc722c498a2132ea73b22951a8b06838ef"
+        },
+        {
+          "path": "records.json",
+          "bytes": 6650,
+          "sha256": "845e7d373cb21eb3a1bc0d59cfcff634f336372bcb53f5e360fbb23c68cb458d"
+        },
+        {
+          "path": "review-decisions.json",
+          "bytes": 1485,
+          "sha256": "c17305495829a7b7c13b84f74f4825d37794feee63955a0737828a0a59d9587a"
+        },
+        {
+          "path": "README.md",
+          "bytes": 893,
+          "sha256": "4078df57d96920be160b5bc9fa6cdf00d01010b44fba8bf74d9df68ebb91adf6"
+        }
+      ]
+    },
+    "decision": "scoped_manuscript_evidence_cleared",
+    "checks": "固定5ファイルのバイト数とSHA256、現行稿との同一性、v0.1・v0.2の各固定ハッシュ、段落の本文・SHA・文字数および置換元を確認。",
+    "paragraphs": [
+      {
+        "id": "SC-CH22-P001",
+        "characters": 287,
+        "action": "HH-CH22-P012を置換"
+      }
+    ],
+    "scientific_acceptance_changes": [],
+    "whole_chapter_acceptance": false,
+    "remaining": "1554年刊と1555年Paris刊の第34章原頁、文の初出、電子抜粋の底本、Browneが使った版と引用の経路。"
+  }
+}

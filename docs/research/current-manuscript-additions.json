@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "edition_cutoff": "2026-11-20",
-  "base_main": "1b91d3ebfc904563159bce564c10bdd705fd7035",
-  "note": "PR43は2026-11-23 01:17:24JSTにmainへマージ済み。main実ファイルはc7540be4と同一で、200235字969段落を再集計した。今回の追加・置換を最新mainから新しいmain向けDraft PRとして提案する。旧稿・固定稿と元IDは保持し、閲覧複製は計数しない。",
+  "base_main": "597a364dea4fc98d5d1d74b01aa897e7ab12919d",
+  "note": "PR #44をマージしたmainを起点に、原資料または現行候補の再確認を済ませた段落をDraft PR #45へ採用する。既存の本文・固定稿・番号を残し、章別閲覧用の複製は本文字数に加算しない。",
   "segments": [
     {
       "chapter_id": "CH20",
@@ -409,6 +409,112 @@
       "manuscript_path": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/CH30-revision.md",
       "paragraph_map": "research/batches/B19/followups/2026-11-23-mechanisms-evolution/paragraph-map.json",
       "selected": true
+    },
+    {
+      "chapter_id": "CH03",
+      "origin": "2026-11-23-B01-scientific-continuation",
+      "manuscript_path": "research/batches/B01/followups/2026-11-23-scientific-continuation/CH03-revision.md",
+      "paragraph_map": "research/batches/B01/followups/2026-11-23-scientific-continuation/paragraph-map.json",
+      "paragraph_ids": [
+        "SCF-CH03-P001",
+        "SCF-CH03-P002",
+        "SCF-CH03-P003"
+      ],
+      "selected": true
+    },
+    {
+      "chapter_id": "CH06",
+      "origin": "2026-11-23-B02-kirindy-dataset",
+      "manuscript_path": "research/batches/B02/followups/2026-11-23-kirindy-dataset/CH06-additions.md",
+      "paragraph_map": "research/batches/B02/followups/2026-11-23-kirindy-dataset/paragraph-map.json",
+      "paragraph_ids": [
+        "KIR-CH06-P001"
+      ],
+      "selected": true
+    },
+    {
+      "chapter_id": "CH10",
+      "origin": "2026-11-23-B05-scientific-continuation",
+      "manuscript_path": "research/batches/B05/followups/2026-11-23-scientific-continuation/CH10-revision.md",
+      "paragraph_map": "research/batches/B05/followups/2026-11-23-scientific-continuation/paragraph-map.json",
+      "paragraph_ids": [
+        "ACT-CH10-P001"
+      ],
+      "selected": true
+    },
+    {
+      "chapter_id": "CH20",
+      "origin": "2026-11-23-B10-scientific-continuation",
+      "manuscript_path": "research/batches/B10/followups/2026-11-23-scientific-continuation/CH20-additions.md",
+      "paragraph_map": "research/batches/B10/followups/2026-11-23-scientific-continuation/paragraph-map.json",
+      "paragraph_ids": [
+        "NAD-CH20-P001",
+        "NAD-CH20-P002"
+      ],
+      "selected": true
+    },
+    {
+      "chapter_id": "CH22",
+      "origin": "2026-11-23-B11-scientific-continuation",
+      "manuscript_path": "research/batches/B11/followups/2026-11-23-scientific-continuation/CH22.md",
+      "paragraph_map": "research/batches/B11/followups/2026-11-23-scientific-continuation/paragraph-map.json",
+      "paragraph_ids": [
+        "SC-CH22-P001"
+      ],
+      "selected": true
+    },
+    {
+      "chapter_id": "CH23",
+      "origin": "2026-11-23-B12-scientific-continuation",
+      "manuscript_path": "research/batches/B12/followups/2026-11-23-scientific-continuation/CH23.md",
+      "paragraph_map": "research/batches/B12/followups/2026-11-23-scientific-continuation/paragraph-map.json",
+      "paragraph_ids": [
+        "SC-CH23-P001",
+        "SC-CH23-P002"
+      ],
+      "selected": true
+    },
+    {
+      "chapter_id": "CH03",
+      "origin": "2026-11-23-B01-recovery-inputs",
+      "manuscript_path": "research/batches/B01/followups/2026-11-23-recovery-inputs/CH03-replacement.md",
+      "paragraph_map": "research/batches/B01/followups/2026-11-23-recovery-inputs/paragraph-map.json",
+      "paragraph_ids": [
+        "RCI-CH03-P001"
+      ],
+      "selected": true
+    },
+    {
+      "chapter_id": "CH25",
+      "origin": "2026-11-23-B14-recovery-browne",
+      "manuscript_path": "research/batches/B14/followups/2026-11-23-recovery-browne/chapters/CH25.md",
+      "paragraph_map": "research/batches/B14/followups/2026-11-23-recovery-browne/paragraph-map.json",
+      "paragraph_ids": [
+        "RB-CH25-P006"
+      ],
+      "selected": true
+    },
+    {
+      "chapter_id": "CH28",
+      "origin": "2026-11-23-B16-recovery-trade",
+      "manuscript_path": "research/batches/B16/followups/2026-11-23-recovery-trade/chapters/CH28.md",
+      "paragraph_map": "research/batches/B16/followups/2026-11-23-recovery-trade/paragraph-map.json",
+      "paragraph_ids": [
+        "RT-CH28-P021",
+        "RT-CH28-P022"
+      ],
+      "selected": true
+    },
+    {
+      "chapter_id": "CH30",
+      "origin": "2026-11-23-B18-recovery-videos",
+      "manuscript_path": "research/batches/B18/followups/2026-11-23-recovery-videos/CH30-additions.md",
+      "paragraph_map": "research/batches/B18/followups/2026-11-23-recovery-videos/paragraph-map.json",
+      "paragraph_ids": [
+        "RCV-CH30-P001",
+        "RCV-CH30-P002"
+      ],
+      "selected": true
     }
   ],
   "replacements": [
@@ -621,6 +727,46 @@
       "old_paragraph_id": "CH30-RECOVERY-P025",
       "new_paragraph_id": "ME-CH30-P007",
       "reason": "今回の原資料と独立確認に基づき該当本文を置換。"
+    },
+    {
+      "old_paragraph_id": "R2-CH03-P015",
+      "new_paragraph_id": "SCF-CH03-P001",
+      "reason": "原報告p.77と後続の同一標本・測年資料を照合。"
+    },
+    {
+      "old_paragraph_id": "ME-CH10-P001",
+      "new_paragraph_id": "ACT-CH10-P001",
+      "reason": "出版社補足の模型条件・集計範囲の確認を本文へ反映。"
+    },
+    {
+      "old_paragraph_id": "HH-CH22-P012",
+      "new_paragraph_id": "SC-CH22-P001",
+      "reason": "Belonの1588年パリ刊本の原頁を版ごとに比較。"
+    },
+    {
+      "old_paragraph_id": "HH-CH23-P015",
+      "new_paragraph_id": "SC-CH23-P001",
+      "reason": "マダガスカル語記事と英訳刊本の該当頁を確認。"
+    },
+    {
+      "old_paragraph_id": "ME-CH03-P003",
+      "new_paragraph_id": "RCI-CH03-P001",
+      "reason": "再確認したTolleyの配布12ファイルの範囲を明示。"
+    },
+    {
+      "old_paragraph_id": "P-CH25-006",
+      "new_paragraph_id": "RB-CH25-P006",
+      "reason": "Browneの1646年刊と1672年刊該当箇所を照合。"
+    },
+    {
+      "old_paragraph_id": "R2-CH28-P021",
+      "new_paragraph_id": "RT-CH28-P021",
+      "reason": "公式手引きと対象版決議の条件を精密化。"
+    },
+    {
+      "old_paragraph_id": "HH-CH28-P022",
+      "new_paragraph_id": "RT-CH28-P022",
+      "reason": "公式手引きと対象版決議の条件を精密化。"
     }
   ],
   "editorial_inserts": [

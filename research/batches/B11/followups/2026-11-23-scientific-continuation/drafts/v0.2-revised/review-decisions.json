@@ -1,0 +1,27 @@
+{
+  "reviewer": "/root/review_specimens",
+  "review_type": "別担当AIによる初稿の確認",
+  "initial_manifest": {
+    "path": "research/batches/B11/followups/2026-11-23-scientific-continuation/drafts/v0.1-initial/manifest.json",
+    "sha256": "e44273d723ea20fc4d3f0aac50dc421821dbf7d2ffb86b5a5b3220af720138e6"
+  },
+  "evidence": "別担当が1588年刊の標題紙・pp.232–233を再取得してSHA256と画像を照合し、1553年刊章末と1555年Anvers刊の標題紙・第34章原頁を直接確認した。",
+  "decisions": [
+    {
+      "id": "RB-01",
+      "decision": "採用",
+      "change": "電子抜粋が使った刊本が未確定であることを本文に残した。"
+    },
+    {
+      "id": "RB-02",
+      "decision": "採用",
+      "change": "別刊本に同じ趣旨の文章があることを、それぞれの刊本の独立観察や解剖記録に数えないと記した。"
+    }
+  ],
+  "other_changes": [
+    "1555年Anvers刊の末尾を印刷p.186下部（n393）へ特定。1588年刊の提供館をInternet Archiveの書誌から補った。"
+  ],
+  "followup_recheck": "改訂版固定済み。独立再確認待ち。",
+  "human_peer_review": false,
+  "scientific_acceptance_completed": false
+}

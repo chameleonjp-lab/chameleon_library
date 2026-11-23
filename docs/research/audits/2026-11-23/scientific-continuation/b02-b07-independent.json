@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/review_fossils",
+  "reviewer_role": "本文と台帳の作成担当とは別のAI",
+  "review_date": "2026-11-23",
+  "B02": {
+    "scope": "第6章の追補1段落 KIR-CH06-P001、資料S-B02-074、主張C-B02-141/142、U-B02-040への接続。",
+    "targets": [
+      {
+        "version": "v0.1-initial",
+        "manifest_sha256": "3e06231e381d79df75ae9e5c999e88c911117ccd744721df0ed96c9f86859573",
+        "decision": "比較の分母を本文でも明確にする。"
+      },
+      {
+        "version": "v0.2-revised",
+        "manifest_sha256": "4977eef4e5061d58d503da0cf65f5eab99fd0b81f8b2ae25236433a64a313e41",
+        "verified_files": 6,
+        "version_integrity": "固定6点のバイト数、SHA256と現行候補の一致を確認。",
+        "decision": "BD-01とBD-02の反映を確認し、追補の採用に同意。",
+        "scientific_acceptance": false
+      },
+      {
+        "version": "v0.3-revised",
+        "manifest_sha256": "f75a06ce53cc14b671e5595ed846209bc7517f15104c4dfe50ba402d9b187397",
+        "verified_files": 6,
+        "version_integrity": "固定6点のバイト数、SHA256、現行候補との一致を確認。v0.2の本文段落とデータ表は同じ。B07資料への参照が同じ担当内のファイル順序の指定から区別されたことを確認。",
+        "decision": "BD-01・02を保持するv0.3の採用に同意。",
+        "scientific_acceptance": false
+      }
+    ],
+    "source_checks": [
+      {
+        "source_id": "S-B02-074",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5595997.1/41598_2017_11701_MOESM1_ESM.xlsx",
+        "retrieval": "独立に原表を取得。73172バイト、MD5 86f1f6a3e27c79d7d8ef5056cd9e322e。",
+        "sha256": "f10e643c5aa298ee3740cbcabca32a73e28f3459fae7eb7ccb9073db5e1cb812",
+        "locator": "Capure-mark-recapture studyシートのA1:J1466。シート名のCapureは配布表の表記。",
+        "check": "D列labordi、H列adultを保ち、E列maleとfemaleを別に数えた。I列の数値だけを別に集計し、cmをmmへ換算した。雄398行、数値397行、欠損I883、平均99.41561712846348 mm、標本標準偏差8.838966639091845 mm。雌526行、数値526行、平均73.20722433460077 mm、標本標準偏差3.663569050225286 mm。行623/640のLM151、行145/213のLF132は各2日付に捕獲回1・2を確認。"
+      },
+      {
+        "source_id": "S-B02-056",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5595997.1/PMC5595997.1.pdf",
+        "sha256": "731cba4fe46b66dacc239cc50f54dc11988368b44fc4fca40fad5073e5f5a121",
+        "locator": "原論文印刷p.2 Resultsの成体頭胴長平均、p.4 Methodsの捕獲・成体分類・個体標識。",
+        "check": "紙面の雄100.3±8.62 mm（n=344）、雌73.3±3.7 mm（n=500）を確認。公開表の単純抽出から掲載値は再現しなかった。分析の選択行や繰り返し測定処理を特定していない。"
+      }
+    ],
+    "findings": [
+      {
+        "id": "BD-01",
+        "issue": "初稿本文は頭胴長の平均の分母と比べる際、成体と記された全行と数値のある行を本文で区別していなかった。",
+        "resolution": "改訂本文に雄398/397行、雌526/526行と雄1行の頭胴長欠損を明記。数値のある397/526行を分母344/500と比較する形を再確認した。"
+      },
+      {
+        "id": "BD-02",
+        "issue": "B02の既存検索が保留したEckhardtの学位論文の2019年／2020年の意味を、新しく確認したB07の資料へ結べる。",
+        "resolution": "改訂の記録と案内がS-B07-020を指す。学位論文本文は未取得であることも明記した。"
+      }
+    ],
+    "retained_limits": "原論文の解析用元表・対象行・繰り返し処理は未確定。算術再計算結果を掲載値の正誤判定や独立個体数として扱わない。Q06-05と章全体の科学的受入の条件は別。"
+  },
+  "B07": {
+    "scope": "S-B07-020の学位論文書誌、L-B07-044/045、U-B07-006。本文の新規採用なし。",
+    "target": {
+      "version": "v0.1-initial",
+      "manifest_sha256": "79b3ce9f80b8650b50bb1443b3d6275c60f23c5ff4f362557ed7f286baf9f1b7",
+      "verified_files": 2,
+      "decision": "公的書誌と検索結果の記録として承認。",
+      "scientific_acceptance": false
+    },
+    "metadata_checks": [
+      {
+        "url": "https://ediss.uni-goettingen.de/oai/request?verb=GetRecord&metadataPrefix=xMetaDissPlus&identifier=oai:ediss.uni-goettingen.de:21.11130/00-1735-0000-0005-151A-7",
+        "check": "独立に取得したXMLのdcterms:dateAcceptedが2019-12-11、dcterms:issuedが2020-12-10。OAI応答時刻を記すため初回と独立取得でバイト列全体のSHA256は別。"
+      },
+      {
+        "url": "https://portal.dnb.de/opac/showFullRecord?currentResultId=idn%3D%221223171655%22%26any&currentPosition=0",
+        "check": "別担当が取得した原HTMLのSHA256が台帳と一致し、HochschulschriftはGöttingenの2019年学位論文、Erscheinungsdatumは2020。独立再取得では照合画面へ変わり、書誌本文の確認に当初の原HTMLを使用した。"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1016/j.ijppaw.2019.09.010",
+        "check": "独立取得の対象DOIに空のrelation、update-to・updated-byなし。訂正の不存在を意味しない。"
+      }
+    ],
+    "retained_limits": "学位論文本文・付録、2019年の個別採便資料や訂正は未確認。847/883、6月8試料と57.1%の関係は未解決。"
+  }
+}
