@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "version": "v0.1-initial",
+  "date_checked": "2026-11-23",
+  "edition_cutoff": "2026-11-20",
+  "all_chapter_primary_sources_reread": false,
+  "sources": [
+    {
+      "access_id": "SA-RB-001",
+      "source_id": "S-B14-018",
+      "existing_record_path": "research/batches/B14/followups/2026-11-22-history-book/records.json",
+      "existing_source_medium": "1646版を掲げるShe-philosopher電子転写",
+      "access_update": "同じ著作・1646刊のマイクロフィルム由来画像の該当頁を追加確認。既存転写の取得履歴を上書きしない。",
+      "url": "https://archive.org/details/bim_early-english-books-1641-1700_pseudodoxia-epidemica_browne-sir-thomas_1646",
+      "metadata_url": "https://archive.org/metadata/bim_early-english-books-1641-1700_pseudodoxia-epidemica_browne-sir-thomas_1646",
+      "image_zip_url": "https://archive.org/download/bim_early-english-books-1641-1700_pseudodoxia-epidemica_browne-sir-thomas_1646/bim_early-english-books-1641-1700_pseudodoxia-epidemica_browne-sir-thomas_1646_jp2.zip",
+      "edition": "標題紙でLondon: Printed by T.H. forEdwardDod, 1646を確認。",
+      "holding_metadata": "InternetArchive catalogue B5159、microfilm IA40310616-72。原所蔵個体の現物請求記号はこの取得メタデータだけでは未確定。",
+      "copy_relation_limit": "既存の電子転写が用いた個体本と、今回の画像個体本の同一性は確定していない。同年の異刷を網羅していない。",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "read_scope": "標題紙、刊行許可文、印刷p157–158の原画像。今回の本文に使う比較はp157の一段落。",
+      "original_source_reopened": true,
+      "original_images_checked": true,
+      "whole_work_read": false,
+      "raw_pages": [
+        {
+          "leaf_index": 0,
+          "label": "無頁の刊行許可文。1645年3月14日。刊行年と区別。",
+          "zip_member": "bim_early-english-books-1641-1700_pseudodoxia-epidemica_browne-sir-thomas_1646_jp2/bim_early-english-books-1641-1700_pseudodoxia-epidemica_browne-sir-thomas_1646_0000.jp2",
+          "source_image_bytes": 3175205,
+          "source_image_sha256": "374137abb10209a3147c36bc9f36c8a56a43fa3a59fbb3454c9d653e5072e49e",
+          "image_cache": "/workspace/scratch/4d11c6628e18/q28_source_cache/browne1646_leaf0.png",
+          "raw_image_cache": "/workspace/scratch/4d11c6628e18/q28_source_cache/browne1646_leaf0.jp2",
+          "stored_in_repository": false,
+          "visually_checked": true
+        },
+        {
+          "leaf_index": 2,
+          "label": "標題紙。London、T.H.forEdwardDod、1646。",
+          "zip_member": "bim_early-english-books-1641-1700_pseudodoxia-epidemica_browne-sir-thomas_1646_jp2/bim_early-english-books-1641-1700_pseudodoxia-epidemica_browne-sir-thomas_1646_0002.jp2",
+          "source_image_bytes": 3780251,
+          "source_image_sha256": "1a8a51735bfd2ce79c9a3fa6e012c7a217f989083f8ec0ab2a0245bdb33d9580",
+          "image_cache": "/workspace/scratch/4d11c6628e18/q28_source_cache/browne1646_leaf2.png",
+          "raw_image_cache": "/workspace/scratch/4d11c6628e18/q28_source_cache/browne1646_leaf2.jp2",
+          "stored_in_repository": false,
+          "visually_checked": true
+        },
+        {
+          "leaf_index": 176,
+          "label": "印刷p157。Book3、ChapXXI。観察報告を列記する段落。",
+          "zip_member": "bim_early-english-books-1641-1700_pseudodoxia-epidemica_browne-sir-thomas_1646_jp2/bim_early-english-books-1641-1700_pseudodoxia-epidemica_browne-sir-thomas_1646_0176.jp2",
+          "source_image_bytes": 4000107,
+          "source_image_sha256": "3296a4b6bc0d2c09c38f7ae65b57b67b47735393349da45c2c5fa74e458758e5",
+          "image_cache": "/workspace/scratch/4d11c6628e18/q28_source_cache/browne1646_leaf176.png",
+          "raw_image_cache": "/workspace/scratch/4d11c6628e18/q28_source_cache/browne1646_leaf176.jp2",
+          "stored_in_repository": false,
+          "visually_checked": true
+        },
+        {
+          "leaf_index": 177,
+          "label": "印刷p158。栄養器官・舌の説明。今回の置換段落はp157だけを用いる。",
+          "zip_member": "bim_early-english-books-1641-1700_pseudodoxia-epidemica_browne-sir-thomas_1646_jp2/bim_early-english-books-1641-1700_pseudodoxia-epidemica_browne-sir-thomas_1646_0177.jp2",
+          "source_image_bytes": 3801676,
+          "source_image_sha256": "46ebd11303936c303368954fe568f27c4a90a5fd2329bc9ebf336e59eaa39a9e",
+          "image_cache": "/workspace/scratch/4d11c6628e18/q28_source_cache/browne1646_leaf177.png",
+          "raw_image_cache": "/workspace/scratch/4d11c6628e18/q28_source_cache/browne1646_leaf177.jp2",
+          "stored_in_repository": false,
+          "visually_checked": true
+        }
+      ],
+      "retrieval_method": "公式metadataからデータサーバと公開ZIPを特定。ZIP中央目録と対象メンバーだけをHTTP Rangeで取得し、メンバーCRCを照合して原画像を展開。BookReaderImages.php経由は404で、成功した取得とは数えない。",
+      "retrieval_refs": [
+        "turn712259750view0",
+        "turn500312550search0"
+      ],
+      "unread_scope": [
+        "印刷p159–163の原画像",
+        "1646全冊・全異刷・転写底本個体",
+        "1672原刊画像と中間版",
+        "Landius/Scaliger等の全原記録"
+      ],
+      "independent_review_completed": false
+    },
+    {
+      "access_id": "SA-RB-002",
+      "source_id": "S-B11-008",
+      "url": "https://penelope.uchicago.edu/pseudodoxia/pseudo321.html",
+      "edition": "電子頁が明記する1672年第6版、III.xxi、印刷pp172–179相当。",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "read_scope": "章冒頭と、Bellonius、Peireschius/EmanuelVizzanius、本人の観察がない旨へ続く段落、続く栄養器官・舌の段落。",
+      "original_text_reopened": true,
+      "original_images_checked": false,
+      "whole_work_read": false,
+      "retrieval_refs": [
+        "turn501746794view0"
+      ],
+      "unread_scope": [
+        "1672原刊画像",
+        "全著作",
+        "中間版の変更初出"
+      ],
+      "independent_review_completed": false
+    },
+    {
+      "access_id": "SA-RB-003",
+      "source_id": "S-B14-018",
+      "url": "https://www.she-philosopher.com/library/browne-chameleon_Pt2.html",
+      "edition": "1646 pp157–163を掲げる既存電子転写。",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "read_scope": "章冒頭、観察報告の列挙、栄養器官・舌の説明を画像位置の確認と照合に使う。",
+      "original_images_checked": false,
+      "whole_work_read": false,
+      "retrieval_refs": [
+        "turn501746794view1"
+      ],
+      "unread_scope": [
+        "転写全体の校合",
+        "同転写が用いた個体本の同定"
+      ],
+      "independent_review_completed": false
+    }
+  ]
+}

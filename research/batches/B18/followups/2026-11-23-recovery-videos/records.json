@@ -2,7 +2,7 @@
   "schema_version": 1,
   "batch": "B18",
   "edition_cutoff": "2026-11-20",
-  "scope": "既存S-B18-004/005の追加確認。初稿固定時点で科学的受入なし。",
+  "scope": "既存S-B18-004/005の追加確認。初稿独立レビューを反映した修正稿。質問の科学的受入は増やさない。",
   "new_sources": [],
   "new_claims": [
     {
@@ -16,10 +16,11 @@
       "source_ids": [
         "S-B18-004"
       ],
-      "claim": "図3cは別々のSASS3試料から3測定、図3eは粒子分散液3試料、図2は独立3測定、出版社組版の図5eは独立3試験と記載する。6周期を独立材料6個とは数えない。",
+      "claim": "図3cは別々のSASS3試料から3測定、図3eは粒子分散液3試料、図2の誤差棒は独立3測定、出版社組版の図5eの誤差棒は独立3試験に基づくと記載する。6周期を独立材料6個とは数えない。",
       "exact_locations": [
         "pp.9920–9921 Figs2/3 captions",
-        "p.9923 Fig.5e caption"
+        "p.9923 Fig.5e caption",
+        "p.9922 right column, photothermal conversion paragraph: aqueous particle dispersion"
       ],
       "importance": "条件と分母の区別",
       "kind": "原資料の再確認と新取得動画",
@@ -31,7 +32,7 @@
       "paragraph_ids": [
         "RCV-CH30-P001"
       ],
-      "independent_review": "初稿固定・別担当確認前",
+      "independent_review": "v0.1別担当確認済み。2件の修正を採用しv0.2固定。修正稿再確認は別票。",
       "study_count_note": "既存Dong2019の同一研究。動画5ファイルを5独立研究として加算しない。"
     },
     {
@@ -62,7 +63,7 @@
       "paragraph_ids": [
         "RCV-CH30-P002"
       ],
-      "independent_review": "初稿固定・別担当確認前",
+      "independent_review": "v0.1別担当確認済み。2件の修正を採用しv0.2固定。修正稿再確認は別票。",
       "study_count_note": "既存Dong2019の同一研究。動画5ファイルを5独立研究として加算しない。"
     },
     {
@@ -93,7 +94,7 @@
       "paragraph_ids": [
         "RCV-CH30-P002"
       ],
-      "independent_review": "初稿固定・別担当確認前",
+      "independent_review": "v0.1別担当確認済み。2件の修正を採用しv0.2固定。修正稿再確認は別票。",
       "study_count_note": "既存Dong2019の同一研究。動画5ファイルを5独立研究として加算しない。"
     }
   ],
@@ -161,5 +162,6 @@
     }
   ],
   "scientific_completion": false,
-  "independent_review_completed": false
+  "independent_review_completed": false,
+  "version": "v0.2-revised"
 }

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "source_id": "S-B07-006",
+  "provider": "NIH NLM NCBI PubMed Central Article Datasets on AWS",
+  "provider_documentation": "https://pmc.ncbi.nlm.nih.gov/tools/pmcaws/",
+  "license": "CC BY",
+  "is_manuscript": false,
+  "metadata_path": "/workspace/scratch/4d11c6628e18/recovery-primary-cache/eckhardt2019/PMC6812308.1.json",
+  "files": [
+    {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6812308.1/PMC6812308.1.pdf",
+      "saved_path": "/workspace/scratch/4d11c6628e18/recovery-primary-cache/eckhardt2019/PMC6812308.1.pdf",
+      "status": 200,
+      "bytes": 1033598,
+      "sha256": "d06aa5dd737a4dafc6431ca4434642be0296892f19c0c87eb20216a5816c101b",
+      "md5": "c1988f7b7039ee958717f97217228a85",
+      "published_md5": "c1988f7b7039ee958717f97217228a85",
+      "md5_match": true,
+      "checked_at_utc": "2026-11-23T02:37:59.268514+00:00",
+      "redistributed_in_repository": false
+    },
+    {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6812308.1/PMC6812308.1.txt",
+      "saved_path": "/workspace/scratch/4d11c6628e18/recovery-primary-cache/eckhardt2019/PMC6812308.1.txt",
+      "status": 200,
+      "bytes": 60773,
+      "sha256": "dd21602f3dca8d1dc3d846880d4d923bb9fdd163c0aef854779a672e14e8fb8f",
+      "md5": "f7355fbe4dd618dd18c9e76cc6e0a32c",
+      "published_md5": "f7355fbe4dd618dd18c9e76cc6e0a32c",
+      "md5_match": true,
+      "checked_at_utc": "2026-11-23T02:37:59.014521+00:00",
+      "redistributed_in_repository": false
+    },
+    {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6812308.1/PMC6812308.1.xml",
+      "saved_path": "/workspace/scratch/4d11c6628e18/recovery-primary-cache/eckhardt2019/PMC6812308.1.xml",
+      "status": 200,
+      "bytes": 142430,
+      "sha256": "7958227f7b3db15f577a9ee4f9cd6827e0e7c7cffcf50d6c26364f8631fea2a2",
+      "md5": "75c8561eb94eadd9096bb9592f23b111",
+      "published_md5": "75c8561eb94eadd9096bb9592f23b111",
+      "md5_match": true,
+      "checked_at_utc": "2026-11-23T02:37:59.099346+00:00",
+      "article_title": "Parasite burden in a short-lived chameleon, Furcifer labordi",
+      "doi": [
+        "10.1016/j.ijppaw.2019.09.010"
+      ],
+      "supplementary_material_count": 0,
+      "redistributed_in_repository": false
+    }
+  ],
+  "review_status": "author_check_only",
+  "raw_file_storage": "outside_repository_scratch_cache",
+  "metadata_sha256": "96f7e5c107e0c40349fa51224da9daeb0f4270f766d038fe9635ca2282f4be99"
+}

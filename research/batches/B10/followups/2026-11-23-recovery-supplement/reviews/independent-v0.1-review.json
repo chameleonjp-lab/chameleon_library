@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "review_id": "B10-RS-INDEPENDENT-V01",
+  "reviewer": "/root/q28_history",
+  "author": "/root/q20_species",
+  "reviewed_at_utc": "2026-11-23T02:44:56.470123+00:00",
+  "edition_cutoff": "2026-11-20",
+  "taxonomic_frame": {
+    "species": 241,
+    "genera": 12,
+    "changed": false
+  },
+  "target": {
+    "manifest_path": "research/batches/B10/followups/2026-11-23-recovery-supplement/drafts/v0.1-initial/manifest.json",
+    "manifest_sha256": "ac1c70b3fc8614da1abf72fe6587e3b81128f2bf5f8402c9ee7b983708af0987",
+    "version": "v0.1-initial",
+    "files_verified": 7
+  },
+  "judgment": "科学的な限定判断と本文0段落は支持。検索ログと追加記録の構造を訂正後に再確認。",
+  "scientific_content_supported_within_stated_scope": true,
+  "independent_review_completed": true,
+  "independent_recheck_completed": false,
+  "scientific_acceptance_completed": false,
+  "whole_chapter_accepted": false,
+  "human_peer_review": false,
+  "scope": "補足DOCX全構成・原図・描画1頁、C130–132の根拠、PDF総頁数、NHM原応答と検索仕様、本文0段落判断。旧Q20全問、全標本、全40頁の本文の再審査ではない。",
+  "file_checks": [
+    {
+      "path": "CH20-additions.md",
+      "sha256": "2957e56ee5a946eb3d755ae9aa312d4523551266c3d056189ed30766273e660b",
+      "matches_manifest": true
+    },
+    {
+      "path": "README.md",
+      "sha256": "0b8f29694606d46f9a6c2bc24600a2bc0ae879c6021337f8ac880f6ffbf493e2",
+      "matches_manifest": true
+    },
+    {
+      "path": "input-manifest.json",
+      "sha256": "b2adee02f1c6bac9fe3dfc6d26af683b9b68361f7d056b90f0eeba36e353b8f6",
+      "matches_manifest": true
+    },
+    {
+      "path": "nhm-query-log.json",
+      "sha256": "8519745d72535c4d1ea61de2890b488d0e5749acd9b9e6f1330014741d0e9b6f",
+      "matches_manifest": true
+    },
+    {
+      "path": "paragraph-map.json",
+      "sha256": "f19b7673a32c632db6dba5f6399b7545ca86d2d065b2dfa502b680c3c6a65260",
+      "matches_manifest": true
+    },
+    {
+      "path": "records.json",
+      "sha256": "3efb57b8660eb0c18a91509760df5cc06156d616960467cabe08c270f1143f3b",
+      "matches_manifest": true
+    },
+    {
+      "path": "source-access.json",
+      "sha256": "68b7d3f7edc48c7c3f41ceeb853d1bbb0c9ec5f265489134ca3c9d1cd5334744",
+      "matches_manifest": true
+    }
+  ],
+  "base_input_checks": [
+    {
+      "path": "research/batches/B10/followups/2026-11-23-selection-originals/records.json",
+      "sha256": "c0ca2a83e293cc67ee46ab1a47289e277ffddcc4a84c48bcbae53098be6dbd43",
+      "matches_manifest": true
+    },
+    {
+      "path": "research/batches/B10/followups/2026-11-23-selection-originals/source-access.json",
+      "sha256": "3244155b11dc3e03f0057b0166145b0926e19529d3aa5124ae1eeea710f22df4",
+      "matches_manifest": true
+    },
+    {
+      "path": "research/batches/B10/followups/2026-11-23-selection-originals/paragraph-map.json",
+      "sha256": "e465bfb62bd35b2edf30077cadda06caaa19a0f56cf3622466423519bbab1bb9",
+      "matches_manifest": true
+    },
+    {
+      "path": "research/batches/B10/followups/2026-11-23-selection-originals/CH20-additions.md",
+      "sha256": "9a3b8c297686e21d77215e92250a1496789155d90e682c1f3e3d707ab701448a",
+      "matches_manifest": true
+    }
+  ],
+  "primary_sources_read": [
+    {
+      "source_id": "S-B10-044",
+      "url": "https://binary.pensoft.net/file/1601491",
+      "doi": "10.3897/vz.76.e178403.suppl1",
+      "cache_path": "/workspace/scratch/4d11c6628e18/q20_source_cache/nadz_supplement.docx",
+      "sha256": "51c0e8fe84c8df50242244618a7532ee4395c4dc5ddfcdd276eed3910575c6a0",
+      "bytes": 243647,
+      "read_scope": "原DOCX内の全XML本文、書誌・著者・図説明、原ファイルに含まれる唯一のimage1.jpeg、全1頁の描画画像。",
+      "original_page_image_checked": "/workspace/scratch/4d11c6628e18/q20_source_cache/supplement-render/page-1.png",
+      "embedded_image_sha256": "668ec87d609c9a5b2cf2da4f98debac2f26a6110fe31fec7b83889acfbcd9cd2",
+      "package_structure": "画像1件。表1件・1セルは本文を持たず空。追加の添付測定表・Excel等の埋込みはない。",
+      "confirmed": "mPTPのFigureS1と図説明があり、個体別形態測定表・登録簿・正式訂正文を含まない。",
+      "publication_date_limit": "DOCXメタデータは作成・更新2026-03-19。これは公表日の証明ではない。親論文の公表2026-04-21と補足リンクは出版社XML/末頁で確認。補足固有の日付は未確定との原稿留保を維持。",
+      "fresh_network_attempt": "2026-11-23に独立に再取得を試みたがHTTP403。親から提供された取得済み原ファイルを別担当として読んだ。"
+    },
+    {
+      "source_id": "S-B10-021",
+      "url": "https://vertebrate-zoology.arphahub.com/article/178403/download/pdf/",
+      "cache_path": "/workspace/scratch/4d11c6628e18/q20_source_cache/nadz2026.pdf",
+      "sha256": "c2b6ab79f4e531c6e288cee39af20593621b08d15200f75fa1829bee68edb4d9",
+      "page_count": 40,
+      "read_scope": "PDF総頁数の計算、最初の印刷p207・末頁246のテキスト、出版社XMLの公表日とsupplementary-material欄。",
+      "confirmed": "40頁で印刷207–246。XML/末頁はFilesS1,S2の見出しとDOCX形式、同じFigureS1説明、原ファイルURL1601491を持つ。",
+      "unread_scope": "今回の独立確認では形態解析・標本全体を再計算していない。全40頁の本文読了ではない。"
+    },
+    {
+      "source_id": "S-B10-045",
+      "url": "https://data.nhm.ac.uk/api/3/action/vds_multi_query",
+      "documentation_url": "https://data.nhm.ac.uk/api.html",
+      "read_scope": "作者保存の3原応答JSON全文の構造とtotal、個体番号、SHA。保存された公式query schemaとAPI v1.0.0仕様の検索・version欄。",
+      "response_checks": [
+        {
+          "name": "target_current",
+          "sha256": "8e58a4be8a1a35ff73986bb5e916e4e27440de6b7c46918057bf8ed25f2eca19"
+        },
+        {
+          "name": "target_cutoff",
+          "sha256": "8e58a4be8a1a35ff73986bb5e916e4e27440de6b7c46918057bf8ed25f2eca19"
+        },
+        {
+          "name": "positive_control",
+          "sha256": "5a2793b5417763d3c8228ef57b622f22e26df5fb1cb6893118f26a51c92fb87e"
+        }
+      ],
+      "confirmed": "対象2検索の保存原応答total0。対照はtotal1、data.catalogNumber2022.612、data._id9474027。string_containsのfields[]は全欄検索でsearchと同じ機能と仕様に明記。versionはUNIX epochからのミリ秒。1795186799000は2026-11-20T14:59:59Z=日本時間23:59:59。",
+      "fresh_network_attempt": "同じ3要求を別担当が再送したが各HTTP403。新しいAPI応答で再現したとは扱わず、作者保存の原応答を独立に検証した範囲に限定。",
+      "limitations": "0件は公開検索で取得できなかった意味。標本不存在・全台帳未登録・性の訂正を証明しない。"
+    }
+  ],
+  "claim_assessment": {
+    "C-B10-130": "支持。全DOCXの内容と表/画像構成から、取得したファイルに測定票等がないと限定して言える。FilesS1,S2と実体FigureS1の食い違いを保持し、別S2不存在へ一般化していない。",
+    "C-B10-131": "支持。PDF40頁・印刷207–246・SHAを確認。旧版の全42頁という管理誤記の訂正は本文科学主張を変えない。",
+    "C-B10-132": "保存原応答の範囲で支持。現在のWeb再取得は403のため、今回独立に同じ0/0/1をオンラインで再現したとはしない。対照の番号をログへ正しく残す必要がある。"
+  },
+  "body_assessment": {
+    "new_paragraphs": 0,
+    "replacements": 0,
+    "body_change_required": false,
+    "checked_paragraph_id": "SEL-CH20-P013",
+    "text_sha256": "4eef659a27541c07c7e91919caf65952b047bc192fcf4e4a9aaf50961c9c1c70",
+    "hash_verified": true,
+    "reason": "旧段落は原測定票/博物館記録が得られるまで二つの測定値を併記すると述べる。今回の補足はその証拠を提供しないため、条件は変わらない。統合CH20を検索し、この補足未取得やPDF42頁を本文で述べる段落は確認されなかった。F.labordiの別補足を混同して修正していない。",
+    "not_claimed": "補足の系統樹を無価値と判断したのではない。今回の対象である形態不一致を解く新資料ではなく、この取得報告だけで本文を増やさないという判断。"
+  },
+  "findings": [
+    {
+      "id": "B10-RS-R01",
+      "severity": "low",
+      "category": "evidence_traceability",
+      "target": "nhm-query-log.json positive_control.record_numbers",
+      "problem": "原応答はresult.records[0].data.catalogNumber=2022.612を持つが、固定ログはrecord_numbers:[null]となる。元応答の入れ子を取り違えて記録したとみられる。",
+      "requested_change": "data.catalogNumberを使いrecord_numbers:[\"2022.612\"]に直す。data._id=9474027も識別欄として残せる。元応答SHA・件数・本文は変更しない。",
+      "blocks_scientific_content": false,
+      "blocks_package_acceptance_until_corrected": true,
+      "author_notified": true,
+      "author_response": "採用する旨を確認。"
+    },
+    {
+      "id": "B10-RS-R02",
+      "severity": "medium",
+      "category": "record_schema",
+      "target": "records.json new_body_paragraphs",
+      "problem": "未定義のnew_キーnew_body_paragraphsが既存validate_research.pyの追加記録検査でinvalid_followup_shapeを生む。rootが先に検出し、レビュー担当も実装の条件を読んで確認した。",
+      "requested_change": "既存の追加記録キーを増やさず、body_paragraphs_added等の管理メタデータ名へ変更する。数0と本文0段落の判断は保持する。",
+      "blocks_scientific_content": false,
+      "blocks_package_acceptance_until_corrected": true,
+      "reported_by": "/root; independently checked against scripts/validate_research.py by /root/q28_history",
+      "author_notified": true,
+      "author_response": "body_paragraphs_addedへ改名する旨を確認。"
+    }
+  ],
+  "limits": [
+    "本確認は人間の学術査読ではない。",
+    "旧Q20-01の受入経路や全種別記述は今回再審査していない。",
+    "取得済み原資料を独立に読んだ。外部URLへの今回の再取得は403で、新規ネット取得を成功扱いしない。",
+    "新規独立研究0、個体0、本文0、受入追加0。"
+  ],
+  "recheck_request": "v0.1を保持。2指摘の採否を記録してv0.2を固定し、保存原応答と修正ログの一致、未定義new_キーなし、本文0、manifest、原資料SHAを再確認する。"
+}

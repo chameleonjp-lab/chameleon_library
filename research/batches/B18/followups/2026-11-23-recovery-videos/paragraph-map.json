@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "version": "v0.1-initial",
+  "version": "v0.2-revised",
   "edition_cutoff": "2026-11-20",
   "base_commit": "40e8d3315e4913230c1990c1800b2eb8cf63ad93",
   "paragraphs": [
     {
       "paragraph_id": "RCV-CH30-P001",
       "chapter_id": "CH30",
-      "text": "同じ論文でも、測った回数と、別々の材料の数は図ごとに確かめる。Dongらの図3cは、白色光を当てた別々の材料3試料から得た3測定のばらつきを示す。図3eの3試料は、粒子を水に分散させた液であり、完成した人工皮膚3枚ではない。図2は独立した3測定、図5eは独立した3試験と説明するが、この表記だけで、どの図も別々に製作した3個を使ったとは決められない。図5eで繰り返した6周期も、6個の材料を意味しない。試料を替えた確認と、同じ試料での繰り返しを分けることが、再現性を読むために必要になる。",
+      "text": "同じ論文でも、測った回数と、別々の材料の数は図ごとに確かめる。Dongらの図3cは、白色光を当てた別々の材料3試料から得た3測定のばらつきを示す。図3eの3試料は、粒子を水に分散させた液であり、完成した人工皮膚3枚ではない。図2のばらつきを示す線には独立した3測定、図5eの線には独立した3試験を用いたと説明される。ただし、この表記だけで、どの図も別々に製作した3個を使ったとは決められない。図5eで繰り返した6周期も、6個の材料を意味しない。試料を替えた確認と、同じ試料での繰り返しを分けることが、再現性を読むために必要になる。",
       "claim_ids": [
         "C-B18-081"
       ],
@@ -17,11 +17,11 @@
       "question_ids": [
         "Q30-03"
       ],
-      "exact_locations": "出版社組版PDF pp.9920–9921 Fig.2/3; p.9923 Fig.5e caption",
+      "exact_locations": "出版社組版PDF pp.9920–9921 Fig.2/3; p.9923 Fig.5e caption; p.9922右段 光熱変換効率を述べる段落（水に分散した粒子）",
       "limitations": "図の独立測定・独立試験を独立製作数へ変換しない。図3eは粒子分散液。",
       "scientific_acceptance": false,
-      "text_sha256": "98bcfd5d4c638905e30efb8ac4066da55173bcd87c8245c77fc0c86f56abffe2",
-      "body_characters_excluding_whitespace": 244,
+      "text_sha256": "af587e5944d311f088324d6a2bdb65a6361bdf34e2e9bfc915b1bf35f71bb08b",
+      "body_characters_excluding_whitespace": 265,
       "source_manuscript": "research/batches/B18/followups/2026-11-23-recovery-videos/CH30-additions.md",
       "insert_after_paragraph_id": "ME-CH30-P004"
     },
@@ -49,5 +49,5 @@
       "insert_after_paragraph_id": "RCV-CH30-P001"
     }
   ],
-  "selection_note": "独立確認待ちの2段落追加候補。既存の本文・固定稿は変更しない。"
+  "selection_note": "独立初稿レビュー2件を反映した修正固定稿。修正稿の別担当再確認と採用前。"
 }

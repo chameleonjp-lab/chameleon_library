@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "researcher": "/root/q20_species",
+  "research_date": "2026-11-23",
+  "edition_cutoff": "2026-11-20",
+  "scope": "補足取得、PDF総頁数訂正、公開台帳検索。旧取得履歴と固定稿は不変。",
+  "sources": [
+    {
+      "access_id": "A-B10-RECOVERY-01",
+      "source_id": "S-B10-044",
+      "url": "https://binary.pensoft.net/file/1601491",
+      "doi": "10.3897/vz.76.e178403.suppl1",
+      "retrieved_at_utc": "2026-11-23T02:35:16.104805+00:00",
+      "http_status": 200,
+      "full_text_acquired": true,
+      "full_pdf_obtained": false,
+      "format": "DOCX",
+      "full_work_read_to_end": true,
+      "reading_unit": "今回取得した1頁の補足ファイル",
+      "primary_source_relevant_part_read": true,
+      "original_page_image_checked": true,
+      "locations_read": [
+        "DOCX描画第1頁、Figure S1",
+        "DOCX本文と画像の構成。1セル表は空。"
+      ],
+      "retrieval": {
+        "status": 200,
+        "bytes": 243647,
+        "sha256": "51c0e8fe84c8df50242244618a7532ee4395c4dc5ddfcdd276eed3910575c6a0",
+        "cache_path": "/workspace/scratch/4d11c6628e18/q20_source_cache/nadz_supplement.docx",
+        "rendered_pages": 1
+      },
+      "rendered_page_cache": "/workspace/scratch/4d11c6628e18/q20_source_cache/supplement-render/page-1.png",
+      "rendered_pdf_cache": "/workspace/scratch/4d11c6628e18/q20_source_cache/supplement-render/nadz_supplement.pdf",
+      "findings": [
+        "Figure S1のmPTP樹形図。形態の測定票・正式訂正なし。"
+      ],
+      "not_obtained_or_not_read": [
+        "元解析入力と再実行",
+        "Files S1,S2と実体Figure S1との出版社側の説明"
+      ],
+      "prior_access_reference": {
+        "path": "research/batches/B10/followups/2026-11-23-selection-originals/source-access.json",
+        "source_id": "S-B10-021",
+        "prior_status": "補足DOCX HTTP403未取得",
+        "overwrite_prior": false
+      },
+      "independent_review": {
+        "completed": false,
+        "reviewer": null
+      },
+      "independent_replication_added": false,
+      "third_party_originals_in_repository": false
+    },
+    {
+      "access_id": "A-B10-RECOVERY-02",
+      "source_id": "S-B10-021",
+      "url": "https://vertebrate-zoology.arphahub.com/article/178403/download/pdf/",
+      "retrieved_at_utc": "2026-11-23T02:35:16.104805+00:00",
+      "http_status": 200,
+      "full_text_acquired": true,
+      "full_pdf_obtained": true,
+      "full_work_read_to_end": false,
+      "primary_source_relevant_part_read": true,
+      "original_page_image_checked": true,
+      "actual_pdf_pages": 40,
+      "printed_pages": "207–246",
+      "locations_read": [
+        "p.211 Morphology",
+        "p.215 Table3",
+        "pp.224–225 franklinae type data/Table5",
+        "p.228 Habitat/type series",
+        "pp.230–231 goodallae variation/natural history",
+        "p.232 Table6",
+        "p.246 Appendix1/supplement description"
+      ],
+      "retrieval": {
+        "bytes": 17115252,
+        "sha256": "c2b6ab79f4e531c6e288cee39af20593621b08d15200f75fa1829bee68edb4d9",
+        "cache_path": "/workspace/scratch/4d11c6628e18/q20_source_cache/nadz2026.pdf"
+      },
+      "xml_retrieval": {
+        "bytes": 447056,
+        "sha256": "12900c406b6cb900621191d0f9a6086ce2bd4c209e8d8179b9f335d3bdf6a5cb",
+        "cache_path": "/workspace/scratch/4d11c6628e18/q20_source_cache/nadz2026.xml"
+      },
+      "same_sha_as_prior": true,
+      "metadata_correction": {
+        "old_path": "research/batches/B10/followups/2026-11-23-selection-originals/source-access.json",
+        "old_source_id": "S-B10-021",
+        "old_value": "全42頁",
+        "correct_value": "全40頁（印刷207–246）",
+        "affects_body_claim": false,
+        "old_file_preserved": true
+      },
+      "not_obtained_or_not_read": [
+        "原論文全40頁の読了",
+        "個体別原測定票",
+        "正式訂正文",
+        "PEM/NHMUK現物の登録簿"
+      ],
+      "independent_review": {
+        "completed": false,
+        "reviewer": null
+      },
+      "independent_replication_added": false,
+      "third_party_originals_in_repository": false
+    },
+    {
+      "access_id": "A-B10-RECOVERY-03",
+      "source_id": "S-B10-045",
+      "url": "https://data.nhm.ac.uk/dataset/collection-specimens",
+      "retrieved_at_utc": "2026-11-23T02:35:16.104805+00:00",
+      "api_url": "https://data.nhm.ac.uk/api/3/action/vds_multi_query",
+      "full_text_acquired": false,
+      "primary_source_relevant_part_read": true,
+      "scope": "限定検索応答のみ。カタログ全体の取得ではない。",
+      "query_log": "nhm-query-log.json",
+      "actual_target_specimen_records_acquired": 0,
+      "positive_control_records_returned": 1,
+      "not_obtained_or_not_read": [
+        "2025.3273/2025.3274の個体記録・ラベル・測定値",
+        "カタログ全体の網羅調査"
+      ],
+      "independent_review": {
+        "completed": false,
+        "reviewer": null
+      },
+      "independent_replication_added": false,
+      "third_party_originals_in_repository": false
+    }
+  ],
+  "auxiliary_metadata": [
+    {
+      "url": "https://api.crossref.org/works/10.3897/vz.76.e178403",
+      "retrieval_sha256": "b862182ee668b7aab166f60e4852c4522ad8dd789f08e1f010040126b17cd2c2",
+      "result": "relation empty / update-to absent",
+      "limitation": "正式訂正不存在の証明ではない。"
+    },
+    {
+      "url": "https://zenodo.org/api/records/19704774/versions",
+      "retrieval_sha256": "d58961a011582a339e157ef30011aa0a58bad45192554210162d29b612da57ce",
+      "result": "hits.total=1、id19704774",
+      "limitation": "別の訂正出版物の不存在の証明ではない。"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "version": "v0.1-initial",
+  "edition_cutoff": "2026-11-20",
+  "owner_batch": "B14",
+  "paragraphs": [
+    {
+      "paragraph_id": "RB-CH25-P006",
+      "chapter_id": "CH25",
+      "section": "1 書かれていることと、見たこと",
+      "text": "同じ書名でも、版が違えば記述が変わる。1646年初版の157頁では、Belonの昆虫食と解剖の報告から、Browne自身には直接の観察がないという説明へ続く。1672年第6版の電子転写では、その間にPeirescとVizzaniusの飲水・食餌の記述が入る。初版の刊本画像で確かめたのは、この対応段落にその一文がないという違いである。後の版の文章に初版の年だけを添えると、その説明が以前からあったように見えてしまう。ただし、1672年の刊本画像と中間の版はまだ照合していないため、何年の改訂で加わったかはわからない。",
+      "text_sha256": "4beb39e491a9114bbeddd1b7a858d343f1ea06959b390040a84d5e5b3ca3899d",
+      "body_characters_excluding_whitespace": 258,
+      "replaces": {
+        "paragraph_id": "P-CH25-006",
+        "text_sha256": "1328d5336fc11e0f0f866f057b3935092e3aa4ba8d31459fc8cdacce4fcf903f"
+      },
+      "replaces_paragraph_id": "P-CH25-006",
+      "replaces_text_sha256": "1328d5336fc11e0f0f866f057b3935092e3aa4ba8d31459fc8cdacce4fcf903f",
+      "previous_text": "同じ書名でも、版が違えば記述が変わる。1672年第6版には、PeirescとVizzaniusによる食餌の確認への言及があるが、照合した1646年初版の同章にはその一文がない。後の版を読んで得た文章に、初版の年だけを添えると、説明が何年も前から存在したように見えてしまう。今回確かめられたのは二つの版の違いまでであり、その一文が途中のどの版から入ったかは、まだわからない。初版年と読んだ版を分けて書くのは、そのためである。",
+      "question_ids": [
+        "Q25-01",
+        "Q25-02"
+      ],
+      "claim_ids": [
+        "C-B14-067"
+      ],
+      "source_ids": [
+        "S-B14-018",
+        "S-B11-008"
+      ],
+      "source_access_ids": [
+        "SA-RB-001",
+        "SA-RB-002"
+      ],
+      "source_locations": [
+        {
+          "claim_id": "C-B14-067",
+          "source_id": "S-B14-018",
+          "locator": "1646刊画像、Book3 Ch.XXI Of the Cameleon、印刷p.157（原画像leaf176）、採餌報告列挙の段落。標題紙leaf2。"
+        },
+        {
+          "claim_id": "C-B14-067",
+          "source_id": "S-B11-008",
+          "locator": "1672年第6版III.xxiの電子転写、BelloniusからPeireschius/EmanuelVizzanius、本人観察の断りへ続く段落。Web取得行19。"
+        }
+      ],
+      "claim_record_paths": [
+        "research/batches/B14/followups/2026-11-23-recovery-browne/records.json"
+      ],
+      "manuscript_path": "research/batches/B14/followups/2026-11-23-recovery-browne/chapters/CH25.md",
+      "change_reason": "既存の転写同士の比較へ1646刊の原画像確認を加え、初版全章という表現を確認した対応段落へ限定する。1672側が電子転写であることを本文で明示。",
+      "independent_review_completed": false,
+      "scientific_acceptance_completed": false,
+      "whole_chapter_accepted": false,
+      "editorial_scope": "既存1段落の置換候補。前段P-CH25-005は変更しない。",
+      "manuscript_sha256": "4a511b3c941209a54ea83cb34a8e7eb3be95f0f8dca479199b5ef72ee735d3d5"
+    }
+  ],
+  "unchanged_context": [
+    {
+      "paragraph_id": "P-CH25-005",
+      "text_sha256": "6b312848588f2c7e3f441b33032402b6d3ef94b9a98c81797125b03525afe901",
+      "reason": "電子転写に基づく既存内容は1646刊p157でも確認でき、本文の書き換えは不要。"
+    }
+  ],
+  "body_paragraphs_added": 0,
+  "body_paragraphs_replaced": 1,
+  "scientific_acceptance_completed": false,
+  "whole_chapter_accepted": false
+}

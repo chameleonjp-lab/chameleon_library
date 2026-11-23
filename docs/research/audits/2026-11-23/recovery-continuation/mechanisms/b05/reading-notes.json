@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "audit_id": "RECOVERY-B05-UNRESOLVED-20261123",
+  "author": "/root/recover_local",
+  "recorded_at_utc": "2026-11-23T02:50:00.176352+00:00",
+  "canonical_repository": "chameleonjp-lab/chameleon_library",
+  "purpose": "既存の未解決点を越える元データ・補足の取得を優先し、到達範囲と不足を区切る。既調査の再確認を新発見に数えない。",
+  "retrieval_attempt_log": "../b05-retrieval-attempts.json",
+  "items": [
+    {
+      "source_id": "S-B05-002",
+      "unresolved_id": "U-B05-002",
+      "question_id": "Q10-03",
+      "doi": "10.1073/pnas.0910778107",
+      "title": "Ballistic tongue projection in chameleons maintains high performance at low temperature",
+      "publication": "PNAS 107(12), 5495–5499 (2010)",
+      "license": "今回未確認。元PDFを再配布しない。",
+      "inherited_confirmation": {
+        "records": [
+          {
+            "path": "research/batches/B05/followups/2026-11-21-primary-recheck/records.json",
+            "claim_id": "C-B05-038"
+          },
+          {
+            "path": "research/batches/B05/followups/2026-11-22-main-recovery/records.json",
+            "claim_id": "C-B05-056"
+          }
+        ],
+        "scope": "早期公開版のResultsとTable 2では既に15°C引戻し本文34.4、表69±12 W/kgの違いを確認済み。表は各個体について投射距離12.5cmへ調整した推定値を平均±標準誤差で示す。今回の新規PDF照合ではない。"
+      },
+      "new_access": [
+        {
+          "url": "https://digitalcommons.usf.edu/bin_facpub/300/",
+          "scope": "著者所属機関の書誌・要旨と公開Downloadリンクを確認。本文は含まれない。",
+          "web_ref": "turn484797649view2"
+        },
+        {
+          "url": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1299&context=bin_facpub",
+          "scope": "正式Downloadを取得試行。403でPDF未取得。"
+        },
+        {
+          "url": "https://pnas.org/doi/pdf/10.1073/pnas.0910778107",
+          "scope": "Crossref登録リンクの出版社PDFを取得試行。403で未取得。"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1073%2Fpnas.0910778107",
+          "scope": "書誌登録metadataは取得。update-toの記載なし、relationは空。訂正不存在の証明にはしない。"
+        },
+        {
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC2851764.",
+          "scope": "公式公開データセットの指定prefixは一覧0件。全公開先に原データが存在しないとはいえない。"
+        }
+      ],
+      "new_raw_pdf_retrieved": false,
+      "raw_individual_data_retrieved": false,
+      "supplement_retrieved": false,
+      "new_scientific_resolution": false,
+      "remaining": "本文と表の値の計算対象・集計法が同じかを確定できない。採用値は保留。個体別データ、元計算、正式訂正または最終版・補足の該当範囲が必要。135記録という既知の実験数を、表の推定平均の分母へそのまま置かない。"
+    },
+    {
+      "source_id": "S-B05-004",
+      "unresolved_id": "U-B05-003",
+      "question_id": "Q10-04",
+      "doi": "10.1242/jeb.203.21.3255",
+      "title": "The mechanics of prey prehension in chameleons",
+      "publication": "Journal of Experimental Biology 203, 3255–3263 (2000)",
+      "version": "著者所属機関に公開された誌面PDF",
+      "license": "原PDF表紙に© The Company of Biologists Limited 2000。今回、再配布の許諾を確認していないため原資料はrepo外に保持。",
+      "file": {
+        "url": "https://in.nau.edu/wp-content/uploads/sites/44/2018/08/Herrel-et-al.-2000-ek.pdf",
+        "bytes": 227690,
+        "sha256": "2ed6213948b2c5bc790d2c36218badd696eb74d7eb7264045af7294d24361a25",
+        "cache_path": "/workspace/scratch/4d11c6628e18/recovery-primary-cache/b05/herrel2000-nau.pdf",
+        "old_cache_comparison": [
+          {
+            "path": "/workspace/scratch/75e45bd11e3e/tongue-research-tmp/herrel2000.pdf",
+            "byte_identical": true
+          },
+          {
+            "path": "/workspace/scratch/357785cfe153/tongue-applications-source-work/herrel2000.pdf",
+            "byte_identical": true
+          }
+        ]
+      },
+      "read_scope": [
+        "誌面3257のStimulation experiment：3個体、3条件、個体ごと5回以上の反復、二元配置の分散分析を記す。",
+        "誌面3261（PDF7頁目）のFig.8、Table1、Stimulation experimentを頁画像と抽出テキストで照合。"
+      ],
+      "full_article_read": false,
+      "pdf_image_checked": "/workspace/scratch/4d11c6628e18/recovery-primary-cache/b05/herrel2000-page-07.png",
+      "conditions": {
+        "animals": {
+          "C_melleri": 2,
+          "C_calyptratus": 1
+        },
+        "conditions": [
+          "開いた管・筋刺激なし",
+          "開いた管・筋刺激あり",
+          "閉じた管・筋刺激あり"
+        ],
+        "table1_repeats_by_condition_and_animal": [
+          [
+            5,
+            7,
+            5
+          ],
+          [
+            5,
+            7,
+            7
+          ],
+          [
+            5,
+            6,
+            9
+          ]
+        ],
+        "row_group_totals": [
+          17,
+          19,
+          20
+        ],
+        "repeated_measurements_total": 56,
+        "independent_animals": 3,
+        "not_equivalent_to_natural_prey": "固定した舌とガラス管で力を測る実験。自然の餌全般の吸引寄与へ一般化しない。"
+      },
+      "printed_statistics": {
+        "individual": "F(2,45)=5.14; P<0.01",
+        "treatment": "F(2,45)=5.14; P<0.001",
+        "interaction": "F(4,45)=1.42; P>0.05"
+      },
+      "inherited_claim": "C-B05-068",
+      "progress_distinction": "著者所属機関から取得した現在の実バイトは旧2キャッシュと同一。表の56回と3個体の区別、誤差自由度45との対応不明は既存記録を再確認したもの。新しい訂正・元測定値を取得したとはしない。",
+      "raw_measurements_retrieved": false,
+      "new_scientific_resolution": false,
+      "remaining": "表の反復数と解析の対象行、除外、誤差自由度45の対応が不明。同じF表記に異なるP閾値が記される理由も不明。FまたはPを推測で訂正せず、解析表・実測値・正式訂正を待つ。"
+    },
+    {
+      "source_id": "S-B05-001",
+      "unresolved_id": "U-B05-001",
+      "question_id": "Q10-02",
+      "doi": "10.1098/rspb.2003.2637",
+      "title": "Evidence for an elastic projection mechanism in the chameleon tongue",
+      "publication": "Proceedings of the Royal Society B 271, 761–770 (2004)",
+      "license": "補足本体は今回未取得で未確認。",
+      "inherited_body_scope": "2004本文の確認を再取得成果へ数えない。今回の狙いは電子付録Aとモデル実入力。",
+      "new_access": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1691657/",
+          "scope": "公式公開案内で15209111s01.pdf（177.3KB）の配布項目を確認。",
+          "web_ref": "turn198500793search2"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/1691657/bin/15209111s01.pdf",
+          "scope": "HTTP200だが1817バイトのtext/html、準備画面。PDF署名なし。取得成功扱いにしない。",
+          "response_sha256": "fa7ea90a00df984b4e542ae9b75dcf9854b42fbd58fe07251931cb2b6c45d523"
+        },
+        {
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC1691657.",
+          "scope": "指定prefix一覧0件。記事ページには付録の存在が明記されているため、付録不存在とはしない。"
+        },
+        {
+          "url": "https://research.wur.nl/en/publications/evidence-for-an-elastic-projection-mechanism-in-the-chameleon-ton/",
+          "scope": "著者所属機関metadata・要旨。Access to DocumentはDOIで、補足実体は得られない。"
+        }
+      ],
+      "supplement_retrieved": false,
+      "model_input_retrieved": false,
+      "new_scientific_resolution": false,
+      "remaining": "電子付録Aの数式・実装・材料定数、実際の計算条件は未確認。2025年モデルと同一条件で比較できない。"
+    },
+    {
+      "source_id": "S-B05-010",
+      "unresolved_ids": [
+        "U-B05-001",
+        "U-B05-010"
+      ],
+      "question_ids": [
+        "Q10-02",
+        "Q10-05"
+      ],
+      "doi": "10.1016/j.cub.2025.07.085",
+      "title": "Convergently evolved linear actuators in ballistic tongues",
+      "publication": "Current Biology 35(17), 4229–4240.e5 (2025)",
+      "license": "本文・補足本体は未取得で今回未確認。",
+      "new_access": [
+        {
+          "url": "https://yuzeng.org/publications/",
+          "scope": "著者公開一覧の2025年項目と出版社リンクを確認。本文・データ本体の配布リンクはこの項目にない。",
+          "web_ref": "turn484797649view1"
+        },
+        {
+          "url": "https://www.cell.com/current-biology/fulltext/S0960-9822%2825%2901030-9",
+          "scope": "著者一覧からの公式リンクは403。",
+          "web_ref": "turn739849600view0"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0960982225010309",
+          "scope": "出版社本文の直接取得は403。Data and code availability検索抜粋と既存記録を越えてDataS1–S3を読んだとはしない。"
+        }
+      ],
+      "inherited_claim": "C-B05-073",
+      "full_article_read": false,
+      "star_methods_retrieved": false,
+      "data_S1_S2_S3_retrieved": false,
+      "code_retrieved": false,
+      "new_scientific_resolution": false,
+      "remaining": "個体別の実測・材料定数・コード、境界条件と実際のモデル入力を確認できていない。公開案内の研究範囲を、カメレオン単独の個体数や性能最大値へ読み替えない。著者への連絡は実施していない。"
+    }
+  ],
+  "review_status": {
+    "author_check_only": true,
+    "independent_review_completed": false,
+    "scientific_acceptance": false,
+    "unresolved_items_closed": 0,
+    "new_manuscript_paragraphs": 0,
+    "new_canonical_ids_allocated": [],
+    "original_files_in_repository": false
+  },
+  "stop_reason": "既存の不一致を再確認した範囲と、新規の元データを得られなかった理由を記録して区切る。取得を妨げる画面を回避せず、同じ試行を繰り返して解決扱いにしない。"
+}

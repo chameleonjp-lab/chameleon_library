@@ -1,0 +1,378 @@
+{
+  "schema_version": "1.0",
+  "batch": "B10",
+  "base_commit": "6aade5d0987934edfe4344007652cf85cf3bed31",
+  "edition_cutoff": "2026-11-20",
+  "research_date": "2026-11-23",
+  "research_date_timezone": "Asia/Tokyo",
+  "version": "v0.2-revised",
+  "author": "/root/q20_species",
+  "scope": "Nadzikambia補足ファイルの新取得、旧総頁数の訂正、公開カタログ検索。科学本文の追加/置換はしない。",
+  "new_sources": [
+    {
+      "id": "S-B10-044",
+      "title": "Supplementary Material 1 for Sky Islands of Mozambique harbour cryptic species of chameleons",
+      "authors": [
+        "Krystal A. Tolley",
+        "Werner Conradie"
+      ],
+      "year": 2026,
+      "publication": "Vertebrate Zoology 76; accompanying DOCX",
+      "doi": "10.3897/vz.76.e178403.suppl1",
+      "url": "https://binary.pensoft.net/file/1601491",
+      "published_at": "2026-04-21（親論文の公開日。補足ファイル固有の別公開日は未確認）",
+      "accessed_at": "2026-11-23T02:35:16.104805+00:00",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "source_type": "原著に付属する出版社公開補足資料",
+      "cross_batch_source_ids": [
+        "S-B10-021"
+      ],
+      "same_study_as": [
+        "S-B10-021"
+      ],
+      "new_independent_study": false,
+      "read_scope": "取得したDOCX全1頁を描画し、表題・著者情報・Figure S1の全図と図説明を確認。",
+      "locations_read": [
+        "DOCX描画第1頁、Figure S1",
+        "DOCX本文と画像の構成。1セル表は空。"
+      ],
+      "limitations": [
+        "形態の原測定表、博物館台帳、正式訂正ではない。",
+        "原論文がFiles S1,S2と記すが、今回取得したファイルにはFigure S1だけがある。別ファイルS2の存在や不存在は未確定。",
+        "図の掲載内容を読んだことは、元配列・解析設定から解析を再実行したことではない。"
+      ],
+      "decision": "取得管理と未解決票の更新に採用。本文へ取得報告だけの段落は追加しない。",
+      "public_copy_policy": "原DOCX、描画PDF、画像はscratchキャッシュのみ。repoへ転載しない。",
+      "retrieval_record": {
+        "status": 200,
+        "bytes": 243647,
+        "sha256": "51c0e8fe84c8df50242244618a7532ee4395c4dc5ddfcdd276eed3910575c6a0",
+        "cache_path": "/workspace/scratch/4d11c6628e18/q20_source_cache/nadz_supplement.docx",
+        "rendered_pages": 1
+      }
+    },
+    {
+      "id": "S-B10-045",
+      "title": "Natural History Museum Collection specimens data portal and documented catalogue search",
+      "authors": [
+        "Natural History Museum, London"
+      ],
+      "year": 2014,
+      "publication": "Collection specimens [data set]; versioned public datastore",
+      "doi": "10.5519/0002965",
+      "url": "https://data.nhm.ac.uk/dataset/collection-specimens",
+      "api_url": "https://data.nhm.ac.uk/api/3/action/vds_multi_query",
+      "documentation_url": "https://data.nhm.ac.uk/api.html",
+      "accessed_at": "2026-11-23T02:35:16.104805+00:00",
+      "date_checked": "2026-11-23",
+      "edition_cutoff": "2026-11-20",
+      "source_type": "博物館が提供する公開標本カタログの限定検索",
+      "resource_id": "05ff2255-c38a-40c9-b657-4ccb55ab2feb",
+      "read_scope": "NHMUK2025.3273/2025.3274の公開検索結果を現在版および締切時刻指定版で確認。陽性対照として既知の2022.612を検索した。",
+      "locations_read": [
+        "vds_multi_query結果のsuccess/total/records",
+        "公開APIのquery schema v1.0.0"
+      ],
+      "limitations": [
+        "対象2番号を今回の公開検索で取得できなかったことを記録する。標本不存在、全登録簿の未記録、性の正誤を意味しない。",
+        "語の区切りや未デジタル化、公開設定等の可能性を排除しない。",
+        "現在版の更新日は締切後であるため、新しい標本事実を本版へ採用しない。"
+      ],
+      "decision": "原台帳へ到達できたという扱いをせず、未取得の範囲を具体化する。",
+      "new_independent_study": false,
+      "retrieval_record": {
+        "request_log": "nhm-query-log.json",
+        "primary_api_responses_in_repository": false
+      }
+    }
+  ],
+  "additional_readings": [
+    {
+      "source_id": "S-B10-021",
+      "claim_references": [
+        "C-B10-119",
+        "C-B10-128"
+      ],
+      "record": "source-access.json A-B10-RECOVERY-02",
+      "new_independent_study": false
+    },
+    {
+      "source_id": "S-B10-040",
+      "claim_references": [
+        "C-B10-126",
+        "C-B10-127"
+      ],
+      "record": "docs/research/audits/2026-11-23/recovery-continuation/q20-species/sources.json",
+      "new_independent_study": false
+    }
+  ],
+  "new_claims": [
+    {
+      "id": "C-B10-130",
+      "q_ids": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "source_ids": [
+        "S-B10-044",
+        "S-B10-021"
+      ],
+      "claim": "前回取得できなかった補足DOCXを今回は取得した。全1頁にはFigure S1のmPTP種境界解析図と書誌・図説明があり、形態の個体別測定表・正式訂正・博物館登録簿は含まれていない。",
+      "exact_locations": [
+        "S-B10-044 描画第1頁 Figure S1と図説明",
+        "S-B10-021 印刷p.246 Supplementary Material1"
+      ],
+      "nature": "原資料の取得・掲載内容の確認",
+      "target_taxa": [
+        "Nadzikambia"
+      ],
+      "sample_size_or_trials": "図の配列ラベルは形態46標本の分母ではない。新しい個体を追加しない。",
+      "numbers_units": "DOCX243647 bytes、描画1頁",
+      "evidence_status": "作成担当が原ファイル全1頁を確認。独立再確認待ち。",
+      "limitations": "原著のFiles S1,S2という見出しと今回ファイルのFigure S1を区別する。元解析の再実行・未公開測定票の不存在を示さない。",
+      "adoption": "調査記録へ採用する候補。本文追加なし。",
+      "recheck": {
+        "completed": false,
+        "reviewer": null
+      },
+      "date_checked": "2026-11-23",
+      "importance": "範囲を限定するために必要",
+      "importance_assessor": "/root/q20_species",
+      "record_path": "research/batches/B10/followups/2026-11-23-recovery-supplement/records.json",
+      "scientific_acceptance_completed": false
+    },
+    {
+      "id": "C-B10-131",
+      "q_ids": [
+        "Q20-02",
+        "Q20-05"
+      ],
+      "source_ids": [
+        "S-B10-021"
+      ],
+      "claim": "今回再取得した2026年原著PDFは40頁（印刷207–246）で、過去に確認したPDFとSHA256が一致する。旧source-access.jsonの「全42頁」は取得範囲の頁数の誤記であり、40頁へ訂正する。",
+      "exact_locations": [
+        "出版社PDFのpage_count=40",
+        "印刷第1頁207と最終頁246",
+        "旧selection-originals/source-access.json S-B10-021 not_obtained_or_not_read"
+      ],
+      "nature": "取得管理の誤記訂正",
+      "sample_size_or_trials": "生物標本数とは無関係",
+      "numbers_units": "40 PDF pages; printed207–246; 17115252 bytes",
+      "evidence_status": "作成担当確認。独立再確認待ち。",
+      "limitations": "全40頁を読了した意味ではない。旧固定稿は変更せずこの追補で訂正する。",
+      "adoption": "現在の取得状況を読む際の訂正注として採用候補。本文追加なし。",
+      "recheck": {
+        "completed": false,
+        "reviewer": null
+      },
+      "date_checked": "2026-11-23",
+      "importance": "範囲を限定するために必要",
+      "importance_assessor": "/root/q20_species",
+      "record_path": "research/batches/B10/followups/2026-11-23-recovery-supplement/records.json",
+      "scientific_acceptance_completed": false
+    },
+    {
+      "id": "C-B10-132",
+      "q_ids": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "source_ids": [
+        "S-B10-045"
+      ],
+      "claim": "NHMの公開標本リソースで2025.3273と2025.3274を検索した結果は、現在版・2026年11月20日23:59:59日本時間を指定した版とも0件だった。同じ公開検索の陽性対照2022.612は1件を返した。今回の検索では2標本の個体台帳を取得できていない。",
+      "exact_locations": [
+        "nhm-query-log.json target_current / target_cutoff / positive_control"
+      ],
+      "nature": "公開資料への到達状況",
+      "target_taxa": [
+        "Nadzikambia goodallae"
+      ],
+      "sample_size_or_trials": "検索対象2番号。取得した対象標本記録0件。独立標本の追加0。",
+      "numbers_units": "resource05ff2255-c38a-40c9-b657-4ccb55ab2feb; cutoff1795186799000 ms",
+      "evidence_status": "HTTP200・success=trueの応答を確認。独立再確認待ち。",
+      "limitations": "標本不存在、番号誤記の確定、性別の訂正を意味しない。",
+      "adoption": "未取得の探索範囲の記録のみ。生物学本文の断定に用いない。",
+      "recheck": {
+        "completed": false,
+        "reviewer": null
+      },
+      "date_checked": "2026-11-23",
+      "importance": "範囲を限定するために必要",
+      "importance_assessor": "/root/q20_species",
+      "record_path": "research/batches/B10/followups/2026-11-23-recovery-supplement/records.json",
+      "scientific_acceptance_completed": false
+    }
+  ],
+  "new_searches": [
+    {
+      "id": "L-B10-054",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "search_terms": [
+        "https://binary.pensoft.net/file/1601491",
+        "https://doi.org/10.3897/vz.76.e178403.suppl1"
+      ],
+      "search_service": "出版社の公開配布先へのHTTP取得とDOCX描画",
+      "candidate_source_ids": [
+        "S-B10-044"
+      ],
+      "result": "前回403だったURLから今回はHTTP200。243647 bytes。全1頁を目視しFigure S1のみ確認。形態原測定表・訂正ではない。",
+      "next_direction": "rootの独立確認後、必要に応じてFiles S1,S2の実体対応を追加確認。",
+      "all_hits_retained": true
+    },
+    {
+      "id": "L-B10-055",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q20-02",
+        "Q20-05"
+      ],
+      "search_terms": [
+        "\"10.3897/vz.76.e178403\" correction erratum",
+        "\"Nadzikambia\" \"correction\" \"2026\"",
+        "\"Nadzikambia\" \"corrigendum\"",
+        "\"Nadzikambia goodallae\" \"corrigendum\"",
+        "https://api.crossref.org/works/10.3897/vz.76.e178403",
+        "https://zenodo.org/api/records/19704774/versions"
+      ],
+      "search_service": "Web検索2系統、Crossref、Zenodo metadata",
+      "candidate_source_ids": [
+        "S-B10-021"
+      ],
+      "result": "本件の正式訂正未取得。Crossref取得値のrelationは空、update-toなし。Zenodo versionsは1件。出版社PDF/XMLは旧SHAと一致。2007年のNadzikambia語尾訂正は本件とは別。",
+      "next_direction": "正式訂正・原測定票・公的台帳の公開資料が得られた場合に照合。人への連絡は実施しない。",
+      "all_hits_retained": false
+    },
+    {
+      "id": "L-B10-056",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "search_terms": [
+        "\"R21164\" \"museum\"",
+        "\"PEM R21165\" \"measurement\"",
+        "\"Nadzikambia\" \"2025.3274\"",
+        "https://www.bayworld.co.za/pemherptypes",
+        "https://data.nhm.ac.uk/about/download",
+        "https://data.nhm.ac.uk/api.html",
+        "NHM API: Nadzikambia / 2025.3273 / 2025.3274",
+        "NHM specimen resource: target current / cutoff, positive control2022.612"
+      ],
+      "search_service": "公開Web検索、博物館公式ページ・公開API",
+      "candidate_source_ids": [
+        "S-B10-045"
+      ],
+      "result": "対象2番号の個体記録未取得。NHMの全リソースNadzikambia検索の44件は研究データ集合等を含むため、44標本や現行2種の博物館台帳と数えない。Bayworld公開ページは2019年目録に基づき2026登録台帳の代用にならない。",
+      "next_direction": "不一致を保持する。台帳・測定票の新しい公開があれば番号を厳密に照合する。",
+      "all_hits_retained": false
+    },
+    {
+      "id": "L-B10-057",
+      "date": "2026-11-23",
+      "q_ids": [
+        "Q20-01",
+        "Q20-02",
+        "Q20-03",
+        "Q20-05"
+      ],
+      "search_terms": [
+        "出版社原PDF/XML再取得",
+        "印刷p.211/215/224/225/228/230/231/232/246",
+        "Conradie2016印刷p.171",
+        "旧PDFSHAとの比較・PDFページ数点検"
+      ],
+      "search_service": "原PDFのテキスト抽出・原頁画像・算術再計算",
+      "candidate_source_ids": [
+        "S-B10-021",
+        "S-B10-040"
+      ],
+      "result": "元PDF/XMLは同じ。PDFは40頁。既存の46/43、5/6、性・月・全長、同7標本のSVL差を再現。原測定票による解決ではない。",
+      "next_direction": "今回の独立Q20再確認は別のauditへ固定。追補の新主張はroot再確認待ち。",
+      "all_hits_retained": true
+    }
+  ],
+  "new_unresolved": [],
+  "issue_updates": [
+    {
+      "update_id": "B10-RECOVERY-UPD-01",
+      "issue_id": "U-B10-028",
+      "issue_reference_not_reissued": true,
+      "status_before": "調査中",
+      "status_after": "調査中",
+      "date": "2026-11-23",
+      "progress": "今回も原表と同7標本の測定差を再確認。補足DOCXを取得しても原測定票/訂正は含まれず、不一致は解決しない。PDFの頁数を40へ管理上訂正。",
+      "remaining": "46/43、paratypes6/列挙5、R21667/R21167、158.1/158.4、7標本の2016/2026差の原因と正値。",
+      "source_ids": [
+        "S-B10-021",
+        "S-B10-040",
+        "S-B10-044"
+      ],
+      "new_claim_ids": [
+        "C-B10-130",
+        "C-B10-131"
+      ],
+      "closed": false
+    },
+    {
+      "update_id": "B10-RECOVERY-UPD-02",
+      "issue_id": "U-B10-032",
+      "issue_reference_not_reissued": true,
+      "status_before": "調査中",
+      "status_after": "調査中",
+      "date": "2026-11-23",
+      "progress": "補足に形態原データがないことを確認。NHM公開カタログを現行/締切版で限定検索したが2025.3273/3274の個体記録を取得できなかった。",
+      "remaining": "goodallaeの正しいN・雌雄・R24296/R24396・11/12月と元解析対象。Files S1,S2と今回実体Figure S1の対応も未確定だが、不一致解決の証拠には用いない。",
+      "source_ids": [
+        "S-B10-021",
+        "S-B10-044",
+        "S-B10-045"
+      ],
+      "new_claim_ids": [
+        "C-B10-130",
+        "C-B10-132"
+      ],
+      "closed": false
+    }
+  ],
+  "closed_issue_ids": [],
+  "independent_studies_added": 0,
+  "independent_individuals_added": 0,
+  "replaced_body_paragraphs": 0,
+  "question_updates": [],
+  "scientific_completion": false,
+  "question_acceptance_changes": [],
+  "next_ids": {
+    "source": "S-B10-046",
+    "claim": "C-B10-133",
+    "search": "L-B10-058",
+    "unresolved": "U-B10-033"
+  },
+  "id_allocation_note": "基準版selection-originals/records.jsonのnext S044/C130/L054/U033を使用。新規2S・3C・4Lを発行。旧Uはissue_id参照のみで再発行しない。新しい未解決票は発行せず既存2票の到達状況を追補。",
+  "review_workflow": {
+    "initial_fixed": true,
+    "independent_review_completed": true,
+    "independent_review_target": "v0.1-initial",
+    "independent_reviewer": "/root/q28_history",
+    "review_path": "research/batches/B10/followups/2026-11-23-recovery-supplement/reviews/independent-v0.1-review.json",
+    "review_sha256": "2280163a09d8fa1a81b7412183a145a0b70da067c0b19eecef51e9fa50afc18d",
+    "review_response_path": "research/batches/B10/followups/2026-11-23-recovery-supplement/review-response.json",
+    "independent_recheck_completed": false,
+    "independent_recheck_target": "v0.2-revised",
+    "own_draft_not_independently_verified": true,
+    "review_requested_to": "/root/q28_history",
+    "note": "v0.1の限定された科学的判断は別担当が支持。2指摘を直したこのv0.2は別担当再確認前。"
+  },
+  "body_paragraphs_added": 0
+}
