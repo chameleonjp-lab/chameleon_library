@@ -120,6 +120,14 @@ def round_trip(browser, url, shots):
     page.close()
 
     page = browser.new_page(java_script_enabled=False)
+    page.goto(url)
+    page.get_by_role('link', name='第10章 舌が獲物に届く瞬間').click()
+    figure = page.locator('figure:target')
+    expect(figure).to_be_in_viewport()
+    assert figure.locator('img').evaluate('img => img.decode().then(() => img.naturalWidth > 0)')
+    expect(figure.get_by_role('link', name='画像の出典')).to_have_attribute(
+        'href', 'https://commons.wikimedia.org/wiki/File:Chameleon-Stage_03.jpg')
+    expect(figure.get_by_role('link', name='CC BY-SA 4.0')).to_be_visible()
     page.goto(url+'contents/')
     page.locator('#part-2 > summary').click()
     page.locator('#toc-ch09 > summary').click()

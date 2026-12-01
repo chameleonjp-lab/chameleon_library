@@ -149,3 +149,24 @@ footer .wrap { min-height: 4.5rem; flex-wrap: wrap }
   .primary { margin-top: .4rem }
 }
 .mast nav a, .side > a { min-width: 44px; justify-content: center }
+
+.book-figure { margin: .6rem 0 2.5rem; scroll-margin-top: 1rem }
+.illustration-frame { background: var(--pale) }
+.illustration-frame img { display: block; max-width: 100%; max-height: 34rem; height: auto; width: auto; margin-inline: auto }
+.book-figure figcaption { display: block; color: var(--ink); margin: .6rem 0 0; line-height: 1.65 }
+.image-credit, .image-info { color: var(--muted); font-size: .875rem; line-height: 1.6; overflow-wrap: anywhere }
+.image-credit { margin-top: .4rem }
+.image-credit a { display: inline-block; padding-block: .18rem }
+.image-info summary { width: fit-content; padding-block: .55rem }
+.image-info p { padding: 0 0 .5rem }
+.illustrated-entries { margin-top: clamp(2rem, 5vw, 4rem) }
+.illustrated-entries ul { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.5rem; padding: 0; list-style: none }
+.entry-link { display: block; font-family: var(--serif); font-size: 1.15rem; font-weight: 600; line-height: 1.6 }
+.entry-link img { display: block; width: 100%; height: auto; aspect-ratio: 1.6; object-fit: contain; background: var(--pale); margin-bottom: .5rem }
+.entry-link small { display: block; font: 500 .875rem/1.5 sans-serif }
+@media (max-width: 767px) {
+  .illustrated-entries ul { grid-template-columns: 1fr; gap: 1rem }
+  .illustrated-entries li { border-top: 1px solid var(--line); padding-top: .8rem }
+  .entry-link { display: flex; align-items: center; gap: 1rem }
+  .entry-link img { width: min(36%,9rem); flex: none; margin: 0 }
+}

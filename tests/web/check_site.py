@@ -111,8 +111,12 @@ def run():
     assert all(v in home for v in ['Mkrc85','Chamaeleo chamaeleon','CC BY-SA 4.0','Chameleon_in_close-up.jpg'])
     assets = [OUT/'index.html', OUT/'assets/reader.css',OUT/'assets/reader.js']
     eye = max(p.stat().st_size for p in (OUT/'assets').glob('eye-*.webp'))
-    assert max(p.stat().st_size for p in (OUT/'assets').glob('*.webp')) <= 240000
-    transfer = sum(len(compress(p.read_bytes())) for p in assets)+eye
+    assert max(p.stat().st_size for p in (OUT/'assets').rglob('*.webp')) <= 240000
+    figures = json.loads((root/'web/figures.json').read_text())
+    expected_figures = Counter('fig-' + pid for f in figures for pid in f['targets'])
+    assert Counter(i for page in pages.values() for i in page.ids if i.startswith('fig-')) == expected_figures
+    transfer = (sum(len(compress(p.read_bytes())) for p in assets) + eye
+                + sum((OUT/'assets'/f['thumbnail']).stat().st_size for f in figures if 'entry' in f))
     assert transfer <= 600000
     def luminance(color):
         values = [int(color[i:i+2],16)/255 for i in (0,2,4)]
