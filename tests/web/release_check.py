@@ -35,7 +35,7 @@ if __name__ == '__main__':
     record = json.loads(RECORD.read_text()) if RECORD.exists() else None
     passed = eligible(record, candidate)
     print('site_sha256 =', candidate)
-    print('公開判定:', '実機・読者とも合格' if passed else 'この生成物の実機・初見読者の合格記録を待っています。')
+    print('実機・読者の確認:', '実機・読者とも合格' if passed else 'この生成物の合格記録はまだありません。')
     if 'GITHUB_OUTPUT' in os.environ:
         with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
             print('eligible=' + str(passed).lower(),file=f)

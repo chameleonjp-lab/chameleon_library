@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import re
 from urllib.parse import unquote, urljoin, urlsplit
+from xml.etree import ElementTree as ET
 
 from serve import OUT, PREFIX
 
@@ -14,10 +15,18 @@ class Page(HTMLParser):
     def __init__(self, path):
         super().__init__()
         self.ids, self.links, self.sources = [], [], []
+        self.canonicals, self.metadata, self.entities = [], {}, []
+        self.in_schema = False
         self.feed(path.read_text())
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == 'link' and attrs.get('rel') == 'canonical':
+            self.canonicals.append(attrs['href'])
+        if tag == 'meta':
+            self.metadata[attrs.get('name') or attrs.get('property')] = attrs.get('content')
+        if tag == 'script' and attrs.get('type') == 'application/ld+json':
+            self.in_schema = True
         if 'id' in attrs:
             self.ids.append(attrs['id'])
         if 'data-source' in attrs:
@@ -29,13 +38,36 @@ class Page(HTMLParser):
             if candidate.strip():
                 self.links.append(candidate.split()[0])
 
+    def handle_data(self, data):
+        if self.in_schema:
+            self.entities.append(json.loads(data))
+
+    def handle_endtag(self, tag):
+        if tag == 'script':
+            self.in_schema = False
+
 
 def run():
     base = 'https://example.org' + PREFIX
     pages = {p.relative_to(OUT): Page(p) for p in OUT.rglob('*.html')}
     assert len(pages) == 33
+    public = 'https://chameleonjp-lab.github.io' + PREFIX
+    expected_urls = {public + p.as_posix().removesuffix('index.html') for p in pages}
+    locations = ET.parse(OUT/'sitemap.xml').findall('{*}url/{*}loc')
+    assert len(locations) == len(expected_urls) and {loc.text for loc in locations} == expected_urls
+    guide_urls = re.findall(r'^- \[.+?\]\((https://[^)]+)\)$', (OUT/'llms.txt').read_text(), re.M)
+    assert set(guide_urls) == expected_urls - {public} and len(guide_urls) == len(pages) - 1
+    assert len({p.metadata['description'] for p in pages.values()}) == len(pages)
     links, paras, sources = 0, set(), Counter()
     for path, page in pages.items():
+        url = public + path.as_posix().removesuffix('index.html')
+        assert page.canonicals == [url] and page.metadata['og:url'] == url, path
+        entity, = page.entities
+        assert entity['url'] == url and entity['description'] == page.metadata['description'], path
+        assert page.metadata['og:description'] == entity['description'] and entity['inLanguage'] == 'ja'
+        if path.parts[0] == 'chapters':
+            assert entity['@type'] == 'Chapter' and entity['position'] == int(path.parts[1][2:])
+            assert entity['isPartOf']['@id'] == public + '#book'
         assert len(page.ids) == len(set(page.ids)), f'Duplicate ID in {path}'
         for anchor in page.ids:
             if anchor.startswith('para-'):
