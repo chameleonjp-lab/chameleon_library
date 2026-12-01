@@ -8,6 +8,7 @@ import shutil
 import subprocess
 from xml.etree import ElementTree as ET
 
+from reader_figures import illustrated_entries, illustration, load_figures
 from web_book import ROOT, WEB, load_book
 
 NAME = 'カメレオンを知るレオン'
@@ -90,7 +91,7 @@ def shell(out, route, title, content, description, kind, chapter_number=None):
     return canonical
 
 
-def cover(parts, chapters):
+def cover(parts, chapters, entries):
     q = chapters['CH09']['questions'][0]
     return f'''<div class="wrap"><aside id="resume" hidden></aside>
 <section class="cover"><h1><span>カメレオンを</span><span>知るレオン</span></h1>
@@ -111,6 +112,7 @@ alt="小さな黒い瞳を囲む、円すい状のまぶたと細かな鱗。"><
 <details class="credit"><summary>写真の出典と利用条件</summary><p>“Chameleon in close-up” © Mkrc85。
 同じ個体の眼と顔を切り抜き、縮小・形式変換しました。加工写真にも同じ利用条件を適用します。
 {link(PHOTO,'元の写真')} ／ {link(LICENSE,'CC BY-SA 4.0')}</p></details>
+{illustrated_entries(entries)}
 <section class="contents"><div class="section-title"><h2>全6部の目次</h2><span>30章・150問</span></div>
 {contents(parts,chapters,'')}</section></div>'''
 
@@ -175,7 +177,7 @@ def historical_figure():
 {link(original,'所蔵本の画像を開く ↗')}</details></figure>'''
 
 
-def chapter_page(ch, chapters, qs, parts, redirects, cutoff):
+def chapter_page(ch, chapters, qs, parts, redirects, cutoff, figures):
     cid, num = ch['id'], int(ch['id'][2:])
     sections, body = [], []
     for kind, value in ch['blocks']:
@@ -186,6 +188,9 @@ def chapter_page(ch, chapters, qs, parts, redirects, cutoff):
             body.append(f'<{tag} id="{ident}">{e(value)}</{tag}>')
         elif kind == 'paragraph':
             body.append(paragraph(value))
+            pid = value['paragraph_id'].lower()
+            if pid in figures:
+                body.append(illustration(figures[pid], pid))
             if value['paragraph_id']=='CH22-P004':
                 body.append(historical_figure())
         elif kind == 'table':
@@ -214,13 +219,14 @@ def chapter_page(ch, chapters, qs, parts, redirects, cutoff):
 
 def build(out, ref):
     parts, chapters, redirects, cutoff = load_book(ref)
+    figures, entries = load_figures(WEB, chapters)
     qs = {q['id']: q for ch in chapters.values() for q in ch['questions']}
     if qs['Q09-01']['targets'][0] != 'CH09-P001':
         raise ValueError('Cover question lost its verified target')
     out.mkdir(parents=True, exist_ok=True)
     shutil.copytree(WEB/'assets',out/'assets',dirs_exist_ok=True)
     urls = [
-        shell(out,'',NAME,cover(parts,chapters),
+        shell(out,'',NAME,cover(parts,chapters,entries),
               'カメレオンの眼や舌のしくみ、色の変化、進化、人との歴史を全6部30章で読むウェブ図鑑。150の問いから本文を開き、段落ごとに出典と確認できた範囲をたどれます。','Book'),
         shell(out,'contents','目次','<div class="wrap contents"><h1>目次</h1><p>全6部・30章・150問</p>'+contents(parts,chapters,'../')+'</div>',
               'カメレオンを知るレオンの総目次。全6部30章の題名と各章の5つの問いを一覧でき、読みたい章や段落を直接開けます。','CollectionPage'),
@@ -231,7 +237,7 @@ def build(out, ref):
         number = int(ch['id'][2:])
         topics = '／'.join(q['label'] for q in ch['questions'])
         description = f'第{number}章「{ch["title"]}」で扱う5つの問い。{topics}。本文には段落ごとの出典を掲載しています。'
-        urls.append(shell(out, chapter_url(ch['id']), ch['title'], chapter_page(ch,chapters,qs,parts,redirects,cutoff),
+        urls.append(shell(out, chapter_url(ch['id']), ch['title'], chapter_page(ch,chapters,qs,parts,redirects,cutoff,figures),
                           description, 'Chapter', number))
     sitemap = ET.Element('urlset', xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
     for url in urls:
