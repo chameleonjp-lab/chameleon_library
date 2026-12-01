@@ -1,3 +1,0 @@
-# 初稿固定後の形式修正
-
-初稿は保持。検査がnew_independent_studiesを未定義の新規台帳と認識したため、作業版だけindependent_studies_addedへ改名した。件数0は不変。既存票更新のキーも他の追補と同じissue_id・status_before/after・closedにそろえた。科学的な本文は変更していない。
