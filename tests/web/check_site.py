@@ -113,6 +113,12 @@ def run():
     eye = max(p.stat().st_size for p in (OUT/'assets').glob('eye-*.webp'))
     assert max(p.stat().st_size for p in (OUT/'assets').rglob('*.webp')) <= 240000
     figures = json.loads((root/'web/figures.json').read_text())
+    for figure in figures:
+        if figure.get('kind') == 'diagram':
+            asset = OUT/'assets'/figure['image']
+            header = asset.read_bytes()[:12]
+            assert asset.suffix == '.webp' and header[:4] == b'RIFF' and header[8:] == b'WEBP', asset
+            assert figure['source'] == '#sources-para-' + figure['targets'][0], asset
     expected_figures = Counter('fig-' + pid for f in figures for pid in f['targets'])
     assert Counter(i for page in pages.values() for i in page.ids if i.startswith('fig-')) == expected_figures
     transfer = (sum(len(compress(p.read_bytes())) for p in assets) + eye

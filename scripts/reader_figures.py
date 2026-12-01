@@ -45,8 +45,8 @@ def credit(figure):
 def illustration(figure, pid):
     if figure.get('kind') == 'diagram':
         return (f'<figure class="book-figure diagram" id="fig-{pid}"><img src="../../assets/{escape(figure["image"])}" '
-                f'width="{figure["width"]}" height="{figure["height"]}" loading="lazy" alt="{escape(figure["alt"])}">'
-                f'<figcaption><p>{escape(figure["caption"])}</p><div class="image-credit">{credit(figure)}</div></figcaption></figure>')
+                f'width="{figure["width"]}" height="{figure["height"]}" loading="lazy" decoding="async" alt="{escape(figure["alt"])}">'
+                f'<figcaption><strong>{escape(figure["title"])}</strong><p>{escape(figure["caption"])}</p><div class="image-credit">{credit(figure)}</div></figcaption></figure>')
     change = figure.get('edit', '掲載用に大きさを整え、WebPに変換。')
     return f'''<figure class="book-figure" id="fig-{pid}">
 <div class="illustration-frame"><img src="../../assets/{escape(figure['image'])}"
