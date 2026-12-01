@@ -6,10 +6,12 @@ from pathlib import Path
 import re
 import shutil
 import subprocess
+from xml.etree import ElementTree as ET
 
 from web_book import ROOT, WEB, load_book
 
 NAME = 'カメレオンを知るレオン'
+PUBLIC_URL = 'https://chameleonjp-lab.github.io/chameleon_library/'
 PHOTO = 'https://commons.wikimedia.org/wiki/File:Chameleon_in_close-up.jpg'
 LICENSE = 'https://creativecommons.org/licenses/by-sa/4.0/'
 ROMAN = ['Ⅰ','Ⅱ','Ⅲ','Ⅳ','Ⅴ','Ⅵ']
@@ -52,9 +54,17 @@ def contents(parts, chapters, root):
     return ''.join(parts_html)
 
 
-def shell(out, route, title, content, extra=''):
+def shell(out, route, title, content, description, kind, chapter_number=None):
     root = '../' * len(Path(route).parts) or './'
     tab = NAME if not route else title + '｜' + NAME
+    canonical = PUBLIC_URL + (route.strip('/') + '/' if route else '')
+    entity = {'@context': 'https://schema.org', '@type': kind, 'name': title,
+              'url': canonical, 'inLanguage': 'ja', 'description': description}
+    if kind == 'Book':
+        entity['@id'] = PUBLIC_URL + '#book'
+    elif kind == 'Chapter':
+        entity.update(position=chapter_number, isPartOf={'@type': 'Book', '@id': PUBLIC_URL + '#book', 'name': NAME})
+    structured = json.dumps(entity, ensure_ascii=False).replace('<', r'\u003c')
     def nav(path, label):
         return link(root+path, label, 'aria-current="page"' if path == route+'/' else '')
     header = f'''<a class="skip" href="#main">本文へ</a>
@@ -63,13 +73,21 @@ def shell(out, route, title, content, extra=''):
     html = f'''<!doctype html><html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(tab)}</title><meta name="theme-color" content="#f6f3e8">
-<meta name="description" content="{e(title)}。カメレオンの姿と暮らし、歴史を全6部30章、150の問いから読む。">
+<meta name="description" content="{e(description)}"><link rel="canonical" href="{e(canonical)}">
+<meta property="og:locale" content="ja_JP"><meta property="og:site_name" content="{NAME}">
+<meta property="og:type" content="{'article' if kind == 'Chapter' else 'website'}">
+<meta property="og:title" content="{e(tab)}"><meta property="og:description" content="{e(description)}">
+<meta property="og:url" content="{e(canonical)}"><meta property="og:image" content="{PUBLIC_URL}assets/face-1180.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="sitemap" type="application/xml" href="{root}sitemap.xml">
+<script type="application/ld+json">{structured}</script>
 <link rel="stylesheet" href="{root}assets/reader.css"><script defer src="{root}assets/reader.js"></script></head>
-<body data-root="{root}" {extra}>{header}<main id="main" tabindex="-1">{content}</main>
+<body data-root="{root}">{header}<main id="main" tabindex="-1">{content}</main>
 <footer><div class="wrap"><span>{NAME}</span>{link(root,'表紙へ戻る')}</div></footer></body></html>'''
     target = out/route/'index.html'
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(html)
+    return canonical
 
 
 def cover(parts, chapters):
@@ -201,11 +219,36 @@ def build(out, ref):
         raise ValueError('Cover question lost its verified target')
     out.mkdir(parents=True, exist_ok=True)
     shutil.copytree(WEB/'assets',out/'assets',dirs_exist_ok=True)
-    shell(out,'',NAME,cover(parts,chapters))
-    shell(out,'contents','目次','<div class="wrap contents"><h1>目次</h1><p>全6部・30章・150問</p>'+contents(parts,chapters,'../')+'</div>')
-    shell(out,'questions','問いを探す',search_page(parts,chapters))
+    urls = [
+        shell(out,'',NAME,cover(parts,chapters),
+              'カメレオンの眼や舌のしくみ、色の変化、進化、人との歴史を全6部30章で読むウェブ図鑑。150の問いから本文を開き、段落ごとに出典と確認できた範囲をたどれます。','Book'),
+        shell(out,'contents','目次','<div class="wrap contents"><h1>目次</h1><p>全6部・30章・150問</p>'+contents(parts,chapters,'../')+'</div>',
+              'カメレオンを知るレオンの総目次。全6部30章の題名と各章の5つの問いを一覧でき、読みたい章や段落を直接開けます。','CollectionPage'),
+        shell(out,'questions','問いを探す',search_page(parts,chapters),
+              'カメレオンについての150の問いを一覧できます。キーワードや部で絞り込み、対応する本文と出典を読めます。','CollectionPage'),
+    ]
     for ch in chapters.values():
-        shell(out,chapter_url(ch['id']),ch['title'],chapter_page(ch,chapters,qs,parts,redirects,cutoff))
+        number = int(ch['id'][2:])
+        topics = '／'.join(q['label'] for q in ch['questions'])
+        description = f'第{number}章「{ch["title"]}」で扱う5つの問い。{topics}。本文には段落ごとの出典を掲載しています。'
+        urls.append(shell(out, chapter_url(ch['id']), ch['title'], chapter_page(ch,chapters,qs,parts,redirects,cutoff),
+                          description, 'Chapter', number))
+    sitemap = ET.Element('urlset', xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
+    for url in urls:
+        ET.SubElement(ET.SubElement(sitemap, 'url'), 'loc').text = url
+    ET.indent(sitemap)
+    ET.ElementTree(sitemap).write(out/'sitemap.xml', encoding='utf-8', xml_declaration=True)
+    guide = [f'# {NAME}', '',
+             f'> カメレオンの進化、生態、歴史と文化を読む日本語のウェブ書籍。情報の締切は{cutoff}。',
+             '', '段落へのリンクを使うと、引用元の本文と出典を一緒に示せます。'
+             '本文には確認中の内容も含まれます。引用時は各段落の出典と取得範囲、問いごとの確認状況を参照してください。',
+             '', f'- [目次]({PUBLIC_URL}contents/)', f'- [150の問い]({PUBLIC_URL}questions/)']
+    for i, (part, name) in enumerate(parts, 1):
+        guide.extend(['', f'## {part} {name}', ''])
+        for ch in chapters.values():
+            if ch['part'] == i:
+                guide.append(f'- [第{int(ch["id"][2:])}章　{ch["title"]}]({PUBLIC_URL}{chapter_url(ch["id"])})')
+    (out/'llms.txt').write_text('\n'.join(guide) + '\n', encoding='utf-8')
     report = dict(revision=ref, parts=len(parts), chapters=len(chapters), questions=len(qs),
                   paragraphs=sum(len(ch['paragraphs']) for ch in chapters.values()),
                   citations=sum(len(p['sources']) for ch in chapters.values() for p in ch['paragraphs'].values()),

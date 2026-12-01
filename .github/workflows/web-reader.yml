@@ -2,7 +2,7 @@ name: Web reader
 on:
   pull_request:
     branches: [main]
-    paths: &inputs
+    paths:
       - 'research/**'
       - 'docs/research/**'
       - 'web/**'
@@ -11,7 +11,6 @@ on:
       - '.github/workflows/web-reader.yml'
   push:
     branches: [main]
-    paths: *inputs
   workflow_dispatch:
     inputs:
       revision:
@@ -24,7 +23,7 @@ permissions:
 
 concurrency:
   group: reader-${{ github.event.pull_request.number || github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
@@ -32,7 +31,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     outputs:
-      eligible: ${{ steps.release.outputs.eligible }}
+      fingerprint: ${{ steps.release.outputs.fingerprint }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -81,14 +80,54 @@ jobs:
 
   publish:
     needs: build
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && needs.build.outputs.eligible == 'true'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-24.04
+    timeout-minutes: 12
     permissions:
+      contents: write
       pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - id: deployment
-        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: gh-pages
+      - uses: actions/download-artifact@634f93cb2916e3fdff6788551b99b062d0335ce0
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/reader-artifact
+      - name: Publish the tested files to the Pages branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FINGERPRINT: ${{ needs.build.outputs.fingerprint }}
+        run: |
+          set -euo pipefail
+          [[ "$FINGERPRINT" =~ ^[0-9a-f]{64}$ ]]
+          export GIT_DIR="$GITHUB_WORKSPACE/.git"
+          export GIT_WORK_TREE="$RUNNER_TEMP/reader-site"
+          export GIT_INDEX_FILE="$RUNNER_TEMP/reader-index"
+          mkdir "$GIT_WORK_TREE"
+          cd "$GIT_WORK_TREE"
+          tar -xf "$RUNNER_TEMP/reader-artifact/artifact.tar"
+          touch .nojekyll
+          echo "$FINGERPRINT" > site-version.txt
+          git add --force -- .
+          if [[ "$(git write-tree)" != "$(git rev-parse 'HEAD^{tree}')" ]]; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m "Publish verified reader from run $GITHUB_RUN_ID"
+            git push origin HEAD:refs/heads/gh-pages
+          fi
+          # A push with GITHUB_TOKEN does not itself schedule a Pages build.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status
+      - name: Wait for the tested edition at the public URL
+        env:
+          FINGERPRINT: ${{ needs.build.outputs.fingerprint }}
+        run: |
+          site='https://chameleonjp-lab.github.io/chameleon_library/'
+          for attempt in {1..40}; do
+            if [[ "$(curl -fsS --max-time 8 "${site}site-version.txt?run=$GITHUB_RUN_ID&attempt=$attempt")" == "$FINGERPRINT" ]]; then
+              echo "[公開ページ]($site)" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::公開URLで検査済みの版を確認できませんでした。"
+          exit 1

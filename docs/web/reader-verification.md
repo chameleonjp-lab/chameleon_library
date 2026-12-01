@@ -41,9 +41,11 @@ python tests/web/performance.py
 python tests/web/release_check.py
 ```
 
-GitHub Actions の「Web reader」は検査した公開候補を `github-pages`、画面例と測定値を `reader-checks` として保存する。研究記録の検査も実行する。実機・読者の合格記録がそろった生成物だけを、mainへの取り込み後に配信する。初回はリポジトリのPagesの配信元にGitHub Actionsを指定する。
+「Web reader」は main に変更が取り込まれるたびに、本文・出典、全ページの正式なURL、サイトマップ、ブラウザでの読書操作を検査する。合格した生成物を配信用ブランチ `gh-pages` に保存し、GitHub Pages に再配信を依頼する。配信元は `gh-pages` のルート。公開URLの `site-version.txt` が検査した版の識別値と一致すると更新完了となる。PRの段階では検査だけを実行する。
 
-**実機と読者の試験は未実施。** iPhone 17 ProのSafariで縦横、短い縦画面、文字拡大、VoiceOver、視差効果を減らす設定、出典との往復を確認する。初めて訪れる5人には手助けをせず、①表紙から30秒以内に第9章を開いて見比べた部分を言えるか、②研究資料と読んだ範囲を見つけて元の一文へ戻れるかを記録する。課題ごとに4人以上を合格条件とする。
+表紙・目次・問いの一覧・各章を [サイトマップ](https://chameleonjp-lab.github.io/chameleon_library/sitemap.xml) からたどれる。[AI向けの案内](https://chameleonjp-lab.github.io/chameleon_library/llms.txt) にも各章と出典の読み方を載せる。正式な本文・出典・確認範囲は各章のHTMLに含まれる。
+
+**実機と読者の試験は未実施。** この試験の結果は公開後も版ごとに記録できる。iPhone 17 ProのSafariで縦横、短い縦画面、文字拡大、VoiceOver、視差効果を減らす設定、出典との往復を確認する。初めて訪れる5人には手助けをせず、①表紙から30秒以内に第9章を開いて見比べた部分を言えるか、②研究資料と読んだ範囲を見つけて元の一文へ戻れるかを記録する。課題ごとに4人以上を合格条件とする。
 
 結果は `tests/web/reader-acceptance.json` に記録する。公表する記録に氏名は不要。候補の識別値 `site_sha256` は「Web reader」の実行結果にある。以下は記入形式。実測した5人分の行で置き換え、実機で通った項目を true にする。画像や本文が変わって識別値が異なる場合は、新しい候補を試す。
 
@@ -61,4 +63,4 @@ GitHub Actions の「Web reader」は検査した公開候補を `github-pages`�
 }
 ```
 
-公開後に差し戻す場合は「Web reader」をmainから手動実行し、revisionに過去の合格記録を含むコミットの完全なSHAを指定する。その時点の入力で生成と検査をやり直し、生成物の識別値も照合する。配信後は表紙と `chapters/ch09/#para-ch09-p001` の共有リンクを開いて確認する。
+公開後に差し戻す場合は「Web reader」をmainから手動実行し、revisionに以前公開したmain上のコミットの完全なSHAを指定する。その時点の入力で生成と検査をやり直し、配信した版の識別値も照合する。配信後は表紙と `chapters/ch09/#para-ch09-p001` の共有リンクを開いて確認する。
