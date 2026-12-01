@@ -170,3 +170,5 @@ footer .wrap { min-height: 4.5rem; flex-wrap: wrap }
   .entry-link { display: flex; align-items: center; gap: 1rem }
   .entry-link img { width: min(36%,9rem); flex: none; margin: 0 }
 }
+
+.diagram > img { display: block; width: min(100%, 32rem); height: auto; margin-inline: auto }

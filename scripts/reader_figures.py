@@ -19,7 +19,7 @@ def load_figures(web, chapters):
         for key in ('title', 'creator', 'alt', 'caption', 'source'):
             if not figure[key].strip():
                 raise ValueError(f'Missing {key} on {figure["image"]}')
-        if figure['license'] not in LICENSES or not figure['targets']:
+        if (figure.get('kind') != 'diagram' and figure.get('license') not in LICENSES) or not figure['targets']:
             raise ValueError(f'Missing license or placement on {figure["image"]}')
         for pid in figure['targets']:
             if pid not in passages or pid in placements:
@@ -33,6 +33,8 @@ def load_figures(web, chapters):
 
 def credit(figure):
     source = escape(figure['source'])
+    if figure.get('kind') == 'diagram':
+        return f'作図　{escape(figure["creator"])} · <a href="{source}">この段落の出典</a>'
     label = figure['license']
     terms = 'パブリックドメイン' if label == 'Public domain' else label
     return (f'<span>{escape(figure["creator"])}</span> · '
@@ -41,6 +43,10 @@ def credit(figure):
 
 
 def illustration(figure, pid):
+    if figure.get('kind') == 'diagram':
+        return (f'<figure class="book-figure diagram" id="fig-{pid}"><img src="../../assets/{escape(figure["image"])}" '
+                f'width="{figure["width"]}" height="{figure["height"]}" loading="lazy" alt="{escape(figure["alt"])}">'
+                f'<figcaption><p>{escape(figure["caption"])}</p><div class="image-credit">{credit(figure)}</div></figcaption></figure>')
     change = figure.get('edit', '掲載用に大きさを整え、WebPに変換。')
     return f'''<figure class="book-figure" id="fig-{pid}">
 <div class="illustration-frame"><img src="../../assets/{escape(figure['image'])}"
