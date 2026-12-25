@@ -1,7 +1,7 @@
 """Read-only checks for this execution's counts, paragraphs, and preserved drafts.
 
 This checks saved records and bytes. It does not establish scientific validity.
-Run from any directory: python path/to/verify_current_proposal.py
+Run from any directory: python path/to/verify_current_proposal_20261122.py
 """
 from pathlib import Path
 from collections import Counter
